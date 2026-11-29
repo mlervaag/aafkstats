@@ -2,7 +2,7 @@ id: 2026-11-29-fredrikstad-aalesunds-fk
 date: 2026-11-29
 dateConfidence: exact
 kickoff: 14:30
-status: scheduled
+status: played
 competition:
   id: eliteserien
   season: 2026
@@ -10,27 +10,179 @@ competition:
   round: 28
 home:
   clubId: fredrikstad
-  score: null
-  halfTimeScore: null
+  score: 4
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
-  score: null
-  halfTimeScore: null
-venueId: fredrikstad-stadion
+  score: 3
+  halfTimeScore: 1
+venueId: nye-fredrikstad-stadion
 neutralVenue: false
-events: []
+attendance: 7165
+referee: Mischa Huru
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Marcus Haagensen Reed
+  - minute: 32
+    type: goal
+    team: home
+    player: Samuel Leach Holm
+  - minute: 43
+    type: var_decision
+    team: away
+    player: Aleksander Hammer Kjelsen
+  - minute: 47
+    type: yellow_card
+    team: home
+    player: Gabriel Wesseh
+  - minute: 55
+    type: goal
+    team: away
+    player: Marcus Haagensen Reed
+    assist: Endre Osenbroch
+  - minute: 56
+    type: substitution
+    team: away
+    player: Paul Ngongo Iversen
+    playerOff: Elias Heggland Myrlid
+  - minute: 56
+    type: substitution
+    team: away
+    player: Isak Gabriel Skotheim
+    playerOff: Elias Hagen
+  - minute: 56
+    type: substitution
+    team: away
+    player: Sander Erik Kartum
+    playerOff: Endre Osenbroch
+  - minute: 62
+    type: yellow_card
+    team: away
+    player: Marius Andresen
+  - minute: 71
+    type: substitution
+    team: away
+    player: Mathias Kristensen
+    playerOff: Marcus Haagensen Reed
+  - minute: 73
+    type: substitution
+    team: home
+    player: Simen Rafn
+    playerOff: Liam West
+  - minute: 77
+    type: substitution
+    team: away
+    player: Emil Engqvist
+    playerOff: Uba Charles
+  - minute: 78
+    type: substitution
+    team: home
+    player: Johannes Nuñez
+    playerOff: Henrik Langaas Skogvold
+  - minute: 83
+    type: penalty_goal
+    team: home
+    player: Johannes Nuñez
+  - minute: 90
+    stoppage: 4
+    type: goal
+    team: home
+    player: Gabriel Wesseh
+  - minute: 90
+    stoppage: 4
+    type: yellow_card
+    team: away
+    player: Philip Sandvik Aukland
+  - minute: 90
+    stoppage: 6
+    type: yellow_card
+    team: away
+    player: Kjetil Rekdal
+  - minute: 90
+    stoppage: 9
+    type: penalty_goal
+    team: away
+    player: Mathias Christensen
+  - minute: 90
+    stoppage: 11
+    type: goal
+    team: home
+    player: Samuel Leach Holm
 lineups:
   home:
-    starters: []
-    subs: []
+    formation: 3-4-3
+    starters:
+      - Martin Børsheim
+      - Daniel Eid
+      - Ulrik Fredriksen
+      - Solomon Owusu
+      - Fanuel Yrga-Alem
+      - Samuel Leach Holm
+      - Max Nilsson
+      - Sondre Sørløkk
+      - Gabriel Wesseh
+      - Henrik Langaas Skogvold
+      - Liam West
+    subs:
+      - Simen Rafn
+      - Johannes Nuñez
+      - Jasper Silva Torkildsen
+      - Isak Helstad Amundsen
+      - Joachim Nysveen
+      - Jakub Jezierski
+      - Oscar Skari-Hansen
+      - Benjamin Thoresen Faraas
+      - Salim Laghzaoui
+    coach: Casper Røjkjær
   away:
-    starters: []
-    subs: []
+    formation: 3-5-2
+    starters:
+      - Magnus Rugland Ree
+      - Marius Andresen
+      - Philip Sandvik Aukland
+      - Aleksander Hammer Kjelsen
+      - Uba Charles
+      - Mathias Christensen
+      - Elias Hagen
+      - Endre Osenbroch
+      - Kristoffer Nessø
+      - Marcus Haagensen Reed
+      - Elias Heggland Myrlid
+    subs:
+      - Sander Erik Kartum
+      - Isak Gabriel Skotheim
+      - Paul Ngongo Iversen
+      - Mathias Kristensen
+      - Emil Engqvist
+      - Philip Storås
+      - Ólafur Guðmundsson
+      - Theodor Kvalsund Pedersen
+      - Jakob Nyland Ørsahl
+    coach: Kjetil Rekdal
+stats:
+  home:
+    possession: 66
+    shots: 32
+    shotsOnTarget: 13
+    corners: 14
+    fouls: 7
+    offsides: 1
+    xg: 2.73
+  away:
+    possession: 34
+    shots: 11
+    shotsOnTarget: 8
+    corners: 4
+    fouls: 17
+    offsides: 1
+    xg: 1.5
 externalReports: []
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-fredrikstad/2c8m9k#5105061
-    retrievedAt: 2026-11-22
+    retrievedAt: 2026-11-29
     fields:
       - date
       - kickoff
@@ -38,9 +190,18 @@ providers:
       - competition
       - home.clubId
       - away.clubId
+      - home.score
+      - away.score
       - competition.round
+      - attendance
       - venueId
+      - referee
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - stats
       - lineups
+    note: "Kildestatus: FT"
 sources: []
 confidence: probable
 conflicts: []
