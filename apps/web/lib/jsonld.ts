@@ -94,7 +94,6 @@ export interface MatchJsonLdInput {
   /** Klokkeslett `HH:MM` der kilden har det. */
   kickoff: string | null;
   status: string;
-  competition: string;
   venue: string | null;
   attendance: number | null;
   description: string;
@@ -125,6 +124,11 @@ function eventStatus(status: string): string {
  * den kildene oppgir. Sommertid gjør at offsetten varierer, så den utelates —
  * en dato-tid uten sone leses som lokal tid, og det er riktigere enn å skrive en
  * offset som er feil halve året.
+ *
+ * Konkurransen sto som `superEvent` med et eget `SportsEvent` uten dato og bane.
+ * Google leser et nestet arrangement som et arrangement for seg, og Search
+ * Console meldte derfor to elementer per kampside, der det ene manglet både
+ * `startDate` og `location`. Konkurransen står i beskrivelsen, og det holder.
  */
 export function matchJsonLd(match: MatchJsonLdInput): JsonLdObject {
   const teams = [match.homeName, match.awayName].map((name) => ({
@@ -145,7 +149,6 @@ export function matchJsonLd(match: MatchJsonLdInput): JsonLdObject {
     homeTeam: teams[0],
     awayTeam: teams[1],
     competitor: teams,
-    superEvent: { "@type": "SportsEvent", name: match.competition },
     location: match.venue ? { "@type": "Place", name: match.venue } : null,
     // `remainingAttendeeCapacity` og slektningene beskriver billetter, ikke
     // frammøte. Tilskuertallet hører hjemme i beskrivelsen, der det allerede står.

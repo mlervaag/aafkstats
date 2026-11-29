@@ -347,7 +347,6 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             date: match.match_date,
             kickoff: match.kickoff,
             status: match.status,
-            competition: match.competition_name,
             venue: match.venue_name,
             attendance: match.attendance,
             name: matchTitle(metaInput),
