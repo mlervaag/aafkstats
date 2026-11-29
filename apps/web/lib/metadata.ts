@@ -63,6 +63,29 @@ export function matchDescription(m: MatchMetaInput): string {
   return `${m.homeName} ${m.homeScore}–${m.awayScore} ${m.awayName} i ${m.competition} ${when}${where}.${crowd}`;
 }
 
+export interface PersonTitleInput {
+  name: string;
+  appearances: number;
+  /** Antall verv i klubben. Spillere arkivet bare kjenner fra lagoppstillingene har ingen. */
+  roleCount?: number;
+}
+
+/**
+ * «Trond Fredriksen – 214 kamper for AaFK».
+ *
+ * Tittelen var bare navnet. I Search Console lå personsidene på plass 8–12 for
+ * navnesøk uten å bli klikket på: et navn alene sier ikke hvorfor akkurat denne
+ * siden er verdt å åpne, og mange av navnene deles med andre. Det arkivet vet om
+ * personen, er det som skiller treffet fra de andre.
+ */
+export function personTitle(p: PersonTitleInput): string {
+  if (p.appearances > 0) {
+    return `${p.name} – ${p.appearances} ${p.appearances === 1 ? "kamp" : "kamper"} for AaFK`;
+  }
+  if ((p.roleCount ?? 0) > 0) return `${p.name} – verv i AaFK`;
+  return p.name;
+}
+
 export interface SeasonMetaInput {
   year: number;
   /** Konkurransen som bærer året, som regel serien. */

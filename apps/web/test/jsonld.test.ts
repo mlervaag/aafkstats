@@ -26,7 +26,6 @@ const played = {
   date: "2010-09-26",
   kickoff: "18:00",
   status: "played",
-  competition: "Tippeligaen",
   venue: "Color Line Stadion",
   attendance: 8104,
   name: "Aalesunds FK 2–1 FK Haugesund, 26. september 2010",
@@ -64,6 +63,17 @@ describe("kamp som SportsEvent", () => {
     expect(matchJsonLd({ ...played, status: "scheduled" }).eventStatus).toBe(
       "https://schema.org/EventScheduled",
     );
+  });
+
+  it("nester ikke et arrangement uten dato og bane inni kampen", () => {
+    // Search Console leste konkurransen i `superEvent` som et eget arrangement
+    // som manglet `startDate` og `location`.
+    const nested = Object.values(matchJsonLd(played)).filter(
+      (value) =>
+        typeof value === "object" && value !== null && !Array.isArray(value) &&
+        String((value as Record<string, unknown>)["@type"]).endsWith("Event"),
+    );
+    expect(nested).toEqual([]);
   });
 
   it("har ingen nøkler uten verdi", () => {

@@ -89,6 +89,28 @@ export default {
 
   async redirects() {
     return [
+      // Kampene ble flyttet én dag etter at sidene var indeksert. Datoen står i
+      // adressen, så den gamle ga 404 i Search Console.
+      {
+        source: "/kamp/2026-08-29-viking-aalesunds-fk",
+        destination: "/kamp/2026-08-30-viking-aalesunds-fk",
+        permanent: true,
+      },
+      {
+        source: "/kamp/2026-10-18-kristiansund-aalesunds-fk",
+        destination: "/kamp/2026-10-17-kristiansund-aalesunds-fk",
+        permanent: true,
+      },
+      {
+        source: "/kamp/2026-11-01-aalesunds-fk-sandefjord",
+        destination: "/kamp/2026-10-31-aalesunds-fk-sandefjord",
+        permanent: true,
+      },
+      {
+        source: "/kamp/2026-12-06-aalesunds-fk-bodo-glimt",
+        destination: "/kamp/2026-12-05-aalesunds-fk-bodo-glimt",
+        permanent: true,
+      },
       {
         source: "/kamp/1925-08-30-aalesunds-fk-kristiansund",
         destination: "/kamp/1925-08-30-aalesunds-fk-kfk",

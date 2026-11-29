@@ -13,7 +13,7 @@ import type { DerivedPlayer } from "@/lib/derived-players";
 import { loadContributions } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd, personJsonLd } from "@/lib/jsonld";
-import { pageMetadata } from "@/lib/metadata";
+import { pageMetadata, personTitle } from "@/lib/metadata";
 import { contributionIssueUrl, pageReference } from "@/lib/contribution-links";
 import { ContributionButton } from "@/components/ContributionButton";
 import { Contributions } from "@/components/Contributions";
@@ -103,9 +103,14 @@ function derivedDescription(player: DerivedPlayer): string {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const person = getPersonById(id);
-  if (person) return pageMetadata(person.name, personDescription(person), `/personer/${id}`);
+  if (person) {
+    const title = personTitle({ name: person.name, appearances: person.appearances, roleCount: person.role_count });
+    return pageMetadata(title, personDescription(person), `/personer/${id}`);
+  }
   const derived = getDerivedPlayerById(id);
-  if (derived) return pageMetadata(derived.name, derivedDescription(derived), `/personer/${id}`);
+  if (derived) {
+    return pageMetadata(personTitle(derived), derivedDescription(derived), `/personer/${id}`);
+  }
   return { title: "Person ikke funnet" };
 }
 
