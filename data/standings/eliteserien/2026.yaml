@@ -24,6 +24,17 @@ table:
     points: 65
     outcome: none
   - position: 3
+    name: Lillestrøm
+    clubId: lillestrom
+    played: 28
+    wins: 16
+    draws: 3
+    losses: 9
+    goalsFor: 43
+    goalsAgainst: 35
+    points: 51
+    outcome: none
+  - position: 4
     name: Rosenborg
     clubId: rosenborg-bk
     played: 28
@@ -33,17 +44,6 @@ table:
     goalsFor: 57
     goalsAgainst: 35
     points: 50
-    outcome: none
-  - position: 4
-    name: Lillestrøm
-    clubId: lillestrom
-    played: 27
-    wins: 15
-    draws: 3
-    losses: 9
-    goalsFor: 41
-    goalsAgainst: 35
-    points: 48
     outcome: none
   - position: 5
     name: Molde
@@ -114,12 +114,12 @@ table:
   - position: 11
     name: Hamarkameratene
     clubId: hamarkameratene
-    played: 27
+    played: 28
     wins: 8
     draws: 7
-    losses: 12
+    losses: 13
     goalsFor: 38
-    goalsAgainst: 53
+    goalsAgainst: 55
     points: 31
     outcome: none
   - position: 12
@@ -321,10 +321,10 @@ progression:
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/leagues/59/table?season=2026
-    retrievedAt: 2026-11-29
+    retrievedAt: 2026-11-30
     fields:
       - table
       - progression
     note: Lest med fotmob-table@1. Tabellen er hentet; kurven er regnet ut av divisjonens runder i samme svar.
 sources: []
-note: "Tabellen er hentet mens sesongen pågår: 223 av 240 kamper i divisjonen er spilt. Ingen rad har utfall ennå."
+note: "Tabellen er hentet mens sesongen pågår: 224 av 240 kamper i divisjonen er spilt. Ingen rad har utfall ennå."
