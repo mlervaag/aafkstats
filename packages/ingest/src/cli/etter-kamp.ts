@@ -166,6 +166,12 @@ async function main(): Promise<void> {
     // Kilden er fasit på om kampen er over. Er den ikke det, er det ingenting å
     // arkivere ennå, og rutinen skal si det framfor å skrive en tom kamp.
     const notYet: Due[] = [];
+    // En sesong som ikke lot seg lese gir en tom kampliste, og det må ikke
+    // forveksles med en kamp som ikke er over: 2026-12-05 sto en ferdigspilt
+    // kamp som «ikke sluttresultat ennå» fordi FotMob svarte 401.
+    for (const failure of fetched.failures.filter((entry) => entry.scope === "season")) {
+      console.error(`FEIL kilden kunne ikke leses (${failure.message}) — kampene under er IKKE sjekket mot et sluttresultat`);
+    }
     for (const match of matches) {
       const source = sourceForDue(match, fetched.matches);
       if (source?.status === "played" && source.homeScore !== undefined) {

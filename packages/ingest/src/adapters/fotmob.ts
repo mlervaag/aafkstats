@@ -1,5 +1,6 @@
 import type { MatchEvent } from "@aafkstats/schema";
 import { fetchJson } from "../http.js";
+import { fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
 import type {
   FetchResult,
   SeasonFetchOptions,
@@ -196,11 +197,6 @@ export async function fetchFotmobTeamHistory(options: TeamHistoryFetchOptions): 
  */
 export async function fetchFotmobSeason(options: SeasonFetchOptions): Promise<FetchResult> {
   let requests = 0;
-  const request = <T>(url: string) =>
-    fetchJson<T>(url, {
-      refresh: options.refresh,
-      onNetworkRequest: () => { requests += 1; },
-    });
 
   // Det kilden spørres om, som ikke alltid er årstallet kampene arkiveres under.
   const askedFor = options.sourceSeason ?? String(options.season);
@@ -208,8 +204,10 @@ export async function fetchFotmobSeason(options: SeasonFetchOptions): Promise<Fe
   const failures: FetchResult["failures"] = [];
   let league: RawLeague;
   try {
-    league = await request(
+    league = await fetchFotmobWithPageFallback<RawLeague>(
       `${BASE}/leagues?id=${options.leagueId}&season=${encodeURIComponent(askedFor)}`,
+      fotmobPageUrl.league(options.leagueId, askedFor),
+      { refresh: options.refresh, onNetworkRequest: () => { requests += 1; } },
     );
   } catch (error) {
     return {
@@ -259,7 +257,11 @@ export async function fetchFotmobSeason(options: SeasonFetchOptions): Promise<Fe
     if (options.withDetails && wanted) {
       options.onProgress?.(`detaljer ${index + 1}/${candidates.length}: ${normalized.date}`);
       try {
-        const detail = await request<RawMatchDetails>(`${BASE}/matchDetails?matchId=${normalized.externalId}`);
+        const detail = await fetchFotmobWithPageFallback<RawMatchDetails>(
+          `${BASE}/matchDetails?matchId=${normalized.externalId}`,
+          fotmobPageUrl.match(normalized.externalId),
+          { refresh: options.refresh, onNetworkRequest: () => { requests += 1; } },
+        );
         enrichFromDetails(normalized, detail);
         const report = normalized.statsReport;
         if (report) {
