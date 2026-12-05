@@ -4,26 +4,37 @@ table:
   - position: 1
     name: Bodø/Glimt
     clubId: bodo-glimt
-    played: 28
-    wins: 22
+    played: 29
+    wins: 23
     draws: 2
     losses: 4
-    goalsFor: 73
-    goalsAgainst: 25
-    points: 68
+    goalsFor: 77
+    goalsAgainst: 26
+    points: 71
     outcome: none
   - position: 2
     name: Viking
     clubId: viking
-    played: 28
-    wins: 21
+    played: 29
+    wins: 22
     draws: 2
     losses: 5
-    goalsFor: 78
-    goalsAgainst: 32
-    points: 65
+    goalsFor: 83
+    goalsAgainst: 35
+    points: 68
     outcome: none
   - position: 3
+    name: Rosenborg
+    clubId: rosenborg-bk
+    played: 29
+    wins: 15
+    draws: 6
+    losses: 8
+    goalsFor: 60
+    goalsAgainst: 38
+    points: 51
+    outcome: none
+  - position: 4
     name: Lillestrøm
     clubId: lillestrom
     played: 28
@@ -34,26 +45,15 @@ table:
     goalsAgainst: 35
     points: 51
     outcome: none
-  - position: 4
-    name: Rosenborg
-    clubId: rosenborg-bk
-    played: 28
-    wins: 15
-    draws: 5
-    losses: 8
-    goalsFor: 57
-    goalsAgainst: 35
-    points: 50
-    outcome: none
   - position: 5
     name: Molde
     clubId: molde-fk
-    played: 28
+    played: 29
     wins: 13
     draws: 5
-    losses: 10
-    goalsFor: 67
-    goalsAgainst: 50
+    losses: 11
+    goalsFor: 70
+    goalsAgainst: 55
     points: 44
     outcome: none
   - position: 6
@@ -92,13 +92,13 @@ table:
   - position: 9
     name: Vålerenga
     clubId: valerenga
-    played: 28
+    played: 29
     wins: 9
-    draws: 5
+    draws: 6
     losses: 14
-    goalsFor: 46
-    goalsAgainst: 56
-    points: 32
+    goalsFor: 49
+    goalsAgainst: 59
+    points: 33
     outcome: none
   - position: 10
     name: Sarpsborg 08
@@ -158,12 +158,12 @@ table:
   - position: 15
     name: Aalesund
     clubId: aalesunds-fk
-    played: 28
+    played: 29
     wins: 5
     draws: 10
-    losses: 13
-    goalsFor: 50
-    goalsAgainst: 66
+    losses: 14
+    goalsFor: 51
+    goalsAgainst: 70
     points: 25
     outcome: none
   - position: 16
@@ -318,13 +318,18 @@ progression:
     points: 25
     played: 28
     goalDifference: -16
+  - round: 29
+    position: 15
+    points: 25
+    played: 29
+    goalDifference: -19
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/leagues/59/table?season=2026
-    retrievedAt: 2026-11-30
+    retrievedAt: 2026-12-05
     fields:
       - table
       - progression
     note: Lest med fotmob-table@1. Tabellen er hentet; kurven er regnet ut av divisjonens runder i samme svar.
 sources: []
-note: "Tabellen er hentet mens sesongen pågår: 224 av 240 kamper i divisjonen er spilt. Ingen rad har utfall ennå."
+note: "Tabellen er hentet mens sesongen pågår: 227 av 240 kamper i divisjonen er spilt. Ingen rad har utfall ennå."
