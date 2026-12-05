@@ -25,3 +25,7 @@ note: >
   Uoffisielt og udokumentert JSON-endepunkt. En avgrenset teknisk pilot viser rik
   dekning fra nyere sesonger, men dette er ikke en åpen API-lisens. FotMob skal ikke
   være eneste sannhetskilde, og større eller løpende innhøsting krever rettighetsavklaring.
+  Reserve: når API-et nekter (401/403), leser innhøstingen de offentlige sidene
+  /leagues/<id> og /match/<id> i stedet (beslutning fra prosjekteier 2026-12-05).
+  Samme vilkår som over: bare fakta, fartsgrense og cache, egen User-Agent, og
+  ingen omgåelse — svarer sidene også 401/403, stopper innhøstingen.
