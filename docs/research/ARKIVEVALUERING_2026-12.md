@@ -32,6 +32,12 @@ Dette er en evaluering, ikke en innhøsting: ingen data er endret.
    straffer. Se kapittel 5.
 7. **Fortellingslaget er tomt.** 0 egne kampreferat. 494 kamper har lenke til
    avisreferat hos Nasjonalbiblioteket, ingen etter 1999.
+8. **Det meste som mangler, finnes i kilder som er åpne eller allerede i bruk.**
+   RSSSF har hele 1994-sesongen og målscorere og publikum for toppseriekampene
+   2003–2009. fotball.no har begge lags oppstilling for 1997–1998 og 2001–2009.
+   Kristiansund-avisa Tidens Krav er fritt tilgjengelig hos Nasjonalbiblioteket for
+   1945–2011. Avisreferatene arkivet allerede har funnet, er ikke lest for
+   målscorere. Kapittel 8 setter dette i rekkefølge.
 
 ## 2. Bredde: hvilke kamper finnes
 
@@ -72,19 +78,19 @@ Sesonger der serien mangler helt:
 | Sesong | Nivå | Hva som finnes | Merknad |
 |---|---|---|---|
 | 1954, 1966, 1968, 1969, 1970, 1971 | 2 og 3 | Sluttabell, 0 seriekamper | 1969 og 1970 har ingen kamper i det hele tatt |
-| 1980, 1981 | 3 | 2 og 3 NM-kamper | Ingen sesongfil for serien, ingen tabell |
-| 1984 | 3 | 4 NM-kamper | Ingen tabell |
+| 1980, 1981 | 3 | 2 og 3 NM-kamper | Ingen sesongfil for serien. RSSSF har tabellen (3. div. avd. E, 22 kamper) |
+| 1984 | 3 | 4 NM-kamper | RSSSF har tabellen (3. div. avd. D, 22 kamper) |
 | 1988 | **2** | 2 NM-kamper | Sesongfila sier nivå 3; RSSSF har AaFK som nr. 3 i 2. divisjon avd. B (22 14-3-5 55–35 45) |
-| 1994 | 3 | 2 NM-kamper | Sesongfil fra kretsrapporten: nr. 1 av 12, opprykk |
-| 1946–1951 | 2 / krets | 18 kamper uten tabell | Nevner ukjent |
+| 1994 | 3 | 2 NM-kamper | RSSSF har alle 22 kampene med dato og resultat. Se 7.1 |
+| 1946–1951 | 2 / krets | 18 kamper uten tabell | RSSSF har tabeller for Norgesserien 1937–1948 og kretsserien 1949–1951 (10 kamper per sesong); ikke hentet |
 | 1915–1940 | krets | 5 kamper | 59 kildeførte kretskamper uten dato |
 
 ### 2.3 Cup, Europa og andre offisielle kamper
 
 - **Europa:** 14 av 14.
-- **NM:** 213 kamper i 83 år. I 79 av dem slutter rekka med tap eller finale, som den
-  skal. Unntakene: 1955 (siste kamp er seier, neste runde mangler), 2019 (se 5.4) og
-  2004/2016/2023 som er riktig avgjort på straffer.
+- **NM:** 213 kamper i 82 år. I 76 av dem slutter rekka med tap eller finale, som den
+  skal, og i tre til (2004, 2016, 2023) med tap på straffer. 2026 pågår. To står
+  åpne: 1955 (siste kamp er seier, neste runde mangler) og 2019 (se 5.4).
 - **NM mangler helt** i 1985, 1986, 1987, 1989 og 2010. For 2010 har RSSSF tre kamper:
   Volda–AaFK 0–1 (13.5.), Skarbøvik–AaFK 2–3 (19.5.) og Løv-Ham–AaFK 2–1 (9.6.).
   Før 1982 mangler NM også i 1953, 1956–1960, 1964, 1967, 1969, 1970, 1972–1974 og
@@ -487,3 +493,242 @@ aafk.no hadde trolig kampreferat og spillerstatistikk for 2004–2010.
 **Fortsatt uten åpen kilde.** Enkeltresultater for 3. divisjon 1980, 1981 og 1984 og
 2. divisjon 1988, og oppstillinger før 1997. Det er avis- og kretsarkivstoff.
 
+### 7.2 For 1914–2000: aviser utenom Sunnmørsposten
+
+Tilgangsnivået er lest fra NBs katalog-API per utgave. Jeg har selv kontrollert
+Tidens Krav 1988 (72 utgaver nevner Aalesund april–oktober, alle åpne) og
+Sunnmørsposten 2005 (digitalisert, ikke åpen). Resten er fra kartleggingen samme dag.
+Innholdet i treffene er ikke lest: at avisa nevner Aalesund, er ikke det samme som at
+den har kampreferatet.
+
+**Sunnmørsposten er digitalisert til 2026.** Den er åpen 1914–1935 (som
+Søndmørsposten til 1926) og lukket etterpå. Søk og OCR-API virker likevel, og det er
+slik 1980–1999 ble kjørt. Det er derfor ingen teknisk grunn til at 2000–2009 står
+urørt.
+
+**Ingen Ålesund-avis er åpen etter 1935.** Sunnmøre Arbeideravis (1932–1985) er den
+viktigste andre lokalavisa og ville gitt et uavhengig referat av de fleste
+hjemmekamper, men den er lukket som Sunnmørsposten. Den er like fullt søkbar på samme
+måte og bør inn i pipelinen som tittel nummer to.
+
+**Aviser som er åpne langt etter 1935:**
+
+| Avis | Åpent tilgjengelig | Relevant for |
+|---|---|---|
+| Tidens Krav (Kristiansund) | 1927–1939, 1945–2011 | Alle Møre-avdelinger, kamper mot KFK, Clausenengen, Averøy, Sunndal; 1980, 1981, 1984, 1988, 1994 |
+| Romsdalsposten (Kristiansund) | 1931–1942, 1945–1948, 1973–1986 | 1936–1942, 1980, 1981, 1984 |
+| Arbeiderbladet (Oslo) | 1923–1940, 1945–1997 | Resultatspalter, NM, 2. divisjon 1968–1976, 1979 og 1988 |
+| Nationen | 1918–2011 | Resultatspalter |
+| Fjordenes Tidende (Måløy), Fjordingen (Stryn), Aura Avis (Sunndal) | Hele etterkrigstida | Kamper mot lag fra Nordfjord og Nordmøre |
+| Bergens Arbeiderblad | 1945–1992 | Bortekamper på Vestlandet |
+| Hamar Arbeiderblad, Fremtiden, Nordlandsposten, Fremover, Tromsø m.fl. | Varierer | Bortekamper i 2. divisjon 1968–1988 |
+| Søndmørsposten, Møre Arbeiderblad, Møre Social-Demokrat, Møre Tidend, Idrettsliv | 1914–1935 | Kretskampene før krigen |
+
+Romsdals Budstikke er lukket etter 1935. Aftenposten, VG, Dagbladet, Adresseavisen og
+Bergens Tidende er bare åpne i bibliotek.
+
+Dette betyr tre ting:
+
+1. **Åpne aviser kan leses av alle.** Den visuelle kontrollen som stopper opp i dag
+   (592 saker i kø, 4 faksimilekontrollerte referat), krever innlogging for
+   Sunnmørsposten. For en kamp som også står i Tidens Krav eller Arbeiderbladet, kan
+   en bidragsyter åpne siden uten noe. Community-køen bør foretrekke åpne aviser der
+   de finnes.
+2. **Åpne aviser kan lagres i fulltekst.** Arkivets egen regel tillater det for
+   utgaver NB slipper alle inn til. Da kan målscorere og oppstillinger kontrolleres
+   mot lagret tekst, ikke bare mot et flyktig API-svar.
+3. **Sesongene uten seriekamper har en åpen avis.** 1980, 1981 og 1984 var
+   Møre-avdelinger med Nordmøre-lag, og 1988 hadde lag fra Nord-Norge og Østlandet.
+   Kamplista for disse fire sesongene (88 kamper) kan trolig bygges uten
+   Sunnmørsposten, og så berikes derfra.
+
+Pipelinen filtrerer i dag på én tittel. Å gjøre tittelen til en parameter med en
+liste per periode og motstander er forutsetningen for alt i dette avsnittet.
+
+### 7.3 Bøker, årbøker og arkiv
+
+- **NFF-årbok** er digitalisert nesten sammenhengende til 2004 (1948–1980, og spredt
+  videre). Åpen bare til 1935. Arkivet har katalogisert til 1955.
+- **Oppslagsverk i Bokhylla** (norsk IP): Norsk fotball-leksikon (1999), Cupen
+  1902–1999, Norges fotball-leksikon (1947/48), Oppslagsbok om norsk fotball (2000).
+  Cupboka er en kontroll for alle NM-kamper til 1999.
+- **Nye resultatverk, bare i NBs lokaler:** «Norsk serie og cup» for 1972–1978
+  (Lunde Nilsen og Fagerli, 2023–24) og «Alt om NM 1902–1924» (2025). De dekker
+  nøyaktig de årene der arkivet har tabell, men ikke kamper. Verdt et bibliotekbesøk
+  eller et kjøp.
+- **Naboklubbenes jubileumsbøker i Bokhylla:** Kristiansund FK (1932, 1962), Herd
+  (1957, 1982), Hødd (1994), Hareid, Stranda (1965), Volda (1999) og Sunnmøre
+  Fotballkrets 50 år (1964). Slike bøker har ofte kamplister mot AaFK.
+- **AaFK hos NB:** medlemsbladet finnes også for 2002 (arkivet har 2003–2004).
+  Supporterbladet Blåblekka 2005–2007 er bare tilgjengelig i NBs lokaler. Det finnes
+  ikke noe medlemsblad 1981–2001 og ingen serie med kampprogram.
+- **Arkivportalen** har ingen arkiv etter AaFK, kretsen eller idrettsrådet. Klubbens
+  og kretsens protokoller ligger altså hos dem selv, ukatalogisert.
+- **Romsdalsmuseet** har Molde FKs arkiv med kampprogram per kamp 1954–2008, blant
+  annet Molde–Ålesund 27. august 1972 og 2. september 1979 og AaFK–Molde 2005 og
+  2008. Ikke digitalisert. Kampprogram har som regel begge lags tropper.
+- **NB radio** har åpne Radiosporten-opptak med AaFK for 1995–1998, 2001–2003 og
+  2009–2013. NRK har cupfinalen 2011. Dette er stoff for fortellingslaget.
+- **Internet Archive** har aafk.no fra desember 1998 og framover. Innholdet er ikke
+  sett, men dette er den mest sannsynlige kilden til klubbens egne kampreferat og
+  spillerstatistikk for 2001–2010, og til treningskampene som mangler.
+
+## 8. Veien til et så komplett arkiv som mulig
+
+Rekkefølgen er etter utbytte per arbeidstime. Tallene på utbytte er mine anslag.
+
+### Steg 0: Rett det som er feil
+
+Ingen ny kilde trengs. Alt er funnet i kapittel 5.
+
+- Flytt 68 seriekamper og 1988-sesongfila til riktig divisjon.
+- Finn de ti manglende målene i 1996 i avisreferatene som alt er lenket.
+- Før inn ekstraomganger og straffer i kvartfinalen 2019.
+- Gå gjennom de 108 dublettfunnene og de 40 resultatkonfliktene.
+- Kontroller de 14 fotball.no-sesongene per motstander mot tabellen, ikke bare i sum.
+
+### Steg 1: Hent det RSSSF har og arkivet ikke har tatt
+
+Samme kilde, samme rettighetsbeslutning, åpen robots.txt.
+
+| Hva | Utbytte |
+|---|---|
+| 1994-sesongen fra `Second5.html` | 22 nye seriekamper, sesongen blir komplett |
+| NM 2010 | 3 nye kamper |
+| Rundestatistikk Tippeligaen 2003, 2005, 2007–2009 | Målscorere, publikum, pause og bane for 130 kamper |
+| Rundestatistikk 2010–2014 | Publikum for 118 seriekamper der FotMob er tom |
+| Cupfilene 1999–2009 | Målscorere og publikum fra 3. eller 4. runde; finalen 2009 med oppstillinger |
+| Tabeller 1937–1951, 1980, 1981, 1984, 1988 | Kildeført nevner for sesongene som mangler en |
+
+Legg samtidig til Superfinalen som konkurranse og før inn 2010-kampen.
+
+### Steg 2: Fyll 2001–2009 og 1997–1998
+
+To kilder som utfyller hverandre:
+
+- **fotball.no** for oppstillinger, bytter, kort, dommer og publikum, rundt 350
+  kamper. Send NFF en konkret forespørsel om engangsuttrekk for lag 15, 1997–2009.
+  Blir det ikke svar, er alternativet det arkivet allerede har gjort for 14 sesonger:
+  lagre sidene for hånd. Det er en eierbeslutning, ikke en teknisk.
+- **Italiensk og engelsk Wikipedia** for publikum og dommer 2005–2020 og
+  spillertabeller per sesong. Fri lisens, ingen avklaring nødvendig.
+- **Sunnmørsposten 2000–2009** gjennom pipelinen som alt finnes, for referatlenker og
+  som uavhengig kontroll av fotball.no-hendelsene, som er rotete.
+
+Etter steg 1 og 2 er 2001–2009 løftet fra den tynneste til en av de best
+dokumenterte periodene, og `confidence` kan settes på grunnlag av to kilder.
+
+### Steg 3: Bygg spillerregisteret før avisene leses
+
+Arkivet henter ikke målscorere fra avis fordi personer ikke skal opprettes fra
+tvetydig OCR. Den regelen er riktig, og løsningen er å snu rekkefølgen: har arkivet en
+kildeført stall per sesong, er et navn i et referat et oppslag i en lukket liste på
+25 navn, ikke en ny identitet.
+
+Kilder til stallene, i denne rekkefølgen:
+
+1. «Tango siden 1914» og «90 år», lest i faksimile for spilleroversikter.
+2. De 86 lagoppstillings- og stallkandidatene i medlemsbladene.
+3. Wikidata (172 spillere med periode) og Wikipedias spillertabeller 2005–2020.
+4. fotball.no-oppstillingene fra steg 2, som gir stallene 1997–2009 direkte.
+
+Skjemaet bør samtidig få fødselsdato og en sesongstall som eget objekt
+(`squads/{år}.yaml`), slik at en spiller kan høre til en sesong uten å stå i en
+oppstilling.
+
+### Steg 4: Les avisreferatene
+
+Med stallene på plass:
+
+- Gå tilbake til de 455 komplette avisoppslagene 1915–1999 og hent målscorere, og
+  AaFKs oppstilling der den er trykt. Dette er det største enkeltløftet i dybde for
+  hele perioden før 1997. AaFK scoret 703 mål i 1982–2000, og ingen av dem har
+  målscorer i arkivet.
+- Gjør avistittel til en parameter. Legg til Sunnmøre Arbeideravis (1945–1985) som
+  andre lokalavis og de åpne avisene i 7.2 etter periode og motstander.
+- La community-køen peke på åpne aviser når kampen står i en.
+- Bruk lynhistorie.no, statistikk.til.no og statistikk.rbk.no som kontroll for
+  kampene mot de tre klubbene.
+
+### Steg 5: Kamplista 1949–1981
+
+Mål: alle seriekamper tabellene sier ble spilt. Det mangler rundt 370.
+
+- 1980, 1981, 1984 og 1988: bygg lista fra Tidens Krav, Romsdalsposten og
+  Arbeiderbladet (88 kamper), berik fra Sunnmørsposten.
+- 1968–1976 og 1979: Arbeiderbladets resultatspalter gir dato og resultat for
+  2. divisjon. «Norsk serie og cup 1972–1978» gir fasit for sju av årene.
+- 1952–1967: fullfør medlemsbladløypa for årgangene som mangler steg, og kjør de 592
+  ventende sakene gjennom visuell kontroll. Treffraten her er 53–68 prosent.
+- Ta imot kretsens tilbud om protokoller og dommerkort. Det har stått ubesvart siden
+  august, og det er den eneste primærkilden ingen andre har.
+
+### Steg 6: Før 1949
+
+Her er taket lavest og arbeidet mest manuelt.
+
+- Alle aviser er åpne til 1935. Det gjør 1914–1935 til en periode der frivillige kan
+  gjøre hele jobben uten tilgangshinder: 441 kildeførte oppføringer venter på dato.
+- Søket må bygges om før det kjøres mer. Treffraten er 0 prosent for 1915–1924.
+  Sekvensiell lesing av mandagsavisene i sesongen er mer realistisk enn datoløst søk
+  når avisa er åpen og sesongen er kort.
+- Legg til de andre åpne Ålesund-bladene (Møre Arbeiderblad 1923–1931, Møre
+  Social-Demokrat 1924–1931) som uavhengig kilde.
+- 1936–1948 har bare lukkede lokalaviser. Romsdalsposten (åpen 1931–1942 og
+  1945–1948) og Arbeiderbladet er inngangen.
+
+### Parallelt: henvendelser
+
+Ingen av stegene over venter på disse, men hver av dem kan erstatte mye arbeid.
+
+| Til | Be om | Erstatter |
+|---|---|---|
+| NFF | Engangsuttrekk av kampfakta for lag 15, 1997–2009 | Manuell lagring i steg 2 |
+| AaFK Historisk Arkiv | Den interne statistikkdatabasen klubben har omtalt, kampprogram, protokoller | Store deler av steg 3 og 5 |
+| Sunnmøre Fotballkrets | Avtale tid for protokollene fra 1927 og dommerkortene | Deler av steg 5 og 6 |
+| NTB | Dekningsmatrise for NIFS før 2002 | Avklarer om 1982–1996 har en strukturert kilde |
+| RSSSF | Purring på tillatelsen fra august | Rydder rettighetsstatus for 470 kamper og steg 1 |
+| Romsdalsmuseet | Kopi av kampprogram for Molde–AaFK-kampene | Oppstillinger for derbyene 1954–2000 |
+| Polaris / Sunnmørsposten | Metadata og lenker for AaFK-saker fra 2004 | Referatlenker for 2004–2026 |
+
+### Fortellingen
+
+0 kampreferat er ikke et kildeproblem. Statusdokumentet anbefaler noen få ikoniske
+kamper gjort komplette, og det står seg. Etter steg 1 er cupfinalen 2009 den første
+kampen før 2010 med oppstillinger, mål, straffer, dommer og publikum, og NB har
+radioopptak fra perioden. Den bør være nummer én.
+
+## 9. Hva som er oppnåelig
+
+Mine anslag, ikke mål arkivet bør love.
+
+| Epoke | I dag | Oppnåelig | Hva som setter taket |
+|---|---|---|---|
+| 2010–2026 | Komplett kampliste, 95 % hendelser, 47 % publikum | Nær 100 % på alt unntatt statistikk | Kampstatistikk for 2010–2013 og 2018–2019 finnes ikke åpent |
+| 2001–2009 | Bare resultat | Oppstilling og mål for over 90 % | Rettighetsavklaring med NFF |
+| 1997–1998 | Resultat, noe publikum | Som 2001–2009 | Samme |
+| 1982–1996, 1999–2000 | Resultat, 38 % publikum | Kampliste 100 %, målscorere 70–80 %, AaFKs oppstilling for kanskje halvparten | Hva avisene trykket; visuell kontroll krever tilgang |
+| 1949–1981 | 29 % av seriekampene | Serie og NM over 90 %, målscorere for rundt halvparten | Arbeidstid. Kildene finnes |
+| 1914–1948 | 105 kamper | NM komplett, kretsserien 60–70 % | Kretsens protokoller, og at aviser manglet stoff |
+| Treningskamper | 203 | Aldri komplett | Mange er ikke dokumentert noe sted |
+
+Det som bør måles underveis, er ikke antall kamper, men andelen av en kildeført
+nevner. Sesongfilene bør få forventet antall kamper fra RSSSF-tabellene for alle år
+(steg 1), slik at dekningen regnes ut per sesong i stedet for å anslås, og
+`/mangler` kan vise «1973: 4 av 18 seriekamper» som en konkret oppgave.
+
+## 10. Metode og forbehold
+
+- Kapittel 2–5 er spørringer mot databasen bygget fra `data/` og arkivets egne
+  rapporter (`validate`, `duplicates`, `contradictions`, `uncertain`,
+  `opponents-unresolved`). Feilene i 5.2–5.4 er kontrollert mot RSSSF og Wikipedia.
+- Kapittel 6 bygger på dekningsnotatene i `docs/` og statusfilene i
+  `data/discovery/` og `data/harvests/`.
+- Kapittel 7 bygger på stikkprøver, ikke på full gjennomgang. Der en sesong ikke er
+  prøvd, står det. Internet Archive, Transfermarkt, worldfootball.net, FBref og
+  DigitaltMuseum kunne ikke leses fra miljøet evalueringen ble kjørt i.
+- At en avis er søkbar og nevner Aalesund, er verifisert. At den har referat,
+  målscorere eller oppstilling for en gitt kamp, er ikke verifisert for noen av de
+  nye titlene. Steg 4 og 5 bør derfor begynne med en pilot på én sesong.
+- Dette er ikke en juridisk vurdering. fotball.no og NIFS har de samme
+  begrensningene som kildekartet beskriver.
