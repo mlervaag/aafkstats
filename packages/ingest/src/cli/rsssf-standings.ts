@@ -11,6 +11,7 @@ import {
   computeProgression,
   divisionClubsMatch,
   finalTable,
+  finalTableFor,
   parseDivisionResults,
   pointsPerWin,
   progressionAgreesWithTable,
@@ -78,7 +79,11 @@ export async function run(args: Args): Promise<void> {
   console.log(`RSSSF ${args.division} ${args.season} → ${args.competition}${args.write ? " (skriv)" : " (tørrkjøring)"}`);
 
   const text = stripMarkup(await fetchText(url, { refresh: args.refresh }));
-  const raw = finalTable(text);
+  // Sider med flere avdelinger: ta den AaFK står i. Står laget ikke i noen,
+  // faller vi tilbake på sidas dypeste tabell, og kontrollen under stopper
+  // kjøringen med lagene som faktisk sto der.
+  const isAafk = (name: string) => clubKey(name) === clubKey(AAFK_SOURCE_NAME);
+  const raw = finalTableFor(text, isAafk) ?? finalTable(text);
   if (!raw) throw new Error(`fant ingen sluttabell på ${url}`);
 
   const table: StandingsRow[] = raw.map((row, index) => ({
@@ -100,7 +105,7 @@ export async function run(args: Args): Promise<void> {
 
   const notes: string[] = [];
   const results = parseDivisionResults(text);
-  const ownRow = raw.findIndex((row) => clubKey(row.name) === clubKey(AAFK_SOURCE_NAME));
+  const ownRow = raw.findIndex((row) => isAafk(row.name));
 
   // En tabell uten AaFK betyr én av to ting, og begge er feil å lagre: enten er
   // det feil divisjon for det året, eller så har parseren mistet raden vår. For
@@ -115,7 +120,12 @@ export async function run(args: Args): Promise<void> {
 
   let progression: Standings["progression"] = [];
   const clubsMatch = divisionClubsMatch(results, raw);
-  if (!clubsMatch.ok) {
+  if (results.length === 0) {
+    // Før 1991 trykker RSSSF bare tabeller for nivå 2 og 3. Da er det ingenting
+    // å regne kurven av, og det sier vi med én setning framfor å ramse opp
+    // hvert lag som «mangler kamper».
+    notes.push("Plasseringskurven er utelatt: sida har bare tabeller, ingen enkeltresultater.");
+  } else if (!clubsMatch.ok) {
     notes.push(`Plasseringskurven er utelatt: ${clubsMatch.reason}.`);
   } else {
     const candidate = computeProgression(results, AAFK_SOURCE_NAME, pointsPerWin(raw));
@@ -134,7 +144,10 @@ export async function run(args: Args): Promise<void> {
       url,
       retrievedAt: args.retrievedAt,
       fields: ["table", ...(progression.length > 0 ? ["progression"] : [])],
-      note: `Lest med ${RSSSF_ADAPTER}. Tabellen er hentet; kurven er regnet ut av rundene på samme side.`,
+      // Uten kurve er det ingenting som er regnet ut, og da skal ikke noten si det.
+      note: progression.length > 0
+        ? `Lest med ${RSSSF_ADAPTER}. Tabellen er hentet; kurven er regnet ut av rundene på samme side.`
+        : `Lest med ${RSSSF_ADAPTER}. Tabellen er hentet.`,
     }],
     sources: [],
     note: notes.length > 0 ? notes.join(" ") : undefined,

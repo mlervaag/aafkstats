@@ -539,10 +539,12 @@ Dette betyr tre ting:
 2. **Åpne aviser kan lagres i fulltekst.** Arkivets egen regel tillater det for
    utgaver NB slipper alle inn til. Da kan målscorere og oppstillinger kontrolleres
    mot lagret tekst, ikke bare mot et flyktig API-svar.
-3. **Sesongene uten seriekamper har en åpen avis.** 1980, 1981 og 1984 var
-   Møre-avdelinger med Nordmøre-lag, og 1988 hadde lag fra Nord-Norge og Østlandet.
-   Kamplista for disse fire sesongene (88 kamper) kan trolig bygges uten
-   Sunnmørsposten, og så berikes derfra.
+3. **Sesongene uten seriekamper har en åpen avis.** Sluttabellene viser hvem AaFK
+   møtte: i 1980 og 1981 (avdeling E) lag fra Møre og Trøndelag, i 1984 (avdeling D)
+   lag fra Sunnmøre og Hordaland, i 1988 (2. divisjon avdeling B) lag fra Nord-Norge,
+   Trøndelag og Østlandet. Tidens Krav dekker de to første, Bergens Arbeiderblad
+   1984 og Arbeiderbladet 1988. Kamplista for disse fire sesongene (88 kamper) kan
+   trolig bygges uten Sunnmørsposten, og så berikes derfra.
 
 Pipelinen filtrerer i dag på én tittel. Å gjøre tittelen til en parameter med en
 liste per periode og motstander er forutsetningen for alt i dette avsnittet.
@@ -657,8 +659,8 @@ Med stallene på plass:
 
 Mål: alle seriekamper tabellene sier ble spilt. Det mangler rundt 370.
 
-- 1980, 1981, 1984 og 1988: bygg lista fra Tidens Krav, Romsdalsposten og
-  Arbeiderbladet (88 kamper), berik fra Sunnmørsposten.
+- 1980, 1981, 1984 og 1988: bygg lista fra Tidens Krav, Romsdalsposten, Bergens
+  Arbeiderblad og Arbeiderbladet (88 kamper), berik fra Sunnmørsposten.
 - 1968–1976 og 1979: Arbeiderbladets resultatspalter gir dato og resultat for
   2. divisjon. «Norsk serie og cup 1972–1978» gir fasit for sju av årene.
 - 1952–1967: fullfør medlemsbladløypa for årgangene som mangler steg, og kjør de 592
