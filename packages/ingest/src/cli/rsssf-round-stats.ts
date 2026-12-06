@@ -1,8 +1,5 @@
-import { writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import { stringify } from "yaml";
-import { clubKey, clubNameForms, match as matchSchema } from "@aafkstats/schema";
-import type { Match } from "@aafkstats/schema";
+import { clubKey, clubNameForms } from "@aafkstats/schema";
 import { crossValidate, loadArchive, repoRoot } from "@aafkstats/schema/load";
 import type { Archive } from "@aafkstats/schema/load";
 import { fetchText } from "../http.js";
@@ -10,6 +7,8 @@ import { assertMayFetch, assertMayPublish } from "../policy.js";
 import { AAFK_SOURCE_NAME, alias } from "../adapters/rsssf.js";
 import { goalsToEvents, parseRoundStats } from "../adapters/rsssf-round-stats.js";
 import type { RoundStatsMatch } from "../adapters/rsssf-round-stats.js";
+import { newEnrichmentReport, planEnrichment, summarize, writeEnrichments } from "../enrich.js";
+import type { MatchFacts, PlannedEnrichment } from "../enrich.js";
 
 /**
  * Beriker én toppseriesesong med RSSSFs rundestatistikk.
@@ -39,15 +38,6 @@ interface Args {
   write: boolean;
 }
 
-type ArchiveMatch = Archive["matches"][number];
-
-interface Planned {
-  match: ArchiveMatch;
-  page: string;
-  fields: string[];
-  apply: (target: ArchiveMatch) => void;
-}
-
 const isAafk = (name: string) => clubKey(alias(name)) === clubKey(alias(AAFK_SOURCE_NAME));
 
 /** Klubben i arkivet RSSSF-navnet peker på, når det er entydig. */
@@ -59,104 +49,16 @@ function resolveClub(archive: Archive, name: string): string | undefined {
   return byName.length === 1 ? byName[0]!.id : undefined;
 }
 
-/**
- * Banen i arkivet RSSSF-navnet peker på.
- *
- * RSSSF skriver «Kråmyra» i én runde og «Kråmyra stadion» i neste, og arkivet
- * har «Kråmyra stadion». Det eneste som strykes er selve ordet «stadion», og
- * bare et entydig treff teller. En bane arkivet ikke kjenner, blir stående
- * tom og listet i rapporten — å opprette baner hører ikke hjemme i en
- * berikelse.
- */
-function resolveVenue(archive: Archive, name: string): string | undefined {
-  const key = (value: string) => value.toLowerCase().replace(/\s+stadion$/u, "").replace(/\s+/g, " ").trim();
-  const wanted = key(name);
-  const hits = archive.venues.filter((venue) =>
-    [venue.name, ...venue.names.map((entry) => entry.name)].some((form) => key(form) === wanted),
-  );
-  return hits.length === 1 ? hits[0]!.id : undefined;
-}
-
-/** Navnet slik en kilde uten æ, ø og å ville skrevet det. */
-function foldNordic(name: string): string {
-  return name.toLowerCase().replace(/ø/g, "oe").replace(/å/g, "aa").replace(/æ/g, "ae");
-}
-
-function plan(
-  archive: Archive,
-  target: ArchiveMatch,
-  block: RoundStatsMatch,
-  page: string,
-  report: { conflicts: string[]; spellings: string[]; unknownVenues: Map<string, number> },
-): Planned | undefined {
-  const fields: string[] = [];
-  const steps: ((match: ArchiveMatch) => void)[] = [];
-  const label = target.id;
-
-  if (block.homeHalfTime !== undefined && block.awayHalfTime !== undefined) {
-    const home = block.homeHalfTime;
-    const away = block.awayHalfTime;
-    if (target.home.halfTimeScore === null && target.away.halfTimeScore === null) {
-      fields.push("home.halfTimeScore", "away.halfTimeScore");
-      steps.push((match) => { match.home.halfTimeScore = home; match.away.halfTimeScore = away; });
-    } else if (target.home.halfTimeScore !== home || target.away.halfTimeScore !== away) {
-      report.conflicts.push(
-        `${label}: pause ${target.home.halfTimeScore}-${target.away.halfTimeScore} i arkivet, ${home}-${away} hos RSSSF`,
-      );
-    }
-  }
-
-  if (block.venue) {
-    const venueId = resolveVenue(archive, block.venue);
-    if (!venueId) {
-      if (target.venueId === undefined) {
-        report.unknownVenues.set(block.venue, (report.unknownVenues.get(block.venue) ?? 0) + 1);
-      }
-    } else if (target.venueId === undefined) {
-      fields.push("venueId");
-      steps.push((match) => { match.venueId = venueId; });
-    } else if (target.venueId !== venueId) {
-      report.conflicts.push(`${label}: bane ${target.venueId} i arkivet, ${venueId} («${block.venue}») hos RSSSF`);
-    }
-  }
-
-  if (block.attendance !== undefined) {
-    const attendance = block.attendance;
-    if (target.attendance === undefined) {
-      fields.push("attendance");
-      steps.push((match) => { match.attendance = attendance; });
-    } else if (target.attendance !== attendance) {
-      report.conflicts.push(`${label}: tilskuere ${target.attendance} i arkivet, ${attendance} hos RSSSF`);
-    }
-  }
-
-  if (block.referee) {
-    const referee = block.referee;
-    if (target.referee === undefined) {
-      fields.push("referee");
-      steps.push((match) => { match.referee = referee; });
-    } else if (target.referee !== referee) {
-      // «Doevle» og «Døvle» er samme mann. Kilder som ikke har æ, ø og å skriver
-      // dem ut, og det er en skrivemåte å rette, ikke en uenighet om hvem som dømte.
-      if (foldNordic(target.referee) === foldNordic(referee)) {
-        report.spellings.push(`${label}: dommer «${target.referee}» i arkivet, «${referee}» hos RSSSF`);
-      } else {
-        report.conflicts.push(`${label}: dommer «${target.referee}» i arkivet, «${referee}» hos RSSSF`);
-      }
-    }
-  }
-
-  // Hendelser føres bare inn i en kamp som ikke har noen. Har kampen hendelser
-  // fra en annen kilde, er de rikere (bytter, kort, minutt), og to lister som
-  // nesten er like er verre enn én.
-  if (target.events.length === 0 && block.goals.length > 0) {
-    const events = goalsToEvents(block.goals);
-    fields.push("events");
-    steps.push((match) => { match.events = events; });
-  }
-
-  if (fields.length === 0) return undefined;
-  return { match: target, page, fields, apply: (match) => { for (const step of steps) step(match); } };
+/** Blokka fra rundesida som fakta i arkivets enheter. */
+function factsFrom(block: RoundStatsMatch): MatchFacts {
+  return {
+    homeHalfTime: block.homeHalfTime,
+    awayHalfTime: block.awayHalfTime,
+    venue: block.venue,
+    attendance: block.attendance,
+    referee: block.referee,
+    events: goalsToEvents(block.goals),
+  };
 }
 
 async function run(args: Args): Promise<void> {
@@ -200,14 +102,8 @@ async function run(args: Args): Promise<void> {
     `RSSSF kampstatistikk ${args.season} → ${args.competition}, ${pages.length} sider`
     + `${args.write ? " (skriv)" : " (tørrkjøring)"}`,
   );
-  const report = {
-    conflicts: [] as string[],
-    spellings: [] as string[],
-    unknownVenues: new Map<string, number>(),
-    skipped: [] as string[],
-    remarks: [] as string[],
-  };
-  const planned: Planned[] = [];
+  const report = { ...newEnrichmentReport(), skipped: [] as string[], remarks: [] as string[] };
+  const planned: PlannedEnrichment[] = [];
   const seen = new Set<string>();
   let blocksOnPages = 0;
 
@@ -248,23 +144,17 @@ async function run(args: Args): Promise<void> {
       }
       for (const remark of block.remarks) report.remarks.push(`${target.id}: ${remark}`);
 
-      const entry = plan(archive, target, block, url, report);
+      const entry = planEnrichment(archive, target, factsFrom(block), url, "RSSSF", report, "rsssf");
       if (entry) planned.push(entry);
     }
   }
 
   const missing = targets.filter((match) => !seen.has(match.id)).map((match) => match.id);
-  const count = (field: string) => planned.filter((entry) => entry.fields.includes(field)).length;
   console.log(JSON.stringify({
     kamperPåSidene: blocksOnPages,
     kamperIArkivet: targets.length,
     funnetHosRsssf: seen.size,
-    kamperSomEndres: planned.length,
-    pause: count("home.halfTimeScore"),
-    bane: count("venueId"),
-    tilskuere: count("attendance"),
-    dommer: count("referee"),
-    målhendelser: count("events"),
+    ...summarize(planned),
     avvik: report.conflicts.length,
     hoppetOver: report.skipped.length,
   }, null, 2));
@@ -280,22 +170,11 @@ async function run(args: Args): Promise<void> {
     return;
   }
 
-  for (const entry of planned) {
-    const { file, ...value } = structuredClone(entry.match);
-    entry.apply(value as ArchiveMatch);
-    (value as Match).providers.push({
-      providerId: "rsssf",
-      url: entry.page,
-      retrievedAt: args.retrievedAt,
-      fields: entry.fields,
-      note: `Lest med ${RSSSF_ROUND_STATS_ADAPTER}. Bare felt som sto tomme er fylt.`,
-    });
-    // Gjennom skjemaet før skriving: det validerer, og det legger de nye feltene
-    // der kampfilene ellers har dem. Uten det havner bane og tilskuertall
-    // nederst i fila, etter `manual`.
-    const ordered = matchSchema.parse(value);
-    await writeFile(resolve(root, file), stringify(ordered, { lineWidth: 0, defaultStringType: "PLAIN" }), "utf8");
-  }
+  await writeEnrichments(root, planned, {
+    providerId: "rsssf",
+    retrievedAt: args.retrievedAt,
+    note: `Lest med ${RSSSF_ROUND_STATS_ADAPTER}. Bare felt som sto tomme er fylt.`,
+  });
 
   const after = await loadArchive(root);
   const issues = [...after.issues, ...crossValidate(after)];

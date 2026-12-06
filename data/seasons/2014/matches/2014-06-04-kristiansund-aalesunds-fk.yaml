@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: atlanten
 neutralVenue: false
+attendance: 2200
+referee: Dag Vidar Hafsås
 events:
   - minute: 44
     type: substitution
@@ -99,10 +101,6 @@ lineups:
       - Thomas Skog Martinussen
     coach: Jan Jönsson
 externalReports: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2014
-    page: "39"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-kristiansund/2e4s7a#1702532
@@ -123,6 +121,22 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2014&oldid=147637209
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2014
+    page: "39"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []

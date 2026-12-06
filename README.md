@@ -168,6 +168,7 @@ rettighetsvurdering.
 | `pnpm ingest:fotmob -- --league ID --season ÅR --competition ID` | Tørrkjører én eksplisitt FotMob-sesong |
 | `pnpm ingest:rsssf -- --season ÅR --division SIDE --competition ID` | Tørrkjører én eksplisitt RSSSF-sesong |
 | `pnpm ingest:rsssf-round-stats -- --season ÅR --competition eliteserien` | Tørrkjører RSSSFs rundestatistikk for én toppseriesesong: pause, bane, tilskuertall, dommer og målscorere inn i kamper som finnes fra før |
+| `pnpm ingest:wikipedia-season -- --season ÅR` | Tørrkjører sesongartikkelen på italiensk Wikipedia: bane, tilskuertall, dommer og målscorere inn i kamper som finnes fra før |
 | `pnpm ingest:rsssf-discover -- --from ÅR --to ÅR` | Kartlegger hva RSSSF har. Skriver aldri data |
 | `pnpm ingest:fotmob-standings -- --league ID --season ÅR --competition ID` | Tørrkjører tabellen og plasseringskurven for én sesong. Den eneste som kan hente en sesong som pågår |
 | `pnpm ingest:nb-newspaper-search -- --year ÅR --opponent LAG [--score 2-0] [--competition nm] [--round N]` | Leter opp avisutgaven som dekker én kamp, i Nasjonalbibliotekets aviser. Rapporterer bare kandidater — skriver aldri data |

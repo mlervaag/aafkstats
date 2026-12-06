@@ -1,0 +1,144 @@
+import { describe, expect, it } from "vitest";
+import type { Archive } from "@aafkstats/schema/load";
+import {
+  newEnrichmentReport,
+  planEnrichment,
+  sameNameWrittenDifferently,
+} from "../src/enrich.js";
+import type { ArchiveMatch } from "../src/enrich.js";
+
+const archive = {
+  venues: [
+    { id: "kramyra-stadion", name: "Kråmyra stadion", names: [] },
+    { id: "color-line-stadion", name: "Color Line Stadion", names: [] },
+  ],
+} as unknown as Archive;
+
+function match(overrides: Partial<ArchiveMatch> = {}): ArchiveMatch {
+  return {
+    id: "2007-05-07-aalesunds-fk-lillestrom",
+    file: "seasons/2007/matches/2007-05-07-aalesunds-fk-lillestrom.yaml",
+    home: { clubId: "aalesunds-fk", score: 1, halfTimeScore: null },
+    away: { clubId: "lillestrom", score: 3, halfTimeScore: null },
+    events: [],
+    conflicts: [],
+    providers: [],
+    ...overrides,
+  } as unknown as ArchiveMatch;
+}
+
+const apply = (target: ArchiveMatch, plan: ReturnType<typeof planEnrichment>) => {
+  const copy = structuredClone(target);
+  plan!.apply(copy);
+  return copy;
+};
+
+describe("planEnrichment", () => {
+  it("fyller tomme felt og sier hvilke", () => {
+    const target = match();
+    const plan = planEnrichment(
+      archive, target,
+      { homeHalfTime: 0, awayHalfTime: 3, venue: "Color Line stadion", attendance: 10308, referee: "Kjell Alseth" },
+      "http://kilde", "RSSSF", newEnrichmentReport(), "rsssf",
+    );
+    expect(plan!.fields).toEqual(["home.halfTimeScore", "away.halfTimeScore", "venueId", "attendance", "referee"]);
+    expect(apply(target, plan)).toMatchObject({
+      home: { halfTimeScore: 0 }, away: { halfTimeScore: 3 },
+      venueId: "color-line-stadion", attendance: 10308, referee: "Kjell Alseth",
+    });
+  });
+
+  it("rører ikke et felt som har en verdi", () => {
+    const target = match({ attendance: 10308, referee: "Kjell Alseth" } as Partial<ArchiveMatch>);
+    const plan = planEnrichment(archive, target, { attendance: 10308, referee: "Kjell Alseth" }, "u", "RSSSF", newEnrichmentReport(), "rsssf");
+    expect(plan).toBeUndefined();
+  });
+
+  it("finner banen selv om kilden dropper ordet stadion", () => {
+    const plan = planEnrichment(archive, match(), { venue: "Kråmyra" }, "u", "RSSSF", newEnrichmentReport(), "rsssf");
+    expect(plan!.fields).toEqual(["venueId"]);
+  });
+
+  it("lister en ukjent bane i stedet for å opprette den", () => {
+    const report = newEnrichmentReport();
+    expect(planEnrichment(archive, match(), { venue: "Åråsen stadion" }, "u", "RSSSF", report, "rsssf")).toBeUndefined();
+    expect(report.unknownVenues.get("Åråsen stadion")).toBe(1);
+  });
+
+  it("lar hendelser fra en annen kilde stå", () => {
+    const target = match({ events: [{ minute: 1, type: "goal", team: "home" }] } as Partial<ArchiveMatch>);
+    const plan = planEnrichment(archive, target, { events: [{ minute: 2, type: "goal", team: "away" }] }, "u", "RSSSF", newEnrichmentReport(), "rsssf");
+    expect(plan).toBeUndefined();
+  });
+
+  it("fører uenighet om dommer som uavgjort konflikt, uten å bytte verdi", () => {
+    const target = match({
+      referee: "Tom Harald Hagen",
+      providers: [{ providerId: "rsssf", url: "http://rsssf", retrievedAt: "2026-12-06", fields: ["referee"] }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    const plan = planEnrichment(archive, target, { referee: "Tommy Skjerven" }, "u", "Wikipedia", report, "wikipedia");
+    expect(plan!.fields).toEqual([]);
+    expect(plan!.conflictFields).toEqual(["referee"]);
+    const after = apply(target, plan);
+    expect(after.referee).toBe("Tom Harald Hagen");
+    expect(after.conflicts).toEqual([expect.objectContaining({
+      field: "referee",
+      decision: "unresolved",
+      values: [
+        { value: "Tom Harald Hagen", providerId: "rsssf" },
+        { value: "Tommy Skjerven", providerId: "wikipedia" },
+      ],
+    })]);
+    expect(report.conflicts).toHaveLength(1);
+  });
+
+  it("legger en tredje verdi til konflikten som finnes", () => {
+    const target = match({
+      attendance: 7362,
+      providers: [{ providerId: "fotmob", url: "http://f", retrievedAt: "2026-08-03", fields: ["attendance"] }],
+      conflicts: [{
+        field: "attendance", resolved: false, decision: "unresolved", locked: false,
+        values: [{ value: 7362, providerId: "fotmob" }, { value: 7365, providerId: "rsssf" }],
+      }],
+    } as Partial<ArchiveMatch>);
+    const plan = planEnrichment(archive, target, { attendance: 7355 }, "u", "Wikipedia", newEnrichmentReport(), "wikipedia");
+    expect(apply(target, plan).conflicts[0]!.values.map((entry) => entry.value)).toEqual([7362, 7365, 7355]);
+    // Samme verdi en gang til er ikke en ny uenighet.
+    const again = planEnrichment(archive, target, { attendance: 7365 }, "u", "RSSSF", newEnrichmentReport(), "rsssf");
+    expect(again).toBeUndefined();
+  });
+
+  it("fører ikke konflikt når ingen vet hvem som sa det som står der", () => {
+    const target = match({ attendance: 11000 } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    expect(planEnrichment(archive, target, { attendance: 9667 }, "u", "RSSSF", report, "rsssf")).toBeUndefined();
+    expect(report.conflicts).toHaveLength(1);
+  });
+
+  it("melder en annen skrivemåte som skrivemåte, ikke som konflikt", () => {
+    const target = match({
+      referee: "Trond Ivar Doevle",
+      providers: [{ providerId: "fotmob", url: "http://f", retrievedAt: "2026-08-03", fields: ["referee"] }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    expect(planEnrichment(archive, target, { referee: "Trond Ivar Døvle" }, "u", "RSSSF", report, "rsssf")).toBeUndefined();
+    expect(report.spellings).toHaveLength(1);
+    expect(report.conflicts).toHaveLength(0);
+  });
+});
+
+describe("sameNameWrittenDifferently", () => {
+  it("kjenner igjen samme navn skrevet ulikt", () => {
+    expect(sameNameWrittenDifferently("Trond Ivar Doevle", "Trond Ivar Døvle")).toBe(true);
+    expect(sameNameWrittenDifferently("Svein-Erik Edvardsen", "Svein Erik Edvartsen")).toBe(true);
+    expect(sameNameWrittenDifferently("Sivert Oeksnes Amland", "Sivert Amland")).toBe(true);
+    expect(sameNameWrittenDifferently("Tor Hansen", "Tore Hansen")).toBe(true);
+  });
+
+  it("holder to dommere fra hverandre", () => {
+    expect(sameNameWrittenDifferently("Ken Henry Johnsen", "Kim André Johnsen")).toBe(false);
+    expect(sameNameWrittenDifferently("Tom Harald Hagen", "Tommy Skjerven")).toBe(false);
+    expect(sameNameWrittenDifferently("Terje Hauge", "Per Ivar Staberg")).toBe(false);
+  });
+});

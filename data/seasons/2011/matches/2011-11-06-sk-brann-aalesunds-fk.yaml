@@ -17,6 +17,8 @@ away:
   halfTimeScore: 2
 venueId: ullevaal
 neutralVenue: false
+attendance: 10814
+referee: Svein-Erik Edvartsen
 events:
   - minute: 19
     type: goal
@@ -78,10 +80,6 @@ lineups:
       - Ville Jalasto
     coach: Kjetil Rekdal
 externalReports: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2011
-    page: "36"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-brann/2cr19k#1115206
@@ -102,6 +100,22 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2011&oldid=152007410
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2011
+    page: "36"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []

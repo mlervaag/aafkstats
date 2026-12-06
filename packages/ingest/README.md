@@ -10,6 +10,7 @@ src/
 ├── ids.ts          Slugifisering og kamp-ID
 ├── types.ts        SourceMatch: kildens flate mellomformat
 ├── reconcile.ts    Deterministisk skriveplan mot dagens arkiv
+├── enrich.ts       Fyller tomme felt i kamper som finnes, og fører uenighet som konflikt
 ├── report.ts       Kjøringsrapport
 ├── adapters/       fotmob · rsssf · rsssf-discover · sfk-årsrapporter
 └── cli/            En kommando per adapter
@@ -53,6 +54,21 @@ eier, stopper kjøringen — eller hoppes over og telles, med `--skip-existing`.
 nøyaktig én kilde: et observasjonslag som kan slå sammen flere kilder per felt er ikke bygget
 ennå, og en stille sammenslåing ville skjult hvem som mente hva.
 
+### Berikelse av kamper som finnes
+
+Unntaket er berikelsen i [`src/enrich.ts`](src/enrich.ts), som `rsssf-round-stats` og
+`wikipedia-season` bruker. Den oppretter ingen kamper. Den tar en kamp som finnes og en
+kilde som vet noe mer, og følger tre regler:
+
+1. Et tomt felt fylles, og kilden føres i `providers[]` for akkurat de feltene.
+2. Et felt med verdi røres ikke.
+3. Er kilden uenig om tilskuertall eller dommer, føres begge verdiene i kampens
+   `conflicts[]` som uavgjort. Arkivet velger ikke side.
+
+Baneavvik og navn som bare er skrevet ulikt («Edvardsen» og «Edvartsen») meldes i
+kjøringsrapporten og føres ikke som konflikt: det første er som regel to ID-er for samme
+bane, det andre er en skrivemåte å rette.
+
 ## Kommandoer
 
 ```sh
@@ -86,6 +102,10 @@ pnpm ingest:rsssf-round-stats -- --season 2011 --competition eliteserien \
 # Samme for cupen, der sidene heter noe annet og bare finnes fra 3. runde.
 pnpm ingest:rsssf-round-stats -- --season 2009 --competition nm \
   --pages 3cup,4cup,qcup,scup,fcup
+
+# Sesongartikkelen på italiensk Wikipedia: dommer før 2007, de to første
+# cuprundene og sesonger utenfor toppserien. Samme regel som over.
+pnpm ingest:wikipedia-season -- --season 2019
 
 # Sluttabellen for avdelingen AaFK spilte i. Sider med flere avdelinger er greit.
 pnpm ingest:rsssf-standings -- --season 1988 --division Second --competition forstedivisjon
@@ -166,6 +186,7 @@ kommandoen — å høste inn i et ødelagt arkiv gjør bare feilsøkingen vanske
 | `fotmob-profile` | FotMob | Én spiller per kjøring | Kandidater, navnekontroll, AaFK-periode, hovedposisjon og land |
 | `rsssf` | RSSSF Norway | ←2009 | Dato, lag, resultat, runde |
 | `rsssf-round-stats` | RSSSF Norway | Toppserien 2003→ | Beriker kamper som finnes: pause, bane, tilskuertall, dommer (fra 2007) og målscorere. Fyller bare tomme felt |
+| `wikipedia-season` | Wikipedia (it) | 2005→, der artikkelen har kampmaler | Beriker kamper som finnes: bane, tilskuertall, dommer og målscorere. Fyller bare tomme felt og fører uenighet i `conflicts[]` |
 | `rsssf-standings` | RSSSF Norway | 1937→ | Sluttabell for avdelingen AaFK står i, og plasseringskurve når sida har enkeltresultater |
 | `rsssf-discover` | RSSSF Norway | 1902→ | Kartlegging: hvilke sider finnes, og hva de inneholder |
 | `sfk-annual-reports` | Sunnmøre Fotballkrets | 1952→ | Discovery og konservativ katalogføring av årsrapportserien |
