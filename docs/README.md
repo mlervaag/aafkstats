@@ -23,6 +23,7 @@
 | Dokument | Svarer på |
 |---|---|
 | [Kildekart og innhentingsstrategi](research/KILDEKART_OG_INNHENTINGSSTRATEGI.md) | Hvilke kilder som finnes, hvilke som er røde, og hvorfor |
+| [Arkivevaluering desember 2026](research/ARKIVEVALUERING_2026-12.md) | Hvor komplett arkivet er, hvilke feil som står, og hva som kan hentes fra hvilke kilder |
 | [FotMob: dekningstak](data/FOTMOB_DEKNINGSTAK.md) | Hvor den moderne kilden slutter |
 | [RSSSF: dekning](data/RSSSF_DEKNING.md) | Hvordan hullet under FotMob ble fylt |
 | [RSSSF: dekningskart](data/RSSSF_DEKNINGSKART.md) | Hvilke sesonger og divisjoner kilden har |
