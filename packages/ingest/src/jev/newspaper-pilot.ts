@@ -115,10 +115,19 @@ interface SearchFixture {
   };
 }
 
-interface JevResponse {
+export interface JevRawResponse {
   model?: unknown;
   answers?: Record<string, unknown>;
   usage?: { input_tokens?: unknown; output_tokens?: unknown };
+}
+
+type JevResponse = JevRawResponse;
+
+/** Et Noul-spørsmål slik API-et tar det imot. Kriteriene sier hva ja og nei betyr. */
+export interface JevQuestion {
+  type: "noul";
+  instructions: string;
+  criteria?: { true: string; false: string };
 }
 
 export interface JevClientOptions {
@@ -202,6 +211,17 @@ export class JevClient {
   }
 
   async classify(sample: PilotSample): Promise<JevJudgement> {
+    return parseJevResponse(await this.ask(buildDiscoveryState(sample), DISCOVERY_QUESTIONS));
+  }
+
+  /**
+   * Ett kall med valgfri state og valgfrie spørsmål.
+   *
+   * `classify` er låst til de tre discovery-spørsmålene. Andre løyper trenger
+   * samme retry, tidsgrense og feilhåndtering uten å arve de spørsmålene, så
+   * selve kallet ligger her. En feil kastes alltid; den blir aldri til et svar.
+   */
+  async ask(state: unknown, questions: Record<string, JevQuestion>): Promise<JevRawResponse> {
     let lastError: unknown;
     for (let attempt = 0; attempt < this.attempts; attempt += 1) {
       const controller = new AbortController();
@@ -214,7 +234,7 @@ export class JevClient {
             "content-type": "application/json",
             accept: "application/json",
           },
-          body: JSON.stringify({ model: this.model, state: buildDiscoveryState(sample), questions: DISCOVERY_QUESTIONS }),
+          body: JSON.stringify({ model: this.model, state, questions }),
           signal: controller.signal,
         });
         const body = await response.text();
@@ -223,7 +243,7 @@ export class JevClient {
           if (response.status >= 400 && response.status < 500 && response.status !== 429) throw error;
           lastError = error;
         } else {
-          return parseJevResponse(JSON.parse(body) as JevResponse);
+          return JSON.parse(body) as JevRawResponse;
         }
       } catch (error) {
         lastError = error;
@@ -449,7 +469,7 @@ function parseJevResponse(response: JevResponse): JevJudgement {
   };
 }
 
-function readNoul(value: unknown, name: string): number {
+export function readNoul(value: unknown, name: string): number {
   if (!value || typeof value !== "object" || !("noul" in value) || typeof value.noul !== "number" || value.noul < 0 || value.noul > 1) {
     throw new Error(`Ugyldig Noul-svar for ${name}`);
   }
