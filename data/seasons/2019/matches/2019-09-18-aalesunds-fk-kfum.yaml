@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 3465
+referee: Marius Lien
 events:
   - minute: 19
     type: substitution
@@ -141,6 +143,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2019&oldid=152002554
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

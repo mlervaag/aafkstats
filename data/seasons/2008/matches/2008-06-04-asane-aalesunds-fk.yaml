@@ -18,8 +18,47 @@ away:
 extraTime:
   home: 0
   away: 0
+venueId: myrdal-gress
 neutralVenue: false
-events: []
+attendance: 278
+referee: Jonny Skjerven
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Hansen
+  - minute: 47
+    type: penalty_goal
+    team: home
+    player: Hansen
+  - minute: 53
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 61
+    type: goal
+    team: away
+    player: Diego Pelicles da Silva
+  - minute: 63
+    type: goal
+    team: away
+    player: Jonathan Parr
+  - minute: 78
+    type: goal
+    team: home
+    player: Raunehaug
+  - minute: 95
+    type: goal
+    team: away
+    player: Diego Pelicles da Silva
+  - minute: 105
+    type: goal
+    team: home
+    player: Gjesdal
+  - minute: 114
+    type: goal
+    team: away
+    player: Didrik Fløtre
 externalReports: []
 providers:
   - providerId: rsssf
@@ -35,15 +74,28 @@ providers:
       - away.score
       - competition.round
       - extraTime
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2008&oldid=152149855
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2008
+    page: "19"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 2008-cup-2008-06-04-asane-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2008
-    page: "19"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.
 note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.

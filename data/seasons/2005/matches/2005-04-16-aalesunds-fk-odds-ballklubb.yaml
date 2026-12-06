@@ -18,6 +18,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 10615
+referee: Terje Hauge
 events:
   - minute: 40
     type: goal
@@ -48,6 +49,12 @@ providers:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:

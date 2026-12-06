@@ -39,7 +39,7 @@ describe("newspaper enrichment status", () => {
     expect(entries.find((entry) => entry.matchId === "1979-04-29-aalesunds-fk-hodd")).toMatchObject({
       date: "1979-04-29",
       opponent: "Hødd",
-      competition: "andredivisjon",
+      competition: "forstedivisjon",
       homeAway: "home",
       score: "0-1",
       hasSmpMention: true,
@@ -185,7 +185,11 @@ describe("newspaper enrichment status", () => {
   it("låser produksjonsbatchen 1980–1999 og bevarer konfliktsemantikken", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
-    const scaled = status.entries.filter((entry) => entry.season >= 1980 && entry.season <= 1999);
+    const inRange = status.entries.filter((entry) => entry.season >= 1980 && entry.season <= 1999);
+    // Batchen er de 378 kampene som fantes da den ble kjørt. De 22 seriekampene
+    // fra 1994 kom inn fra RSSSF etterpå og står i kø; de hører ikke til låsen.
+    const scaled = inRange.filter((entry) => entry.reviewStatus !== "pending");
+    expect(inRange.filter((entry) => entry.reviewStatus === "pending").map((entry) => entry.season)).toEqual(Array(22).fill(1994));
 
     expect(scaled).toHaveLength(378);
     expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(318);

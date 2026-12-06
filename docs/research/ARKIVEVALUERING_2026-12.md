@@ -453,12 +453,16 @@ risiko. Å be NFF om et engangsuttrekk for lag 15 er fortsatt det ryddige sporet
 nå kan forespørselen være presis: kampfakta for 1997–2009.
 
 **Italiensk Wikipedia.** `it.wikipedia.org` har sesongartikler for AaFK for 16
-sesonger, 2005–2020. 2005 er kontrollert: dato, bane, publikum, dommer og mål med
-minutt for hver serie- og cupkamp, og en spillertabell med kamper, mål og kort. Ingen
-oppstillinger. Lisensen er CC BY-SA, og arkivet bruker allerede Wikipedia for fakta.
-Dette dekker også publikum og dommer for 2010, 2011, 2018 og 2019, der FotMob er tom.
-Engelsk Wikipedia har sesongartikler for 2012–2017, 2020, 2022, 2023, 2025 og 2026.
-Norsk Wikipedia har ingen.
+sesonger, 2005–2020. De fleste fører hver obligatoriske kamp i en mal med dato, bane,
+publikum, dommer og mål med minutt. Ingen oppstillinger. Lisensen er CC BY-SA, og
+arkivet bruker allerede Wikipedia for fakta. Dekningen er ikke jevn, og det viste seg
+først da artiklene ble lest én for én: **2006 har bare stallen og ingen kamper**, og
+2018 har ni kamper. 2005, 2007–2017, 2019 og 2020 har hele sesongen. Engelsk Wikipedia
+har sesongartikler for 2012–2017, 2020, 2022, 2023, 2025 og 2026. Norsk Wikipedia har
+ingen.
+
+Artiklene har også stallen for hvert år med draktnummer, nasjonalitet og posisjon,
+også for 2006. Det er den raskeste kilden til sesongstaller for 2005–2009.
 
 **Wikidata.** 172 spillere er knyttet til AaFK med «medlem av idrettslag»: 159 med
 startår, 118 med sluttår, 111 med antall kamper og 109 med antall mål. CC0. Arkivet
@@ -615,8 +619,9 @@ To kilder som utfyller hverandre:
   kamper. Send NFF en konkret forespørsel om engangsuttrekk for lag 15, 1997–2009.
   Blir det ikke svar, er alternativet det arkivet allerede har gjort for 14 sesonger:
   lagre sidene for hånd. Det er en eierbeslutning, ikke en teknisk.
-- **Italiensk og engelsk Wikipedia** for publikum og dommer 2005–2020 og
-  spillertabeller per sesong. Fri lisens, ingen avklaring nødvendig.
+- **Italiensk Wikipedia** for publikum og dommer 2005 og 2007–2020, de tidlige
+  cuprundene og staller per sesong. Fri lisens, ingen avklaring nødvendig. Den har
+  ikke kampene for 2006, så den hjelper ikke på 1. divisjon.
 - **Sunnmørsposten 2000–2009** gjennom pipelinen som alt finnes, for referatlenker og
   som uavhengig kontroll av fotball.no-hendelsene, som er rotete.
 
@@ -791,3 +796,29 @@ Kjøringene meldte funn som ikke er rettet, fordi de krever en vurdering:
 Bevaringsvernet godtar ikke flyttingen av de 68 kampene før unntakene i
 `data/preservation-exceptions.yaml` står på `main`. Unntakene ligger i en egen commit,
 slik at de kan godkjennes først.
+
+## 12. Oppfølging: steg 2 så langt
+
+Steg 2 var å fylle 2001–2009. Det viste seg at 1. divisjon 2001, 2002, 2004 og 2006
+ikke har noen åpen, strukturert kilde: RSSSF har bare resultatene, italiensk Wikipedia
+har ikke kampene for 2006 og ingen artikler før 2005, og fotball.no er sperret for
+automatisk henting i arkivets egen kildefil. De 120 kampene kan derfor bare berikes
+tre veier: NFF sier ja til et uttrekk, sidene lagres for hånd som før, eller
+Sunnmørsposten leses gjennom løypa som finnes.
+
+Det som er gjort:
+
+| Hva | Resultat |
+|---|---|
+| Italiensk Wikipedia, 2005 og 2007–2020 | 151 kamper beriket: dommer i 2005, tilskuertall og dommer i 2019, tidlige cuprunder |
+| Obligatoriske kamper siden 2010 uten tilskuertall | 148 → 92 |
+| Obligatoriske kamper siden 2010 uten dommer | 173 → 93 |
+| Kildeuenighet ført i `conflicts[]` | 40 uavgjorte: ulike dommere eller tilskuertall hos RSSSF, FotMob og Wikipedia |
+
+Uenigheten er et funn i seg selv. RSSSF og Wikipedia oppgir ulik dommer for 14 kamper
+i 2007–2015, og tilskuertallene skiller seg med noen få i rundt 20. Arkivet har ikke
+valgt side. Avisreferatene kan avgjøre de fleste.
+
+Wikipedia-kildene har egne feil: i noen kamper står målscorerne på feil lag, og én
+kamp (AaFK–Rosenborg 2005) har tilskuertallet fra bortekampen. Kommandoen bruker
+derfor bare målene når de gir resultatet, og overskriver aldri.

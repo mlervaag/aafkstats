@@ -16,7 +16,19 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 33
+    type: goal
+    team: home
+    player: Sindre Marøy
+  - minute: 58
+    type: goal
+    team: away
+    player: Ville Jalasto
+  - minute: 60
+    type: goal
+    team: home
+    player: Karl Morten Eek
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +43,12 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2010&oldid=150017366
+    retrievedAt: 2026-12-06
+    fields:
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

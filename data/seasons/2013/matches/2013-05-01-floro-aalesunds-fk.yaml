@@ -17,12 +17,30 @@ away:
   score: 5
   halfTimeScore: null
 neutralVenue: false
-events: []
+attendance: 1100
+referee: Jon Ophuus
+events:
+  - minute: 52
+    type: goal
+    team: away
+    player: Leke James
+  - minute: 65
+    type: penalty_goal
+    team: away
+    player: Fredrik Ulvestad
+  - minute: 80
+    type: goal
+    team: away
+    player: Leke James
+  - minute: 84
+    type: goal
+    team: away
+    player: Christian Myklebust
+  - minute: 86
+    type: goal
+    team: away
+    player: Abderrazak Hamdallah
 externalReports: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2013
-    page: "34"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/floro-vs-aalesund/1c732a#1442801
@@ -38,6 +56,23 @@ providers:
       - away.score
       - competition.round
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2013&oldid=153081737
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2013
+    page: "34"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []

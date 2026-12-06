@@ -21,8 +21,10 @@ extraTime:
 penaltyShootout:
   home: 3
   away: 5
+venueId: color-line-stadion
 neutralVenue: false
 attendance: 5829
+referee: Kai Erik Steen
 events:
   - minute: 11
     type: goal
@@ -169,6 +171,14 @@ providers:
       - extraTime
       - penaltyShootout
     note: RSSSF oppgir 1–1 etter ekstraomganger og 3–5 på straffer.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2019&oldid=152002554
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

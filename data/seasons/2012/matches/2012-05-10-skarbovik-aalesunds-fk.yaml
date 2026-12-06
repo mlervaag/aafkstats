@@ -17,16 +17,13 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
+attendance: 1100
 events:
   - minute: 58
     type: goal
     team: away
     player: Demar Phillips
 externalReports: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2012
-    page: "36"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/skarbovik-vs-aalesund/1ugcqy#1200395
@@ -45,6 +42,21 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2012&oldid=152007411
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2012
+    page: "36"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []
