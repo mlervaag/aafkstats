@@ -10,13 +10,20 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: valerenga
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10778
+referee: Tommy Skjerven
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +38,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/12s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

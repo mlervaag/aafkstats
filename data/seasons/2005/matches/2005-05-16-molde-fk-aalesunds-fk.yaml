@@ -10,13 +10,30 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 11167
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Toni Kallio
+  - minute: 54
+    type: goal
+    team: home
+    player: John Andreas Husøy
+  - minute: 79
+    type: goal
+    team: away
+    player: Abdoulaye M'Baye
+  - minute: 87
+    type: goal
+    team: away
+    player: Morten Moldskred
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +48,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/7s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 10022
+referee: Tom Henning Øvrebø
 events:
   - minute: 34
     type: goal
@@ -125,6 +127,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

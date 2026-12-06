@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: marienlyst-stadion
 neutralVenue: false
+attendance: 5052
+referee: Svein-Erik Edvartsen
 events:
   - minute: 13
     type: goal
@@ -140,6 +142,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2011/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

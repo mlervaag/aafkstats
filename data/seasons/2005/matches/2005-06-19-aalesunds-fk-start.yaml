@@ -10,13 +10,27 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: start
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10400
+events:
+  - minute: 48
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 65
+    type: goal
+    team: away
+    player: Ben Wright
+  - minute: 90
+    type: goal
+    team: away
+    player: Kai Risholt
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/11s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

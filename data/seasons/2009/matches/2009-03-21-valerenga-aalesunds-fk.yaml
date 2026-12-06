@@ -10,13 +10,24 @@ competition:
 home:
   clubId: valerenga
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 9392
+referee: Kristoffer Helgerud
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Bengt Sæternes
+  - minute: 34
+    type: goal
+    team: away
+    player: Peter Kopteff
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +42,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

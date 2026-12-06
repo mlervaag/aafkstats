@@ -10,13 +10,27 @@ competition:
 home:
   clubId: lillestrom
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 7590
+referee: Tom Harald Hagen
+events:
+  - minute: 75
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 80
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 83
+    type: goal
+    team: home
+    player: Arild Sundgot
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

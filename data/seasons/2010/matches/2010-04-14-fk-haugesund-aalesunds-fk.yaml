@@ -10,13 +10,27 @@ competition:
 home:
   clubId: fk-haugesund
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 4633
+referee: Terje Hauge
+events:
+  - minute: 4
+    type: own_goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 17
+    type: goal
+    team: home
+    player: John Pelu
+  - minute: 38
+    type: goal
+    team: away
+    player: Glenn Roberts
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/6s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -10,13 +10,40 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: start
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10720
+referee: Terje Hauge
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Espen Børufsen
+  - minute: 19
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 49
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 71
+    type: goal
+    team: away
+    player: Stefan Bärlin
+  - minute: 75
+    type: goal
+    team: away
+    player: Morten Hæstad
+  - minute: 82
+    type: goal
+    team: away
+    player: Kristofer Hæstad
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +58,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/1s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

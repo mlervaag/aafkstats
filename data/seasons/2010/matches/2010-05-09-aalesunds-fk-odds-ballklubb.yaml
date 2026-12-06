@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: odds-ballklubb
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 9787
+referee: Per Ivar Staberg
+events:
+  - minute: 46
+    type: goal
+    team: home
+    player: Alexander Mathisen
+  - minute: 57
+    type: goal
+    team: home
+    player: Alexander Mathisen
+  - minute: 73
+    type: goal
+    team: away
+    player: Simen Brenne
+  - minute: 75
+    type: goal
+    team: away
+    player: Morten Fevang
+  - minute: 82
+    type: goal
+    team: away
+    player: Torger Børven
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/11s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

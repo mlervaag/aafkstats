@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 9425
+referee: Anders Johansen
 events:
   - minute: 38
     type: substitution
@@ -128,6 +130,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2011/14s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

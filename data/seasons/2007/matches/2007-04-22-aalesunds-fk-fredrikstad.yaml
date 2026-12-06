@@ -10,13 +10,40 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: fredrikstad
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10415
+referee: Svein-Erik Edvartsen
+events:
+  - minute: 17
+    type: goal
+    team: away
+    player: John Anders Bjørkøy
+  - minute: 22
+    type: penalty_goal
+    team: home
+    player: Dag Roar Ørsal
+  - minute: 25
+    type: goal
+    team: home
+    player: Magnus Kihlberg
+  - minute: 27
+    type: penalty_goal
+    team: away
+    player: John Anders Bjørkøy
+  - minute: 39
+    type: goal
+    team: home
+    player: Dag Roar Ørsal
+  - minute: 47
+    type: goal
+    team: away
+    player: Tarik Elyounoussi
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +58,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

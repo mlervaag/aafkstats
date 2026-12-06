@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: tromso
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10561
+referee: Tom Harald Hagen
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 20
+    type: goal
+    team: home
+    player: Jeffrey Aubynn
+  - minute: 60
+    type: penalty_goal
+    team: home
+    player: Jeffrey Aubynn
+  - minute: 65
+    type: goal
+    team: away
+    player: Lars Iver Strand
+  - minute: 79
+    type: goal
+    team: away
+    player: Sigurd Rushfeldt
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/22s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

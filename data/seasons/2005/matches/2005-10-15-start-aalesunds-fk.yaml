@@ -10,13 +10,50 @@ competition:
 home:
   clubId: start
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 8792
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Alex Valencia
+  - minute: 33
+    type: goal
+    team: away
+    player: Erlend Holm
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Bechara Oliveira
+  - minute: 47
+    type: penalty_goal
+    team: away
+    player: Bechara Oliveira
+  - minute: 59
+    type: goal
+    team: home
+    player: Bård Borgersen
+  - minute: 74
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 79
+    type: goal
+    team: home
+    player: Fredrik Strømstad
+  - minute: 88
+    type: goal
+    team: home
+    player: Alex Valencia
+  - minute: 90
+    type: goal
+    team: away
+    player: Trond Fredriksen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +68,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/24s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -10,15 +10,23 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 0
 venueId: kramyra-stadion
+neutralVenue: false
 attendance: 11000
-events: []
+events:
+  - minute: 77
+    type: penalty_goal
+    team: home
+    player: Frode Fagermo
+  - minute: 90
+    type: goal
+    team: away
+    player: Trond Strande
 externalReports: []
 providers:
   - providerId: rsssf
@@ -33,9 +41,21 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/24s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
-    fields: [venueId, attendance, home.score, away.score]
+    fields:
+      - venueId
+      - attendance
+      - home.score
+      - away.score
     note: Kilden oppgir tilskuertallet som cirka 11 000.
 confidence: probable
 conflicts: []

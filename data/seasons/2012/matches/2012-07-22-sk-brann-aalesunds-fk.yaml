@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: brann-stadion
 neutralVenue: false
+attendance: 12122
+referee: Brage Sandmoen
 events:
   - minute: 20
     type: yellow_card
@@ -132,6 +134,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2012/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

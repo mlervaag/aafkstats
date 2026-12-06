@@ -10,13 +10,26 @@ competition:
 home:
   clubId: odds-ballklubb
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 3727
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Alexander Aas
+  - minute: 39
+    type: goal
+    team: home
+    player: Ronny Deila
+  - minute: 76
+    type: goal
+    team: home
+    player: Christian Flindt Bjerg
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +44,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/21s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

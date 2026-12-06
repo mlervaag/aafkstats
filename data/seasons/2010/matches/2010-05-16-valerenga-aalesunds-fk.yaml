@@ -10,13 +10,28 @@ competition:
 home:
   clubId: valerenga
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 18004
+referee: Svein Oddvar Moen
+events:
+  - minute: 67
+    type: goal
+    team: home
+    player: Morten Berre
+  - minute: 76
+    type: goal
+    team: home
+    player: Mohammed Abdellaoue
+  - minute: 90
+    type: goal
+    team: home
+    player: Freddy dos Santos
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/12s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

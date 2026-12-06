@@ -10,13 +10,28 @@ competition:
 home:
   clubId: fredrikstad
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: nye-fredrikstad-stadion
 neutralVenue: false
-events: []
+attendance: 12227
+referee: Terje Hauge
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Diego Silva
+  - minute: 26
+    type: goal
+    team: home
+    player: Ardian Gashi
+  - minute: 58
+    type: goal
+    team: home
+    player: John Anders Bjørkøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

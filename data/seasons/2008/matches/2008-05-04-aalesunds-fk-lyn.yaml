@@ -10,13 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lyn
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10591
+referee: Svein Oddvar Moen
+events:
+  - minute: 41
+    type: penalty_goal
+    team: away
+    player: Espen Hoff
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Espen Hoff
+  - minute: 49
+    type: goal
+    team: away
+    player: Espen Hoff
+  - minute: 56
+    type: goal
+    team: away
+    player: Kim Holmen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/6s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: viking-stadion
 neutralVenue: false
+attendance: 12011
+referee: Roy Helge Olsen
 events:
   - minute: 19
     type: yellow_card
@@ -135,6 +137,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/28s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

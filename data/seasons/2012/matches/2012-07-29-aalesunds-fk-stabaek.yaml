@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 9066
+referee: Dag Vidar Hafsås
 events:
   - minute: 9
     type: substitution
@@ -139,6 +141,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2012/17s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

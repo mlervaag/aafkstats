@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 7463
+referee: Dag Vidar Hafsås
 events:
   - minute: 23
     type: goal
@@ -153,6 +154,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2015/26s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

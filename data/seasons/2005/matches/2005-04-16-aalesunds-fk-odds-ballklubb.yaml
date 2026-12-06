@@ -10,13 +10,13 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: odds-ballklubb
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 1
 venueId: color-line-stadion
+neutralVenue: false
 attendance: 10615
 events:
   - minute: 40
@@ -41,9 +41,22 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aafk-historie-color-line-stadion
-    fields: [date, venueId, attendance, home.score, away.score, events]
+    fields:
+      - date
+      - venueId
+      - attendance
+      - home.score
+      - away.score
+      - events
 confidence: probable
 conflicts: []
 tags: []

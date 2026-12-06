@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: skagerak-arena
 neutralVenue: false
+attendance: 5485
+referee: Ken Henry Johnsen
 events:
   - minute: 2
     type: penalty_goal
@@ -144,6 +146,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/23s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

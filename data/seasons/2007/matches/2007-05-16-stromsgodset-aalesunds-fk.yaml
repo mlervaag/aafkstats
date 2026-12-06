@@ -10,13 +10,32 @@ competition:
 home:
   clubId: stromsgodset
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
+attendance: 6700
+referee: Tommy Skjerven
+events:
+  - minute: 37
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 64
+    type: goal
+    team: away
+    player: Magnus Kihlberg
+  - minute: 68
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 86
+    type: goal
+    team: away
+    player: Joakim Austnes
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/7s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

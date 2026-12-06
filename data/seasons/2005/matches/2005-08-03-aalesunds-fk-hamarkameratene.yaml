@@ -10,15 +10,23 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: hamarkameratene
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 0
 venueId: color-line-stadion
+neutralVenue: false
 attendance: 10903
-events: []
+events:
+  - minute: 67
+    type: goal
+    team: away
+    player: Espen Olsen
+  - minute: 78
+    type: goal
+    team: home
+    player: Lasse Olsen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -33,9 +41,19 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aafk-historie-color-line-stadion
-    fields: [venueId, attendance]
+    fields:
+      - venueId
+      - attendance
 confidence: probable
 conflicts: []
 tags: []

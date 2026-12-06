@@ -10,13 +10,27 @@ competition:
 home:
   clubId: sk-brann
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: brann-stadion
 neutralVenue: false
-events: []
+attendance: 12440
+events:
+  - minute: 19
+    type: goal
+    team: home
+    player: Robbie Winters
+  - minute: 48
+    type: goal
+    team: home
+    player: Robbie Winters
+  - minute: 74
+    type: goal
+    team: home
+    player: Robbie Winters
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"
