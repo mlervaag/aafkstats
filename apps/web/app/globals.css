@@ -836,7 +836,14 @@ th { font-weight: 600; }
   .person-result-link > .small { grid-column: 1 / -1; grid-row: 3; }
   .answer { padding: 1rem; }
   .queries pre { font-size: 0.75rem; }
-  table { min-width: 38rem; }
+  /* Tabellene skal passe i spalten, ikke rulle. Her sto en minstebredde på
+     38rem, som gjorde hver tabell bredere enn telefonen: sluttabellen viste
+     kamper, seire og uavgjort, mens tap, mål og poeng lå utenfor skjermen uten
+     noe tegn på at de fantes. Smalere celler gir plass til alle kolonnene. De
+     få tabellene som virkelig er bredere enn skjermen, ruller fortsatt i
+     .table-scroll. */
+  th, td { padding: 0.6rem 0.35rem; }
+  .stats-table thead th, .stats-table td:first-child { white-space: normal; }
   .match-header { padding: 1.25rem 0.75rem; }
   .scoreboard { grid-template-columns: 1fr; gap: 0; }
   .two-column { grid-template-columns: 1fr; }
@@ -1749,6 +1756,35 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 /* Hvem som tok risikobeslutningen, og når. En avkrysning uten navn er ikke en
    beslutning. */
 .rights-who { display: block; margin-top: 0.2rem; }
+
+/* På telefon skal sluttabellen og stallen passe i spalten. Reglene står her og
+   ikke i den felles mobilblokka lenger opp, fordi de må komme etter reglene de
+   endrer. Lange navn får bryte mellom ord framfor å skyve poengene ut. */
+.squad-position-inline { display: none; }
+@media (max-width: 42rem) {
+  .standings-table, .squad-table { font-size: 0.875rem; }
+  .standings-table th, .standings-table td,
+  .squad-table th, .squad-table td { padding-inline: 0.25rem; }
+  .standings-table th[scope="row"],
+  .squad-table th[scope="row"] { white-space: normal; }
+  .standings-table .col-pos { width: auto; }
+  .outcome { display: block; }
+  .squad-table thead th { white-space: normal; font-size: 0.72rem; letter-spacing: 0.02em; }
+  /* Posisjonen flytter under navnet. Som egen kolonne tok den en firedel av
+     bredden for ett ord, og da var det navnene som måtte deles midt i. */
+  .squad-table .col-position { display: none; }
+  .squad-position-inline { display: block; color: var(--muted); font-size: 0.8rem; }
+  .squad-new { display: inline-block; margin-left: 0; white-space: normal; }
+}
+/* Målforskjellen kan leses av målkolonnen. På de smaleste telefonene er det
+   den som viker, så lagnavn og poeng får stå. */
+@media (max-width: 26rem) {
+  .standings-table .col-diff { display: none; }
+}
+@media (max-width: 24rem) {
+  .standings-table { font-size: 0.8125rem; }
+  .standings-table th, .standings-table td { padding-inline: 0.2rem; }
+}
 
 /* ── Bidragsskjema (MVP) ──────────────────────────────────────────────── */
 .contribution-trigger {

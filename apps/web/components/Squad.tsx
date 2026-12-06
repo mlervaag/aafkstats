@@ -117,7 +117,7 @@ export function SquadList({ players, transfers, season }: {
             <tr>
               <th scope="col" className="num col-number">#</th>
               <th scope="col">Spiller</th>
-              <th scope="col">Posisjon</th>
+              <th scope="col" className="col-position">Posisjon</th>
               {/* «Kamper» leses som spilte kamper, og tallet er noe annet: ganger
                   spilleren sto i den oppsatte troppen, benken medregnet.
                   Forklaringen under tabellen sto der allerede, men da har
@@ -144,8 +144,11 @@ export function SquadList({ players, transfers, season }: {
                       ? <span className="squad-new"> hentet fra {player.arrivedFrom}</span>
                       : <span className="squad-new"> ny</span>
                   )}
+                  {/* På telefon er posisjonskolonnen skjult, og posisjonen står
+                      her i stedet. Bare én av de to vises om gangen. */}
+                  {player.position && <span className="squad-position-inline">{player.position}</span>}
                 </th>
-                <td className="muted small">{player.position ?? ""}</td>
+                <td className="muted small col-position">{player.position ?? ""}</td>
                 <td className="num">{player.appearances}</td>
                 <td className="num">{player.starts}</td>
                 {/* Null mål er en opplysning for en spiss og ingen for en
