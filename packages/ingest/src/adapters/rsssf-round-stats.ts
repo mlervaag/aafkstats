@@ -55,6 +55,10 @@ export interface RoundStatsMatch {
   attendance?: number;
   referee?: string;
   goals: RoundStatsGoal[];
+  /** Resultatet er etter ekstraomganger. */
+  afterExtraTime?: boolean;
+  /** Straffesparkkonkurransen, hjemmelaget først. */
+  shootout?: { home: number; away: number };
   /** Linjer og forhold parseren ikke kunne stå inne for. Tom betyr ren blokk. */
   issues: string[];
   /** Ting et menneske kan ville se på, men som ikke gjør blokka upålitelig. */
@@ -62,11 +66,17 @@ export interface RoundStatsMatch {
 }
 
 // 2012-sidene skriver tankestrek mellom lagene («Molde — Aalesund»), resten bindestrek.
-const HEADER = /^(.+?) [-–—] (.+?) (\d+)-(\d+)(?:\s*\((\d+)-(\d+)\))?\s*(?:\(\*+\))?\s*$/;
+// Cupsidene har en hale etter resultatet: «aet», «aet, 5-4 on pen.».
+const HEADER = /^(.+?) [-–—] (.+?) (\d+)-(\d+)(?:\s*\((\d+)-(\d+)\))?\s*(?:\(\*+\))?\s*((?:aet|a\.e\.t\.?)?,?\s*(?:\d+\s*-\s*\d+\s*on pen\.?)?)\s*$/i;
+const SHOOTOUT = /(\d+)\s*-\s*(\d+)\s*on pen/i;
+/** «Cup final in Oslo, November 8, 2009» med understreking: overskrift, ikke kamp. */
+const UNDERLINE = /^[=-]{3,}$/;
 const ATTENDANCE = /^Att(?:endance)?\.?:\s*(.*)$/i;
 const GOAL = /^(\d+)-(\d+)\s+(.+?)\s*\(\s*(?:(pen|o\.?\s?g|own goal)\.?,?\s*)?(\d{1,3})(?:\s*\+\s*(\d{1,2}))?\s*(?:,\s*(pen|o\.?\s?g)\.?)?\s*\)\s*\.?$/i;
 const REFEREE = /^Referee:\s*(.+)$/i;
-const CARD_START = /^(?:Yellow card|Red card|Yellow\/red card|Second yellow card|Sent off|No cards?)\b/i;
+// Straffesparkkonkurransen står som en liste over flere linjer, som kortene, og
+// leses heller ikke: resultatet av den står i overskriften.
+const CARD_START = /^(?:Yellow card|Red card|Yellow\/red card|Second yellow card|Sent off|No cards?|Penalties|Penalty shoot-?out)\b/i;
 
 /** Tallet slik kilden skriver det: «10.775», «8713», «10 775». */
 function readAttendance(raw: string): number | undefined {
@@ -94,9 +104,11 @@ export function parseRoundStats(text: string): RoundStatsMatch[] {
 
   const matches: RoundStatsMatch[] = [];
   for (const lines of blocks) {
-    const header = HEADER.exec(lines[0]!);
-    // Overskrifter og fotnoter er også blokker. De er ikke kamper, og de er
-    // ikke feil.
+    // Finalen har en overskrift og en understreking over kamplinja. Det er det
+    // eneste som får stå foran den; alt annet som ikke begynner med en kamp, er
+    // en overskrift, en fotnote eller en lagoppstilling, og ikke en feil.
+    const start = lines.length > 2 && UNDERLINE.test(lines[1]!) ? 2 : 0;
+    const header = HEADER.exec(lines[start]!);
     if (!header) continue;
 
     const match: RoundStatsMatch = {
@@ -112,10 +124,14 @@ export function parseRoundStats(text: string): RoundStatsMatch[] {
       match.homeHalfTime = Number(header[5]);
       match.awayHalfTime = Number(header[6]);
     }
+    const tail = header[7] ?? "";
+    if (/aet|a\.e\.t/i.test(tail)) match.afterExtraTime = true;
+    const shootout = SHOOTOUT.exec(tail);
+    if (shootout) match.shootout = { home: Number(shootout[1]), away: Number(shootout[2]) };
 
     let running = { home: 0, away: 0 };
     let inCards = false;
-    for (const [index, line] of lines.slice(1).entries()) {
+    for (const [index, line] of lines.slice(start + 1).entries()) {
       if (CARD_START.test(line)) { inCards = true; continue; }
 
       const referee = REFEREE.exec(line);
@@ -133,7 +149,11 @@ export function parseRoundStats(text: string): RoundStatsMatch[] {
         inCards = false;
         const value = readAttendance(attendance[1]!);
         if (value !== undefined) match.attendance = value;
-        else if (attendance[1]!.trim() !== "" && !/^[?-]+$/.test(attendance[1]!.trim())) {
+        else if (/^(?:appr|approx|ca|c)\b\.?/i.test(attendance[1]!.trim())) {
+          // «appr. 6000» er et anslag, og kampfeltet har ikke plass til å si det.
+          // Tallet føres ikke som om det var talt opp; resten av blokka er like god.
+          match.remarks.push(`tilskuertallet er et anslag og er ikke ført: «${line}»`);
+        } else if (attendance[1]!.trim() !== "" && !/^[?-]+$/.test(attendance[1]!.trim())) {
           match.issues.push(`uleselig tilskuertall: «${line}»`);
         }
         continue;

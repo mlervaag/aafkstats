@@ -10,13 +10,39 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: hodd
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2338
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 30
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 32
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 41
+    type: goal
+    team: away
+    player: Tommy Sylte
+  - minute: 44
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 68
+    type: penalty_goal
+    team: away
+    player: Tommy Sylte
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +57,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"
@@ -40,7 +76,10 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
   - sourceId: sunnmore-fotballkrets-arsrapport-2003
     page: "12"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

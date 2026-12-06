@@ -10,16 +10,25 @@ competition:
 home:
   clubId: start
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
 neutralVenue: false
-events: []
+attendance: 1687
+events:
+  - minute: 101
+    type: goal
+    team: home
+    player: Andreas Ottosson
+  - minute: 118
+    type: goal
+    team: home
+    player: Andreas Ottosson
 externalReports: []
 providers:
   - providerId: rsssf
@@ -35,6 +44,24 @@ providers:
       - away.score
       - competition.round
       - extraTime
+  - providerId: rsssf
+    url: http://www.rsssf.no/2001/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2001
+    page: "15"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []
@@ -42,7 +69,3 @@ aliases:
   rsssf: 2001-cup-2001-06-27-start-aalesunds-fk
 manual: []
 note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2001
-    page: "15"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]

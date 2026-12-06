@@ -174,8 +174,14 @@ felt som står tomme.
 | 2003, 2005, 2007, 2008, 2009 | 134 | Målscorere, pause, tilskuertall og bane for alle; dommer fra 2007 |
 | 2010 | 30 | Tilskuertall og dommer for alle; mål og pause for de 14 første, som FotMob mangler |
 | 2011–2015 | 149 | Tilskuertall og dommer der FotMob var tom |
+| NM 2001–2009, fra 3. runde | 22 | Målscorere, pause, tilskuertall og bane; dommer fra 2007 |
 
-Det sidene ikke har: lagoppstillinger, bytter og minutt på kortene. Utsatte kamper ligger
+Cupen har tilsvarende sider (`3cup`, `4cup`, `qcup`, `scup`, `fcup`) og leses med
+`--competition nm --pages 3cup,4cup,qcup,scup,fcup`. 1. og 2. runde står ikke der.
+Cupfinalen 2009 har i tillegg begge oppstillinger, bytter og kort med minutt, og de er
+ført inn for hånd.
+
+Det sidene ellers ikke har: lagoppstillinger, bytter og minutt på kortene. Utsatte kamper ligger
 på egne sider med navn som `9s+` og `Val-Sta`, og oppgis med `--extra-pages`. Én kamp
 (Fredrikstad–AaFK 27. august 2012) ble ikke funnet.
 

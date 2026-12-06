@@ -10,13 +10,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: alta
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 2051
+referee: Kjell Alseth
+events:
+  - minute: 22
+    type: penalty_goal
+    team: home
+    player: Haraldur Gudmundsson
+  - minute: 70
+    type: goal
+    team: home
+    player: Dag Roar Ørsal
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,10 +42,24 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007
     page: "20"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

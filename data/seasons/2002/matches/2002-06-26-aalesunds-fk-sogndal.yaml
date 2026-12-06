@@ -10,13 +10,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sogndal
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 670
+events:
+  - minute: 48
+    type: goal
+    team: home
+    player: Tor H. Aarøy
+  - minute: 53
+    type: goal
+    team: home
+    player: Nils O. Sandø
+  - minute: 63
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 68
+    type: goal
+    team: home
+    player: Tor H. Aarøy
+  - minute: 82
+    type: goal
+    team: home
+    player: Øystein Esjeholm
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +53,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2002/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"

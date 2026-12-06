@@ -32,6 +32,8 @@ interface Args {
   competition: string;
   rounds?: number;
   extraPages: string[];
+  /** Eksplisitte sider i stedet for rundesidene. Cupen har ikke runder som serien. */
+  pages?: string[];
   retrievedAt: string;
   refresh: boolean;
   write: boolean;
@@ -166,27 +168,38 @@ async function run(args: Args): Promise<void> {
   assertMayFetch(archive, "rsssf");
   if (args.write) assertMayPublish(archive, "rsssf");
 
+  const competition = archive.competitions.find((entry) => entry.id === args.competition);
+  if (!competition) throw new Error(`ukjent konkurranse: ${args.competition}`);
+  const league = competition.type === "league";
+
+  // I serien er det bare seriekampene som står på rundesidene; kvalifiseringen
+  // gjør det ikke. I cupen er alle kampene cupkamper, uansett stadium.
   const targets = archive.matches.filter((match) =>
     match.competition.id === args.competition
     && match.competition.season === args.season
-    && match.competition.stage === "regular_season"
+    && (!league || match.competition.stage === "regular_season")
     && match.status === "played",
   );
   if (targets.length === 0) {
-    throw new Error(`arkivet har ingen spilte seriekamper i ${args.competition} ${args.season}`);
+    throw new Error(`arkivet har ingen spilte kamper i ${args.competition} ${args.season}`);
   }
-  const rounds = args.rounds ?? Math.max(...targets.map((match) => match.competition.round ?? 0));
-  if (rounds < 1) throw new Error("kampene mangler rundenummer; oppgi --rounds N");
+
+  let pages: string[];
+  if (args.pages) {
+    pages = args.pages;
+  } else {
+    if (!league) {
+      throw new Error("cupen har ikke rundesider som serien; oppgi --pages 3cup,4cup,qcup,scup,fcup");
+    }
+    const rounds = args.rounds ?? Math.max(...targets.map((match) => match.competition.round ?? 0));
+    if (rounds < 1) throw new Error("kampene mangler rundenummer; oppgi --rounds N");
+    pages = [...Array.from({ length: rounds }, (_, index) => `${index + 1}s`), ...args.extraPages];
+  }
 
   console.log(
-    `RSSSF rundestatistikk ${args.season} → ${args.competition}, runde 1–${rounds}`
+    `RSSSF kampstatistikk ${args.season} → ${args.competition}, ${pages.length} sider`
     + `${args.write ? " (skriv)" : " (tørrkjøring)"}`,
   );
-
-  const pages = [
-    ...Array.from({ length: rounds }, (_, index) => `${index + 1}s`),
-    ...args.extraPages,
-  ];
   const report = {
     conflicts: [] as string[],
     spellings: [] as string[],
@@ -244,7 +257,7 @@ async function run(args: Args): Promise<void> {
   const count = (field: string) => planned.filter((entry) => entry.fields.includes(field)).length;
   console.log(JSON.stringify({
     kamperPåSidene: blocksOnPages,
-    seriekamperIArkivet: targets.length,
+    kamperIArkivet: targets.length,
     funnetHosRsssf: seen.size,
     kamperSomEndres: planned.length,
     pause: count("home.halfTimeScore"),
@@ -258,7 +271,7 @@ async function run(args: Args): Promise<void> {
   for (const line of report.conflicts) console.error(`AVVIK: ${line}`);
   for (const line of report.spellings) console.error(`SKRIVEMÅTE: ${line}`);
   for (const line of report.skipped) console.error(`HOPPET OVER: ${line}`);
-  for (const id of missing) console.error(`IKKE FUNNET: ${id} står ikke på rundesidene`);
+  for (const id of missing) console.error(`IKKE FUNNET: ${id} står ikke på sidene som ble lest`);
   for (const [name, hits] of report.unknownVenues) console.error(`UKJENT BANE: «${name}» (${hits} kamper)`);
   for (const line of report.remarks) console.error(`MERK: ${line}`);
 
@@ -308,7 +321,7 @@ function parseArgs(argv: string[]): Args {
   if (!Number.isInteger(season) || !competition) {
     throw new Error(
       "bruk: --season ÅR --competition ARKIV-ID [--rounds N] [--extra-pages 9s+,17s+] "
-      + "[--retrieved-at ÅÅÅÅ-MM-DD] [--refresh] [--write]",
+      + "[--pages 3cup,4cup,qcup,scup,fcup] [--retrieved-at ÅÅÅÅ-MM-DD] [--refresh] [--write]",
     );
   }
   const rounds = values.has("--rounds") ? Number(values.get("--rounds")) : undefined;
@@ -316,9 +329,13 @@ function parseArgs(argv: string[]): Args {
     throw new Error("--rounds må være et heltall mellom 1 og 40");
   }
   const extraPages = (values.get("--extra-pages") ?? "").split(",").map((page) => page.trim()).filter(Boolean);
-  for (const page of extraPages) {
+  const pages = values.has("--pages")
+    ? (values.get("--pages") ?? "").split(",").map((page) => page.trim()).filter(Boolean)
+    : undefined;
+  if (pages && pages.length === 0) throw new Error("--pages trenger minst ett sidenavn");
+  for (const page of [...extraPages, ...(pages ?? [])]) {
     // Bare sidenavn slik RSSSF lenker dem fra sesongsiden: «9s+», «11s».
-    if (!/^[A-Za-z0-9+-]+$/.test(page)) throw new Error(`--extra-pages: «${page}» er ikke et sidenavn`);
+    if (!/^[A-Za-z0-9+-]+$/.test(page)) throw new Error(`«${page}» er ikke et sidenavn`);
   }
   const retrievedAt = values.get("--retrieved-at");
   if (flags.has("--write") && !retrievedAt) {
@@ -330,6 +347,7 @@ function parseArgs(argv: string[]): Args {
     competition,
     rounds,
     extraPages,
+    pages,
     retrievedAt: retrievedAt ?? new Date().toISOString().slice(0, 10),
     refresh: flags.has("--refresh"),
     write: flags.has("--write"),

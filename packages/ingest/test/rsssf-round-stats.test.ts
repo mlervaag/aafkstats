@@ -125,6 +125,58 @@ describe("parseRoundStats", () => {
     expect(match!.issues).toEqual([]);
   });
 
+  it("leser cupfinalen med overskrift, ekstraomganger og straffer", () => {
+    const text = [
+      "Cup final in Oslo, November 8, 2009",
+      "===================================",
+      "Aalesund - Molde 2-2 (0-1) aet, 5-4 on pen.",
+      "Ullevaal stadion",
+      "Att: 25.109",
+      "0-1 Mame Biram Diouf (27)",
+      "1-1 Glenn Roberts (54)",
+      "1-2 M.B. Diouf (96)",
+      "2-2 Tor Hogne Aaraøy (115)",
+      "Penalties: José Mota (saved), Khari Stephenson 1-0, Makhtar Thioune 1-1,",
+      "Johan Arneng 2-1, Vegard Forren 2-2, Pablo Herrera 3-2, Christian Steen 3-3,",
+      "Demar Phillips 4-3, Pape Pate Diouf 4-4, Amund Skiri 5-4.",
+      "Referee: Kristoffer Helgerud, Lier.",
+      "Yellow card: Fredrik Carlsen (27, 51), Johan Arneng (45), Aalesund, Magne",
+      "Hoseth (17), Daniel Berg Hestad (40), Molde.",
+      "Red card: Fredrik Carlsen (51 - two yellow), Aalesund.",
+      "",
+      "Line-ups",
+      "--------",
+      "Aalesund (4-2-3-1): Anders Lindegaard — Ville Jalasto, Jonatan Tollås Nation,",
+      "Amund Robertsen Skiri, Jonathan Parr — Trond Fredriksen.",
+    ].join("\n");
+    const matches = parseRoundStats(text);
+    // Lagoppstillingen er en egen blokk, og skal ikke bli lest som en kamp.
+    expect(matches).toHaveLength(1);
+    const [final] = matches;
+    expect(final).toMatchObject({
+      home: "Aalesund", away: "Molde", homeScore: 2, awayScore: 2,
+      homeHalfTime: 0, awayHalfTime: 1,
+      afterExtraTime: true, shootout: { home: 5, away: 4 },
+      venue: "Ullevaal stadion", attendance: 25109, referee: "Kristoffer Helgerud",
+    });
+    expect(final!.issues).toEqual([]);
+    expect(final!.goals.map((goal) => goal.minute)).toEqual([27, 54, 96, 115]);
+  });
+
+  it("setter ikke ekstraomganger på en vanlig kamp", () => {
+    const [match] = parseRoundStats("Sogndal - Aalesund 0-1 (0-0)\nFosshaugane Campus\nAtt: 3512\n0-1 Alexander Mathisen (56)\nNo card.");
+    expect(match!.afterExtraTime).toBeUndefined();
+    expect(match!.shootout).toBeUndefined();
+  });
+
+  it("fører ikke et anslått tilskuertall som et tall", () => {
+    const [match] = parseRoundStats("Aalesund - Tromsø 2-0 (1-0)\nKråmyra stadion\nAtt: appr. 6000\n1-0 A B (10)\n2-0 C D (80)");
+    expect(match!.attendance).toBeUndefined();
+    expect(match!.issues).toEqual([]);
+    expect(match!.remarks.join(" ")).toContain("anslag");
+    expect(match!.goals).toHaveLength(2);
+  });
+
   it("hopper over blokker som ikke er kamper", () => {
     expect(parseRoundStats("Round 20\n\nSome note about the round.")).toEqual([]);
   });

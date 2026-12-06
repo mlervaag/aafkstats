@@ -83,6 +83,10 @@ pnpm ingest:rsssf -- --season 1998 --division First --competition forstedivisjon
 pnpm ingest:rsssf-round-stats -- --season 2011 --competition eliteserien \
   --extra-pages 9s+,17s+
 
+# Samme for cupen, der sidene heter noe annet og bare finnes fra 3. runde.
+pnpm ingest:rsssf-round-stats -- --season 2009 --competition nm \
+  --pages 3cup,4cup,qcup,scup,fcup
+
 # Sluttabellen for avdelingen AaFK spilte i. Sider med flere avdelinger er greit.
 pnpm ingest:rsssf-standings -- --season 1988 --division Second --competition forstedivisjon
 
