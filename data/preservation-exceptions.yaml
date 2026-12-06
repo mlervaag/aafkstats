@@ -10,4 +10,1087 @@
 # packages/schema/src/historical/archive-preservation.ts. Unntaket som sto her
 # for avsparket til Fredrikstad–AaFK 29. november 2026 (godkjent i PR #262) er
 # derfor ryddet bort.
-exceptions: []
+#
+# Desember 2026: 68 seriekamper fra medlemsbladinnhøstingen lå i feil divisjon, og fire
+# kvalifiseringskamper sto som seriekamper. Se docs/research/ARKIVEVALUERING_2026-12.md, 5.2.
+exceptions:
+  - entity: match
+    id: 1964-05-10-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-05-24-kfk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-05-31-aalesunds-fk-langevag
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-06-14-aalesunds-fk-braatt
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-08-30-aalesunds-fk-herd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1967-05-15-langevag-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-05-21-aalesunds-fk-herd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-06-04-velledalen-ringen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-06-11-aalesunds-fk-spjelkavik
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-06-18-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-06-clausenengen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-13-aalesunds-fk-langevag
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-20-herd-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-27-aalesunds-fk-velledalen-ringen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-09-10-spjelkavik-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-10-01-aalesunds-fk-kfk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1972-04-30-aalesunds-fk-frigg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-05-07-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-05-14-clausenengen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-05-22-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-06-11-aalesunds-fk-valerenga
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-06-25-aalesunds-fk-brumunddal
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1973-05-13-skarbovik-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1973-05-27-aalesunds-fk-vard-haugesund
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1973-06-03-aalesunds-fk-clausenengen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1973-06-24-molde-fk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1974-04-28-aalesunds-fk-clausenengen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-05-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-11-aalesunds-fk-moss
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-19-aalesunds-fk-eidsvold-turn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-26-frigg-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-06-03-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1975-04-27-bryne-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-05-01-aalesunds-fk-lyn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-05-08-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-03-varegg-fotball-men-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-12-aalesunds-fk-frigg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-15-sunndal-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-29-vard-haugesund-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1976-05-16-aalesunds-fk-moss
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-05-30-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-06-13-aalesunds-fk-sarpsborg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-06-27-aalesunds-fk-larvik-turn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-02-varegg-fotball-men-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-08-aalesunds-fk-stavanger-if
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-21-moss-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-29-aalesunds-fk-fram-larvik
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-09-26-aalesunds-fk-os
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1979-04-29-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-06-mo-il-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-12-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-20-aalesunds-fk-stjordals-blink
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-24-frigg-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-27-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-04-tromso-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-10-aalesunds-fk-mjolner
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-17-strindheim-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-24-aalesunds-fk-nessegutten
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-07-01-lyn-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-07-29-hodd-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-08-06-aalesunds-fk-mo-il
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-08-18-stjordals-blink-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-08-26-aalesunds-fk-frigg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-02-molde-fk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-09-aalesunds-fk-tromso
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-23-aalesunds-fk-strindheim
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-30-nessegutten-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-10-06-aalesunds-fk-lyn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1967-10-08-aalesunds-fk-falken
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Falken spilte ikke i 3. divisjon
+      Møre i 1967. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-10-15-falken-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Falken spilte ikke i 3. divisjon
+      Møre i 1967. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1978-10-08-neset-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Neset spilte ikke i 3. divisjon
+      Møre i 1978. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1978
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1978-10-15-aalesunds-fk-neset
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Neset spilte ikke i 3. divisjon
+      Møre i 1978. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1978
+        page: "12"
+        fields:
+          - table

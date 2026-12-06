@@ -27,8 +27,8 @@ Dette er en evaluering, ikke en innhøsting: ingen data er endret.
    2010–2026. For 1914–2009 finnes 33 personer med spillerrolle. Hvem som spilte for
    klubben i 95 av 112 år kan ikke besvares.
 6. **Kvaliteten på det som står er god, men jeg fant konkrete feil:** 68 seriekamper
-   og én sesongfil ligger i feil divisjon, 1996-sesongen har 10 mål for lite, NM 2010
-   og Superfinalen 2010 mangler, og kvartfinalen i 2019 mangler ekstraomganger og
+   og én sesongfil ligger i feil divisjon, sluttabellen for 1996 har gale måltall,
+   NM 2010 og Superfinalen 2010 mangler, og kvartfinalen i 2019 mangler ekstraomganger og
    straffer. Se kapittel 5.
 7. **Fortellingslaget er tomt.** 0 egne kampreferat. 494 kamper har lenke til
    avisreferat hos Nasjonalbiblioteket, ingen etter 1999.
@@ -218,18 +218,20 @@ Følgen i dag: Moss–AaFK 8–0 i 1976 vises som en 3.-divisjonskamp, sesongsid
 serier, tabellen kobles ikke til kampene, og sesongene framstår som dårligere dekket
 enn de er. Rettingen er mekanisk og bør gjøres før noe annet i denne perioden.
 
-### 5.3 Feil: 1996 mangler ti mål
+### 5.3 Feil: sluttabellen for 1996 har gale måltall
 
-Sesongen står som komplett, og alle 22 kampene er `confirmed`. Kampene summerer til
-32–24. Sluttabellen sier 42–23, og tabellen går opp internt (448 mål for og mot i
-hele avdelingen). Seire, uavgjort og tap stemmer, så feilen ligger i sifrene i
-enkeltresultater fra fotball.no, ikke i utfallene. Kildekartet advarte om nettopp
-dette for NFFs eldre importer. Avisreferatene som allerede er lenket for 1996, kan
-avgjøre hvilke kamper det gjelder.
+Kampene summerer til 32–24 for AaFK. Tabellen arkivet hentet fra fotball.no sa 42–23.
+Kontroll mot RSSSF kamp for kamp viser at **kampene er riktige og tabellen feil**:
+RSSSF har de samme 22 resultatene og oppgir 32–24 i sin tabell. fotball.no-tabellen
+har også feil for Bryne (44–51 mot RSSSFs 45–41). At avdelingen likevel gikk opp i sum
+(448 mål for og mot), var en tilfeldighet. Kildekartet advarte om feil i NFFs eldre
+importer, og her traff det tabellen, ikke kampene.
 
-Det er også grunn til å gjøre samme kontroll per motstander for de andre
-fotball.no-sesongene. Totalsummen kan stemme selv om to kamper har feil som
-opphever hverandre.
+Samme kontroll er kjørt for de andre fotball.no-sesongene RSSSF har enkeltresultater
+for: 1991, 1992, 1993, 1995, 1999 og 2000. Alle resultatene stemmer. Eneste avvik er
+datoen for AaFK–Åsane i 1996 (arkivet 1. september, RSSSF 31. august), og at RSSSF
+mangler én kamp i 1992. For 1982–1990 har RSSSF bare tabeller, så der er
+tabellsummen fortsatt eneste kontroll.
 
 ### 5.4 Mangler i enkeltkamper
 
@@ -582,10 +584,11 @@ Rekkefølgen er etter utbytte per arbeidstime. Tallene på utbytte er mine ansla
 Ingen ny kilde trengs. Alt er funnet i kapittel 5.
 
 - Flytt 68 seriekamper og 1988-sesongfila til riktig divisjon.
-- Finn de ti manglende målene i 1996 i avisreferatene som alt er lenket.
+- Rett måltallene i 1996-tabellen etter RSSSF.
 - Før inn ekstraomganger og straffer i kvartfinalen 2019.
 - Gå gjennom de 108 dublettfunnene og de 40 resultatkonfliktene.
-- Kontroller de 14 fotball.no-sesongene per motstander mot tabellen, ikke bare i sum.
+- Kontroller fotball.no-sesongene 1982–1990 per motstander mot avisreferatene. For
+  1991–2000 er det gjort mot RSSSF uten funn.
 
 ### Steg 1: Hent det RSSSF har og arkivet ikke har tatt
 
