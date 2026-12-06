@@ -1,5 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { readNewspaperBlocks, selectReportWindow, type NewspaperBlock } from "../src/adapters/nb-newspaper-blocks.js";
+import { compareFacts, factBoxAgainstMatch, readFactBox } from "../src/adapters/nb-newspaper-fact-box.js";
+import { buildIssueSearchUrl, findOpponentNewspaper, openIssues, OPPONENT_NEWSPAPERS, rankPages, type OpenIssue } from "../src/adapters/nb-newspaper-issues.js";
 import {
   ARTICLE_QUESTIONS,
   askableBlocks,
@@ -7,6 +9,7 @@ import {
   blockQuestions,
   compareWithLabel,
   decideReport,
+  fewestPeople,
   isBareHit,
   matchState,
   nameCandidates,
@@ -121,14 +124,20 @@ describe("det modellen blir spurt om", () => {
     expect(askableBlocks(blocks).map((entry) => entry.index)).toEqual([2]);
   });
 
-  it("stiller fire spørsmål om referatet og tre per navn, ett forhold i hvert", () => {
+  it("stiller fem spørsmål om referatet og tre per navn, ett forhold i hvert", () => {
     const names: NameCandidate[] = [{ name: "Skarbøvik", mentions: 3 }, { name: "Nygård", mentions: 5 }];
     const questions = reportQuestions(match, names);
-    expect(Object.keys(questions)).toHaveLength(4 + 3 * names.length);
+    expect(Object.keys(questions)).toHaveLength(5 + 3 * names.length);
     expect(questions[scoredKey(0)]!.instructions).toBe("Sier `referat` at Skarbøvik scoret mål for Aalesund i denne kampen?");
     expect(questions[playedKey(1)]!.criteria!.false).toContain("Selbak");
     expect(questions[personKey(1)]!.instructions).toContain("Nygård");
     for (const question of Object.values(questions)) expect(question.type).toBe("noul");
+  });
+
+  it("spør om resultatet som mål per lag, ikke som en stilling med rekkefølge", () => {
+    const question = reportQuestions(match, [])[ARTICLE_QUESTIONS.annetResultat]!;
+    expect(question.instructions).toBe("Sier `referat` at kampen endte med et annet resultat enn at Aalesund scoret 6 mål og Selbak scoret 3 mål?");
+    expect(question.criteria!.false).toContain("sier ikke hva kampen endte med");
   });
 });
 
@@ -150,6 +159,33 @@ describe("navn som kandidater", () => {
   it("slår genitiven sammen med grunnformen når begge står i teksten", () => {
     const names = nameCandidates(text, ["Aalesund", "Selbak"]);
     expect(names.filter((entry) => /Melsæther/.test(entry.name))).toEqual([{ name: "Melsæther", mentions: 2 }]);
+  });
+
+  it("leser fornavn og etternavn som ett navn, og etternavnet alene som samme mann", () => {
+    const report = "Aalesund tok ledelsen da Rune Sunde scoret etter et kvarter. Senere var Sunde nær ved å øke, og 80. min.: Stig Kavli 0-2 Spillerbytte: ingen.";
+    expect(nameCandidates(report, ["Aalesund", "KFK"])).toEqual([{ name: "Rune Sunde", mentions: 2 }, { name: "Stig Kavli", mentions: 1 }]);
+  });
+
+  it("tar med initialen i navnet og korte etternavn", () => {
+    const report = "Det ble mål ved John H. Aam, og like etter var Aam frampå igjen.";
+    expect(nameCandidates(report, ["Aalesund"])).toEqual([{ name: "John H. Aam", mentions: 2 }]);
+  });
+
+  it("lar etternavnet stå alene når to brødre deler det", () => {
+    const report = "Først scoret Steinar Nedregård, så la Karsten Nedregård på, og til slutt ble det mål ved Nedregård.";
+    expect(nameCandidates(report, ["Aalesund"]).map((entry) => entry.name).sort()).toEqual(["Karsten Nedregård", "Nedregård", "Steinar Nedregård"]);
+  });
+
+  it("holder forkortelser og sammensetninger med klubbnavn utenfor", () => {
+    const report = "Det var den tidligere Lyn-spilleren som avgjorde for AFK, mens KFK og Glimt-forsvaret så på at Kavli scoret.";
+    expect(nameCandidates(report, ["Aalesund"]).map((entry) => entry.name)).toEqual(["Kavli"]);
+  });
+
+  it("teller navn som kan være samme mann som én", () => {
+    expect(fewestPeople(["Bobo Aam", "John H. Aam", "Stig Kavli"])).toBe(2);
+    expect(fewestPeople(["Hollevik", "Jørgen", "Langva"])).toBe(3);
+    expect(fewestPeople(["Jørgen Hollevik", "Hollevik", "Jørgen"])).toBe(1);
+    expect(fewestPeople([])).toBe(0);
   });
 
   const registry: RegistryPerson[] = [
@@ -175,6 +211,111 @@ describe("navn som kandidater", () => {
       "karl-ingebrigtsen:aktiv_spiller_i_perioden",
       "irma-ingebrigtsen:navnelikhet",
     ]);
+  });
+});
+
+describe("navn med fornavn mot personregisteret", () => {
+  const registry: RegistryPerson[] = [
+    { id: "olav-skarbovik", name: "Olav Skarbøvik", names: [], playerFrom: 1929, playerTo: 1938 },
+    { id: "reidar-skarbovik", name: "Reidar Skarbøvik", names: [], playerFrom: 1933, playerTo: 1952 },
+    { id: "john-harald-aam", name: "John Harald Aam", names: [], playerFrom: 1980, playerTo: 1984 },
+  ];
+
+  it("foreslår bare broren avisa navngir når fornavnet står på trykk", () => {
+    expect(suggestPeople("Reidar Skarbøvik", 1951, registry).map((entry) => entry.personId)).toEqual(["reidar-skarbovik"]);
+  });
+
+  it("finner personen selv om avisa bruker initial for mellomnavnet", () => {
+    expect(suggestPeople("John H. Aam", 1982, registry).map((entry) => entry.personId)).toEqual(["john-harald-aam"]);
+  });
+
+  it("foreslår ingen når fornavnet ikke stemmer", () => {
+    expect(suggestPeople("Bobo Aam", 1982, registry)).toEqual([]);
+  });
+});
+
+describe("faktaboksen lest av kode", () => {
+  const away = { isHome: false, aafkGoals: 2, opponentGoals: 0 };
+
+  it("leser navnet foran stillingen, med minutt, pause, tilskuere og dommer", () => {
+    const box = readFactBox("Kampfakta: KFK-Aalesund 0-2 (0-1 ) 800 tilskuere 15. min.: John H. Aam 0-1 80. min.: Stig Kavli 0-2 Spillerbytte: Bjørn Hatlø 60 min. for Tore Kristoffersen. Dommer: Leif Henriksen, Hamar, god.")!;
+    expect(box).toMatchObject({ fullTime: [0, 2], halfTime: [0, 1], attendance: 800, referee: "Leif Henriksen", complete: true });
+    expect(box.goals).toEqual([
+      { score: [0, 1], side: "second", scorer: "John H. Aam", minute: 15 },
+      { score: [0, 2], side: "second", scorer: "Stig Kavli", minute: 80 },
+    ]);
+  });
+
+  it("leser navnet etter stillingen, med minuttet i parentes", () => {
+    const box = readFactBox("Aalesund-CFK 0-4 (0-2) Kråmyra stadion 300 tilskuere Mål: 0-1 Øyvind Leonhardsen (18), 0-2 Leonhardsen (35), 0-3 Ola Lyngvær (68), 0-4 Leonhardsen (84). Dommer: Carl Petter Carlsen, Herd.")!;
+    expect(box.goals.map((goal) => `${goal.scorer} ${goal.minute}`)).toEqual(["Øyvind Leonhardsen 18", "Leonhardsen 35", "Ola Lyngvær 68", "Leonhardsen 84"]);
+    expect(box).toMatchObject({ attendance: 300, referee: "Carl Petter Carlsen", complete: true });
+  });
+
+  it("tar ikke ledeteksten etter siste mål med i navnet", () => {
+    const box = readFactBox("Moss FK - Aalesund FK 2-0(1-0) Melløs Stadion 2060 tilskuere Scoringer: 14. min : 1-0 Ole Johnny Henriksen 68. min: 2-0 Einar Aas Banens beste: Ole Johnny Henriksen")!;
+    expect(box.goals.map((goal) => goal.scorer)).toEqual(["Ole Johnny Henriksen", "Einar Aas"]);
+    expect(box.attendance).toBe(2060);
+  });
+
+  it("sier at målrekka har hull når en stilling mangler", () => {
+    const box = readFactBox("KFK-Aalesund 1-2 (0-1) 500 tilskuere 0-1 Rune Sunde (12), 1-2 Stig Kavli (80).")!;
+    expect(box.complete).toBe(false);
+    expect(box.goals).toHaveLength(1);
+  });
+
+  it("leser ikke to tilfeldige tallpar som resultat og pause", () => {
+    expect(readFactBox("Laget vant 2-1 (3-0 i forrige kamp) og er nå på topp.")).toBeUndefined();
+    expect(readFactBox("Et referat uten tall i det hele tatt.")).toBeUndefined();
+  });
+
+  it("finner Aalesunds mål av tallene, ikke av rekkefølgen lagene står i", () => {
+    const box = readFactBox("KFK-Aalesund 0-2 (0-1) 800 tilskuere 15. min.: John H. Aam 0-1 80. min.: Stig Kavli 0-2 Dommer: Leif Henriksen.")!;
+    const facts = factBoxAgainstMatch(box, away);
+    expect(facts).toMatchObject({ agreesWithArchive: true, complete: true, aafkScorers: ["John H. Aam", "Stig Kavli"], opponentGoals: [], halfTime: { aafk: 1, opponent: 0 } });
+    // Samme boks der avisa har satt bortelaget først.
+    expect(factBoxAgainstMatch(readFactBox("Aalesund-KFK 2-0 (1-0) 15. min.: John H. Aam 1-0 80. min.: Stig Kavli 2-0")!, away).aafkScorers).toEqual(["John H. Aam", "Stig Kavli"]);
+  });
+
+  it("fordeler ingen mål når boksen og arkivet er uenige om resultatet", () => {
+    const box = readFactBox("CFK-Aalesund 2-4 (1-1) 0-1 Nedregård (15), 1-1 Wiik (20)")!;
+    expect(factBoxAgainstMatch(box, { isHome: false, aafkGoals: 1, opponentGoals: 0 })).toMatchObject({ agreesWithArchive: false, complete: false, aafkScorers: [] });
+  });
+
+  it("skiller det som er nytt fra det som bekrefter og det som avviker", () => {
+    const facts = factBoxAgainstMatch(readFactBox("KFK-Aalesund 0-2 (0-1) 800 tilskuere 15. min.: John H. Aam 0-1 80. min.: Stig Kavli 0-2 Dommer: Leif Henriksen.")!, away);
+    expect(compareFacts(facts, { halfTime: { aafk: 1, opponent: 0 }, attendance: 750, referee: "Henriksen" })).toEqual([
+      { field: "halfTime", outcome: "confirms", printed: "1–0", archive: "1–0" },
+      { field: "attendance", outcome: "differs", printed: "800", archive: "750" },
+      { field: "referee", outcome: "confirms", printed: "Leif Henriksen", archive: "Henriksen" },
+    ]);
+    expect(compareFacts(facts, {}).map((row) => row.outcome)).toEqual(["new", "new", "new"]);
+  });
+});
+
+describe("motstanderens avis", () => {
+  const issue = (issued: string): OpenIssue => ({ id: `id-${issued}`, urn: `urn-${issued}`, issued });
+
+  it("leter i fire dager etter kampen, ikke på kampdagen", () => {
+    const url = new URL(buildIssueSearchUrl("Tidens krav", "1982-05-31"));
+    expect(url.searchParams.getAll("filter")).toEqual(["mediatype:aviser", "api_title:Tidens krav", "date:[19820601 TO 19820604]"]);
+  });
+
+  it("tar bare med utgaver alle kan lese, eldste først", () => {
+    const item = (issued: string, viewability: string) => ({ id: issued, accessInfo: { viewability }, metadata: { identifiers: { urn: `urn-${issued}` }, originInfo: { issued } } });
+    expect(openIssues([item("19820602", "ALL"), item("19820601", "NONE"), item("19820531", "ALL")]).map((entry) => entry.issued)).toEqual(["1982-05-31", "1982-06-02"]);
+  });
+
+  it("leser referatet dagen etter før oppfølgingen med flere treff dagen etter der", () => {
+    const hits = (entry: OpenIssue, pageNumber: string, count: number) => Array.from({ length: count }, () => ({ issue: entry, pageNumber }));
+    const ranked = rankPages([...hits(issue("1982-06-02"), "6", 11), ...hits(issue("1982-06-01"), "7", 9), ...hits(issue("1982-06-01"), "1", 2), ...hits(issue("1982-06-01"), "8", 4)]);
+    expect(ranked.map((page) => `${page.issue.issued} s. ${page.page}`)).toEqual(["1982-06-01 s. 7", "1982-06-01 s. 8", "1982-06-02 s. 6", "1982-06-01 s. 1"]);
+  });
+
+  it("kjenner avisa igjen uansett store og små bokstaver, og har en kontrollert kamp for hver", () => {
+    expect(findOpponentNewspaper("TIDENS KRAV")?.town).toBe("Kristiansund");
+    expect(findOpponentNewspaper("Sunnmørsposten")).toBeUndefined();
+    for (const newspaper of OPPONENT_NEWSPAPERS) expect(newspaper.verifiedOn).toMatch(/^\d{4}-\d{2}-\d{2}-/);
   });
 });
 
@@ -207,6 +348,7 @@ describe("beslutningen i kode", () => {
       [ARTICLE_QUESTIONS.navngirMaalscorer]: 0.95,
       [ARTICLE_QUESTIONS.harLagoppstilling]: 0.05,
       [ARTICLE_QUESTIONS.navnErSkadet]: 0.2,
+      [ARTICLE_QUESTIONS.annetResultat]: 0.04,
       [personKey(0)]: 0.97, [scoredKey(0)]: 0.96, [playedKey(0)]: 0.9,
       [personKey(1)]: 0.97, [scoredKey(1)]: 0.95, [playedKey(1)]: 0.91,
       [personKey(2)]: 0.97, [scoredKey(2)]: 0.03, [playedKey(2)]: 0.04,
@@ -259,6 +401,48 @@ describe("beslutningen i kode", () => {
     expect(decision.players.map((entry) => entry.name)).toEqual(["Skarbøvik", "Langva"]);
   });
 
+  it("stopper når avisa sier et annet resultat enn arkivet", () => {
+    const decision = decideReport(match, names, answers({ [ARTICLE_QUESTIONS.annetResultat]: 0.94 }), noSuggestions);
+    expect(decision.status).toBe("needs_review");
+    expect(decision.flags).toContain("result_conflict");
+  });
+
+  it("sier fra om et uavklart resultat uten å stoppe kandidatene", () => {
+    const decision = decideReport(match, names, answers({ [ARTICLE_QUESTIONS.annetResultat]: 0.5 }), noSuggestions);
+    expect(decision.status).toBe("candidates");
+    expect(decision.flags).toContain("unsettled_result");
+  });
+
+  it("teller to navn på samme mann som én målscorer", () => {
+    const doubled: NameCandidate[] = [{ name: "Bobo Aam", mentions: 2 }, { name: "John H. Aam", mentions: 1 }];
+    const nouls = answers({ [scoredKey(1)]: 0.96 });
+    expect(decideReport({ ...match, aafkGoals: 1 }, doubled, nouls, noSuggestions).flags).not.toContain("more_scorers_than_goals");
+  });
+
+  it("merker kampen som bekreftet når faktaboksen og modellen gir samme målscorere", () => {
+    const facts = { complete: true, agreesWithArchive: true, aafkScorers: ["Olav Skarbøvik", "Langva"] };
+    const decision = decideReport(match, names, answers(), noSuggestions, facts);
+    expect(decision.status).toBe("candidates");
+    expect(decision.flags).toContain("factbox_confirms");
+  });
+
+  it("stopper når faktaboksen har en målscorer modellen ikke fant", () => {
+    const facts = { complete: true, agreesWithArchive: true, aafkScorers: ["Skarbøvik", "Langva", "Hanne"] };
+    const decision = decideReport(match, names, answers(), noSuggestions, facts);
+    expect(decision.status).toBe("needs_review");
+    expect(decision.flags).toContain("factbox_disagrees");
+  });
+
+  it("bruker ikke en faktaboks med hull som fasit", () => {
+    const facts = { complete: false, agreesWithArchive: true, aafkScorers: ["Hanne"] };
+    expect(decideReport(match, names, answers(), noSuggestions, facts).flags).toEqual(["fewer_scorers_than_goals"]);
+  });
+
+  it("stopper når faktaboksen har et annet resultat enn arkivet", () => {
+    const facts = { complete: false, agreesWithArchive: false, aafkScorers: [] };
+    expect(decideReport(match, names, answers(), noSuggestions, facts).flags).toContain("result_conflict");
+  });
+
   it("feiler høyt når et svar mangler, i stedet for å lese det som nei", () => {
     const incomplete = answers();
     incomplete.delete(scoredKey(0));
@@ -271,7 +455,7 @@ describe("sammenligning med fasit", () => {
     const names: NameCandidate[] = [{ name: "Hollevik", mentions: 4 }, { name: "Jørgen", mentions: 3 }, { name: "Gåseide", mentions: 1 }];
     const nouls = new Map(Object.entries({
       [ARTICLE_QUESTIONS.erReferat]: 0.98, [ARTICLE_QUESTIONS.navngirMaalscorer]: 0.9,
-      [ARTICLE_QUESTIONS.harLagoppstilling]: 0.1, [ARTICLE_QUESTIONS.navnErSkadet]: 0.1,
+      [ARTICLE_QUESTIONS.harLagoppstilling]: 0.1, [ARTICLE_QUESTIONS.navnErSkadet]: 0.1, [ARTICLE_QUESTIONS.annetResultat]: 0.1,
       [personKey(0)]: 0.9, [scoredKey(0)]: 0.9, [playedKey(0)]: 0.9,
       [personKey(1)]: 0.9, [scoredKey(1)]: 0.9, [playedKey(1)]: 0.9,
       [personKey(2)]: 0.9, [scoredKey(2)]: 0.9, [playedKey(2)]: 0.9,

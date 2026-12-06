@@ -8,7 +8,7 @@
  * stående, fordi et navn lest feil blir en person som aldri har spilt.
  *
  * Her er arbeidet delt slik at den feilen ikke kan oppstå. Koden finner hvert
- * ord i referatet som kan være et etternavn. Jev svarer ja eller nei per navn:
+ * navn i referatet. Jev svarer ja eller nei per navn:
  * sier teksten at denne spilleren scoret for Aalesund? Koden kopierer navnet
  * bokstav for bokstav fra avisa og slår det opp i personregisteret. Modellen
  * velger blant det som står der; den kan ikke finne på noe.
@@ -189,6 +189,10 @@ const NOT_A_NAME = new Set([
   // Småord som får stor forbokstav når OCR-en mister punktumet foran dem.
   "han", "hun", "det", "den", "der", "men", "som", "har", "var", "til", "fra", "med", "ved", "for", "paa", "på",
   "efter", "etter", "like", "litt", "spillet", "kampen", "ballen", "omgangen", "laget", "dommer", "dommeren", "mål",
+  "ikke", "inn", "igjen", "også", "ingen", "jeg", "her", "hva", "nei",
+  // Ledetekster i faktabokser. De står rett etter et navn, og uten dem her
+  // ble «Stig Kavli Spillerbytte» lest som én mann.
+  "kampfakta", "scoringer", "tilskuere", "stadion", "banens", "beste", "spillerbytte", "spillerbytter", "bytter", "gult", "gule", "rødt", "røde", "kort", "advarsler",
 ]);
 
 export interface NameCandidate {
@@ -199,7 +203,7 @@ export interface NameCandidate {
 }
 
 /**
- * Hvert ord i referatet som kan være et etternavn.
+ * Hvert navn i referatet som kan være en spiller.
  *
  * Regelen er laget for å ta med for mye, ikke for lite: et ord med stor
  * forbokstav som minst én gang står midt i en setning. Stedsnavn,
@@ -207,41 +211,116 @@ export interface NameCandidate {
  * spilte for Aalesund er nettopp det modellen skal svare på. Det koden kan
  * avgjøre alene er hva som umulig er et personnavn: klubbnavn, ukedager og
  * ord som bare står først i en setning.
+ *
+ * ## Fornavn og etternavn er ett navn
+ *
+ * Sunnmørsposten skriver «Skarbøvik» til lesere som kjenner laget.
+ * Motstanderens avis skriver «Rune Sunde», fordi leserne ikke gjør det. Da
+ * første utgave av piloten leste Tidens Krav, ble «Rune» og «Sunde» to
+ * målscorere for ett mål. Navn som står rett etter hverandre leses derfor som
+ * ett, og «Sunde» alene senere i teksten telles til samme mann.
+ *
+ * Det gjelder bare når det er entydig. Står både Steinar og Karsten Nedregård
+ * i referatet, er «Nedregård» alene et tredje navn: koden vet ikke hvem av
+ * brødrene avisa mener, og skal ikke late som.
  */
 export function nameCandidates(text: string, exclude: string[], limit = 40): NameCandidate[] {
   const excluded = new Set([...exclude.flatMap((name) => normalizeName(name).split(" ")), ...NOT_A_NAME]);
-  const counts = new Map<string, { name: string; mentions: number; midSentence: boolean; first: number }>();
+  const longExcluded = [...excluded].filter((word) => word.length >= 5);
+  const words: Array<{ key: string; raw: string; start: number; end: number; midSentence: boolean }> = [];
 
   for (const match of text.matchAll(/\p{Lu}[\p{L}'’-]{2,}/gu)) {
     const raw = match[0].replace(/['’-]+$/u, "");
     const key = normalizeName(raw);
-    if (key.length < 3 || excluded.has(key) || excluded.has(stripGenitive(key))) continue;
-    if ([...excluded].some((word) => word.length >= 5 && key.startsWith(word))) continue;
-
+    // Lengden måles på trykk: «Aam» og «Aas» er navn, selv om de sammenlignes
+    // som «åm» og «ås». Ord i bare store bokstaver er forkortelser og titler.
+    if (raw.length < 3 || raw === raw.toUpperCase()) continue;
+    // «Lyn-spilleren» og «Glimt-forsvaret» er en klubb og et fellesnavn. Et
+    // dobbeltnavn har stor bokstav etter bindestreken: «Ole-Johnny».
+    if (/-\p{Ll}/u.test(raw)) continue;
+    if (excluded.has(key) || excluded.has(stripGenitive(key))) continue;
+    if (longExcluded.some((word) => key.startsWith(word))) continue;
     const before = text.slice(Math.max(0, match.index - 3), match.index);
-    const midSentence = match.index > 0 && !/[.!?:»«"”“—–-]\s*$/u.test(before);
-    const entry = counts.get(key) ?? { name: raw, mentions: 0, midSentence: false, first: match.index };
+    words.push({
+      key,
+      raw,
+      start: match.index,
+      end: match.index + raw.length,
+      // Kolon regnes ikke som setningsslutt: «80. min.: Stig Kavli» og
+      // «Dommer: Leif Henriksen» er der fornavnene står i en faktaboks.
+      midSentence: match.index > 0 && !/[.!?»«"”“—–-]\s*$/u.test(before),
+    });
+  }
+
+  // «Melsæthers» og «Melsæther» er samme mann. Genitiven leses som grunnformen
+  // når begge står i teksten; ellers beholdes ordet som det står.
+  const seen = new Set(words.map((word) => word.key));
+  const baseOf = (key: string) => (seen.has(stripGenitive(key)) ? stripGenitive(key) : key);
+  const printed = new Map<string, string>();
+  const midSentence = new Set<string>();
+  for (const word of words) {
+    const base = baseOf(word.key);
+    if (word.key === base && !printed.has(base)) printed.set(base, word.raw);
+    if (word.midSentence) midSentence.add(base);
+  }
+  const usable = words.filter((word) => midSentence.has(baseOf(word.key)));
+
+  const names = new Map<string, { parts: string[]; name: string; mentions: number; first: number }>();
+  for (let at = 0; at < usable.length;) {
+    let last = at;
+    // Tre ledd rekker til «Ole Johnny Henriksen». Mellom leddene tåles bare
+    // mellomrom og initialer, som i «John H. Aam»; et komma skiller to spillere.
+    while (last + 1 < usable.length && last - at < 2 && /^\s+(?:\p{Lu}\.\s*){0,2}$/u.test(text.slice(usable[last]!.end, usable[last + 1]!.start))) last += 1;
+    const chain = usable.slice(at, last + 1);
+    const parts = chain.map((word) => baseOf(word.key));
+    const id = parts.join(" ");
+    const final = chain.at(-1)!;
+    const entry = names.get(id) ?? {
+      parts,
+      name: `${text.slice(chain[0]!.start, final.start)}${printed.get(parts.at(-1)!) ?? final.raw}`.replace(/\s+/g, " "),
+      mentions: 0,
+      first: chain[0]!.start,
+    };
     entry.mentions += 1;
-    entry.midSentence ||= midSentence;
-    counts.set(key, entry);
+    names.set(id, entry);
+    at = last + 1;
   }
 
-  // «Melsæthers» og «Melsæther» er samme mann. Genitiven slås sammen med
-  // grunnformen når begge står i teksten; ellers beholdes ordet som det står.
-  for (const [key, entry] of counts) {
-    const stem = stripGenitive(key);
-    const base = stem !== key ? counts.get(stem) : undefined;
-    if (!base) continue;
-    base.mentions += entry.mentions;
-    base.midSentence ||= entry.midSentence;
-    counts.delete(key);
+  for (const [id, entry] of names) {
+    if (entry.parts.length > 1) continue;
+    const full = [...names.values()].filter((other) => other.parts.length > 1 && other.parts.includes(id));
+    if (full.length !== 1) continue;
+    full[0]!.mentions += entry.mentions;
+    full[0]!.first = Math.min(full[0]!.first, entry.first);
+    names.delete(id);
   }
 
-  return [...counts.values()]
-    .filter((entry) => entry.midSentence)
+  return [...names.values()]
     .sort((left, right) => right.mentions - left.mentions || left.first - right.first)
     .slice(0, limit)
     .map(({ name, mentions }) => ({ name, mentions }));
+}
+
+/**
+ * Det laveste antallet mennesker en liste med navn kan være.
+ *
+ * «John H. Aam», «Bobo Aam» og «Aam» kan være én mann, og «Hollevik» og
+ * «Jørgen Hollevik» likeså. Navn som deler et ledd telles derfor som én når
+ * målscorerne regnes mot antall mål. Tellingen er en nedre grense: er den
+ * høyere enn antall mål, kan ikke alle ha scoret, uansett hvem som er hvem.
+ */
+export function fewestPeople(names: string[]): number {
+  const groups: Array<Set<string>> = [];
+  for (const name of names) {
+    const parts = new Set(normalizeName(name).split(" ").filter((part) => part.length >= 2).map(stripGenitive));
+    const shared = groups.filter((group) => [...parts].some((part) => group.has(part)));
+    for (const group of shared) {
+      for (const part of group) parts.add(part);
+      groups.splice(groups.indexOf(group), 1);
+    }
+    groups.push(parts);
+  }
+  return groups.length;
 }
 
 function stripGenitive(key: string): string {
@@ -253,10 +332,11 @@ export const ARTICLE_QUESTIONS = {
   navngirMaalscorer: "navngirMaalscorer",
   harLagoppstilling: "harLagoppstilling",
   navnErSkadet: "navnErSkadet",
+  annetResultat: "annetResultat",
 } as const;
 
 /**
- * Andre kall: fire spørsmål om referatet og tre per navn.
+ * Andre kall: fem spørsmål om referatet og tre per navn.
  *
  * Alle går i samme kall fordi de deler samme tekst. Navnespørsmålene stilles
  * også når referatet kanskje ikke er et referat; koden leser dem bare når
@@ -296,6 +376,18 @@ export function reportQuestions(match: ReportMatch, names: NameCandidate[]): Rec
         false: "Navnene står med vanlig stavemåte og kan leses uten tvil.",
       },
     },
+    // Fire av de første tjueen referatene motsa resultatet arkivet har, og alle
+    // fire ble funnet ved at et menneske leste teksten. Spørsmålet nevner mål
+    // per lag og ikke «2–4», fordi avisa skriver vinneren først og arkivet
+    // hjemmelaget først.
+    [ARTICLE_QUESTIONS.annetResultat]: {
+      type: "noul",
+      instructions: `Sier \`referat\` at kampen endte med et annet resultat enn at Aalesund scoret ${match.aafkGoals} mål og ${match.opponent} scoret ${match.opponentGoals} mål?`,
+      criteria: {
+        true: `Teksten oppgir sluttresultatet, og det er ikke ${match.aafkGoals} mål til Aalesund og ${match.opponentGoals} mål til ${match.opponent}.`,
+        false: `Teksten oppgir at Aalesund scoret ${match.aafkGoals} og ${match.opponent} scoret ${match.opponentGoals}, eller sier ikke hva kampen endte med.`,
+      },
+    },
   };
 
   for (const [index, { name }] of names.entries()) {
@@ -306,7 +398,7 @@ export function reportQuestions(match: ReportMatch, names: NameCandidate[]): Rec
       type: "noul",
       instructions: `Er ${name} navnet på en person i \`referat\`?`,
       criteria: {
-        true: `${name} er et fornavn, etternavn eller kallenavn på et menneske som omtales.`,
+        true: `${name} er navnet eller kallenavnet på et menneske som omtales.`,
         false: `${name} er en klubb, et sted, en avis eller et annet ord som ikke er et menneske.`,
       },
     };
@@ -360,15 +452,21 @@ export interface PersonSuggestion {
 export function suggestPeople(name: string, year: number, registry: RegistryPerson[]): PersonSuggestion[] {
   const key = normalizeName(name);
   const stem = stripGenitive(key);
+  const printed = key.split(" ");
   const suggestions: PersonSuggestion[] = [];
 
   for (const person of registry) {
-    const forms = [person.name, ...person.names].flatMap((form) => {
+    const matches = [person.name, ...person.names].some((form) => {
       const words = normalizeName(form).split(" ");
+      const full = words.join(" ");
+      if (full === key || full === stem) return true;
       // Avisa bruker etternavn, fornavn («Jørgen») eller kallenavn («Klakken»).
-      return [words.join(" "), words.at(-1)!, words[0]!];
+      if (printed.length === 1) return words.at(-1) === key || words.at(-1) === stem || words[0] === key;
+      // Med både fornavn og etternavn på trykk må begge stemme. «Reidar
+      // Skarbøvik» er ikke Olav, selv om etternavnet er det samme.
+      return words[0] === printed[0] && (words.at(-1) === printed.at(-1) || words.at(-1) === stripGenitive(printed.at(-1)!));
     });
-    if (!forms.includes(key) && !forms.includes(stem)) continue;
+    if (!matches) continue;
 
     const active = person.playerFrom !== undefined
       && year >= person.playerFrom
@@ -399,6 +497,10 @@ export type ReportFlag =
   | "scorer_not_aafk_player"
   | "fewer_scorers_than_goals"
   | "names_damaged"
+  | "result_conflict"
+  | "factbox_disagrees"
+  | "unsettled_result"
+  | "factbox_confirms"
   | "lineup_listed";
 
 export interface ScorerCandidate {
@@ -413,7 +515,7 @@ export interface ScorerCandidate {
 export interface ReportDecision {
   status: ReportStatus;
   flags: ReportFlag[];
-  article: { isReport: number; namesScorer: number; hasLineup: number; namesDamaged: number };
+  article: { isReport: number; namesScorer: number; hasLineup: number; namesDamaged: number; otherResult: number };
   /** Spillere teksten sier scoret for Aalesund. */
   goalscorers: ScorerCandidate[];
   /** Navn der scoringsspørsmålet ikke er avgjort. */
@@ -444,6 +546,7 @@ export function decideReport(
   names: NameCandidate[],
   nouls: Map<string, number>,
   suggest: (name: string) => PersonSuggestion[],
+  facts?: { complete: boolean; agreesWithArchive: boolean; aafkScorers: string[] },
 ): ReportDecision {
   const read = (key: string) => {
     const value = nouls.get(key);
@@ -455,6 +558,7 @@ export function decideReport(
     namesScorer: read(ARTICLE_QUESTIONS.navngirMaalscorer),
     hasLineup: read(ARTICLE_QUESTIONS.harLagoppstilling),
     namesDamaged: read(ARTICLE_QUESTIONS.navnErSkadet),
+    otherResult: read(ARTICLE_QUESTIONS.annetResultat),
   };
   const empty = { goalscorers: [], unsettled: [], players: [] };
 
@@ -481,12 +585,22 @@ export function decideReport(
   if (match.aafkGoals === 0 && goalscorers.length > 0) flags.push("scorer_in_scoreless_match");
   // Flere målscorere enn mål kan ikke stemme. Færre kan: én spiller kan ha
   // scoret flere, eller avisa navngir ikke alle.
-  if (match.aafkGoals > 0 && goalscorers.length > match.aafkGoals) flags.push("more_scorers_than_goals");
+  const people = fewestPeople(goalscorers.map((candidate) => candidate.name));
+  if (match.aafkGoals > 0 && people > match.aafkGoals) flags.push("more_scorers_than_goals");
   if (goalscorers.some((candidate) => verdict(candidate.played) === "no")) flags.push("scorer_not_aafk_player");
   if (verdict(article.namesDamaged) === "yes") flags.push("names_damaged");
+  // Sier avisa et annet resultat enn arkivet, er regnestykket over gjort mot
+  // feil tall, og et menneske må se på kampen før navnene.
+  if (verdict(article.otherResult) === "yes" || facts?.agreesWithArchive === false) flags.push("result_conflict");
+  // Faktaboksen er lest av kode og referatet av modellen. Når boksen er
+  // fullstendig, skal de to gi de samme målscorerne.
+  const boxed = facts?.complete && facts.agreesWithArchive ? sameScorers(facts.aafkScorers, goalscorers.map((candidate) => candidate.name)) : undefined;
+  if (boxed === false) flags.push("factbox_disagrees");
 
   const blocking = flags.length > 0;
-  if (goalscorers.length > 0 && goalscorers.length < match.aafkGoals) flags.push("fewer_scorers_than_goals");
+  if (boxed === true) flags.push("factbox_confirms");
+  if (verdict(article.otherResult) === "unsettled") flags.push("unsettled_result");
+  if (goalscorers.length > 0 && people < match.aafkGoals) flags.push("fewer_scorers_than_goals");
   if (verdict(article.hasLineup) === "yes") flags.push("lineup_listed");
 
   const status: ReportStatus = blocking
@@ -495,6 +609,18 @@ export function decideReport(
       ? "candidates"
       : "no_scorers_named";
   return { status, flags, article, goalscorers, unsettled, players };
+}
+
+/**
+ * Om to lister med navn kan være de samme menneskene.
+ *
+ * Boksen skriver «Stig Kavli» og referatet «Kavli». Hvert navn i den ene lista
+ * må dele et ledd med et navn i den andre.
+ */
+function sameScorers(left: string[], right: string[]): boolean {
+  const parts = (name: string) => normalizeName(name).split(" ").filter((part) => part.length >= 2).map(stripGenitive);
+  const covered = (from: string[], by: string[]) => from.every((name) => by.some((other) => parts(other).some((part) => parts(name).includes(part))));
+  return covered(left, right) && covered(right, left);
 }
 
 /** Fasit for ett referat, lest uavhengig av modellens svar. */
@@ -525,13 +651,16 @@ export interface LabelComparison {
  */
 export function compareWithLabel(label: ReportLabel, decision: ReportDecision): LabelComparison {
   const key = (name: string) => stripGenitive(normalizeName(name));
+  // «Jørgen Hollevik» er fasitens «Hollevik|Jørgen»: ett ledd som stemmer, holder.
+  const parts = (name: string) => [key(name), ...normalizeName(name).split(" ").map(stripGenitive)];
   const players = label.aafkScorers.map((entry) => entry.split("|").map(key));
   const found = decision.goalscorers.map((candidate) => candidate.name);
+  const isPlayer = (name: string, forms: string[]) => parts(name).some((part) => forms.includes(part));
   return {
     matchId: label.matchId,
     expected: label.aafkScorers,
     found,
-    missed: label.aafkScorers.filter((_entry, index) => !found.some((name) => players[index]!.includes(key(name)))),
-    extra: found.filter((name) => !players.some((forms) => forms.includes(key(name)))),
+    missed: label.aafkScorers.filter((_entry, index) => !found.some((name) => isPlayer(name, players[index]!))),
+    extra: found.filter((name) => !players.some((forms) => isPlayer(name, forms))),
   };
 }

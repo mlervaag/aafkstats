@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 /**
- * Pilot: målscorerkandidater fra kampreferater som allerede er koblet til en kamp.
+ * Pilot: målscorerkandidater og kampfakta fra avisreferater.
  *
- * Leser aldri annet enn avisutgaver den datoankrede løypa har koblet fra før, og
- * skriver aldri til `data/`. Resultatet er en rapport under `.cache/`.
+ * Uten `--newspaper` leses utgavene den datoankrede løypa alt har koblet til en
+ * kamp. Med `--newspaper` letes det i en annen avis, som regel motstanderens,
+ * dagene etter kampen. Ingen av delene skriver til `data/`. Resultatet er en
+ * rapport under `.cache/`.
  */
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
@@ -13,6 +15,8 @@ import { parseArgs } from "node:util";
 import { parse as parseYaml } from "yaml";
 import { dataDir, loadArchive, repoRoot } from "@aafkstats/schema/load";
 import { readNewspaperBlocks, selectReportWindow, type NewspaperBlock } from "../adapters/nb-newspaper-blocks.js";
+import { compareFacts, factBoxAgainstMatch, readFactBox, type FactBoxAgainstMatch, type FactComparison } from "../adapters/nb-newspaper-fact-box.js";
+import { findOpenIssues, findOpponentNewspaper, findReportPages, OPPONENT_NEWSPAPERS, readIssuePage } from "../adapters/nb-newspaper-issues.js";
 import { buildContentFragmentsUrl, stripSearchMarkup } from "../adapters/nb-newspaper-search.js";
 import { fetchJson, fetchText } from "../http.js";
 import { JevClient, readNoul, type JevQuestion, type JevRawResponse } from "../jev/newspaper-pilot.js";
@@ -28,6 +32,7 @@ import {
   relevantBlocks,
   reportQuestions,
   suggestPeople,
+  verdict,
   type LabelComparison,
   type RegistryPerson,
   type ReportDecision,
@@ -44,6 +49,8 @@ const parsed = parseArgs({
     match: { type: "string" },
     limit: { type: "string" },
     model: { type: "string" },
+    newspaper: { type: "string" },
+    opponent: { type: "string" },
     "dry-run": { type: "boolean" },
     "dump-text": { type: "boolean" },
     refresh: { type: "boolean" },
@@ -52,13 +59,24 @@ const parsed = parseArgs({
 });
 
 const root = repoRoot();
-const from = readYear(parsed.values.from, 1915, "--from");
-const to = readYear(parsed.values.to, 1935, "--to");
+const newspaper = parsed.values.newspaper ? findOpponentNewspaper(parsed.values.newspaper) : undefined;
+if (parsed.values.newspaper && !newspaper) {
+  throw new Error(`Ukjent avis «${parsed.values.newspaper}». Kjente: ${OPPONENT_NEWSPAPERS.map((entry) => entry.title).join(", ")}`);
+}
+const from = readYear(parsed.values.from, newspaper?.years[0] ?? 1915, "--from");
+const to = readYear(parsed.values.to, newspaper?.years[1] ?? 1935, "--to");
 const limit = parsed.values.limit === undefined ? Number.MAX_SAFE_INTEGER : readYear(parsed.values.limit, 0, "--limit", 1, 5000);
 const model = parsed.values.model ?? "jev-latest";
 const outDir = resolve(root, ".cache/jev-match-report");
 const cachePath = resolve(outDir, "answers.json");
 const labelPath = resolve(root, "packages/ingest/test/fixtures/jev-match-report-labels.yaml");
+/** Hver avis får sin egen rapport, så en kjøring ikke skriver over en annen. */
+const reportName = newspaper ? `report-${newspaper.title.toLowerCase().replace(/[^a-zæøå0-9]+/g, "-")}` : "report";
+
+/** Sider som leses per kamp før letingen gis opp. */
+const MAX_PAGES_TRIED = 3;
+const FIELD_LABEL = { halfTime: "pause", attendance: "tilskuere", referee: "dommer" } as const;
+const OUTCOME_LABEL = { confirms: "bekrefter", new: "nytt", differs: "arkivet har" } as const;
 
 interface StatusEntry {
   matchId: string;
@@ -68,7 +86,7 @@ interface StatusEntry {
   review?: { issueId?: string; urn?: string; issued?: string | Date; page?: string | number; url?: string };
 }
 
-type TextAccess = "full_page" | "search_excerpts" | "closed" | "page_missing";
+type TextAccess = "full_page" | "search_excerpts" | "closed" | "page_missing" | "no_open_issue" | "no_mention";
 
 interface MatchReport {
   matchId: string;
@@ -76,6 +94,10 @@ interface MatchReport {
   opponent: string;
   result: string;
   issue: ReportIssue & { issueId: string; url?: string };
+  /** Sidene som ble lest før denne ble valgt, når avisa er funnet ved søk. */
+  pagesTried?: string[];
+  /** Faktaboksen lest av kode, holdt opp mot arkivet. */
+  facts?: { box: FactBoxAgainstMatch; comparison: FactComparison[] };
   access: TextAccess;
   window: { anchors: number; blocks: number; kept: number; characters: number };
   names: number;
@@ -85,11 +107,30 @@ interface MatchReport {
 }
 
 const archive = await loadArchive(dataDir());
-const status = parseYaml(await readFile(resolve(root, "data/discovery/newspaper-enrichment-status.yaml"), "utf8")) as { entries: StatusEntry[] };
-const entries = status.entries
-  .filter((entry) => entry.season >= from && entry.season <= to && entry.review?.issueId && entry.review.urn && entry.review.page !== undefined)
-  .filter((entry) => !parsed.values.match || entry.matchId === parsed.values.match)
-  .slice(0, limit);
+type ArchiveMatch = (typeof archive.matches)[number];
+
+/** Kampene som skal leses: enten de med koblet utgave, eller de mot avisas egne klubber. */
+const targets: Array<{ match: ArchiveMatch; entry?: StatusEntry }> = [];
+if (newspaper) {
+  const clubIds = new Set(parsed.values.opponent ? parsed.values.opponent.split(",").map((id) => id.trim()) : newspaper.clubIds);
+  for (const match of archive.matches) {
+    const year = Number(match.date.slice(0, 4));
+    const opponentId = match.home.clubId === "aalesunds-fk" ? match.away.clubId : match.home.clubId;
+    // Uten eksakt dato er det ingen utgave å lete i, og uten resultat ingenting å regne mot.
+    if (match.status !== "played" || match.dateConfidence !== "exact" || match.home.score === null || match.away.score === null) continue;
+    if (year >= from && year <= to && clubIds.has(opponentId)) targets.push({ match });
+  }
+  targets.sort((left, right) => left.match.date.localeCompare(right.match.date));
+} else {
+  const status = parseYaml(await readFile(resolve(root, "data/discovery/newspaper-enrichment-status.yaml"), "utf8")) as { entries: StatusEntry[] };
+  for (const entry of status.entries) {
+    if (entry.season < from || entry.season > to || !entry.review?.issueId || !entry.review.urn || entry.review.page === undefined) continue;
+    const match = archive.matches.find((candidate) => candidate.id === entry.matchId);
+    if (!match) throw new Error(`Kampen ${entry.matchId} står i statusfila, men finnes ikke i arkivet`);
+    targets.push({ match, entry });
+  }
+}
+const selected = targets.filter((target) => !parsed.values.match || target.match.id === parsed.values.match).slice(0, limit);
 
 const registry: RegistryPerson[] = archive.people.map((person) => {
   const playing = person.roles.filter((role) => role.category === "player");
@@ -119,78 +160,115 @@ const answers: Record<string, JevRawResponse> = parsed.values.refresh || !exists
 const usage = { inputTokens: 0, outputTokens: 0, calls: 0, cached: 0 };
 let servedModel = model;
 
-console.log(`=== JEV / KAMPREFERAT-PILOT ${from}–${to} ===`);
-console.log(`Kamper med koblet avisutgave: ${entries.length}${parsed.values["dry-run"] ? " (tørrkjøring, ingen Jev-kall)" : ""}`);
+console.log(`=== JEV / KAMPREFERAT-PILOT ${from}–${to}${newspaper ? ` · ${newspaper.title} (${newspaper.town})` : ""} ===`);
+console.log(`Kamper: ${selected.length}${parsed.values["dry-run"] ? " (tørrkjøring, ingen Jev-kall)" : ""}`);
 
 const reports: MatchReport[] = [];
-for (const entry of entries) {
-  const report = await processEntry(entry);
+for (const target of selected) {
+  const report = target.entry ? await readLinkedIssue(target.match, target.entry) : await searchNewspaper(target.match);
   reports.push(report);
   const decision = report.decision;
   const scorers = decision ? decision.goalscorers.map((candidate) => `${candidate.name} ${percent(candidate.scored)}`).join(", ") || "–" : "–";
-  console.log(`${report.matchId} ${report.result} | ${report.access} | avsnitt ${report.window.kept}/${report.window.blocks} | navn ${report.names} | ${decision?.status ?? report.note ?? "ikke spurt"} | ${scorers}`);
+  const where = newspaper && report.issue.issued ? ` | ${report.issue.issued} s. ${report.issue.page}` : "";
+  console.log(`${report.matchId} ${report.result}${where} | ${report.access} | avsnitt ${report.window.kept}/${report.window.blocks} | navn ${report.names} | ${decision?.status ?? report.note ?? "ikke spurt"} | ${scorers}${decision?.flags.length ? ` | ${decision.flags.join(",")}` : ""}`);
 }
 
 await mkdir(outDir, { recursive: true });
 if (!parsed.values["dry-run"]) {
-  const result = { contract: "jev-match-report-pilot@1", createdAt: new Date().toISOString(), model: servedModel, from, to, usage, reports };
-  await writeFile(resolve(outDir, "report.json"), `${JSON.stringify(result, null, 2)}\n`, "utf8");
-  await writeFile(resolve(outDir, "report.md"), renderMarkdown(reports), "utf8");
+  const result = { contract: "jev-match-report-pilot@2", createdAt: new Date().toISOString(), model: servedModel, from, to, ...(newspaper ? { newspaper: newspaper.title } : {}), usage, reports };
+  await writeFile(resolve(outDir, `${reportName}.json`), `${JSON.stringify(result, null, 2)}\n`, "utf8");
+  await writeFile(resolve(outDir, `${reportName}.md`), renderMarkdown(reports), "utf8");
   console.log(`\nModell: ${servedModel}. Kall: ${usage.calls} nye, ${usage.cached} fra cache. Tokens: ${usage.inputTokens} inn, ${usage.outputTokens} ut.`);
-  console.log(`Rapport: ${resolve(outDir, "report.md")}`);
+  console.log(`Rapport: ${resolve(outDir, `${reportName}.md`)}`);
 }
 
-async function processEntry(entry: StatusEntry): Promise<MatchReport> {
-  const match = archive.matches.find((candidate) => candidate.id === entry.matchId);
-  if (!match) throw new Error(`Kampen ${entry.matchId} står i statusfila, men finnes ikke i arkivet`);
+/** Kampen slik spørsmålene og regnestykkene trenger den. */
+function describeMatch(match: ArchiveMatch, printedOpponent?: string): { reportMatch: ReportMatch; base: MatchReport } {
   const isHome = match.home.clubId === "aalesunds-fk";
   const club = archive.clubs.find((candidate) => candidate.id === (isHome ? match.away.clubId : match.home.clubId));
   const reportMatch: ReportMatch = {
     matchId: match.id,
     date: match.date,
-    opponent: club?.shortName ?? club?.name ?? entry.opponent,
-    opponentNames: opponentNameForms([entry.opponent, club?.name, club?.shortName, ...(club?.nameVariants ?? [])]),
+    opponent: club?.shortName ?? club?.name ?? printedOpponent ?? "motstanderen",
+    opponentNames: opponentNameForms([printedOpponent, club?.name, club?.shortName, ...(club?.nameVariants ?? [])]),
     isHome,
     aafkGoals: (isHome ? match.home.score : match.away.score) ?? 0,
     opponentGoals: (isHome ? match.away.score : match.home.score) ?? 0,
   };
+  return {
+    reportMatch,
+    base: {
+      matchId: match.id,
+      date: match.date,
+      opponent: reportMatch.opponent,
+      result: `${match.home.score ?? "?"}-${match.away.score ?? "?"}`,
+      issue: { newspaper: "", issued: "", page: "", issueId: "" },
+      access: "full_page",
+      window: { anchors: 0, blocks: 0, kept: 0, characters: 0 },
+      names: 0,
+    },
+  };
+}
+
+async function readLinkedIssue(match: ArchiveMatch, entry: StatusEntry): Promise<MatchReport> {
+  const { reportMatch, base } = describeMatch(match, entry.opponent);
   const review = entry.review!;
-  const issue = {
+  base.issue = {
     newspaper: review.urn!.includes("soendmoersposten") ? "Søndmørsposten" : "Sunnmørsposten",
     issued: toIsoDate(review.issued),
     page: String(review.page),
     issueId: review.issueId!,
     ...(review.url ? { url: review.url } : {}),
   };
-  const base: MatchReport = {
-    matchId: match.id,
-    date: match.date,
-    opponent: reportMatch.opponent,
-    result: `${match.home.score ?? "?"}-${match.away.score ?? "?"}`,
-    issue,
-    access: "full_page",
-    window: { anchors: 0, blocks: 0, kept: 0, characters: 0 },
-    names: 0,
-  };
-
-  const page = await readPage(review.urn!, issue.issueId, issue.page, reportMatch);
+  const page = await readPage(review.urn!, base.issue.issueId, base.issue.page, reportMatch);
   base.access = page.access;
   if (page.blocks.length === 0) return { ...base, note: page.note };
+  return readReport(match, reportMatch, base, page.blocks);
+}
 
+/**
+ * Leter etter referatet i en avis arkivet ikke har lest for kampen.
+ *
+ * De tre første sidene i rekkefølgen fra `rankPages` leses. Av dem modellen
+ * sier er et referat fra kampen, brukes den med mest tekst om kampen. Det
+ * trengs fordi siden med flest treff ikke alltid er referatet: forsiden har en
+ * henvisning på fem linjer, og 10. august 1967 trykket Tidens Krav et intervju
+ * med Clausenengens trener som nevnte Aalesund oftere enn noen annen side den
+ * uka.
+ */
+async function searchNewspaper(match: ArchiveMatch): Promise<MatchReport> {
+  const { reportMatch, base } = describeMatch(match);
+  const options = { refresh: parsed.values.refresh ?? false };
+  base.issue.newspaper = newspaper!.title;
+  const issues = await findOpenIssues(newspaper!.title, match.date, options);
+  if (issues.length === 0) return { ...base, access: "no_open_issue", note: "ingen åpen utgave dagene etter kampen" };
+  const pages = (await findReportPages(issues, options)).slice(0, MAX_PAGES_TRIED);
+  if (pages.length === 0) return { ...base, access: "no_mention", note: `${issues.length} åpne utgaver, ingen nevner Aalesund` };
+
+  const read: MatchReport[] = [];
+  const tried: string[] = [];
+  for (const page of pages) {
+    const blocks = await readIssuePage(page.issue.urn, page.page, options);
+    tried.push(`${page.issue.issued} s. ${page.page} (${page.hits} treff)`);
+    if (!blocks || blocks.length === 0) continue;
+    read.push(await readReport(match, reportMatch, {
+      ...base,
+      issue: { newspaper: newspaper!.title, issued: page.issue.issued, page: page.page, issueId: page.issue.id, url: `https://www.nb.no/items/${page.issue.id}?page=${Number(page.page) - 1}` },
+    }, blocks));
+    if (!client) break;
+  }
+  const isReport = (report: MatchReport) => report.decision !== undefined && verdict(report.decision.article.isReport) === "yes";
+  const best = read.filter(isReport).sort((left, right) => right.window.characters - left.window.characters)[0] ?? read[0];
+  return { ...(best ?? { ...base, note: "ingen av sidene kunne leses" }), pagesTried: tried };
+}
+
+async function readReport(match: ArchiveMatch, reportMatch: ReportMatch, base: MatchReport, blocks: NewspaperBlock[]): Promise<MatchReport> {
+  const issue = base.issue;
   // Vinduet rundt motstanderens navn brukes bare til tørrkjøring og tekstdump.
   // I en ekte kjøring avgjør Jev avsnitt for avsnitt; se `blockQuestions`.
-  const window = selectReportWindow(page.blocks, { opponentNames: reportMatch.opponentNames });
-  const asked = askableBlocks(page.blocks);
+  const window = selectReportWindow(blocks, { opponentNames: reportMatch.opponentNames });
+  const asked = askableBlocks(blocks);
   base.window = { anchors: window.anchors.length, blocks: asked.length, kept: window.blocks.length, characters: 0 };
-
-  if (parsed.values["dump-text"]) {
-    await mkdir(resolve(outDir, "text"), { recursive: true });
-    await writeFile(
-      resolve(outDir, "text", `${match.id}.txt`),
-      `${match.id} ${base.result} ${issue.newspaper} ${issue.issued} s. ${issue.page}\n\n${window.blocks.map((block) => `[${block.index}] ${block.text}`).join("\n\n")}\n`,
-      "utf8",
-    );
-  }
 
   const state = matchState(reportMatch, issue);
   let kept = window.blocks;
@@ -202,17 +280,46 @@ async function processEntry(entry: StatusEntry): Promise<MatchReport> {
     kept = relevantBlocks(asked, relevance);
   }
   const text = kept.map((block) => block.text).join("\n\n");
+
+  if (parsed.values["dump-text"]) {
+    await mkdir(resolve(outDir, "text"), { recursive: true });
+    await writeFile(
+      resolve(outDir, "text", `${match.id}${newspaper ? `.${reportName}` : ""}.txt`),
+      `${match.id} ${base.result} ${issue.newspaper} ${issue.issued} s. ${issue.page}\n\n${kept.map((block) => `[${block.index}] ${block.text}`).join("\n\n")}\n`,
+      "utf8",
+    );
+  }
+
   const names = nameCandidates(text, ["Aalesund", ...reportMatch.opponentNames]);
   base.window.kept = kept.length;
   base.window.characters = text.length;
   base.names = names.length;
+
+  // Faktaboksen leses av avsnittene som hører til kampen, ikke av hele siden:
+  // en side fra 1988 har bokser for fire kamper.
+  const box = readFactBox(text);
+  const facts = box ? factBoxAgainstMatch(box, reportMatch) : undefined;
+  if (facts) {
+    const side = (score: number | null | undefined, other: number | null | undefined) =>
+      (score !== null && score !== undefined && other !== null && other !== undefined ? { aafk: reportMatch.isHome ? score : other, opponent: reportMatch.isHome ? other : score } : undefined);
+    const halfTime = side(match.home.halfTimeScore, match.away.halfTimeScore);
+    base.facts = {
+      box: facts,
+      comparison: compareFacts(facts, {
+        ...(halfTime ? { halfTime } : {}),
+        ...(match.attendance !== undefined ? { attendance: match.attendance } : {}),
+        ...(match.referee ? { referee: match.referee } : {}),
+      }),
+    };
+  }
+
   if (!client) return { ...base, note: "tørrkjøring" };
   if (kept.length === 0) return { ...base, note: "ingen avsnitt handler om kampen" };
 
   const nouls = await ask({ ...state, referat: text }, reportQuestions(reportMatch, names));
   const year = Number(match.date.slice(0, 4));
-  const decision = decideReport(reportMatch, names, nouls, (name) => suggestPeople(name, year, registry));
-  const label = labels.get(match.id);
+  const decision = decideReport(reportMatch, names, nouls, (name) => suggestPeople(name, year, registry), facts);
+  const label = newspaper ? undefined : labels.get(match.id);
   return { ...base, decision, ...(label ? { label: compareWithLabel(label, decision) } : {}) };
 }
 
@@ -302,6 +409,9 @@ async function readApiKey(): Promise<string> {
 
 function renderMarkdown(all: MatchReport[]): string {
   const asked = all.filter((report) => report.decision);
+  const usageLine = `Tokens: ${usage.inputTokens} inn, ${usage.outputTokens} ut, ${usage.calls} nye kall.`;
+  if (newspaper) return renderNewspaperMarkdown(all, asked, usageLine);
+
   const labelled = asked.filter((report) => report.label);
   const expected = labelled.reduce((sum, report) => sum + report.label!.expected.length, 0);
   const missed = labelled.reduce((sum, report) => sum + report.label!.missed.length, 0);
@@ -316,7 +426,33 @@ function renderMarkdown(all: MatchReport[]): string {
   const summary = labelled.length === 0
     ? "Ingen fasit funnet; tallene under er ikke kontrollert."
     : `Mot fasit for ${labelled.length} referater: ${expected - missed} av ${expected} navngitte målscorere funnet, ${extra} av ${found} kandidater var feil.`;
-  return `# Jev-pilot: målscorere fra kampreferater ${from}–${to}\n\nModell: \`${servedModel}\`. ${all.length} kamper med koblet avisutgave, ${asked.length} lest.\n\n${summary}\n\n| Kamp | Resultat | Utfall | Målscorerkandidater | Flagg | Fasit |\n|---|---|---|---|---|---|\n${rows.join("\n")}\n\nTokens: ${usage.inputTokens} inn, ${usage.outputTokens} ut, ${usage.calls} nye kall.\n`;
+  return `# Jev-pilot: målscorere fra kampreferater ${from}–${to}\n\nModell: \`${servedModel}\`. ${all.length} kamper med koblet avisutgave, ${asked.length} lest.\n\n${summary}\n\n| Kamp | Resultat | Utfall | Målscorerkandidater | Flagg | Fasit |\n|---|---|---|---|---|---|\n${rows.join("\n")}\n\n${usageLine}\n`;
+}
+
+/** Rapporten for en avis funnet ved søk: hvor referatet sto, og hva det sier mot arkivet. */
+function renderNewspaperMarkdown(all: MatchReport[], asked: MatchReport[], usageLine: string): string {
+  const isReport = (report: MatchReport) => report.decision !== undefined && verdict(report.decision.article.isReport) === "yes";
+  const found = asked.filter(isReport);
+  const count = (predicate: (report: MatchReport) => boolean) => all.filter(predicate).length;
+  const rows = all.map((report) => {
+    const decision = report.decision;
+    const where = report.issue.url ? `[${report.issue.issued} s. ${report.issue.page}](${report.issue.url})` : "–";
+    const scorers = decision?.goalscorers.map((candidate) => `${candidate.name} (${percent(candidate.scored)})`).join(", ") || "–";
+    const box = report.facts?.box;
+    const boxed = !box ? "–" : !box.agreesWithArchive ? "annet resultat" : [
+      box.complete ? `mål: ${box.aafkGoals.map((goal) => `${goal.scorer}${goal.minute !== undefined ? ` ${goal.minute}'` : ""}`).join(", ") || "ingen for Aalesund"}` : "målrekke ufullstendig",
+      ...report.facts!.comparison.map((row) => `${FIELD_LABEL[row.field]} ${row.printed} (${OUTCOME_LABEL[row.outcome]}${row.archive ? ` ${row.archive}` : ""})`),
+    ].join("; ");
+    return `| ${report.matchId} | ${report.result} | ${where} | ${decision ? (isReport(report) ? decision.status : "ikke referat") : report.note ?? report.access} | ${scorers} | ${boxed} | ${decision?.flags.join(", ") || "–"} |`;
+  });
+  const summary = [
+    `${all.length} kamper mot klubber fra avisas område.`,
+    `${found.length} har referat i avisa.`,
+    `${count((report) => isReport(report) && report.decision!.goalscorers.length > 0)} navngir målscorer for Aalesund.`,
+    `${count((report) => report.facts?.box.complete === true)} har hel faktaboks.`,
+    `${count((report) => isReport(report) && report.decision!.flags.includes("result_conflict"))} sier et annet resultat enn arkivet.`,
+  ].join(" ");
+  return `# Jev-pilot: ${newspaper!.title} (${newspaper!.town}) ${from}–${to}\n\nModell: \`${servedModel}\`. ${summary}\n\nIngenting her er kontrollert av et menneske. Lenkene går til siden hos Nasjonalbiblioteket.\n\n| Kamp | Arkivet | Side | Utfall | Målscorerkandidater | Faktaboks | Flagg |\n|---|---|---|---|---|---|---|\n${rows.join("\n")}\n\n${usageLine}\n`;
 }
 
 interface IiifManifest {
