@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { all, one, open } from "@aafkstats/db";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
 import { formatDate, formatDateShort } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
@@ -18,6 +18,7 @@ import { NewspaperArticleBadge } from "@/components/NewspaperArticleBadge";
 import { getMatchObservations } from "@/lib/historical-observations";
 import type { NewspaperReport } from "@/lib/newspaper-articles";
 import { getSourceTitles } from "@/lib/people";
+import { resolveRetiredMatchId } from "@/lib/retired-match";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -260,7 +261,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 export default async function MatchPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const match = getMatch(id);
-  if (!match) notFound();
+  if (!match) {
+    // Adressen kan ha vært riktig en gang. Klubber slås sammen og kamper flyttes,
+    // og da skal en gammel lenke ende på kampen, ikke på 404.
+    const current = resolveRetiredMatchId(id, loadMatchIndex());
+    if (current) permanentRedirect(`/kamp/${current}`);
+    notFound();
+  }
   const { previous, next } = loadNeighbours(match);
   const contributions = loadContributions(match.id, "match");
   // Observasjonene har pekt på kamper siden PR 142, men ingen side viste dem.
@@ -694,8 +701,8 @@ function StatsTable({ homeName, awayName, home, away }: {
     ["corners", "Hjørnespark"], ["fouls", "Frispark mot"], ["offsides", "Offside"], ["xg", "xG"],
   ];
   return (
-    <div className="table-scroll"><table>
-      <thead><tr><th>Felt</th><th>{homeName}</th><th>{awayName}</th></tr></thead>
+    <div className="table-scroll"><table className="stats-table">
+      <thead><tr><th scope="col">Felt</th><th scope="col">{homeName}</th><th scope="col">{awayName}</th></tr></thead>
       <tbody>{rows.filter(([key]) => home?.[key] !== undefined || away?.[key] !== undefined).map(([key, label]) => (
         <tr key={key}><td>{label}</td><td className="num">{home?.[key] ?? "–"}</td><td className="num">{away?.[key] ?? "–"}</td></tr>
       ))}</tbody>
