@@ -157,6 +157,13 @@ YAML-strukturen, slug-reglene og PR-flyten først. Modellen gjør formatet, menn
 `automatedAccess`, `publicRedistribution` og `permissionStatus` slik de står i dataene. Et
 arkiv som lever av etterprøvbarhet bør ikke gjemme sin egen rettighetssituasjon.
 
+**En adresse som har virket, skal fortsette å virke.** Id-er endrer seg: klubber ført to
+ganger slås sammen, personfiler får rettet navn, kamper flyttes en dag. Kampsiden finner selv
+riktig kamp fra datoen i den gamle adressen ([`lib/retired-match.ts`](lib/retired-match.ts)),
+så der trengs ingen liste. Personer og motstandere har ikke noe slikt holdepunkt. Når en
+personfil eller klubb får ny id, føres den gamle inn i [`retired-paths.json`](retired-paths.json),
+og `next.config.mjs` lager viderekoblingen. En test feiler hvis et mål ikke finnes.
+
 **Jugend-linja er ikke pynt uten grunn.** Ålesund brant i 1904 og ble bygget opp igjen i
 jugendstil. Skillelinjene på nettstedet er hentet derfra, i stedet for en skygge.
 
