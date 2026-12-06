@@ -15,6 +15,12 @@ away:
   clubId: viking
   score: 1
   halfTimeScore: 1
+extraTime:
+  home: 0
+  away: 0
+penaltyShootout:
+  home: 3
+  away: 5
 neutralVenue: false
 attendance: 5829
 events:
@@ -156,6 +162,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: Pen"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2019/Cup.html
+    retrievedAt: 2026-12-06
+    fields:
+      - extraTime
+      - penaltyShootout
+    note: RSSSF oppgir 1–1 etter ekstraomganger og 3–5 på straffer.
 confidence: probable
 conflicts: []
 tags: []

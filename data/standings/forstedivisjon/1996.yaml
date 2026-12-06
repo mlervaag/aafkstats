@@ -30,10 +30,11 @@ table:
     wins: 10
     draws: 5
     losses: 7
-    goalsFor: 44
-    goalsAgainst: 51
+    goalsFor: 45
+    goalsAgainst: 41
     points: 35
     outcome: none
+    note: fotball.no oppgir 44–51. RSSSF oppgir 45–41, og da går avdelingens måltall opp mot de 132 kampene.
   - position: 4
     name: Aalesunds FK
     clubId: aalesunds-fk
@@ -41,10 +42,11 @@ table:
     wins: 9
     draws: 6
     losses: 7
-    goalsFor: 42
-    goalsAgainst: 23
+    goalsFor: 32
+    goalsAgainst: 24
     points: 33
     outcome: none
+    note: fotball.no oppgir 42–23. De 22 kampene summerer til 32–24, og RSSSF oppgir det samme.
   - position: 5
     name: Hødd
     clubId: hodd
@@ -140,3 +142,9 @@ providers:
     retrievedAt: 2026-08-05
     fields:
       - table
+  - providerId: rsssf
+    url: http://www.rsssf.no/1996/First2.html
+    retrievedAt: 2026-12-06
+    fields:
+      - table
+    note: Brukt til å rette måltallene for Bryne og Aalesund, der fotball.no-tabellen ikke stemmer med kampene.
