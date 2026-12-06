@@ -70,8 +70,12 @@ const model = parsed.values.model ?? "jev-latest";
 const outDir = resolve(root, ".cache/jev-match-report");
 const cachePath = resolve(outDir, "answers.json");
 const labelPath = resolve(root, "packages/ingest/test/fixtures/jev-match-report-labels.yaml");
-/** Hver avis får sin egen rapport, så en kjøring ikke skriver over en annen. */
-const reportName = newspaper ? `report-${newspaper.title.toLowerCase().replace(/[^a-zæøå0-9]+/g, "-")}` : "report";
+/**
+ * Hver avis får sin egen rapport, og en kjøring av noen få kamper får sin egen
+ * fil. Uten det skriver `--match` over rapporten fra en hel kjøring.
+ */
+const partial = parsed.values.match !== undefined || parsed.values.limit !== undefined;
+const reportName = `${newspaper ? `report-${newspaper.title.toLowerCase().replace(/[^a-zæøå0-9]+/g, "-")}` : "report"}${partial ? "-utvalg" : ""}`;
 
 /** Sider som leses per kamp før letingen gis opp. */
 const MAX_PAGES_TRIED = 3;
@@ -284,7 +288,9 @@ async function readReport(match: ArchiveMatch, reportMatch: ReportMatch, base: M
   if (parsed.values["dump-text"]) {
     await mkdir(resolve(outDir, "text"), { recursive: true });
     await writeFile(
-      resolve(outDir, "text", `${match.id}${newspaper ? `.${reportName}` : ""}.txt`),
+      // Med søk leses flere sider per kamp. Hver får sin fil, så teksten bak
+      // den valgte siden ikke skrives over av den neste.
+      resolve(outDir, "text", `${match.id}${newspaper ? `.${issue.newspaper.toLowerCase().replace(/\s+/g, "-")}.${issue.issued}-s${issue.page}` : ""}.txt`),
       `${match.id} ${base.result} ${issue.newspaper} ${issue.issued} s. ${issue.page}\n\n${kept.map((block) => `[${block.index}] ${block.text}`).join("\n\n")}\n`,
       "utf8",
     );

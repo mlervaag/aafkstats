@@ -15,7 +15,7 @@
 | [NB resolve](NB_RESOLVE_RUNBOOK.md) | Hvordan maskinelt NB-uttrekk resolves og applies |
 | [Medlemsblad](MEDLEMSBLAD_INNHOSTING.md) | Kildeprofil og spesialregler for AaFK Medlemsblad |
 | [Jev-pilot for avis-OCR](JEV_NEWSPAPER_PILOT.md) | Hvordan Jev evalueres og kan brukes til å rangere NB-discovery uten å forkaste kilder |
-| [Jev-pilot for kampreferater](JEV_REFERAT_PILOT.md) | Om Jev kan lese målscorere ut av koblede avisreferater, og hvor koden stopper den |
+| [Jev-pilot for kampreferater](JEV_REFERAT_PILOT.md) | Om Jev kan lese målscorere ut av avisreferater, også i motstanderens avis, og hvor koden stopper den |
 | [Review-mal for kilde](data/HISTORISK_KILDE_REVIEW_TEMPLATE.md) | Standardmal for enkeltkilde-review |
 | [Batchrapport-mal](data/HISTORISK_KILDE_BATCH_TEMPLATE.md) | Standardmal for flerårige samlerapporter |
 
