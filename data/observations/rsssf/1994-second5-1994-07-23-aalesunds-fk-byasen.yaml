@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-07-23-aalesunds-fk-byasen
+matchId: 1994-07-23-aalesunds-fk-byasen
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:387dda232e4c8239207f59d1965fe538f91975dc8f6d50aedcb5963cfafc9430
+raw:
+  externalId: 1994-second5-1994-07-23-aalesunds-fk-byasen
+  date: 1994-07-23
+  status: played
+  home: Aalesunds FK
+  homeId: aalesunds
+  away: Byåsen
+  awayId: byasen
+  homeScore: 2
+  awayScore: 1
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 14
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-07-23
+  status: played
+  home.clubId: aalesunds-fk
+  away.clubId: byasen
+  home.score: 2
+  away.score: 1
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 14
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

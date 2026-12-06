@@ -1,0 +1,40 @@
+id: 1994-07-03-sunndal-aalesunds-fk
+date: 1994-07-03
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1994
+  stage: regular_season
+  round: 11
+home:
+  clubId: sunndal
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/1994/Second5.html
+    retrievedAt: 2026-12-06
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+sources: []
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1994-second5-1994-07-03-sunndal-aalesunds-fk
+manual: []

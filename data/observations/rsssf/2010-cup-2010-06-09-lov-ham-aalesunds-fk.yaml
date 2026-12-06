@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 2010-cup-2010-06-09-lov-ham-aalesunds-fk
+matchId: 2010-06-09-lov-ham-aalesunds-fk
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:05e498641d873665f9225357bfee0dfdffea771b0bc29a30bf62e182a6ddc130
+raw:
+  externalId: 2010-cup-2010-06-09-lov-ham-aalesunds-fk
+  date: 2010-06-09
+  status: played
+  home: Løv-Ham
+  homeId: lov-ham
+  away: Aalesunds FK
+  awayId: aalesunds
+  homeScore: 2
+  awayScore: 1
+  competition: Cup
+  competitionId: Cup
+  season: 2010
+  round: 3
+  url: http://www.rsssf.no/2010/Cup.html
+normalized:
+  date: 2010-06-09
+  status: played
+  home.clubId: lov-ham
+  away.clubId: aalesunds-fk
+  home.score: 2
+  away.score: 1
+  competition.id: nm
+  competition.season: 2010
+  competition.round: 3
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

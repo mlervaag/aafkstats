@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-06-18-rosenborg-2-aalesunds-fk
+matchId: 1994-06-18-rosenborg-2-aalesunds-fk
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:69e07b0c047ba40912bb5353ca21c89c1cb3ac455a904906d39faad329a90682
+raw:
+  externalId: 1994-second5-1994-06-18-rosenborg-2-aalesunds-fk
+  date: 1994-06-18
+  status: played
+  home: Rosenborg 2
+  homeId: rosenborg-2
+  away: Aalesunds FK
+  awayId: aalesunds
+  homeScore: 3
+  awayScore: 0
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 9
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-06-18
+  status: played
+  home.clubId: rosenborg-2
+  away.clubId: aalesunds-fk
+  home.score: 3
+  away.score: 0
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 9
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

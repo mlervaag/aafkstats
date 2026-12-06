@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-05-16-aalesunds-fk-langevag
+matchId: 1994-05-16-aalesunds-fk-langevag
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:5db7e6f52dd3750066bd084a336551d778b28ff6f2e7bcaa306fd30fc0859802
+raw:
+  externalId: 1994-second5-1994-05-16-aalesunds-fk-langevag
+  date: 1994-05-16
+  status: played
+  home: Aalesunds FK
+  homeId: aalesunds
+  away: Langevåg
+  awayId: langevag
+  homeScore: 4
+  awayScore: 0
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 4
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-05-16
+  status: played
+  home.clubId: aalesunds-fk
+  away.clubId: langevag
+  home.score: 4
+  away.score: 0
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 4
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

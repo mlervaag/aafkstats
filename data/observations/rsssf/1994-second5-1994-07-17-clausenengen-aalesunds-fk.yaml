@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-07-17-clausenengen-aalesunds-fk
+matchId: 1994-07-17-clausenengen-aalesunds-fk
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:adb27059bdbdf6167fd621532d8c2503192cc3b58b70cbbe872b00c4134a322e
+raw:
+  externalId: 1994-second5-1994-07-17-clausenengen-aalesunds-fk
+  date: 1994-07-17
+  status: played
+  home: Clausenengen
+  homeId: clausenengen
+  away: Aalesunds FK
+  awayId: aalesunds
+  homeScore: 0
+  awayScore: 7
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 13
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-07-17
+  status: played
+  home.clubId: clausenengen
+  away.clubId: aalesunds-fk
+  home.score: 0
+  away.score: 7
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 13
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

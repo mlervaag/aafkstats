@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-06-12-aalesunds-fk-kolstad
+matchId: 1994-06-12-aalesunds-fk-kolstad-fotball
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:9889e74e2a9df0a1f9984c609b45273a6e66679913946fb9d9deb598565988fa
+raw:
+  externalId: 1994-second5-1994-06-12-aalesunds-fk-kolstad
+  date: 1994-06-12
+  status: played
+  home: Aalesunds FK
+  homeId: aalesunds
+  away: Kolstad
+  awayId: kolstad
+  homeScore: 2
+  awayScore: 1
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 8
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-06-12
+  status: played
+  home.clubId: aalesunds-fk
+  away.clubId: kolstad-fotball
+  home.score: 2
+  away.score: 1
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 8
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []
