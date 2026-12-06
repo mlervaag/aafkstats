@@ -392,3 +392,98 @@ fotnotene som kilde. Wikidata brukes bare til ID-er (51 av 489 personer). Fra
 aafk.no er leder-, heders- og banehistorikken strukturert. Organisasjonsdataene har
 sitt største hull i 1994–2002.
 
+## 7. Kilder som ikke er i bruk
+
+Alt i 7.1 er stikkprøvd med oppslag 6. desember 2026. Der noe ikke lot seg hente,
+står det.
+
+### 7.1 For 1980–2026: strukturerte kilder
+
+**RSSSFs rundestatistikk.** Arkivet henter i dag bare hovedsidene (`Premier.html`,
+`First.html`, `Cup.html`). Hver toppserierunde har i tillegg en egen statistikkside,
+`rsssf.no/{år}/{runde}s`, som ikke er i bruk. Stikkprøve, AaFK–Molde 2005: pause,
+bane, publikum 10 775, fem mål med navn og minutt, gule kort. Ikke dommer, ikke
+oppstilling. Sidene finnes også for 2011. Cupen har tilsvarende filer fra 3. eller
+4. runde (`3cup`, `4cup`, `qcup`, `scup`, `fcup`); finalen 2009 har begge
+oppstillinger, bytter, straffer, dommer og 25 109 tilskuere.
+
+- Dekker: Tippeligaen 2003, 2005, 2007, 2008, 2009 (130 kamper i hullet) og
+  toppseriesesongene fra 2010, der FotMob mangler publikum (2010–2014).
+- Dekker ikke: 1. divisjon. Sidene for 2001, 2002, 2004 og 2006 har bare resultat.
+- Samme leverandør og samme rettighetsbeslutning som i dag. Dette er den billigste
+  dybden arkivet kan hente.
+
+**RSSSF 1994.** `rsssf.no/1994/Second5.html` har alle 22 runder i 2. divisjon avd. 5
+med dato og resultat, og sluttabellen (22 17-3-2 94–26 54, opprykk). Hele den
+manglende 1994-sesongen kan føres inn fra én side. For 1980, 1981, 1984 og 1988 har
+RSSSF bare tabeller.
+
+**fotball.no, kampsidene.** Stikkprøvene viser hvor de rike sidene begynner:
+
+| År og turnering | Oppstilling og hendelser | Publikum | Dommer |
+|---|---|---|---|
+| 1990, 2. div. | Nei | Nei | Nei |
+| 1996, 1. div. | Nei | Ja | Ja |
+| 1997 og 1998, 1. div. | Ja | Ja | Ja |
+| 2000, 2. div. | Nei | Nei | Ja |
+| 2001, 1. div. | Ja | Nei | Ja |
+| 2003 og 2009, Tippeligaen | Ja | Ja | Ja |
+| 2004, NM | Ja | Ja | Ja |
+| 2006, 1. div. | Ja | Ja | Ja |
+
+Begge lags oppstilling, bytter, kort og mål med minutt finnes altså for 1997–1998 og
+2001–2009, på nivå 1 og 2 og i cupen. Det er rundt 350 kamper, og det er den eneste
+verifiserte åpne kilden med oppstillinger for 1. divisjon 2001, 2002, 2004 og 2006.
+Hendelsene er stedvis rotete (fire målføringer i en 2–1-kamp, kort i minutt 0), så de
+må avstemmes mot resultatet. 1. divisjon 2002 og 2004 og Tippeligaen 2005, 2007 og
+2008 er ikke stikkprøvd, men ligger mellom sesonger som er det. Turneringen for 1988
+(`fiksId=83041`) er tom, og det er derfor 1988 mangler.
+
+Rettighetene er som før: robots.txt stenger for ukjente roboter, vilkårene krever
+avtale. Arkivet har allerede hentet 14 sesonger herfra for hånd under akseptert
+risiko. Å be NFF om et engangsuttrekk for lag 15 er fortsatt det ryddige sporet, og
+nå kan forespørselen være presis: kampfakta for 1997–2009.
+
+**Italiensk Wikipedia.** `it.wikipedia.org` har sesongartikler for AaFK for 16
+sesonger, 2005–2020. 2005 er kontrollert: dato, bane, publikum, dommer og mål med
+minutt for hver serie- og cupkamp, og en spillertabell med kamper, mål og kort. Ingen
+oppstillinger. Lisensen er CC BY-SA, og arkivet bruker allerede Wikipedia for fakta.
+Dette dekker også publikum og dommer for 2010, 2011, 2018 og 2019, der FotMob er tom.
+Engelsk Wikipedia har sesongartikler for 2012–2017, 2020, 2022, 2023, 2025 og 2026.
+Norsk Wikipedia har ingen.
+
+**Wikidata.** 172 spillere er knyttet til AaFK med «medlem av idrettslag»: 159 med
+startår, 118 med sluttår, 111 med antall kamper og 109 med antall mål. CC0. Arkivet
+bruker Wikidata bare til ID-er i dag. Dette er den raskeste veien til et
+spillerregister for 1990–2009, med forbehold om at tallene er ukontrollerte.
+
+**Motstanderklubbenes historikksider.** Tre er åpne og har kampsider mot AaFK:
+
+| Side | Dekning mot AaFK | Gir for AaFK |
+|---|---|---|
+| lynhistorie.no | 29 kamper 1970–2025, bl.a. 1979, 1983, 1987, 1998, 2003–2009 | Publikum, dommer, pause, **AaFKs målscorere med minutt**, AaFK-kort |
+| statistikk.til.no | Sesonger fra 1921; 2002 og 2003 kontrollert | Publikum, dommer, pause. Ikke AaFKs målscorere |
+| statistikk.rbk.no | 41 kamper fra 1961 | Publikum, pause. Ikke dommer |
+
+Lyn-sida er den eneste verifiserte kilden med AaFK-målscorere for kamper på 1980- og
+1990-tallet. Tilsvarende sider ble ikke funnet for Brann, Viking, Molde, Glimt,
+Lillestrøm, Vålerenga, Start, Odd, Sogndal, HamKam, Strømsgodset, Bryne, Hødd eller
+Stabæk. Moss (kraakenytt.no) har bane og publikum fra 1976.
+
+**NIFS.** Full kampside for 2005 (begge oppstillinger med draktnummer, bytter, kort,
+publikum, dommer), mål og publikum for 2003, bare resultat for 1. divisjon 2001 og
+2004 og for 1990-tallet. robots.txt stenger alt. NIFS er altså ikke bedre enn
+fotball.no for hullet, og dårligere på rettigheter. Verdien ligger i en eventuell
+NTB-avtale, ikke i sidene.
+
+**Ikke tilgjengelig eller uten verdi.** altomfotball.no er nede og videresender til
+TV 2. worldfootball.net, FBref, Transfermarkt, playmakerstats og footballdatabase.eu
+avviste maskinoppslag. football-data.co.uk har bare resultat og odds fra 2012.
+eliteserien.no og obos-ligaen.no har ikke noe åpent arkiv. Internet Archive har
+kopier av aafk.no fra 2004, 2006 og 2010 og av stormen.no fra 2007, men innholdet
+kunne ikke leses fra dette miljøet. Det bør sjekkes fra en vanlig nettleser: gamle
+aafk.no hadde trolig kampreferat og spillerstatistikk for 2004–2010.
+
+**Fortsatt uten åpen kilde.** Enkeltresultater for 3. divisjon 1980, 1981 og 1984 og
+2. divisjon 1988, og oppstillinger før 1997. Det er avis- og kretsarkivstoff.
+
