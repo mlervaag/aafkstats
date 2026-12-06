@@ -694,8 +694,8 @@ function StatsTable({ homeName, awayName, home, away }: {
     ["corners", "Hjørnespark"], ["fouls", "Frispark mot"], ["offsides", "Offside"], ["xg", "xG"],
   ];
   return (
-    <div className="table-scroll"><table>
-      <thead><tr><th>Felt</th><th>{homeName}</th><th>{awayName}</th></tr></thead>
+    <div className="table-scroll"><table className="stats-table">
+      <thead><tr><th scope="col">Felt</th><th scope="col">{homeName}</th><th scope="col">{awayName}</th></tr></thead>
       <tbody>{rows.filter(([key]) => home?.[key] !== undefined || away?.[key] !== undefined).map(([key, label]) => (
         <tr key={key}><td>{label}</td><td className="num">{home?.[key] ?? "–"}</td><td className="num">{away?.[key] ?? "–"}</td></tr>
       ))}</tbody>
