@@ -10,13 +10,31 @@ competition:
 home:
   clubId: rosenborg-bk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
+attendance: 17061
+events:
+  - minute: 33
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 57
+    type: goal
+    team: home
+    player: Roar Strand
+  - minute: 60
+    type: penalty_goal
+    team: away
+    player: Rune Johansen
+  - minute: 92
+    type: goal
+    team: home
+    player: Thorstein Helstad
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +49,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/1s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

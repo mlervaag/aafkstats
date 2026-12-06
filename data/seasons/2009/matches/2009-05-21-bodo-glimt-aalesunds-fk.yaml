@@ -10,13 +10,28 @@ competition:
 home:
   clubId: bodo-glimt
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aspmyra-stadion
 neutralVenue: false
-events: []
+attendance: 4187
+referee: Dag Vidar Hafsås
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Thomas Rønning
+  - minute: 47
+    type: goal
+    team: home
+    player: Trond Fredrik Ludvigsen
+  - minute: 70
+    type: goal
+    team: home
+    player: Jan-Derek Sørensen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

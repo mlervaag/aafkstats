@@ -10,13 +10,28 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: aker-stadion
 neutralVenue: false
-events: []
+attendance: 11140
+referee: Tommy Skjerven
+events:
+  - minute: 40
+    type: goal
+    team: away
+    player: Magnus Sylling Olsen
+  - minute: 45
+    type: penalty_goal
+    team: home
+    player: Magne Hoseth
+  - minute: 53
+    type: goal
+    team: home
+    player: Baye Djiby Fall
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

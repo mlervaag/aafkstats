@@ -5,6 +5,7 @@ import {
   computeProgression,
   divisionClubsMatch,
   finalTable,
+  finalTableFor,
   parseDivisionResults,
   parseTableBlocks,
   parseTableRow,
@@ -104,6 +105,49 @@ describe("finalTable", () => {
     const table = finalTable(page1998)!;
     // Raden rett under den doble streken må fortsatt være med.
     expect(table.map((row) => row.name)).toContain("Kjelsås");
+  });
+});
+
+describe("finalTableFor", () => {
+  // Utdrag av 2. divisjon 1988: to avdelinger på samme side, like mange kamper.
+  const twoGroups = [
+    "Group A",
+    "Viking               22 16  3  3 51-18 51 Promoted",
+    "Start                22 14  4  4 48-20 46 Promotion play-off",
+    "Eik                  22 10  5  7 36-30 35",
+    "Lyn                  22  9  6  7 35-28 33",
+    "",
+    "Group B",
+    "Mjølner              22 15  4  3 47-22 49 Promoted",
+    "HamKam               22 14  4  4 50-25 46 Promotion play-off",
+    "Aalesund             22 14  3  5 55-35 45",
+    "Strindheim           22 10  4  8 40-36 34",
+  ].join("\n");
+  const isAalesund = (name: string) => name === "Aalesund";
+
+  it("velger avdelingen laget står i, ikke den første på sida", () => {
+    expect(finalTable(twoGroups)![0]!.name).toBe("Viking");
+    const table = finalTableFor(twoGroups, isAalesund)!;
+    expect(table.map((row) => row.name)).toEqual(["Mjølner", "HamKam", "Aalesund", "Strindheim"]);
+  });
+
+  it("svarer ingenting når laget ikke står i noen tabell", () => {
+    expect(finalTableFor(twoGroups, (name) => name === "Hødd")).toBeUndefined();
+  });
+
+  it("lar sluttabellen vinne over en halvveistabell i samme avdeling", () => {
+    const text = [
+      "Aalesund             11  7  2  2 30-15 23",
+      "Mjølner              11  7  1  3 22-12 22",
+      "HamKam               11  6  2  3 25-14 20",
+      "Strindheim           11  5  2  4 20-18 17",
+      "",
+      "Mjølner              22 15  4  3 47-22 49",
+      "HamKam               22 14  4  4 50-25 46",
+      "Aalesund             22 14  3  5 55-35 45",
+      "Strindheim           22 10  4  8 40-36 34",
+    ].join("\n");
+    expect(finalTableFor(text, isAalesund)![0]).toMatchObject({ name: "Mjølner", played: 22 });
   });
 });
 

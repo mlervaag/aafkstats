@@ -10,13 +10,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: tromso
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 8713
+events:
+  - minute: 13
+    type: goal
+    team: away
+    player: Morten Gamst Pedersen
+  - minute: 40
+    type: goal
+    team: home
+    player: Christian Steen
+  - minute: 47
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 61
+    type: goal
+    team: away
+    player: Peter Kovacs
+  - minute: 65
+    type: penalty_goal
+    team: away
+    player: Morten Gamst Pedersen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +53,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/1s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

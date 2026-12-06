@@ -157,5 +157,37 @@ Når etikett og innhold spriker, er det innholdet som gjelder, og siden flagges 
 - **Europakampene.** Ingen av kildene vi har brukt dekker AaFKs europacupkvalifisering.
   Kildekartet peker på UEFA, og antallet er lite nok til at manuell registrering med
   kildehenvisning er forsvarlig.
-- **Detaljer.** RSSSF gir dato, lag, resultat og runde. Ingen målscorere, lagoppstillinger,
-  tilskuertall eller dommere. For kamper før 2010 er det fortsatt bare kampfakta.
+- **Detaljer utenfor toppserien.** Sesongsidene gir dato, lag, resultat og runde. For
+  1. divisjon 2001, 2002, 2004 og 2006 finnes ingenting mer hos RSSSF, og de 120 kampene
+  har fortsatt bare kampfakta.
+
+## Rundestatistikken (lagt til desember 2026)
+
+Det sto her at RSSSF ikke har målscorere, tilskuertall eller dommere. Det gjelder
+sesongsidene. Hver toppserierunde har i tillegg en egen tekstside, `{år}/{runde}s`, med
+pauseresultat, bane, tilskuertall, målscorere med minutt og, fra 2007, dommer.
+`pnpm ingest:rsssf-round-stats` leser dem inn i kamper som finnes fra før og fyller bare
+felt som står tomme.
+
+| Sesonger | Kamper | Fylt |
+|---|---:|---|
+| 2003, 2005, 2007, 2008, 2009 | 134 | Målscorere, pause, tilskuertall og bane for alle; dommer fra 2007 |
+| 2010 | 30 | Tilskuertall og dommer for alle; mål og pause for de 14 første, som FotMob mangler |
+| 2011–2015 | 149 | Tilskuertall og dommer der FotMob var tom |
+| NM 2001–2009, fra 3. runde | 22 | Målscorere, pause, tilskuertall og bane; dommer fra 2007 |
+
+Cupen har tilsvarende sider (`3cup`, `4cup`, `qcup`, `scup`, `fcup`) og leses med
+`--competition nm --pages 3cup,4cup,qcup,scup,fcup`. 1. og 2. runde står ikke der.
+Cupfinalen 2009 har i tillegg begge oppstillinger, bytter og kort med minutt, og de er
+ført inn for hånd.
+
+Det sidene ellers ikke har: lagoppstillinger, bytter og minutt på kortene. Utsatte kamper ligger
+på egne sider med navn som `9s+` og `Val-Sta`, og oppgis med `--extra-pages`. Én kamp
+(Fredrikstad–AaFK 27. august 2012) ble ikke funnet.
+
+Kjøringen meldte avvik den ikke rettet: AaFK–Molde 2003 har 11 000 tilskuere i arkivet og
+9 667 hos RSSSF, Stabæk–AaFK 25. mars 2012 har Fornebu Arena i arkivet og Nadderud hos
+RSSSF, og flere baner finnes under to ID-er (`fosshaugane-stadion` og
+`fosshaugane-campus`, `sor-arena`, `soer-arena` og `sparebanken-sor-arena`,
+`mjoendalen-stadion` og `isachsen-stadion`). Dommernavn fra FotMob står uten æ, ø og å
+(«Doevle», «Eskaas», «Hafsaas») i 2016 og 2017.

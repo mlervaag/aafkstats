@@ -77,6 +77,19 @@ pnpm ingest:sfk-annual-report-ocr -- \
 # Én divisjon i én sesong. Tørrkjøring.
 pnpm ingest:rsssf -- --season 1998 --division First --competition forstedivisjon
 
+# Rundestatistikken for én toppseriesesong: pause, bane, tilskuere, dommer og
+# målscorere inn i kamper som allerede finnes. Fyller bare tomme felt, og melder
+# avvik i stedet for å overskrive. Utsatte kamper ligger på egne sider.
+pnpm ingest:rsssf-round-stats -- --season 2011 --competition eliteserien \
+  --extra-pages 9s+,17s+
+
+# Samme for cupen, der sidene heter noe annet og bare finnes fra 3. runde.
+pnpm ingest:rsssf-round-stats -- --season 2009 --competition nm \
+  --pages 3cup,4cup,qcup,scup,fcup
+
+# Sluttabellen for avdelingen AaFK spilte i. Sider med flere avdelinger er greit.
+pnpm ingest:rsssf-standings -- --season 1988 --division Second --competition forstedivisjon
+
 # Én FotMob-sesong, med detaljoppslag på de fem første kampene.
 pnpm ingest:fotmob -- --league 203 --season 2025 --competition forstedivisjon \
   --with-details --details-limit 5 --limit 30
@@ -152,6 +165,8 @@ kommandoen — å høste inn i et ødelagt arkiv gjør bare feilsøkingen vanske
 | `fotmob-gap` | FotMob | 2010→ | Paginert klubbdiscovery, tolerant arkivtreff og eksplisitt gap-import |
 | `fotmob-profile` | FotMob | Én spiller per kjøring | Kandidater, navnekontroll, AaFK-periode, hovedposisjon og land |
 | `rsssf` | RSSSF Norway | ←2009 | Dato, lag, resultat, runde |
+| `rsssf-round-stats` | RSSSF Norway | Toppserien 2003→ | Beriker kamper som finnes: pause, bane, tilskuertall, dommer (fra 2007) og målscorere. Fyller bare tomme felt |
+| `rsssf-standings` | RSSSF Norway | 1937→ | Sluttabell for avdelingen AaFK står i, og plasseringskurve når sida har enkeltresultater |
 | `rsssf-discover` | RSSSF Norway | 1902→ | Kartlegging: hvilke sider finnes, og hva de inneholder |
 | `sfk-annual-reports` | Sunnmøre Fotballkrets | 1952→ | Discovery og konservativ katalogføring av årsrapportserien |
 | `sfk-annual-report-analysis` | Sunnmøre Fotballkrets | 1952→ | Cachet PDF-måling, tekstlag, AaFK-treff og triagesignaler uten OCR |

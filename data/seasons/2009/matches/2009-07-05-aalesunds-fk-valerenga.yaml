@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10630
+referee: Dag Vidar Hafsås
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Alexander Mathisen
+  - minute: 23
+    type: goal
+    team: home
+    player: Johan Arneng
+  - minute: 32
+    type: goal
+    team: away
+    player: André Muri
+  - minute: 41
+    type: goal
+    team: home
+    player: Alexander Mathisen
+  - minute: 90
+    type: goal
+    team: away
+    player: Mohamed Fellah
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/17s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

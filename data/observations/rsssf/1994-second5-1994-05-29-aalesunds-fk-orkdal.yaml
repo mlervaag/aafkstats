@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-05-29-aalesunds-fk-orkdal
+matchId: 1994-05-29-aalesunds-fk-orkdal
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:d31df1370f8d6c18f1e7527c08764a54eb72649a92662db0ab737d8be8dc2e1f
+raw:
+  externalId: 1994-second5-1994-05-29-aalesunds-fk-orkdal
+  date: 1994-05-29
+  status: played
+  home: Aalesunds FK
+  homeId: aalesunds
+  away: Orkdal
+  awayId: orkdal
+  homeScore: 7
+  awayScore: 1
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 6
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-05-29
+  status: played
+  home.clubId: aalesunds-fk
+  away.clubId: orkdal
+  home.score: 7
+  away.score: 1
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 6
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

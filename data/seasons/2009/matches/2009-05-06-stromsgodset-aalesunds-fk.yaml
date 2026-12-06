@@ -10,13 +10,24 @@ competition:
 home:
   clubId: stromsgodset
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
+attendance: 3897
+referee: Svein-Erik Edvartsen
+events:
+  - minute: 25
+    type: penalty_goal
+    team: home
+    player: Fredrik Winsnes
+  - minute: 64
+    type: goal
+    team: home
+    player: Steffen Nystrøm
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +42,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/8s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

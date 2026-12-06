@@ -10,13 +10,43 @@ competition:
 home:
   clubId: lillestrom
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 9232
+referee: Espen Berntsen
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 20
+    type: goal
+    team: home
+    player: Shane Stefanutto
+  - minute: 40
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 45
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 46
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 68
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 75
+    type: goal
+    team: home
+    player: Karim Essediri
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +61,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/18s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

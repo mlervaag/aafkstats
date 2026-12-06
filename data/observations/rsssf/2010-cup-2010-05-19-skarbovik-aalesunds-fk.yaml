@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 2010-cup-2010-05-19-skarbovik-aalesunds-fk
+matchId: 2010-05-19-skarbovik-aalesunds-fk
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:d48329d39310ec098bb1244377f3ff37c239684d65a1945b456b07a4cbbbbfbf
+raw:
+  externalId: 2010-cup-2010-05-19-skarbovik-aalesunds-fk
+  date: 2010-05-19
+  status: played
+  home: Skarbøvik
+  homeId: skarbovik
+  away: Aalesunds FK
+  awayId: aalesunds
+  homeScore: 2
+  awayScore: 3
+  competition: Cup
+  competitionId: Cup
+  season: 2010
+  round: 2
+  url: http://www.rsssf.no/2010/Cup.html
+normalized:
+  date: 2010-05-19
+  status: played
+  home.clubId: skarbovik
+  away.clubId: aalesunds-fk
+  home.score: 2
+  away.score: 3
+  competition.id: nm
+  competition.season: 2010
+  competition.round: 2
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-08-21-aalesunds-fk-orsta
+matchId: 1994-08-21-aalesunds-fk-orsta
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:2ee1f130cd8beb89af826aedbc0030a4578526fa13664a69d788452d4cb16a3d
+raw:
+  externalId: 1994-second5-1994-08-21-aalesunds-fk-orsta
+  date: 1994-08-21
+  status: played
+  home: Aalesunds FK
+  homeId: aalesunds
+  away: Ørsta
+  awayId: orsta
+  homeScore: 4
+  awayScore: 2
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 16
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-08-21
+  status: played
+  home.clubId: aalesunds-fk
+  away.clubId: orsta
+  home.score: 4
+  away.score: 2
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 16
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

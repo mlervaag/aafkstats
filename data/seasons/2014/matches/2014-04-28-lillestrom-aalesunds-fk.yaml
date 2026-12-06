@@ -19,6 +19,7 @@ away:
 venueId: arasen
 neutralVenue: false
 attendance: 5230
+referee: Ola Hobber Nilsen
 events:
   - minute: 68
     type: substitution
@@ -122,6 +123,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2014/5s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

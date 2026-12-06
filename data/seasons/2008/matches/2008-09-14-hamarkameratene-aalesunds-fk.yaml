@@ -10,13 +10,28 @@ competition:
 home:
   clubId: hamarkameratene
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: briskeby
 neutralVenue: false
-events: []
+attendance: 6865
+referee: Svein Oddvar Moen
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Vegar Bjerke
+  - minute: 31
+    type: goal
+    team: home
+    player: Olivier Karekezi
+  - minute: 51
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

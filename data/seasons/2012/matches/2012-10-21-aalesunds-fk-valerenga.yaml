@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 9246
+referee: Kjetil Sælen
 events:
   - minute: 24
     type: yellow_card
@@ -138,6 +140,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2012/26s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "215"

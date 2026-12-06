@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: stabaek
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10406
+referee: Kjetil Sælen
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Somen A. Tchoyi
+  - minute: 37
+    type: goal
+    team: away
+    player: Daniel Nannskog
+  - minute: 57
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 59
+    type: goal
+    team: away
+    player: Alanzinho
+  - minute: 90
+    type: goal
+    team: away
+    player: Henning Hauger
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

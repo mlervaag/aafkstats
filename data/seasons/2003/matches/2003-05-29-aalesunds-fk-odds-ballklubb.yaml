@@ -10,13 +10,31 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: odds-ballklubb
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 5500
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 47
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 63
+    type: goal
+    team: away
+    player: Morten Fevang
+  - minute: 88
+    type: goal
+    team: away
+    player: Morten Fevang
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +49,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/8s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

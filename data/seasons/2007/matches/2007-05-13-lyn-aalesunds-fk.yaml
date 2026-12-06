@@ -15,7 +15,10 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: ullevaal
 neutralVenue: false
+attendance: 4805
+referee: Per Ivar Staberg
 events: []
 externalReports: []
 providers:
@@ -31,6 +34,15 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/6s
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

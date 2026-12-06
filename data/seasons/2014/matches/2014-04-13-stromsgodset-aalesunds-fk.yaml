@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: marienlyst-stadion
 neutralVenue: false
+attendance: 6721
+referee: Tore Hansen
 events:
   - minute: 45
     type: yellow_card
@@ -153,6 +155,14 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2014/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

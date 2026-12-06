@@ -19,6 +19,7 @@ away:
 venueId: brann-stadion
 neutralVenue: false
 attendance: 17179
+referee: Svein Oddvar Moen
 events:
   - minute: 45
     type: goal
@@ -132,6 +133,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2013/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
     page: "10"

@@ -539,10 +539,12 @@ Dette betyr tre ting:
 2. **Åpne aviser kan lagres i fulltekst.** Arkivets egen regel tillater det for
    utgaver NB slipper alle inn til. Da kan målscorere og oppstillinger kontrolleres
    mot lagret tekst, ikke bare mot et flyktig API-svar.
-3. **Sesongene uten seriekamper har en åpen avis.** 1980, 1981 og 1984 var
-   Møre-avdelinger med Nordmøre-lag, og 1988 hadde lag fra Nord-Norge og Østlandet.
-   Kamplista for disse fire sesongene (88 kamper) kan trolig bygges uten
-   Sunnmørsposten, og så berikes derfra.
+3. **Sesongene uten seriekamper har en åpen avis.** Sluttabellene viser hvem AaFK
+   møtte: i 1980 og 1981 (avdeling E) lag fra Møre og Trøndelag, i 1984 (avdeling D)
+   lag fra Sunnmøre og Hordaland, i 1988 (2. divisjon avdeling B) lag fra Nord-Norge,
+   Trøndelag og Østlandet. Tidens Krav dekker de to første, Bergens Arbeiderblad
+   1984 og Arbeiderbladet 1988. Kamplista for disse fire sesongene (88 kamper) kan
+   trolig bygges uten Sunnmørsposten, og så berikes derfra.
 
 Pipelinen filtrerer i dag på én tittel. Å gjøre tittelen til en parameter med en
 liste per periode og motstander er forutsetningen for alt i dette avsnittet.
@@ -657,8 +659,8 @@ Med stallene på plass:
 
 Mål: alle seriekamper tabellene sier ble spilt. Det mangler rundt 370.
 
-- 1980, 1981, 1984 og 1988: bygg lista fra Tidens Krav, Romsdalsposten og
-  Arbeiderbladet (88 kamper), berik fra Sunnmørsposten.
+- 1980, 1981, 1984 og 1988: bygg lista fra Tidens Krav, Romsdalsposten, Bergens
+  Arbeiderblad og Arbeiderbladet (88 kamper), berik fra Sunnmørsposten.
 - 1968–1976 og 1979: Arbeiderbladets resultatspalter gir dato og resultat for
   2. divisjon. «Norsk serie og cup 1972–1978» gir fasit for sju av årene.
 - 1952–1967: fullfør medlemsbladløypa for årgangene som mangler steg, og kjør de 592
@@ -735,3 +737,57 @@ nevner. Sesongfilene bør få forventet antall kamper fra RSSSF-tabellene for al
   nye titlene. Steg 4 og 5 bør derfor begynne med en pilot på én sesong.
 - Dette er ikke en juridisk vurdering. fotball.no og NIFS har de samme
   begrensningene som kildekartet beskriver.
+
+## 11. Oppfølging samme dag: steg 0 og steg 1
+
+Steg 0 og det meste av steg 1 er gjennomført på grenen evalueringen ligger på.
+
+| Hva | Resultat |
+|---|---|
+| Feil divisjon | 68 seriekamper flyttet, fire kvalifiseringskamper ført som kvalifisering, sesongfila for 1988 rettet |
+| 1996 | Tabellen rettet etter RSSSF. Kampene var riktige |
+| NM-kvartfinalen 2019 | Ekstraomganger og 3–5 på straffer ført inn. 2019 er komplett |
+| 1994 | 22 seriekamper og sluttabell. Sesongen er komplett |
+| NM 2010 og Superfinalen 2010 | Fire kamper ført inn |
+| Sluttabeller | 1980, 1981, 1984 og 1988: 22 kamper hver som nevner |
+| Tippeligaen 2003, 2005, 2007–2009 | 134 kamper med målscorere, pause, tilskuertall og bane; dommer fra 2007 |
+| Toppserien 2010–2015 | Tilskuertall og dommer for 179 kamper; mål og pause for de 14 første i 2010 |
+| NM 2001–2009 | 22 kamper fra 3. runde beriket. Cupfinalen 2009 har oppstillinger, bytter og kort |
+
+Tallene som flyttet seg:
+
+| | Før | Etter |
+|---|---:|---:|
+| Kamper i arkivet | 1 725 | 1 751 |
+| Komplette sesonger | 40 | 42 |
+| Mål før 2010 med målscorer | 7 | 464 |
+| 2001–2009: kamper med tilskuertall | 4 av 296 | 156 av 296 |
+| 2001–2009: kamper med målhendelser | 1 av 296 | 149 av 296 |
+| Obligatoriske kamper siden 2010 uten tilskuertall | 262 | 148 |
+| Obligatoriske kamper siden 2010 uten dommer | 349 | 173 |
+
+Det som står igjen av steg 1:
+
+- **Tabellene 1937–1951.** RSSSF har dem, men Norgesserien gikk over to kalenderår og
+  var øverste nivå. Arkivet har ingen konkurranse for den, og kampene fra 1946–1948
+  ligger i dag under `forstedivisjon`. Det må avgjøres hvordan dette skal modelleres
+  før tabellene hentes.
+- **1. divisjon 2001, 2002, 2004 og 2006.** 120 kamper har fortsatt bare resultat.
+  RSSSF har ikke mer. Dette er steg 2.
+
+Kjøringene meldte funn som ikke er rettet, fordi de krever en vurdering:
+
+- AaFK–Molde 18. oktober 2003 har 11 000 tilskuere i arkivet (fra klubbens
+  historieside, merket som omtrentlig der) og 9 667 hos RSSSF.
+- Stabæk–AaFK 25. mars 2012 har Fornebu Arena i arkivet og Nadderud hos RSSSF.
+- Flere baner finnes under to eller tre ID-er: `fosshaugane-stadion` og
+  `fosshaugane-campus`; `sor-arena`, `soer-arena` og `sparebanken-sor-arena`;
+  `mjoendalen-stadion` og `isachsen-stadion`.
+- Dommernavn fra FotMob står uten æ, ø og å i 2016 og 2017 («Doevle», «Eskaas»,
+  «Hafsaas»). Det gjelder trolig alle FotMob-sesongene.
+- Cupfinalen 2009 står med `neutralVenue: false` på Ullevaal.
+- Fredrikstad–AaFK 27. august 2012 ble ikke funnet på RSSSFs rundesider.
+
+Bevaringsvernet godtar ikke flyttingen av de 68 kampene før unntakene i
+`data/preservation-exceptions.yaml` står på `main`. Unntakene ligger i en egen commit,
+slik at de kan godkjennes først.

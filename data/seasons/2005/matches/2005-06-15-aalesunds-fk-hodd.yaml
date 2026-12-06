@@ -10,13 +10,31 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 6349
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 22
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 26
+    type: goal
+    team: away
+    player: Stig Haugland
+  - minute: 33
+    type: goal
+    team: home
+    player: Lasse Olsen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,10 +49,23 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

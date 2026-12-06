@@ -10,13 +10,35 @@ competition:
 home:
   clubId: fredrikstad
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: fredrikstad-stadion
 neutralVenue: false
-events: []
+attendance: 7950
+events:
+  - minute: 13
+    type: goal
+    team: away
+    player: Bechara Oliveira
+  - minute: 20
+    type: goal
+    team: away
+    player: Lasse Olsen
+  - minute: 64
+    type: goal
+    team: away
+    player: Erlend Holm
+  - minute: 68
+    type: goal
+    team: home
+    player: Raymond Kvisvik
+  - minute: 70
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +53,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/22s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

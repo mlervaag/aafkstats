@@ -10,13 +10,27 @@ competition:
 home:
   clubId: viking
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: viking-stadion
 neutralVenue: false
-events: []
+attendance: 13334
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Allan Gaarde
+  - minute: 34
+    type: goal
+    team: home
+    player: Robert Mambo Mumba
+  - minute: 90
+    type: goal
+    team: home
+    player: Egil Østenstad
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/26s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

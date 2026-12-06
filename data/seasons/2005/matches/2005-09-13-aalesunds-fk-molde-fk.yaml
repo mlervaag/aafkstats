@@ -10,13 +10,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10775
+events:
+  - minute: 37
+    type: goal
+    team: away
+    player: Tommy Eide Møster
+  - minute: 49
+    type: goal
+    team: away
+    player: Trond Strande
+  - minute: 69
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 76
+    type: goal
+    team: away
+    player: Stian Ohr
+  - minute: 90
+    type: goal
+    team: away
+    player: Madio Konate
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +53,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []
