@@ -23,8 +23,8 @@ events:
     type: goal
     team: home
     player: Daniel Braaten
-  - minute: 37
-    type: goal
+  - minute: 36
+    type: penalty_goal
     team: home
     player: Stian Theting
   - minute: 43
@@ -35,7 +35,7 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-  - minute: 80
+  - minute: 79
     type: goal
     team: home
     player: Daniel Braaten
@@ -109,6 +109,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-04-19, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/795b8187d5c9cee4abb1af9a9f34f037?page=54
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2004-04-19, side 55, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -117,7 +123,61 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].type
+    values:
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 19. april 2004, side 36.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 19. april 2004, side 17.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Resultatlisten og referatet i Varden 19. april 2004, side 55.
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Varden fører Thetings mål som straffe, og referatet i Varden sier at Theting satte straffen. Dagsavisen har ikke straffemerket.
+    locked: false
+  - field: events[1].minute
+    values:
+      - value: 37
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 19. april 2004, side 36.
+      - value: 36
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 19. april 2004, side 17.
+      - value: 36
+        providerId: nasjonalbiblioteket
+        note: Resultatlisten og referatet i Varden 19. april 2004, side 55.
+    resolved: true
+    chosen: 36
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Varden har 36. minutt, Dagsavisen 37.
+    locked: false
+  - field: events[4].minute
+    values:
+      - value: 80
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 19. april 2004, side 36.
+      - value: 79
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 19. april 2004, side 17.
+      - value: 79
+        providerId: nasjonalbiblioteket
+        note: Resultatlisten og referatet i Varden 19. april 2004, side 55.
+    resolved: true
+    chosen: 79
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Varden har 79. minutt, Dagsavisen 80.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-18-skeid-aalesunds-fk

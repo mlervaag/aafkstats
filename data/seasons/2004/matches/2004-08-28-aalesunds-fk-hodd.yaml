@@ -20,15 +20,15 @@ neutralVenue: false
 attendance: 6502
 referee: Kjetil Sælen
 events:
-  - minute: 11
+  - minute: 12
     type: goal
     team: away
     player: Dag Roar Ørsal
   - minute: 60
-    type: goal
+    type: penalty_goal
     team: away
     player: Dag Roar Ørsal
-  - minute: 69
+  - minute: 68
     type: goal
     team: home
     player: Paulo dos Santos
@@ -103,9 +103,69 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-08-30, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/506575b6183a361a57d384f679f01bf9?page=50
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2004-08-30, side 51, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 11
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 29. august 2004, side 39.
+      - value: 12
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 30. august 2004, side 17.
+      - value: 12
+        providerId: nasjonalbiblioteket
+        note: Resultatlisten i Varden 30. august 2004, side 51.
+    resolved: true
+    chosen: 12
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Varden har 12. minutt, Dagsavisen 11.
+    locked: false
+  - field: events[1].type
+    values:
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 29. august 2004, side 39.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 30. august 2004, side 17.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Resultatlisten i Varden 30. august 2004, side 51.
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Varden fører Ørsals andre mål som straffe. Dagsavisen har ikke straffemerket.
+    locked: false
+  - field: events[2].minute
+    values:
+      - value: 69
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 29. august 2004, side 39.
+      - value: 68
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 30. august 2004, side 17.
+      - value: 68
+        providerId: nasjonalbiblioteket
+        note: Resultatlisten i Varden 30. august 2004, side 51.
+    resolved: true
+    chosen: 68
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Varden har 68. minutt, Dagsavisen 69.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-08-28-aalesunds-fk-hodd

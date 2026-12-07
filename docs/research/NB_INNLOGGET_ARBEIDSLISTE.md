@@ -49,6 +49,25 @@ står avgjørelsen og begrunnelsen som en konflikt i kampfila.
   (`2006-07-16-kongsvinger-aalesunds-fk`). Feilen lå i parseren for resultatboksene i
   Dagsavisen (`nb-result-box`), som stoppet ved første punktum. Den er rettet, og de fulle
   navnene er lest av de samme boksene på nytt.
+- 2004, der Dagsavisen-boksen arkivet bygger på og Sunnmørsposten er uenige: en tredje avis
+  er lest i faksimile, og det to av tre aviser er enige om, gjelder. Avgjørelsene står som
+  konflikter i kampfilene.
+  - `2004-04-12-aalesunds-fk-fk-haugesund`: 2–0-målet er Christian Grindheims i 33. minutt,
+    ikke Rune Wikens i 32. (Haugesunds Avis).
+  - Straffer: Theting for Skeid i 36. minutt (`2004-04-18`, Varden), Ørsal for Hødd i 60.
+    (`2004-08-28`, Varden), og både Karlsen i 33. og Rune Johansen i 88. i
+    `2004-09-05-tromsdalen-aalesunds-fk` (Nordlys). Karlsens straffe står bare i Nordlys,
+    men der både i boksen og i referatet.
+  - Tilskuere: `2004-06-20` Hønefoss 4 477 (Ringerikes Blad), `2004-09-26` Sandefjord 4 544
+    (Sandefjords Blad) og `2004-10-24` Kongsvinger 5 046 (Dagsavisen). Det siste tallet sto
+    som 4 789 etter klubbens historieside om Kråmyra fra 2018.
+  - Målminutter i Skeid-, Hønefoss-, Hødd-, Tromsdalen- og Bryne-kampen og 2–0-målet mot
+    Haugesund.
+  - Bryne–AaFK: Dagsavisen og Jærbladet gir begge de to siste målene til Joakim Austnes.
+    Sunnmørsposten er alene om Trond Fredriksen, og arkivet beholder Austnes.
+- Skrivemåter som var ulike innad i arkivet, er rettet til den som står ellers: Kim Deinoff
+  (selvmålet i `2004-06-09`), Vegard Berg Johansen (`2004-09-05`), Christian Simonsen
+  (`2004-09-19`) og John André Fredriksen (`2004-10-31`).
 
 ## Avvik som står åpne
 
@@ -119,28 +138,19 @@ forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde a
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
-Sunnmørsposten skiller seg fra dem i 17 av 33 kamper, oftest med ett eller to minutter. Det
-gjelder `2004-04-12` Haugesund, `2004-04-18` Skeid, `2004-04-25` Strømsgodset, `2004-05-02`
-Pors, `2004-05-09` Mandalskameratene, `2004-05-31` Vard, `2004-06-06` Sandefjord,
-`2004-06-09` Kongsvinger (NM), `2004-06-20` Hønefoss, `2004-06-27` Kongsvinger, `2004-07-04`
-Moss, `2004-08-28` Hødd, `2004-09-05` Tromsdalen, `2004-09-26` Sandefjord, `2004-10-03`
-Bryne, `2004-10-17` Hønefoss og `2004-10-31` Moss. Regelen over gjelder også her.
+Sunnmørsposten skilte seg fra dem i 17 av 33 kamper, oftest med ett eller to minutter. Der en
+tredje avis er lest, er det rettet (se over). Uten tredje kilde står fortsatt `2004-04-25`
+Strømsgodset, `2004-05-02` Pors, `2004-05-09` Mandalskameratene, `2004-05-31` Vard,
+`2004-06-06` Sandefjord, `2004-06-09` Kongsvinger (NM), `2004-06-27` Kongsvinger,
+`2004-07-04` Moss, `2004-10-17` Hønefoss og `2004-10-31` Moss. To minutter er uavgjort også
+med tre aviser: Pozniaks mål mot Haugesund (23, 24 eller 26) og Austnes' første mål mot
+Bryne (83, 84 eller 85). Regelen over gjelder også her.
 
-- Målscorere: i `2004-04-12-aalesunds-fk-fk-haugesund` har arkivet Rune Wiken (32) og
-  avisa Christian Grindheim (33). I `2004-10-03-bryne-aalesunds-fk` har arkivet Austnes på
-  to mål (85 og 87), avisa Austnes i 84 og Trond Fredriksen i 88.
-- Straffe hos avisa, vanlig mål i arkivet: Theting for Skeid (`2004-04-18`, 36 eller 37),
-  Ørsal for Hødd (`2004-08-28`, 60) og Rune Johansen mot Tromsdalen (`2004-09-05`, 88
-  eller 89).
-- Tilskuere: `2004-06-20` Hønefoss har 4 447 i arkivet og 4 477 hos avisa, `2004-09-26`
-  Sandefjord 4 444 og 4 544, og `2004-10-24` Kongsvinger 4 789 og 5 046.
-- Skrivemåter i arkivet: dommer «Svein-Erik» eller «Svein Erik» Edvartsen (`2004-04-25`) og
-  «Kjell Alseth» eller «Kjell Ahlseth» (`2004-06-13`). Selvmålet i `2004-06-09` står på
-  «Kim Deinhoff», ellers heter keeperen Kim Deinoff. Arkivet har «Vegard Berg-Johansen»
-  (`2004-09-05`), «Kristian Simonsen» (`2004-09-19`) og «Jon André Fredriksen»
-  (`2004-10-31`), der avisa og de andre kampene har Vegard Berg Johansen, Christian
-  Simonsen og John André Fredriksen. Skeids scorer i `2004-04-18` heter Ånensen, Hågensen
-  eller Håkonsen.
+- Skeids scorer i `2004-04-18` står som «Yngvar Ånensen» etter Dagsavisen. Sunnmørsposten
+  skriver både «Hågensen» og «Ånensen», Varden «Hågensen». Det er trolig Yngvar Håkonsen, som
+  arkivet har i Lyn i 2003, men ingen avis skriver det for denne kampen.
+- Dommernavnene står som arkivet skriver dem ellers: «Svein-Erik Edvartsen» (`2004-04-25`)
+  og «Kjell Alseth» (`2004-06-13`). Sunnmørsposten skriver «Svein Erik» og «Ahlseth».
 
 ### 2006
 

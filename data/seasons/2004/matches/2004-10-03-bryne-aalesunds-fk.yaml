@@ -20,11 +20,11 @@ neutralVenue: false
 attendance: 2080
 referee: Tom Harald Hagen
 events:
-  - minute: 52
+  - minute: 51
     type: goal
     team: home
     player: Paul Oyuga
-  - minute: 64
+  - minute: 65
     type: goal
     team: away
     player: Eirik Hoseth
@@ -36,7 +36,7 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
-  - minute: 87
+  - minute: 88
     type: goal
     team: away
     player: Joakim Austnes
@@ -112,9 +112,87 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-10-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9312629253f916f32119d4ed895f3bd5?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Jærbladet 2004-10-04, side 15, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 52
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: 51
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Jærbladet har 51. minutt, Dagsavisen 52.
+    locked: false
+  - field: events[1].minute
+    values:
+      - value: 64
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: 65
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Jærbladet har 65. minutt, Dagsavisen 64.
+    locked: false
+  - field: events[4].minute
+    values:
+      - value: 87
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: 88
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Jærbladet har 88. minutt, Dagsavisen 87.
+    locked: false
+  - field: events[4].player
+    values:
+      - value: Joakim Austnes
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: Trond Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: Joakim Austnes
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: Joakim Austnes
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Dagsavisen og Jærbladet gir 1–4-målet til Joakim Austnes. Sunnmørsposten er alene om Trond Fredriksen, og arkivet beholder Austnes.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-03-bryne-aalesunds-fk
