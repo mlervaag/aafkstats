@@ -32,7 +32,44 @@ events:
     type: goal
     team: away
     player: Chukwuma Bentley Akabueze
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Joakim Austnes
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jeffrey Aubynn
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Magnus Kihlberg
+      - Trond Fredriksen
+  away:
+    formation: 4-4-1-1
+    starters:
+      - Rune Almenning Jarstein
+      - Torjus Hansén
+      - Nat Borchers
+      - André Muri
+      - Tuomo Könönen
+      - Espen Ruud
+      - Jacob Sørensen
+      - Morten Fevang
+      - Petter Bruer Hanssen
+      - Tommy Svindal Larsen
+      - Stefan Bärlin
+    subs:
+      - Chukwuma Bentley Akabueze
+      - Fredrik Gulsvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6c7f3fb67572126fc9cb4cbc0bfd62a0?page=18
+    date: 2007-08-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -57,6 +94,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c7f3fb67572126fc9cb4cbc0bfd62a0?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-08-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

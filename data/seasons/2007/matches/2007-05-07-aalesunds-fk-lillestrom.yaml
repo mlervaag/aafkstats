@@ -36,7 +36,44 @@ events:
     type: goal
     team: home
     player: Magnus Kihlberg
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Magnus Kihlberg
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Lasse Olsen
+    subs:
+      - Amund Skiri
+      - Jonathan Parr
+      - Thomas Pedersen
+  away:
+    formation: 4-3-3
+    starters:
+      - Heinz Müller
+      - Anders Rambekk
+      - Pål Steffen Andresen
+      - Frode Kippe
+      - Shane Stefanutto
+      - Bjørn Helge Riise
+      - Kasey Wehrman
+      - Espen Søgård
+      - Magnus Myklebust
+      - Arild Sundgot
+      - Olivier Occean
+    subs:
+      - Simen Brenne
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ca6732e6925eaa7005a84e58d1ceaccd?page=18
+    date: 2007-05-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -61,6 +98,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ca6732e6925eaa7005a84e58d1ceaccd?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-05-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -32,7 +32,46 @@ events:
     type: goal
     team: away
     player: Karl Oskar Fjørtoft
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Johan Thorbjørnsen
+      - Cato Guntveit
+      - Kristjan Örn Sigurdsson
+      - Olafur Örn Bjarnason
+      - Ramiro Corrales
+      - Jan Gunnar Solli
+      - Martin Andresen
+      - Ardian Gashi
+      - Petter Vaagan Moen
+      - Bengt Sæternes
+      - Robbie Winters
+    subs:
+      - Erik Huseklepp
+      - Eirik Bakke
+      - Thorstein Helstad
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Gustave Bahoken
+      - Dag Roar Ørsal
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Denis Selimovic
+      - Jonathan Parr
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/88997371c27d989f11f82111d2a32b3b?page=24
+    date: 2007-06-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -57,6 +96,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88997371c27d989f11f82111d2a32b3b?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-21, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

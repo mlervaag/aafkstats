@@ -28,7 +28,28 @@ events:
     type: goal
     team: home
     player: Dag Roar Ørsal
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Joakim Alexandersson
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Karl Oskar Fjørtoft
+      - Magnus Kihlberg
+      - Trond Fredriksen
+      - Denis Selimovic
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Dag Roar Ørsal
+      - Jonathan Parr
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/390830d7c14776c7b9f475cc03bb1498?page=23
+    date: 2007-06-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Cup.html
@@ -53,6 +74,13 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/390830d7c14776c7b9f475cc03bb1498?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-28, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007
     page: "20"

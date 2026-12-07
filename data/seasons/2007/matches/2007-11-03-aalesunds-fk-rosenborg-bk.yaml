@@ -32,7 +32,44 @@ events:
     type: goal
     team: away
     player: Marek Sapara
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Amund Skiri
+      - Håvard Sakariassen
+      - Karl Oskar Fjørtoft
+      - Jeffrey Aubynn
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Peter Orry Larsen
+      - Diego Silva
+  away:
+    formation: 4-3-3
+    starters:
+      - Lars Hirschfeld
+      - Fredrik Stoor
+      - Andreas Nordvik
+      - Miika Koppinen
+      - Abdou Razack Traoré
+      - Per Ciljan Skjelbred
+      - Alexander Tettey
+      - Marek Sapara
+      - Steffen Iversen
+      - Yssouf Koné
+      - Øyvind Storflor
+    subs:
+      - Jo Sondre Aas
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2a1720bef6d46557451f58fef942a654?page=22
+    date: 2007-11-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -57,6 +94,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2a1720bef6d46557451f58fef942a654?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-11-05, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
