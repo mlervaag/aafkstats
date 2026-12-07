@@ -91,7 +91,7 @@ sier noe annet, betyr ikke at avisa har rett.
 - `2005-04-16-aalesunds-fk-odds-ballklubb`: kampfila har bare to mål for 2–1. Boksen gir
   vinnermålet til Eirik Hoseth i 90. minutt.
 - `2005-08-03-aalesunds-fk-hamarkameratene`: Lasse Olsens utligning i 78. minutt står som
-  vanlig mål i arkivet. Boksen sier straffe.
+  vanlig mål i arkivet. Boksen sier straffe. Uenigheten står som konflikt i kampfila.
 - `2005-05-02-aalesunds-fk-sk-brann`: dommer Roy Helge Olsen hos Wikipedia, Kjell Alseth hos
   avisa. Uenigheten står som konflikt i kampfila.
 - Overtidsmål som står uten tilleggstid: `2005-04-10-rosenborg-bk-aalesunds-fk` (92 i
@@ -205,9 +205,11 @@ Regelen over gjelder også her.
   Arkivet kjenner bare Joakim Austnes. I Åsane-kampen er navnet ført slik avisa trykte det.
   Det bør avklares om det er samme spiller.
 - Banene som ikke finnes i arkivet, er listet av kommandoen. Flere av dem er trolig andre
-  navn på baner arkivet har, for eksempel «Alfheim stadion», «Molde Stadion» og «Lerkendal
-  Idrettspark». De kan få alias. Baner som virkelig mangler, opprettes for hånd. Fra 2003
-  kom «Nordøy stadion», «Stryn stadion», «Åråsen stadion», «Tromsø stadion», «Stavanger
+  navn på baner arkivet har, for eksempel «Molde Stadion» og «Lerkendal Idrettspark». De kan
+  få alias. Baner som virkelig mangler, opprettes for hånd. «Alfheim stadion» og «Åråsen
+  stadion» ble alias i #319, og de seks kampene der avisa oppga en av dem (`2002-10-19`,
+  `2003-06-01`, `2005-06-12`, `2005-08-28`, `2007-06-10` og `2007-07-25`), har fått bane fra
+  lesingen. Fra 2003 kom «Nordøy stadion», «Stryn stadion», «Tromsø stadion», «Stavanger
   stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
   «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
   «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan
@@ -233,8 +235,10 @@ Regelen over gjelder også her.
 - Fire brente straffespark i 2005 står bare i lesingens `note`, fordi boksen ikke gir
   minuttet: `2005-06-26` Lyn, `2005-07-24` Rosenborg, `2005-08-13` Vålerenga og
   `2005-09-18` Bodø/Glimt.
-- `2006-08-20-aalesunds-fk-moss`: AaFKs lag er ikke ført. NB stengte utgaven i to timer
-  etter første visning, så spillerbørsen leses i en egen endring.
+- `2006-08-20-aalesunds-fk-moss`: NB stengte utgaven i to timer etter første visning, så
+  AaFKs lag ble lest i et eget besøk. Spillerbørsen gir innbytterne Erlend Holm (75),
+  Bjørn Erik Melland (76) og Stian Johnsen (88), men ikke hvem de erstattet, så byttene er
+  ikke ført som hendelser.
 - `2006-11-05-pors-grenland-aalesunds-fk`: boksen har feil resultat i toppen, «3-3 (0-2)».
   Resultatet er ført etter målrekka, som ender på 1–5, og pausestillingen er utelatt.
 - 2006: laguttaket til Moss i `2006-04-30-moss-aalesunds-fk` er ikke ført, fordi boksen
