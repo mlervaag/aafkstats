@@ -10,14 +10,61 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: moss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10215
+referee: Stig Rune Krokdal
+events:
+  - minute: 30
+    type: substitution
+    team: away
+    player: Jonas Krogstad
+    playerOff: Tom Reidar Haraldsen
+  - minute: 62
+    type: substitution
+    team: away
+    player: Ben Wright
+    playerOff: Steffen Nystrøm
+  - minute: 66
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 78
+    type: goal
+    team: home
+    player: Erlend Holm
+  - minute: 89
+    type: substitution
+    team: away
+    player: Aleksander Forsberg
+    playerOff: Jon André Fredriksen
+lineups:
+  away:
+    starters:
+      - Erik Holtan
+      - Anders Juliussen
+      - Vidar Martinsen
+      - Tom Reidar Haraldsen
+      - Amin Askar
+      - Jon André Fredriksen
+      - Christian Michelsen
+      - John Andreas Husøy
+      - Tommy Edvardsen
+      - John Muiruri
+      - Steffen Nystrøm
+    subs:
+      - Jonas Krogstad
+      - Ben Wright
+      - Aleksander Forsberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/74fa6bb95749d7e4231b9cc7d4716fce?page=23
+    date: 2006-08-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +78,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/74fa6bb95749d7e4231b9cc7d4716fce?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-08-21, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -1,0 +1,1195 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2006.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne og dommeren er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2006.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Anders Lie: Andreas Lie
+  Anniste Aivar: Aivar Anniste
+  Aye Elvis: Ahyee Aye Elvis
+  Bjørn E. Melland: Bjørn Erik Melland
+  Daniel Lubieniecki: Daniel Marcin Lubieniecki
+  Dede Anderson: Dedé Anderson
+  Dedé Andersson: Dedé Anderson
+  Esben Minde: Espen Minde
+  Gjermund Borge Hansen: Gjermund B. Hansen
+  Gjermund Hansen: Gjermund B. Hansen
+  Glenn A. Hansen: Glenn Arne Hansen
+  H. Gudmundsson: Haraldur Gudmundsson
+  Haraldur Gudmundson: Haraldur Gudmundsson
+  Hermann Ekeberg: Herman Ekeberg
+  Ivar A. Sandvik: Ivar Sandvik
+  J. Alexandersson: Joakim Alexandersson
+  J. Sundsbø: Jon Sundsbø
+  Jan-Ove Wiik: Jan Ove Wiik
+  Joakim Aleksandersson: Joakim Alexandersson
+  Jon Andre Fredriksen: Jon André Fredriksen
+  Jørn Hansen: Jørn Rikard Hansen
+  Karl O. Fjørtoft: Karl Oskar Fjørtoft
+  Kim Andre Larsen: Kim André Larsen
+  Mathias Nylund: Mattias Nylund
+  Mattis Nylund: Mattias Nylund
+  Morgen Enge: Morten Enge
+  Morten Gievær: Morten Giæver
+  Mortn Berre: Morten Berre
+  Ole H. Hansen: Ole Heieren Hansen
+  Per Werner Rønning: Per Verner Rønning
+  Petter Werni: Peter Werni
+  Thomas Andre Ødegaard: Thomas André Ødegaard
+  Tomas Heide: Thomas Heide
+  Tore Andreas Gundersen: Tor Andreas Gundersen
+  Øyvind Leonharden: Øyvind Leonhardsen
+readings:
+  - matchId: 2006-04-09-tromsdalen-aalesunds-fk
+    issueId: "dd77ba85b5da50c364c60356f0f5fbdb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060410_124_85_1
+    issued: 2006-04-10
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Tromsdalen Idrettspark
+    attendance: 507
+    referee: Jonny Ditlefsen
+    refereeClub: Mo IL
+    events:
+      - { minute: 22, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 60, type: goal, team: home, player: Preben Yttergård Hansen }
+      - { minute: 73, type: goal, team: away, player: Lasse Olsen }
+      - { type: yellow_card, team: home, player: Ole Talberg }
+      - { type: yellow_card, team: home, player: Mohammed Ahamed }
+      - { type: yellow_card, team: away, player: Erlend Holm }
+      - { type: yellow_card, team: away, player: Andreas Lie }
+      - { type: yellow_card, team: away, player: Lasse Olsen }
+    lineups:
+      - team: home
+        starters: [Eirik Sørensen, Leo Olsen, Tom Erik Richardsen, Lars Nymo Trulsen, Daniel Reinoso, Bjørn Strøm, Thomas Heide, Preben Yttergård Hansen, Eirik Yndestad, Ole Talberg, Mohammed Ahamed]
+        substitutes:
+          - { player: Espen Minde, minute: 81, replaced: Eirik Yndestad }
+          - { player: Vegard Knutsen, minute: 90, replaced: Preben Yttergård Hansen }
+      - team: away
+        starters: [Andreas Lie, Peter Werni, Haraldur Gudmundsson, Joakim Alexandersson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Kristoffer Tollås, minute: 46, replaced: Joakim Austnes }
+    note: >-
+      Boksen skriver formasjonen «4-2-2», men laget står som 4-4-2 med tankestreker. Formasjonen
+      er ikke ført.
+  - matchId: 2006-04-17-aalesunds-fk-fk-haugesund
+    issueId: "5c8b6701fb1f6242d7411ba780a4fd37"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060418_124_89_1
+    issued: 2006-04-18
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10200
+    referee: Morten Høgberg
+    refereeClub: Manglerud/Star
+    events:
+      - { minute: 42, type: goal, team: away, player: Jørn Rikard Hansen }
+      - { minute: 82, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 86, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Morten Hæstad }
+      - { type: yellow_card, team: away, player: Sten Ove Eike }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Thomas Gjørtz, Haraldur Gudmundsson, Peter Werni, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Tor Hogne Aarøy, Stian Johnsen]
+        substitutes:
+          - { player: Kristoffer Tollås, minute: 70, replaced: Trond Fredriksen }
+          - { player: Joakim Austnes, minute: 78, replaced: Stian Johnsen }
+      - team: away
+        starters: [Per Morten Kristiansen, Chris Polniak, Eirik Horneland, Ivar Sandvik, Arild Andersen, Sten Ove Eike, Morten Hæstad, Jørn Rikard Hansen, Paulo dos Santos, Rune Wiken, Michael Antoine]
+        substitutes:
+          - { player: Simon Koch, minute: 46, replaced: Arild Andersen }
+          - { player: Espen Skogland, minute: 86, replaced: Rune Wiken }
+    note: >-
+      Målrekka gir 0–1 til «Jørn Larsen», mens laget har «Jørn Hansen». Arkivet har Jørn Rikard
+      Hansen, og målet og laget er ført på ham. Haugesunds lag står uten formasjon.
+  - matchId: 2006-04-23-aalesunds-fk-sogndal
+    issueId: "571014f0b0588a8182ac6019a4cff214"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060424_124_94_1
+    issued: 2006-04-24
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10254
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 52, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 54, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Børre Steenslid }
+      - { type: yellow_card, team: away, player: Per Egil Flo }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Tor Hogne Aarøy, Dedé Anderson]
+        substitutes:
+          - { player: Joakim Austnes, minute: 72, replaced: Lasse Olsen }
+      - team: away
+        starters: [Terje Skjeldestad, Ole Hjelmhaug, Børre Steenslid, Kjetil Holvik, Christian Brink, Rune Bolseth, Ahyee Aye Elvis, Alexander Breidvik, Per Egil Flo, Anders Stadheim, Kim Rune Hellesund]
+        substitutes:
+          - { player: Mathias Eikenes, minute: 46, replaced: Per Egil Flo }
+          - { player: Håvard Flo, minute: 58, replaced: Ahyee Aye Elvis }
+          - { player: Terje Flugheim, minute: 80, replaced: Børre Steenslid }
+    note: >-
+      Boksen gir Aarøys mål i 54. minutt. Arkivet har 55. Sogndals lag står uten formasjon.
+  - matchId: 2006-04-30-moss-aalesunds-fk
+    issueId: "277278de1674f1b4817bd3880d179113"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060502_124_100_1
+    issued: 2006-05-02
+    page: 19
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Melløs stadion
+    attendance: 2483
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar
+    events:
+      - { minute: 45, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 50, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 79, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 83, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 89, type: goal, team: away, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Tommy Edvartsen }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Mattias Nylund }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: away
+        starters: [Andreas Lie, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 88, replaced: Lasse Olsen }
+          - { player: Kristoffer Tollås, minute: 88, replaced: Karl Oskar Fjørtoft }
+          - { player: Stian Johnsen, minute: 88, replaced: Dedé Anderson }
+    note: >-
+      Moss' lag (4-4-1-1) har bare tre forsvarere og ti navn, så det er ikke ført. Boksen gir fire
+      av målene ett minutt senere enn arkivet (49, 78, 82) og Austnes' mål i 89, ikke 90.
+  - matchId: 2006-05-07-aalesunds-fk-sparta-sarpsborg
+    issueId: "8f78159a47f693f4a9d9dd406f2c5749"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060508_124_105_1
+    issued: 2006-05-08
+    page: 17
+    printed: { home: 6, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Color Line stadion
+    attendance: 9579
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 20, type: goal, team: away, player: Fredrik Dahm }
+      - { minute: 24, type: goal, team: away, player: Bjørnar Johannessen }
+      - { minute: 26, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 43, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 59, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 61, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 72, type: penalty_goal, team: home, player: Dedé Anderson }
+      - { minute: 75, type: red_card, team: away, player: Artur Faranchuk }
+      - { minute: 90, type: goal, team: home, player: Peter Werni }
+      - { type: yellow_card, team: away, player: Pål Anders Stubsveen }
+      - { type: yellow_card, team: away, player: Daniel Marcin Lubieniecki }
+      - { type: yellow_card, team: away, player: Tam Thien Tran }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Tor Hogne Aarøy, Dedé Anderson]
+        substitutes:
+          - { player: Joakim Austnes, minute: 78, replaced: Lasse Olsen }
+          - { player: Stian Johnsen, minute: 78, replaced: Tor Hogne Aarøy }
+          - { player: Bjørn Erik Melland, minute: 81, replaced: Gustave Bahoken }
+      - team: away
+        formation: 4-5-1
+        starters: [Rino Hansen, Jørgen Pettersen, Artur Faranchuk, Richard Olsen, Pål Anders Stubsveen, Fredrik Dahm, Bjørnar Johannessen, Daniel Marcin Lubieniecki, Tam Thien Tran, Berat Jusufi, Ronald Turner]
+        substitutes:
+          - { player: Ole Jørgen Halvorsen, minute: 39, replaced: Berat Jusufi }
+          - { player: Ole Heieren Hansen, minute: 63, replaced: Pål Anders Stubsveen }
+          - { player: Kim André Larsen, minute: 67, replaced: Tam Thien Tran }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen gir Johannessens mål i 24. minutt. Arkivet har
+      25.
+  - matchId: 2006-05-10-skarbovik-aalesunds-fk
+    issueId: "3b4e1e66388954f7ef962b2f5b61185f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060511_124_108_1
+    issued: 2006-05-11
+    page: 23
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: SIF stadion
+    attendanceApprox: 800
+    referee: Geir Tjervåg
+    refereeClub: Haddal IL
+    events:
+      - { minute: 37, type: goal, team: away, player: Stian Johnsen }
+      - { minute: 46, type: goal, team: away, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: home, player: Svein Egil Løseth }
+      - { type: yellow_card, team: away, player: Thomas Gjørtz }
+    lineups:
+      - team: home
+        starters: [Per Espen Thorsen, Ove Fremsæther, Thomas Gjøsund, Svein Egil Løseth, Asgeir Aarseth, Krister Flytøren, Jan Ove Austnes, Gudmundur Gudjonsson, Vegard Opsahl, Nils Ottar Sandø, Trond Iversen]
+        substitutes:
+          - { player: Lars Conradi Andersen, minute: 58, replaced: Krister Flytøren }
+          - { player: Tom Erik Olsbø, minute: 63, replaced: Trond Iversen }
+          - { player: Øyvind Pickard, minute: 76, replaced: Ove Fremsæther }
+      - team: away
+        starters: [Adin Brown, Thomas Gjørtz, Joakim Alexandersson, Haraldur Gudmundsson, Bjørn Erik Melland, Dag Roar Ørsal, Kristoffer Tollås, Trond Fredriksen, Joakim Austnes, Dedé Anderson, Stian Johnsen]
+        substitutes:
+          - { player: Lasse Olsen, minute: 46, replaced: Joakim Austnes }
+          - { player: Marius Aam, minute: 61, replaced: Trond Fredriksen }
+          - { player: Tor Hogne Aarøy, minute: 71, replaced: Dedé Anderson }
+    note: >-
+      Første runde i NM. Boksen gir «Ca. 800» tilskuere. Lagene står uten formasjon.
+  - matchId: 2006-05-13-lov-ham-aalesunds-fk
+    issueId: "ec43d758598531ed1cb3dbce2ae8a491"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060515_124_111_1
+    issued: 2006-05-15
+    page: 19
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Krohnsminde stadion
+    attendance: 1051
+    referee: Bjørn Hansen
+    refereeClub: Kolbotn
+    events:
+      - { minute: 36, type: goal, team: away, player: Lasse Olsen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Martin Hollund, Tor-Mattis Kåven, Kristian Vange, Knut Walde, Marius Solberg, Endre Hansen, Gjermund B. Hansen, Thomas Tennebø, Jan Ove Wiik, Ørjan Låstad, Arve Walde]
+        substitutes:
+          - { player: Erlend Storesund, minute: 44, replaced: Thomas Tennebø }
+          - { player: Erik Havnvik, minute: 58, replaced: Jan Ove Wiik }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 76, replaced: Karl Oskar Fjørtoft }
+          - { player: Kristoffer Tollås, minute: 83, replaced: Dedé Anderson }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen sier «Ingen kort».
+  - matchId: 2006-05-16-aalesunds-fk-hodd
+    issueId: "5934288fe6e1ef6485826f5b19497c9b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060518_124_113_1
+    issued: 2006-05-18
+    page: 21
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Color Line stadion
+    attendance: 10771
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 26, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 31, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 40, type: goal, team: home, player: Peter Werni }
+      - { type: yellow_card, team: away, player: Erik Sandal }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Gustave Bahoken, Haraldur Gudmundsson, Peter Werni, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Stian Johnsen, minute: 46, replaced: Mattias Nylund }
+          - { player: Joakim Austnes, minute: 66, replaced: Erlend Holm }
+          - { player: Kristoffer Tollås, minute: 80, replaced: Dedé Anderson }
+      - team: away
+        starters: [Kim Deinoff, Mads André Værnes, Finn Erik Stavseng, Fredrik Klock, Jan Egil Tryggestad, Johnny Nerbø, André Nevstad, Erik Sandal, Bjørn Totland, Torgeir Rusten, Oddmund Vaagsholm]
+        substitutes:
+          - { player: Andreas Kurseth, minute: 33, replaced: Johnny Nerbø }
+          - { player: Steffen Oksnes Eide, minute: 66, replaced: Bjørn Totland }
+          - { player: Øyvind Halkjelsvik, minute: 72, replaced: Mads André Værnes }
+    note: >-
+      Begge lagene er hentet fra spillerbørsene, AaFKs og Hødds, på samme side som faktaboksen.
+  - matchId: 2006-05-21-honefoss-aalesunds-fk
+    issueId: "ab6416d6dcaf004cd8916503c3bb32d0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060522_124_116_1
+    issued: 2006-05-22
+    page: 19
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Hønefoss Idrettspark
+    attendance: 1510
+    referee: Frank Vik
+    refereeClub: Begby
+    events:
+      - { minute: 21, type: goal, team: home, player: Kamal Saaliti }
+      - { minute: 65, type: goal, team: home, player: Lars Lafton }
+      - { minute: 80, type: goal, team: home, player: Thomas Øverby }
+      - { type: yellow_card, team: home, player: Frode Lafton }
+      - { type: yellow_card, team: home, player: Kamal Saaliti }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+    lineups:
+      - team: home
+        starters: [Thomas Solvoll, Aivar Anniste, Christer Ellefsen, Frode Lafton, Benny Olsen, Tero Koskela, Vegard Voll, Thomas Øverby, Felix Ademola, Lars Lafton, Kamal Saaliti]
+        substitutes:
+          - { player: Kai Risholt, minute: 69, replaced: Felix Ademola }
+          - { player: Robert Stene, minute: 78, replaced: Kamal Saaliti }
+          - { player: Janne Räsänen, minute: 88, replaced: Lars Lafton }
+      - team: away
+        starters: [Andreas Lie, Gustave Bahoken, Haraldur Gudmundsson, Peter Werni, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 64, replaced: Erlend Holm }
+          - { player: Dag Roar Ørsal, minute: 82, replaced: Trond Fredriksen }
+          - { player: Stian Johnsen, minute: 85, replaced: Dedé Anderson }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen, som skriver keeperen «Anders Lie» og «Petter Werni».
+      Boksen skriver «Anniste Aivar» med etternavnet først. Arkivet har 1509 tilskuere, boksen 1510.
+  - matchId: 2006-05-25-aalesunds-fk-follo
+    issueId: "c022010ef4a92ebd418af5be43258b21"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060526_124_119_1
+    issued: 2006-05-26
+    page: 28
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Color Line stadion
+    attendance: 9869
+    referee: Petter Kristiansen Toppe
+    refereeClub: Bergen-Nord
+    events:
+      - { minute: 31, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 38, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 72, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 84, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 86, type: goal, team: home, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Peter Werni }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Jon Sundsbø }
+      - { type: yellow_card, team: away, player: Johan Nås }
+      - { type: yellow_card, team: away, player: Shariar Ghaderifar }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Dag Roar Ørsal, minute: 70, replaced: Karl Oskar Fjørtoft }
+          - { player: Joakim Austnes, minute: 75, replaced: Lasse Olsen }
+          - { player: Joakim Alexandersson, minute: 75, replaced: Peter Werni }
+      - team: away
+        formation: 4-5-1
+        starters: [Glenn Arne Hansen, Jon Sundsbø, Johan Nås, Kristian Holm, Kjetil Andreassen, Jørgen Røssevold, Stian Birkeland, Øystein Grini, Kjetil Nilsen, Peter Enckell, Bonaventure Maruti]
+        substitutes:
+          - { player: Per-Herman Puck, minute: 48, replaced: Kristian Holm }
+          - { player: Benjamin Dahl Hagen, minute: 75, replaced: Jørgen Røssevold }
+          - { player: Shariar Ghaderifar, minute: 75, replaced: Bonaventure Maruti }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen skriver dommeren «Petter K. Toppe». Arkivet har
+      Petter Kristiansen Toppe fra andre kamper.
+  - matchId: 2006-05-29-manglerud-star-aalesunds-fk
+    issueId: "2252174e2e85f33b592edee02ca79636"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060530_124_122_1
+    issued: 2006-05-30
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Bislett stadion
+    attendance: 1565
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 14, type: goal, team: home, player: Nikolai Hagen }
+      - { minute: 29, type: goal, team: away, player: Peter Werni }
+      - { type: yellow_card, team: home, player: Mike Dumboya }
+      - { type: yellow_card, team: away, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Haraldur Gudmundsson }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Stian Straume, Morten Enge, Vadim Demidov, Boye Sørensen, Alpha Nyan, Christian Torp, Carl-Erik Torp, Mike Dumboya, Aleksander Midtsian, Nikolai Hagen, Espen Scherven]
+        substitutes:
+          - { player: Peter Stivang, minute: 75, replaced: Christian Torp }
+          - { player: Daniel Hamnes, minute: 85, replaced: Boye Sørensen }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Alexandersson, minute: 46, replaced: Gustave Bahoken }
+          - { player: Joakim Austnes, minute: 70, replaced: Erlend Holm }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen gir Hagens mål i 14. minutt. Arkivet har 13.
+  - matchId: 2006-06-04-aalesunds-fk-stromsgodset
+    issueId: "0531d83c1daff0e61a45cf401dd3fa27"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060606_124_127_1
+    issued: 2006-06-06
+    page: 25
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Color Line stadion
+    attendance: 10415
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 7, type: penalty_goal, team: away, player: Kenneth Dokken }
+      - { minute: 10, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 27, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 90, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Samir Fazlagic }
+      - { type: yellow_card, team: away, player: Keijo Huusko }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Haraldur Gudmundsson, Joakim Alexandersson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 83, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-3-3
+        starters: [Thomas André Ødegaard, Kristian Sørli, Ronny Deila, Glenn Andersen, Samir Fazlagic, Ousman Nyan, Kenneth Dokken, Øyvind Leonhardsen, Thomas Finstad, Keijo Huusko, Mattias Andersson]
+        substitutes:
+          - { player: Svein Tore Brandshaug, minute: 32, replaced: Ousman Nyan }
+          - { player: Einar Kalsæg, minute: 68, replaced: Thomas Finstad }
+          - { player: Petar Rnkovic, minute: 80, replaced: Keijo Huusko }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen på side 24. Faktaboksen står på side 25.
+  - matchId: 2006-06-07-aalesunds-fk-ranheim
+    issueId: "3ac287e0f5e40f95cd1718f44961ebc8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060608_124_129_1
+    issued: 2006-06-08
+    page: 28
+    printed: { home: 8, away: 1 }
+    halfTime: { home: 4, away: 0 }
+    venue: Color Line stadion
+    attendance: 815
+    referee: Helge Roar Åndal
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 21, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 24, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 25, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 42, type: penalty_goal, team: home, player: Dedé Anderson }
+      - { minute: 53, type: goal, team: away, player: Joachim Liknes }
+      - { minute: 59, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 65, type: goal, team: home, player: Dag Roar Ørsal }
+      - { minute: 76, type: goal, team: home, player: Kristoffer Tollås }
+      - { minute: 78, type: goal, team: home, player: Dedé Anderson }
+      - { type: yellow_card, team: away, player: Roger Furberg }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Andreas Lie, Peter Werni, Haraldur Gudmundsson, Joakim Alexandersson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Joakim Austnes]
+        substitutes:
+          - { player: Bjørn Erik Melland, minute: 46, replaced: Peter Werni }
+          - { player: Dag Roar Ørsal, minute: 46, replaced: Trond Fredriksen }
+          - { player: Kristoffer Tollås, minute: 61, replaced: Erlend Holm }
+    note: >-
+      Andre runde i NM. Boksen har bare AaFKs lag.
+  - matchId: 2006-07-02-bryne-aalesunds-fk
+    issueId: "e7bdab4f9d9485e8403a6f8ec1292b85"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060703_124_150_1
+    issued: 2006-07-03
+    page: 24
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Bryne stadion
+    attendance: 2639
+    referee: Roy Helge Olsen
+    refereeClub: Flekkerøy
+    events:
+      - { minute: 3, type: goal, team: away, player: Dedé Anderson }
+      - { minute: 15, type: goal, team: home, player: Allan Borgvardt }
+      - { minute: 24, type: goal, team: home, player: Ronny Espedal }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Roger Eskeland, Knut Sirevåg, Jaakko Nyberg, Ronny Espedal, Jørn Hagen, Vidar Nisja, Jarle Steinsland, Kai Ove Stokkeland, Bjørn Ivar Kydland, Paul Oyuga, Allan Borgvardt]
+        substitutes:
+          - { player: Torgeir Motland, minute: 86, replaced: Bjørn Ivar Kydland }
+          - { player: Espen Hægeland, minute: 90, replaced: Allan Borgvardt }
+          - { player: Jarle Mong, replaced: Vidar Nisja }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Joakim Alexandersson, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Thomas Gjørtz, minute: 59, replaced: Haraldur Gudmundsson }
+          - { player: Dag Roar Ørsal, minute: 83, replaced: Mattias Nylund }
+          - { player: Joakim Austnes, minute: 88, replaced: Erlend Holm }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen sier «Ingen kort». Jarle Mong kom inn i
+      «92.» minutt, på tilleggstid, og står uten minutt.
+  - matchId: 2006-07-05-lov-ham-aalesunds-fk
+    issueId: "5514d8bdce983e710028bd0c286393b1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060706_124_153_1
+    issued: 2006-07-06
+    page: 24
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Krohnsminde Idrettsplass
+    attendance: 291
+    referee: Morten Høgberg
+    refereeClub: Manglerud/Star
+    events:
+      - { minute: 24, type: goal, team: away, player: Haraldur Gudmundsson }
+      - { minute: 30, type: goal, team: home, player: Gjermund B. Hansen }
+      - { minute: 85, type: goal, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Torstein Saksen, Erik Havnavik, Kristian Vange, Knut Walde, Marius Solberg, Jan Ove Wiik, Thomas Tennebø, Gjermund B. Hansen, Endre Hansen, Henning Aga, Ørjan Låstad]
+        substitutes:
+          - { player: Jonny Gallefoss, minute: 60, replaced: Henning Aga }
+          - { player: Erlend Storesund, minute: 75, replaced: Thomas Tennebø }
+          - { player: Thor Jørgen Spurkeland, minute: 86, replaced: Jan Ove Wiik }
+      - team: away
+        formation: 4-2-3-1
+        starters: [Adin Brown, Gustave Bahoken, Thomas Gjørtz, Haraldur Gudmundsson, Mattias Nylund, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Tor Hogne Aarøy, Joakim Austnes, Dedé Anderson]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 60, replaced: Joakim Austnes }
+          - { player: Erlend Holm, minute: 86, replaced: Karl Oskar Fjørtoft }
+    note: >-
+      Tredje runde i NM. Boksen sier «Ingen kort». Den gir alle tre målene ett minutt senere enn
+      arkivet (23, 29, 84).
+  - matchId: 2006-07-09-aalesunds-fk-bodo-glimt
+    issueId: "606b9c14589decd596518ab75df60dee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060710_124_156_1
+    issued: 2006-07-10
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 9955
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 34, type: goal, team: home, player: Dedé Anderson }
+      - { minute: 62, type: goal, team: away, player: Trond Olsen }
+      - { type: yellow_card, team: home, player: Joakim Alexandersson }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Olav Råstad }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Haraldur Gudmundsson, Joakim Alexandersson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Erlend Holm, minute: 65, replaced: Dag Roar Ørsal }
+          - { player: Joakim Austnes, minute: 75, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-3-3
+        starters: [Jonas Kolstad, Håvard Halvorsen, Even Iversen, Cato Hansen, Ruben Imingen, Runar Berg, Olav Råstad, Tom Høgli, Stig Johansen, Håvard Sakariassen, Trond Olsen]
+        substitutes:
+          - { player: Thomas Jakobsen, minute: 55, replaced: Stig Johansen }
+          - { player: Dritan Stafsula, minute: 89, replaced: Trond Olsen }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen.
+  - matchId: 2006-07-16-kongsvinger-aalesunds-fk
+    issueId: "33de82b5036c4fac42bc8e57e457512e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060717_124_162_1
+    issued: 2006-07-17
+    page: 20
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Gjemselund
+    attendance: 1702
+    referee: Petter K. Poppe
+    refereeClub: Bergen Nord
+    events:
+      - { minute: 12, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 15, type: goal, team: away, player: Dedé Anderson }
+      - { minute: 62, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 76, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 85, type: goal, team: away, player: Lasse Olsen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Fredrik Eriksen, Håkon Wibe-Lund, Kai Olav Ryen, Per Verner Rønning, Kjetil Byfuglien, Ørjan Berg Hansen, Harald Stormoen, Lars Erik Fremming, Paul Olausson, Tor Andreas Gundersen, Patrick Holtet]
+        substitutes:
+          - { player: Peter Lindau, minute: 54, replaced: Paul Olausson }
+          - { player: Bjørn Inge Rødfoss, minute: 54, replaced: Patrick Holtet }
+          - { player: Mads Kristian Skjærvold, minute: 76, replaced: Harald Stormoen }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 67, replaced: Dedé Anderson }
+          - { player: Erlend Holm, minute: 67, replaced: Trond Fredriksen }
+          - { player: Herman Ekeberg, minute: 84, replaced: Dag Roar Ørsal }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen sier «Ingen kort». Dommeren står som
+      «Petter K. Poppe», som i arkivet, men som «Petter K. Toppe» i boksen fra Follo-kampen.
+  - matchId: 2006-07-19-valerenga-aalesunds-fk
+    issueId: "b854d4170d7d43c338cb9a9a3fa58465"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060720_124_165_1
+    issued: 2006-07-20
+    page: 24
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 5046
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 58, type: goal, team: away, player: Peter Werni }
+      - { minute: 81, type: goal, team: home, player: Freddy dos Santos }
+      - { minute: 90, stoppage: 4, printedMinute: "90+4", type: goal, team: home, player: Jarl André Storbæk }
+      - { type: yellow_card, team: home, player: Thomas Holm }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Peter Werni }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Øyvind Bolthof, Freddy dos Santos, Kjetil Wæhler, Tom Henning Hovi, Allan Jepsen, Thomas Holm, Amund Skiri, Ardian Gashi, Christian Grindheim, Jan Derek Sørensen, Tore André Flo]
+        substitutes:
+          - { player: Daniel Fredheim Holm, minute: 59, replaced: Jan Derek Sørensen }
+          - { player: Morten Berre, minute: 64, replaced: Amund Skiri }
+          - { player: Jarl André Storbæk, minute: 74, replaced: Thomas Holm }
+      - team: away
+        formation: 4-3-3
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 61, replaced: Dedé Anderson }
+          - { player: Herman Ekeberg, minute: 69, replaced: Gustave Bahoken }
+          - { player: Erlend Holm, minute: 83, replaced: Dag Roar Ørsal }
+    note: >-
+      Fjerde runde i NM. Boksen gir Storbæks vinnermål i 90+4. Arkivet har 90 uten tilleggstid.
+  - matchId: 2006-07-23-aalesunds-fk-pors-grenland
+    issueId: "6acb9fe7a715bf1f6b715fca025455c4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060724_124_168_1
+    issued: 2006-07-24
+    page: 21
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 9610
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 18, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 81, type: goal, team: home, player: Joakim Austnes }
+      - { type: yellow_card, team: away, player: Jouse Mayar }
+      - { type: yellow_card, team: away, player: Andreas Nyhaug }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Dedé Anderson, Joakim Austnes]
+        substitutes:
+          - { player: Erlend Holm, minute: 62, replaced: Dag Roar Ørsal }
+          - { player: Tor Hogne Aarøy, minute: 62, replaced: Lasse Olsen }
+          - { player: Kristoffer Tollås, minute: 86, replaced: Joakim Austnes }
+      - team: away
+        formation: 5-4-1
+        starters: [Kim Engen, Jørn Marius Therkelsen, Jouse Mayar, Torkil Lorentzen, Knut Helge Hagen, Andreas Nyhaug, Sandro Occhipinti, John-Erling Kleppe, Glenn Bednarzcyk, Fredrik Nordkvelle, Christer Fjellstad]
+        substitutes:
+          - { player: Jeton Petisja, minute: 65, replaced: Fredrik Nordkvelle }
+          - { player: Ædel Tverråen, minute: 89, replaced: Glenn Bednarzcyk }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen på side 20. Faktaboksen står på side 21.
+  - matchId: 2006-07-30-aalesunds-fk-tromsdalen
+    issueId: "b0bde9d5eef596ac212c36769f00d7eb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060731_124_174_1
+    issued: 2006-07-31
+    page: 18
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 9770
+    referee: Frank Vik
+    refereeClub: Begby
+    events:
+      - { minute: 19, type: goal, team: away, player: Morten Giæver }
+      - { minute: 52, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 55, type: goal, team: away, player: Bård Karlsen }
+      - { minute: 82, type: goal, team: home, player: Dedé Anderson }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Georg Jensen }
+      - { type: yellow_card, team: away, player: Espen Minde }
+      - { type: yellow_card, team: away, player: Thomas Heide }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 46, replaced: Dag Roar Ørsal }
+          - { player: Erlend Holm, minute: 70, replaced: Herman Ekeberg }
+      - team: away
+        formation: 4-4-2
+        starters: [Eirik Sørensen, Leo Olsen, Lars Nymo Trulsen, Georg Jensen, Daniel Reinoso, Bjørn Strøm, Morten Giæver, Thomas Heide, Espen Minde, Bård Karlsen, Ole Talberg]
+        substitutes:
+          - { player: Are Johannessen, minute: 85, replaced: Espen Minde }
+          - { player: Eirik Yndestad, minute: 90, replaced: Bjørn Strøm }
+          - { player: Aleksander Samuelsen, minute: 90, replaced: Bård Karlsen }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen skriver både «Morten Giæver» og «Morten
+      Gievær», og både «Tomas» og «Thomas Heide». Banen står som «Colorline stadion».
+  - matchId: 2006-08-06-fk-haugesund-aalesunds-fk
+    issueId: "e6906bbbb4cefbcb754e3f6081183461"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060807_124_180_1
+    issued: 2006-08-07
+    page: 20
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Haugesund stadion
+    attendance: 2031
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 34, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Morten Hæstad }
+      - { type: yellow_card, team: home, player: Tor Erik Moen }
+      - { type: yellow_card, team: home, player: Jonas Johansen }
+      - { type: yellow_card, team: away, player: Mattias Nylund }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Per Morten Kristiansen, Morten Hæstad, Eirik Horneland, Ivar Sandvik, Tor Arne Andreassen, Tor Erik Moen, Kevin Nicol, Jørn Rikard Hansen, Paulo dos Santos, Jonas Johansen, Robert Gorski]
+        substitutes:
+          - { player: Christian Sæther Moen, minute: 72, replaced: Robert Gorski }
+          - { player: Espen Skogland, minute: 76, replaced: Jørn Rikard Hansen }
+          - { player: Mickal Antoine Curier, minute: 87, replaced: Paulo dos Santos }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Mattias Nylund, Amund Skiri, Karl Oskar Fjørtoft, Trond Fredriksen, Joakim Austnes, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Dag Roar Ørsal, minute: 60, replaced: Trond Fredriksen }
+          - { player: Lasse Olsen, minute: 60, replaced: Dedé Anderson }
+          - { player: Erlend Holm, minute: 70, replaced: Joakim Austnes }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen.
+  - matchId: 2006-08-13-sogndal-aalesunds-fk
+    issueId: "b0d2dfda8bff57daa41356e369fc6ebf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060814_124_186_1
+    issued: 2006-08-14
+    page: 24
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Fosshaugane Campus
+    attendance: 3751
+    referee: Morten Høgberg
+    refereeClub: Manglerud Star
+    events:
+      - { minute: 43, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 62, type: goal, team: home, player: Ahyee Aye Elvis }
+      - { minute: 74, type: goal, team: home, player: Henrik Furebotn }
+      - { minute: 86, type: goal, team: away, player: Dag Roar Ørsal }
+      - { type: yellow_card, team: home, player: Ahyee Aye Elvis }
+      - { type: yellow_card, team: home, player: Håvard Flo }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Peter Werni }
+    lineups:
+      - team: home
+        formation: 4-4-1-1
+        starters: [Terje Skjeldestad, Ahyee Aye Elvis, Christian Brink, Kjetil Holvik, Ole Hjelmhaug, Torgeir Hoås, Rune Bolseth, Joel Cedergren, Constant Djakpa, Anders Stadheim, Håvard Flo]
+        substitutes:
+          - { player: Henrik Furebotn, minute: 58, replaced: Torgeir Hoås }
+          - { player: Kim Rune Hellesund, minute: 67, replaced: Constant Djakpa }
+          - { player: Mathias Eikenes, minute: 89, replaced: Anders Stadheim }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Haraldur Gudmundsson, Peter Werni, Mattias Nylund, Trond Fredriksen, Karl Oskar Fjørtoft, Amund Skiri, Lasse Olsen, Dag Roar Ørsal, Joakim Austnes]
+        substitutes:
+          - { player: Bjørn Erik Melland, minute: 56, replaced: Gustave Bahoken }
+          - { player: Stian Johnsen, minute: 67, replaced: Trond Fredriksen }
+          - { player: Joakim Alexandersson, minute: 85, replaced: Mattias Nylund }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen gir Sogndals mål i 62. og 74. minutt.
+      Arkivet har 61 og 73.
+  - matchId: 2006-08-20-aalesunds-fk-moss
+    issueId: "74fa6bb95749d7e4231b9cc7d4716fce"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060821_124_192_1
+    issued: 2006-08-21
+    page: 24
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10215
+    referee: Stig Rune Krokdal
+    refereeClub: Nessegutten
+    events:
+      - { minute: 66, type: goal, team: home, player: Amund Skiri }
+      - { minute: 78, type: goal, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Peter Werni }
+      - { type: yellow_card, team: away, player: Steffen Nystrøm }
+      - { type: yellow_card, team: away, player: Amin Askar }
+      - { type: yellow_card, team: away, player: Jonas Krogstad }
+    lineups:
+      - team: away
+        starters: [Erik Holtan, Anders Juliussen, Vidar Martinsen, Tom Reidar Haraldsen, Amin Askar, Jon André Fredriksen, Christian Michelsen, John Andreas Husøy, Tommy Edvardsen, John Muiruri, Steffen Nystrøm]
+        substitutes:
+          - { player: Jonas Krogstad, minute: 30, replaced: Tom Reidar Haraldsen }
+          - { player: Ben Wright, minute: 62, replaced: Steffen Nystrøm }
+          - { player: Aleksander Forsberg, minute: 89, replaced: Jon André Fredriksen }
+    note: >-
+      UFERDIG: AaFKs spillerbørs i samme utgave er ikke lest ennå.
+  - matchId: 2006-08-27-sparta-sarpsborg-aalesunds-fk
+    issueId: "7c24211474678310ff6c9ef760b61e22"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060828_124_198_1
+    issued: 2006-08-28
+    page: 22
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sarpsborg stadion
+    attendance: 1262
+    referee: Morten Høgberg
+    refereeClub: Manglerud Star
+    events:
+      - { minute: 19, type: own_goal, team: away }
+      - { minute: 84, type: goal, team: home, player: Daniel Marcin Lubieniecki }
+      - { type: yellow_card, team: home, player: Daniel Marcin Lubieniecki }
+      - { type: yellow_card, team: away, player: Adin Brown }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Thomas Sandem, Berat Jusufi, Artur Faranczuk, Ole Heieren Hansen, Tam Thien Tran, Bjørnar Johannessen, Daniel Marcin Lubieniecki, Kim André Larsen, Fredrik Dahm, Dyland Mcallister, Martin Wiig]
+        substitutes:
+          - { player: Anders Mathisen, minute: 59, replaced: Ole Heieren Hansen }
+          - { player: Mamadou D. Latyr, replaced: Berat Jusufi }
+      - team: away
+        starters: [Adin Brown, Bjørn Erik Melland, Joakim Alexandersson, Haraldur Gudmundsson, Mattias Nylund, Dag Roar Ørsal, Karl Oskar Fjørtoft, Amund Skiri, Lasse Olsen, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 61, replaced: Karl Oskar Fjørtoft }
+          - { player: Kabba Samura, minute: 83, replaced: Lasse Olsen }
+          - { player: Herman Ekeberg, minute: 83, replaced: Mattias Nylund }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen gir selvmålet i 19. minutt uten navn.
+      Arkivet har det i 20. minutt, på Ole Heieren Hansen. Mamadou D. Latyr kom inn i 93.
+      minutt.
+  - matchId: 2006-09-03-aalesunds-fk-lov-ham
+    issueId: "a8a7cfe990a86df1c9a9d0ce4fad2612"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060904_124_204_1
+    issued: 2006-09-04
+    page: 21
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 9028
+    referee: Kjell Alseth
+    refereeClub: Stjørdal/Blink
+    events:
+      - { minute: 33, type: goal, team: away, player: Endre Hansen }
+      - { minute: 39, type: own_goal, team: home, player: Arve Walde }
+      - { minute: 62, type: own_goal, team: home, player: Knut Walde }
+      - { type: yellow_card, team: home, player: Peter Werni }
+      - { type: yellow_card, team: away, player: Endre Hansen }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Haraldur Gudmundsson, Amund Skiri, Bjørn Erik Melland, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Joakim Austnes, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Dag Roar Ørsal, minute: 64, replaced: Erlend Holm }
+          - { player: Lasse Olsen, minute: 73 }
+      - team: away
+        starters: [Martin Hollund, Vegar Landro, Kristian Vange, Knut Walde, Erik Havnvik, Gjermund B. Hansen, Erlend Storesund, Imad Chhadeh, Arve Walde, Endre Hansen, Ørjan Låstad]
+        substitutes:
+          - { player: Henning Aga, minute: 74, replaced: Arve Walde }
+          - { player: Johnny Gallefoss, minute: 86, replaced: Ørjan Låstad }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen på side 20. Den sier ikke hvem Lasse Olsen erstattet.
+      Boksen trykker Løv-Hams formasjon som «4-2-2», men laget har fire bak og fire på midten.
+      Boksen gir målene i 33., 39. og 62. minutt. Arkivet har 32, 40 og 61.
+  - matchId: 2006-09-09-hodd-aalesunds-fk
+    issueId: "cab1a03fc0f3c7b9eaddfa0f12beac85"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060911_124_210_1
+    issued: 2006-09-11
+    page: 16
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 3250
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 34, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 79, type: penalty_goal, team: home, player: André Nevstad }
+      - { minute: 79, type: red_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: André Nevstad }
+      - { type: yellow_card, team: home, player: Helge Edinsen }
+      - { type: yellow_card, team: home, player: Knut Hovel Heiaas }
+      - { type: yellow_card, team: home, player: Kristoffer Tollås }
+      - { type: yellow_card, team: away, player: Peter Werni }
+      - { type: yellow_card, team: away, player: Lasse Olsen }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Thomas Gjørtz, Sindre Eid, Fredrik Klock, Fredrik Garshol, Helge Edinsen, André Nevstad, Eirik Hoseth, Anders Vaagen, Knut Hovel Heiaas, Jan Rune Teigen]
+        substitutes:
+          - { player: Kristoffer Tollås, minute: 62, replaced: Helge Edinsen }
+          - { player: Oddmund Vaagsholm, minute: 75, replaced: Jan Rune Teigen }
+          - { player: Finn Erik Stavseng, replaced: Anders Vaagen }
+      - team: away
+        starters: [Adin Brown, Peter Werni, Amund Skiri, Haraldur Gudmundsson, Bjørn Erik Melland, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Joakim Austnes, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Lasse Olsen, minute: 46, replaced: Joakim Austnes }
+          - { player: Erlend Holm, minute: 75, replaced: Dag Roar Ørsal }
+          - { player: Kabba Samura, minute: 83, replaced: Dedé Anderson }
+    note: >-
+      Faktaboksen har ikke laguttak. Hødds lag er hentet fra Hødds spillerbørs på side 16, AaFKs
+      fra AaFKs spillerbørs på side 17. Finn Erik Stavseng kom inn i 91. minutt.
+  - matchId: 2006-09-17-aalesunds-fk-honefoss
+    issueId: "dcbed0e1342d762f7affcdb6c533c667"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060918_124_216_1
+    issued: 2006-09-18
+    page: 24
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 4, away: 1 }
+    venue: Color Line stadion
+    attendance: 9673
+    referee: Dag Vidar Hafsås
+    refereeClub: Kolstad
+    events:
+      - { minute: 3, type: penalty_goal, team: home, player: Dag Roar Ørsal }
+      - { minute: 32, type: goal, team: home, player: Karl Oskar Fjørtoft }
+      - { minute: 38, type: goal, team: home, player: Dag Roar Ørsal }
+      - { minute: 43, type: goal, team: away, player: Eirik Markegård }
+      - { minute: 44, type: goal, team: home, player: Bjørn Erik Melland }
+      - { minute: 68, type: goal, team: away, player: Espen Haug }
+      - { minute: 82, type: goal, team: home, player: Erlend Holm }
+      - { minute: 84, type: goal, team: away, player: Vegard Voll }
+      - { type: yellow_card, team: home, player: Dag Roar Ørsal }
+      - { type: yellow_card, team: home, player: Dedé Anderson }
+      - { type: yellow_card, team: home, player: Kabba Samura }
+      - { type: yellow_card, team: away, player: Kai Risholt }
+      - { type: yellow_card, team: away, player: Christer Ellefsen }
+      - { type: yellow_card, team: away, player: Espen Haug }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Haraldur Gudmundsson, Amund Skiri, Bjørn Erik Melland, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Dedé Anderson, Joakim Austnes]
+        substitutes:
+          - { player: Christian Negouai, minute: 67, replaced: Joakim Austnes }
+          - { player: Kabba Samura, minute: 73, replaced: Dedé Anderson }
+          - { player: Erlend Holm, minute: 81, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Thomas Solvoll, Thomas Øverby, Umaru Bangura, Janne Räsänen, Christer Ellefsen, Eirik Markegård, Tero Koskela, Espen Haug, Felix Ademola, Kai Risholt, Lars Lafton]
+        substitutes:
+          - { player: Vegard Voll, minute: 68, replaced: Kai Risholt }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen.
+  - matchId: 2006-09-24-follo-aalesunds-fk
+    issueId: "e354e899c286d1ae9bffd57c82d75f35"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060925_124_222_1
+    issued: 2006-09-25
+    page: 23
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Ski stadion
+    attendance: 949
+    referee: Roy Helge Olsen
+    refereeClub: Flekkerøy
+    events:
+      - { minute: 36, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 43, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 49, type: goal, team: away, player: Dedé Anderson }
+      - { minute: 52, type: goal, team: home, player: Bonaventure Maruti }
+      - { minute: 55, type: goal, team: home, player: Johan Nås }
+      - { minute: 88, type: goal, team: home, player: Henrik Nordnes }
+      - { type: yellow_card, team: away, player: Dag Roar Ørsal }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: red_card, team: away, player: Gustave Bahoken }
+      - { type: second_yellow_card, team: away, player: Dag Roar Ørsal }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Glenn Arne Hansen, Lars Granaas, Henrik Nordnes, Morten Andersen, John Reidar Jensen, Jørgen Røssevold, Mads Clausen, Kjetil Nilsen, Stian Birkeland, Bonaventure Maruti, Johan Nås]
+        substitutes:
+          - { player: Jon Sundsbø, minute: 40, replaced: Stian Birkeland }
+          - { player: Kjetil Andreassen, minute: 74, replaced: John Reidar Jensen }
+          - { player: Peter Enckell, minute: 80, replaced: Lars Granaas }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Dag Roar Ørsal, Karl Oskar Fjørtoft, Amund Skiri, Thomas Pedersen, Dedé Anderson, Joakim Austnes]
+        substitutes:
+          - { player: Lasse Olsen, replaced: Thomas Pedersen }
+          - { player: Christian Negouai, minute: 60 }
+          - { player: Trond Fredriksen, minute: 77 }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen på side 22. Den gir ikke minuttet for Lasse Olsen, og
+      ikke hvem Negouai og Fredriksen erstattet. Boksen gir de røde kortene uten minutt, Ørsals
+      etter to gule.
+  - matchId: 2006-10-01-aalesunds-fk-manglerud-star
+    issueId: "0d76040ef4bd2799ae1f45c5c16cd585"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20061002_124_228_1
+    issued: 2006-10-02
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 9289
+    referee: Ole Kamben
+    refereeClub: Bamble
+    events:
+      - { minute: 22, type: goal, team: away, player: Vadim Demidov }
+      - { minute: 55, type: goal, team: home, player: Amund Skiri }
+      - { minute: 65, type: second_yellow_card, team: away, player: Mike Dumboya }
+      - { type: yellow_card, team: away, player: Lars Sandbu }
+      - { type: yellow_card, team: away, player: Mike Dumboya }
+      - { type: yellow_card, team: away, player: Morten Enge }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Amund Skiri, Haraldur Gudmundsson, Bjørn Erik Melland, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Joakim Austnes, Tor Hogne Aarøy, Dedé Anderson]
+        substitutes:
+          - { player: Lasse Olsen, minute: 80, replaced: Joakim Austnes }
+          - { player: Christian Negouai, minute: 80, replaced: Trond Fredriksen }
+          - { player: Kabba Samura, minute: 89, replaced: Dedé Anderson }
+      - team: away
+        formation: 4-4-2
+        starters: [Kjell Petter Opheim, Lars Sandbu, Vadim Demidov, Lorenzo Caroprese, Alpha Nyan, Christoffer Dahl, Aleksander Midtsian, Mike Dumboya, Morten Enge, Thomas Sørum, Carl-Erik Torp]
+        substitutes:
+          - { player: Marius Ulekleive, minute: 4, replaced: Aleksander Midtsian }
+          - { player: Boye Sørensen, minute: 16, replaced: Lars Sandbu }
+          - { player: Christian Torp, minute: 45, replaced: Morten Enge }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen skriver «Morgen Enge» blant de gule kortene og
+      «Morten Enge» i laget.
+  - matchId: 2006-10-08-stromsgodset-aalesunds-fk
+    issueId: "be6e710e3f59dcb6a173bd24d4bb82f3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20061009_124_234_1
+    issued: 2006-10-09
+    page: 18
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Marienlyst stadion
+    attendance: 8025
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 22, type: goal, team: home, player: Mattias Andersson }
+      - { minute: 62, type: goal, team: home, player: Keijo Huusko }
+      - { minute: 67, type: goal, team: home, player: Mattias Andersson }
+      - { minute: 73, type: goal, team: away, player: Karl Oskar Fjørtoft }
+      - { minute: 85, type: goal, team: away, player: Kabba Samura }
+      - { type: yellow_card, team: home, player: Peter Kovacs }
+      - { type: yellow_card, team: home, player: Ousman Nyan }
+      - { type: yellow_card, team: home, player: Øyvind Leonhardsen }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        starters: [Thomas André Ødegaard, Kristian Sørli, Glenn Andersen, Ronny Deila, Samir Fazlagic, Ousman Nyan, Keijo Huusko, Øyvind Leonhardsen, Einar Kalsæg, Peter Kovacs, Mattias Andersson]
+        substitutes:
+          - { player: Christer George, minute: 79, replaced: Ousman Nyan }
+          - { player: Thomas Finstad, minute: 82, replaced: Einar Kalsæg }
+          - { player: Jan Frode Nornes, minute: 88, replaced: Øyvind Leonhardsen }
+      - team: away
+        starters: [Adin Brown, Peter Werni, Haraldur Gudmundsson, Amund Skiri, Bjørn Erik Melland, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Joakim Austnes, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Andreas Lie, minute: 46, replaced: Adin Brown }
+          - { player: Lasse Olsen, minute: 55, replaced: Dedé Anderson }
+          - { player: Kabba Samura, minute: 74, replaced: Joakim Austnes }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen skriver «Øyvind Leonharden» i laget og
+      «Leonhardsen» blant de gule kortene.
+  - matchId: 2006-10-15-aalesunds-fk-bryne
+    issueId: "eb40fed9899326bbfcead81ee830b22e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20061016_124_240_1
+    issued: 2006-10-16
+    page: 22
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10217
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 5, type: goal, team: away, player: Håvard Sakariassen }
+      - { minute: 57, type: goal, team: away, player: Kai Ove Stokkeland }
+      - { type: yellow_card, team: home, player: Dag Roar Ørsal }
+      - { type: yellow_card, team: away, player: Paul Oyuga }
+      - { type: yellow_card, team: away, player: Jarle Steinsland }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Peter Werni, Amund Skiri, Haraldur Gudmundsson, Gustave Bahoken, Lasse Olsen, Karl Oskar Fjørtoft, Trond Fredriksen, Joakim Austnes, Dedé Anderson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Dag Roar Ørsal, replaced: Gustave Bahoken }
+          - { player: Kabba Samura, replaced: Dedé Anderson }
+          - { player: Erlend Holm, replaced: Joakim Austnes }
+      - team: away
+        formation: 4-4-2
+        starters: [Roger Eskeland, Knut Sirevåg, Ronny Espedal, Jaakko Nyberg, Jørn Hagen, Kai Ove Stokkeland, Jarle Steinsland, Quinton Jacobs, Marius Helle, Paul Oyuga, Håvard Sakariassen]
+        substitutes:
+          - { player: Bernhard Nyheim, minute: 33, replaced: Roger Eskeland }
+          - { player: Bjørn Ingvar Kydland, minute: 73, replaced: Håvard Sakariassen }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen, som ikke gir minuttene for byttene.
+  - matchId: 2006-10-22-bodo-glimt-aalesunds-fk
+    issueId: "e85129eb15d8d7319668cb4e5e6b7bb2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20061023_124_246_1
+    issued: 2006-10-23
+    page: 22
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aspmyra stadion
+    attendance: 3245
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 44, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 72, type: goal, team: away, player: Kabba Samura }
+      - { type: yellow_card, team: home, player: Even Iversen }
+      - { type: yellow_card, team: home, player: Tom Høgli }
+      - { type: yellow_card, team: home, player: Stig Johansen }
+      - { type: yellow_card, team: away, player: Haraldur Gudmundsson }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Jonas Kolstad, Håvard Halvorsen, Erik Hoftun, Even Iversen, Vegard Sannes, Runar Berg, Olav Råstad, Tom Høgli, Mounir Hamoud, Stig Johansen, Trond Olsen]
+        substitutes:
+          - { player: Stian Theting, minute: 46, replaced: Mounir Hamoud }
+          - { player: Ruben Imingen, minute: 65, replaced: Håvard Halvorsen }
+          - { player: Roy Miller, minute: 75 }
+      - team: away
+        starters: [Andreas Lie, Peter Werni, Amund Skiri, Haraldur Gudmundsson, Bjørn Erik Melland, Trond Fredriksen, Karl Oskar Fjørtoft, Dag Roar Ørsal, Lasse Olsen, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Kabba Samura, minute: 72, replaced: Lasse Olsen }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen. Boksen setter både Ruben Imingen (65. min.) og Roy
+      Miller (75. min.) i parentes etter Håvard Halvorsen, så Miller er ført uten hvem han
+      erstattet.
+  - matchId: 2006-10-29-aalesunds-fk-kongsvinger
+    issueId: "c77bc02f9e45df3db274f4787168f6ee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20061030_124_252_1
+    issued: 2006-10-30
+    page: 23
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 3, away: 0 }
+    venue: Color Line stadion
+    attendance: 10310
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 2, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 12, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 41, type: goal, team: home, player: Karl Oskar Fjørtoft }
+      - { minute: 46, type: goal, team: away, player: Patrick Holtet }
+      - { minute: 50, type: goal, team: away, player: Kai Olav Ryen }
+      - { minute: 53, type: goal, team: away, player: Tor Andreas Gundersen }
+      - { type: yellow_card, team: away, player: Kjetil Kamark }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Peter Werni, Amund Skiri, Joakim Alexandersson, Bjørn Erik Melland, Christian Negouai, Dag Roar Ørsal, Karl Oskar Fjørtoft, Lasse Olsen, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Erlend Holm, minute: 46, replaced: Tor Hogne Aarøy }
+          - { player: Kabba Samura, minute: 60, replaced: Christian Negouai }
+          - { player: Herman Ekeberg, minute: 83, replaced: Joakim Austnes }
+      - team: away
+        formation: 4-3-3
+        starters: [Fredrik Eriksen, Kjetil Kamark, Kai Olav Ryen, Per Verner Rønning, Kjetil Byfuglien, Ørjan Berg Hansen, Harald Stormoen, Lars Erik Fremming, Tor Andreas Gundersen, Peter Lindau, Patrick Holtet]
+        substitutes:
+          - { player: Mads Kristian Skjærvold, minute: 71, replaced: Patrick Holtet }
+          - { player: Vanjel Mile, minute: 81, replaced: Peter Lindau }
+          - { player: Herman Odden, minute: 83, replaced: Kjetil Kamark }
+    note: >-
+      AaFKs lag er hentet fra spillerbørsen på side 22. Boksen skriver «Tor Andreas Gundersen»
+      blant målscorerne og «Tore Andreas Gundersen» i laget.
+  - matchId: 2006-11-05-pors-grenland-aalesunds-fk
+    issueId: "11f1b112a1b1e9c0d6529cf4e1011500"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20061106_124_258_1
+    issued: 2006-11-06
+    page: 24
+    printed: { home: 1, away: 5 }
+    venue: Pors stadion
+    attendance: 654
+    referee: Frank Vik
+    refereeClub: Begby IL
+    events:
+      - { minute: 18, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 24, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 45, type: penalty_goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 53, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 60, type: goal, team: home, player: Christer Fjellstad }
+      - { minute: 79, type: goal, team: away, player: Kabba Samura }
+      - { type: yellow_card, team: away, player: Amund Skiri }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Dag Ole Thommasen, Sigurd Nilsen, Knut Helge Hagen, Jousé Mayard, Andreas Nyhaug, Glenn Bednarzcyk, John-Erling Kleppe, Christer Persson, Erik Midtgarden, Christer Fjellstad, Sandro Occhipinti]
+        substitutes:
+          - { player: Jørn Marius Therkelsen, minute: 77, replaced: Christer Persson }
+          - { player: Eldar Hadzimehmedovic, minute: 81, replaced: Erik Midtgarden }
+      - team: away
+        starters: [Adin Brown, Peter Werni, Haraldur Gudmundsson, Amund Skiri, Bjørn Erik Melland, Dag Roar Ørsal, Karl Oskar Fjørtoft, Trond Fredriksen, Tor Hogne Aarøy, Lasse Olsen, Joakim Austnes]
+        substitutes:
+          - { player: Kabba Samura, replaced: Lasse Olsen }
+          - { player: Erlend Holm, replaced: Dag Roar Ørsal }
+          - { player: Joakim Alexandersson, replaced: Haraldur Gudmundsson }
+    note: >-
+      Boksen har feil resultat i toppen («3-3 (0-2)»). Resultatet er ført etter målrekka, som
+      ender på 1–5. Pausestillingen er utelatt fordi 0–2 strider mot straffemålet i 45. minutt.
+      AaFKs lag er fra spillerbørsen, uten minutter for byttene.

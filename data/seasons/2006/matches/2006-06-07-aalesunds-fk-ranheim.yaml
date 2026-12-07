@@ -10,14 +10,90 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: ranheim
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 815
+referee: Helge Roar Åndal
+events:
+  - minute: 21
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 24
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 25
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 42
+    type: penalty_goal
+    team: home
+    player: Dedé Anderson
+  - minute: 46
+    type: substitution
+    team: home
+    player: Bjørn Erik Melland
+    playerOff: Peter Werni
+  - minute: 46
+    type: substitution
+    team: home
+    player: Dag Roar Ørsal
+    playerOff: Trond Fredriksen
+  - minute: 53
+    type: goal
+    team: away
+    player: Joachim Liknes
+  - minute: 59
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 61
+    type: substitution
+    team: home
+    player: Kristoffer Tollås
+    playerOff: Erlend Holm
+  - minute: 65
+    type: goal
+    team: home
+    player: Dag Roar Ørsal
+  - minute: 76
+    type: goal
+    team: home
+    player: Kristoffer Tollås
+  - minute: 78
+    type: goal
+    team: home
+    player: Dedé Anderson
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Andreas Lie
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Joakim Alexandersson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Joakim Austnes
+    subs:
+      - Bjørn Erik Melland
+      - Dag Roar Ørsal
+      - Kristoffer Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3ac287e0f5e40f95cd1718f44961ebc8?page=27
+    date: 2006-06-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/Cup.html
@@ -31,10 +107,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ac287e0f5e40f95cd1718f44961ebc8?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-06-08, side 28, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2006
     page: "19"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

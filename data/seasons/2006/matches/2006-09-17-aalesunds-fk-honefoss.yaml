@@ -52,7 +52,44 @@ events:
     type: goal
     team: away
     player: Vegard Voll
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Haraldur Gudmundsson
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Lasse Olsen
+      - Dedé Anderson
+      - Joakim Austnes
+    subs:
+      - Christian Negouai
+      - Kabba Samura
+      - Erlend Holm
+  away:
+    formation: 4-4-2
+    starters:
+      - Thomas Solvoll
+      - Thomas Øverby
+      - Umaru Bangura
+      - Janne Räsänen
+      - Christer Ellefsen
+      - Eirik Markegård
+      - Tero Koskela
+      - Espen Haug
+      - Felix Ademola
+      - Kai Risholt
+      - Lars Lafton
+    subs:
+      - Vegard Voll
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dcbed0e1342d762f7affcdb6c533c667?page=23
+    date: 2006-09-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -77,6 +114,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-09-18, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dcbed0e1342d762f7affcdb6c533c667?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-09-18, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

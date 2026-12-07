@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Ronny Espedal
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Roger Eskeland
+      - Knut Sirevåg
+      - Jaakko Nyberg
+      - Ronny Espedal
+      - Jørn Hagen
+      - Vidar Nisja
+      - Jarle Steinsland
+      - Kai Ove Stokkeland
+      - Bjørn Ivar Kydland
+      - Paul Oyuga
+      - Allan Borgvardt
+    subs:
+      - Torgeir Motland
+      - Espen Hægeland
+      - Jarle Mong
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Joakim Alexandersson
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Thomas Gjørtz
+      - Dag Roar Ørsal
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e7bdab4f9d9485e8403a6f8ec1292b85?page=23
+    date: 2006-07-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -57,6 +96,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-07-03, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e7bdab4f9d9485e8403a6f8ec1292b85?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-07-03, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
