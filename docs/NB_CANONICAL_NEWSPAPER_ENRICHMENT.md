@@ -4,6 +4,27 @@ Denne løypa starter med en kanonisk kamp som har eksakt dato, motstander og res
 
 Den skalerte, kostnadsstyrte løypa for udaterte source-result-claims er dokumentert i [`NB_DATELESS_DISCOVERY_SCALE_PLAN.md`](NB_DATELESS_DISCOVERY_SCALE_PLAN.md).
 
+## Status desember 2026: API-et gir ikke lenger tekst rundt treffet
+
+Løypa under hviler på at NBs søke- og fragment-API returnerer tekst rundt søketreffet
+(`fragSize`). Kontrollert 6.–7. desember 2026 gjør det ikke det lenger: både
+`/items?snippets=aviser` og `/items/{id}/contentfragments` svarer med selve treffordet og
+ingenting mer («... <em>Skeid</em> ...»), uansett `fragSize`. Det gjelder lukkede årganger
+(Sunnmørsposten 1996 og 2004) og åpne (Tidens Krav 1984).
+
+Følgen er at discovery fortsatt finner utgaven og siden, men at review ikke kan binde
+klubbene lokalt, klassifisere sjanger eller lese kampboksfakta. En kjøring for 2000–2009
+(309 kamper) fant en kandidatutgave for 307, og review ga `no_ocr_candidate` for alle.
+Ingenting ble skrevet.
+
+Det som fortsatt virker, er åpne utgaver: der kan sideteksten leses fra ALTO gjennom
+IIIF-manifestet. Det er grunnlaget for `pnpm ingest:nb-result-box`, som leser
+resultatboksene i Dagsavisen (åpen fra 1998). For Sunnmørsposten etter 1935 finnes det
+ingen tilsvarende vei uten tilgang hos NB.
+
+Før løypa under kjøres igjen, bør det avklares om endringen er varig, eller om den
+skyldes hvor kallet kommer fra.
+
 ## Produksjonsflyt
 
 1. Regenerer køen med `pnpm data:newspaper-enrichment-status`.

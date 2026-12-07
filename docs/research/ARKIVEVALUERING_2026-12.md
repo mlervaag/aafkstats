@@ -822,3 +822,32 @@ valgt side. Avisreferatene kan avgjøre de fleste.
 Wikipedia-kildene har egne feil: i noen kamper står målscorerne på feil lag, og én
 kamp (AaFK–Rosenborg 2005) har tilskuertallet fra bortekampen. Kommandoen bruker
 derfor bare målene når de gir resultatet, og overskriver aldri.
+
+## 13. Oppfølging: avisene, og veien som åpnet seg
+
+**Sunnmørsposten-løypa virker ikke lenger.** Avissøket ble kjørt for alle 309 kampene i
+2000–2009 og fant en kandidatutgave for 307. Men Nasjonalbibliotekets API returnerer nå
+bare selve treffordet, ikke teksten rundt, og uten den kan løypa verken bekrefte at
+siden gjelder kampen eller lese tilskuertall og dommer. Det gjelder også årgangene som
+ble kjørt i august. Ingenting ble skrevet. Detaljene står i
+`docs/NB_CANONICAL_NEWSPAPER_ENRICHMENT.md`.
+
+Dette endrer vurderingen i 6.1 og steg 4: de 455 avisoppslagene kan ikke leses for
+målscorere gjennom API-et slik det er nå. For Sunnmørsposten etter 1935 trengs tilgang
+hos NB, eller et menneske som leser faksimilen.
+
+**Åpne riksaviser har resultatbokser.** Dagsavisen er åpen for alle hos NB fra 1998, og
+sideteksten kan leses. Dagen etter hver kamp står NTBs resultatboks med pause,
+tilskuertall, målscorere med minutt, og ofte bane og dommer. Det gjelder også
+1. divisjon, som ingen strukturert kilde dekker. `pnpm ingest:nb-result-box` leser dem
+med samme regel som de andre berikelsene.
+
+Tallene i boksen kontrollerer hverandre: målrekka må ende på sluttresultatet, og
+resultatet må være det arkivet har. Navnene er lest med OCR og er ikke kontrollert mot
+faksimilen. Det står i kildenoten på hver kamp, og faksimilen er åpen, så hvem som
+helst kan kontrollere.
+
+Arbeiderbladet, som Dagsavisen het før 1998, er åpen for 1945–1997. Trykket avisa
+resultatbokser for 2. divisjon på 1980- og 1990-tallet, er dette også veien til
+målscorerne for 1982–1997, som evalueringen ellers la til Sunnmørsposten. Det er ikke
+prøvd ennå.
