@@ -149,16 +149,16 @@ describe("newspaper enrichment status", () => {
       scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 73]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
     expect(scaled).toHaveLength(189);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(150);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(149);
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(130);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(121);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(9);
     expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(56);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(121);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(121);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(112);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(77);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(111);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(78);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(1);
     expect(scaled.find((entry) => entry.matchId === "1962-09-05-aalesunds-fk-sk-brann")).toMatchObject({

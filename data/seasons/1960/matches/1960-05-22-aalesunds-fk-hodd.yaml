@@ -12,7 +12,7 @@ home:
   halfTimeScore: null
 away:
   clubId: hodd
-  score: 1
+  score: 5
   halfTimeScore: null
 neutralVenue: false
 events: []
@@ -42,10 +42,13 @@ conflicts:
       - value: 5
         providerId: nasjonalbiblioteket
         note: Medlemsbladet 1965 s. 15.
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 5
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Tre kilder er enige, Tidens Krav dagen etter og medlemsbladene for 1960 og 1965.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []
@@ -66,12 +69,12 @@ sources:
       - away.clubId
     note: Landsdelsseriens samlede vårterminliste (s. 16) oppgir samme kamp og samme hjemmelag.
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
-    page: "69"
+    page: "60"
     fields:
       - status
       - home.score
       - away.score
-    note: Sesongoversikten dokumenterer landsdelsseriekampen mot Hødd hjemme med 0–1 sett fra AaFK.
+    note: "Resultatlisten (s. 60) fører «ÅFK—Hødd 0—5»."
   - sourceId: sunnmorsposten-19600523-548315c78608312cb783a126dca6a565
     page: "6"
     fields:

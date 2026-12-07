@@ -122,11 +122,15 @@ describe("Medlemsblad 1957–1960 (PR #155)", () => {
       home: { clubId: "aalesunds-fk", score: 0, halfTimeScore: 0 },
       away: { clubId: "westbahn-linz", score: 1, halfTimeScore: 0 },
     });
-    expect(match?.lineups?.home?.starters).toHaveLength(11);
+    // Laget er lest fra referatet i faksimile. Det første som ble ført inn, sto ikke i bladet.
+    expect(match?.lineups?.home?.starters).toEqual([
+      "Sigurd Tafjord", "Asbjørn Berg", "Thorbjørn Aarø", "Harry Hauknes", "Karsten Meyer", "Mindor Sunde",
+      "Karsten Vadseth", "Jan Larsen", "Ørvar Tollås", "Karsten Molværsmyr", "Jarle Kristoffersen",
+    ]);
     expect(match?.sources).toEqual([
       expect.objectContaining({
         sourceId: "medlemsblad-for-aalesunds-fotb-1957-7672",
-        page: "38",
+        page: "44",
         fields: expect.arrayContaining(["lineups.home.starters", "attendance", "home.halfTimeScore"]),
       }),
       expect.objectContaining({
@@ -137,24 +141,29 @@ describe("Medlemsblad 1957–1960 (PR #155)", () => {
     ]);
   });
 
-  it("har opprettet kanonisk kamp AaFK – Tatran Prešov (1959-07-16) med delt feltproveniens", () => {
-    const match = archive.matches.find((m) => m.id === "1959-07-16-aalesunds-fk-tatran-presov");
+  it("fører kampen AaFK – Tatran Prešov slik referatet og Tidens Krav har den (1959-07-12)", () => {
+    // Kampen sto først på 16. juli med 1–4, 2 000 tilskuere og et lag som ikke fantes i bladet.
+    expect(archive.matches.find((m) => m.id === "1959-07-16-aalesunds-fk-tatran-presov")).toBeUndefined();
+    const match = archive.matches.find((m) => m.id === "1959-07-12-aalesunds-fk-tatran-presov");
     expect(match).toBeDefined();
     expect(match).toMatchObject({
-      date: "1959-07-16",
+      date: "1959-07-12",
       dateConfidence: "exact",
       status: "played",
       venueId: "aksla-stadion",
-      attendance: 2000,
-      home: { clubId: "aalesunds-fk", score: 1, halfTimeScore: 1 },
-      away: { clubId: "tatran-presov", score: 4, halfTimeScore: 2 },
+      attendance: 3900,
+      home: { clubId: "aalesunds-fk", score: 0, halfTimeScore: 0 },
+      away: { clubId: "tatran-presov", score: 3, halfTimeScore: 0 },
     });
     expect(match?.lineups?.home?.starters).toHaveLength(11);
+    expect(match?.lineups?.home?.starters).toContain("Lars Kornberg");
+    expect(match?.lineups?.home?.subs).toEqual(["Kjell Iversen"]);
+    expect(match?.externalReports.some((report) => report.publisher === "Tidens Krav")).toBe(true);
     expect(match?.sources).toEqual([
       expect.objectContaining({
         sourceId: "medlemsblad-for-aalesunds-fotb-1959-515a",
-        page: "26",
-        fields: expect.arrayContaining(["lineups.home.starters", "attendance", "home.halfTimeScore"]),
+        page: "39",
+        fields: expect.arrayContaining(["lineups.home", "attendance", "home.halfTimeScore"]),
       }),
       expect.objectContaining({
         sourceId: "medlemsblad-for-aalesunds-fotb-1959-515a",

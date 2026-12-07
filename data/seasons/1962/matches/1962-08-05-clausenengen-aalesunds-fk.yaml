@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: clausenengen
-  score: 0
+  score: 2
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 1
+  score: 4
   halfTimeScore: null
 events: []
 externalReports:
@@ -46,10 +46,13 @@ conflicts:
       - value: 2
         providerId: nasjonalbiblioteket
         note: Medlemsbladet 1962 s. 59, lest i faksimile.
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: away.score
     values:
       - value: 1
@@ -61,10 +64,13 @@ conflicts:
       - value: 4
         providerId: nasjonalbiblioteket
         note: Medlemsbladet 1962 s. 59.
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 4
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []
@@ -83,7 +89,7 @@ sources:
       - status
       - home.score
       - away.score
-    note: Høstoppsummeringen (s. 59) dokumenterer Clausenengen mot AaFK 0–1.
+    note: Høstoppsummeringen (s. 59) fører 4–2 til AaFK borte mot Clausenengen.
   - sourceId: sunnmorsposten-19620806-7b09f7ba71f1a3d0a05aa408320917b0
     page: "2"
     fields:
