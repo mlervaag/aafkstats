@@ -17,7 +17,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2005 | Sunnmørsposten | 30 av 30 | |
 | 2006 | Sunnmørsposten | 34 av 34 | |
 | 2007 | Sunnmørsposten | 30 av 30 | |
-| 2008 | Sunnmørsposten | 31 av 32 | Tromsø–AaFK 24. august er ikke lest ennå |
+| 2008 | Sunnmørsposten | 32 av 32 | |
 | 2009 | Sunnmørsposten | 37 av 37 | |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
@@ -304,18 +304,17 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Tromsø–AaFK 24. august 2008, med samme løype. Oppdraget
-   for en agent som leser en sesong parallelt med andre, står i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 2000–2009 er lest. Køen i
+   `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
+   Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.
-2. Sunnmørsposten før 2000. Køen i `data/discovery/newspaper-enrichment-status.yaml` viser
-   hvilke kamper som mangler referat.
-3. Motstandernes lokalaviser for kamper der Sunnmørsposten ikke har referat, eller der
+2. Motstandernes lokalaviser for kamper der Sunnmørsposten ikke har referat, eller der
    kildene er uenige. Det gjelder blant annet de to kampene fra 2002 som ikke er funnet.
-4. Medlemsbladet for Aalesunds fotballklubb 1950–1979, som er lagt ut hos NB. Det er
+3. Medlemsbladet for Aalesunds fotballklubb 1950–1979, som er lagt ut hos NB. Det er
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).
-5. NFFs årbøker der den innloggede tilgangen åpner årganger som ikke var lesbare før.
+4. NFFs årbøker der den innloggede tilgangen åpner årganger som ikke var lesbare før.
 
 Alt leses for hånd i NBs viser, én kamp eller utgave om gangen, etter at formålet er bekreftet
 for utgaven. Bare fakta føres. Ingen avistekst, OCR eller bilder lagres.

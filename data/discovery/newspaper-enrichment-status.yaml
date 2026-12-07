@@ -20,23 +20,23 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1755
-  withSmpMention: 883
-  matchReports: 810
-  postMatchEvidence: 824
-  canonicalLinked: 857
-  ocrCorrelated: 817
-  facsimileReviewed: 320
+  withSmpMention: 884
+  matchReports: 811
+  postMatchEvidence: 825
+  canonicalLinked: 858
+  ocrCorrelated: 818
+  facsimileReviewed: 321
   noOcrCandidate: 151
   notFound: 0
-  pending: 745
-  residualQueue: 985
-  enrichmentComplete: 770
+  pending: 744
+  residualQueue: 984
+  enrichmentComplete: 771
   residualNoOcrCandidate: 151
   residualConflictCandidate: 40
   residualPreviewOnly: 28
   residualFixtureOnly: 0
   residualWeakCandidate: 19
-  lineups: 827
+  lineups: 828
   goalscorers: 990
   arenas: 950
   attendances: 993
@@ -44,7 +44,7 @@ totals:
   halfTimeScores: 1171
   conflictCandidates: 40
   newLineups: 0
-  newPlayers: 7069
+  newPlayers: 7095
   newGoalscorers: 0
   newEvents: 475
   newArenas: 128
@@ -54,9 +54,9 @@ totals:
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2922
-  ocrCandidates: 2839
-  visuallyReviewedPages: 320
+  searchedIssues: 2923
+  ocrCandidates: 2840
+  visuallyReviewedPages: 321
   averageCandidatesPerReviewedMatch: 2.81
 seasons:
   "1915":
@@ -3421,23 +3421,23 @@ seasons:
     averageCandidatesPerReviewedMatch: 1
   "2008":
     canonicalMatchesInScope: 32
-    withSmpMention: 31
-    matchReports: 31
-    postMatchEvidence: 31
-    canonicalLinked: 31
-    ocrCorrelated: 31
-    facsimileReviewed: 31
+    withSmpMention: 32
+    matchReports: 32
+    postMatchEvidence: 32
+    canonicalLinked: 32
+    ocrCorrelated: 32
+    facsimileReviewed: 32
     noOcrCandidate: 0
     notFound: 0
-    pending: 1
-    residualQueue: 1
-    enrichmentComplete: 31
+    pending: 0
+    residualQueue: 0
+    enrichmentComplete: 32
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 31
+    lineups: 32
     goalscorers: 29
     arenas: 31
     attendances: 32
@@ -3445,7 +3445,7 @@ seasons:
     halfTimeScores: 29
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 807
+    newPlayers: 833
     newGoalscorers: 0
     newEvents: 14
     newArenas: 1
@@ -3455,9 +3455,9 @@ seasons:
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 31
-    ocrCandidates: 31
-    visuallyReviewedPages: 31
+    searchedIssues: 32
+    ocrCandidates: 32
+    visuallyReviewedPages: 32
     averageCandidatesPerReviewedMatch: 1
   "2009":
     canonicalMatchesInScope: 37
@@ -4500,7 +4500,6 @@ queue:
   - 1999-10-10-tromsdalen-aalesunds-fk
   - 2002-05-29-velledalen-ringen-aalesunds-fk
   - 2002-06-02-asane-aalesunds-fk
-  - 2008-08-24-tromso-aalesunds-fk
   - 2010-03-07-aalesunds-fk-rosenborg-bk
   - 2010-03-14-aalesunds-fk-lillestrom
   - 2010-03-21-honefoss-aalesunds-fk
@@ -53764,22 +53763,48 @@ entries:
     competition: eliteserien
     homeAway: away
     score: 1-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: false
     attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 69e8dcffaa71a11fb8ba0533dd9908a9
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080825_126_197_1
+      url: https://www.nb.no/items/69e8dcffaa71a11fb8ba0533dd9908a9?page=18
+      issued: 2008-08-25
+      page: "19"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 26
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 2008-08-25, side 19, bekrefter Tromsø–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 2008-08-30-aalesunds-fk-fredrikstad
     date: 2008-08-30
     season: 2008

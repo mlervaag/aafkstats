@@ -134,7 +134,7 @@ som scoret, føres uenigheten som konflikt på kampen. Rene minuttavvik meldes s
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
 fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 kamper)
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
-med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med 31 av
+med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
 32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
 og NM. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og

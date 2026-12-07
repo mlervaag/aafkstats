@@ -33873,6 +33873,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 2008-08-11, side 19, bekrefter Aalesunds FK–Stabæk 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 2008-08-24-tromso-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 69e8dcffaa71a11fb8ba0533dd9908a9
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080825_126_197_1
+        url: https://www.nb.no/items/69e8dcffaa71a11fb8ba0533dd9908a9?page=18
+        issued: 2008-08-25
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 69e8dcffaa71a11fb8ba0533dd9908a9
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080825_126_197_1
+    url: https://www.nb.no/items/69e8dcffaa71a11fb8ba0533dd9908a9?page=18
+    issued: 2008-08-25
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 26
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 2008-08-25, side 19, bekrefter Tromsø–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 2008-08-30-aalesunds-fk-fredrikstad
     status: ocr_correlated
     reviewMethod: facsimile
