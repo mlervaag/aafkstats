@@ -17,12 +17,51 @@ away:
   halfTimeScore: 0
 neutralVenue: false
 attendance: 4002
+referee: Tom Henning Øvrebø
 events:
   - minute: 50
     type: goal
     team: away
     player: Bjørn Erik Melland
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Knut Borch
+      - Svein Morten Johansen
+      - Steinar Nilsen
+      - Miika Koppinen
+      - Morten Pedersen
+      - Thomas Hafstad
+      - Roar Christensen
+      - Bjørn Johansen
+      - Morten Gamst Pedersen
+      - Ole Martin Årst
+      - Peter Kovacs
+    subs:
+      - Hans Åge Yndestad
+      - Arne Vidar Moen
+      - Ole Andreas Nilsen
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Adam Skumawitz
+    subs:
+      - Tor Hogne Aarøy
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/101a2cef046deddab2497d5c120b669d?page=14
+    date: 2003-07-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -45,6 +84,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/101a2cef046deddab2497d5c120b669d?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-07-28, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

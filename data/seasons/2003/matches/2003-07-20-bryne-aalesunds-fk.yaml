@@ -18,6 +18,7 @@ away:
 venueId: bryne-stadion
 neutralVenue: false
 attendance: 2407
+referee: Brage Sandmoen
 events:
   - minute: 14
     type: goal
@@ -27,7 +28,44 @@ events:
     type: goal
     team: home
     player: Pierre Gallo
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kenneth Høie
+      - Kenneth Giske
+      - Marcus Andreasson
+      - Marek Lemsalu
+      - Ole Hjelmhaug
+      - Kai Ove Stakkeland
+      - Ragnvald Soma
+      - Pierre Gallo
+      - Trond Bjørnsen
+      - Dejan Pavlovic
+      - Kim Rune Hellesund
+    subs:
+      - Dag Frode Hornseth
+      - Ville Väisänen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Fredrik Klock
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Rune Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c28057bee477a2f3946e1ed71d70064b?page=14
+    date: 2003-07-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -51,6 +89,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c28057bee477a2f3946e1ed71d70064b?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-07-21, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

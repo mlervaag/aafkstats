@@ -17,6 +17,7 @@ away:
   halfTimeScore: 1
 neutralVenue: false
 attendance: 5860
+referee: Per Ivar Staberg
 events:
   - minute: 27
     type: goal
@@ -26,7 +27,45 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Emille Baron
+      - Gunnar Halle
+      - Torgeir Bjarmann
+      - Frode Kippe
+      - Indridi Sigurdsson
+      - Stian Berget
+      - David Vidarsson
+      - Kasey Wehrman
+      - Pål Strand
+      - Magnus Powell
+      - Tom Kristoffersen
+    subs:
+      - Petter Belsvik
+      - Rikhardur Dadason
+      - Espen Søgård
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Nils Ottar Sandø
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1802631c505085651036b01a40d965c0?page=16
+    date: 2003-06-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -49,6 +88,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1802631c505085651036b01a40d965c0?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-06-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

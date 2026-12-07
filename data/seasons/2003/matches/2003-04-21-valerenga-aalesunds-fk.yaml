@@ -18,6 +18,7 @@ away:
 venueId: ullevaal
 neutralVenue: false
 attendance: 7971
+referee: Espen Berntsen
 events:
   - minute: 25
     type: goal
@@ -35,7 +36,46 @@ events:
     type: goal
     team: home
     player: David Hanssen
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Øyvind Bolthof
+      - Ronny Døhli
+      - Andreas Augustsson
+      - Kjetil Wæhler
+      - Tom Henning Hovi
+      - Freddy dos Santos
+      - Kjetil Rekdal
+      - Pa-Modou Kah
+      - David Hanssen
+      - Tobias Grahn
+      - Morten Berre
+    subs:
+      - Kristen Viikmäe
+      - Jonas Krogstad
+      - Stian Ohr
+  away:
+    starters:
+      - Frank Mathiesen
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Christian Steen
+      - Øyvind Gjerde
+      - Marius Aam
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Morten Moldskred
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Jonny Hansen
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7acb6cca6f3ec7068f44ab739cbe4101?page=18
+    date: 2003-04-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -59,6 +99,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7acb6cca6f3ec7068f44ab739cbe4101?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-04-22, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

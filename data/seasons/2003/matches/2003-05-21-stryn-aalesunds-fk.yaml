@@ -10,14 +10,69 @@ competition:
 home:
   clubId: stryn
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 500
+referee: Sindre Eikrem
+events:
+  - minute: 4
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 15
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 50
+    type: goal
+    team: away
+    player: Frode Fagermo
+  - minute: 58
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 59
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Herman Ekeberg
+  - minute: 59
+    type: substitution
+    team: away
+    player: Rune Johansen
+    playerOff: Tor Hogne Aarøy
+  - minute: 66
+    type: substitution
+    team: away
+    player: Pål Stadsnes
+    playerOff: Eirik Hoseth
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Frode Fagermo
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Johnny Vattøy
+      - Rune Johansen
+      - Pål Stadsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6f5ecdee449f1fd747fa77384c20707b?page=19
+    date: 2003-05-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Cup.html
@@ -31,6 +86,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f5ecdee449f1fd747fa77384c20707b?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-05-22, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"
@@ -40,7 +107,10 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
   - sourceId: sunnmore-fotballkrets-arsrapport-2003
     page: "12"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

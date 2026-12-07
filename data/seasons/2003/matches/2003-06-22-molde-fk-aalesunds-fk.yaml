@@ -17,6 +17,7 @@ away:
   halfTimeScore: 2
 neutralVenue: false
 attendance: 11167
+referee: Kjell Alseth
 events:
   - minute: 14
     type: goal
@@ -38,7 +39,45 @@ events:
     type: goal
     team: away
     player: Øyvind Gjerde
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Trond Strande
+      - Tobias Carlsson
+      - David Ljung
+      - Bjarni Thorsteinsson
+      - Fredrik Gustafson
+      - Magnus Kihlberg
+      - Daniel Berg Hestad
+      - Thomas Mork
+      - Anders Hasselgård
+      - Magne Hoseth
+    subs:
+      - Bernt Hulsker
+      - Kai Røberg
+      - Stig Arild Råket
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Nils Ottar Sandø
+      - Øyvind Gjerde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/df5118dfba79b332cb0e9875fa027ee6?page=16
+    date: 2003-06-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -61,6 +100,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df5118dfba79b332cb0e9875fa027ee6?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-06-23, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

@@ -18,6 +18,7 @@ away:
 venueId: brann-stadion
 neutralVenue: false
 attendance: 12440
+referee: Brage Sandmoen
 events:
   - minute: 19
     type: goal
@@ -31,7 +32,46 @@ events:
     type: goal
     team: home
     player: Robbie Winters
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Ivar Rønningen
+      - Jan Tore Ophaug
+      - Egil Ulfstein
+      - Roy Wassberg
+      - Erlend Hanstveit
+      - Martin Knudsen
+      - Joachim Walltin
+      - Seyi Olofinjana
+      - Raymond Kvisvik
+      - Robbie Winters
+      - Petter Furuseth Olsen
+    subs:
+      - Cato Guntveit
+      - Håkon Opdal
+      - Thomas Lund
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Nils Ottar Sandø
+      - Frode Fagermo
+      - Marius Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/589f59771a21c0e2b0fbc1df4db34b97?page=16
+    date: 2003-08-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -55,6 +95,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/589f59771a21c0e2b0fbc1df4db34b97?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-08-11, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

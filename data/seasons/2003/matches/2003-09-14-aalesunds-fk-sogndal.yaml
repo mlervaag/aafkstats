@@ -18,6 +18,7 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 attendance: 4088
+referee: Per Ivar Staberg
 events:
   - minute: 17
     type: penalty_goal
@@ -31,7 +32,46 @@ events:
     type: goal
     team: home
     player: Fredrik Klock
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Fredrik Klock
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Adam Skumawitz
+      - Øyvind Gjerde
+      - Erlend Holm
+  away:
+    formation: 4-3-3
+    starters:
+      - Terje Skjeldestad
+      - Robbie Russel
+      - Raoul Kouakou
+      - Marco Reda
+      - Eirik Hillestad
+      - Kristian Ystaas
+      - Rune Bolseth
+      - Anders Stadheim
+      - Alexander Ødegaard
+      - Håvard Flo
+      - Kurt Heggestad
+    subs:
+      - Kjetil Holvik
+      - Oskar Ørn Hauksson
+      - Kim Tangedal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2d550f2fadb1900cea96479cf77fe2b3?page=16
+    date: 2003-09-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -55,6 +95,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d550f2fadb1900cea96479cf77fe2b3?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-09-15, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
