@@ -19,20 +19,20 @@ neutralVenue: false
 attendance: 133
 referee: Frank Vik
 events:
-  - minute: 6
+  - minute: 7
     type: goal
     team: home
     player: Bård Karlsen
   - minute: 33
-    type: goal
+    type: penalty_goal
     team: home
     player: Bård Karlsen
   - minute: 61
     type: goal
     team: home
-    player: Vegard Berg-Johansen
-  - minute: 89
-    type: goal
+    player: Vegard Berg Johansen
+  - minute: 88
+    type: penalty_goal
     team: away
     player: Rune Johansen
 lineups:
@@ -106,9 +106,87 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-09-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b12e928aa5513a3a57c8f85dc05240a4?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Nordlys 2004-09-06, side 24, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 6
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: 7
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: 7
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: 7
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Nordlys har 7. minutt, Dagsavisen 6.
+    locked: false
+  - field: events[1].type
+    values:
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Nordlys fører Karlsens andre mål som straffe, og referatet sier at han scoret fra straffemerket etter en drøy halvtime. Dagsavisen og Sunnmørsposten har ikke straffemerket, men sier ikke noe annet.
+    locked: false
+  - field: events[3].minute
+    values:
+      - value: 89
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: 88
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Nordlys har 88. minutt, Dagsavisen 89.
+    locked: false
+  - field: events[3].type
+    values:
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Nordlys fører Rune Johansens mål som straffe. Dagsavisen har ikke straffemerket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-09-05-tromsdalen-aalesunds-fk

@@ -24,10 +24,10 @@ events:
     type: goal
     team: away
     player: Chris Pozniak
-  - minute: 32
+  - minute: 33
     type: goal
     team: away
-    player: Rune Wiken
+    player: Christian Grindheim
   - minute: 61
     type: goal
     team: home
@@ -110,9 +110,51 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-04-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2be82b793f164bac9c04da710e511bcc?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Haugesunds Avis 2004-04-13, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].player
+    values:
+      - value: Rune Wiken
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 13. april 2004, side 37.
+      - value: Christian Grindheim
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. april 2004, side 17.
+      - value: Christian Grindheim
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
+    resolved: true
+    chosen: Christian Grindheim
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Haugesunds Avis gir 2–0-målet til Christian Grindheim. Dagsavisen er alene om Rune Wiken.
+    locked: false
+  - field: events[1].minute
+    values:
+      - value: 32
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 13. april 2004, side 37.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. april 2004, side 17.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
+    resolved: true
+    chosen: 33
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Haugesunds Avis har 33. minutt, Dagsavisen 32.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-12-aalesunds-fk-haugesund

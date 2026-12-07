@@ -17,22 +17,22 @@ away:
   halfTimeScore: 2
 venueId: kramyra-stadion
 neutralVenue: false
-attendance: 4447
+attendance: 4477
 referee: Ken Henry Johnsen
 events:
-  - minute: 16
+  - minute: 17
     type: goal
     team: home
     player: Herman Ekeberg
-  - minute: 18
+  - minute: 19
     type: goal
     team: away
     player: Lennart Steffensen
-  - minute: 32
+  - minute: 34
     type: goal
     team: away
     player: Kamal Saaliti
-  - minute: 40
+  - minute: 42
     type: goal
     team: home
     player: Tor Hogne Aarøy
@@ -110,6 +110,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-06-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cab5ccc36fd7d5d5ee67d5f5d96084c0?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - events
+    note: Lest i faksimile av Ringerikes Blad 2004-06-21, side 17, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet og målminuttene. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -118,7 +125,97 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 4447
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 21. juni 2004, side 32.
+      - value: 4477
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 21. juni 2004, side 17.
+      - value: 4477
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 21. juni 2004, side 17.
+    resolved: true
+    chosen: 4477
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 4477 tilskuere, Dagsavisen 4447.
+    locked: false
+  - field: events[0].minute
+    values:
+      - value: 16
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 21. juni 2004, side 32.
+      - value: 17
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 21. juni 2004, side 17.
+      - value: 17
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 21. juni 2004, side 17.
+    resolved: true
+    chosen: 17
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 17. minutt, Dagsavisen 16.
+    locked: false
+  - field: events[1].minute
+    values:
+      - value: 18
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 21. juni 2004, side 32.
+      - value: 19
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 21. juni 2004, side 17.
+      - value: 19
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 21. juni 2004, side 17.
+    resolved: true
+    chosen: 19
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 19. minutt, Dagsavisen 18.
+    locked: false
+  - field: events[2].minute
+    values:
+      - value: 32
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 21. juni 2004, side 32.
+      - value: 34
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 21. juni 2004, side 17.
+      - value: 34
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 21. juni 2004, side 17.
+    resolved: true
+    chosen: 34
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 34. minutt, Dagsavisen 32.
+    locked: false
+  - field: events[3].minute
+    values:
+      - value: 40
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 21. juni 2004, side 32.
+      - value: 42
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 21. juni 2004, side 17.
+      - value: 42
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 21. juni 2004, side 17.
+    resolved: true
+    chosen: 42
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 42. minutt, Dagsavisen 40.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-06-20-aalesunds-fk-honefoss
