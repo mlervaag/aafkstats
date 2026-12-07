@@ -152,6 +152,10 @@ støtter arkivet, står det: `2004-05-02` Pors (Porsgrunns Dagblad), `2004-06-06
 (Tønsbergs Blad), `2004-07-04` og `2004-10-31` Moss (Moss Avis), og de andre målene i
 `2004-04-25`, `2004-05-31`, `2004-06-09` og `2004-10-17`.
 
+- Sunnmørsposten og de tredje avisene er lest i faksimile av en assistent, de tredje avisene
+  én gang, og ingen av lesingene er kontrollert av et menneske. Kildeoppføringene og
+  konfliktene i kampfilene sier det, så en som kontrollerer, vet hvilke verdier som hviler på
+  dem.
 - `2004-05-09` Mandalskameratene (fem mål) mangler tredje kilde. Lindesnes har bare referat,
   Fædrelandsvennen er bare åpen i bibliotek, og Ringerikes Blad har samme boks som Dagsavisen.
 - Tre aviser med tre ulike minutter, ført som uavgjorte konflikter: Pozniak mot Haugesund (23,

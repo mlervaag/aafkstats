@@ -115,7 +115,7 @@ providers:
     retrievedAt: 2026-12-07
     fields:
       - events
-    note: Lest i faksimile av Haugesunds Avis 2004-04-13, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
+    note: Lest i faksimile av Haugesunds Avis 2004-04-13, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -137,6 +137,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Haugesunds Avis gir 2–0-målet til Christian Grindheim. Dagsavisen er alene om Rune Wiken.
     locked: false
+    note: Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].minute
     values:
       - value: 32
@@ -155,6 +156,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Haugesunds Avis har 33. minutt, Dagsavisen 32.
     locked: false
+    note: Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[0].minute
     values:
       - value: 23
@@ -169,7 +171,7 @@ conflicts:
     resolved: false
     decision: unresolved
     locked: false
-    note: Tre aviser har tre ulike minutter for Pozniaks mål. Arkivet bruker verdien som sto der først.
+    note: Tre aviser har tre ulike minutter for Pozniaks mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-12-aalesunds-fk-haugesund

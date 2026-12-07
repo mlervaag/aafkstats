@@ -109,7 +109,7 @@ providers:
     retrievedAt: 2026-12-07
     fields:
       - events
-    note: Lest i faksimile av Drammens Tidende 2004-04-26, side 31, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Ingen avistekst er lagret.
+    note: Lest i faksimile av Drammens Tidende 2004-04-26, side 31, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -133,7 +133,7 @@ conflicts:
     resolved: false
     decision: unresolved
     locked: false
-    note: Tre aviser har tre ulike minutter for Skiris mål. Arkivet bruker verdien som sto der først.
+    note: Tre aviser har tre ulike minutter for Skiris mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Drammens Tidende er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].minute
     values:
       - value: 65
@@ -152,6 +152,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Drammens Tidende har 66. minutt, Dagsavisen 65.
     locked: false
+    note: Sunnmørsposten og Drammens Tidende er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-25-aalesunds-fk-stromsgodset

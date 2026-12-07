@@ -108,7 +108,7 @@ providers:
     retrievedAt: 2026-12-07
     fields:
       - events
-    note: Lest i faksimile av Varden 2004-08-30, side 51, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
+    note: Lest i faksimile av Varden 2004-08-30, side 51, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -130,6 +130,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Varden har 12. minutt, Dagsavisen 11.
     locked: false
+    note: Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].type
     values:
       - value: goal
@@ -148,6 +149,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Varden fører Ørsals andre mål som straffe. Dagsavisen har ikke straffemerket.
     locked: false
+    note: Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[2].minute
     values:
       - value: 69
@@ -166,6 +168,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Varden har 68. minutt, Dagsavisen 69.
     locked: false
+    note: Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-08-28-aalesunds-fk-hodd
