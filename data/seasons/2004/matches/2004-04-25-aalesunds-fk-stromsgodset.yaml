@@ -24,7 +24,7 @@ events:
     type: goal
     team: home
     player: Amund Skiri
-  - minute: 65
+  - minute: 66
     type: goal
     team: home
     player: Erlend Holm
@@ -104,6 +104,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-04-26, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/634c768125588459cb1d756ca3e62124?page=30
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Drammens Tidende 2004-04-26, side 31, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -112,7 +118,40 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 44
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 26. april 2004, side 32.
+      - value: 45
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 26. april 2004, side 17.
+      - value: 41
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Drammens Tidende 26. april 2004, side 31.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Tre aviser har tre ulike minutter for Skiris mål. Arkivet bruker verdien som sto der først.
+  - field: events[1].minute
+    values:
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 26. april 2004, side 32.
+      - value: 66
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 26. april 2004, side 17.
+      - value: 66
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Drammens Tidende 26. april 2004, side 31.
+    resolved: true
+    chosen: 66
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Drammens Tidende har 66. minutt, Dagsavisen 65.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-25-aalesunds-fk-stromsgodset
