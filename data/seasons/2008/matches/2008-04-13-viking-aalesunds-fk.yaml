@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Andrius Velicka
-externalReports: []
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Kristian Nicht
+      - René Klingbeil
+      - Børre Steenslid
+      - Ragnvald Soma
+      - Trond Erik Bertelsen
+      - Jone Samuelsen
+      - Nikolai Stokholm
+      - Allan Gaarde
+      - Martin Fillo
+      - Alexander Ødegaard
+      - Peter Ijeh
+    subs:
+      - André Danielsen
+      - Joakim Austnes
+      - Andrius Velicka
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Erlend Holm
+      - Alexander Mathisen
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+      - Johan Arneng
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Razak Pimpong
+      - Pat Noonan
+      - Denis Selimovic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/92ca9e3af44ab08fbeab6a5b45c8b833?page=18
+    date: 2008-04-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -57,6 +96,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/92ca9e3af44ab08fbeab6a5b45c8b833?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-04-14, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

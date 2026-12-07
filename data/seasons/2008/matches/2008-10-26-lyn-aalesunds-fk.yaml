@@ -32,7 +32,46 @@ events:
     type: penalty_goal
     team: home
     player: Diego Guastavino
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Lars Kristian Eriksen
+      - Indridi Sigurdsson
+      - Tommy Berntsen
+      - Shane Stefanutto
+      - Theodor Elmar Bjarnason
+      - Tomasz Sokolowski
+      - Paul Obiefule
+      - Espen Hoff
+      - Kim Holmen
+      - Lucas Pratto
+    subs:
+      - Diego Guastavino
+      - Erling Knudtzon
+      - Adama Diomande
+  away:
+    starters:
+      - Nenad Novakovic
+      - Daniel Arnefjord
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Enar Jääger
+      - Lasse Olsen
+      - Johan Arneng
+      - Trond Fredriksen
+      - Khari Stephenson
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Peter Orry Larsen
+      - Alexander Mathisen
+      - Glenn Roberts
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d35654000c85597df0e8b4f5a19408cc?page=19
+    date: 2008-10-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -57,9 +96,32 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d35654000c85597df0e8b4f5a19408cc?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-10-27, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d35654000c85597df0e8b4f5a19408cc?page=19
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 33 Tomasz Sokolowski (h), 62 Kim Holmen (h), 83 str. Diego Guastavino (h)
+        providerId: rsssf
+      - value: 33 Tomasz Sokolowski (h), 62 Espen Hoff (h), 82 str. Diego Guastavino (h)
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-10-26-lyn-aalesunds-fk

@@ -40,7 +40,46 @@ events:
     type: goal
     team: away
     player: Guastavino
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Thomas Gjørtz
+      - Pat Noonan
+      - Trond Fredriksen
+      - Johan Arneng
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Peter Orry Larsen
+      - Karl Oskar Fjørtoft
+      - Thomas Pedersen
+  away:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Lars Kristian Eriksen
+      - Tommy Berntsen
+      - Indridi Sigurdsson
+      - Shane Stefanutto
+      - Magne Simonsen
+      - Tomasz Sokolowski
+      - Paul Obiefule
+      - Theodor Elmar Bjarnason
+      - Kim Holmen
+      - Espen Hoff
+    subs:
+      - Erling Knudtzon
+      - Diego Guastavino
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9c9da475dc85af2e07b2acd6abee7edc?page=21
+    date: 2008-07-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Cup.html
@@ -65,6 +104,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c9da475dc85af2e07b2acd6abee7edc?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-31, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2008
     page: "19"

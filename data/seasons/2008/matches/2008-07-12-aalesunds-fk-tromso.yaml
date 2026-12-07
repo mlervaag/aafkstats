@@ -36,7 +36,46 @@ events:
     type: goal
     team: away
     player: Sigurd Rushfeldt
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Alexander Mathisen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Jonathan Parr
+      - Tor Hogne Aarøy
+    subs:
+      - Trond Fredriksen
+      - Thomas Pedersen
+      - Lasse Olsen
+  away:
+    formation: 4-4-2
+    starters:
+      - Sead Ramovic
+      - Roger Risholt
+      - Tore Reginiussen
+      - Miika Koppinen
+      - Kevin Larsen
+      - Tommy Knarvik
+      - Helge Haugen
+      - Douglas Sequeira
+      - Ruben Yttergård Jenssen
+      - Morten Moldskred
+      - Sigurd Rushfeldt
+    subs:
+      - Adriano Munoz
+      - Joel Lindpere
+      - Bjørn Lidin Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0f3ed27d868a8664e89b02c0475fa469?page=16
+    date: 2008-07-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -61,6 +100,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0f3ed27d868a8664e89b02c0475fa469?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-14, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

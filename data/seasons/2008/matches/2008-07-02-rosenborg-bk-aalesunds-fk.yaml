@@ -36,7 +36,46 @@ events:
     type: goal
     team: home
     player: Steffen Iversen
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Rune Almenning Jarstein
+      - Roar Strand
+      - Vadim Demidov
+      - Alejandro Lago
+      - Roy Miller
+      - Marek Sapara
+      - Alexander Tettey
+      - Per Ciljan Skjelbred
+      - Didier Ya Konan
+      - Steffen Iversen
+      - Yssouf Koné
+    subs:
+      - Andreas Nordvik
+      - Abdou Razack Traore
+      - Jo Sondre Aas
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Jonatan Tollås
+      - Erlend Holm
+      - Alexander Mathisen
+      - Trond Fredriksen
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Tor Hogne Aarøy
+      - Jonathan Parr
+    subs:
+      - Diego Silva
+      - Lasse Olsen
+      - Razak Pimpong
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c3c8050e1a7de1fa8a203a7373327c3d?page=23
+    date: 2008-07-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -61,6 +100,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c3c8050e1a7de1fa8a203a7373327c3d?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-03, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

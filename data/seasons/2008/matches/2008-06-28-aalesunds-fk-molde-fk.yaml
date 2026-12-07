@@ -28,7 +28,46 @@ events:
     type: goal
     team: away
     player: Mame Biram Diouf
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Alexander Mathiesen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Jonathan Parr
+      - Tor Hogne Aarøy
+    subs:
+      - Razak Pimpong
+      - Jonatan Tollås
+      - Trond Fredriksen
+  away:
+    formation: 4-3-3
+    starters:
+      - Jan Kjell Larsen
+      - Kristoffer Paulsen Vatshaug
+      - Øyvind Gjerde
+      - Vegard Forren
+      - Knut Olav Rindarøy
+      - Thomas Holm
+      - Toni Koskela
+      - Daniel Berg Hestad
+      - Mame Biram Diouf
+      - José Mota
+      - Rune Ertsås
+    subs:
+      - Aksel Berget Skjølsvik
+      - Mattias Moström
+      - Pape Pate Diouf
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ef604cbb24b8b8b7396db8a9a6ff0442?page=17
+    date: 2008-06-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -53,6 +92,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef604cbb24b8b8b7396db8a9a6ff0442?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-06-30, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -32,7 +32,44 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jon Masalin
+      - Arnar Førsund
+      - Knut Henry Haraldsen
+      - Frode Bjørnevik
+      - Tom Kristoffersen
+      - Vegar Bjerke
+      - Ante Vitaic
+      - Markus Ringberg
+      - Tommy Øren
+      - Oluwasegun Abiodun
+      - Olivier Karekezi
+    subs:
+      - John Anders Rise
+  away:
+    starters:
+      - Andreas Lie
+      - Jonatan Tollås
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Khari Stephenson
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Jonathan Parr
+    subs:
+      - Peter Orry Larsen
+      - Peter Kopteff
+      - Diego Silva
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d5e6c3de14538b9778803a5785f21a81?page=16
+    date: 2008-09-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -62,6 +99,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5e6c3de14538b9778803a5785f21a81?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-09-15, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/60ca1f7068e68146f1d6df4f74ff10df?page=20
     retrievedAt: 2026-12-07

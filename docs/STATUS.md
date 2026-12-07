@@ -78,9 +78,9 @@ og det som ble gjort etterpå står i
 - Nasjonalbibliotekets API gir ikke lenger tekst rundt et søketreff, så den maskinelle
   avisløypa for Sunnmørsposten står stille; se
   [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
-  leses avisa i faksimile med innlogget tilgang: 2000–2007 og 2009 er ført, og 2008 ligger i
-  en åpen PR. Åpne riksaviser kan fortsatt leses maskinelt.
-- 51 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
+  leses avisa i faksimile med innlogget tilgang: 2000–2009 er ført. Åpne riksaviser kan
+  fortsatt leses maskinelt.
+- 54 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
   Dagsavisens resultatboks som tredje kilde. Det er et avgrenset unntak fra regelen under om
   at maskinen ikke avgjør konflikter, og hver avgjørelse sier at den er maskinell.
 - Norgesserien 1937–1948 er egen konkurranse på nivå 1, ført på sluttåret. Seriekampene

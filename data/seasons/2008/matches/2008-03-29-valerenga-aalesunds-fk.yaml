@@ -24,7 +24,45 @@ events:
     type: goal
     team: home
     player: Morten Berre
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Troy Perkins
+      - Freddy dos Santos
+      - Dan Thomassen
+      - Kjetil Wæhler
+      - Allan Jepsen
+      - Lars Iver Strand
+      - Martin Andresen
+      - Kristofer Hæstad
+      - Daniel Fredheim Holm
+      - Bengt Sæternes
+      - Morten Berre
+    subs:
+      - Ronny Johnsen
+      - Bojan Zajic
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Alexander Mathisen
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+      - Diego Silva
+      - Razak Pimpong
+    subs:
+      - Øyvind Gram
+      - Lasse Olsen
+      - Peter Orry Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/83db61dd4dc69ec41ab237bf23d2bc86?page=20
+    date: 2008-03-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -54,6 +92,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/83db61dd4dc69ec41ab237bf23d2bc86?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-03-31, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/94a538025c6ff3d89e729fcdf091f6f9?page=21
     retrievedAt: 2026-12-07

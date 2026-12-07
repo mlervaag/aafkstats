@@ -40,7 +40,46 @@ events:
     type: goal
     team: home
     player: Abgar Barsom
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Lasse Staw
+      - Pål André Czwartek
+      - Patrik Gerrbrand
+      - Raio Piiroja
+      - Wallace Fernando Pereira
+      - Serge Konan Kouadio
+      - Ardian Gashi
+      - Kasey Wehrman
+      - Abgar Barsom
+      - Gardar Johansson
+      - Tarik Elyounoussi
+    subs:
+      - Raymond Kvisvik
+      - Joachim Thomassen
+      - Andreas Tegström
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Pat Noonan
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Alexander Mathisen
+      - Razak Pimpong
+      - Tor Hogne Aarøy
+    subs:
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Diego Silva
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7a5141cfd2fd4dacc2709abcbe188fbf?page=19
+    date: 2008-05-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -65,6 +104,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a5141cfd2fd4dacc2709abcbe188fbf?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-05-19, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

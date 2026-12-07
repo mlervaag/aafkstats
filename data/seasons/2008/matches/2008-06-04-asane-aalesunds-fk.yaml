@@ -10,11 +10,11 @@ competition:
 home:
   clubId: asane
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
@@ -59,7 +59,29 @@ events:
     type: goal
     team: away
     player: Didrik Fløtre
-externalReports: []
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Thomas Gjørtz
+      - Jonatan Tollås
+      - Amund Skiri
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Diego Silva
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+    subs:
+      - Tibor Samardzic
+      - Torjus Aaland
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/900e937d72d86be9219e3cd0f22e9d66?page=22
+    date: 2008-06-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Cup.html
@@ -83,6 +105,15 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/900e937d72d86be9219e3cd0f22e9d66?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-06-05, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2008
     page: "19"

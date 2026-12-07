@@ -19,8 +19,71 @@ venueId: color-line-stadion
 neutralVenue: false
 attendance: 10637
 referee: Tom Harald Hagen
-events: []
-externalReports: []
+events:
+  - minute: 55
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+    playerOff: Alexander Mathisen
+  - minute: 61
+    type: substitution
+    team: away
+    player: Mohammed Abdellaoue
+    playerOff: Luton Shelton
+  - minute: 72
+    type: substitution
+    team: away
+    player: Bojan Zajic
+    playerOff: Freddy dos Santos
+  - minute: 79
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Khari Stephenson
+  - minute: 86
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Peter Orry Larsen
+lineups:
+  home:
+    starters:
+      - Nenad Novakovic
+      - Daniel Arnefjord
+      - Haraldur Gudmundsson
+      - Jonatan Tollås
+      - Jonathan Parr
+      - Alexander Mathisen
+      - Amund Skiri
+      - Johan Arneng
+      - Peter Kopteff
+      - Peter Orry Larsen
+      - Khari Stephenson
+    subs:
+      - Tor Hogne Aarøy
+      - Diego Silva
+      - Trond Fredriksen
+  away:
+    formation: 4-4-2
+    starters:
+      - Troy Perkins
+      - Jarl André Storbæk
+      - André Muri
+      - Kjetil Wæhler
+      - Allan Jepsen
+      - Freddy dos Santos
+      - Martin Andresen
+      - Kristofer Hæstad
+      - Lars Iver Strand
+      - Bengt Sæternes
+      - Luton Shelton
+    subs:
+      - Bojan Zajic
+      - Mohammed Abdellaoue
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4ddce50833778664adf5e935821403ac?page=20
+    date: 2008-09-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -42,6 +105,15 @@ providers:
       - attendance
       - referee
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4ddce50833778664adf5e935821403ac?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-09-22, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

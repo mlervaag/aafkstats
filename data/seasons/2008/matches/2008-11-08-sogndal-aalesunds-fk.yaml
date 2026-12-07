@@ -9,13 +9,14 @@ competition:
 home:
   clubId: sogndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 venueId: fosshaugane-stadion
 neutralVenue: false
+attendance: 3553
 referee: Roy Helge Olsen
 events:
   - minute: 22
@@ -38,7 +39,45 @@ events:
     type: goal
     team: away
     player: Diego Pelicles da Silva
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Piotr Leciejewski
+      - Lukasz Nadolski
+      - Lars Grorud
+      - Morten Christensen
+      - Per Egil Flo
+      - Henrik Furebotn
+      - Harald Stormoen
+      - Rune Bolseth
+      - Mats Solheim
+      - Espen Olsen
+      - Kai Risholt
+    subs:
+      - Daniel Marcin Lubieniecki
+      - Tarjei Dale
+      - Anders Stadheim
+  away:
+    starters:
+      - Nenad Novakovic
+      - Enar Jääger
+      - Daniel Arnefjord
+      - Jonatan Tollås
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Amund Skiri
+      - Trond Fredriksen
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Haraldur Gudmundsson
+      - Lasse Olsen
+      - Diego Silva
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aa5963554333c830fb4d1b646ede8622?page=19
+    date: 2008-11-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -60,9 +99,45 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa5963554333c830fb4d1b646ede8622?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-11-10, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa5963554333c830fb4d1b646ede8622?page=19
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Roy Helge Olsen
+        providerId: wikipedia
+      - value: Kristoffer Helgerud
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: events
+    values:
+      - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 61 selvmål Lubieniecki (b), 90 Diego Pelicles da Silva (b)
+        providerId: wikipedia
+      - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 60 selvmål Lukasz Nadolski (b), 90+4 Diego Silva (b)
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-11-08-sogndal-aalesunds-fk

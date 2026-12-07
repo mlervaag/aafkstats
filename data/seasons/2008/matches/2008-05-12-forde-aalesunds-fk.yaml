@@ -10,14 +10,15 @@ competition:
 home:
   clubId: forde
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 venueId: forde-stadion
 neutralVenue: false
 attendance: 1717
+referee: Håvard Hakestad
 events:
   - minute: 45
     type: goal
@@ -35,7 +36,29 @@ events:
     type: goal
     team: away
     player: Lasse Olsen
-externalReports: []
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Amund Skiri
+      - Peter Orry Larsen
+      - Erlend Holm
+      - Pat Noonan
+      - Johan Arneng
+      - Karl Oskar Fjørtoft
+      - Denis Selimovic
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Lasse Olsen
+      - Trond Fredriksen
+      - Alexander Mathisen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/078a07facd42ddd1d41f945eee804f67?page=17
+    date: 2008-05-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Cup.html
@@ -57,6 +80,16 @@ providers:
       - attendance
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/078a07facd42ddd1d41f945eee804f67?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-05-13, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2008
     page: "19"

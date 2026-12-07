@@ -99,6 +99,10 @@ spillerbørsen og motstanderens i boksen:
   kampfila får ingen innbyttehendelse for dem. Målsjansene og tallet etter dommerens navn,
   som er en karakter, føres ikke. NM-boksene fra kampene mot lag i distriktet er på nynorsk
   og gir ofte bare AaFKs lag.
+- 2008: som 2007, men boksen gir som regel bare motstanderens lag, også i seriekampene.
+  Børsen fører innbytteren med «Inn NN. min. for» og navnet, noen ganger bare «Inn 32.
+  minutt» uten hvem han erstattet. Da føres bare minuttet. I NM mot Hødd står innbytterne i
+  parentes under spilleren de erstattet, som i 2002.
 - 2009: boksen gir motstanderens lag med formasjon og innbyttere i parentes i seriekampene,
   og AaFKs lag eller begge i cupkampene. AaFKs lag står i spillerbørsen, med innbytterne på
   egne rader med minutt og hvem de erstattet. Cupfinalen står som 2–2 etter ekstraomganger i
@@ -123,13 +127,16 @@ fører så tomme felt inn etter regelen i `packages/ingest/src/enrich.ts`. Den l
 referatet fra `externalReports` og fører gjennomgangen i
 `newspaper-enrichment-reviews.yaml` som `reviewMethod: facsimile`,
 `facsimileReviewed: true`. Baner som ikke finnes i arkivet, blir stående tomme og
-listet. En berikelse oppretter ikke baner.
+listet. En berikelse oppretter ikke baner. Kjøres samme utgave inn igjen med `--write`,
+beholder gjennomgangen `fieldsAdded` fra første kjøring. Er avisa uenig med kampfila om hvem
+som scoret, føres uenigheten som konflikt på kampen. Rene minuttavvik meldes som `MINUTT`.
 
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
 fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 kamper)
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
-med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, og 2009 med alle 37 i Tippeligaen og NM. For
-Velledalen/Ringen–AaFK
+med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
+32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
+og NM. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i
