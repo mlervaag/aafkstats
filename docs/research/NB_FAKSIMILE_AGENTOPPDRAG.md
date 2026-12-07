@@ -32,7 +32,8 @@ Begge leses før første kamp.
   - `data/discovery/newspaper-enrichment-status.yaml`: lages på nytt etter rebase.
   - `apps/web/test/newspaper-articles.test.ts`: tallene regnes ut på nytt etter rebase.
   - De to dokumentene over: bare din rad og dine punkter.
-  - `data/preservation-exceptions.yaml`: nye unntak legges nederst.
+  - `data/preservation-exceptions.yaml`: fila er tom når ingen endring venter. Nye unntak
+    legges under `exceptions:`, og PR-en som bruker dem, flytter dem til arkivfila (se under).
 - I nettleseren bruker du egne faner. Lukk eller naviger ikke andres faner.
 
 ## Finn utgave og faktaboks
@@ -71,7 +72,10 @@ sekund mellom kallene.
    `nb-facsimile-readings@1` i `packages/schema/src/historical/facsimile-readings.ts`.
    Føres: utgave, URN, side, resultat og pause slik avisa trykte dem, bane, tilskuere,
    dommer med klubb, mål, kort og laguttak med formasjon og innbyttere. `note` kan være
-   høyst 300 tegn.
+   høyst 300 tegn. Sett `reader: assistant` øverst i fila når en assistent har lest, og
+   `reader: human` bare når et menneske har lest. Gjennomgangen får da `confidence: medium`
+   for en assistent og `high` for et menneske, eller når `checkedByHuman: true` er satt
+   etter en menneskelig kontroll.
 4. Sjekk navnene mot arkivet med grep i `data/seasons` og i tidligere lesefiler. Skriver
    avisa et navn annerledes enn arkivet, føres det i `names`.
 
@@ -116,7 +120,15 @@ Rett tallene i `apps/web/test/newspaper-articles.test.ts`.
 I arbeidslista legges sesongen inn under «Lest», og avvikene føres under «Avvik som står
 åpne». Feil i arkivet rettes ikke i samme PR. En retting som fjerner eller endrer data,
 trenger først et unntak i `data/preservation-exceptions.yaml`. Unntaket kommer i en egen PR
-som eieren godkjenner, og vernet godtar det bare når det allerede ligger på main.
+som eieren godkjenner, og vernet godtar det bare når det allerede ligger på main. PR-en som
+bruker unntaket, kjører `pnpm data:historical-preservation -- --base origin/main --consume`
+før commit, så unntaket flyttes til `data/preservation-exceptions-archive.yaml` og ikke blir
+stående.
+
+Uenighet med det som står i kampfila, føres av `ingest:nb-facsimile-ledger` som konflikt på
+kampen: tilskuertall, dommer, og målrekker der avisene er uenige om hvem som scoret, om det
+var straffe eller selvmål, eller hvor mange mål som er ført. Rene minuttavvik meldes som
+`MINUTT` og føres ikke.
 
 ## Lever
 

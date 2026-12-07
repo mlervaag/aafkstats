@@ -3,7 +3,8 @@ import { isoDate } from "../primitives.js";
 import { side } from "../match.js";
 
 /**
- * Lesinger gjort for hånd i faksimilen hos Nasjonalbiblioteket.
+ * Lesinger gjort i faksimilen hos Nasjonalbiblioteket, av en assistent eller et
+ * menneske. `reader` sier hvem.
  *
  * Fra desember 2026 gir NBs API ikke lenger teksten rundt et søketreff, og de
  * lukkede avisene kan bare leses i faksimile med innlogget forsknings- og
@@ -97,6 +98,16 @@ export const facsimileReadings = z
     newspaper: z.string().min(1),
     providerId: z.literal("nasjonalbiblioteket"),
     readAt: isoDate,
+    /**
+     * Hvem som leste: en språkmodell (`assistant`) eller et menneske (`human`).
+     *
+     * En lesing gjort én gang av en assistent er ikke en kontrollert lesing, og
+     * skal ikke se ut som en. Mangler feltet, regnes lesingen som gjort av en
+     * assistent: det er det forsiktige valget.
+     */
+    reader: z.enum(["assistant", "human"]).optional(),
+    /** Et menneske har sett faksimilen og bekreftet lesingene i fila. */
+    checkedByHuman: z.boolean().default(false),
     access: z.string().min(1),
     /**
      * Avisa er åpen for alle hos NB, og lesingen krevde ikke innlogget tilgang.

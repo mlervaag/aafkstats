@@ -5,10 +5,10 @@ import type { MatchFacts } from "../enrich.js";
 /**
  * Fra en lesing i faksimilen til det kampfila og gjennomgangsloggen kan ta imot.
  *
- * Lesingen er gjort av et menneske, så det maskinen gjør her er bare å holde den
- * opp mot seg selv: går målrekka opp i resultatet, og går målene før pause opp i
- * pauseresultatet? En lesing som ikke gjør det, er lest feil et sted og føres
- * ikke.
+ * Lesingen er gjort i faksimilen, av en assistent eller et menneske. Det koden
+ * gjør her er å holde den opp mot seg selv: går målrekka opp i resultatet, og
+ * går målene før pause opp i pauseresultatet? En lesing som ikke gjør det, er
+ * lest feil et sted og føres ikke. Det fanger ikke et feillest navn.
  */
 
 const GOALS = new Set(["goal", "own_goal", "penalty_goal"]);
@@ -175,12 +175,18 @@ export function accessPhrase(openAccess: boolean): string {
     : "med innlogget tilgang hos Nasjonalbiblioteket";
 }
 
+/** Hvem som leste, slik lesefila sier det. */
+export interface ReadingTrust {
+  reader: "assistant" | "human";
+  checkedByHuman: boolean;
+}
+
 export interface FacsimileReviewEntry {
   matchId: string;
   status: "ocr_correlated";
   reviewMethod: "facsimile";
   facsimileReviewed: true;
-  confidence: "high";
+  confidence: "high" | "medium";
   canonicalLinked: true;
   evidenceIssues: Array<{
     issueId: string;
@@ -191,7 +197,7 @@ export interface FacsimileReviewEntry {
     reviewMethod: "facsimile";
     facsimileReviewed: true;
     canonicalLinked: true;
-    confidence: "high";
+    confidence: "high" | "medium";
     genres: string[];
   }>;
   issueId: string;
@@ -226,16 +232,25 @@ export function reviewEntry(
   newEvents: number,
   newPlayers = 0,
   openAccess = false,
+  trust: ReadingTrust = { reader: "assistant", checkedByHuman: false },
 ): FacsimileReviewEntry {
   const url = readingUrl(reading);
   const page = String(reading.page);
   const score = `${reading.printed.home}–${reading.printed.away}`;
+  // «high» er forbeholdt det et menneske har lest eller kontrollert. Én lesing
+  // av en assistent er god, men umålt, og skal ikke stå som det sikreste.
+  const confidence = trust.reader === "human" || trust.checkedByHuman ? "high" : "medium";
+  const readBy = trust.reader === "human"
+    ? "Lest av et menneske."
+    : trust.checkedByHuman
+      ? "Lest av en assistent og kontrollert av et menneske."
+      : "Lest én gang av en assistent, ikke kontrollert av et menneske.";
   return {
     matchId: reading.matchId,
     status: "ocr_correlated",
     reviewMethod: "facsimile",
     facsimileReviewed: true,
-    confidence: "high",
+    confidence,
     canonicalLinked: true,
     evidenceIssues: [{
       issueId: reading.issueId,
@@ -246,7 +261,7 @@ export function reviewEntry(
       reviewMethod: "facsimile",
       facsimileReviewed: true,
       canonicalLinked: true,
-      confidence: "high",
+      confidence,
       genres: [reading.genre],
     }],
     issueId: reading.issueId,
@@ -264,7 +279,7 @@ export function reviewEntry(
     newHistoricalObservations: 0,
     falsePositive: false,
     differentMatch: false,
-    note: `Faktaboksen i ${newspaper} ${reading.issued}, side ${page}, bekrefter ${label} ${score}. Lest i faksimile ${accessPhrase(openAccess)}.`,
+    note: `Faktaboksen i ${newspaper} ${reading.issued}, side ${page}, bekrefter ${label} ${score}. Lest i faksimile ${accessPhrase(openAccess)}. ${readBy}`,
   };
 }
 
@@ -282,12 +297,23 @@ export function upsertReviews(text: string, entries: FacsimileReviewEntry[]): st
   if (!isSeq(seq)) throw new Error("gjennomgangsloggen mangler entries");
   const idOf = (item: unknown): string => (isMap(item) ? String(item.get("matchId")) : "");
   for (const entry of entries) {
-    const node = doc.createNode(entry);
     const existing = seq.items.findIndex((item) => idOf(item) === entry.matchId);
     if (existing >= 0) {
-      seq.items[existing] = node;
+      // Samme utgave lest inn en gang til fyller ingenting nytt. Da skal
+      // loggen fortsatt si hva første kjøring fylte, ikke at ingenting ble fylt.
+      const before = seq.items[existing];
+      const prior = isMap(before) && before.get("issueId") === entry.issueId
+        ? (before.toJSON() as Partial<FacsimileReviewEntry>)
+        : undefined;
+      seq.items[existing] = doc.createNode(prior ? {
+        ...entry,
+        fieldsAdded: [...new Set([...(prior.fieldsAdded ?? []), ...entry.fieldsAdded])],
+        newPlayers: Math.max(prior.newPlayers ?? 0, entry.newPlayers),
+        newEvents: Math.max(prior.newEvents ?? 0, entry.newEvents),
+      } : entry);
       continue;
     }
+    const node = doc.createNode(entry);
     const after = seq.items.findIndex((item) => idOf(item).localeCompare(entry.matchId) > 0);
     seq.items.splice(after < 0 ? seq.items.length : after, 0, node);
   }
