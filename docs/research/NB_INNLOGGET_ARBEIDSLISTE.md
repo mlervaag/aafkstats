@@ -50,8 +50,9 @@ står avgjørelsen og begrunnelsen som en konflikt i kampfila.
   Dagsavisen (`nb-result-box`), som stoppet ved første punktum. Den er rettet, og de fulle
   navnene er lest av de samme boksene på nytt.
 - 2004, der Dagsavisen-boksen arkivet bygger på og Sunnmørsposten er uenige: en tredje avis
-  er lest i faksimile, og det to av tre aviser er enige om, gjelder. Avgjørelsene står som
-  konflikter i kampfilene.
+  er lest i faksimile, og det flest aviser er enige om, gjelder. En boks som er lik
+  Dagsavisens på hvert punkt, er trolig den samme NTB-boksen og teller ikke som egen kilde.
+  Avgjørelsene står som konflikter i kampfilene.
   - `2004-04-12-aalesunds-fk-fk-haugesund`: 2–0-målet er Christian Grindheims i 33. minutt,
     ikke Rune Wikens i 32. (Haugesunds Avis).
   - Straffer: Theting for Skeid i 36. minutt (`2004-04-18`, Varden), Ørsal for Hødd i 60.
@@ -62,12 +63,19 @@ står avgjørelsen og begrunnelsen som en konflikt i kampfila.
     (Sandefjords Blad) og `2004-10-24` Kongsvinger 5 046 (Dagsavisen). Det siste tallet sto
     som 4 789 etter klubbens historieside om Kråmyra fra 2018.
   - Målminutter i Skeid-, Hønefoss-, Hødd-, Tromsdalen- og Bryne-kampen og 2–0-målet mot
-    Haugesund.
-  - Bryne–AaFK: Dagsavisen og Jærbladet gir begge de to siste målene til Joakim Austnes.
-    Sunnmørsposten er alene om Trond Fredriksen, og arkivet beholder Austnes.
+    Haugesund. I andre runde også Holm mot Strømsgodset (66, Drammens Tidende), Moldskred mot
+    Vard (28, Haugesunds Avis), Austnes borte mot Kongsvinger (23, Glåmdalen) og Moldskred
+    borte mot Hønefoss (51, Ringerikes Blad).
+  - Bryne–AaFK: Dagsavisen, Jærbladet og Rogalands Avis gir de to siste målene til Joakim
+    Austnes. Sunnmørsposten er alene om Trond Fredriksen, og arkivet beholder Austnes.
+    Rogalands Avis, lest som fjerde kilde, gir Austnes' første mål 84. minutt som
+    Sunnmørsposten, men Oyugas mål 52 som Dagsavisen. Oyugas mål, som var rettet til 51, står
+    derfor tilbake på 52, og konflikten er uavgjort to mot to.
 - Skrivemåter som var ulike innad i arkivet, er rettet til den som står ellers: Kim Deinoff
-  (selvmålet i `2004-06-09`), Vegard Berg Johansen (`2004-09-05`), Christian Simonsen
-  (`2004-09-19`) og John André Fredriksen (`2004-10-31`).
+  (selvmålet i `2004-06-09`), Vegard Berg Johansen (`2004-09-05`) og Christian Simonsen
+  (`2004-09-19`). I `2004-10-31` ble målscoreren først rettet til «John André Fredriksen»
+  etter laguttaket, men laguttaket kommer også fra Sunnmørsposten. Dagsavisen og Moss Avis
+  skriver Jon André, og både målet og innbytteren står nå slik.
 
 ## Avvik som står åpne
 
@@ -138,19 +146,25 @@ forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde a
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
-Sunnmørsposten skilte seg fra dem i 17 av 33 kamper, oftest med ett eller to minutter. Der en
-tredje avis er lest, er det rettet (se over). Uten tredje kilde står fortsatt `2004-04-25`
-Strømsgodset, `2004-05-02` Pors, `2004-05-09` Mandalskameratene, `2004-05-31` Vard,
-`2004-06-06` Sandefjord, `2004-06-09` Kongsvinger (NM), `2004-06-27` Kongsvinger,
-`2004-07-04` Moss, `2004-10-17` Hønefoss og `2004-10-31` Moss. To minutter er uavgjort også
-med tre aviser: Pozniaks mål mot Haugesund (23, 24 eller 26) og Austnes' første mål mot
-Bryne (83, 84 eller 85). Regelen over gjelder også her.
+Sunnmørsposten skilte seg fra dem i 17 av 33 kamper, oftest med ett eller to minutter. Alle
+17 er lest i en tredje avis, og det den avgjør, er rettet (se over). Der den tredje avisa
+støtter arkivet, står det: `2004-05-02` Pors (Porsgrunns Dagblad), `2004-06-06` Sandefjord
+(Tønsbergs Blad), `2004-07-04` og `2004-10-31` Moss (Moss Avis), og de andre målene i
+`2004-04-25`, `2004-05-31`, `2004-06-09` og `2004-10-17`.
 
+- `2004-05-09` Mandalskameratene (fem mål) mangler tredje kilde. Lindesnes har bare referat,
+  Fædrelandsvennen er bare åpen i bibliotek, og Ringerikes Blad har samme boks som Dagsavisen.
+- Tre aviser med tre ulike minutter, ført som uavgjorte konflikter: Pozniak mot Haugesund (23,
+  24 eller 26), Skiri mot Strømsgodset (41, 44 eller 45) og Brodtkorb i cupkampen mot
+  Kongsvinger (65, 66 eller 67, der 67 er fra RSSSF). Oyuga mot Bryne står to mot to (51 eller
+  52). Regelen over gjelder også her.
 - Skeids scorer i `2004-04-18` står som «Yngvar Ånensen» etter Dagsavisen. Sunnmørsposten
   skriver både «Hågensen» og «Ånensen», Varden «Hågensen». Det er trolig Yngvar Håkonsen, som
   arkivet har i Lyn i 2003, men ingen avis skriver det for denne kampen.
 - Dommernavnene står som arkivet skriver dem ellers: «Svein-Erik Edvartsen» (`2004-04-25`)
   og «Kjell Alseth» (`2004-06-13`). Sunnmørsposten skriver «Svein Erik» og «Ahlseth».
+  Dommeren i `2004-05-31` heter «Harald Sjetne» hos Dagsavisen og Sunnmørsposten, men
+  «Harald Skjetne» i Haugesunds Avis.
 
 ### 2006
 

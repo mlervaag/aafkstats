@@ -155,6 +155,21 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Haugesunds Avis har 33. minutt, Dagsavisen 32.
     locked: false
+  - field: events[0].minute
+    values:
+      - value: 23
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 13. april 2004, side 37.
+      - value: 26
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. april 2004, side 17.
+      - value: 24
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Tre aviser har tre ulike minutter for Pozniaks mål. Arkivet bruker verdien som sto der først.
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-12-aalesunds-fk-haugesund
