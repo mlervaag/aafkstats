@@ -167,7 +167,8 @@ Regelen over gjelder også her.
 - Overtidsmål som står uten tilleggstid: `2006-07-19-valerenga-aalesunds-fk` (NM, Storbæks
   vinnermål, 90+4).
 - Tilskuere: `2006-05-21` Hønefoss har 1 509 i arkivet og 1 510 hos avisa, og `2006-10-29`
-  Kongsvinger 10 300 og 10 310.
+  Kongsvinger 10 300 og 10 310. Arkivets tall kommer fra Dagsavisen-boksen, og begge
+  uenighetene står som konflikt i kampfila.
 - Dommere: `2006-11-05-pors-grenland-aalesunds-fk` har «Frank Vig» i arkivet og «Frank Vik»
   hos avisa, som skriver Vik også i `2006-05-21` og `2006-07-30`. «Petter K. Poppe»
   (`2006-07-16`, i arkivet og hos avisa) og «Petter Kristiansen Toppe» (`2006-05-25`, «Petter
