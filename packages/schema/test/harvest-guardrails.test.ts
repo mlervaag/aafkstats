@@ -3,11 +3,17 @@ import {
   diffStructuralAdditivity,
   runArchivePreservationAudit,
 } from "../src/historical/archive-preservation.js";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import {
+  appendToExceptionArchive,
+  parsePreservationExceptions,
   resolveAuthorizedExceptions,
   preservationExceptionKey,
+  takeExceptionBlocks,
   type PreservationException,
 } from "../src/preservation-exceptions.js";
+import { repoRoot } from "../src/load.js";
 import { auditSourceInventory } from "../src/historical/source-inventory.js";
 import { markdownV1Parser } from "../src/historical/review-parser.js";
 import {
@@ -511,6 +517,62 @@ describe("Unntak kan ikke godkjennes av endringen som bruker dem", () => {
     const result = resolveAuthorizedExceptions([exception], [reworded]);
     expect(result.authorized).toHaveLength(1);
     expect(result.selfApproved).toHaveLength(0);
+  });
+
+  it("lar endringen som bruker et godkjent unntak, ta det ut av fila", () => {
+    const result = resolveAuthorizedExceptions([exception], []);
+    expect(result.authorized).toEqual([exception]);
+    expect(result.consumed).toEqual([exception]);
+    expect(result.selfApproved).toHaveLength(0);
+  });
+
+  it("flytter bare blokkene som er brukt, og lar resten stå som skrevet", () => {
+    const text = [
+      "# Topptekst som skal stå.",
+      "exceptions:",
+      "  - entity: person",
+      "    id: lauritz-giske",
+      "    path: roles/formann-1924",
+      "    change: remove",
+      "    reason: >",
+      "      Rollen tilhørte feil person,",
+      "      bekreftet mot faksimile side 12.",
+      "    sources: []",
+      "  - entity: match",
+      "    id: 2013-10-06-lillestrom-aalesunds-fk",
+      "    path: conflicts[0]",
+      "    change: remove",
+      "    reason: Konflikten avgjøres med en tredje kilde.",
+      "    sources: []",
+      "",
+    ].join("\n");
+    const { kept, taken } = takeExceptionBlocks(text, new Set(["match|2013-10-06-lillestrom-aalesunds-fk|conflicts/0|remove"]));
+    expect(taken).toHaveLength(1);
+    expect(taken[0]).toContain("id: 2013-10-06-lillestrom-aalesunds-fk");
+    expect(kept).toContain("# Topptekst som skal stå.");
+    expect(kept).toContain("      bekreftet mot faksimile side 12.");
+    expect(parsePreservationExceptions(kept).map((ex) => ex.id)).toEqual(["lauritz-giske"]);
+
+    const archive = appendToExceptionArchive(null, taken);
+    expect(parsePreservationExceptions(archive).map((ex) => ex.id)).toEqual(["2013-10-06-lillestrom-aalesunds-fk"]);
+    const twice = appendToExceptionArchive(archive, takeExceptionBlocks(kept, new Set(["person|lauritz-giske|roles/formann-1924|remove"])).taken);
+    expect(parsePreservationExceptions(twice)).toHaveLength(2);
+  });
+
+  it("skriver en tom liste når alle unntak er brukt", () => {
+    const text = "# Topp\nexceptions:\n  - entity: person\n    id: lauritz-giske\n    path: name\n    change: mutate\n    reason: Navnet var feil skrevet i kilden.\n";
+    const { kept } = takeExceptionBlocks(text, new Set(["person|lauritz-giske|name|mutate"]));
+    expect(kept).toBe("# Topp\nexceptions: []\n");
+    expect(parsePreservationExceptions(kept)).toEqual([]);
+  });
+
+  it("holder arkivfila og unntaksfila fra hverandre", async () => {
+    const dir = join(repoRoot(), "data");
+    const live = parsePreservationExceptions(await readFile(join(dir, "preservation-exceptions.yaml"), "utf8"));
+    const archived = parsePreservationExceptions(await readFile(join(dir, "preservation-exceptions-archive.yaml"), "utf8"));
+    const archivedKeys = new Set(archived.map(preservationExceptionKey));
+    expect(archived.length).toBeGreaterThanOrEqual(318);
+    expect(live.filter((ex) => archivedKeys.has(preservationExceptionKey(ex)))).toEqual([]);
   });
 
   it("skiller unntak som gjelder ulik sti eller endringstype", () => {
