@@ -28,7 +28,45 @@ events:
     type: goal
     team: away
     player: Razak Pimpong
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Amund Skiri
+      - Magnus Kihlberg
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Tor Hogne Aarøy
+      - Joakim Austnes
+    subs:
+      - Lasse Olsen
+      - Joakim Alexandersson
+  away:
+    formation: 4-3-3
+    starters:
+      - Iven Austbø
+      - Maurice Ross
+      - Ragnvald Soma
+      - Børre Steenslid
+      - Thomas Pereira
+      - André Danielsen
+      - Jone Samuelsen
+      - Nikolai Stokholm
+      - Søren Berg
+      - Hannes Sigurdsson
+      - Alexander Ødegaard
+    subs:
+      - Allan Gaarde
+      - Peter Abelsson
+      - Razak Pimpong
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f91501b9941cfe2c60e8d8802520e92f?page=17
+    date: 2007-05-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -53,6 +91,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f91501b9941cfe2c60e8d8802520e92f?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-05-29, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

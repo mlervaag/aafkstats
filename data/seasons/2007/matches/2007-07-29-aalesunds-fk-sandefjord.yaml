@@ -40,7 +40,46 @@ events:
     type: penalty_goal
     team: home
     player: Gustave Bahoken
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Gustave Bahoken
+      - Magnus Kihlberg
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jeffrey Aubynn
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Lasse Olsen
+      - Jonathan Parr
+      - Trond Fredriksen
+  away:
+    formation: 4-4-2
+    starters:
+      - Espen Bugge Pettersen
+      - Olav Zanetti
+      - Fredrik Kjølner
+      - Birger Madsen
+      - Martin Jensen
+      - Samuel Isaksen
+      - Tommy Knarvik
+      - Thomas Sobotzik
+      - Kari Arkivuo
+      - Fredrik Thorsen
+      - Adriano Munoz
+    subs:
+      - Ebrima Fohna
+      - Erik Mjelde
+      - Ørjan Røyrane
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6451a910858ac2b3923ea74976a67204?page=18
+    date: 2007-07-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -65,6 +104,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6451a910858ac2b3923ea74976a67204?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-07-30, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -31,7 +31,46 @@ events:
     type: goal
     team: home
     player: Tommy Knarvik
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Espen Bugge Pettersen
+      - Sampo Koskinen
+      - Birger Madsen
+      - Fredrik Kjølner
+      - Martin Jensen
+      - Samuel Isaksen
+      - Ebrima Sohna
+      - Tommy Knarvik
+      - Kari Arkivuo
+      - Andreas Tegstrøm
+      - Fredrik Thorsen
+    subs:
+      - Mikael Andersson
+      - Jon André Røyrane
+      - Adriano Munoz
+  away:
+    starters:
+      - Adin Brown
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Joakim Alexandersson
+      - Erlend Holm
+      - Trond Fredriksen
+      - Magnus Kihlberg
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+    subs:
+      - Jonathan Parr
+      - Dag Roar Ørsal
+      - Mattias Nylund
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/15d4ca8e7581153366db325032183417?page=20
+    date: 2007-04-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -55,6 +94,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/15d4ca8e7581153366db325032183417?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-04-16, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -40,7 +40,44 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Fredrik Klock
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Paulo dos Santos
+      - Rune Johansen
+      - Christian Steen
+  away:
+    starters:
+      - Jan Kjell Larsen
+      - Tor Arne Andreassen
+      - Milan Kojic
+      - Knut Walde
+      - Trond Erik Bertelsen
+      - Chris Pozniak
+      - Jostein Grindhaug
+      - Christian Grindheim
+      - Paal Chr. Alsaker
+      - Rune Wiken
+      - Kjetil Rødal
+    subs:
+      - Simon Koch
+      - Espen Skogland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c8642533a046096b92715781cc23d65e?page=16
+    date: 2004-04-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -65,6 +102,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-13, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8642533a046096b92715781cc23d65e?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-04-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

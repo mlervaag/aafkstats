@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Zbynek Pospech
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Rune Almenning Jarstein
+      - Espen Ruud
+      - Per Nilsson
+      - Steffen Hagen
+      - Tuomo Könönen
+      - Olof Hvidèn Watson
+      - Tommy Svindal Larsen
+      - Jan Tore Amundsen
+      - Jacob Sørensen
+      - Fernando de Ornelas
+      - Zbynek Pospech
+    subs:
+      - Fredrik Gulsvik
+      - Trond Viggo Toresen
+      - Chris Joyce
+  away:
+    starters:
+      - Adin Brown
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Karl Oskar Fjørtoft
+      - Magnus Kihlberg
+      - Dag Roar Ørsal
+      - Jonathan Parr
+      - Lasse Olsen
+      - Joakim Austnes
+    subs:
+      - Thomas Pedersen
+      - Trond Fredriksen
+      - Joakim Alexandersson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1462dab261db52f11f2bbe75b871fc2b?page=18
+    date: 2007-04-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -62,6 +101,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1462dab261db52f11f2bbe75b871fc2b?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-04-30, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

@@ -25,8 +25,8 @@ afterAll(() => {
 describe("Avisartikler i webarkivet", () => {
   it("lister alle kampkoblede artikler med kamp og faksimile", () => {
     const articles = getNewspaperArticles();
-    expect(articles).toHaveLength(693);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(653);
+    expect(articles).toHaveLength(756);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(716);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // og de tretten kampene mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
     // er også motstanderens aviser, med atten faktabokser fra kampene mot Bodø-klubbene,

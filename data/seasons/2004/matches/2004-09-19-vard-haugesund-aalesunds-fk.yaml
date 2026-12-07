@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
 attendance: 414
 referee: John Åge Mjåland
@@ -31,7 +32,46 @@ events:
     type: goal
     team: away
     player: Kristian Simonsen
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Espen Skistad
+      - Øyvind Pedersen
+      - Eirik Horneland
+      - Odd Helge Bygnes
+      - Per Morten Sønstabø
+      - Steinar Lein
+      - Jarle Steinsland
+      - Rune Thuestad
+      - Sami Sakka
+      - Kjell Sture Jensen
+      - Jarle Wee
+    subs:
+      - Rune Røksund
+      - Dag Martin Tverborgvik
+      - Kjetil Mosdal
+  away:
+    starters:
+      - Kim Deinoff
+      - Joakim Austnes
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Rune Johansen
+      - Eirik Hoseth
+      - Jonny Hansen
+      - Nils Ottar Sandø
+    subs:
+      - Herman Ekeberg
+      - Erlend Holm
+      - Christian Simonsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a1f3b5fd4fbbf74edcdcb7a98d269fba?page=16
+    date: 2004-09-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -55,6 +95,15 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-09-20, side 31. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1f3b5fd4fbbf74edcdcb7a98d269fba?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-09-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

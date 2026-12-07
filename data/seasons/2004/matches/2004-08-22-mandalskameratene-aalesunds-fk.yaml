@@ -10,14 +10,99 @@ competition:
 home:
   clubId: mandalskameratene
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1016
+referee: Roy Helge Olsen
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Roger Rasmussen
+  - minute: 35
+    type: goal
+    team: home
+    player: Tore Hansen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Adam Skumawitz
+    playerOff: Marius Aam
+  - minute: 51
+    type: goal
+    team: home
+    player: Roger Rasmussen
+  - minute: 53
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 62
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 63
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Eirik Hoseth
+  - minute: 81
+    type: substitution
+    team: home
+    player: Henrik Nyhus
+    playerOff: Pål Kristian Økland
+  - minute: 84
+    type: substitution
+    team: away
+    player: Rune Johansen
+    playerOff: Lasse Olsen
+  - minute: 88
+    type: substitution
+    team: home
+    player: Geir Hagen
+    playerOff: Tore Hansen
+lineups:
+  home:
+    formation: 5-4-1
+    starters:
+      - Bjørn Arild Hovstøl
+      - Stein Ove Abrahamsen
+      - Tor Olve Fagnastøl
+      - André Herfindal
+      - Sven Fredrik Stray
+      - Inge Nilsen
+      - Tore Hansen
+      - Roger Rasmussen
+      - Håvard Karlsen
+      - Eivind Karlsbakk
+      - Pål Kristian Økland
+    subs:
+      - Geir Hagen
+      - Henrik Nyhus
+  away:
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Erlend Holm
+      - Trond Fredriksen
+      - Morten Moldskred
+      - Lasse Olsen
+      - Eirik Hoseth
+    subs:
+      - Adam Skumawitz
+      - Frode Fagermo
+      - Rune Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3de0f9045bdb23d019924a28919a8d59?page=17
+    date: 2004-08-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +116,19 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3de0f9045bdb23d019924a28919a8d59?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-08-23, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

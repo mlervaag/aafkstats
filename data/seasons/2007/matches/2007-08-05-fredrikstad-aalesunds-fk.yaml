@@ -32,7 +32,45 @@ events:
     type: goal
     team: home
     player: John Anders Bjørkøy
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Rami Shaaban
+      - Johan Sjöberg
+      - Patrik Gerrbrand
+      - Raio Piiroja
+      - Miika Multaharju
+      - John Anders Bjørkøy
+      - Ardian Gashi
+      - Kasey Wehrman
+      - Raymond Kvisvik
+      - Tarik Elyounoussi
+      - Gardar Johansson
+    subs:
+      - Christian Berg
+      - Ismael Beko Fofana
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Mattias Nylund
+      - Joakim Austnes
+      - Magnus Kihlberg
+      - Trond Fredriksen
+      - Jeffrey Aubynn
+      - Diego Silva
+      - Lasse Olsen
+    subs:
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/434d78fa05c901f8494e3cff643b0ec1?page=15
+    date: 2007-08-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -57,6 +95,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/434d78fa05c901f8494e3cff643b0ec1?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-08-06, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

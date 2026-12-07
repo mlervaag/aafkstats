@@ -40,7 +40,46 @@ events:
     type: goal
     team: away
     player: Henning Hauger
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Gustave Bahoken
+      - Lasse Olsen
+      - Karl Oskar Fjørtoft
+      - Amund Skiri
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Jonathan Parr
+      - Dag Roar Ørsal
+      - Joakim Alexandersson
+  away:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Tom Stenvoll
+      - Morten M. Skjønsberg
+      - Pontus Segerström
+      - Bjørnar Holmvik
+      - Christian Keller
+      - Somen A. Tchoyi
+      - Henning Hauger
+      - Alanzinho
+      - Daniel Nannskog
+      - Veigar Pall Gunnarsson
+    subs:
+      - Jens Waltorp Sørensen
+      - Tommy Stenersen
+      - Espen Nystuen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/62c8d1dca12b1dd20d6086143752a289?page=18
+    date: 2007-06-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -70,6 +109,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62c8d1dca12b1dd20d6086143752a289?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-18, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
