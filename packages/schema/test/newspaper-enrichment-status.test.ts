@@ -136,7 +136,19 @@ describe("newspaper enrichment status", () => {
   it("låser massebatchen 1915–1962 og avistittelgrensen", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
-    const scaled = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
+    // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
+    // og 1960 som Tidens Krav daterte etterpå, står i kø; de hører ikke til låsen.
+    const datertSenere = new Set([
+      "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
+      "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
+      "1959-10-04-langevag-aalesunds-fk", "1960-05-19-aalesunds-fk-skarbovik", "1960-05-29-aalesunds-fk-clausenengen",
+      "1960-07-31-framtid-aalesunds-fk", "1960-08-06-aalesunds-fk-molde-fk", "1960-09-11-braatt-aalesunds-fk",
+      "1960-10-09-molde-fk-aalesunds-fk", "1960-10-16-aalesunds-fk-hodd",
+    ]);
+    const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
+    expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(Array(14).fill("pending"));
+    const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{
       matchId: string;
@@ -149,13 +161,10 @@ describe("newspaper enrichment status", () => {
     const reviews = allReviews
       .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962);
 
-    // De fjorten seriekampene fra 1959 og 1960 som Tidens Krav daterte, kom inn etter
-    // batchen. De står i kø og er grunnen til at 1952–1962 og restkøen er fjorten større.
     expect([[1915, 1924], [1925, 1934], [1935, 1944], [1945, 1951], [1952, 1962]].map(([from, to]) =>
-      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 87]);
+      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 73]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
-    expect(scaled).toHaveLength(203);
-    expect(scaled.filter((entry) => entry.reviewStatus === "pending")).toHaveLength(16);
+    expect(scaled).toHaveLength(189);
     expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(149);
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(130);
     expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
@@ -165,7 +174,7 @@ describe("newspaper enrichment status", () => {
     expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
     expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(111);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(92);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(78);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(1);
     expect(scaled.find((entry) => entry.matchId === "1962-09-05-aalesunds-fk-sk-brann")).toMatchObject({
