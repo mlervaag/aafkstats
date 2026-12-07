@@ -30,6 +30,22 @@ async function main() {
   let claim = index.claimById.get(query);
   let resolvedVia = "direct_claim_id";
 
+  // En trukket påstand slås opp på ID eller på nummeret den hadde.
+  const withdrawn = index.withdrawnByClaimId.get(query) ?? (claim ? undefined : index.withdrawnByHypothesis.get(query));
+  if (withdrawn) {
+    console.log("════════════════════════════════════════════════════════════════════");
+    console.log(`CLAIM IDENTITET:     ${withdrawn.claimId}`);
+    console.log("Status:              trukket – påstanden står ikke i kilden");
+    console.log("────────────────────────────────────────────────────────────────────");
+    console.log(`Kilde:               ${withdrawn.sourceId}`);
+    console.log(`Koordinat:           ${withdrawn.season} #${withdrawn.no}${withdrawn.page === undefined ? "" : ` (viste til side ${withdrawn.page})`}`);
+    console.log(`Hevdet:              ${withdrawn.opponent ?? "ukjent motstander"} ${withdrawn.aafkGoals ?? "?"}–${withdrawn.opponentGoals ?? "?"}`);
+    console.log(`Trukket:             ${withdrawn.withdrawnAt}`);
+    console.log(`Grunn:               ${withdrawn.reason}`);
+    console.log("════════════════════════════════════════════════════════════════════");
+    return;
+  }
+
   if (!claim) {
     const res = resolveLegacyHypothesisId(query, index);
     if (res.status === "exact_current") {

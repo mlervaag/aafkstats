@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findPossibleCanonicalMatchLinks, findPossibleDuplicateSourceResults, flattenSourceResults, sourceResultCollection } from "../src/source-result.js";
+import { findPossibleCanonicalMatchLinks, findPossibleDuplicateSourceResults, flattenSourceResults, flattenWithdrawnSourceResults, sourceResultCollection } from "../src/source-result.js";
 
 describe("kildedokumenterte resultater", () => {
   it("bevarer AaFK-perspektiv og lager stabile ID-er", () => {
@@ -23,6 +23,42 @@ describe("kildedokumenterte resultater", () => {
       seasons: [{ year: 1915, page: 83, results: [{ claimId: "srcclaim-1915002b2b2b00000000000000000000", no: 2, opponent: "Rollon", score: null }] }],
     });
     expect(parsed.success).toBe(false);
+  });
+
+  describe("trukne påstander", () => {
+    const claim = (no: number) => `srcclaim-${String(no).padStart(32, "0")}`;
+    const result = (no: number) => ({ claimId: claim(no), no, opponent: "Hødd", score: [1, 0] });
+    const gone = (no: number) => ({ claimId: claim(no), no, opponent: "Træff", score: [1, 0], page: 69, withdrawnAt: "2026-12-07", reason: "Står ikke i bladet." });
+    const collection = (results: unknown[], withdrawn?: unknown[]) => ({
+      sourceId: "medlemsblad", scorePerspective: "aafk",
+      seasons: [{ year: 1960, page: 60, results, ...(withdrawn ? { withdrawn } : {}) }],
+    });
+
+    it("lar resultatene hoppe over numre som er trukket, og teller dem ikke som resultater", () => {
+      // Medlemsbladet 1960: nr. 2 og 3 sto ikke i bladet. Nr. 4 er ført inn etterpå.
+      const parsed = sourceResultCollection.parse(collection([result(1), result(4)], [gone(2), gone(3)]));
+      expect(flattenSourceResults(parsed).map((entry) => entry.id)).toEqual(["1960-001", "1960-004"]);
+      expect(flattenWithdrawnSourceResults(parsed)).toMatchObject([
+        { id: "1960-002", claimId: claim(2), opponent: "Træff", aafkGoals: 1, opponentGoals: 0, page: 69 },
+        { id: "1960-003", claimId: claim(3) },
+      ]);
+    });
+
+    it("avviser at et trukket nummer brukes igjen", () => {
+      const parsed = sourceResultCollection.safeParse(collection([result(1), { ...result(2), claimId: claim(9) }, result(3)], [gone(2)]));
+      expect(parsed.success).toBe(false);
+      expect(parsed.error?.issues.map((issue) => issue.message)).toContain("nummer 2 er trukket og kan ikke brukes igjen");
+    });
+
+    it("avviser et trukket nummer utenfor rekka, trukket to ganger eller med en ID som er i bruk", () => {
+      expect(sourceResultCollection.safeParse(collection([result(1)], [gone(5)])).success).toBe(false);
+      expect(sourceResultCollection.safeParse(collection([result(1), result(3)], [gone(2), { ...gone(2), claimId: claim(8) }])).success).toBe(false);
+      expect(sourceResultCollection.safeParse(collection([result(1), result(3)], [{ ...gone(2), claimId: claim(1) }])).success).toBe(false);
+    });
+
+    it("tar imot en trukket påstand sist i rekka", () => {
+      expect(sourceResultCollection.safeParse(collection([result(1)], [gone(2)])).success).toBe(true);
+    });
   });
 
   it("aksepterer og flater ut valgfri resultGroupId", () => {

@@ -996,7 +996,8 @@ findings:
     page: '69'
   type: match_result
   claim:
-    text: 19 kilderesultater for sesongen 1960
+    text: 19 kilderesultater for sesongen 1960. Side 69 er en prosaoppsummering uten enkeltresultater; de
+      seksten påstandene som viste dit, er trukket 2026-12-07 og står under withdrawn i kildefila.
   disposition: source_result_created
   targets:
   - entity: source_result
@@ -1098,6 +1099,19 @@ findings:
   - entity: organization_snapshot
     id: 1960-aafk
   status: normalized
+- id: sres-083
+  source:
+    sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+  type: match_result
+  claim:
+    text: A-lagets resultater 1960, 33 kamper med målforskjell 93–52, ført inn rad for rad fra faksimilen
+      som nr. 20–52
+  disposition: source_result_created
+  targets:
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+  status: normalized
 unresolved: []
 notes:
 - Rekonstruert manifest. Funnene er utledet maskinelt fra kildereferansene som allerede står i arkivet,
@@ -1106,3 +1120,6 @@ notes:
   Manifestet attesterer ikke arbeidet på nytt; det peker på loggen der det ble gjort.
 - 'Status er audited, ikke complete: funnlisten er utledet fra arkivet og kan derfor ikke attestere at
   den er uttømmende for kilden.'
+- 'Funn sres-083 er ikke utledet maskinelt. Resultatlisten på side 60 i 1960-bladet ble lest i faksimilen
+  2026-12-07. Seriekampene i listen gir de samme tallene som oppsummeringen på side 69, altså 1 seier,
+  2 uavgjort og 2 tap om våren og 5 seire, 1 uavgjort og 3 tap om høsten.'
