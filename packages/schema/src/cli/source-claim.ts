@@ -101,6 +101,9 @@ async function main() {
   if (claim.replay) console.log(`Omkamp:              ja`);
   if (claim.resultGroupId) console.log(`Resultatgruppe:      ${claim.resultGroupId}`);
   if (claim.note) console.log(`Kildenotat:          ${claim.note}`);
+  for (const correction of claim.corrections ?? []) {
+    console.log(`Rettet ${correction.correctedAt}:   sa tidligere ${correction.aafkGoals}–${correction.opponentGoals}. ${correction.reason}`);
+  }
 
   if (canonicalMatch) {
     console.log("────────────────────────────────────────────────────────────────────");

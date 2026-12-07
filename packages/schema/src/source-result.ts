@@ -2,6 +2,23 @@ import { z } from "zod";
 import { isoDate, seasonYear, slug } from "./primitives.js";
 
 /** Et kompakt, menneskelesbart resultat i én årsgruppe. */
+/**
+ * En retting av det påstanden sa.
+ *
+ * Når en rad er ført inn med feil resultat, rettes den på stedet og beholder
+ * nummer og ID. Avisløypa kan ha lett etter det gamle resultatet, så det må
+ * stå igjen: ellers ser en gammel hypotese om «1–0» ut som en hypotese om
+ * raden slik den står nå.
+ */
+const sourceResultCorrection = z
+  .object({
+    correctedAt: isoDate,
+    /** Målene slik påstanden førte dem før rettingen, som [AaFK, motstander]. */
+    previousScore: z.tuple([z.number().int().min(0), z.number().int().min(0)]),
+    reason: z.string().min(1).max(500),
+  })
+  .strict();
+
 const sourceResultEntry = z
   .object({
     claimId: z.string().regex(/^srcclaim-[a-f0-9]{32}$/),
@@ -20,9 +37,15 @@ const sourceResultEntry = z
     resultGroupId: slug.optional(),
     matchId: slug.nullable().default(null),
     note: z.string().min(1).optional(),
+    corrections: z.array(sourceResultCorrection).min(1).optional(),
   })
   .strict()
   .superRefine((value, ctx) => {
+    for (const [index, correction] of (value.corrections ?? []).entries()) {
+      if (value.score && correction.previousScore[0] === value.score[0] && correction.previousScore[1] === value.score[1]) {
+        ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["corrections", index, "previousScore"], message: "rettingen fører samme resultat som påstanden har nå" });
+      }
+    }
     if (value.status === "played" && value.score === null) {
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["score"], message: "en spilt kamp må ha resultat" });
     }
@@ -132,6 +155,8 @@ export interface SourceResult {
   replay: boolean; extraTime: boolean; round: number | null;
   resultGroupId?: string;
   matchId: string | null; note?: string;
+  /** Det påstanden sa før den ble rettet, nyeste sist. */
+  corrections?: { correctedAt: string; aafkGoals: number; opponentGoals: number; reason: string }[];
 }
 
 /** Flat form for database og visning. ID-en er stabil innen kilde og sesong, mens claimId er globalt stabil identitet. */
@@ -153,6 +178,13 @@ export function flattenSourceResults(collection: SourceResultCollection): Source
       matchId: result.matchId,
       ...(result.resultGroupId === undefined ? {} : { resultGroupId: result.resultGroupId }),
       ...(result.note === undefined ? {} : { note: result.note }),
+      ...(result.corrections === undefined ? {} : {
+        corrections: result.corrections.map((correction) => ({
+          correctedAt: correction.correctedAt,
+          aafkGoals: correction.previousScore[0], opponentGoals: correction.previousScore[1],
+          reason: correction.reason,
+        })),
+      }),
     };
   }));
 }

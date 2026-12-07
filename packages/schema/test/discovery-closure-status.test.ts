@@ -34,16 +34,29 @@ describe("autoritativ discovery closure-ledger", () => {
     const report = await buildDiscoveryClosureStatus();
     const withdrawn = report.entries.filter((entry) => entry.withdrawn);
 
-    // Medlemsbladet 1960, nr. 4–19: sto ikke i bladet.
-    expect(withdrawn).toHaveLength(16);
+    // Medlemsbladet 1960, nr. 1–2 og 4–19: sto ikke i bladet.
+    expect(withdrawn).toHaveLength(18);
     expect(withdrawn.every((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1960-146a")).toBe(true);
-    expect(withdrawn.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual(Array.from({ length: 16 }, (_, index) => index + 4));
+    expect(withdrawn.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([1, 2, ...Array.from({ length: 16 }, (_, index) => index + 4)]);
     expect(withdrawn.every((entry) => entry.terminalStatus === "rejected_source_mismatch" && entry.canonical.matchId === null && entry.community.status === "none")).toBe(true);
-    expect(report.totals.terminal_rejected_source_mismatch).toBe(16);
+    expect(report.totals.terminal_rejected_source_mismatch).toBe(31);
     const waiting = new Set([...report.closureQueue.needsVisualReview, ...report.closureQueue.readyForCanonicalization, ...report.closureQueue.communityResearch]);
     expect(withdrawn.some((entry) => waiting.has(entry.sourceClaimId))).toBe(false);
     // De tre fellesskapskandidatene som var laget for dem, henger fortsatt på riktig oppføring.
     expect(withdrawn.filter((entry) => entry.discoveryOrigins.includes("legacy_community_queue")).map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([4, 5, 10]);
+  }, 120_000);
+
+  it("avslutter hypoteser som gjaldt det en rad sa før den ble rettet", async () => {
+    const report = await buildDiscoveryClosureStatus();
+    const corrected = report.entries.filter((entry) => entry.corrected);
+
+    // Medlemsbladet 1959: tretten rader fra side 60 var ført med feil resultat.
+    expect(corrected).toHaveLength(13);
+    expect(corrected.every((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1959-515a")).toBe(true);
+    expect(corrected.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 25, 26, 28]);
+    expect(corrected.every((entry) => entry.terminalStatus === "rejected_source_mismatch" && !entry.withdrawn)).toBe(true);
+    // En hypotese om det gamle resultatet er ikke en integritetsfeil.
+    expect(report.integrity.ambiguousInternalState).toEqual([]);
   }, 120_000);
 
   it("regner PR205-invalidering fra claim og review-koordinat", async () => {

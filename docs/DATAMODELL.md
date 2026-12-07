@@ -73,6 +73,29 @@ withdrawn:
 - Å trekke en påstand er en fjerning i bevaringsvernet og krever et godkjent
   unntak, som all annen fjerning.
 
+### Rettede påstander
+
+Står raden i kilden, men med et annet resultat enn det som er ført, rettes
+påstanden på stedet. Den beholder nummer og `claimId`, og det den sa før,
+føres under `corrections`:
+
+```yaml
+score: [2, 2]
+corrections:
+  - correctedAt: 2026-12-07
+    previousScore: [1, 0]
+    reason: Raden var ført med 1–0. Resultatlisten på side 60 har et annet resultat.
+```
+
+Avisløypa kan ha lett etter det gamle resultatet. Uten `corrections` ville en
+slik hypotese sett ut som en hypotese om raden slik den står nå, og
+statusrapporten ville meldt en integritetsfeil. Med feltet avsluttes hypotesen
+som `rejected_source_mismatch`, merket `corrected`. Den rettede raden har da
+ingen gyldig hypotese og må søkes opp på nytt.
+
+Velg mellom de to slik: trekk påstanden når raden ikke står i kilden, rett
+den når raden står der med andre tall.
+
 ### Redaksjonell regel: «Navnelikhet er et kandidatgrunnlag, ikke bevis»
 
 - **Samme normaliserte navn** er ikke bevis for samme klubb (KFK og KBK er regresjonseksempelet).

@@ -38,8 +38,8 @@ totals:
   canonicalized: 50
   matchedExisting: 57
   community: 17
-  rejected: 35
-  pendingVisualReview: 576
+  rejected: 50
+  pendingVisualReview: 561
   requiresRevalidation: 17
   pendingCanonicalization: 0
   candidateExhausted: 0
@@ -50,7 +50,7 @@ totals:
   terminal_community_research: 17
   terminal_rejected_different_event: 16
   terminal_rejected_non_senior: 3
-  terminal_rejected_source_mismatch: 16
+  terminal_rejected_source_mismatch: 31
   terminal_candidate_exhausted: 0
   terminal_no_candidate: 10
   terminal_superseded_by_newer_pipeline: 0
@@ -111,10 +111,10 @@ periods:
     candidateCovered: 339
     validReview: 8
     staleReview: 0
-    needsVisualReview: 282
+    needsVisualReview: 267
     requiresRevalidation: 0
     readyForCanonicalization: 0
-    terminal: 62
+    terminal: 77
   1965-1974:
     total: 55
     pilot: 11
@@ -513,32 +513,19 @@ closureQueue:
     - srcclaim-2cb55e6ecb6086b182511c758db1cb0c
     - srcclaim-30762231781aae21e2af772ce886896f
     - srcclaim-4c1fba22fa248204e6460f4711d55678
-    - srcclaim-772fffaab7ed368d353738e32e517f16
-    - srcclaim-7980447adbf76b93d7f8cab45737efc2
     - srcclaim-805d7ce9721cf5ea93f96ec600b52511
     - srcclaim-87339bf3501bb530e30352fc72b0f850
     - srcclaim-8738e048fa148d5448b742e9f9ae5120
-    - srcclaim-879964fa3220bb9240d540e07c883a44
-    - srcclaim-89aa9eecd53e9db8a4659480e8bcdb8b
-    - srcclaim-90d385e90efa96d074576107eeb5b2e2
     - srcclaim-9136c2784b82a89c29b41e29f13d7407
     - srcclaim-9a39477f3c097408fee60de214b03f70
     - srcclaim-a20688f833ac3932abe097dca58c23dc
-    - srcclaim-a6993bd8b5f1327c8885fecc66cbcabd
-    - srcclaim-a9ec4782de8d37810570d72a2bbf8aef
-    - srcclaim-b3c20ff98be1c5efeb2e72a5c67a65d3
     - srcclaim-bafded5d001efbffbef7ef80cd6583bb
-    - srcclaim-c7029a8a05e78bb322ee782dfcb5d512
-    - srcclaim-c9e2afcf57ddb4d42d8d84aac93613c9
     - srcclaim-cb7b3d1efa35c95cea54d84892b4f703
     - srcclaim-d15fa11995eb85a71e8e8e92aa7ad0f2
-    - srcclaim-d820928efba656e2e4579bdc507800d3
     - srcclaim-db372d399a3dd705729c6cab7c110179
-    - srcclaim-dc9b21c7599d508a20c610f4709b61f6
     - srcclaim-e1e05468263bbdb0abb61fa9447dd9b5
     - srcclaim-e5a41b629abff77a05e46be8054fb86b
     - srcclaim-f4dd841b67ad61b115ae5362aaa8ef49
-    - srcclaim-f5691d1f8e5f3f9235cc139c133dd5c9
     - srcclaim-f5fe8cfc003802d1cd64b8c3dadd9152
     - srcclaim-04ff35bc736711020421ab83b6aef695
     - srcclaim-069413262280e4159502bd0f4a323589
@@ -562,10 +549,8 @@ closureQueue:
     - srcclaim-a1454720cabe2c50d79db2ef264b21dc
     - srcclaim-af44953208b7dc1c89a9836a40925cc3
     - srcclaim-ba111aae0dcce8e73f5fde641d3ad271
-    - srcclaim-c3e3a3780099ccfc84de7c6a6d2d3ea6
     - srcclaim-ce64eec71ae8379d81d55e2a9bd283a3
     - srcclaim-d084b7cd4f5ab18b6c3e8cf70ad6c667
-    - srcclaim-d1b60d31a1f32cd887ce2cae9de5fe40
     - srcclaim-d646dfb8847284321e3ae0cc0c235da7
     - srcclaim-e1faed3e8f4601bc7d21f87d73a9d7ef
     - srcclaim-e953f38e2f81e03091a4ff2840753953
@@ -884,10 +869,23 @@ closureQueue:
     - srcclaim-124d838f5e258ccd3d42b4993631648c
     - srcclaim-26b7f6d2bae24b9b991ebb10bbb446d4
     - srcclaim-2c5bf3cd70b2bf7bb93af3c15c1b1d04
+    - srcclaim-772fffaab7ed368d353738e32e517f16
+    - srcclaim-7980447adbf76b93d7f8cab45737efc2
     - srcclaim-85b97c9e6e60c2b7942ff7b9a43f304e
+    - srcclaim-879964fa3220bb9240d540e07c883a44
+    - srcclaim-89aa9eecd53e9db8a4659480e8bcdb8b
+    - srcclaim-90d385e90efa96d074576107eeb5b2e2
     - srcclaim-a268d2519b6ed570e240e7771a90c650
+    - srcclaim-a6993bd8b5f1327c8885fecc66cbcabd
+    - srcclaim-a9ec4782de8d37810570d72a2bbf8aef
+    - srcclaim-b3c20ff98be1c5efeb2e72a5c67a65d3
+    - srcclaim-c7029a8a05e78bb322ee782dfcb5d512
+    - srcclaim-c9e2afcf57ddb4d42d8d84aac93613c9
     - srcclaim-d39a65545d6560f159966d8b07b03b5f
+    - srcclaim-d820928efba656e2e4579bdc507800d3
+    - srcclaim-dc9b21c7599d508a20c610f4709b61f6
     - srcclaim-f12d7360af44b041ac788640fe363081
+    - srcclaim-f5691d1f8e5f3f9235cc139c133dd5c9
     - srcclaim-0b57cd6ac3e326856316f1a65c43ec64
     - srcclaim-247ff3bbb3b760ae559acbc589260cf7
     - srcclaim-312c7527139eec7cbfae420b002c6e3f
@@ -901,9 +899,11 @@ closureQueue:
     - srcclaim-883a73cce28f0745c73ae4bea386dd83
     - srcclaim-8f07e6b9864a906732c5712bfc277b84
     - srcclaim-be1fbfd91f336583061b869d87a42a84
+    - srcclaim-c3e3a3780099ccfc84de7c6a6d2d3ea6
     - srcclaim-c4f6e7d17713128bfaa3d671263e199e
     - srcclaim-cbcb742438714027b2910e8101e18c38
     - srcclaim-cdc34d56ec359cb7895dd5f1894f02e1
+    - srcclaim-d1b60d31a1f32cd887ce2cae9de5fe40
     - srcclaim-dcffce19ece0120df1e12e54594e60e0
     - srcclaim-e510052883548aba6bc8228204da480f
     - srcclaim-e8f1fcc88cef39ccf0f371c4d5159ac6
@@ -1236,32 +1236,19 @@ closureQueue:
         - srcclaim-2cb55e6ecb6086b182511c758db1cb0c
         - srcclaim-30762231781aae21e2af772ce886896f
         - srcclaim-4c1fba22fa248204e6460f4711d55678
-        - srcclaim-772fffaab7ed368d353738e32e517f16
-        - srcclaim-7980447adbf76b93d7f8cab45737efc2
         - srcclaim-805d7ce9721cf5ea93f96ec600b52511
         - srcclaim-87339bf3501bb530e30352fc72b0f850
         - srcclaim-8738e048fa148d5448b742e9f9ae5120
-        - srcclaim-879964fa3220bb9240d540e07c883a44
-        - srcclaim-89aa9eecd53e9db8a4659480e8bcdb8b
-        - srcclaim-90d385e90efa96d074576107eeb5b2e2
         - srcclaim-9136c2784b82a89c29b41e29f13d7407
         - srcclaim-9a39477f3c097408fee60de214b03f70
         - srcclaim-a20688f833ac3932abe097dca58c23dc
-        - srcclaim-a6993bd8b5f1327c8885fecc66cbcabd
-        - srcclaim-a9ec4782de8d37810570d72a2bbf8aef
-        - srcclaim-b3c20ff98be1c5efeb2e72a5c67a65d3
         - srcclaim-bafded5d001efbffbef7ef80cd6583bb
-        - srcclaim-c7029a8a05e78bb322ee782dfcb5d512
-        - srcclaim-c9e2afcf57ddb4d42d8d84aac93613c9
         - srcclaim-cb7b3d1efa35c95cea54d84892b4f703
         - srcclaim-d15fa11995eb85a71e8e8e92aa7ad0f2
-        - srcclaim-d820928efba656e2e4579bdc507800d3
         - srcclaim-db372d399a3dd705729c6cab7c110179
-        - srcclaim-dc9b21c7599d508a20c610f4709b61f6
         - srcclaim-e1e05468263bbdb0abb61fa9447dd9b5
         - srcclaim-e5a41b629abff77a05e46be8054fb86b
         - srcclaim-f4dd841b67ad61b115ae5362aaa8ef49
-        - srcclaim-f5691d1f8e5f3f9235cc139c133dd5c9
         - srcclaim-f5fe8cfc003802d1cd64b8c3dadd9152
         - srcclaim-04ff35bc736711020421ab83b6aef695
         - srcclaim-069413262280e4159502bd0f4a323589
@@ -1285,10 +1272,8 @@ closureQueue:
         - srcclaim-a1454720cabe2c50d79db2ef264b21dc
         - srcclaim-af44953208b7dc1c89a9836a40925cc3
         - srcclaim-ba111aae0dcce8e73f5fde641d3ad271
-        - srcclaim-c3e3a3780099ccfc84de7c6a6d2d3ea6
         - srcclaim-ce64eec71ae8379d81d55e2a9bd283a3
         - srcclaim-d084b7cd4f5ab18b6c3e8cf70ad6c667
-        - srcclaim-d1b60d31a1f32cd887ce2cae9de5fe40
         - srcclaim-d646dfb8847284321e3ae0cc0c235da7
         - srcclaim-e1faed3e8f4601bc7d21f87d73a9d7ef
         - srcclaim-e953f38e2f81e03091a4ff2840753953
@@ -21093,8 +21078,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 2–2. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-7980447adbf76b93d7f8cab45737efc2
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21130,8 +21118,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 4–1. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-805d7ce9721cf5ea93f96ec600b52511
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21319,8 +21310,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 1–0. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-89aa9eecd53e9db8a4659480e8bcdb8b
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21356,8 +21350,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 4–0. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-90d385e90efa96d074576107eeb5b2e2
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21393,8 +21390,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 2–1. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-9136c2784b82a89c29b41e29f13d7407
     relatedSourceClaimIds:
       - srcclaim-85adfdef946cf9a6c16581567c57a00a
@@ -21585,8 +21585,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 1–3. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-a9ec4782de8d37810570d72a2bbf8aef
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21622,8 +21625,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 6–1. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-b3c20ff98be1c5efeb2e72a5c67a65d3
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21659,8 +21665,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 0–1. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-bafded5d001efbffbef7ef80cd6583bb
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -21733,8 +21742,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 3–0. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-c9e2afcf57ddb4d42d8d84aac93613c9
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
@@ -21770,8 +21782,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 3–0. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-cb7b3d1efa35c95cea54d84892b4f703
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -21921,8 +21936,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 2–0. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-db372d399a3dd705729c6cab7c110179
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -21995,8 +22013,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 3–1. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-e1e05468263bbdb0abb61fa9447dd9b5
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -22181,8 +22202,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    corrected:
+      correctedAt: 2026-12-07
+      reason: Raden var ført med 1–0. Resultatlisten på side 60 er lest i faksimile og har et annet resultat.
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-f5fe8cfc003802d1cd64b8c3dadd9152
     relatedSourceClaimIds:
       - srcclaim-b9bf95c9d9247771af32b70eb223e7ae
@@ -23600,8 +23624,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    withdrawn:
+      withdrawnAt: 2026-12-07
+      reason: "Viste til side 19 som «Sunnmørscupen: ÅFK–Langevåg 1–3». Siden omtaler reservelagets 0–1 mot Langevåg. Resultatlisten på side 60 har ikke resultatet."
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-c4f6e7d17713128bfaa3d671263e199e
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
@@ -23828,8 +23855,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    withdrawn:
+      withdrawnAt: 2026-12-07
+      reason: "Viste til side 19 som «Sunnmørscupen: ÅFK–Aksla 4–1». Siden omtaler en treningskamp mot Aksla som endte 1–1. Resultatlisten på side 60 har ikke resultatet."
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-d646dfb8847284321e3ae0cc0c235da7
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9

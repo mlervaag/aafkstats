@@ -40,9 +40,9 @@ describe("Source Claim Stable Identity & Lineage (PR #207)", () => {
     index = buildSourceClaimIndex(archive.sourceResults, lineageManifest);
   }, 60_000);
 
-  it("TEST A: Alle 2166 kilderesultater har gyldig, unik 128-bit claimId (32 hex-siffer) i arkivet", () => {
+  it("TEST A: Alle 2164 kilderesultater har gyldig, unik 128-bit claimId (32 hex-siffer) i arkivet", () => {
     const allClaims = archive.sourceResults.flatMap(flattenSourceResults);
-    expect(allClaims).toHaveLength(2166);
+    expect(allClaims).toHaveLength(2164);
 
     const claimIds = new Set<string>();
     const regex = /^srcclaim-[a-f0-9]{32}$/;
@@ -54,7 +54,7 @@ describe("Source Claim Stable Identity & Lineage (PR #207)", () => {
       claimIds.add(claim.claimId);
     }
 
-    expect(claimIds.size).toBe(2166);
+    expect(claimIds.size).toBe(2164);
   });
 
   it("TEST B: Backfill-verktøyet er reelt idempotent ved dobbel --apply i temp-katalog", async () => {
@@ -74,10 +74,10 @@ describe("Source Claim Stable Identity & Lineage (PR #207)", () => {
         migrationsDir: tmpMigrations,
       });
 
-      expect(res1.totalSourceResults).toBe(2166);
+      expect(res1.totalSourceResults).toBe(2164);
       expect(res1.claimIdsCreated).toBe(0);
-      expect(res1.claimIdsUnchanged).toBe(2166);
-      expect(res1.uniqueClaimIds).toBe(2166);
+      expect(res1.claimIdsUnchanged).toBe(2164);
+      expect(res1.uniqueClaimIds).toBe(2164);
       expect(res1.filesWritten).toBe(0);
       expect(res1.lineageFileWritten).toBe(false);
 
@@ -99,10 +99,10 @@ describe("Source Claim Stable Identity & Lineage (PR #207)", () => {
         migrationsDir: tmpMigrations,
       });
 
-      expect(res2.totalSourceResults).toBe(2166);
+      expect(res2.totalSourceResults).toBe(2164);
       expect(res2.claimIdsCreated).toBe(0);
-      expect(res2.claimIdsUnchanged).toBe(2166);
-      expect(res2.uniqueClaimIds).toBe(2166);
+      expect(res2.claimIdsUnchanged).toBe(2164);
+      expect(res2.uniqueClaimIds).toBe(2164);
       expect(res2.filesWritten).toBe(0);
       expect(res2.lineageFileWritten).toBe(false);
 
@@ -307,7 +307,7 @@ describe("Source Claim Stable Identity & Lineage (PR #207)", () => {
   });
 
   it("TEST G2: En trukket påstand slås opp på nummeret sitt, og nummeret er ikke gitt videre", () => {
-    // Medlemsbladet 1960: nr. 4–19 viste til side 69 og sto ikke i bladet.
+    // Medlemsbladet 1960: nr. 1–2 viste til side 19 og nr. 4–19 til side 69. Ingen av dem sto i bladet.
     const sourceId = "medlemsblad-for-aalesunds-fotb-1960-146a";
     const resolved = resolveLegacyHypothesisId(`${sourceId}#1960-005`, index);
     expect(resolved.status).toBe("withdrawn");
@@ -315,7 +315,7 @@ describe("Source Claim Stable Identity & Lineage (PR #207)", () => {
       expect(resolved.withdrawn).toMatchObject({ opponent: "Sverre", aafkGoals: 1, opponentGoals: 3, page: 69 });
       expect(resolveSourceClaimById(resolved.claimId, index)).toBeUndefined();
     }
-    for (let no = 4; no <= 19; no += 1) {
+    for (const no of [1, 2, ...Array.from({ length: 16 }, (_, index) => index + 4)]) {
       expect(resolveSourceClaim({ sourceId, season: 1960, no }, index)).toBeUndefined();
       expect(resolveLegacyHypothesisId(`${sourceId}#1960-${String(no).padStart(3, "0")}`, index).status).toBe("withdrawn");
     }
