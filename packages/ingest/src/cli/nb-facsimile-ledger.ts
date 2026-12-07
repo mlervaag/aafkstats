@@ -8,6 +8,7 @@ import { assertMayPublish } from "../policy.js";
 import { newEnrichmentReport, planEnrichment, summarize, writeEnrichments } from "../enrich.js";
 import type { ArchiveMatch, PlannedEnrichment } from "../enrich.js";
 import {
+  accessPhrase,
   goalsHaveMinutes,
   readingFacts,
   readingLineups,
@@ -115,18 +116,21 @@ for (const reading of ledger.readings) {
   if (!goalsHaveMinutes(reading)) {
     report.remarks.push(`${reading.matchId}: et mål mangler minutt, så hendelsene er ikke ført`);
   }
+  if (reading.eventsWithheld) {
+    report.remarks.push(`${reading.matchId}: mål og kort er holdt tilbake (${reading.eventsWithheld})`);
+  }
   for (const remark of readingRemarks(reading, ledger.names)) report.remarks.push(`${reading.matchId}: ${remark}`);
   const unplacedCards = reading.events.filter((event) => event.minute === undefined).length;
   if (plan) {
     const page = reading.page;
-    plan.note = `Lest i faksimile av ${ledger.newspaper} ${reading.issued}, side ${page}, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. `
+    plan.note = `Lest i faksimile av ${ledger.newspaper} ${reading.issued}, side ${page}, ${ledger.openAccess ? accessPhrase(true) : "med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket"}. `
       + "Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.";
     planned.push(plan);
   }
   const fieldsAdded = plan?.fields ?? [];
   const newEvents = fieldsAdded.includes("events") ? (facts.events?.length ?? 0) : 0;
   const newPlayers = reading.lineups.reduce((total, lineup) => total + (fieldsAdded.includes(`lineups.${lineup.team}`) ? lineup.starters.length + lineup.substitutes.length : 0), 0);
-  reviews.push(reviewEntry(reading, ledger.newspaper, label, fieldsAdded, newEvents, newPlayers));
+  reviews.push(reviewEntry(reading, ledger.newspaper, label, fieldsAdded, newEvents, newPlayers, ledger.openAccess));
 
   const shown = facts.events?.map((event) => `${event.minute}${event.stoppage ? `+${event.stoppage}` : ""}${event.type === "own_goal" ? " selvmål" : event.type === "penalty_goal" ? " str." : event.type === "red_card" ? " rødt" : ""} ${event.player ?? ""}`.trim());
   console.log(
@@ -167,16 +171,18 @@ if (!parsed.values.write) {
     retrievedAt: ledger.readAt,
     note: `Lest i faksimile av ${ledger.newspaper}. Bare felt som sto tomme er fylt.`,
   });
-  const reviewPath = resolve(root, "discovery", "newspaper-enrichment-reviews.yaml");
-  const current = (await readFile(reviewPath, "utf8")).split("\r\n").join("\n");
-  const temporary = `${reviewPath}.tmp`;
-  await writeFile(temporary, upsertReviews(current, reviews), "utf8");
-  await rename(temporary, reviewPath);
+  if (ledger.reviewLog) {
+    const reviewPath = resolve(root, "discovery", "newspaper-enrichment-reviews.yaml");
+    const current = (await readFile(reviewPath, "utf8")).split("\r\n").join("\n");
+    const temporary = `${reviewPath}.tmp`;
+    await writeFile(temporary, upsertReviews(current, reviews), "utf8");
+    await rename(temporary, reviewPath);
+  }
 
   const after = await loadArchive(root);
   const issues = [...after.issues, ...crossValidate(after)];
   if (issues.length > 0) {
     throw new Error(`skrev ${planned.length} kamper, men arkivet har ${issues.length} feil; se pnpm validate`);
   }
-  console.log(`Skrev ${planned.length} kampfiler og ${reviews.length} gjennomganger.`);
+  console.log(`Skrev ${planned.length} kampfiler og ${ledger.reviewLog ? reviews.length : 0} gjennomganger.`);
 }

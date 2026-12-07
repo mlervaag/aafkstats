@@ -10,11 +10,15 @@ et tekstfragment er relevant. Denne spør hva et relevant referat sier.
 
 ## Beslutning
 
-Status per 6. desember 2026: metoden virker, både på referatene arkivet alt har
-koblet og på motstanderens avis. Den er ikke godkjent for å skrive hendelser
-inn i arkivet. Det den har levert som kan brukes nå, er ni kamper der
-faksimilen sier noe annet enn arkivet, og funnet at medlemsbladenes
-resultatlister for 1960 og 1962 er feil ført inn.
+Status per 7. desember 2026: metoden virker, både på referatene arkivet alt har
+koblet og på motstanderens avis. Piloten skriver fortsatt aldri til `data/`
+selv. Det den finner, føres inn når en lesing fra faksimilen sier det samme, se
+[Ført inn i arkivet](#ført-inn-i-arkivet-faktaboksene-i-tidens-krav). Først ut
+er tretten kamper mot klubbene på Nordmøre 1982–1999.
+
+I tillegg har piloten levert ni kamper der faksimilen sier noe annet enn
+arkivet, og funnet at medlemsbladenes resultatlister for 1960 og 1962 var feil
+ført inn.
 
 To kjøringer ligger til grunn:
 
@@ -351,6 +355,61 @@ Det piloten lærte av disse avisene:
 To faktabokser er uenige med arkivets resultat, 4. august 1985 og 13. juni
 1987. De er ikke lest i faksimile.
 
+## Ført inn i arkivet: faktaboksene i Tidens Krav
+
+7. desember 2026 ble regelen for å skrive bestemt: bare tomme felt fylles, og
+målscorere føres bare der Jev og faktaboksen er enige.
+
+Fjorten av sidene piloten valgte i Tidens Krav har en faktaboks. Tretten av
+dem er lest på nytt fra utsnitt av faksimilen og ført i
+`data/discovery/facsimile-readings/tidens-krav-1982-1999.yaml`. Den
+fjortende, 12. mai 1993, er en notis uten boks. Lesefila kjøres inn med
+`pnpm ingest:nb-facsimile-ledger`, samme kommando som lesingene av
+Sunnmørsposten bruker.
+
+| | Kamper |
+|---|---|
+| Lest fra faksimile | 13 |
+| Mål ført med minutt og målscorer | 10 |
+| Mål holdt tilbake fordi Jev ikke bekreftet boksen | 2 |
+| Mål ikke ført fordi boksen mangler minuttet for ett mål | 1 |
+| Laget til klubben fra Nordmøre ført | 9 |
+| Pausestilling ny | 7 |
+| Dommer ny | 9 |
+| Tilskuertall nytt | 4 |
+
+De to kampene der målene er holdt tilbake:
+
+- **22. september 1991, Surnadal (1–1).** Jev navnga ingen målscorer i
+  referatet. Boksen skriver «1-0» for Aalesunds ledermål ved Kai Birger Myrold
+  og «1-1» for Surnadals straffemål ved Steinar Sæter.
+- **2. mai 1999, Sunndal (1–1).** Boksen har Roy M. Sunde som Aalesunds
+  målscorer. Jev navnga i tillegg Stig Arne Husby, som spilte for
+  Averøykameratene.
+
+I begge er boksen tydelig i faksimilen. Målene står i lesefila med
+`eventsWithheld` og kan føres når et menneske har sett på siden.
+
+Tre tilskuertall avviker fra arkivet og er ikke rettet: 20. juni 1984 (avisa
+800, arkivet 500), 11. august 1985 (400 mot 500) og 10. juli 1999 (303 mot
+300).
+
+Det lesingen fra faksimilen viste om faktaboksleseren i koden:
+
+- **Tallene den leste, var riktige.** Resultat, pause, tilskuere, minutter og
+  dommer stemte med faksimilen i alle tretten. Ett navn hadde en OCR-feil,
+  «Myroid» for Myrold.
+- **Den gikk glipp av deler av seks bokser.** «Tilskuere: 400» som egen linje
+  nederst leses ikke, heller ikke «500 betalende tilskuere» eller «tiiskuere»
+  når OCR-en har lest feil. Mållinjer på formen «1-0 10. min selvmål»,
+  «KFK 1-0 Jan Åge Wiik (8. min.)» og «Mål: Jonny Sørvik (9)» leses ikke
+  eller bare delvis.
+- **Stillingen skrives ikke alltid med hjemmelaget først.** 12. september
+  1982 og 22. september 1991 skriver boksen laget som scoret først. Koden
+  regner ut hvem som scoret av stillingen og ga begge ganger målene til feil
+  lag. 22. september 1991 var det grunnen til at kampen stoppet på
+  `factbox_disagrees`.
+
 ## Fasit fra faksimile
 
 De 65 sidene piloten valgte i Tidens Krav er lest på nytt fra bildet av siden.
@@ -606,6 +665,11 @@ gått gjennom det: OCR-former og selvmål måtte føres inn for hånd.
 5. Bygg spillerstall per sesong. Uten den gir personregisteret ingen forslag
    for 1945–1999, og skrivemåter som Brogstad, Brokstad og Krogstad blir ikke
    slått sammen.
-6. Avgjør om kandidatene skal skrives til et versjonert kandidatlag, slik
-   NB-discovery gjør, i stedet for bare til `.cache/`.
-7. Kjør Sunnmørsposten 1936–1999 fra en maskin i Norge.
+6. Les referatene bak de atten kampene fra Tidens Krav uten faktaboks der
+   piloten navngir målscorere, og før dem i en lesefil. Uten boks har de
+   ikke minutter, så kampfila kan ikke ta imot målene som hendelser ennå.
+7. Lær faktaboksleseren linjeformene den gikk glipp av, og at stillingen kan
+   stå med laget som scoret først.
+
+Sunnmørsposten 1936–1999 leses nå med innlogget tilgang i en egen løype, se
+[arbeidslista](research/NB_INNLOGGET_ARBEIDSLISTE.md).

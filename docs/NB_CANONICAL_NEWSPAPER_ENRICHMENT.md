@@ -47,6 +47,14 @@ laguttak med formasjon og innbyttere. Kort uten minutt og omtrentlige tilskuerta
 skriver ulikt for samme spiller, føres i `names` med formen arkivet bruker. Det er
 leserens avgjørelse, og den står synlig i fila.
 
+Tre felt gjelder motstanderens avis, som Tidens Krav. `openAccess: true` øverst i fila
+sier at avisa er åpen for alle hos NB, og styrer bare hvordan kilden omtales i kampfila.
+`reviewLog: false` lar gjennomgangsloggen stå urørt: den har én oppføring per kamp og
+følger Sunnmørsposten, og en lesing fra en annen avis ville byttet den ut.
+`eventsWithheld` på en lesing holder mål og kort ute av kampfila og sier hvorfor. Det brukes når boksen er lest, men en annen lesing av samme side ikke
+bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel. Lesingene av
+Tidens Krav er beskrevet i [JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md).
+
 Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
 kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i
 «Spillerbørsen» er en vurdering og føres aldri. Fra 2001 gir Sunnmørsposten AaFKs lag i

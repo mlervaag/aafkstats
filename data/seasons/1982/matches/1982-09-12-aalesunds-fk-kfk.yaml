@@ -10,14 +10,31 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kfk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 400
+referee: Roy Nedrud
+events:
+  - minute: 8
+    type: goal
+    team: away
+    player: Jan Åge Wiik
+  - minute: 32
+    type: goal
+    team: home
+    player: Elling Kjerstad
+  - minute: 65
+    type: goal
+    team: away
+    player: Bjørn Nordheim
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/63349becf314d4c425e90139b48e79f2?page=7
+    date: 1982-09-13
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -32,6 +49,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99103.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/63349becf314d4c425e90139b48e79f2?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1982-09-13, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

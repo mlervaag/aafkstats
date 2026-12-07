@@ -81,6 +81,12 @@ const facsimileReading = z
     refereeClub: z.string().min(1).optional(),
     events: z.array(readingEvent).default([]),
     lineups: z.array(readingLineup).default([]),
+    /**
+     * Grunnen til at mål og kort står i lesingen, men ikke føres i kampfila.
+     * Brukes når faktaboksen er lest, men en annen lesing av samme side ikke
+     * bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel.
+     */
+    eventsWithheld: z.string().min(1).max(300).optional(),
     note: z.string().min(1).max(300).optional(),
   })
   .strict();
@@ -92,6 +98,18 @@ export const facsimileReadings = z
     providerId: z.literal("nasjonalbiblioteket"),
     readAt: isoDate,
     access: z.string().min(1),
+    /**
+     * Avisa er åpen for alle hos NB, og lesingen krevde ikke innlogget tilgang.
+     * Styrer bare hvordan kilden omtales i kampfila og gjennomgangsloggen.
+     */
+    openAccess: z.boolean().default(false),
+    /**
+     * Fører gjennomgangen i `newspaper-enrichment-reviews.yaml`. Loggen har én
+     * oppføring per kamp og følger avisløypa for Sunnmørsposten. En lesing fra
+     * motstanderens avis ville byttet ut den oppføringen, så slike lesefiler
+     * setter `false`. Kampfila og lesefila bærer da provenansen alene.
+     */
+    reviewLog: z.boolean().default(true),
     /**
      * Navn skrevet ulikt for samme spiller, og formen arkivet bruker. Avgjort
      * av den som leste, ikke av maskinen, og derfor ført her der det kan sees.
