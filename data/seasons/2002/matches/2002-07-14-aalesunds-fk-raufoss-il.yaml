@@ -36,7 +36,8 @@ events:
     type: goal
     team: home
     player: Eirik Hoseth
-  - minute: 45
+  - minute: 90
+    stoppage: 3
     type: goal
     team: home
     player: Tor Hogne Aarøy
@@ -120,7 +121,22 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[4].minute
+    values:
+      - value: "45"
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 15. juli 2002, side 29, lest med OCR.
+      - value: "90+3"
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 15. juli 2002, side 15, lest i faksimile.
+    resolved: true
+    chosen: "90+3"
+    chosenProviderId: nasjonalbiblioteket
+    decision: manual
+    decidedAt: 2026-12-07
+    reason: Aarøys andre mål kan ikke ha falt før pause. Det sto 3–1 til pause, og med målet i 45. minutt hadde det stått 4–1.
+    locked: false
 tags: []
 aliases:
   rsssf: 2002-first-2002-07-14-aalesunds-fk-raufoss
