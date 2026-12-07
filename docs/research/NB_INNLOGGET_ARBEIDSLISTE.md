@@ -243,7 +243,21 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 - Spillerbørsen har innbytteren «Jan Arild Austnes» i to kamper (`2002-09-15` og `2002-10-06`).
   Arkivet kjenner bare Joakim Austnes. I Åsane-kampen er navnet ført slik avisa trykte det.
-  Det bør avklares om det er samme spiller.
+  Det bør avklares om det er samme spiller. Joakim Austnes står ikke i laget i noen av de to
+  kampene, og navnet «Jan Arild Austnes» gir rundt 400 treff i NBs aviskatalog, de fleste i
+  lokalavisa for Giske 1999–2004. Det er altså en virkelig person, ikke bare et feiltrykk.
+  Navnet er derfor ikke ført som skrivemåte for Joakim Austnes, og har ingen personfil før en
+  kilde sier hvem han er.
+- Spillerregisteret for 2001–2009: AaFKs egne spillere i laguttakene har fått personfil,
+  63 nye i alt. Skrivemåtene avisa brukte står i `names` (for eksempel «Erik Hoseth»,
+  «Frode Fagernes» og «Haraldur Freyr Guðmundsson»), slik at `pnpm data:duplicates` melder en
+  ny variant mot personfila i stedet for å la den bli en egen spiller. Former med bare
+  forbokstav i fornavnet («H. Gudmundsson») og «Anders Lie» for Andreas Lie er holdt utenfor,
+  fordi de kan treffe andre. Wikidata-ID er satt der AaFK-perioden og fødselsåret på Wikidata
+  stemmer med årene i laguttakene. «Rune Johansen» (2003–2005) er Rune Berger på Wikidata.
+  Personfilene for Herman Ekeberg, Bjørn Erik Melland og Sverre Økland bygger på verv i
+  klubben, ikke på en spillerprofil. De har ikke fått Wikidata-ID, fordi ID-en ville påstått at
+  spilleren og den ansatte er samme person uten at en kilde sier det.
 - Banene som ikke finnes i arkivet, er listet av kommandoen. Flere av dem er trolig andre
   navn på baner arkivet har, for eksempel «Alfheim stadion», «Molde Stadion» og «Lerkendal
   Idrettspark». De kan få alias. Baner som virkelig mangler, opprettes for hånd. Fra 2003
@@ -264,6 +278,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   eksempel «Mikael Öhrman» og «Michael Øhrman» (Raufoss), «Engdal» og «Engedal» (Start) og
   «Geir Ludvig» og «Geir Ludvik» Fevang (Sandefjord). Der arkivet ikke kjenner spilleren, er
   navnet ført slik det sto i hver utgave. Det bør avklares før spillerne får egne sider.
+  Personfiler er ikke svaret her: arkivet teller bare AaFKs side av laguttaket, så en
+  motstanders spiller får ingen spillerside og ingen kamper på en personfil. Variantene står
+  i kampfilene og må rettes der, med en kilde som avgjør skrivemåten.
 - `2004-10-20-aalesunds-fk-start`: boksen har Paulo dos Santos både med gult kort og med
   rødt kort i 54. minutt. Den sier ikke om det røde kom etter to gule.
 - `2004-10-31-moss-aalesunds-fk`: målrekka gir straffen til «Anders Michelsen», men Moss
