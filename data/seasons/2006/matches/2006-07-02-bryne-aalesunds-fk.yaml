@@ -10,13 +10,28 @@ competition:
 home:
   clubId: bryne
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: bryne-stadion
 neutralVenue: false
-events: []
+attendance: 2639
+referee: Roy Helge Olsen
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Dedé Anderson
+  - minute: 15
+    type: goal
+    team: home
+    player: Allan Borgvardt
+  - minute: 24
+    type: goal
+    team: home
+    player: Ronny Espedal
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/13eb46e9d62714e40a4b8f12e6a34c09?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-07-03, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

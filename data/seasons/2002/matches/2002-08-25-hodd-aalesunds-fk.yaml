@@ -10,13 +10,19 @@ competition:
 home:
   clubId: hodd
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 3249
+referee: Svein Oddvar Moen
+events:
+  - minute: 53
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +37,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b69e9c831bb50b22ae0969530c168a7?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-08-26, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

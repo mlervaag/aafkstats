@@ -10,13 +10,27 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: honefoss
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 2333
+referee: Harald Sjetne
+events:
+  - minute: 22
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 70
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 87
+    type: penalty_goal
+    team: away
+    player: Kenneth Dokken
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ad64f77bc6cb362ea9693839052bdf2f?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-08-12, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

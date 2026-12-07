@@ -10,13 +10,23 @@ competition:
 home:
   clubId: sandefjord
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 2736
+referee: Ole Kamben
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Fredrik Thorsen
+  - minute: 25
+    type: goal
+    team: home
+    player: Samuel Isaksen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +41,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/53d645b870a57d95b99eabf2e31d0c9c?page=33
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-07, side 34. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

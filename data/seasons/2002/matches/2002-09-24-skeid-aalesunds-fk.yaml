@@ -10,13 +10,24 @@ competition:
 home:
   clubId: skeid
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: bislett-stadion
 neutralVenue: false
-events: []
+attendance: 1047
+referee: Hans Chr
+events:
+  - minute: 28
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 42
+    type: goal
+    team: home
+    player: Odd Karl Stangnes
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +42,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3bf4eb40554320710839bae6a928a16?page=34
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-09-25, side 35. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "94"

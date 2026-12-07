@@ -10,13 +10,44 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: mandalskameratene
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 5176
+referee: Kjetil Sælen
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 29
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 32
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 47
+    type: goal
+    team: away
+    player: Tor Olve Fagnastøl
+  - minute: 55
+    type: goal
+    team: away
+    player: André Herfindal
+  - minute: 60
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 66
+    type: goal
+    team: home
+    player: Erlend Holm
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +62,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f274eb11e49b11776cb96602402f2878?page=32
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-05-10, side 33. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

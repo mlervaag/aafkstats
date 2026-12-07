@@ -10,13 +10,35 @@ competition:
 home:
   clubId: bryne
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 2080
+referee: Tom Harald Hagen
+events:
+  - minute: 52
+    type: goal
+    team: home
+    player: Paul Oyuga
+  - minute: 64
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 81
+    type: penalty_goal
+    team: away
+    player: Rune Johansen
+  - minute: 85
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 87
+    type: goal
+    team: away
+    player: Joakim Austnes
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +53,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3da1ddbb3f317933c19ee6b258855662?page=34
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-04, side 35. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

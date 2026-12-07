@@ -10,13 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 5147
+referee: Harald Sjetne
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 27
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 71
+    type: goal
+    team: home
+    player: Herman Ekeberg
+  - minute: 90
+    type: goal
+    team: home
+    player: Amund Skiri
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a8c67b7e0548ace7a81aabbd83b9a03?page=35
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-01, side 36. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

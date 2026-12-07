@@ -10,13 +10,39 @@ competition:
 home:
   clubId: raufoss-il
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 714
+referee: Knut Ole Myrberg
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Christian Johnsen
+  - minute: 26
+    type: goal
+    team: away
+    player: Øystein Esjeholm
+  - minute: 31
+    type: goal
+    team: home
+    player: Arild Rebne
+  - minute: 43
+    type: penalty_goal
+    team: away
+    player: Trond Fredrik Lundvigsen
+  - minute: 88
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 90
+    type: goal
+    team: home
+    player: Christian Johnsen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +57,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/84a89f29085305af290df9f357a093b7?page=31
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-04-22, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

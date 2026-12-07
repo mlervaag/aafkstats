@@ -10,13 +10,27 @@ competition:
 home:
   clubId: tromso
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 4626
+referee: Kjell Alseth
+events:
+  - minute: 27
+    type: goal
+    team: home
+    player: Bjørn Johansen
+  - minute: 81
+    type: goal
+    team: home
+    player: Ole Andreas Nilsen
+  - minute: 84
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/05a6bd7bec630a2372094ad7713fe62d?page=36
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-10-20, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "95"

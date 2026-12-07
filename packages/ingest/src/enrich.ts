@@ -53,6 +53,8 @@ export interface PlannedEnrichment {
   fields: string[];
   /** Felt der kilden er uenig med det som står, ført i `conflicts[]`. */
   conflictFields: string[];
+  /** Egen kildenote for denne kampen, når den sier mer enn kjøringens felles note. */
+  note?: string;
   apply: (target: ArchiveMatch) => void;
 }
 
@@ -254,7 +256,7 @@ export async function writeEnrichments(
       retrievedAt: provider.retrievedAt,
       fields: entry.fields,
       note: entry.fields.length > 0
-        ? provider.note
+        ? entry.note ?? provider.note
         : "Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.",
     });
     // Gjennom skjemaet før skriving: det validerer, og det legger de nye feltene
