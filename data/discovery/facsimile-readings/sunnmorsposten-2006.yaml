@@ -798,6 +798,12 @@ readings:
       - { type: yellow_card, team: away, player: Amin Askar }
       - { type: yellow_card, team: away, player: Jonas Krogstad }
     lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Haraldur Gudmundsson, Peter Werni, Mattias Nylund, Dag Roar Ørsal, Karl Oskar Fjørtoft, Amund Skiri, Lasse Olsen, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Erlend Holm, minute: 75 }
+          - { player: Bjørn Erik Melland, minute: 76 }
+          - { player: Stian Johnsen, minute: 88 }
       - team: away
         starters: [Erik Holtan, Anders Juliussen, Vidar Martinsen, Tom Reidar Haraldsen, Amin Askar, Jon André Fredriksen, Christian Michelsen, John Andreas Husøy, Tommy Edvardsen, John Muiruri, Steffen Nystrøm]
         substitutes:
@@ -805,7 +811,8 @@ readings:
           - { player: Ben Wright, minute: 62, replaced: Steffen Nystrøm }
           - { player: Aleksander Forsberg, minute: 89, replaced: Jon André Fredriksen }
     note: >-
-      AaFKs spillerbørs er ikke lest. NB stengte utgaven i to timer etter første visning.
+      AaFKs lag er hentet fra spillerbørsen, lest i et eget besøk etter at NB hadde stengt
+      utgaven i to timer. Spillerbørsen gir innbytterne med minutt, men ikke hvem de erstattet.
   - matchId: 2006-08-27-sparta-sarpsborg-aalesunds-fk
     issueId: "7c24211474678310ff6c9ef760b61e22"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20060828_124_198_1

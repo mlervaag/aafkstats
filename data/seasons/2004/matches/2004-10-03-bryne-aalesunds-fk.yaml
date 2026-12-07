@@ -20,7 +20,7 @@ neutralVenue: false
 attendance: 2080
 referee: Tom Harald Hagen
 events:
-  - minute: 51
+  - minute: 52
     type: goal
     team: home
     player: Paul Oyuga
@@ -32,7 +32,7 @@ events:
     type: penalty_goal
     team: away
     player: Rune Johansen
-  - minute: 85
+  - minute: 84
     type: goal
     team: away
     player: Joakim Austnes
@@ -117,7 +117,13 @@ providers:
     retrievedAt: 2026-12-07
     fields:
       - events
-    note: Lest i faksimile av Jærbladet 2004-10-04, side 15, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
+    note: Lest i faksimile av Jærbladet 2004-10-04, side 15, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29ed79a3ebe490dae9656443b7b31c56?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Rogalands Avis 2004-10-04, side 27, som fjerde kilde for målminuttene der Dagsavisen, Sunnmørsposten og Jærbladet er uenige. Den har også 65. og 88. minutt og Austnes som scorer av 1–4-målet, som arkivet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -132,13 +138,13 @@ conflicts:
       - value: 51
         providerId: nasjonalbiblioteket
         note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
-    resolved: true
-    chosen: 51
-    chosenProviderId: nasjonalbiblioteket
-    decision: independent_source
-    decidedAt: 2026-12-07
-    reason: Sunnmørsposten og Jærbladet har 51. minutt, Dagsavisen 52.
+      - value: 52
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Rogalands Avis 4. oktober 2004, side 27.
+    resolved: false
+    decision: unresolved
     locked: false
+    note: Dagsavisen og Rogalands Avis har 52. minutt, Sunnmørsposten og Jærbladet 51. Arkivet bruker verdien som sto der først. Sunnmørsposten, Jærbladet og Rogalands Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].minute
     values:
       - value: 64
@@ -157,6 +163,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Jærbladet har 65. minutt, Dagsavisen 64.
     locked: false
+    note: Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[4].minute
     values:
       - value: 87
@@ -175,6 +182,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Jærbladet har 88. minutt, Dagsavisen 87.
     locked: false
+    note: Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[4].player
     values:
       - value: Joakim Austnes
@@ -193,6 +201,29 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Dagsavisen og Jærbladet gir 1–4-målet til Joakim Austnes. Sunnmørsposten er alene om Trond Fredriksen, og arkivet beholder Austnes.
     locked: false
+    note: Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[3].minute
+    values:
+      - value: 85
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 84
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 83
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+      - value: 84
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Rogalands Avis 4. oktober 2004, side 27.
+    resolved: true
+    chosen: 84
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Rogalands Avis har 84. minutt. Dagsavisen har 85 og Jærbladet 83, så ingen annen verdi har mer enn én avis bak seg.
+    locked: false
+    note: Sunnmørsposten, Jærbladet og Rogalands Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-03-bryne-aalesunds-fk

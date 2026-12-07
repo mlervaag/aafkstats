@@ -100,7 +100,22 @@ providers:
     note: Lest i faksimile av Sunnmørsposten 2004-06-10, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[2].minute
+    values:
+      - value: 67
+        providerId: rsssf
+        note: Rundestatistikken for norsk cup 2004 hos RSSSF.
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 10. juni 2004, side 24.
+      - value: 66
+        providerId: nasjonalbiblioteket
+        note: "Faktaboksen i Glåmdalen 10. juni 2004, side 24: https://www.nb.no/items/7d58a94ca6935702ba68232dc2d789d0?page=23"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Tre kilder har tre ulike minutter for Brodtkorbs mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Glåmdalen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-cup-2004-06-09-kongsvinger-aalesunds-fk

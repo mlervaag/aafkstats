@@ -98,13 +98,28 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-08-04, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd1107d84bdf40188b4fd4977c673482?page=20
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:
       - venueId
       - attendance
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 67 Espen Olsen (b), 78 Lasse Olsen (h)
+        providerId: rsssf
+      - value: 67 Espen Olsen (b), 78 str. Lasse Olsen (h)
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-08-03-aalesunds-fk-hamarkameratene
