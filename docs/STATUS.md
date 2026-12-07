@@ -75,12 +75,18 @@ og det som ble gjort etterpå står i
   fem kamper. Før 2001 er det fortsatt nesten bare resultater.
 - 42 sesonger er komplette. Før 1982 har arkivet rundt en tredel av seriekampene
   sluttabellene sier ble spilt.
-- Nasjonalbibliotekets API gir ikke lenger tekst rundt et søketreff. Avisløypa for
-  Sunnmørsposten står derfor stille; se
-  [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). Åpne
-  riksaviser kan fortsatt leses, og det er veien videre for 1982–2000.
-- 40 uavgjorte kildekonflikter om tilskuertall og dommer fra berikelsene venter på en
-  avgjørelse, i tillegg til dem kontrollen av medlemsbladene førte.
+- Nasjonalbibliotekets API gir ikke lenger tekst rundt et søketreff, så den maskinelle
+  avisløypa for Sunnmørsposten står stille; se
+  [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
+  leses avisa i faksimile med innlogget tilgang: 2000–2004 og 2007 er ført, 2005, 2006 og
+  2008 ligger i åpne PR-er. Åpne riksaviser kan fortsatt leses maskinelt.
+- 38 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
+  Dagsavisens resultatboks som tredje kilde. Det er et avgrenset unntak fra regelen under om
+  at maskinen ikke avgjør konflikter, og hver avgjørelse sier at den er maskinell.
+- Norgesserien 1937–1948 er egen konkurranse på nivå 1, ført på sluttåret. Seriekampene
+  1949–1962 står fortsatt på kalenderåret, mens tabellene står på sluttåret.
+- Gjennomgangen av arbeidet 7. desember, med det som bør rettes i arbeidsmåten, står i
+  kapittel 15 i evalueringen.
 
 ## Hva vi bevisst ikke gjør
 

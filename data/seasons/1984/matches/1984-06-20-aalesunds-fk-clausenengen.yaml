@@ -104,6 +104,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Tidens Krav 1984-06-21, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1c8a45acc4c18fb85246de91512cc41?page=7
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1984
     page: "16"
@@ -121,7 +126,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/482f1beb789a1fca2d835a3f8b6c83b3?page=9
+      - value: 800
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/f1c8a45acc4c18fb85246de91512cc41?page=7"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1984-cup-1984-06-20-aalesunds-fk-clausenengen

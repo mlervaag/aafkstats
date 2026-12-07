@@ -113,6 +113,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-07-15, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"
@@ -127,16 +132,28 @@ conflicts:
       - value: "45"
         providerId: nasjonalbiblioteket
         note: Resultatboksen i Dagsavisen 15. juli 2002, side 29, lest med OCR.
-      - value: "90+3"
+      - value: 90+3
         providerId: nasjonalbiblioteket
         note: Sunnmørsposten 15. juli 2002, side 15, lest i faksimile.
     resolved: true
-    chosen: "90+3"
+    chosen: 90+3
     chosenProviderId: nasjonalbiblioteket
     decision: manual
     decidedAt: 2026-12-07
     reason: Aarøys andre mål kan ikke ha falt før pause. Det sto 3–1 til pause, og med målet i 45. minutt hadde det stått 4–1.
     locked: false
+  - field: referee
+    values:
+      - value: Bjørn Gunnar Sælen
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/62944e8c39aea2a1a486754a8c1d90c2?page=28
+      - value: Bjørn Helge Sælen
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-first-2002-07-14-aalesunds-fk-raufoss
