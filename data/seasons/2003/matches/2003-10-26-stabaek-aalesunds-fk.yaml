@@ -18,6 +18,7 @@ away:
 venueId: nadderud-stadion
 neutralVenue: false
 attendance: 5231
+referee: Espen Berntsen
 events:
   - minute: 27
     type: goal
@@ -35,7 +36,46 @@ events:
     type: goal
     team: home
     player: Samir Fazlagic
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Inge André Olsen
+      - Mike Kjølø
+      - André Muri
+      - Christian Holter
+      - Stian Ohr
+      - Martin Andresen
+      - Tommy Stenersen
+      - Tom Stenvoll
+      - Thomas Finstad
+      - Peter Sand
+    subs:
+      - Samir Fazlagic
+      - Mads Clausen
+      - Branimir Poljac
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Nils Ottar Sandø
+      - Rune Johansen
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/944f5bdefa04321724c1545c694518c2?page=14
+    date: 2003-10-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -59,6 +99,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/944f5bdefa04321724c1545c694518c2?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-10-27, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

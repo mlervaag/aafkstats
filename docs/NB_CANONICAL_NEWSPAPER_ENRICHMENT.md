@@ -67,10 +67,18 @@ spillerbørsen og motstanderens i boksen:
   spillere» skiller de elleve som startet fra innbytterne. Står innbytteren øverst i
   en ny spalte, eller uten parentes, er det uklart hvem han erstattet, og bare minuttet
   føres.
+- 2003: innbytteren har egen rad i spillerbørsen, med minuttet han kom inn og hvem han
+  erstattet («Inn 69. min. for Skumawitz»). Står det hvor lenge han spilte («Spilte 28
+  minutter for Sandø»), regnes minuttet fra 90, her 62. «Etter pause» eller 45 minutter
+  gir 46. Motstanderens innbyttere står i boksen som «(Navn fra NN.)» etter spilleren de
+  erstattet.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
-  tilleggstid for innbyttere og kampfila skriver 90+2, ikke 92.
+  tilleggstid for innbyttere og kampfila skriver 90+2, ikke 92. Det samme gjelder «på
+  overtid».
+- En pausestilling som ikke går opp med målrekka, føres ikke. Et straffespark som ble
+  reddet eller gikk utenfor, føres bare i `note` når minuttet mangler.
 
 ```bash
 pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2000.yaml
@@ -86,7 +94,8 @@ referatet fra `externalReports` og fører gjennomgangen i
 listet. En berikelse oppretter ikke baner.
 
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
-fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM. For Velledalen/Ringen–AaFK
+fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, og 2003 (alle 31 kamper)
+i Tippeligaen og NM. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

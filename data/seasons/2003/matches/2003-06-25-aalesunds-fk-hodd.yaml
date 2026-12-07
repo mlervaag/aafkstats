@@ -18,6 +18,7 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 attendance: 2338
+referee: Tommy Skjerven
 events:
   - minute: 15
     type: goal
@@ -43,7 +44,47 @@ events:
     type: penalty_goal
     team: away
     player: Tommy Sylte
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Erlend Holm
+      - Trond Fredriksen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Rune Johansen
+      - Frode Fagermo
+      - Jonny Hansen
+  away:
+    formation: 4-4-2
+    starters:
+      - Lars Ivar Moldskred
+      - Cato Eiksund Rogne
+      - Georg Aursnes
+      - Øyvind Halkjelsvik
+      - Henning Nygård
+      - Sindre Eid
+      - André Nevstad
+      - Tommy Sylte
+      - Jan Egil Tryggestad
+      - Magnus Myklebust
+      - Geir Televik
+    subs:
+      - Mads André Værnes
+      - Dag Roar Ørsal
+      - Stig Haugland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/05362f7130d21fbd211acf0c85e71549?page=19
+    date: 2003-06-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Cup.html
@@ -67,6 +108,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/05362f7130d21fbd211acf0c85e71549?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-06-26, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

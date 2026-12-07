@@ -18,6 +18,7 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 attendance: 7905
+referee: Stig Rune Krokdal
 events:
   - minute: 4
     type: goal
@@ -27,7 +28,46 @@ events:
     type: goal
     team: away
     player: David Hanssen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Frode Fagermo
+      - Paulo dos Santos
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Adam Skumawitz
+      - Morten Moldskred
+      - Nils Ottar Sandø
+  away:
+    formation: 4-4-2
+    starters:
+      - Øyvind Bolthof
+      - Ronny Døhli
+      - Erik Hagen
+      - Kjetil Wæhler
+      - Tom Henning Hovi
+      - Stian Ohr
+      - Pa-Modou Kah
+      - Kjetil Rekdal
+      - David Hanssen
+      - Freddy dos Santos
+      - Tobias Grahn
+    subs:
+      - Thomas Holm
+      - Ardian Gashi
+      - Jonas Krogstad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/257fbbf3680ce18fb11e6e4d7ba2a142?page=14
+    date: 2003-08-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -51,6 +91,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/257fbbf3680ce18fb11e6e4d7ba2a142?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-08-04, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

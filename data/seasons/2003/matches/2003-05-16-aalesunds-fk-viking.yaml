@@ -18,6 +18,7 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 attendance: 6901
+referee: Kjell Alseth
 events:
   - minute: 31
     type: goal
@@ -27,7 +28,44 @@ events:
     type: goal
     team: away
     player: Tom Sanne
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Eirik Hoseth
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Morten Moldskred
+      - Marius Aam
+  away:
+    formation: 4-4-2
+    starters:
+      - Frode Olsen
+      - Bjørn Dahl
+      - Toni Kuivasto
+      - Brede Paulsen Hangeland
+      - Thomas Pereira
+      - Tom Sanne
+      - Kristian Sørli
+      - Trygve Nygaard
+      - Peter Kopteff
+      - Erik Nevland
+      - Bjørn Berland
+    subs:
+      - Bjarte Lunde Aarsheim
+      - Hannes Sigurdsson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d5078d3c3124d373f8046f5e061b140d?page=16
+    date: 2003-05-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -51,6 +89,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5078d3c3124d373f8046f5e061b140d?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-05-19, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"
