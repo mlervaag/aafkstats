@@ -1,0 +1,343 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1982.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen i 1982 står over referatet og gir resultat og pause, bane, tilskuere, mål med
+# stilling og minutt («Mål: 1–0 Harald Thorsen (60)»), dommer med klubb og kort. Den gir
+# ikke laguttak. «Ca. 2000 tilskuere» føres som omtrentlig tall.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1982.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Boksen fra Krohnsminde skriver «Jon Helge», de andre «John Helge».
+  Jon Helge Aam: John Helge Aam
+  # Tidens Krav skriver ham Olav Thorvaldsen i 1985 og 1986.
+  Olav Torvaldsen: Olav Thorvaldsen
+readings:
+  - matchId: 1982-05-02-aalesunds-fk-steinkjer
+    issueId: "1ee913e82809210c87ce8ad582f37dbe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820503_100_99_1
+    issued: 1982-05-03
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 2000
+    referee: Per Berge
+    refereeClub: Goma
+    events:
+      - { minute: 60, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 79, type: penalty_goal, team: away, player: Joar Vaadal }
+      - { type: yellow_card, team: away, player: Bjørn Johnsen }
+  - matchId: 1982-04-25-hodd-aalesunds-fk
+    issueId: "e59945b6ba0cb34aa13e406605d16767"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820426_100_94_1
+    issued: 1982-04-26
+    page: 7
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Høddvoll
+    attendance: 1500
+    referee: Steinar Aas
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 21, type: penalty_goal, team: home, player: Otto Sundgot }
+      - { minute: 35, type: goal, team: away, player: Arild Holm }
+      - { minute: 58, type: goal, team: home, player: Jan Arild Roppen }
+      - { minute: 87, type: goal, team: away, player: Stig Kavli }
+      - { type: yellow_card, team: away, player: Bjørn Andersen }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+  - matchId: 1982-05-09-mo-il-aalesunds-fk
+    issueId: "b41171c3f2c8672dca592f915f4b89ae"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820510_100_106_1
+    issued: 1982-05-10
+    page: 10
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Sagbakken stadion
+    referee: Steinar Aas
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 17, type: penalty_goal, team: home, player: Jarle Råum }
+      - { minute: 58, type: goal, team: home, player: Jarle Råum }
+      - { minute: 66, type: goal, team: away, player: Arild Holm }
+      - { type: yellow_card, team: home, player: Sverre Vågan }
+    note: Dommeren står som «Steinar Ås» og er ført som Steinar Aas, slik arkivet og boksen fra Høddvoll skriver ham.
+  - matchId: 1982-05-20-vidar-aalesunds-fk
+    issueId: "52aebfc1462238ea836ffdd7e523ac5e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820521_100_114_1
+    issued: 1982-05-21
+    page: 7
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Stavanger stadion
+    attendanceApprox: 400
+    referee: Hans Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 65, type: penalty_goal, team: home, player: Geir Lunde }
+      - { minute: 72, type: goal, team: away, player: Stig Kavli }
+      - { minute: 75, type: goal, team: away, player: Stig Kavli }
+  - matchId: 1982-05-23-aalesunds-fk-vard-haugesund
+    issueId: "9dd371bd58a91575a5bd3a3a833721ee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820524_100_116_1
+    issued: 1982-05-24
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 1500
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 62, type: goal, team: home, player: Bjørn Andersen }
+  - matchId: 1982-05-27-hareid-aalesunds-fk
+    issueId: "966ce31513194bf1a20a31f2c08f943a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820528_100_120_1
+    issued: 1982-05-28
+    page: 9
+    printed: { home: 0, away: 3 }
+    venue: Hareid stadion
+    attendanceApprox: 400
+    referee: Oddmund Kaldhussæther
+    refereeClub: Blindheim
+    events:
+      - { minute: 41, type: goal, team: away, player: Stig Kavli }
+      - { minute: 54, type: goal, team: away, player: Stig Kavli }
+      - { minute: 79, type: goal, team: away, player: John Helge Aam }
+    note: >-
+      Boksen trykker pausen som 0–2, men målrekka har bare ett mål før pause (41 og 54). Pausen
+      er ikke ført.
+  - matchId: 1982-06-13-aalesunds-fk-sk-brann
+    issueId: "8d3978ac24526910bb40b3d5c75b4b85"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820614_100_133_1
+    issued: 1982-06-14
+    page: 8
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 3000
+    referee: Torbjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 22, type: goal, team: away, player: Finn Krogh }
+      - { minute: 35, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 44, type: goal, team: home, player: Stan Williams }
+      - { minute: 64, type: goal, team: away, player: Geir Austvik }
+      - { type: yellow_card, team: home, player: Torgeir Skauvik }
+      - { type: yellow_card, team: home, player: John Helge Aam }
+      - { type: yellow_card, team: away, player: Ingvar Dalhaug }
+  - matchId: 1982-06-20-haugar-aalesunds-fk
+    issueId: "d57b43b3b55b7be5bde55fe7741522ea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820621_100_139_1
+    issued: 1982-06-21
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Haugesund stadion
+    attendance: 929
+    referee: Hans Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 25, type: goal, team: home, player: Peter Osborne }
+      - { minute: 58, type: goal, team: home, player: Peter Osborne }
+    note: Banen står i referatet, ikke i boksen. Dommeren står som «Hans O. Instefjord» og er skrevet fullt ut som i boksen fra Vidar–AaFK.
+  - matchId: 1982-06-23-aalesunds-fk-skarbovik
+    issueId: "e3f2f0b21086319bfd0c1d6a6e77a077"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820624_100_142_1
+    issued: 1982-06-24
+    page: 8
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra
+    attendanceApprox: 400
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 2, type: goal, team: away, player: Helge Skuseth }
+      - { minute: 42, type: penalty_goal, team: away, player: Bjørn Solvåg }
+    note: Boksen kaller Skarbøvik «SIF». Kampen er 2. runde i NM.
+  - matchId: 1982-08-08-steinkjer-aalesunds-fk
+    issueId: "3ef7ef99bf971c17e9acd6f571141368"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820809_100_180_1
+    issued: 1982-08-09
+    page: 8
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Guldbergaunet stadion
+    attendanceApprox: 1500
+    referee: Jan Gunnar Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 4, type: goal, team: home, player: Jan Ola Ertsås }
+      - { minute: 27, type: goal, team: home, player: Dag Granamo }
+      - { minute: 42, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 52, type: goal, team: home, player: Bjørn Johnsen }
+      - { minute: 71, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 90, stoppage: 1, printedMinute: "91", type: goal, team: home, player: Joar Vaadal }
+      - { type: yellow_card, team: home, player: Geir Mediås }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+      - { type: yellow_card, team: away, player: Eyvind Syversen }
+    note: >-
+      Referatet kaller kampen «lørdagens storkamp», altså 7. august. Arkivet har 8. august.
+      Datoen er ikke endret.
+  - matchId: 1982-08-15-aalesunds-fk-mo-il
+    issueId: "7b120d97b3f9818ad918e7daf9e6ee9f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820816_100_186_1
+    issued: 1982-08-16
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 1500
+    referee: Frank Skadal
+    refereeClub: Brann
+    events:
+      - { minute: 10, type: goal, team: home, player: Harald Thorsen }
+  - matchId: 1982-08-22-varegg-fotball-men-aalesunds-fk
+    issueId: "2a35ee1fad65356e4a9b1153dc8c7455"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820823_100_192_1
+    issued: 1982-08-23
+    page: 9
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    venue: Krohnsminde
+    attendance: 600
+    referee: Dag Tallaksen
+    refereeClub: Torridal
+    events:
+      - { minute: 7, type: goal, team: home, player: Atle Hellesø }
+      - { minute: 38, type: goal, team: home, player: Trond Totland }
+      - { minute: 41, type: goal, team: home, player: Trond Totland }
+      - { minute: 90, type: goal, team: away, player: Jarle Myking }
+      - { type: yellow_card, team: away, player: Jon Helge Aam }
+    note: Boksen er delt over to spalter. Resultat, bane og mål står i den første, dommer, kort og tilskuere i den neste.
+  - matchId: 1982-08-29-aalesunds-fk-vidar
+    issueId: "394e531e90677286930491f23b501865"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820830_100_198_1
+    issued: 1982-08-30
+    page: 8
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendanceApprox: 1000
+    referee: Per Berge
+    refereeClub: Kristiansund FK
+    events:
+      - { minute: 17, type: goal, team: away, player: Jan Fjetland }
+      - { minute: 67, type: goal, team: away, player: Jan Fjetland }
+      - { minute: 86, type: goal, team: away, player: Jan Fjetland }
+    note: Dommeren Per Berge står med klubben Goma i boksen fra 3. mai og Kristiansund FK her.
+  - matchId: 1982-09-04-vard-haugesund-aalesunds-fk
+    issueId: "6e370ae70b7e1d960dfbf19260007397"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820906_100_204_1
+    issued: 1982-09-06
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Haugesund stadion
+    attendance: 802
+    referee: Hans Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 45, type: goal, team: home, player: Egil Severeide }
+      - { minute: 59, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 90, type: goal, team: home, player: Egil Severeide }
+      - { type: yellow_card, team: home, player: Martin Chiveres }
+    note: >-
+      Banen står i referatet. Vinnermålet står som 90 min. i boksen og «på overtid» i referatet,
+      uten tilleggstid. Dommeren står som «Indstefjord».
+  - matchId: 1982-09-19-sunndal-aalesunds-fk
+    issueId: "587f9485217a8c6628993b6edc6d2bab"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820920_100_216_1
+    issued: 1982-09-20
+    page: 9
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    attendanceApprox: 600
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 25, type: goal, team: home, player: Roald Nygård }
+      - { minute: 40, type: goal, team: home, player: Olav Torvaldsen }
+      - { minute: 45, type: own_goal, team: away }
+      - { type: yellow_card, team: home, player: Johnny Sørvik }
+    note: Selvmålet i 45. minutt står uten navn («Sjølmål»), og stillingen er trykt «1–2».
+  - matchId: 1982-09-26-sk-brann-aalesunds-fk
+    issueId: "5872306a0352d1667afcffb5bf335365"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820927_100_222_1
+    issued: 1982-09-27
+    page: 7
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Brann stadion
+    attendance: 6000
+    referee: Dag Tallaksen
+    refereeClub: Torridal
+    events:
+      - { minute: 60, type: goal, team: home, player: Ingvar Dalhaug }
+  - matchId: 1982-10-03-aalesunds-fk-haugar
+    issueId: "10c2dbf7e7c4f297e13eb7b8593f92dd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19821004_100_228_1
+    issued: 1982-10-04
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 1400
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 11, type: goal, team: home, player: Stig Kavli }
+      - { minute: 44, type: goal, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Peter Osborne }
+      - { type: yellow_card, team: away, player: Pål Schiefloe }
+      - { type: yellow_card, team: home, player: Steinar Krøvel }
+  - matchId: 1982-10-10-kopervik-3-aalesunds-fk
+    issueId: "d32894d87691af4a52fc71bae209631f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19821011_100_234_1
+    issued: 1982-10-11
+    page: 7
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Åsebøen
+    attendanceApprox: 400
+    referee: Birger Olsen
+    refereeClub: Viking
+    events:
+      - { minute: 2, type: goal, team: home, player: Rune Kristiansen }
+      - { minute: 51, type: goal, team: away, player: Stan Williams }
+      - { minute: 81, type: goal, team: away, player: Harald Thorsen }
+      - { type: yellow_card, team: home, player: Rune Kristiansen }
+      - { type: yellow_card, team: away, player: John Helge Aam }
+      - { type: yellow_card, team: away, player: Harald Thorsen }
+  - matchId: 1982-06-06-aalesunds-fk-sunndal
+    issueId: "7db830a5c5e4d98347f84b31a72acfb1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820607_100_127_1
+    issued: 1982-06-07
+    page: 7
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 1500
+    referee: Jonny Taule
+    refereeClub: Brann
+    events:
+      - { type: yellow_card, team: away, player: Gunnar Furu }
+    note: Banen står i referatet, ikke i boksen.
+  - matchId: 1982-06-26-aalesunds-fk-kopervik-3
+    issueId: "ce8d34376587b0846c0cd2db1f9bbf60"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820628_100_145_1
+    issued: 1982-06-28
+    page: 8
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra
+    referee: Jan Gunnar Kvam
+    note: Ingen faktaboks, bare referat. Bane og dommer står i referatet, som skriver «Jan G. Kvam»; fornavnet følger boksen fra Steinkjer–ÅFK samme høst.

@@ -9,6 +9,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
+| 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter). KFK-kampene står fra Tidens Krav og er ikke lest |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -154,6 +155,19 @@ Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere m
 Pimpong 81 eller 83), `2007-09-02` Lyn (tre mål) og `2007-09-30` Tromsø (tre mål). Slike
 forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde avgjør.
 
+### 1982
+
+Sunnmørsposten i 1982 har en kort faktaboks under tittelen, uten laguttak. Tilskuertall
+som «ca. 2000» er ikke ført som tilskuertall, bare i lesingen.
+
+- `1982-08-08-steinkjer-aalesunds-fk`: referatet sier at kampen ble spilt lørdag, altså
+  7. august. Arkivet har 8. august. Datoen er ikke endret.
+- `1982-05-27-hareid-aalesunds-fk` (NM): boksen trykker pause 0–2, men målrekka har bare
+  ett mål før pause (41. minutt). Pausen er ikke ført.
+- `1982-06-26-aalesunds-fk-kopervik-3`: ingen faktaboks. Bane og dommer er lest av
+  referatet, som skriver «Jan G. Kvam». Fornavnet følger boksen fra Steinkjer–AaFK.
+- Dommer Per Berge står med Goma som klubb i mai og Kristiansund FK i august.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -278,7 +292,8 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   «Sykkylven kunstgras» og «Volda Stadion». 2008 ga ingen nye. «Åråsen stadion» var
   tvetydig så lenge arkivet hadde banen under flere ID-er. Etter sammenslåingen fikk
   `2008-06-08-lillestrom-aalesunds-fk` bane fra avisa. Fra 2009 kom «Telenor Arena» og
-  «Brattvåg stadion». Telenor Arena er trolig `fornebu-arena`.
+  «Brattvåg stadion». Telenor Arena er trolig `fornebu-arena`. Fra 1982 kom «Sagbakken stadion» (Mo),
+  «Guldbergaunet stadion» (Steinkjer), «Krohnsminde» og «Åsebøen» (Kopervik) til.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -329,7 +344,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

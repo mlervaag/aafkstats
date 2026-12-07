@@ -15,8 +15,19 @@ away:
   clubId: haugar
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1400
+referee: Arild Ødegård
+events:
+  - minute: 11
+    type: goal
+    team: home
+    player: Stig Kavli
+  - minute: 44
+    type: goal
+    team: home
+    player: Harald Thorsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/10c2dbf7e7c4f297e13eb7b8593f92dd?page=8
@@ -44,13 +55,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99122"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/10c2dbf7e7c4f297e13eb7b8593f92dd?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1982-10-04, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19821004-10c2dbf7e7c4f297e13eb7b8593f92dd
     page: "9"
@@ -61,5 +72,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1400
-referee: Arild Ødegård
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99122"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
