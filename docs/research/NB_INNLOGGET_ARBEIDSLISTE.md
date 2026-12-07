@@ -84,10 +84,10 @@ Skrivemåter der arkivet og avisa er uenige:
   begge gangene.
 - `2007-06-13-volda-aalesunds-fk`: dommer «Helge Roar Åndal» eller «Aandal».
 
-Arkivet skriver noen 2005-spillere ulikt fra kamp til kamp: «Paolo dos Santos»
-(`2005-05-29`) mot «Paulo dos Santos» ellers, «Oliver Occean» (`2005-07-31`) mot «Olivier
-Occean», og «Haraldur Freyr Guðmundsson» og «Abdoulaye Mbaye» (`2005-05-11`) mot «Haraldur
-Gudmundsson» og «Abdoulaye M'Baye». Lesingen bruker den siste formen i hvert par.
+Arkivet skriver noen 2005-spillere ulikt fra kamp til kamp: «Oliver Occean» (`2005-07-31`)
+mot «Olivier Occean», og «Haraldur Freyr Guðmundsson» og «Abdoulaye Mbaye» (`2005-05-11`)
+mot «Haraldur Gudmundsson» og «Abdoulaye M'Baye». Lesingen bruker den siste formen i hvert
+par.
 
 Tilskuere: `2001-06-10-aalesunds-fk-kjelsas` har 800 i arkivet, 703 hos avisa.
 `2001-07-15-byasen-aalesunds-fk` har 130 i arkivet, 120 hos avisa.

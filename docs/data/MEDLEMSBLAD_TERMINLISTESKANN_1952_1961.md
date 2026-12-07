@@ -66,6 +66,12 @@ Sjekkpunkt 2 i runbookens kapittel 8 svikter for begge. En planlagt kamp kan ha
 blitt byttet eller flyttet, og det kan ikke avgjøres fra terminlisten alene.
 Ingen kildepåstander er endret.
 
+**Oppdatert 7. desember 2026:** Begge er avklart og kanonisert. Påstandene fra
+side 69 som sa borte, er trukket, og resultatlisten på side 60 sier hjemme for
+begge. Clausenengen ble spilt på Aksla stadion 29. mai. Skarbøvik-kampen ble
+avlyst 1. mai og spilt torsdag 19. mai. Begge datoene er fra Tidens Krav, se
+[medlemsbladene kontrollert mot faksimile](MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md#radene-fra-1959-og-1960-søkt-opp-i-tidens-krav).
+
 ## 4. 1955 var allerede løst, og bedre
 
 Vårterminlisten for 1955 (s. 11) oppgir 8/5 AaFK–Langevåg, 15/5 Rollon–AaFK,

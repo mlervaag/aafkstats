@@ -21,6 +21,9 @@ menneske har ikke kontrollert lesingen.
 - **Fjorten av de tjueni radene fra resultatlisten i bladet for 1959 var ført
   med feil resultat.** Alle er rettet. Se
   [Radene fra 1959 rettet](#radene-fra-1959-rettet).
+- **Fjorten seriekamper fra 1959 og 1960 er nye,** datert fra Tidens Krav og
+  koblet til 27 kildepåstander. Se
+  [Radene fra 1959 og 1960 søkt opp i Tidens Krav](#radene-fra-1959-og-1960-søkt-opp-i-tidens-krav).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -338,10 +341,100 @@ ble rettet.
 - De tretten rettede radene har ingen gyldig hypotese i avisløypa og må søkes
   opp på nytt før de kan bli kamper.
 
+## Radene fra 1959 og 1960 søkt opp i Tidens Krav
+
+Tidens Krav i Kristiansund er åpen for alle hos Nasjonalbiblioteket, også for
+1959 og 1960. Avisa dekket hele landsdelsserien for Møre og Romsdal.
+Mandagsutgavene i begge sesongene er skannet maskinelt etter Ålesund og et
+resultat, og hver kamp er lest i faksimile 7. desember 2026. Sunnmørsposten er
+ikke brukt.
+
+**Fjorten seriekamper er nye.** Hver av dem har en spilledag som står i avisa,
+enten som «i går», «lørdag» eller «torsdag» i referatet eller som
+«søndagens seriekamp». Bare dato fra resultatspalten er ikke nok. Spalten i
+mandagsavisa dekker hele helga, og 6. august 1960 viser at en kamp uten
+merke i spalten kan være spilt lørdag.
+
+| Dato | Kamp | Resultat | Tidens Krav | Mer fra avisa |
+|---|---|---|---|---|
+| 1959-08-02 | KFK–AaFK | 1–2 | 3.8.1959 s. 2 | |
+| 1959-08-11 | AaFK–Langevåg | 1–0 | 12.8.1959 s. 5 | Tirsdag |
+| 1959-08-16 | Clausenengen–AaFK | 0–2 | 17.8.1959 s. 2 | 0–1 ved pause |
+| 1959-08-23 | AaFK–Molde | 0–0 | 24.8.1959 s. 2 | Aksla stadion |
+| 1959-08-30 | AaFK–Braatt | 4–1 | 31.8.1959 s. 2 | Aksla stadion, 1400 tilskuere |
+| 1959-09-27 | AaFK–KFK | 1–5 | 28.9.1959 s. 6 | Aksla stadion |
+| 1959-10-04 | Langevåg–AaFK | 1–4 | 5.10.1959 s. 2 | 1–2 ved pause |
+| 1960-05-19 | AaFK–Skarbøvik | 3–2 | 20.5.1960 s. 8 | Torsdag, Aksla stadion, 0–0 ved pause |
+| 1960-05-29 | AaFK–Clausenengen | 1–1 | 30.5.1960 s. 4 | Aksla stadion |
+| 1960-07-31 | Framtid–AaFK | 0–2 | 1.8.1960 s. 2 | Surnadal, 0–2 ved pause |
+| 1960-08-06 | AaFK–Molde | 2–0 | 8.8.1960 s. 5 | Lørdag, Aksla stadion |
+| 1960-09-11 | Braatt–AaFK | 1–0 | 12.9.1960 s. 5 | 0–0 ved pause |
+| 1960-10-09 | Molde–AaFK | 1–1 | 10.10.1960 s. 6 | Molde stadion |
+| 1960-10-16 | AaFK–Hødd | 1–2 | 17.10.1960 s. 8 | Aksla stadion, utsatt fra 25. september |
+
+- **Avisa og medlemsbladet er enige om alle fjorten resultatene.** To av dem,
+  Braatt 4–1 og KFK 1–5, er rader fra 1959 som ble rettet. Den tredje rettede
+  seriekampen, Hødd 3–0, står også i avisa, men er ikke kanonisert, se under.
+- **27 kildepåstander er koblet:** sju fra 1959-bladet, sju fra 1960-bladet og
+  tretten fra 1965-bladet. Bare tomme felt er fylt, så ingen unntak trengs. I
+  statusrapporten for avisløypa venter 548 påstander på visuell kontroll, mot
+  561 før. Fire kandidatlister er tatt ut av søkeloggen
+  `nb-dateless-discovery-1955-1959.yaml`, fordi påstandene nå er koblet. Tre
+  står igjen.
+- **Kampen mot Skarbøvik våren 1960 ble flyttet.** Begge terminlistene satte
+  den opp som hjemmekamp 1. mai eller 30. april. Tidens Krav 2.5.1960 melder
+  den avlyst, og den ble spilt torsdag 19. mai. Det forklarer hvorfor den ikke
+  ble kanonisert fra terminlisten i [terminlisteskannet](MEDLEMSBLAD_TERMINLISTESKANN_1952_1961.md).
+- **Ålesund–Molde 6. august 1960 har ikke pausestilling.** Referatet sier både
+  «ett mål i hver omgang» og at Ålesund økte til 2–0 i det 40. minutt.
+- **To hjemmemerker er avklart.** 1960-lista fører høstkampen mot Molde uten
+  stjerne, 1965-lista med. Avisa har kampen på Molde stadion. 1960-lista fører
+  høstkampen mot Braatt med stjerne, 1965-lista uten. Avisa har den i
+  Kristiansund. Påstandene har ikke felt for hjemme og borte, så ingenting er
+  endret i dem.
+
+**To av de tre avvikene mellom 1960- og 1965-listen er avklart:**
+
+- **Skarbøvik, ikke Spjelkavik.** Tidens Krav 20.5.1960 har Ålesund–Skarbøvik
+  3–2. Spjelkavik var ikke med i serien. Påstanden fra 1960-bladet er koblet
+  til kampen. Raden i 1965-bladet er feil, og den kan bare rettes med et
+  godkjent unntak.
+- **Framtid 5–1, ikke 5–0.** Tidens Krav 3.10.1960 s. 8 har Ålesund–Framtid
+  5–1, og referatet nevner det femte målet. Tabellen etter kampen,
+  sju kamper og 16–8 i mål, stemmer med 5–1. Raden i 1965-bladet er feil.
+  Kampen er ikke kanonisert, fordi avisa ikke sier hvilken dag i helga den ble
+  spilt.
+- Langevåg 1–4 eller 4–1 våren 1960 er ikke funnet. Kampen var en privatkamp,
+  og Tidens Krav skriver ikke om den.
+
+**Åtte kamper er funnet, men ikke kanonisert,** fordi avisa ikke sier hvilken
+dag de ble spilt:
+
+| Helg | Kamp | Resultat | Tidens Krav |
+|---|---|---|---|
+| 1959-06-13/14 | Kvik–AaFK, NM 2. runde | 2–1 e.e. | 15.6.1959 s. 2 |
+| 1959-09-05/06 | Hødd–AaFK | 0–3 | 7.9.1959 s. 2, «i Ulsteinvik» |
+| 1959-09-19/20 | Skarbøvik–AaFK | 1–1 | 21.9.1959 s. 8 |
+| 1960-06-04/06 | Herd–AaFK, NM 1. runde | 3–2 | 7.6.1960 s. 4 |
+| 1960-08-13/14 | Herd–AaFK | 1–3 | 15.8.1960 s. 4 |
+| 1960-08-20/21 | AaFK–KFK | 2–1 | 22.8.1960 s. 1 og s. 2, Aksla stadion |
+| 1960-09-03/04 | Langevåg–AaFK | 4–2 | 5.9.1960 s. 4 |
+| 1960-10-01/02 | AaFK–Framtid | 5–1 | 3.10.1960 s. 8 |
+
+Herd–Ålesund i NM 1960 var satt opp til søndag 5. juni, men samme utgave
+viser at Skarbøvik–Hødd i samme runde ble spilt lørdag. Tidens Krav fører
+kampen som 3–2 uten ekstraomganger. Medlemsbladet sier «ekstraomg.». Herd
+spilte hjemmekampene sine i Ålesund, og Tidens Krav 12.8.1960 sier at
+seriekampen mot Herd skulle spilles «i Ålesund». Begge listene fører den uten
+stjerne. Sunnmørsposten vil trolig gi dagen for alle åtte.
+
 ## Det som ikke er gjort
 
-- **De rettede radene fra 1959 og de nye radene fra 1960 er ikke søkt opp i
-  avisene.** Avisløypa har bare hypoteser om det som sto før.
+- **Privatkampene og cupkampene fra 1959 og 1960 er ikke søkt opp.** Tidens
+  Krav skriver ikke om dem. Det gjelder ti av de tretten rettede radene fra
+  1959. Avisløypa har bare hypoteser om det som sto før.
+- Radene for Spjelkavik 3–2 og Framtid 5–0 i 1965-bladet er feil og ikke
+  rettet. De trenger godkjente unntak.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
   resultatlisten. Listen står på side 48. Det er ikke rettet.
 - Kampen mot Westbahn Linz står fortsatt på 28. juli 1957. Tidens Krav gir
