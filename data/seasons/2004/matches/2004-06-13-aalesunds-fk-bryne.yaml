@@ -15,6 +15,7 @@ away:
   clubId: bryne
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
 attendance: 4017
 referee: Kjell Alseth
@@ -23,7 +24,44 @@ events:
     type: goal
     team: home
     player: Erlend Holm
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Fredrik Klock
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Paulo dos Santos
+      - Rune Johansen
+      - Adam Skumawitz
+  away:
+    starters:
+      - Roger Eskeland
+      - Knut Sirevåg
+      - Magnus Ueland
+      - Marek Lemsalu
+      - Jørn Hagen
+      - Jarle Mong
+      - Thomas Sandal
+      - Ronny Espedal
+      - Tor Stian Kjøllesdal
+      - Paul Oyuga
+      - Espen Sola
+    subs:
+      - Richard Enge
+      - Paul Anders Holte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e6bb4c4da2131478c57fdf02b35db968?page=16
+    date: 2004-06-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -47,6 +85,15 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-14, side 34. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e6bb4c4da2131478c57fdf02b35db968?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-14, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

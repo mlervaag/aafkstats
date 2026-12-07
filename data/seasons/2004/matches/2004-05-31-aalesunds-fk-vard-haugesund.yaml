@@ -36,7 +36,46 @@ events:
     type: goal
     team: home
     player: Amund Skiri
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Erlend Holm
+      - Herman Ekeberg
+      - Morten Moldskred
+      - Amund Skiri
+      - Tor Hogne Aarøy
+      - Christian Steen
+      - Rune Johansen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+    subs:
+      - Paulo dos Santos
+      - Eirik Hoseth
+      - Nils Ottar Sandø
+  away:
+    formation: 4-5-1
+    starters:
+      - Espen Skistad
+      - Espen Bull-Tornøe
+      - Odd Helge Bygnes
+      - Eirik Horneland
+      - Per Morten Sønstabø
+      - Dag Martin Tverborgvik
+      - Rune Røksund
+      - Jarle Steinsland
+      - Rune Thuestad
+      - Jarle Wee
+      - Kjell Sture Jensen
+    subs:
+      - Rolf Håkon Nesheim
+      - Roger Jakobsen
+      - Kenneth Torstveit
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/257d06d75ec82aaa4db5aa2e612ce548?page=16
+    date: 2004-06-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -61,6 +100,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-01, side 36. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/257d06d75ec82aaa4db5aa2e612ce548?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

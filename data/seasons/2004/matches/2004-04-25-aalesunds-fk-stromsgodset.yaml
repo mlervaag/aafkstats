@@ -32,7 +32,45 @@ events:
     type: goal
     team: home
     player: Morten Moldskred
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Erlend Holm
+      - Paulo dos Santos
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Adam Skumawitz
+    subs:
+      - Trond Fredriksen
+      - Rune Johansen
+      - Kristoffer Tollås
+  away:
+    formation: 4-4-2
+    starters:
+      - Thomas André Ødegaard
+      - Lars Granaas
+      - Boureima Ouattara
+      - Robert Holmen
+      - Lars Erik Martinsen
+      - Lasse Olsen
+      - Johannes Strøm
+      - Amir Sharif
+      - Thomas Kolbjørnsen
+      - Vegard Dokken
+      - Kim Larsen
+    subs:
+      - Peter Lindau
+      - Petter Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2f437d9598f467a447c3c5e27c79ee27?page=16
+    date: 2004-04-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -57,6 +95,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-26, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f437d9598f467a447c3c5e27c79ee27?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-04-26, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

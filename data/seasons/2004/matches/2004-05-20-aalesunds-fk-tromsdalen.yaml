@@ -10,14 +10,44 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 5
 away:
   clubId: tromsdalen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3495
+referee: Rune Nordby
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 4
+    type: penalty_goal
+    team: home
+    player: Rune Johansen
+  - minute: 25
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 27
+    type: goal
+    team: home
+    player: Rune Johansen
+  - minute: 31
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 54
+    type: penalty_goal
+    team: home
+    player: Rune Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2d0c3a96419fd243b10918683b8b3c03?page=3
+    date: 2004-05-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +61,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d0c3a96419fd243b10918683b8b3c03?page=3
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-05-21, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
