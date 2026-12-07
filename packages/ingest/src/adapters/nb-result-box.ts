@@ -68,7 +68,9 @@ const GOAL = new RegExp(
   "giu",
 );
 const GOALS_LABEL = /M[åa][lt1i]\s*[:;.]?\s+(?=[0-9OoQGDlI])/u;
-const REFEREE = /Domme[rn]\s*[:;]?\s+([\p{Lu}][\p{L} .'-]{3,40}?)(?:,|\.|$| [¦■•●])/u;
+// Punktum etter en forbokstav eller en forkortelse er en del av navnet. Ellers ble
+// «Hans Chr. Stormoen» til «Hans Chr» og «Jon E. Skjervold» til «Jon E».
+const REFEREE = /Domme[rn]\s*[:;]?\s+([\p{Lu}][\p{L} .'-]{3,40}?)(?:,|(?<![\s.](?:\p{Lu}|Chr|Kr|Th|Joh))\.|$| [¦■•●])/u;
 /** Der målrekka slutter og noe annet begynner. */
 const AFTER_GOALS = /Gult kort|Gule kort|Rødt kort|Røde kort|Utvist|Domme[rn]\b|Tilskuere\s*:|[¦■•●]/u;
 /** Der lagnavnene begynner: etter forrige boks, forrige setning eller en overskrift. */

@@ -16,31 +16,43 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
 `ingest:nb-facsimile-ledger`, og en ny kjøring endrer ingenting.
 
-## Avvik som bør rettes for hånd
+## Rettet for hånd
 
 Kommandoen fyller bare tomme felt og fører ikke hendelser inn i kamper som har hendelser fra
-før. Det som står under, er derfor ikke rettet. Hvert punkt må vurderes mot de andre kildene
-for kampen før noe endres. At Sunnmørsposten sier noe annet, betyr ikke at avisa har rett.
+før. Det lesingen fant, er derfor rettet for hånd, med unntak i
+`data/preservation-exceptions.yaml`. Der to kilder er uenige om noe annet enn en avskrift,
+står avgjørelsen og begrunnelsen som en konflikt i kampfila.
 
-Tydelige feil i arkivet, trolig fra OCR eller avkortede navn:
-
-- `2002-08-28-aalesunds-fk-tromso` (NM): begge AaFK-målene falt i ekstraomgangene (98 og
-  108). Arkivet har `extraTime` 0–0. Det skal være 2–0.
-- `2002-04-21-raufoss-il-aalesunds-fk`: målscoreren «Trond Fredrik Lundvigsen» er Trond
-  Fredriksen. «Christian Johnsen» står som Kristian Johnsen i laguttaket. Arkivet har 714
-  tilskuere, avisa 718. Raufoss' siste mål kom på overtid (90+3), ikke i 90.
+- `2002-08-28-aalesunds-fk-tromso` (NM): ekstraomgangene endte 2–0, ikke 0–0. Begge målene
+  falt etter 90 minutter hos både rsssf og Sunnmørsposten.
 - `2002-07-14-aalesunds-fk-raufoss-il`: Aarøys andre mål kom på overtid (90+3), ikke i 45.
-  Arkivet har dommer «Bjørn Gunnar Sælen», avisa «Bjørn Helge Sælen».
-- `2001-07-29-aalesunds-fk-sandefjord`: «Frednk Thorsen» er Fredrik Thorsen.
-- `2002-06-26-aalesunds-fk-sogndal`: «Tor H. Aarøy» og «Nils O. Sandø» bør skrives fullt ut.
+  Med målet før pause hadde pausestillingen vært 4–1, ikke 3–1.
+- Overtidsmål som sto uten tilleggstid: `2002-04-21-raufoss-il-aalesunds-fk` (90+3),
+  `2002-06-19-fk-haugesund-aalesunds-fk` (45+2) og `2002-10-06-aalesunds-fk-fk-haugesund`
+  (90+2).
+- OCR-feil i målscorerne: «Trond Fredrik Lundvigsen» er Trond Fredriksen
+  (`2002-04-21-raufoss-il-aalesunds-fk`), og «Frednk Thorsen» er Fredrik Thorsen
+  (`2001-07-29-aalesunds-fk-sandefjord`).
+- `2002-06-26-aalesunds-fk-sogndal`: «Tor H. Aarøy» og «Nils O. Sandø» er skrevet fullt ut.
+- Dommernavn kuttet ved et punktum: «Erik R. Sannerholt»
+  (`2001-08-12-mandalskameratene-aalesunds-fk`), «Hans Christian Stormoen»
+  (`2002-09-24-skeid-aalesunds-fk`), «Jon E. Skjervold» (`2002-10-27-aalesunds-fk-sandefjord`
+  og `2004-06-27-kongsvinger-aalesunds-fk`) og «Petter K. Poppe»
+  (`2006-07-16-kongsvinger-aalesunds-fk`). Feilen lå i parseren for resultatboksene i
+  Dagsavisen (`nb-result-box`), som stoppet ved første punktum. Den er rettet, og de fulle
+  navnene er lest av de samme boksene på nytt.
+
+## Avvik som står åpne
+
+Hvert punkt må vurderes mot de andre kildene for kampen før noe endres. At Sunnmørsposten
+sier noe annet, betyr ikke at avisa har rett.
+
 - `2001-08-01-l-f-honefoss-aalesunds-fk`: arkivet har Jon Kenneth Svendsen som scorer i
   9. minutt, avisa Garret Kusch i 10.
-- Avkortede dommernavn, der navnet er kuttet ved et punktum: «Erik R»
-  (`2001-08-12-mandalskameratene-aalesunds-fk`, avisa: Erik Sannerholt), «Hans Chr»
-  (`2002-09-24-skeid-aalesunds-fk`, Hans Christian Stormoen), «Jon E»
-  (`2002-10-27-aalesunds-fk-sandefjord`, Jon E. Skjervold). Det samme mønsteret finnes i
-  `2004-06-27-kongsvinger-aalesunds-fk` («Jon E») og `2006-07-16-kongsvinger-aalesunds-fk`
-  («Petter K»). Kilden som kutter, bør finnes og rettes.
+- `2002-07-14-aalesunds-fk-raufoss-il`: dommer «Bjørn Gunnar Sælen» i arkivet (som i to
+  andre kamper), «Bjørn Helge Sælen» hos avisa.
+- `2002-04-21-raufoss-il-aalesunds-fk`: avisa skriver både «Christian» og «Kristian» Johnsen.
+  Arkivet har 714 tilskuere, avisa 718.
 
 Skrivemåter der arkivet og avisa er uenige:
 
@@ -58,9 +70,6 @@ Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere m
 `2002-09-08` HamKam, `2002-09-15` Åsane (54 eller 56), `2002-09-24` Skeid og
 `2002-08-28` Tromsø (97 eller 98). Slike forskjeller er vanlige mellom kilder. De bør bare
 rettes når en tredje kilde avgjør.
-
-Overtidsmål som arkivet har som 45 eller 90 uten tilleggstid:
-`2002-06-19-fk-haugesund-aalesunds-fk` (45+2) og `2002-10-06-aalesunds-fk-fk-haugesund` (90+2).
 
 ## Andre funn
 

@@ -77,6 +77,17 @@ describe("parseResultBoxes", () => {
     ]);
   });
 
+  it("tar med forbokstaver og forkortelser i dommerens navn", () => {
+    // Sunnmørsposten skrev «Hans Christian Stormoen» og «Jon E. Skjervold» om de samme kampene.
+    const box = (referee: string) => parseResultBoxes(`¦ Aalesund Hødd 1-0 (0-0) - 2.100 tilskuere. Mål: 1-0 A Bcd (12). Dommer: ${referee}`)[0]!.referee;
+    expect(box("Hans Chr. Stormoen, Årstad.")).toBe("Hans Chr. Stormoen");
+    expect(box("Jon E. Skjervold, Fet.")).toBe("Jon E. Skjervold");
+    expect(box("H.C. Hansen, Lyn.")).toBe("H.C. Hansen");
+    // Punktum etter et helt etternavn avslutter fortsatt navnet.
+    expect(box("Kjell Alseth. Gult kort: Peter Kovacs, Tromsø.")).toBe("Kjell Alseth");
+    expect(box("Jon Lie. Gult kort: Peter Kovacs, Tromsø.")).toBe("Jon Lie");
+  });
+
   it("tåler at OCR-en leser tall som bokstaver, og «Mål:» som «Måt»", () => {
     // Dagsavisen 2. juli 2001 og 18. april 2006.
     const [first] = parseResultBoxes("¦ ¦ Aalesund - Start 1-1 (OG) Kråmyra stadion 764 tilskuere Mål: lO Hans Jørgen Andersen (55), 1-1 Andreas Ottosson (90). Dommer: Stig Rune Krokdal, Rosenborg. Gult kort: Nils Ottar Sandø, Aalesund.");
