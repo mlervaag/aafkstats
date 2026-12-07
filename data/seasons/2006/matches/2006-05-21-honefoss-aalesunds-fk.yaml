@@ -31,7 +31,45 @@ events:
     type: goal
     team: home
     player: Thomas Øverby
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Thomas Solvoll
+      - Aivar Anniste
+      - Christer Ellefsen
+      - Frode Lafton
+      - Benny Olsen
+      - Tero Koskela
+      - Vegard Voll
+      - Thomas Øverby
+      - Felix Ademola
+      - Lars Lafton
+      - Kamal Saaliti
+    subs:
+      - Kai Risholt
+      - Robert Stene
+      - Janne Räsänen
+  away:
+    starters:
+      - Andreas Lie
+      - Gustave Bahoken
+      - Haraldur Gudmundsson
+      - Peter Werni
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Dag Roar Ørsal
+      - Stian Johnsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ab6416d6dcaf004cd8916503c3bb32d0?page=18
+    date: 2006-05-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -55,9 +93,34 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-22, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab6416d6dcaf004cd8916503c3bb32d0?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-22, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab6416d6dcaf004cd8916503c3bb32d0?page=18
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 1509
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/b52a478ba87adc317fc5f3ebae48d8c6?page=28
+      - value: 1510
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/ab6416d6dcaf004cd8916503c3bb32d0?page=18"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2006-first-2006-05-21-honefoss-aalesunds-fk

@@ -15,6 +15,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2003 | Sunnmørsposten | 31 av 31 | |
 | 2004 | Sunnmørsposten | 33 av 33 | |
 | 2005 | Sunnmørsposten | 30 av 30 | |
+| 2006 | Sunnmørsposten | 34 av 34 | |
 | 2007 | Sunnmørsposten | 30 av 30 | |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
@@ -151,6 +152,39 @@ Bryne (83, 84 eller 85). Regelen over gjelder også her.
 - Dommernavnene står som arkivet skriver dem ellers: «Svein-Erik Edvartsen» (`2004-04-25`)
   og «Kjell Alseth» (`2004-06-13`). Sunnmørsposten skriver «Svein Erik» og «Ahlseth».
 
+### 2006
+
+Målminutter som skiller med ett minutt: `2006-04-23` Sogndal (54 eller 55), `2006-04-30`
+Moss (alle fire målene), `2006-05-07` Sparta Sarpsborg (24 eller 25), `2006-05-29` Manglerud
+Star (13 eller 14), `2006-07-05` Løv-Ham (NM, alle tre), `2006-08-13` Sogndal (to mål),
+`2006-08-27` Sparta Sarpsborg (selvmålet i 19 eller 20) og `2006-09-03` Løv-Ham (alle tre).
+Regelen over gjelder også her.
+
+- `2006-09-03-aalesunds-fk-lov-ham`: arkivet har de to selvmålene uten spiller. Boksen gir
+  dem til Arve Walde (39) og Knut Walde (62).
+- `2006-08-27-sparta-sarpsborg-aalesunds-fk`: arkivet har selvmålet på Ole Heieren Hansen.
+  Boksen gir det uten navn.
+- Overtidsmål som står uten tilleggstid: `2006-07-19-valerenga-aalesunds-fk` (NM, Storbæks
+  vinnermål, 90+4).
+- Tilskuere: `2006-05-21` Hønefoss har 1 509 i arkivet og 1 510 hos avisa, og `2006-10-29`
+  Kongsvinger 10 300 og 10 310. Arkivets tall kommer fra Dagsavisen-boksen, og begge
+  uenighetene står som konflikt i kampfila.
+- Dommere: `2006-11-05-pors-grenland-aalesunds-fk` har «Frank Vig» i arkivet og «Frank Vik»
+  hos avisa, som skriver Vik også i `2006-05-21` og `2006-07-30`. «Petter K. Poppe»
+  (`2006-07-16`, i arkivet og hos avisa) og «Petter Kristiansen Toppe» (`2006-05-25`, «Petter
+  K. Toppe» i boksen) er trolig samme dommer.
+- Skrivemåter i arkivet: «Haraldur Gudmundson» i `2006-07-05`, ellers Haraldur Gudmundsson.
+  Bryne-spilleren heter «Kai Ove Stakkeland» i 2003 og Kai Ove Stokkeland i 2004. Avisa
+  skriver Stokkeland.
+- Lesingen fører avisas «Torkil Lorentzen», «Ædel Tverråen» og «Bjørn Ivar Kydland» som
+  arkivets Torkild Lorentzen, Adel Tveråen og Bjørn Ingvar Kydland, og både «Gjermund Hansen»
+  og «Gjermund Borge Hansen» som Gjermund B. Hansen.
+- Avisa skriver noen av motstandernes spillere ulikt fra utgave til utgave: «Erik Havnvik» og
+  «Havnavik» og «Jonny» og «Johnny Gallefoss» (Løv-Ham), «Artur Faranchuk» og «Faranczuk»
+  (Sparta Sarpsborg), «Tommy Edvartsen» og «Edvardsen» (Moss) og «Jouse Mayar» og «Jousé
+  Mayard» (Pors). Arkivet kjente ingen av dem fra før, så de er ført slik de sto. Det bør
+  avklares før spillerne får egne sider.
+
 ## Andre funn
 
 - Spillerbørsen har innbytteren «Jan Arild Austnes» i to kamper (`2002-09-15` og `2002-10-06`).
@@ -163,7 +197,9 @@ Bryne (83, 84 eller 85). Regelen over gjelder også her.
   stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
   «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
   «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan
-  gressbane», og fra 2007 «Sykkylven kunstgras» og «Volda Stadion».
+  gressbane», fra 2006 «Tromsdalen Idrettspark», «SIF stadion», «Krohnsminde stadion» og
+  «Krohnsminde Idrettsplass», «Hønefoss Idrettspark» og «Ski stadion», og fra 2007
+  «Sykkylven kunstgras» og «Volda Stadion».
 - 2004: avisa staver flere av motstandernes spillere ulikt fra utgave til utgave, for
   eksempel «Mikael Öhrman» og «Michael Øhrman» (Raufoss), «Engdal» og «Engedal» (Start) og
   «Geir Ludvig» og «Geir Ludvik» Fevang (Sandefjord). Der arkivet ikke kjenner spilleren, er
@@ -183,6 +219,15 @@ Bryne (83, 84 eller 85). Regelen over gjelder også her.
 - Fire brente straffespark i 2005 står bare i lesingens `note`, fordi boksen ikke gir
   minuttet: `2005-06-26` Lyn, `2005-07-24` Rosenborg, `2005-08-13` Vålerenga og
   `2005-09-18` Bodø/Glimt.
+- `2006-08-20-aalesunds-fk-moss`: AaFKs lag er ikke ført. NB stengte utgaven i to timer
+  etter første visning, så spillerbørsen leses i en egen endring.
+- `2006-11-05-pors-grenland-aalesunds-fk`: boksen har feil resultat i toppen, «3-3 (0-2)».
+  Resultatet er ført etter målrekka, som ender på 1–5, og pausestillingen er utelatt.
+- 2006: laguttaket til Moss i `2006-04-30-moss-aalesunds-fk` er ikke ført, fordi boksen
+  har ti navn og bare tre forsvarere. Formasjonen er utelatt der boksen trykker «4-2-2» for
+  et lag med fire på midten: Tromsdalen (`2006-04-09`) og Løv-Ham (`2006-09-03`).
+- `2006-10-22-bodo-glimt-aalesunds-fk`: boksen setter to innbyttere i parentes etter Håvard
+  Halvorsen. Roy Miller er ført uten hvem han erstattet.
 - `2003-05-25-sogndal-aalesunds-fk`: Tom Henning Øvrebø ble byttet ut med Roe Vidar Lien
   fra 75. minutt. Kampfila har plass til én dommer, så byttet står bare i lesingens `note`.
 - `2007-08-26-lillestrom-aalesunds-fk` (7–0): spillerbørsen har bare ni av AaFKs startere, så
@@ -195,7 +240,7 @@ Bryne (83, 84 eller 85). Regelen over gjelder også her.
 
 ## Gjenstår
 
-1. Sunnmørsposten 2006, 2008 og 2009, sesong for sesong, med samme løype. Oppdraget
+1. Sunnmørsposten 2008 og 2009, sesong for sesong, med samme løype. Oppdraget
    for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.

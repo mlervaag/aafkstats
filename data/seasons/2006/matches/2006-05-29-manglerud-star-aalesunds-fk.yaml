@@ -15,7 +15,9 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: bislett-stadion
 neutralVenue: false
+attendance: 1565
 referee: Kim Rune Borgersen
 events:
   - minute: 13
@@ -26,7 +28,44 @@ events:
     type: goal
     team: away
     player: Peter Werni
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Stian Straume
+      - Morten Enge
+      - Vadim Demidov
+      - Boye Sørensen
+      - Alpha Nyan
+      - Christian Torp
+      - Carl-Erik Torp
+      - Mike Dumboya
+      - Aleksander Midtsian
+      - Nikolai Hagen
+      - Espen Scherven
+    subs:
+      - Peter Stivang
+      - Daniel Hamnes
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Alexandersson
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2252174e2e85f33b592edee02ca79636?page=19
+    date: 2006-05-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -49,6 +88,16 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-30, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2252174e2e85f33b592edee02ca79636?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-30, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -28,7 +28,43 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Dedé Anderson
+    subs:
+      - Joakim Austnes
+  away:
+    starters:
+      - Terje Skjeldestad
+      - Ole Hjelmhaug
+      - Børre Steenslid
+      - Kjetil Holvik
+      - Christian Brink
+      - Rune Bolseth
+      - Ahyee Aye Elvis
+      - Alexander Breidvik
+      - Per Egil Flo
+      - Anders Stadheim
+      - Kim Rune Hellesund
+    subs:
+      - Mathias Eikenes
+      - Håvard Flo
+      - Terje Flugheim
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/571014f0b0588a8182ac6019a4cff214?page=16
+    date: 2006-04-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -53,6 +89,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-04-24, side 25. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/571014f0b0588a8182ac6019a4cff214?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-04-24, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
