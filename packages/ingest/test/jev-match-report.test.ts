@@ -22,6 +22,7 @@ import {
   suggestPeople,
   type NameCandidate,
   type RegistryPerson,
+  type ReportDecision,
   type ReportMatch,
 } from "../src/jev/match-report.js";
 import { JevClient } from "../src/jev/newspaper-pilot.js";
@@ -464,6 +465,62 @@ describe("sammenligning med fasit", () => {
     const comparison = compareWithLabel({ matchId: match.matchId, aafkScorers: ["Hollevik|Jørgen", "Johannessen"] }, decision);
     expect(comparison.missed).toEqual(["Johannessen"]);
     expect(comparison.extra).toEqual(["Gåseide"]);
+  });
+
+  // Fasiten fra faksimile har fulle navn og resultatet på trykk. Avgjørelsen
+  // bygges for hånd her: det er sammenligningen som prøves, ikke beslutningen.
+  const decided = (scorers: string[], overrides: Partial<ReportDecision> = {}): ReportDecision => ({
+    status: "candidates",
+    flags: [],
+    article: { isReport: 0.98, namesScorer: 0.9, hasLineup: 0.1, namesDamaged: 0.1, otherResult: 0.1 },
+    goalscorers: scorers.map((name) => ({ name, mentions: 1, person: 0.9, scored: 0.9, played: 0.9, suggestions: [] })),
+    unsettled: [],
+    players: [],
+    ...overrides,
+  });
+
+  it("godtar etternavnet alene for et fullt navn, men ikke fornavnet", () => {
+    const label = { matchId: match.matchId, aafkScorers: ["Kjell Iversen", "Kjell Lutentun"] };
+    const comparison = compareWithLabel(label, decided(["Iversen", "Kjell"]));
+    expect(comparison.missed).toEqual(["Kjell Lutentun"]);
+    expect(comparison.extra).toEqual(["Kjell"]);
+  });
+
+  it("regner OCR-ens feillesing som rett mann, og sier at stavemåten er feil", () => {
+    const label = { matchId: match.matchId, aafkScorers: ["Nedregård|~Neergård", "Terje Refsnes|~Terje Refenes"] };
+    const comparison = compareWithLabel(label, decided(["Neergård", "Terje Refsnes"]));
+    expect(comparison.missed).toEqual([]);
+    expect(comparison.extra).toEqual([]);
+    expect(comparison.misspelled).toEqual(["Neergård"]);
+  });
+
+  it("måler om siden ble tatt for et referat, bare når fasiten sier noe om det", () => {
+    const tips = { matchId: match.matchId, report: false, aafkScorers: [] };
+    expect(compareWithLabel(tips, decided([])).report).toEqual({ expected: false, found: true });
+    expect(compareWithLabel({ matchId: match.matchId, aafkScorers: [] }, decided([])).report).toBeUndefined();
+  });
+
+  it("måler om et annet resultat enn arkivets ble fanget", () => {
+    const archive = { aafkGoals: 0, opponentGoals: 2 };
+    const label = { matchId: match.matchId, result: [2, 0] as [number, number], aafkScorers: [] };
+    expect(compareWithLabel(label, decided([]), archive).resultConflict).toEqual({ expected: true, flagged: false });
+    expect(compareWithLabel(label, decided([], { flags: ["result_conflict"] }), archive).resultConflict).toEqual({ expected: true, flagged: true });
+    expect(compareWithLabel({ ...label, result: [0, 2] }, decided([]), archive).resultConflict).toEqual({ expected: false, flagged: false });
+    // Uten arkivets resultat er det ingenting å måle mot.
+    expect(compareWithLabel(label, decided([])).resultConflict).toBeUndefined();
+  });
+
+  it("måler også en side piloten ikke fant noe avsnitt på", () => {
+    const label = { matchId: match.matchId, report: true, result: [0, 0] as [number, number], aafkScorers: ["Flem"] };
+    expect(compareWithLabel(label, undefined, { aafkGoals: 2, opponentGoals: 0 })).toEqual({
+      matchId: match.matchId,
+      expected: ["Flem"],
+      found: [],
+      missed: ["Flem"],
+      extra: [],
+      report: { expected: true, found: false },
+      resultConflict: { expected: true, flagged: false },
+    });
   });
 });
 

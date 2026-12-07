@@ -69,13 +69,15 @@ const limit = parsed.values.limit === undefined ? Number.MAX_SAFE_INTEGER : read
 const model = parsed.values.model ?? "jev-latest";
 const outDir = resolve(root, ".cache/jev-match-report");
 const cachePath = resolve(outDir, "answers.json");
-const labelPath = resolve(root, "packages/ingest/test/fixtures/jev-match-report-labels.yaml");
+const slug = newspaper?.title.toLowerCase().replace(/[^a-zæøå0-9]+/g, "-");
+// Hver avis har sin egen fasit, fordi den gjelder siden som ble lest i akkurat den avisa.
+const labelPath = resolve(root, `packages/ingest/test/fixtures/jev-match-report-labels${slug ? `-${slug}` : ""}.yaml`);
 /**
  * Hver avis får sin egen rapport, og en kjøring av noen få kamper får sin egen
  * fil. Uten det skriver `--match` over rapporten fra en hel kjøring.
  */
 const partial = parsed.values.match !== undefined || parsed.values.limit !== undefined;
-const reportName = `${newspaper ? `report-${newspaper.title.toLowerCase().replace(/[^a-zæøå0-9]+/g, "-")}` : "report"}${partial ? "-utvalg" : ""}`;
+const reportName = `${slug ? `report-${slug}` : "report"}${partial ? "-utvalg" : ""}`;
 
 /** Sider som leses per kamp før letingen gis opp. */
 const MAX_PAGES_TRIED = 3;
@@ -320,13 +322,16 @@ async function readReport(match: ArchiveMatch, reportMatch: ReportMatch, base: M
   }
 
   if (!client) return { ...base, note: "tørrkjøring" };
-  if (kept.length === 0) return { ...base, note: "ingen avsnitt handler om kampen" };
+  const label = labels.get(match.id);
+  // En fasit lest fra en bestemt side sier ingenting om en annen side.
+  const samePage = label !== undefined && (label.issued === undefined || (label.issued === base.issue.issued && String(label.page) === base.issue.page));
+  const compared = (decision?: ReportDecision) => (label && samePage ? { label: compareWithLabel(label, decision, reportMatch) } : {});
+  if (kept.length === 0) return { ...base, note: "ingen avsnitt handler om kampen", ...compared() };
 
   const nouls = await ask({ ...state, referat: text }, reportQuestions(reportMatch, names));
   const year = Number(match.date.slice(0, 4));
   const decision = decideReport(reportMatch, names, nouls, (name) => suggestPeople(name, year, registry), facts);
-  const label = newspaper ? undefined : labels.get(match.id);
-  return { ...base, decision, ...(label ? { label: compareWithLabel(label, decision) } : {}) };
+  return { ...base, decision, ...compared(decision) };
 }
 
 /**
@@ -418,21 +423,51 @@ function renderMarkdown(all: MatchReport[]): string {
   const usageLine = `Tokens: ${usage.inputTokens} inn, ${usage.outputTokens} ut, ${usage.calls} nye kall.`;
   if (newspaper) return renderNewspaperMarkdown(all, asked, usageLine);
 
-  const labelled = asked.filter((report) => report.label);
-  const expected = labelled.reduce((sum, report) => sum + report.label!.expected.length, 0);
-  const missed = labelled.reduce((sum, report) => sum + report.label!.missed.length, 0);
-  const extra = labelled.reduce((sum, report) => sum + report.label!.extra.length, 0);
-  const found = labelled.reduce((sum, report) => sum + report.label!.found.length, 0);
+  const labelled = all.filter((report) => report.label);
   const rows = all.map((report) => {
     const decision = report.decision;
     const scorers = decision?.goalscorers.map((candidate) => `${candidate.name} (${percent(candidate.scored)})`).join(", ") || "–";
-    const label = report.label ? `${report.label.expected.join(", ") || "ingen"}${report.label.missed.length + report.label.extra.length === 0 ? " ✓" : ` ✗ mangler: ${report.label.missed.join(", ") || "–"}; for mye: ${report.label.extra.join(", ") || "–"}`}` : "–";
-    return `| ${report.matchId} | ${report.result} | ${decision?.status ?? report.note ?? report.access} | ${scorers} | ${decision?.flags.join(", ") || "–"} | ${label} |`;
+    return `| ${report.matchId} | ${report.result} | ${decision?.status ?? report.note ?? report.access} | ${scorers} | ${decision?.flags.join(", ") || "–"} | ${labelCell(report)} |`;
   });
-  const summary = labelled.length === 0
-    ? "Ingen fasit funnet; tallene under er ikke kontrollert."
-    : `Mot fasit for ${labelled.length} referater: ${expected - missed} av ${expected} navngitte målscorere funnet, ${extra} av ${found} kandidater var feil.`;
+  const summary = labelled.length === 0 ? "Ingen fasit funnet; tallene under er ikke kontrollert." : labelSummary(labelled);
   return `# Jev-pilot: målscorere fra kampreferater ${from}–${to}\n\nModell: \`${servedModel}\`. ${all.length} kamper med koblet avisutgave, ${asked.length} lest.\n\n${summary}\n\n| Kamp | Resultat | Utfall | Målscorerkandidater | Flagg | Fasit |\n|---|---|---|---|---|---|\n${rows.join("\n")}\n\n${usageLine}\n`;
+}
+
+/** Fasiten for én kamp, med hva piloten manglet eller fant for mye. */
+function labelCell(report: MatchReport): string {
+  const label = report.label;
+  if (!label) return "–";
+  if (label.report?.expected === false) return label.report.found ? "ikke referat ✗" : "ikke referat ✓";
+  const wrong = label.missed.length + label.extra.length > 0;
+  // OCR-formene er til sammenligningen, ikke til visning.
+  const expected = label.expected.map((entry) => entry.split("|").filter((form) => !form.startsWith("~")).join("|"));
+  return `${expected.join(", ") || "ingen"}${wrong ? ` ✗ mangler: ${label.missed.join(", ") || "–"}; for mye: ${label.extra.join(", ") || "–"}` : " ✓"}`;
+}
+
+/** Tallene mot fasit: målscorere, og der fasiten har dem, referat og resultat. */
+function labelSummary(labelled: MatchReport[]): string {
+  const sum = (pick: (label: LabelComparison) => number) => labelled.reduce((total, report) => total + pick(report.label!), 0);
+  const expected = sum((label) => label.expected.length);
+  const lines = [
+    `Mot fasit for ${labelled.length} sider: ${expected - sum((label) => label.missed.length)} av ${expected} navngitte målscorere funnet, ${sum((label) => label.extra.length)} av ${sum((label) => label.found.length)} kandidater var feil.`,
+  ];
+  const misspelled = sum((label) => label.misspelled?.length ?? 0);
+  if (misspelled > 0) lines.push(`${misspelled} av de riktige kandidatene er stavet slik OCR-en feilleste navnet.`);
+  const reports = labelled.filter((report) => report.label!.report);
+  if (reports.length > 0) {
+    const real = reports.filter((report) => report.label!.report!.expected);
+    lines.push(
+      `Referat eller ikke: ${real.filter((report) => report.label!.report!.found).length} av ${real.length} referater gjenkjent, ${reports.filter((report) => !report.label!.report!.expected && report.label!.report!.found).length} av ${reports.length - real.length} sider uten referat tatt for referat.`,
+    );
+  }
+  const results = labelled.filter((report) => report.label!.resultConflict);
+  if (results.length > 0) {
+    const conflicts = results.filter((report) => report.label!.resultConflict!.expected);
+    lines.push(
+      `Annet resultat enn arkivet: ${conflicts.filter((report) => report.label!.resultConflict!.flagged).length} av ${conflicts.length} fanget, ${results.filter((report) => !report.label!.resultConflict!.expected && report.label!.resultConflict!.flagged).length} av ${results.length - conflicts.length} flagget uten grunn.`,
+    );
+  }
+  return lines.join(" ");
 }
 
 /** Rapporten for en avis funnet ved søk: hvor referatet sto, og hva det sier mot arkivet. */
@@ -449,7 +484,7 @@ function renderNewspaperMarkdown(all: MatchReport[], asked: MatchReport[], usage
       box.complete ? `mål: ${box.aafkGoals.map((goal) => `${goal.scorer}${goal.minute !== undefined ? ` ${goal.minute}'` : ""}`).join(", ") || "ingen for Aalesund"}` : "målrekke ufullstendig",
       ...report.facts!.comparison.map((row) => `${FIELD_LABEL[row.field]} ${row.printed} (${OUTCOME_LABEL[row.outcome]}${row.archive ? ` ${row.archive}` : ""})`),
     ].join("; ");
-    return `| ${report.matchId} | ${report.result} | ${where} | ${decision ? (isReport(report) ? decision.status : "ikke referat") : report.note ?? report.access} | ${scorers} | ${boxed} | ${decision?.flags.join(", ") || "–"} |`;
+    return `| ${report.matchId} | ${report.result} | ${where} | ${decision ? (isReport(report) ? decision.status : "ikke referat") : report.note ?? report.access} | ${scorers} | ${boxed} | ${decision?.flags.join(", ") || "–"} | ${labelCell(report)} |`;
   });
   const summary = [
     `${all.length} kamper mot klubber fra avisas område.`,
@@ -458,7 +493,10 @@ function renderNewspaperMarkdown(all: MatchReport[], asked: MatchReport[], usage
     `${count((report) => report.facts?.box.complete === true)} har hel faktaboks.`,
     `${count((report) => isReport(report) && report.decision!.flags.includes("result_conflict"))} sier et annet resultat enn arkivet.`,
   ].join(" ");
-  return `# Jev-pilot: ${newspaper!.title} (${newspaper!.town}) ${from}–${to}\n\nModell: \`${servedModel}\`. ${summary}\n\nIngenting her er kontrollert av et menneske. Lenkene går til siden hos Nasjonalbiblioteket.\n\n| Kamp | Arkivet | Side | Utfall | Målscorerkandidater | Faktaboks | Flagg |\n|---|---|---|---|---|---|---|\n${rows.join("\n")}\n\n${usageLine}\n`;
+  // En side piloten ikke fant noe på, har også et svar som måles mot fasiten.
+  const labelled = all.filter((report) => report.label);
+  const measured = labelled.length === 0 ? "Ingen fasit funnet; tallene under er ikke kontrollert." : labelSummary(labelled);
+  return `# Jev-pilot: ${newspaper!.title} (${newspaper!.town}) ${from}–${to}\n\nModell: \`${servedModel}\`. ${summary}\n\n${measured}\n\nIngenting her er kontrollert av et menneske. Lenkene går til siden hos Nasjonalbiblioteket.\n\n| Kamp | Arkivet | Side | Utfall | Målscorerkandidater | Faktaboks | Flagg | Fasit |\n|---|---|---|---|---|---|---|---|\n${rows.join("\n")}\n\n${usageLine}\n`;
 }
 
 interface IiifManifest {

@@ -627,8 +627,20 @@ function sameScorers(left: string[], right: string[]): boolean {
 export interface ReportLabel {
   matchId: string;
   /**
+   * Utgaven og siden fasiten er lest fra. Står de der, gjelder fasiten bare
+   * når piloten leste samme side; velger den en annen, finnes det ingen fasit.
+   */
+  issued?: string;
+  page?: string;
+  /** Om siden har et referat fra kampen. Utelatt betyr ja. */
+  report?: boolean;
+  /** Resultatet på trykk, sett fra Aalesund: [Aalesund, motstander]. */
+  result?: [number, number];
+  /**
    * Aalesunds målscorere slik referatet navngir dem. Tom når ingen navngis.
    * Én spiller kan stå med flere former skilt med `|`: «Hollevik|Jørgen».
+   * En form med `~` foran er OCR-tekstens feillesing av navnet på trykk:
+   * «Nedregård|~Neergård». Kandidaten har da rett mann, men feil stavemåte.
    */
   aafkScorers: string[];
   note?: string;
@@ -640,6 +652,12 @@ export interface LabelComparison {
   found: string[];
   missed: string[];
   extra: string[];
+  /** Kandidater som er rett spiller, men stavet slik OCR-en feilleste navnet. */
+  misspelled?: string[];
+  /** Om fasiten og modellen er enige om at siden har et referat. */
+  report?: { expected: boolean; found: boolean };
+  /** Om trykt resultat avviker fra arkivet, og om resultatspørsmålet fanget det. */
+  resultConflict?: { expected: boolean; flagged: boolean };
 }
 
 /**
@@ -649,18 +667,45 @@ export interface LabelComparison {
  * kandidater for samme spiller er ikke en feil, og telles derfor ikke som
  * «for mye» — men en kandidat som ikke er noen av fasitens spillere, gjør det.
  */
-export function compareWithLabel(label: ReportLabel, decision: ReportDecision): LabelComparison {
+export function compareWithLabel(
+  label: ReportLabel,
+  // Uten avgjørelse fant piloten ingen avsnitt om kampen. Det er også et svar:
+  // ingen kandidater, ikke noe referat, og intet avvik meldt.
+  decision: ReportDecision | undefined,
+  archive?: { aafkGoals: number; opponentGoals: number },
+): LabelComparison {
   const key = (name: string) => stripGenitive(normalizeName(name));
   // «Jørgen Hollevik» er fasitens «Hollevik|Jørgen»: ett ledd som stemmer, holder.
   const parts = (name: string) => [key(name), ...normalizeName(name).split(" ").map(stripGenitive)];
-  const players = label.aafkScorers.map((entry) => entry.split("|").map(key));
-  const found = decision.goalscorers.map((candidate) => candidate.name);
-  const isPlayer = (name: string, forms: string[]) => parts(name).some((part) => forms.includes(part));
+  // Fasiten fra faksimile har fullt navn. Da er etternavnet alene samme mann,
+  // men ikke fornavnet: «Kjell» kan være både Iversen og Lutentun.
+  const withSurname = (form: string) => [key(form), stripGenitive(normalizeName(form).split(" ").at(-1) ?? "")];
+  const players = label.aafkScorers.map((entry) => {
+    const forms = entry.split("|").map((form) => form.trim());
+    return {
+      printed: forms.filter((form) => !form.startsWith("~")).flatMap(withSurname),
+      ocr: forms.filter((form) => form.startsWith("~")).flatMap((form) => withSurname(form.slice(1))),
+    };
+  });
+  const found = decision?.goalscorers.map((candidate) => candidate.name) ?? [];
+  const matches = (name: string, forms: string[]) => parts(name).some((part) => forms.includes(part));
+  const isPlayer = (name: string, player: (typeof players)[number]) => matches(name, player.printed) || matches(name, player.ocr);
+  const misspelled = found.filter((name) => players.some((player) => matches(name, player.ocr)) && !players.some((player) => matches(name, player.printed)));
   return {
     matchId: label.matchId,
     expected: label.aafkScorers,
     found,
     missed: label.aafkScorers.filter((_entry, index) => !found.some((name) => isPlayer(name, players[index]!))),
-    extra: found.filter((name) => !players.some((forms) => isPlayer(name, forms))),
+    extra: found.filter((name) => !players.some((player) => isPlayer(name, player))),
+    ...(misspelled.length > 0 ? { misspelled } : {}),
+    ...(label.report !== undefined ? { report: { expected: label.report, found: decision !== undefined && verdict(decision.article.isReport) === "yes" } } : {}),
+    ...(label.result && archive
+      ? {
+          resultConflict: {
+            expected: label.result[0] !== archive.aafkGoals || label.result[1] !== archive.opponentGoals,
+            flagged: decision?.flags.includes("result_conflict") ?? false,
+          },
+        }
+      : {}),
   };
 }
