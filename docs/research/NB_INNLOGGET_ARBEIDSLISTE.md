@@ -34,7 +34,8 @@ står avgjørelsen og begrunnelsen som en konflikt i kampfila.
   `2002-06-19-fk-haugesund-aalesunds-fk` (45+2) og `2002-10-06-aalesunds-fk-fk-haugesund`
   (90+2). Fra 2003: `2003-04-26-aalesunds-fk-sk-brann` (90+1),
   `2003-06-22-molde-fk-aalesunds-fk` (90+3 og 90+5) og `2003-08-16-aalesunds-fk-rosenborg-bk`
-  (90+1).
+  (90+1). Fra 2004: `2004-04-25-aalesunds-fk-stromsgodset` (90+2) og
+  `2004-10-24-aalesunds-fk-kongsvinger` (90+3).
 - OCR-feil i målscorerne: «Trond Fredrik Lundvigsen» er Trond Fredriksen
   (`2002-04-21-raufoss-il-aalesunds-fk`), og «Frednk Thorsen» er Fredrik Thorsen
   (`2001-07-29-aalesunds-fk-sandefjord`).
@@ -111,9 +112,6 @@ Bryne, `2004-10-17` Hønefoss og `2004-10-31` Moss. Regelen over gjelder også h
 - Straffe hos avisa, vanlig mål i arkivet: Theting for Skeid (`2004-04-18`, 36 eller 37),
   Ørsal for Hødd (`2004-08-28`, 60) og Rune Johansen mot Tromsdalen (`2004-09-05`, 88
   eller 89).
-- Overtidsmål uten tilleggstid i arkivet: Moldskred i `2004-04-25-aalesunds-fk-stromsgodset`
-  (90+2) og `2004-10-24-aalesunds-fk-kongsvinger` (90+3). De kan rettes med unntak, som for
-  2002 og 2003.
 - Tilskuere: `2004-06-20` Hønefoss har 4 447 i arkivet og 4 477 hos avisa, `2004-09-26`
   Sandefjord 4 444 og 4 544, og `2004-10-24` Kongsvinger 4 789 og 5 046.
 - Skrivemåter i arkivet: dommer «Svein-Erik» eller «Svein Erik» Edvartsen (`2004-04-25`) og
