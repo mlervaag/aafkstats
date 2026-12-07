@@ -17,6 +17,10 @@
 # Desember 2026: medlemsbladene 1957–1962 og avisinnhøstingen for 1955 er kontrollert mot
 # faksimile. Elleve kamper, to lagoppstillinger og kildepåstandene fra 1959, 1960 og 1962
 # er feil ført. Se docs/data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md.
+#
+# Desember 2026: Sunnmørsposten 2000–2002 er lest i faksimile. Lesingen fant ekstraomganger,
+# overtidsmål, OCR-feil og dommernavn kuttet ved punktum i tolv kamper, de to siste også i
+# 2004 og 2006. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
 exceptions:
   - entity: match
     id: 1964-05-10-aalesunds-fk-hodd
@@ -1928,3 +1932,120 @@ exceptions:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
         page: "44"
+  - entity: match
+    id: 2002-08-28-aalesunds-fk-tromso
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Begge AaFK-målene falt etter 90 minutter, i 97. og 108. minutt hos rsssf og i 98. og
+      108. i Sunnmørsposten 29. august 2002, side 20. Ekstraomgangene endte derfor 2–0,
+      ikke 0–0. Resultatet 2–0 er uendret, og konflikten med begrunnelsen føres i kampfila.
+  - entity: match
+    id: 2002-08-28-aalesunds-fk-tromso
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at stillingen etter ordinær tid var ukjent. Målminuttene viser at den var
+      0–0, så merknaden skrives om.
+  - entity: match
+    id: 2002-07-14-aalesunds-fk-raufoss-il
+    path: events[4]
+    change: remove
+    reason: >
+      Aarøys andre mål står i 45. minutt, men det sto 3–1 til pause, og med det målet hadde
+      det stått 4–1. Sunnmørsposten 15. juli 2002, side 15, fører målet på overtid (90+3).
+      Målet føres på nytt med samme scorer, lag og type.
+  - entity: match
+    id: 2002-04-21-raufoss-il-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      «Trond Fredrik Lundvigsen» er en OCR-feil fra resultatboksen i Dagsavisen for Trond
+      Fredriksen, som Sunnmørsposten 22. april 2002, side 18, fører som scorer på straffe.
+      Målet føres på nytt med samme minutt, lag og type.
+  - entity: match
+    id: 2002-04-21-raufoss-il-aalesunds-fk
+    path: events[5]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 22. april 2002, side 18, fører det på overtid
+      (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2002-06-19-fk-haugesund-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Målet sto i 45. minutt. Sunnmørsposten 20. juni 2002, side 20, fører det på overtid
+      (45+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2002-10-06-aalesunds-fk-fk-haugesund
+    path: events[6]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 7. oktober 2002, side 17, fører det på overtid
+      (90+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2001-07-29-aalesunds-fk-sandefjord
+    path: events[0]
+    change: remove
+    reason: >
+      «Frednk Thorsen» er en OCR-feil for Fredrik Thorsen, som Sunnmørsposten 30. juli 2001,
+      side 15, fører som scorer. Målet føres på nytt med samme minutt, lag og type.
+  - entity: match
+    id: 2002-06-26-aalesunds-fk-sogndal
+    path: events[0]
+    change: remove
+    reason: >
+      «Tor H. Aarøy» skrives fullt ut som Tor Hogne Aarøy, slik arkivet ellers fører ham og
+      Sunnmørsposten 27. juni 2002, side 20, skriver. Målet føres på nytt ellers uendret.
+  - entity: match
+    id: 2002-06-26-aalesunds-fk-sogndal
+    path: events[1]
+    change: remove
+    reason: >
+      «Nils O. Sandø» skrives fullt ut som Nils Ottar Sandø, slik arkivet ellers fører ham og
+      Sunnmørsposten 27. juni 2002, side 20, skriver. Målet føres på nytt ellers uendret.
+  - entity: match
+    id: 2002-06-26-aalesunds-fk-sogndal
+    path: events[3]
+    change: remove
+    reason: >
+      «Tor H. Aarøy» skrives fullt ut som Tor Hogne Aarøy, slik arkivet ellers fører ham og
+      Sunnmørsposten 27. juni 2002, side 20, skriver. Målet føres på nytt ellers uendret.
+  - entity: match
+    id: 2001-08-12-mandalskameratene-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 13. august 2001,
+      side 27, ble lest. Boksen har «Erik R. Sannerholt». Feilen i parseren er rettet.
+  - entity: match
+    id: 2002-09-24-skeid-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 25. september
+      2002, side 35, ble lest. Boksen har «Hans Chr. Stormoen», og Sunnmørsposten samme dag,
+      side 20, skriver navnet fullt ut. Feilen i parseren er rettet.
+  - entity: match
+    id: 2002-10-27-aalesunds-fk-sandefjord
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 28. oktober 2002,
+      side 27, ble lest. Boksen og Sunnmørsposten samme dag, side 19, har «Jon E.
+      Skjervold». Feilen i parseren er rettet.
+  - entity: match
+    id: 2004-06-27-kongsvinger-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 28. juni 2004,
+      side 32, ble lest. Boksen har «Jon E. Skjervold». Feilen i parseren er rettet.
+  - entity: match
+    id: 2006-07-16-kongsvinger-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 17. juli 2006,
+      side 26, ble lest. Boksen har «Petter K. Poppe». Feilen i parseren er rettet.
