@@ -81,8 +81,12 @@ describe("newspaper enrichment status", () => {
     expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(31);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(26);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(22);
-    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(3);
-    expect(scaled.filter((entry) => entry.lineup || entry.goalscorers || entry.arena || entry.attendance || entry.referee)).toHaveLength(0);
+    // OCR-løypa for Sunnmørsposten skrev tre pauseresultater og ingen andre fakta. De to
+    // kampene mot Moss i 1976 har siden fått pause, bane, dommer og mer fra faktaboksene i
+    // Moss Dagblad, lest i faksimile. De er de eneste med slike fakta i batchen.
+    const withFacts = scaled.filter((entry) => entry.lineup || entry.goalscorers || entry.arena || entry.attendance || entry.referee);
+    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(5);
+    expect(withFacts.map((entry) => entry.matchId).sort()).toEqual(["1976-05-16-aalesunds-fk-moss", "1976-08-21-moss-aalesunds-fk"]);
 
     expect(status.seasons["1979"]).toMatchObject({
       canonicalMatchesInScope: 39,

@@ -15,11 +15,17 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: aspmyra-stadion
 neutralVenue: false
+attendance: 686
+referee: Audun Damås
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/80c9dc0ffdec3c319e06b8cd69740a73?page=9
+    date: 1983-06-27
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/4c54fd330ce04c5c55ee84446adb1b39?page=8
     date: 1983-06-27
 providers:
   - providerId: fotball-no
@@ -43,13 +49,12 @@ providers:
       - attendance
       - referee
       - venueId
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99063"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c54fd330ce04c5c55ee84446adb1b39?page=8
+    retrievedAt: 2026-12-07
+    fields:
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1983-06-27, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830627-80c9dc0ffdec3c319e06b8cd69740a73
     page: "10"
@@ -59,6 +64,10 @@ sources:
       - referee
       - venueId
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 686
-referee: Audun Damås
-venueId: aspmyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99063"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

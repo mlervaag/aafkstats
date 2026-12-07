@@ -52,8 +52,10 @@ sier at avisa er åpen for alle hos NB, og styrer bare hvordan kilden omtales i 
 `reviewLog: false` lar gjennomgangsloggen stå urørt: den har én oppføring per kamp og
 følger Sunnmørsposten, og en lesing fra en annen avis ville byttet den ut.
 `eventsWithheld` på en lesing holder mål og kort ute av kampfila og sier hvorfor. Det brukes når boksen er lest, men en annen lesing av samme side ikke
-bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel. Lesingene av
-Tidens Krav er beskrevet i [JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md).
+bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel. Et mål uten
+navn stanser ellers hele lesingen, men ikke når målene er holdt tilbake. Lesingene av
+Tidens Krav, Nordlandsposten, Fredriksstad Blad, Moss Dagblad og Moss Avis er beskrevet i
+[JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md).
 
 Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
 kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i

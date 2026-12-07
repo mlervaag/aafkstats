@@ -10,14 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: grand-bodo
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 500
+referee: Kåre Lindboe
+events:
+  - minute: 46
+    type: goal
+    team: away
+    player: Erling Ole Karlsen
+  - minute: 53
+    type: goal
+    team: away
+    player: Morten Kristiansen
+  - minute: 71
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 88
+    type: goal
+    team: home
+    player: Jan Erik Sørnes
+externalReports:
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/5507ca355b23ce3433a535876486dc57?page=7
+    date: 1985-08-05
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83032&underside=kamper
@@ -32,6 +54,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99068.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5507ca355b23ce3433a535876486dc57?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1985-08-05, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

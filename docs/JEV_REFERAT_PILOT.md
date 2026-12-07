@@ -14,7 +14,8 @@ Status per 7. desember 2026: metoden virker, både på referatene arkivet alt ha
 koblet og på motstanderens avis. Piloten skriver fortsatt aldri til `data/`
 selv. Det den finner, føres inn når en lesing fra faksimilen sier det samme, se
 [Ført inn i arkivet](#ført-inn-i-arkivet-faktaboksene-i-tidens-krav). Først ut
-er tretten kamper mot klubbene på Nordmøre 1982–1999.
+er tretten kamper mot klubbene på Nordmøre 1982–1999, og så atten kamper fra fire
+aviser i Bodø, Fredrikstad og Moss.
 
 I tillegg har piloten levert ni kamper der faksimilen sier noe annet enn
 arkivet, og funnet at medlemsbladenes resultatlister for 1960 og 1962 var feil
@@ -410,6 +411,68 @@ Det lesingen fra faksimilen viste om faktaboksleseren i koden:
   lag. 22. september 1991 var det grunnen til at kampen stoppet på
   `factbox_disagrees`.
 
+## Ført inn i arkivet: faktaboksene i fire aviser fra andre byer
+
+Samme regel og samme løype er brukt på Nordlandsposten, Fredriksstad Blad,
+Moss Dagblad og Moss Avis. Atten kamper fra 1976 til 1997 har en faktaboks
+ved referatet. Alle er lest fra utsnitt av faksimilen og ført i fire
+lesefiler under `data/discovery/facsimile-readings/`.
+
+| Avis | Kamper | Mål ført | Mål holdt tilbake |
+|---|---|---|---|
+| Nordlandsposten 1983–1987 | 8 | 5 | 2 |
+| Fredriksstad Blad 1989 | 2 | 2 | 0 |
+| Moss Dagblad 1976–1995 | 4 | 2 | 2 |
+| Moss Avis 1993–1997 | 4 | 4 | 0 |
+| I alt | 18 | 13 | 4 |
+
+Den attende kampen, Bodø/Glimt–Aalesund 26. juni 1983, endte 0–0 og har
+ingen mål å føre.
+
+| | Kamper |
+|---|---|
+| Pausestilling ny | 9 |
+| Dommer ny | 12 |
+| Bane ny | 8 |
+| Tilskuertall nytt | 8 |
+| Laguttak ført | 5 |
+| Kamper som ikke hadde referatlenke fra før | 5 |
+
+Fredriksstad Blad trykker begge lag, så de to kampene i 1989 har fått
+Aalesunds laguttak også.
+
+De fire kampene der målene er holdt tilbake:
+
+- **9. oktober 1983, Bodø/Glimt (2–1).** Boksen fører pause 2–0, men det
+  andre målet i 54. minutt. Minuttet eller pausen er feil trykt.
+- **13. juni 1987, Bodø/Glimt (3–2).** Boksen har Rune Ulvestad og Erling
+  Ytterland (to) som Aalesunds målscorere. Jev navnga i tillegg Torfinn
+  Rolandsen, som står i nabosaken om en annen kamp.
+- **16. mai 1976, Moss (1–3).** Boksen gir minuttet for Aalesunds mål, men
+  ikke målscoreren. Jev leste Hans Akslen i referatet i Moss Avis.
+- **23. mai 1993, Moss (0–1).** Moss Dagblad fører målet i 4. minutt, Moss
+  Avis i 3. minutt.
+
+Ett tilskuertall avviker fra arkivet og er ikke rettet: 8. oktober 1989
+(avisa 382 betalende, arkivet 392). To tilskuertall er trykt med «ca.» og er
+ikke ført: 16. mai 1976 (1 000) og 13. juni 1987 (1 200, arkivet har 1 275).
+
+Det lesingen viste:
+
+- **De to boksene piloten merket `factbox_disagrees`, er tydelige i
+  faksimilen.** 4. august 1985 kom uenigheten fra OCR-feil i navnene
+  («Krogstad», «Jau Krik Surnes»), og boksen og Jev er enige. 13. juni 1987
+  kom den fra navnet Jev hentet i nabosaken.
+- **Koden flyttet minutter i to bokser.** 13. juni og 12. september 1987
+  står hvert mål på egen linje med minuttet etter navnet. Koden ga målene
+  minuttet fra linja over, så Einar Arne Roth fikk minuttet til Lars
+  Helbostad. 28. april 1985 gikk den glipp av minuttet i «(20. min.)».
+- **Moss-avisene har faktaboks på 1990-tallet.** Piloten fant ingen, fordi
+  boksen står som en smal spalte med resultatet i store typer øverst og
+  «Mål:» til slutt. Seks kamper har slik boks.
+
+Ni kamper fra de fem avisene har ingen faktaboks. De er ikke ført.
+
 ## Fasit fra faksimile
 
 De 65 sidene piloten valgte i Tidens Krav er lest på nytt fra bildet av siden.
@@ -657,11 +720,9 @@ gått gjennom det: OCR-former og selvmål måtte føres inn for hånd.
 2. La et menneske kontrollere et utvalg av fasiten for Tidens Krav. De 35
    sidene bare bildemodellen har lest står i
    [stikkprøvelista](research/JEV_FASIT_STIKKPROVE_TIDENS_KRAV.md).
-3. Les sidene bak de ti kandidatene fra de fem andre avisene i faksimile, og
-   de to faktaboksene som er uenige med arkivet (4. august 1985 og 13. juni
-   1987).
-4. Lær faktaboksleseren formatet i Moss Avis, og legg til aviser for flere
-   byer.
+3. Lær faktaboksleseren boksen i Moss-avisene fra 1990-tallet, og at
+   minuttet kan stå etter navnet på egen linje.
+4. Legg til aviser for flere byer.
 5. Bygg spillerstall per sesong. Uten den gir personregisteret ingen forslag
    for 1945–1999, og skrivemåter som Brogstad, Brokstad og Krogstad blir ikke
    slått sammen.
