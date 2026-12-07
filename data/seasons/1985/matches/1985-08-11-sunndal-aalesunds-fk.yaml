@@ -68,6 +68,11 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1985-08-12, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cddedd52dec20611fee8cced1457c074?page=12
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: sunnmorsposten-19850812-1559effe2d4a1cf0a520ad6a4b1acc89
     page: "9"
@@ -78,7 +83,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/1559effe2d4a1cf0a520ad6a4b1acc89?page=8
+      - value: 400
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/cddedd52dec20611fee8cced1457c074?page=12"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99078"

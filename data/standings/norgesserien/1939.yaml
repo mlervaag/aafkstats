@@ -1,0 +1,80 @@
+competitionId: norgesserien
+season: 1939
+table:
+  - position: 1
+    name: Kristiansund
+    clubId: kfk
+    played: 10
+    wins: 8
+    draws: 1
+    losses: 1
+    goalsFor: 46
+    goalsAgainst: 11
+    points: 17
+    outcome: none
+  - position: 2
+    name: Clausenengen
+    clubId: clausenengen
+    played: 10
+    wins: 8
+    draws: 0
+    losses: 2
+    goalsFor: 31
+    goalsAgainst: 20
+    points: 16
+    outcome: none
+  - position: 3
+    name: Aalesund
+    clubId: aalesunds-fk
+    played: 10
+    wins: 5
+    draws: 2
+    losses: 3
+    goalsFor: 25
+    goalsAgainst: 20
+    points: 12
+    outcome: none
+  - position: 4
+    name: Rollon
+    clubId: rollon
+    played: 10
+    wins: 4
+    draws: 1
+    losses: 5
+    goalsFor: 20
+    goalsAgainst: 21
+    points: 9
+    outcome: none
+  - position: 5
+    name: Braatt
+    clubId: braatt
+    played: 10
+    wins: 2
+    draws: 0
+    losses: 8
+    goalsFor: 21
+    goalsAgainst: 41
+    points: 4
+    outcome: none
+  - position: 6
+    name: Nordlandet
+    clubId: nordlandet
+    played: 10
+    wins: 1
+    draws: 0
+    losses: 9
+    goalsFor: 14
+    goalsAgainst: 44
+    points: 2
+    outcome: relegated
+    note: Relegated
+progression: []
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/1939/Norges.html
+    retrievedAt: 2026-12-07
+    fields:
+      - table
+    note: Lest med rsssf@1. Tabellen er hentet.
+sources: []
+note: "Plasseringskurven er utelatt: sida har bare tabeller, ingen enkeltresultater."

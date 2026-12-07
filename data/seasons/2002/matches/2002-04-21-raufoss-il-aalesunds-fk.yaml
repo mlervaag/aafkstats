@@ -113,6 +113,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-04-22, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"
@@ -121,7 +126,19 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 714
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/84a89f29085305af290df9f357a093b7?page=31
+      - value: 718
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-first-2002-04-21-raufoss-aalesunds-fk
