@@ -224,6 +224,21 @@ export interface NameCandidate {
  * i referatet, er «Nedregård» alene et tredje navn: koden vet ikke hvem av
  * brødrene avisa mener, og skal ikke late som.
  */
+/**
+ * Plassen på laget, skrevet foran navnet: «ch. Hågensen», «i. v. Iversen».
+ *
+ * Avisene skrev slik til ut på 1960-tallet. Punktumet etter forkortelsen er
+ * ikke en setningsslutt, og uten denne regelen ble navnet etter lest som et
+ * ord med stor forbokstav først i en setning og aldri spurt om. Det kostet
+ * seks av tretten oversette målscorere i Tidens Krav.
+ *
+ * Bokstavene er de plassene har: høyre, venstre, senter, ytre og indre, fulgt
+ * av back, half, forward, ving eller løper.
+ */
+const POSITION_BEFORE = /(?:^|[^\p{L}])(?:[hvcyi]\.?\s?[bhfvl]|[ck])\.\s*$/iu;
+/** En forbokstav foran etternavnet, som i lagoppstillingens «H. Ødegård». Heller ikke den er en setningsslutt. */
+const INITIAL_BEFORE = /(?:^|[^\p{L}])\p{Lu}\.\s*$/u;
+
 export function nameCandidates(text: string, exclude: string[], limit = 40): NameCandidate[] {
   const excluded = new Set([...exclude.flatMap((name) => normalizeName(name).split(" ")), ...NOT_A_NAME]);
   const longExcluded = [...excluded].filter((word) => word.length >= 5);
@@ -241,6 +256,8 @@ export function nameCandidates(text: string, exclude: string[], limit = 40): Nam
     if (excluded.has(key) || excluded.has(stripGenitive(key))) continue;
     if (longExcluded.some((word) => key.startsWith(word))) continue;
     const before = text.slice(Math.max(0, match.index - 3), match.index);
+    const lead = text.slice(Math.max(0, match.index - 8), match.index);
+    const afterPosition = POSITION_BEFORE.test(lead) || INITIAL_BEFORE.test(lead);
     words.push({
       key,
       raw,
@@ -248,7 +265,7 @@ export function nameCandidates(text: string, exclude: string[], limit = 40): Nam
       end: match.index + raw.length,
       // Kolon regnes ikke som setningsslutt: «80. min.: Stig Kavli» og
       // «Dommer: Leif Henriksen» er der fornavnene står i en faktaboks.
-      midSentence: match.index > 0 && !/[.!?»«"”“—–-]\s*$/u.test(before),
+      midSentence: match.index > 0 && (afterPosition || !/[.!?»«"”“—–-]\s*$/u.test(before)),
     });
   }
 
@@ -522,6 +539,12 @@ export interface ReportDecision {
   unsettled: ScorerCandidate[];
   /** Andre navn teksten omtaler som Aalesund-spillere. */
   players: ScorerCandidate[];
+  /**
+   * Navn som ble spurt om og lagt bort: ikke en person, eller verken målscorer
+   * eller Aalesund-spiller. Uten dem kan ingen se om en oversett målscorer
+   * manglet i teksten eller ble avvist av modellen.
+   */
+  dismissed: ScorerCandidate[];
 }
 
 /**
@@ -560,24 +583,25 @@ export function decideReport(
     namesDamaged: read(ARTICLE_QUESTIONS.navnErSkadet),
     otherResult: read(ARTICLE_QUESTIONS.annetResultat),
   };
-  const empty = { goalscorers: [], unsettled: [], players: [] };
+  const empty = { goalscorers: [], unsettled: [], players: [], dismissed: [] };
 
   if (verdict(article.isReport) === "no") return { status: "not_a_report", flags: [], article, ...empty };
 
-  const all: ScorerCandidate[] = names
-    .map((candidate, index) => ({
-      ...candidate,
-      person: read(personKey(index)),
-      scored: read(scoredKey(index)),
-      played: read(playedKey(index)),
-      suggestions: suggest(candidate.name),
-    }))
-    // Et klart nei på om ordet er et menneske fjerner det helt. Alt annet
-    // blir stående, også det uavklarte.
-    .filter((candidate) => verdict(candidate.person) !== "no");
+  const asked: ScorerCandidate[] = names.map((candidate, index) => ({
+    ...candidate,
+    person: read(personKey(index)),
+    scored: read(scoredKey(index)),
+    played: read(playedKey(index)),
+    suggestions: suggest(candidate.name),
+  }));
+  // Et klart nei på om ordet er et menneske fjerner det helt. Alt annet
+  // blir stående, også det uavklarte.
+  const all = asked.filter((candidate) => verdict(candidate.person) !== "no");
   const goalscorers = all.filter((candidate) => verdict(candidate.scored) === "yes");
   const unsettled = all.filter((candidate) => verdict(candidate.scored) === "unsettled");
   const players = all.filter((candidate) => verdict(candidate.scored) === "no" && verdict(candidate.played) === "yes");
+  const kept = new Set([...goalscorers, ...unsettled, ...players]);
+  const dismissed = asked.filter((candidate) => !kept.has(candidate));
 
   const flags: ReportFlag[] = [];
   if (verdict(article.isReport) === "unsettled") flags.push("unsettled_report");
@@ -608,7 +632,7 @@ export function decideReport(
     : goalscorers.length > 0
       ? "candidates"
       : "no_scorers_named";
-  return { status, flags, article, goalscorers, unsettled, players };
+  return { status, flags, article, goalscorers, unsettled, players, dismissed };
 }
 
 /**

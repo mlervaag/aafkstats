@@ -49,7 +49,8 @@ const DASH = "[-–—]";
 const HEADER = new RegExp(`(\\d{1,2})\\s*${DASH}\\s*(\\d{1,2})\\s*\\(\\s*(\\d{1,2})\\s*${DASH}\\s*(\\d{1,2})\\s*\\)`, "u");
 const RUNNING_SCORE = new RegExp(`(?<![\\d.])(\\d{1,2})\\s*${DASH}\\s*(\\d{1,2})(?![\\d.]*\\d)`, "gu");
 const NAME = "\\p{Lu}[\\p{L}'’-]+(?:\\s+(?:\\p{Lu}\\.\\s*)?\\p{Lu}[\\p{L}'’-]+){0,2}";
-const NAME_AFTER = new RegExp(`^\\s*(${NAME})(?!\\s*:)`, "u");
+// Minuttet kan stå mellom stillingen og navnet: «1-0 (48) Kai Birger Myrold».
+const NAME_AFTER = new RegExp(`^\\s*(?:\\((\\d{1,3})\\)\\s*)?(${NAME})(?!\\s*:)`, "u");
 const NAME_BEFORE = new RegExp(`(${NAME})\\s*$`, "u");
 /** Ledetekster i boksen. De har stor forbokstav og står rett etter et navn. */
 const LABEL = /\s+(?:Banens|Dommer\w*|Spillerbytte\w*|Bytter|Gult|Gule|Rødt|Røde|Kort|Advarsler|Mål|Scoringer|Tilskuere|Lagene|Aalesunds?|Ålesunds?)$/u;
@@ -90,17 +91,19 @@ export function readFactBox(text: string): FactBox | undefined {
     // («0-1 Leonhardsen»), og holder seg til én måte gjennom boksen.
     if (nameFirst === undefined && (named.before || named.after)) nameFirst = !named.after;
     const scorer = (nameFirst ? named.before : named.after) ?? undefined;
+    const scorerName = scorer ? (nameFirst ? scorer[1] : scorer[2]) : undefined;
 
     const around = nameFirst
       ? before.slice(0, scorer ? scorer.index : before.length)
       : before;
     const minute = /(\d{1,3})\.?\s*min\.?\s*:?\s*$/iu.exec(around)
+      ?? (!nameFirst && scorer?.[1] ? scorer : null)
       ?? /^\s*\((\d{1,3})\)/u.exec(after.slice(scorer && !nameFirst ? scorer[0].length : 0));
 
     goals.push({
       score,
       side,
-      ...(scorer ? { scorer: scorer[1]!.replace(/\s+/g, " ").replace(LABEL, "") } : {}),
+      ...(scorerName ? { scorer: scorerName.replace(/\s+/g, " ").replace(LABEL, "") } : {}),
       ...(minute && Number(minute[1]) <= 130 ? { minute: Number(minute[1]) } : {}),
     });
     current = score;

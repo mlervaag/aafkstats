@@ -172,6 +172,17 @@ describe("navn som kandidater", () => {
     expect(nameCandidates(report, ["Aalesund"])).toEqual([{ name: "John H. Aam", mentions: 2 }]);
   });
 
+  it("tar med navnet etter en plassbetegnelse eller en forbokstav", () => {
+    // Punktumet etter «ch.» og «H.» er ikke en setningsslutt. Uten dette ble
+    // målscoreren aldri spurt om.
+    const report = "Det er 20 sekunder igjen da ch. Hågensen setter ballen i mål. Fire minutter senere økte de ved ih. Rutgerson. Scoringen kom ved i. v. Iversen. Laget: O. Ringdal, H. Ødegård.";
+    expect(nameCandidates(report, ["Aalesund"]).map((entry) => entry.name)).toEqual(["Hågensen", "Rutgerson", "Iversen", "Ringdal", "Ødegård"]);
+  });
+
+  it("leser fortsatt ikke et ord først i en setning som et navn", () => {
+    expect(nameCandidates("Kampen gikk i mål. Deretter ble det stille. Publikum gikk hjem.", ["Aalesund"])).toEqual([]);
+  });
+
   it("lar etternavnet stå alene når to brødre deler det", () => {
     const report = "Først scoret Steinar Nedregård, så la Karsten Nedregård på, og til slutt ble det mål ved Nedregård.";
     expect(nameCandidates(report, ["Aalesund"]).map((entry) => entry.name).sort()).toEqual(["Karsten Nedregård", "Nedregård", "Steinar Nedregård"]);
@@ -263,6 +274,15 @@ describe("faktaboksen lest av kode", () => {
     const box = readFactBox("KFK-Aalesund 1-2 (0-1) 500 tilskuere 0-1 Rune Sunde (12), 1-2 Stig Kavli (80).")!;
     expect(box.complete).toBe(false);
     expect(box.goals).toHaveLength(1);
+  });
+
+  it("leser minuttet når det står mellom stillingen og navnet", () => {
+    const box = readFactBox("SURNADAL - AALESUND 1-1 (0-0) Syltøran: 500 betalende tilskuere. Scoringer: 1-0 (48) Kai Birger Myrold, 1-1 (75) Steinar Sæter (straffe). Dommer: Frode Kvam, Strindheim.")!;
+    expect(box.complete).toBe(true);
+    expect(box.goals).toEqual([
+      { score: [1, 0], side: "first", scorer: "Kai Birger Myrold", minute: 48 },
+      { score: [1, 1], side: "second", scorer: "Steinar Sæter", minute: 75 },
+    ]);
   });
 
   it("leser ikke to tilfeldige tallpar som resultat og pause", () => {
@@ -476,6 +496,7 @@ describe("sammenligning med fasit", () => {
     goalscorers: scorers.map((name) => ({ name, mentions: 1, person: 0.9, scored: 0.9, played: 0.9, suggestions: [] })),
     unsettled: [],
     players: [],
+    dismissed: [],
     ...overrides,
   });
 

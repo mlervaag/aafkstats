@@ -32,7 +32,7 @@ labels:
   checked: true
   report: true
   result: [2, 2]
-  aafkScorers: [Tolås, John Nergård]
+  aafkScorers: [Tolås|~Toiås, John Nergård]
   note: Kampen mellom Alesund Fotballklubb og K.F.K. endte 2–2. K.F.K.s andre mål ble ikke knyttet til noen navngitt målscorer.
 - matchId: 1947-05-11-aalesunds-fk-kfk
   issued: '1947-05-12'
@@ -126,9 +126,10 @@ labels:
   issued: '1952-05-26'
   page: '3'
   reader: gpt-5.6-terra
+  checked: true
   report: true
   result: [1, 1]
-  aafkScorers: [H. Ødegård]
+  aafkScorers: [H. Ødegård|~Odegård]
   note: Kampreferatet omtaler Braatt–Ålesund som en uavgjort kamp med sluttresultat 1–1. Avisa oppgir ikke tilskuertall.
 - matchId: 1953-09-06-aalesunds-fk-kfk
   issued: '1953-09-07'
