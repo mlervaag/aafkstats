@@ -28,7 +28,45 @@ events:
     type: goal
     team: home
     player: Daniel Marcin Lubieniecki
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Thomas Sandem
+      - Berat Jusufi
+      - Artur Faranczuk
+      - Ole Heieren Hansen
+      - Tam Thien Tran
+      - Bjørnar Johannessen
+      - Daniel Marcin Lubieniecki
+      - Kim André Larsen
+      - Fredrik Dahm
+      - Dyland Mcallister
+      - Martin Wiig
+    subs:
+      - Anders Mathisen
+      - Mamadou D. Latyr
+  away:
+    starters:
+      - Adin Brown
+      - Bjørn Erik Melland
+      - Joakim Alexandersson
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Dag Roar Ørsal
+      - Karl Oskar Fjørtoft
+      - Amund Skiri
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Joakim Austnes
+    subs:
+      - Trond Fredriksen
+      - Kabba Samura
+      - Herman Ekeberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7c24211474678310ff6c9ef760b61e22?page=21
+    date: 2006-08-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -53,6 +91,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-08-28, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c24211474678310ff6c9ef760b61e22?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-08-28, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

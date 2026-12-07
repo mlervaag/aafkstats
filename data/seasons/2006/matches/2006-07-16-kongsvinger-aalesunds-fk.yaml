@@ -10,17 +10,106 @@ competition:
 home:
   clubId: kongsvinger
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 venueId: gjemselund-stadion
 neutralVenue: false
 attendance: 1702
 referee: Petter K. Poppe
-events: []
-externalReports: []
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Lasse Olsen
+  - minute: 15
+    type: goal
+    team: away
+    player: Dedé Anderson
+  - minute: 54
+    type: substitution
+    team: home
+    player: Peter Lindau
+    playerOff: Paul Olausson
+  - minute: 54
+    type: substitution
+    team: home
+    player: Bjørn Inge Rødfoss
+    playerOff: Patrick Holtet
+  - minute: 62
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 67
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Dedé Anderson
+  - minute: 67
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Trond Fredriksen
+  - minute: 76
+    type: goal
+    team: away
+    player: Dag Roar Ørsal
+  - minute: 76
+    type: substitution
+    team: home
+    player: Mads Kristian Skjærvold
+    playerOff: Harald Stormoen
+  - minute: 84
+    type: substitution
+    team: away
+    player: Herman Ekeberg
+    playerOff: Dag Roar Ørsal
+  - minute: 85
+    type: goal
+    team: away
+    player: Lasse Olsen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Fredrik Eriksen
+      - Håkon Wibe-Lund
+      - Kai Olav Ryen
+      - Per Verner Rønning
+      - Kjetil Byfuglien
+      - Ørjan Berg Hansen
+      - Harald Stormoen
+      - Lars Erik Fremming
+      - Paul Olausson
+      - Tor Andreas Gundersen
+      - Patrick Holtet
+    subs:
+      - Peter Lindau
+      - Bjørn Inge Rødfoss
+      - Mads Kristian Skjærvold
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Erlend Holm
+      - Herman Ekeberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/33de82b5036c4fac42bc8e57e457512e?page=19
+    date: 2006-07-17
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -42,6 +131,17 @@ providers:
       - attendance
       - referee
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-07-17, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/33de82b5036c4fac42bc8e57e457512e?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-07-17, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -28,7 +28,45 @@ events:
     type: penalty_goal
     team: home
     player: André Nevstad
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Thomas Gjørtz
+      - Sindre Eid
+      - Fredrik Klock
+      - Fredrik Garshol
+      - Helge Edinsen
+      - André Nevstad
+      - Eirik Hoseth
+      - Anders Vaagen
+      - Knut Hovel Heiaas
+      - Jan Rune Teigen
+    subs:
+      - Kristoffer Tollås
+      - Oddmund Vaagsholm
+      - Finn Erik Stavseng
+  away:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Lasse Olsen
+      - Erlend Holm
+      - Kabba Samura
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cab1a03fc0f3c7b9eaddfa0f12beac85?page=15
+    date: 2006-09-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -53,6 +91,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-09-10, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cab1a03fc0f3c7b9eaddfa0f12beac85?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-09-11, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -31,7 +31,42 @@ events:
     type: goal
     team: away
     player: Lasse Olsen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Eirik Sørensen
+      - Leo Olsen
+      - Tom Erik Richardsen
+      - Lars Nymo Trulsen
+      - Daniel Reinoso
+      - Bjørn Strøm
+      - Thomas Heide
+      - Preben Yttergård Hansen
+      - Eirik Yndestad
+      - Ole Talberg
+      - Mohammed Ahamed
+    subs:
+      - Espen Minde
+      - Vegard Knutsen
+  away:
+    starters:
+      - Andreas Lie
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Joakim Alexandersson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Joakim Austnes
+    subs:
+      - Kristoffer Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dd77ba85b5da50c364c60356f0f5fbdb?page=16
+    date: 2006-04-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -55,6 +90,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-04-10, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd77ba85b5da50c364c60356f0f5fbdb?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-04-10, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

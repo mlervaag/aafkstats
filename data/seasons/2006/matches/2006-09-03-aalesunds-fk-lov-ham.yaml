@@ -30,7 +30,43 @@ events:
   - minute: 61
     type: own_goal
     team: home
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Joakim Austnes
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Dag Roar Ørsal
+      - Lasse Olsen
+  away:
+    starters:
+      - Martin Hollund
+      - Vegar Landro
+      - Kristian Vange
+      - Knut Walde
+      - Erik Havnvik
+      - Gjermund B. Hansen
+      - Erlend Storesund
+      - Imad Chhadeh
+      - Arve Walde
+      - Endre Hansen
+      - Ørjan Låstad
+    subs:
+      - Henning Aga
+      - Johnny Gallefoss
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a8a7cfe990a86df1c9a9d0ce4fad2612?page=20
+    date: 2006-09-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -55,6 +91,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-09-04, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8a7cfe990a86df1c9a9d0ce4fad2612?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-09-04, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
