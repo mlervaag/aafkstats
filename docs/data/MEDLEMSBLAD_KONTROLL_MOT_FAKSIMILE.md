@@ -302,20 +302,23 @@ påstander» i [`DATAMODELL.md`](../DATAMODELL.md).
   besluttet om påstander som nå er trukket.
 
 Sesongen viser fortsatt til side 69 i feltet `page`. Å rette det er en endring
-bevaringsvernet stanser, og det er med i forslaget under.
+bevaringsvernet stanser. Se [Det som ikke er gjort](#det-som-ikke-er-gjort).
 
 ## Det som ikke er gjort
 
-- **De tretten andre feilførte radene fra 1959 står fortsatt.** Unntakene som
-  åpner for å rette dem, er foreslått i
-  [`MEDLEMSBLAD_1959_1960_BEVARINGSUNNTAK.yaml`](MEDLEMSBLAD_1959_1960_BEVARINGSUNNTAK.yaml)
-  og må godkjennes og ligge på `main` før rettingen.
+- **De tretten andre feilførte radene fra 1959 står fortsatt.** Rettingen
+  trenger 31 unntak: resultatet og noten i hver rad. De er foreslått i en
+  egen endring og må godkjennes og ligge på `main` før rettingen. Radene
+  rettes på stedet og beholder nummer og ID, slik raden for Tatran Presov ble
+  rettet: motstander og rekkefølge stemmer med bladet, det er tallene som er
+  feil.
 - **De to første påstandene i fila for 1960 står ikke på siden de viser til.**
   «Sunnmørscupen: ÅFK–Aksla 4–1» og «ÅFK–Langevåg 1–3» viser til side 19.
   Siden ble lest i faksimile 7. desember 2026. Den omtaler en treningskamp
   mot Aksla som endte 1–1, og reservelagets kamper mot Aksla og Langevåg.
   Resultatlisten på side 60 har ingen av de to resultatene i Sunnmørscupen.
-  Unntakene for å trekke dem er med i samme forslag. Den tredje, finalen mot
+  Unntakene for å trekke dem er med i samme forslag, sammen med unntaket for
+  å rette sesongens `page` fra 69 til 60. Den tredje påstanden, finalen mot
   Hødd 1–0 på side 43, stemmer.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
   resultatlisten. Listen står på side 48. Det er ikke rettet.
