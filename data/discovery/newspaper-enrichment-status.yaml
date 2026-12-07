@@ -36,7 +36,7 @@ totals:
   residualPreviewOnly: 28
   residualFixtureOnly: 0
   residualWeakCandidate: 19
-  lineups: 760
+  lineups: 761
   goalscorers: 990
   arenas: 949
   attendances: 989
@@ -44,7 +44,7 @@ totals:
   halfTimeScores: 1165
   conflictCandidates: 40
   newLineups: 0
-  newPlayers: 5335
+  newPlayers: 5349
   newGoalscorers: 0
   newEvents: 461
   newArenas: 131
@@ -3357,7 +3357,7 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 33
+    lineups: 34
     goalscorers: 34
     arenas: 27
     attendances: 33
@@ -3365,7 +3365,7 @@ seasons:
     halfTimeScores: 33
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 883
+    newPlayers: 897
     newGoalscorers: 0
     newEvents: 98
     newArenas: 6
@@ -50678,7 +50678,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -50709,9 +50709,10 @@ entries:
         - attendance
         - referee
         - events
+        - lineups.home
         - lineups.away
         - externalReports
-      newPlayers: 14
+      newPlayers: 28
       newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false

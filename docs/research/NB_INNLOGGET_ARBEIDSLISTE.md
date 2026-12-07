@@ -221,8 +221,10 @@ Regelen over gjelder også her.
 - Fire brente straffespark i 2005 står bare i lesingens `note`, fordi boksen ikke gir
   minuttet: `2005-06-26` Lyn, `2005-07-24` Rosenborg, `2005-08-13` Vålerenga og
   `2005-09-18` Bodø/Glimt.
-- `2006-08-20-aalesunds-fk-moss`: AaFKs lag er ikke ført. NB stengte utgaven i to timer
-  etter første visning, så spillerbørsen leses i en egen endring.
+- `2006-08-20-aalesunds-fk-moss`: NB stengte utgaven i to timer etter første visning, så
+  AaFKs lag ble lest i et eget besøk. Spillerbørsen gir innbytterne Erlend Holm (75),
+  Bjørn Erik Melland (76) og Stian Johnsen (88), men ikke hvem de erstattet, så byttene er
+  ikke ført som hendelser.
 - `2006-11-05-pors-grenland-aalesunds-fk`: boksen har feil resultat i toppen, «3-3 (0-2)».
   Resultatet er ført etter målrekka, som ender på 1–5, og pausestillingen er utelatt.
 - 2006: laguttaket til Moss i `2006-04-30-moss-aalesunds-fk` er ikke ført, fordi boksen
