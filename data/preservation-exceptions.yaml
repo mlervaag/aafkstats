@@ -21,6 +21,9 @@
 # Desember 2026: Sunnmørsposten 2000–2002 er lest i faksimile. Lesingen fant ekstraomganger,
 # overtidsmål, OCR-feil og dommernavn kuttet ved punktum i tolv kamper, de to siste også i
 # 2004 og 2006. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+#
+# Desember 2026: Sunnmørsposten 2003 er lest i faksimile. Fire mål i tre kamper sto i
+# 90. minutt uten tilleggstid. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
 exceptions:
   - entity: match
     id: 1964-05-10-aalesunds-fk-hodd
@@ -2049,3 +2052,32 @@ exceptions:
     reason: >
       Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 17. juli 2006,
       side 26, ble lest. Boksen har «Petter K. Poppe». Feilen i parseren er rettet.
+  - entity: match
+    id: 2003-04-26-aalesunds-fk-sk-brann
+    path: events[5]
+    change: remove
+    reason: >
+      Valencias mål sto i 90. minutt. Sunnmørsposten 28. april 2003, side 17, fører det på
+      overtid (90+1). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2003-06-22-molde-fk-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Berg Hestads mål sto i 90. minutt. Sunnmørsposten 23. juni 2003, side 17, fører det på
+      overtid (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2003-06-22-molde-fk-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Gjerdes vinnermål sto i 90. minutt. Sunnmørsposten 23. juni 2003, side 17, fører det på
+      overtid (90+5), etter Molde-utligningen i 90+3. Målet føres på nytt med tilleggstiden og
+      ellers uendret.
+  - entity: match
+    id: 2003-08-16-aalesunds-fk-rosenborg-bk
+    path: events[1]
+    change: remove
+    reason: >
+      Storflors mål sto i 90. minutt. Sunnmørsposten 18. august 2003, side 15, fører det på
+      overtid (90+1). Målet føres på nytt med tilleggstiden og ellers uendret.

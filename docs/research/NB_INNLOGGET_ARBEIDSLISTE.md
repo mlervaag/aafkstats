@@ -30,7 +30,9 @@ står avgjørelsen og begrunnelsen som en konflikt i kampfila.
   Med målet før pause hadde pausestillingen vært 4–1, ikke 3–1.
 - Overtidsmål som sto uten tilleggstid: `2002-04-21-raufoss-il-aalesunds-fk` (90+3),
   `2002-06-19-fk-haugesund-aalesunds-fk` (45+2) og `2002-10-06-aalesunds-fk-fk-haugesund`
-  (90+2).
+  (90+2). Fra 2003: `2003-04-26-aalesunds-fk-sk-brann` (90+1),
+  `2003-06-22-molde-fk-aalesunds-fk` (90+3 og 90+5) og `2003-08-16-aalesunds-fk-rosenborg-bk`
+  (90+1).
 - OCR-feil i målscorerne: «Trond Fredrik Lundvigsen» er Trond Fredriksen
   (`2002-04-21-raufoss-il-aalesunds-fk`), og «Frednk Thorsen» er Fredrik Thorsen
   (`2001-07-29-aalesunds-fk-sandefjord`).
@@ -54,9 +56,6 @@ sier noe annet, betyr ikke at avisa har rett.
   andre kamper), «Bjørn Helge Sælen» hos avisa.
 - `2002-04-21-raufoss-il-aalesunds-fk`: avisa skriver både «Christian» og «Kristian» Johnsen.
   Arkivet har 714 tilskuere, avisa 718.
-- Overtidsmål som står uten tilleggstid i arkivet: `2003-04-26-aalesunds-fk-sk-brann`
-  (90+1), `2003-06-22-molde-fk-aalesunds-fk` (90+3 og 90+5) og
-  `2003-08-16-aalesunds-fk-rosenborg-bk` (90+1). Det er samme feil som ble rettet for 2002.
 
 Skrivemåter der arkivet og avisa er uenige:
 
