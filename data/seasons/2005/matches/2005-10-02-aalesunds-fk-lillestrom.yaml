@@ -20,7 +20,7 @@ neutralVenue: false
 attendance: 10545
 referee: Tommy Skjerven
 events:
-  - minute: 56
+  - minute: 57
     type: goal
     team: home
     player: Lasse Olsen
@@ -101,9 +101,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-10-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c615c0045e444a4feb2740fc7fb092f6?page=21
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Romerikes Blad 2005-10-03, side 22, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Lasse Olsens mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 56
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 57
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 3. oktober 2005, side 17.
+      - value: 57
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Romerikes Blad 3. oktober 2005, side 22.
+    resolved: true
+    chosen: 57
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Romerikes Blad har 57. minutt, RSSSF 56.
+    locked: false
+    note: Sunnmørsposten og Romerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-10-02-aalesunds-fk-lillestrom

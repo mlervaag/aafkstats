@@ -17,7 +17,7 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
-attendance: 10300
+attendance: 10310
 referee: Kjell Alseth
 events:
   - minute: 2
@@ -121,6 +121,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e1f3e24741798e79848aac469843f745?page=17
+    retrievedAt: 2026-12-08
+    fields:
+      - attendance
+    note: Lest i faksimile av Glåmdalen 2006-10-30, side 18, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -132,10 +138,17 @@ conflicts:
       - value: 10310
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/c77bc02f9e45df3db274f4787168f6ee?page=22"
-    resolved: false
-    decision: unresolved
+      - value: 10310
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Glåmdalen 30. oktober 2006, side 18.
+    resolved: true
+    chosen: 10310
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Glåmdalen har 10310 tilskuere, Dagsavisen 10300.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+    note: Sunnmørsposten og Glåmdalen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-10-29-aalesunds-fk-kongsvinger

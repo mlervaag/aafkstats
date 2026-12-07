@@ -97,9 +97,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-04-24, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/534f542c8cc090422276a5fa9b8c8daf?page=13
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Sogn Avis 2006-04-24, side 14, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttet for Aarøys mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 55
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 24. april 2006, side 25.
+      - value: 54
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 24. april 2006, side 17.
+      - value: 55
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sogn Avis 24. april 2006, side 14.
+    resolved: true
+    chosen: 55
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Sogn Avis har 55. minutt, Sunnmørsposten 54. Arkivet beholder 55.
+    locked: false
+    note: Sunnmørsposten og Sogn Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-04-23-aalesunds-fk-sogndal

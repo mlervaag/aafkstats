@@ -130,9 +130,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-10-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81ff894b3f7e26d2c5fae6918c524632?page=32
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Dagsavisen 2005-10-16, side 33, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Erlend Holms mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 33
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 32
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 17. oktober 2005, side 17.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 16. oktober 2005, side 33.
+    resolved: true
+    chosen: 33
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: RSSSF og Dagsavisen har 33. minutt, Sunnmørsposten 32. Arkivet beholder 33.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-10-15-start-aalesunds-fk

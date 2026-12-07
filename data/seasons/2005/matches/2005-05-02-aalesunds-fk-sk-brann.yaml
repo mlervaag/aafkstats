@@ -18,7 +18,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 10600
-referee: Roy Helge Olsen
+referee: Kjell Alseth
 events:
   - minute: 26
     type: goal
@@ -113,6 +113,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-05-03, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c96ccf0f282c267c1b15554491db7278?page=21
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+    note: Lest i faksimile av Bergensavisen 2005-05-03, side 22, som tredje kilde der Wikipedia og Sunnmørsposten er uenige om dommeren. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -122,10 +128,17 @@ conflicts:
         providerId: wikipedia
       - value: Kjell Alseth
         providerId: nasjonalbiblioteket
-    resolved: false
-    decision: unresolved
+      - value: Kjell Alseth
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 3. mai 2005, side 22.
+    resolved: true
+    chosen: Kjell Alseth
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Bergensavisen har Kjell Alseth som dommer. Wikipedia er alene om Roy Helge Olsen.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-05-02-aalesunds-fk-brann
