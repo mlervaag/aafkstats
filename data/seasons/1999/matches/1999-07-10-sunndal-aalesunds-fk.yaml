@@ -95,6 +95,11 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Tidens Krav 1999-07-12, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: sunnmorsposten-19990712-18904b4981867d1d1cb84f437d1a69d3
     page: "19"
@@ -105,7 +110,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 300
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
+      - value: 303
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "15120206078"

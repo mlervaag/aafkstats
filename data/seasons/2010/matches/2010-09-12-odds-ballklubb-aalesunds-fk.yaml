@@ -158,6 +158,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a8bc3eac26c4b45462b940d92ed048a?page=28
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -167,10 +172,16 @@ conflicts:
         providerId: rsssf
       - value: Per Ivar Staberg
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Ken Henry Johnsen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2010-09-13, side 29, resultatboks lest med OCR: https://www.nb.no/items/5a8bc3eac26c4b45462b940d92ed048a?page=28"
+    resolved: true
+    chosen: Ken Henry Johnsen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2010-09-13, side 29, oppgir Ken Henry Johnsen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "761940"

@@ -1,0 +1,85 @@
+competitionId: norgesserien
+season: 1948
+table:
+  - position: 1
+    name: Kristiansund
+    clubId: kfk
+    played: 10
+    wins: 8
+    draws: 1
+    losses: 1
+    goalsFor: 30
+    goalsAgainst: 6
+    points: 17
+    outcome: playoff
+    note: Play-off
+  - position: 2
+    name: Aalesund
+    clubId: aalesunds-fk
+    played: 10
+    wins: 5
+    draws: 1
+    losses: 4
+    goalsFor: 24
+    goalsAgainst: 14
+    points: 11
+    outcome: relegated
+    note: Relegated
+  - position: 3
+    name: Molde
+    clubId: molde-fk
+    played: 10
+    wins: 5
+    draws: 1
+    losses: 4
+    goalsFor: 16
+    goalsAgainst: 13
+    points: 11
+    outcome: relegated
+    note: Relegated
+  - position: 4
+    name: Clausenengen
+    clubId: clausenengen
+    played: 10
+    wins: 5
+    draws: 0
+    losses: 5
+    goalsFor: 16
+    goalsAgainst: 20
+    points: 10
+    outcome: relegated
+    note: Relegated
+  - position: 5
+    name: Rollon
+    clubId: rollon
+    played: 10
+    wins: 4
+    draws: 0
+    losses: 6
+    goalsFor: 18
+    goalsAgainst: 25
+    points: 8
+    outcome: relegated
+    note: Relegated
+  - position: 6
+    name: Nordlandet
+    clubId: nordlandet
+    played: 10
+    wins: 1
+    draws: 1
+    losses: 8
+    goalsFor: 3
+    goalsAgainst: 29
+    points: 3
+    outcome: relegated
+    note: Relegated
+progression: []
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/1948/Norges.html
+    retrievedAt: 2026-12-07
+    fields:
+      - table
+    note: Lest med rsssf@1. Tabellen er hentet.
+sources: []
+note: "Plasseringskurven er utelatt: sida har bare tabeller, ingen enkeltresultater."

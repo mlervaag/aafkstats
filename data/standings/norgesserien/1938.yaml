@@ -1,0 +1,80 @@
+competitionId: norgesserien
+season: 1938
+table:
+  - position: 1
+    name: Kristiansund
+    clubId: kfk
+    played: 10
+    wins: 8
+    draws: 1
+    losses: 1
+    goalsFor: 46
+    goalsAgainst: 17
+    points: 17
+    outcome: none
+  - position: 2
+    name: Aalesund
+    clubId: aalesunds-fk
+    played: 10
+    wins: 5
+    draws: 1
+    losses: 4
+    goalsFor: 23
+    goalsAgainst: 17
+    points: 11
+    outcome: none
+  - position: 3
+    name: Rollon
+    clubId: rollon
+    played: 10
+    wins: 4
+    draws: 1
+    losses: 5
+    goalsFor: 21
+    goalsAgainst: 26
+    points: 9
+    outcome: none
+  - position: 4
+    name: Braatt
+    clubId: braatt
+    played: 10
+    wins: 3
+    draws: 2
+    losses: 5
+    goalsFor: 20
+    goalsAgainst: 18
+    points: 8
+    outcome: none
+  - position: 5
+    name: Clausenengen
+    clubId: clausenengen
+    played: 10
+    wins: 3
+    draws: 2
+    losses: 5
+    goalsFor: 18
+    goalsAgainst: 30
+    points: 8
+    outcome: none
+  - position: 6
+    name: Veblungsnes
+    clubId: null
+    played: 10
+    wins: 3
+    draws: 1
+    losses: 6
+    goalsFor: 17
+    goalsAgainst: 37
+    points: 7
+    outcome: relegated
+    note: Relegated
+progression: []
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/1938/Norges.html
+    retrievedAt: 2026-12-07
+    fields:
+      - table
+    note: Lest med rsssf@1. Tabellen er hentet.
+sources: []
+note: "Plasseringskurven er utelatt: sida har bare tabeller, ingen enkeltresultater."
