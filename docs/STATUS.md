@@ -80,13 +80,15 @@ og det som ble gjort etterpå står i
   [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
   leses avisa i faksimile med innlogget tilgang: 2000–2004 og 2007 er ført, 2005, 2006 og
   2008 ligger i åpne PR-er. Åpne riksaviser kan fortsatt leses maskinelt.
-- 38 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
+- 49 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
   Dagsavisens resultatboks som tredje kilde. Det er et avgrenset unntak fra regelen under om
   at maskinen ikke avgjør konflikter, og hver avgjørelse sier at den er maskinell.
 - Norgesserien 1937–1948 er egen konkurranse på nivå 1, ført på sluttåret. Seriekampene
   1949–1962 står fortsatt på kalenderåret, mens tabellene står på sluttåret.
-- Gjennomgangen av arbeidet 7. desember, med det som bør rettes i arbeidsmåten, står i
-  kapittel 15 i evalueringen.
+- Gjennomgangen av arbeidet 7. desember, med det som bør rettes i arbeidsmåten og det som
+  er rettet, står i kapittel 15 i evalueringen. Kort: lesefilene sier hvem som leste, og
+  bare det et menneske har lest eller kontrollert får `confidence: high`. Et unntak fra
+  bevaringsvernet brukes én gang og flyttes så til en arkivfil.
 
 ## Hva vi bevisst ikke gjør
 

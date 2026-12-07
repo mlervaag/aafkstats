@@ -130,7 +130,10 @@ for (const reading of ledger.readings) {
   const fieldsAdded = plan?.fields ?? [];
   const newEvents = fieldsAdded.includes("events") ? (facts.events?.length ?? 0) : 0;
   const newPlayers = reading.lineups.reduce((total, lineup) => total + (fieldsAdded.includes(`lineups.${lineup.team}`) ? lineup.starters.length + lineup.substitutes.length : 0), 0);
-  reviews.push(reviewEntry(reading, ledger.newspaper, label, fieldsAdded, newEvents, newPlayers, ledger.openAccess));
+  reviews.push(reviewEntry(reading, ledger.newspaper, label, fieldsAdded, newEvents, newPlayers, ledger.openAccess, {
+    reader: ledger.reader ?? "assistant",
+    checkedByHuman: ledger.checkedByHuman,
+  }));
 
   const shown = facts.events?.map((event) => `${event.minute}${event.stoppage ? `+${event.stoppage}` : ""}${event.type === "own_goal" ? " selvmål" : event.type === "penalty_goal" ? " str." : event.type === "red_card" ? " rødt" : ""} ${event.player ?? ""}`.trim());
   console.log(
@@ -159,6 +162,7 @@ console.log(JSON.stringify({
 }, null, 2));
 for (const line of report.conflicts) console.error(`AVVIK: ${line}`);
 for (const line of report.spellings) console.error(`SKRIVEMÅTE: ${line}`);
+for (const line of report.minutes) console.error(`MINUTT: ${line}`);
 for (const [venue, count] of report.unknownVenues) console.error(`UKJENT BANE: «${venue}» (${count})`);
 for (const line of report.skipped) console.error(`IKKE FØRT: ${line}`);
 for (const line of report.remarks) console.error(`MERK: ${line}`);

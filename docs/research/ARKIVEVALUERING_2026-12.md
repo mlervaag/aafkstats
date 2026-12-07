@@ -1084,3 +1084,26 @@ inn. Verktøyet er derimot en god veiviser: det finner utgave og side for kampen
 kan så leses i faksimile, som er åpen for alle uten innlogging. Det er samme arbeidsmåte
 som faktaboksene i #303 og #304, og den gir dommer, pause og målscorere for 1990–1998 uten
 å vente på Sunnmørsposten.
+
+### 15.7 Det som er gjort etter gjennomgangen
+
+Eieren godkjente anbefalingene i 15.5 samme kveld. Status per punkt:
+
+| Punkt i 15.5 | Gjort | Står igjen |
+|---|---|---|
+| 1. Si hvem som leste | Lesefilene har `reader`. Alle tretten er merket `assistant`. Bare det et menneske har lest eller kontrollert, får `confidence: high`; 184 gjennomganger for 2000–2004 og 2007 er satt til `medium` | Gjennomgangene for 2005 og 2006 står som `high` til lesefilene kjøres på nytt. Stikkprøven på 20 kamper er eierens |
+| 2. Hendelsesavvik som konflikt | Målrekker sammenlignes av kode. Uenighet om hvem som scoret, straffe, selvmål eller antall mål føres som konflikt; rene minuttavvik meldes. Fire kamper fra 2001 og 2002 har fått konflikt | Kort og bytter sammenlignes ikke. 2005 og 2006 kjøres når de åpne PR-ene er inne |
+| 3. Rydd unntakene | Et unntak brukes nå én gang: PR-en som bruker det, flytter det til arkivfila med `--consume`. De 318 brukte er flyttet (#327) | Unntak er ikke bundet til verdi. Kravet om egen godkjennings-PR er uendret, så den PR-en er fortsatt rød |
+| 4. Beskytt `main` | Se under | |
+| 5. Lesefiler som tåler ny kjøring | En ny kjøring beholder det første kjøring fylte | |
+| 8. Vilkårene for NB-tilgangen | Leverandørfila beskriver arbeidsmåten og sier hva som ikke er avklart | NBs vilkår for innlogget tilgang er ikke lest opp mot arbeidsmåten |
+
+Oppryddingen i unntakene viste problemet i praksis: to av de ni unntakene som ventet på
+#330, hadde samme sti som et unntak som alt var brukt. De gamle ville godkjent den nye
+endringen uten at noen hadde sett på den.
+
+`main` kan ikke beskyttes meningsfullt slik arbeidet er satt opp nå. Agentene handler med
+eierens konto, så GitHub kan ikke skille en agent fra eieren, og en regel som krever
+grønn CI stopper godkjennings-PR-ene, som er røde med vilje. Skal porten være reell, må
+agentene ha egen identitet (en GitHub-app eller en maskinbruker), og eieren må godkjenne
+PR-ene som endrer unntaksfila.
