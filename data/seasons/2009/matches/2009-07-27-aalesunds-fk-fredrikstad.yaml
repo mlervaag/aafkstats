@@ -28,7 +28,44 @@ events:
     type: goal
     team: away
     player: Everton Santos da Costa
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Jonatan Tollås Nation
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Ville Jalasto
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Jonathan Parr
+      - Khari Stephenson
+      - Tor Hogne Aarøy
+      - Peter Kopteff
+    subs:
+      - Diego Silva
+      - Trond Fredriksen
+  away:
+    formation: 4-4-2
+    starters:
+      - Lasse Staw
+      - Amin Asgar
+      - Vidar Martinsen
+      - Jan Tore Ophaug
+      - Joachim Thomassen
+      - Raymond Kvisvik
+      - Kasey Wehrman
+      - Ardian Gashi
+      - Abgar Barsom
+      - Everton Santos da Costa
+      - Celso Borges
+    subs:
+      - Wallace Fernando Pereira
+      - Andreas Tegström
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/87871f055d2b4bfd71ee755053c7fde6?page=14
+    date: 2009-07-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -53,6 +90,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/87871f055d2b4bfd71ee755053c7fde6?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-07-28, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

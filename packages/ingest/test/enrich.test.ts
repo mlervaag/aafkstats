@@ -212,6 +212,14 @@ describe("planEnrichment", () => {
     expect(compareGoals([goal(10, "Kim André Hansen")], [goal(10, "Ole Hansen")])).toBe("scorer");
     expect(compareGoals([goal(6, "Haraldur Freyr Guðmundsson")], [goal(6, "Haraldur Gudmundsson")])).toBe("same");
     expect(compareGoals([goal(70, "Abdoulaye Mbaye")], [goal(70, "Abdoulaye M'Baye")])).toBe("same");
+    // Avisa dropper det andre etternavnet; et annet etternavn er en annen spiller.
+    expect(compareGoals([goal(45, "Pablo Herrera Barrantes")], [goal(45, "Pablo Herrera")])).toBe("same");
+    expect(compareGoals([goal(45, "Pablo Herrera")], [goal(45, "Pablo Barrantes")])).toBe("scorer");
+    // Et etternavn alene mangler fornavnet, men er ikke en annen spiller.
+    expect(compareGoals([goal(90, "Tenden", "home", "penalty_goal")], [goal(90, "Steinar Tenden", "home", "penalty_goal")])).toBe("same");
+    expect(compareGoals([goal(105, "Gjesdal")], [goal(105, "Jon-Peder Gjesdal")])).toBe("same");
+    expect(compareGoals([goal(61, "Lubieniecki", "away", "own_goal")], [goal(60, "Lukasz Nadolski", "away", "own_goal")])).toBe("scorer");
+    expect(compareGoals([goal(45, "Herrera")], [goal(45, "Herrera Barrantes")])).toBe("scorer");
     // Et selvmål uten navn hos den ene er ikke en uenighet om hvem som scoret.
     expect(compareGoals(
       [{ minute: 40, type: "own_goal", team: "home" } as ArchiveMatch["events"][number]],

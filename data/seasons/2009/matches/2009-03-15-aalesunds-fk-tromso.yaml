@@ -28,7 +28,44 @@ events:
     type: goal
     team: away
     player: Sigurd Rushfeldt
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Alexander Mathisen
+      - Johan Arneng
+      - Amund Skiri
+      - Fredrik Carlsen
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Trond Fredriksen
+      - Jonathan Parr
+  away:
+    formation: 4-4-2
+    starters:
+      - Sead Ramovic
+      - Tom Høgli
+      - Tore Reginiussen
+      - Miika Koppinen
+      - Hans Åge Yndestad
+      - Ruben Yttergård Jenssen
+      - Tommy Knarvik
+      - Helge Haugen
+      - Joel Lindpere
+      - Morten Moldskred
+      - Sigurd Rushfeldt
+    subs:
+      - Kevin Larsen
+      - Martin Knudsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/34fed79ed9416febe52c37a19d2c7aff?page=16
+    date: 2009-03-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -53,6 +90,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/34fed79ed9416febe52c37a19d2c7aff?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-03-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
