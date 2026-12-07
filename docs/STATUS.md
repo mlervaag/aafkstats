@@ -80,7 +80,7 @@ og det som ble gjort etterpå står i
   [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
   leses avisa i faksimile med innlogget tilgang: 2000–2004 og 2007 er ført, 2005, 2006 og
   2008 ligger i åpne PR-er. Åpne riksaviser kan fortsatt leses maskinelt.
-- 45 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
+- 49 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
   Dagsavisens resultatboks som tredje kilde. Det er et avgrenset unntak fra regelen under om
   at maskinen ikke avgjør konflikter, og hver avgjørelse sier at den er maskinell.
 - Norgesserien 1937–1948 er egen konkurranse på nivå 1, ført på sluttåret. Seriekampene
