@@ -15,8 +15,31 @@ away:
   clubId: raufoss-il
   score: 1
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2238
+referee: Bjørn Gunnar Sælen
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Harald Lødemel
+  - minute: 5
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 26
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 45
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 45
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,15 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62944e8c39aea2a1a486754a8c1d90c2?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-07-15, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

@@ -16,6 +16,8 @@ away:
   score: 5
   halfTimeScore: null
 neutralVenue: false
+attendance: 654
+referee: Frank Vig
 events: []
 externalReports: []
 providers:
@@ -31,6 +33,14 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cdb9f1819f0b670a49082aa6eb23091b?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-11-06, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

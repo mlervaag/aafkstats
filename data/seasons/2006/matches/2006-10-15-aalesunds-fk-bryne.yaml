@@ -15,7 +15,10 @@ away:
   clubId: bryne
   score: 2
   halfTimeScore: null
+venueId: color-line-stadion
 neutralVenue: false
+attendance: 10217
+referee: Tom Harald Hagen
 events: []
 externalReports: []
 providers:
@@ -31,6 +34,15 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bd44df910c5b912bc38a6d18fffbb634?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-16, side 23. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

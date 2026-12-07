@@ -16,6 +16,7 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
+attendance: 9869
 events: []
 externalReports: []
 providers:
@@ -31,6 +32,13 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d2c41e1e96c30c48f6c34abef7f15c0?page=29
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-26, side 30. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

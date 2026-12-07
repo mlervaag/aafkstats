@@ -10,13 +10,30 @@ competition:
 home:
   clubId: tromsdalen
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 133
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Bård Karlsen
+  - minute: 33
+    type: goal
+    team: home
+    player: Bård Karlsen
+  - minute: 61
+    type: goal
+    team: home
+    player: Vegard Berg-Johansen
+  - minute: 89
+    type: goal
+    team: away
+    player: Rune Johansen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +48,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d6d30c0c093edc3f2aaba7afcd910da?page=30
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-09-06, side 31. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

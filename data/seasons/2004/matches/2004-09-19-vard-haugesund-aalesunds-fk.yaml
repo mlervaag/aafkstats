@@ -10,13 +10,27 @@ competition:
 home:
   clubId: vard-haugesund
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 414
+referee: John Åge Mjåland
+events:
+  - minute: 31
+    type: goal
+    team: home
+    player: Odd Helge Bygnes
+  - minute: 51
+    type: penalty_goal
+    team: away
+    player: Rune Johansen
+  - minute: 84
+    type: goal
+    team: away
+    player: Kristian Simonsen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6947b36645510a6c59ee108c62b28350?page=30
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-09-20, side 31. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

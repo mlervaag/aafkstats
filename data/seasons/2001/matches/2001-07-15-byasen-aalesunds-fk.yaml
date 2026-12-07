@@ -10,13 +10,27 @@ competition:
 home:
   clubId: byasen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 130
+referee: Børre Kristensen
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Paulo dos Santos
+  - minute: 14
+    type: penalty_goal
+    team: home
+    player: Terje Bye
+  - minute: 40
+    type: goal
+    team: away
+    player: Frode Fagermo
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ecab78aeeb76975d5d532be561c84f83?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-07-16, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

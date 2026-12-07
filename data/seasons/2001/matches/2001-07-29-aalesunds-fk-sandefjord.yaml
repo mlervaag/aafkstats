@@ -10,13 +10,40 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sandefjord
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 612
+referee: Brage Sandmoen
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Frednk Thorsen
+  - minute: 39
+    type: goal
+    team: away
+    player: Tom Helge Jacobsen
+  - minute: 53
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 60
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 76
+    type: goal
+    team: home
+    player: Øyvind Gjerde
+  - minute: 87
+    type: penalty_goal
+    team: home
+    player: Frode Fagermo
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +58,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e76700582fc80d00f58b3ee0c5d4e376?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-07-30, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

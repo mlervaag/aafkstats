@@ -10,13 +10,42 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: orn-horten
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Kjetil Sælen
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 11
+    type: goal
+    team: away
+    player: Mohammed Idris
+  - minute: 25
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 33
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+  - minute: 44
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 70
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 88
+    type: goal
+    team: home
+    player: Eirik Hoseth
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +60,15 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/30fc5e2485512fdc512f5caf5bb80440?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-10, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

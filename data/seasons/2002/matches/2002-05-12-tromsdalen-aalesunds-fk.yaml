@@ -16,6 +16,8 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
+attendance: 586
+referee: Johnny Dittefsen
 events: []
 externalReports: []
 providers:
@@ -31,6 +33,13 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6977015182d5191be66e955d8f13292?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-13, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"
