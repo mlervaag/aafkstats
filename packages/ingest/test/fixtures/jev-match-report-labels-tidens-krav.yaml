@@ -1,0 +1,560 @@
+# Fasit for Jev-piloten på Tidens Krav 1945–1999, lest fra faksimile.
+#
+# Hver oppføring gjelder siden piloten valgte for kampen (`issued` og `page`).
+# Leseren fikk lagene og kampdatoen, men ikke arkivets resultat og ikke Jevs
+# svar. `reader` sier hvem som leste siden: bildemodellen, eller assistenten
+# for de 16 sidene som sto igjen da kreditten hos OpenAI tok slutt.
+# `report` mangler der siden har en oppfølgingssak og ikke et referat.
+# `checked: true` betyr at assistenten selv har lest utsnittet i faksimilen.
+# Ingen oppføring er kontrollert av et menneske.
+#
+# `result` er resultatet på trykk sett fra Aalesund. Flere former for samme
+# spiller skilles med «|», og «~» foran en form betyr at den er OCR-tekstens
+# feillesing av navnet på trykk. `note` er leserens egne ord, ikke avistekst.
+contract: jev-match-report-labels@2
+labelledBy: gpt-5.6-terra og assistent
+labelledAt: '2026-12-06'
+basis: nb_faksimile
+labels:
+- matchId: 1945-09-02-kfk-aalesunds-fk
+  issued: '1945-09-03'
+  page: '3'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [1, 2]
+  aafkScorers: [Hågensen]
+  note: K.F.K. vant cupkampen 2–1 over Ålesund etter 0–0 ved pause. Omtalen inneholder kampreferat og statistikk.
+- matchId: 1945-10-20-aalesunds-fk-kfk
+  issued: '1945-10-22'
+  page: '4'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [2, 2]
+  aafkScorers: [Tolås|~Toiås, John Nergård]
+  note: Kampen mellom Alesund Fotballklubb og K.F.K. endte 2–2. K.F.K.s andre mål ble ikke knyttet til noen navngitt målscorer.
+- matchId: 1947-05-11-aalesunds-fk-kfk
+  issued: '1947-05-12'
+  page: '3'
+  reader: gpt-5.6-terra
+  report: true
+  result: [3, 3]
+  aafkScorers: []
+  note: Kampen endte 3–3 etter at K.F.K. ledet 3–0 ved pause. Ålesunds målscorere er ikke navngitt; omtalen opplyser at ett mål kom på straffespark og ett var selvmål.
+- matchId: 1947-06-07-kfk-aalesunds-fk
+  issued: '1947-06-09'
+  page: '5'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 3]
+  aafkScorers: []
+  note: K.F.K. vant jubileumskampen 3–0, med samtlige mål i første omgang. Avisen oppgir at publikum møtte fulltallig, men ikke et tall.
+- matchId: 1947-06-22-clausenengen-aalesunds-fk
+  issued: '1947-06-23'
+  page: '3'
+  reader: assistent
+  checked: true
+  report: true
+  result: [1, 3]
+  aafkScorers: []
+  note: Referat. Aalesunds mål var et selvmål av Clausenengen etter to–tre minutter. Pause 1–1, dommer Rolf Naess.
+- matchId: 1947-08-24-aalesunds-fk-nordlandet
+  issued: '1947-08-25'
+  page: '3'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [1, 1]
+  aafkScorers: [Nedregård|~Neergård]
+  note: Kampreferatet omtaler 1. divisjonskampen på Nørve, som endte 1–1. Omtalen fortsetter på side 5.
+- matchId: 1947-09-07-clausenengen-aalesunds-fk
+  issued: '1947-09-08'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 2]
+  aafkScorers: []
+  note: Kampreferat fra 1. divisjonskampen, som CFK vant 2–1. Ålesunds utligning blir omtalt, men målscoreren navngis ikke.
+- matchId: 1947-09-21-kfk-aalesunds-fk
+  issued: '1947-09-23'
+  page: '4'
+  reader: gpt-5.6-terra
+  report: false
+  aafkScorers: []
+  note: Siden har bare 1. divisjon-tabellen etter helgen, der K. F. K. og Ålesund står oppført. Den oppgir ikke kampresultat eller målscorere.
+- matchId: 1947-10-05-aalesunds-fk-clausenengen
+  issued: '1947-10-06'
+  page: '4'
+  reader: gpt-5.6-terra
+  report: true
+  result: [5, 1]
+  aafkScorers: []
+  note: Kampreferat fra 1. divisjon med seier 5–1 til Ålesund. Omtalen nevner to utvisninger og at begge lag scoret på straffespark, men oppgir ingen målscorere.
+- matchId: 1948-05-06-nordlandet-aalesunds-fk
+  issued: '1948-05-07'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [6, 1]
+  aafkScorers: []
+  note: Omtalen gjelder 1. divisjonskampen, som Aalesund vant 6–1. Aalesunds målscorere er ikke navngitt.
+- matchId: 1948-05-30-aalesunds-fk-kfk
+  issued: '1948-05-31'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 2]
+  aafkScorers: []
+  note: KFK vant 2–1 over Ålesund og ble distriktsmester. Ingen målscorere, tilskuertall eller dommer er oppgitt.
+- matchId: 1948-08-22-kfk-aalesunds-fk
+  issued: '1948-08-23'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: false
+  aafkScorers: []
+  note: Siden omtaler ikke den etterspurte fotballkampen.
+- matchId: 1952-05-04-clausenengen-aalesunds-fk
+  issued: '1952-05-05'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 0]
+  aafkScorers: [Nedregård]
+  note: Kampreferatet omtaler Ålesunds 1–0-seier over CFK. Målet kom etter corner, men noe tidspunkt oppgis ikke.
+- matchId: 1952-05-25-braatt-aalesunds-fk
+  issued: '1952-05-26'
+  page: '3'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [1, 1]
+  aafkScorers: [H. Ødegård|~Odegård]
+  note: Kampreferatet omtaler Braatt–Ålesund som en uavgjort kamp med sluttresultat 1–1. Avisa oppgir ikke tilskuertall.
+- matchId: 1953-09-06-aalesunds-fk-kfk
+  issued: '1953-09-07'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 3]
+  aafkScorers: [Thorbjørn Aarø]
+  note: KFK vant 3–1 over Ålesund i landsdelsseriekampen på Aksla stadion. Omtalen fortsetter på siste side, så ikke alle målscorere er oppgitt på denne siden.
+- matchId: 1955-08-14-kfk-aalesunds-fk
+  issued: '1955-08-15'
+  page: '2'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [2, 0]
+  aafkScorers: []
+  note: Referat. Kampen ble spilt på Aksla stadion, og Aalesund vant 2–0. Arkivet fører KFK som hjemmelag og vinner. Målscorerne er ikke navngitt. Ca. 1500 tilskuere.
+- matchId: 1955-10-09-aalesunds-fk-kfk
+  issued: '1955-10-10'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [2, 3]
+  aafkScorers: [Finsnes]
+  note: Kampen omtales i en referatsak. Ålesund ledet 2–0, men KFK vant 3–2.
+- matchId: 1956-05-13-braatt-aalesunds-fk
+  issued: '1956-05-14'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 1]
+  aafkScorers: []
+  note: Braatt—Ålesund endte uavgjort 1–1. Omtalen oppgir ingen målscorere, omgangsresultat, tilskuertall eller dommer.
+- matchId: 1956-05-20-aalesunds-fk-clausenengen
+  issued: '1956-05-22'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [2, 2]
+  aafkScorers: []
+  note: Kampen er omtalt i resultatoversikten for landsdelsserien. Ingen målscorere, omgangsresultat, tilskuertall eller dommer er oppgitt.
+- matchId: 1958-05-11-aalesunds-fk-braatt
+  issued: '1958-05-12'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 1]
+  aafkScorers: []
+  note: Kampen på Aksla stadion endte uavgjort 1–1. Omtalen navngir ingen målscorere eller pauseresultat.
+- matchId: 1959-05-07-dahle-aalesunds-fk
+  issued: '1959-05-08'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 0]
+  aafkScorers: []
+  note: Kampreferat fra Dahle–Ålesund, der Ålesund vant 1–0 etter et langskudd i annen omgang. Målscoreren er ikke navngitt.
+- matchId: 1959-05-10-aalesunds-fk-clausenengen
+  issued: '1959-05-11'
+  page: '2'
+  reader: gpt-5.6-terra
+  report: true
+  result: [2, 2]
+  aafkScorers: [Tore Fladmark, Kristoffersen]
+  note: Kampreferatet omtaler 2–2-kampen på Aksla stadion. Kristoffersens målminutt er ikke oppgitt.
+- matchId: 1960-05-15-braatt-aalesunds-fk
+  issued: '1960-05-16'
+  page: '4'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [1, 2]
+  aafkScorers: [Iversen]
+  note: 'Referat og resultatspalte: Braatt vant 2–1. Medlemsbladet 1960 s. 60 fører 1–1, arkivet 4–1 til Aalesund.'
+- matchId: 1962-05-13-aalesunds-fk-clausenengen
+  issued: '1962-05-14'
+  page: '5'
+  reader: gpt-5.6-terra
+  report: true
+  result: [7, 0]
+  aafkScorers: [Arne Finnsnes, Kjell Iversen, Steinar Nedregård]
+  note: Kampreferatet omtaler Ålesunds 7–0-seier over CFK. Tre av de siste målene og eksakte minutter for flere scoringer er ikke oppgitt.
+- matchId: 1962-05-31-braatt-aalesunds-fk
+  issued: '1962-06-01'
+  page: '4'
+  reader: gpt-5.6-terra
+  report: true
+  result: [3, 0]
+  aafkScorers: [Kjell Iversen, With, Rutgerson]
+  note: Kampreferat fra Ålesunds 3–0-seier over Braatt. Målminuttene er ikke oppgitt.
+- matchId: 1962-06-03-aalesunds-fk-kfk
+  issued: '1962-06-04'
+  page: '1'
+  reader: gpt-5.6-terra
+  report: true
+  result: [3, 0]
+  aafkScorers: [Kjell Iversen, Kjell Lutentun]
+  note: Kampreferat fra Ålesunds 3–0-seier over KFK. Tredje måls minutt og dommer er ikke oppgitt.
+- matchId: 1962-08-05-clausenengen-aalesunds-fk
+  issued: '1962-08-06'
+  page: '5'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [4, 2]
+  aafkScorers: [Nedregård, Arnfinn Gjærde, Bror Johansen]
+  note: Referat. Aalesund vant 4–2. Nedregård to mål. Medlemsbladet 1962 s. 59 sier det samme; arkivet fører 1–0.
+- matchId: 1962-09-23-aalesunds-fk-braatt
+  issued: '1962-09-24'
+  page: '5'
+  reader: gpt-5.6-terra
+  report: true
+  result: [5, 1]
+  aafkScorers: [Svein Rødland, Johansen, Arnfinn Gjerde]
+  note: Referat. Aalesund vant 5–1, ett av målene et selvmål. Medlemsbladet 1962 s. 59 sier det samme; arkivet fører 8–0.
+- matchId: 1962-09-30-kfk-aalesunds-fk
+  issued: '1962-10-01'
+  page: '5'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [1, 1]
+  aafkScorers: [Steinar Nedregård]
+  note: Referat. 1–1, også ved pause. Medlemsbladet 1962 s. 59 sier det samme; arkivet fører 5–4 til Aalesund.
+- matchId: 1964-05-24-kfk-aalesunds-fk
+  issued: '1964-05-25'
+  page: '6'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 2]
+  aafkScorers: [Oddmund Pedersen]
+  note: KFK vant 2–1 etter at Ålesunds Oskar Pedersen satte ballen i eget mål fire minutter før slutt. Avisen oppgir ikke eksakte kampminutter.
+- matchId: 1964-06-14-aalesunds-fk-braatt
+  issued: '1964-06-15'
+  page: '10'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [0, 0]
+  aafkScorers: []
+  note: 'Notis: kampen ble avbrutt etter første omgang på grunn av tåke, på 0–0. Arkivet fører 2–0 på denne datoen.'
+- matchId: 1967-08-06-clausenengen-aalesunds-fk
+  issued: '1967-08-07'
+  page: '8'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [3, 1]
+  aafkScorers: [L. Bugge-Aarø|Bugge-Aarø, Terje Refsnes|~Terje Refenes]
+  note: Referat som fortsetter fra en annen spalte. Bildemodellen hadde bare Refsnes; setningen før sier at keeperen ikke rakk Bugge-Aarøs skudd og at Aalesund så laget enda et mål.
+- matchId: 1967-10-01-aalesunds-fk-kfk
+  issued: '1967-10-02'
+  page: '8'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [8, 1]
+  aafkScorers: [Leif Bugge Årøe|~Leif Bugge Arøe, Kjell Havnevik, Svein Rødland]
+  note: Kampreferatet omtaler Alesunds 8–1-seier over KFK. Ingen eksakte målminutter, tilskuertall eller dommer er oppgitt.
+- matchId: 1972-05-14-clausenengen-aalesunds-fk
+  issued: '1972-05-15'
+  page: '6'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 0]
+  aafkScorers: []
+  note: Kampreferat fra 0–0 mellom Aalesund og CFK på Gressbanen. Aalesunds keeper Kristian Lillerud trekkes fram som avgjørende.
+- matchId: 1973-06-03-aalesunds-fk-clausenengen
+  issued: '1973-06-06'
+  page: '4'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 0]
+  aafkScorers: []
+  note: Omtalen beskriver 0–0-kampen mellom Aalesund F.K. og CFK som en sterk lagprestasjon av Engalaget. Ingen målscorere, pause-resultat, tilskuertall eller dommer oppgis.
+- matchId: 1974-04-28-aalesunds-fk-clausenengen
+  issued: '1974-04-29'
+  page: '7'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 0]
+  aafkScorers: []
+  note: Kampreferatet omtaler Aalesunds målløse oppgjør mot Clausenengen (Enga). Om lag to tusen tilskuere så kampen.
+- matchId: 1975-06-15-sunndal-aalesunds-fk
+  issued: '1975-06-16'
+  page: '6'
+  reader: gpt-5.6-terra
+  report: true
+  result: [3, 1]
+  aafkScorers: [Kallen Johannessen|~Kallen Johanessen, Bjarte Steinsbu]
+  note: Kampreferatet omtaler Aalesunds 3–1-seier på Sande Stadion. Aalesunds første mål kom etter frispark og avretning, men målscoreren er ikke navngitt sikkert.
+- matchId: 1979-03-17-aalesunds-fk-kfk
+  issued: '1979-03-19'
+  page: '7'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 1]
+  aafkScorers: []
+  note: Omtalen gjelder Kristiansund FK—Aalesund FK, som KFK vant 1-0. Ralf Hoset scoret kampens eneste mål tidlig i andre omgang.
+- matchId: 1982-05-31-kfk-aalesunds-fk
+  issued: '1982-06-01'
+  page: '7'
+  reader: gpt-5.6-terra
+  report: true
+  result: [2, 0]
+  aafkScorers: [John H. Aam, Stig Kavli]
+  note: Omtalen er en kampreferat om KFK-Aalesund, som Aalesund vant 2-0.
+- matchId: 1982-06-06-aalesunds-fk-sunndal
+  issued: '1982-06-07'
+  page: '20'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 0]
+  aafkScorers: []
+  note: Omtalen er et intervju om Sunndals trener- og kampsituasjon, og oppgir 0-0 mot AaFK. Ingen målscorere, pause, tilskuertall eller dommer er oppgitt.
+- matchId: 1982-09-12-aalesunds-fk-kfk
+  issued: '1982-09-13'
+  page: '8'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 2]
+  aafkScorers: [Elling Kjerstad]
+  note: Kampen omtales i en utførlig reportasje og kampfakta. KFK vant 2-1 over Aalesund.
+- matchId: 1982-09-19-sunndal-aalesunds-fk
+  issued: '1982-09-20'
+  page: '11'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [1, 2]
+  aafkScorers: []
+  note: Referat. Aalesunds mål var et selvmål av Sunndals Ole Sveen etter corner. Ingen Aalesund-spiller scoret.
+- matchId: 1984-06-14-clausenengen-aalesunds-fk
+  issued: '1984-06-15'
+  page: '8'
+  reader: gpt-5.6-terra
+  report: true
+  result: [1, 1]
+  aafkScorers: [Tore Brogstad]
+  note: Cupkampen på Atlanten endte uavgjort, og lagene måtte ut i omkamp.
+- matchId: 1984-06-20-aalesunds-fk-clausenengen
+  issued: '1984-06-21'
+  page: '8'
+  reader: gpt-5.6-terra
+  report: true
+  result: [5, 0]
+  aafkScorers: [John Helge Aam, Jens Skarbø, Harald Thorsen]
+  note: Kampreferat og kampfakta for Aalesund-CFK 5-0. Selvmålet er ikke knyttet sikkert til én navngitt spiller i måloversikten.
+- matchId: 1985-05-05-aalesunds-fk-sunndal
+  issued: '1985-05-06'
+  page: '13'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 2]
+  aafkScorers: []
+  note: Omtalen gjelder 2. divisjonskampen på Kråmyra stadion. Avisa oppgir ikke tilskuertall eller dommer.
+- matchId: 1985-08-11-sunndal-aalesunds-fk
+  issued: '1985-08-12'
+  page: '13'
+  reader: gpt-5.6-terra
+  report: true
+  result: [0, 3]
+  aafkScorers: []
+  note: Kampreferat fra Sunndals 3–0-seier over Aalesund på Sande stadion. Målscorerne og tidene står i kampfaktaen.
+- matchId: 1986-06-08-sunndal-aalesunds-fk
+  issued: '1986-06-09'
+  page: '14'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [4, 1]
+  aafkScorers: [Steinar Henden, Tore Brogstad]
+  note: Referat med hel faktaboks. Henden to mål, første Aalesund-mål var selvmål. 500 tilskuere, pause 0–2.
+- matchId: 1986-09-21-aalesunds-fk-sunndal
+  issued: '1986-09-24'
+  page: '16'
+  reader: gpt-5.6-terra
+  report: false
+  aafkScorers: []
+  note: Siden omtaler bare en juniorkamp mot Sunndal II, som ikke er den etterspurte kampen.
+- matchId: 1987-05-20-sunndal-aalesunds-fk
+  issued: '1987-05-21'
+  page: '19'
+  reader: gpt-5.6-terra
+  checked: true
+  report: true
+  result: [0, 0]
+  aafkScorers: []
+  note: Referat med faktaboks. 0–0 etter ordinær tid; Sunndal vant straffesparkkonkurransen 4–3. Arkivets 0–0 stemmer. 700 tilskuere.
+- matchId: 1987-08-22-aalesunds-fk-sunndal
+  issued: '1987-08-24'
+  page: '13'
+  reader: gpt-5.6-terra
+  report: true
+  result: [3, 0]
+  aafkScorers: [Einar A. Roth, Tore Brogstad, Lars J. Bjerknes]
+  note: Omtalen er en kampreportasje og kampfakta fra Aalesunds 3–0-seier over Sunndal. Tilskuertall er ikke oppgitt.
+- matchId: 1988-06-11-aalesunds-fk-clausenengen
+  issued: '1988-06-13'
+  page: '11'
+  reader: assistent
+  checked: true
+  report: true
+  result: [0, 4]
+  aafkScorers: []
+  note: Referat med faktaboks. Cupkamp, 300 tilskuere, pause 0–2. Aalesund scoret ikke.
+- matchId: 1989-05-07-aalesunds-fk-clausenengen
+  issued: '1989-05-09'
+  page: '19'
+  reader: assistent
+  checked: true
+  result: [1, 2]
+  aafkScorers: []
+  note: Oppfølgingssak to dager etter, intervju med Clausenengens målscorer. Sier at Aalesund scoret etter fem minutter, uten navn.
+- matchId: 1989-07-30-clausenengen-aalesunds-fk
+  issued: '1989-07-31'
+  page: '12'
+  reader: assistent
+  checked: true
+  report: true
+  result: [6, 1]
+  aafkScorers: [Tore Brogstad, Frank Austdal, Sture Fladmark, Eivind Syvertsen]
+  note: Referat med hel faktaboks. Austdal to mål, Fladmark på straffe, sjette mål selvmål. 988 tilskuere, pause 0–2.
+- matchId: 1990-07-08-aalesunds-fk-kfk
+  issued: '1990-07-09'
+  page: '12'
+  reader: assistent
+  checked: true
+  report: true
+  result: [2, 3]
+  aafkScorers: [Halkjelsvik|Frank Halkjelsvik|Jan Erik Halkjelsvik|Frank Austdal, Rune Sunde]
+  note: Referat med faktaboks. Boksen har to navn på 1–2-målet, Frank Austdal og Jan Erik Halkjelsvik; brødteksten sier Frank Halkjelsvik. Alle formene godtas. Sunde på straffe.
+- matchId: 1990-09-30-kfk-aalesunds-fk
+  issued: '1990-10-01'
+  page: '14'
+  reader: assistent
+  checked: true
+  report: true
+  result: [2, 1]
+  aafkScorers: [Rune Sunde]
+  note: Referat med hel faktaboks. Sunde begge mål, det andre på straffe. 679 tilskuere, pause 0–1.
+- matchId: 1991-06-09-aalesunds-fk-kfk
+  issued: '1991-06-11'
+  page: '15'
+  reader: assistent
+  checked: true
+  aafkScorers: []
+  note: KFK-trenerens spalte to dager etter. Omtaler kampen som poengdeling uten å oppgi resultat eller målscorere.
+- matchId: 1991-06-16-aalesunds-fk-surnadal
+  issued: '1991-06-18'
+  page: '15'
+  reader: assistent
+  checked: true
+  aafkScorers: []
+  note: Surnadal-trenerens spalte to dager etter. Aalesund ledet 2–0 før Surnadal reduserte; ingen Aalesund-scorer er navngitt, og sluttresultatet står ikke som tall.
+- matchId: 1991-09-08-kfk-aalesunds-fk
+  issued: '1991-09-09'
+  page: '11'
+  reader: assistent
+  checked: true
+  report: true
+  result: [1, 2]
+  aafkScorers: [Tor Ola Pracy|Tor-Ola Pracy]
+  note: Referat med hel faktaboks. 692 tilskuere, pause 0–0.
+- matchId: 1991-09-22-surnadal-aalesunds-fk
+  issued: '1991-09-23'
+  page: '11'
+  reader: assistent
+  checked: true
+  report: true
+  result: [1, 1]
+  aafkScorers: [Kai Birger Myrold]
+  note: Referat med faktaboks. Boksen fører Aalesunds ledermål som 1–0 selv om Surnadal var hjemmelag; brødteksten sier at Aalesund tok ledelsen ved Myrold og at Surnadal utlignet på straffe.
+- matchId: 1993-05-12-aalesunds-fk-kfk
+  issued: '1993-05-13'
+  page: '15'
+  reader: assistent
+  checked: true
+  report: true
+  result: [2, 0]
+  aafkScorers: [Erling Ytterland]
+  note: Kort referat fra cupkampen. Ytterland scoret i fjerde minutt; det andre målet er uten navn. Pause 1–0.
+- matchId: 1998-05-13-aalesunds-fk-clausenengen
+  issued: '1998-05-14'
+  page: '17'
+  reader: assistent
+  checked: true
+  report: true
+  result: [4, 1]
+  aafkScorers: [Erling Ytterland, Dag Petter Breivik, Glen Hartmann]
+  note: Referat med hel faktaboks. Ytterland to mål. Pause 2–1.
+- matchId: 1999-05-02-aalesunds-fk-sunndal
+  issued: '1999-05-03'
+  page: '15'
+  reader: assistent
+  checked: true
+  report: true
+  result: [1, 1]
+  aafkScorers: [Roy M. Sunde]
+  note: Referat med hel faktaboks. Pause 0–1.
+- matchId: 1999-06-27-aalesunds-fk-averoykameratene
+  issued: '1999-06-29'
+  page: '15'
+  reader: assistent
+  checked: true
+  report: false
+  result: [13, 2]
+  aafkScorers: []
+  note: Tippespalte som bare nevner resultatet i forbifarten. Ikke et referat.
+- matchId: 1999-07-10-sunndal-aalesunds-fk
+  issued: '1999-07-12'
+  page: '16'
+  reader: assistent
+  checked: true
+  report: true
+  result: [5, 0]
+  aafkScorers: [Roy Magne Sunde, Ole Johnny Ødegård, Trond Fredriksen]
+  note: Referat med hel faktaboks. Sunde og Ødegård to mål hver. 303 tilskuere, pause 0–2.
+- matchId: 1999-09-26-averoykameratene-aalesunds-fk
+  issued: '1999-09-27'
+  page: '18'
+  reader: assistent
+  checked: true
+  report: true
+  result: [5, 0]
+  aafkScorers: [Ole Johnny Ødegård, Erik Brekken, Arnt Vidar Fiskarstrand, Erling Ytterland, Geir Televik]
+  note: Referat med hel faktaboks. Pause 0–1.

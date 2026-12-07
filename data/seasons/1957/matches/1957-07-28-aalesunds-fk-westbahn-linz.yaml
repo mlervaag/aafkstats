@@ -57,4 +57,28 @@ sources:
       - away.score
     note: "Sesongstatistikk og kampoversikt for 1957."
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: lineups.home.starters
+    values:
+      - value: Einar Aas, Karsten Vadseth, Thorbjørn Aarø, Asbjørn Korsnes, Asbjørn Rutgerson, Mindor Sunde, Jarle Kristoffersen, Torid Fladmark, Kjell Iversen, Jan Larsen, Arne Finsnes
+        providerId: nasjonalbiblioteket
+        note: Arkivets lag, ført med medlemsbladet 1957 s. 38 som kilde. Laget står ikke der.
+      - value: Sigurd Tafjord, Asbjørn Berg, Thorbjørn Aarø, Harry Hauknes, Karsten Meyer, Mindor Sunde, Karsten Vadseth, Jan Larsen, Ørvar Tollås, Karsten Molværsmyr, Jarle Kristoffersen
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1957 s. 44, lest i faksimile: «ÅFK''s lag var fra mål til ytre venstre». Harry Hauknes og Karsten Molværsmyr kom fra Langevåg og Ørvar Tollås fra Rollon. Bildet på siden viser Sigurd Tafjord i mål.'
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. Arkivets lag står ikke i kilden det viser til. Bladet er eneste kilde for laget.
+  - field: date
+    values:
+      - value: "1957-07-28"
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi. Medlemsbladet 1957 s. 44 sier bare «i sommer», og s. 38 nevner ikke kampen.
+      - value: null
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 19. og 20.7.1957: Westbahn Linz spilte i Bodø 17. juli og i Harstad 19. juli. Sunnmørsposten og Sunnmøre Arbeideravis nevner laget 24. juli, men de avisene er ikke lest.'
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Datoen står ikke i kilden arkivet viser til. Se verifiseringssaken aafk-westbahn-linz-dato-1957.

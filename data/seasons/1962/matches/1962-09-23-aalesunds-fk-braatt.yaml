@@ -26,7 +26,37 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 8
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 24.9.1962 s. 5: «slo Braatt hele 5—1 på Aksla i går». OCR-teksten har 5–1 i ingress, referat og resultatspalte; faksimilen er lest av en bildemodell.'
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59, lest i faksimile.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
+  - field: away.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 24.9.1962 s. 5.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []

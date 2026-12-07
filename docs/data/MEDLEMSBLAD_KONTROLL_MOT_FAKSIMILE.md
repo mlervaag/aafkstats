@@ -1,0 +1,294 @@
+# Medlemsbladene kontrollert mot faksimile
+
+Desember 2026. Kontrollen ble satt i gang fordi
+[Jev-piloten](../JEV_REFERAT_PILOT.md) leste avisreferater som sa et annet
+resultat enn arkivet, og to av avvikene pekte tilbake på medlemsbladene.
+
+Sidene er lest i faksimile hos Nasjonalbiblioteket av en assistent. Et
+menneske har ikke kontrollert lesingen.
+
+## Kort fortalt
+
+- **Elleve kamper er feil ført,** og for hver av dem er to uavhengige kilder
+  enige mot arkivet. Kampfilene har fått konflikten ført inn. Rettingen venter
+  på unntak fra bevaringsvernet, se [Slik rettes kampene](#slik-rettes-kampene).
+- **Fem kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
+  eller bare én er lest.
+- **Seksten kildepåstander fra medlemsbladet for 1960 står ikke i bladet,** og
+  fjorten av de tjueni fra resultatlisten i bladet for 1959 har feil resultat.
+- **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
+  og Tatran Presov 1959. Seks og fem av de elleve navnene er feil.
+- **Én kamp manglet:** Aalesund–Molde 0–1, 25. september 1955. Den er ført inn.
+- **Et nytt verktøy** holder kildepåstandene opp mot OCR-teksten på siden de
+  viser til, så slike feil blir synlige før de når kampfilene.
+
+## Kamper der to kilder er enige mot arkivet
+
+Resultatene står med hjemmelaget først.
+
+| Kamp | Arkivet | Riktig | Kilder |
+|---|---|---|---|
+| 14. august 1955, KFK–AaFK | 2–0 til KFK | AaFK–KFK 2–0, spilt på Aksla | Tidens Krav 15.8.1955 s. 2; medlemsbladet 1965 s. 14 |
+| 25. september 1955, Langevåg–AaFK | 2–0 | Kampen ble ikke spilt. AaFK–Molde 0–1 på Aksla | Tidens Krav 26.9.1955 s. 2; medlemsbladet 1965 s. 14 |
+| 9. oktober 1955, AaFK–KFK | 2–3 | KFK–AaFK 3–2, spilt i Kristiansund | Tidens Krav 10.10.1955 s. 2; medlemsbladet 1965 s. 14 |
+| 16. juli 1959, AaFK–Tatran Presov | 1–4 (1–2), 2 000 tilskuere | Spilt 12. juli. 0–3 (0–0), om lag 3 900 tilskuere | Tidens Krav 13.7.1959 s. 2; medlemsbladet 1959 s. 39 og 60 |
+| 8. mai 1960, Molde–AaFK | 2–2 | 1–1 | Tidens Krav 9.5.1960 s. 4; medlemsbladet 1965 s. 15 |
+| 15. mai 1960, Braatt–AaFK | 1–4 | 2–1 | Tidens Krav 16.5.1960 s. 4; medlemsbladet 1965 s. 15 |
+| 22. mai 1960, AaFK–Hødd | 0–1 | 0–5 | Tidens Krav 23.5.1960 s. 5; medlemsbladene 1960 s. 60 og 1965 s. 15 |
+| 5. august 1962, Clausenengen–AaFK | 0–1 | 2–4 | Tidens Krav 6.8.1962 s. 5; medlemsbladet 1962 s. 59 |
+| 9. september 1962, Molde–AaFK | 1–1 | 1–5 | Tidens Krav 10.9.1962 s. 5; medlemsbladet 1962 s. 59 |
+| 23. september 1962, AaFK–Braatt | 8–0 | 5–1 | Tidens Krav 24.9.1962 s. 5; medlemsbladet 1962 s. 59 |
+| 30. september 1962, KFK–AaFK | 4–5 | 1–1 | Tidens Krav 1.10.1962 s. 5; medlemsbladet 1962 s. 59 |
+
+Merknader til enkeltkamper:
+
+- **25. september 1955.** Samme side i Tidens Krav har Langevågs 2–0-seier
+  over Træff i Molde. Avisinnhøstingen leste OCR-teksten og satte det
+  resultatet på Aalesund. Avisens tabell etter sju kamper fører Aalesund med
+  2 seire, 1 uavgjort, 4 tap og 7–12 i mål. De sju høstresultatene i
+  medlemsbladet for 1965 gir nøyaktig det samme, med 0–1 mot Molde som ett av
+  dem.
+- **Tatran Presov 1959.** Arkivet viser til side 26 i medlemsbladet. Den
+  siden handler om landsdelsserien. Referatet står på side 39: kampen ble
+  spilt søndag 12. juli, alle tre målene kom etter pause, og Lazo Pavlovic
+  scoret dem. Tidens Krav dagen etter har 3–0, 0–0 ved pause og om lag 3 800
+  tilskuere. Verken 16. juli, 1–4, 1–2 ved pause eller 2 000 tilskuere står noe
+  sted i bladet. Tatran Presov spilte i Kristiansund 14. juli og i Molde
+  15. juli.
+- **1960, Molde og Braatt.** Resultatlisten i medlemsbladet for 1960 fører
+  Braatt 1–1 og Molde 1–2, sett fra Aalesund. Tidens Krav og medlemsbladet for
+  1965 fører Molde 1–1 og Braatt 1–2. De to radene står under hverandre i
+  listen fra 1960, og resultatene har trolig byttet plass i trykken.
+- **23. september 1962.** Tidens Krav er lest av en bildemodell, og OCR-teksten
+  har 5–1 i ingress, referat og resultatspalte. Assistenten har ikke lest denne
+  siden i faksimile. De andre avissidene i tabellen er lest.
+
+Sunnmørsposten, som arkivet viser til for flere av kampene, er stengt for
+lesing utenfor Norge etter 1935 og er ikke lest.
+
+## Verifiseringssaker
+
+| Sak | Spørsmålet |
+|---|---|
+| `aafk-sverre-resultat-1918-09-08` | Arkivet har 0–5 etter RSSSF. Søndmørsposten, jubileumsskriftet fra 1939 og medlemsbladet 1965 har 1–5, NFF-årboka 0–9. |
+| `aafk-rollon-resultat-1920-09-12` | Arkivet og to senere oversikter har 2–1. Søndmørsposten dagen etter har 2–0. |
+| `hodd-aafk-kamp-1955-11-06` | Kampen bygger på OCR alene, fra samme innhøsting som de tre feilførte kampene fra 1955. Medlemsbladet 1965 har ingen 2–1-seier over Hødd det året. |
+| `aafk-westbahn-linz-dato-1957` | Arkivet har 28. juli. Medlemsbladet sier bare «i sommer». Laget spilte i Bodø 17. juli og i Harstad 19. juli, og Ålesund-avisene nevner det 24. juli. |
+| `aafk-braatt-avbrutt-1964-06-14` | Tidens Krav sier kampen ble avbrutt i tåke på 0–0. Arkivets 2–0 er trolig fra omkampen, som ikke er datert. |
+
+## Hvordan feilene oppsto
+
+**Medlemsbladet for 1960.** Arkivet fører seksten resultater med side 69 som
+kilde. Side 69 er en prosaoppsummering: fem seriekamper om våren med 1 seier,
+2 uavgjort og 2 tap, og ni om høsten med 5 seire, 1 uavgjort og 3 tap. Den har
+ingen enkeltresultater. Påstandene i arkivet passer med disse tallene, men
+verken motstanderne eller resultatene står i bladet. Den ordentlige
+resultatlisten, «A-lagets resultater», står på side 60. To av de seksten er
+NM-kamper, mot Træff og Sverre. Listen har én cupkamp det året, 2–3 mot Herd
+etter ekstraomganger.
+
+**Medlemsbladet for 1959.** Resultatlisten på side 60 er ført inn med feil
+resultat i fjorten av tjueni rader. Motstanderne og rekkefølgen stemmer, men
+tallene gjør det ikke: Rollon er ført 1–0 der listen har 2–2, Hødd 4–0 der
+den har 1–0. Bare én av de fjorten er koblet til en kamp, Tatran Presov. Se
+[listen under](#resultatlisten-i-medlemsbladet-for-1959).
+
+**Lagoppstillingene fra 1957 og 1959.** Fem kamper har lag ført med et
+medlemsblad som kilde. I to av dem står laget ikke i bladet. Mot Westbahn
+Linz i 1957 fører arkivet Einar Aas i mål og ti utespillere fra klubben.
+Bladet har Sigurd Tafjord i mål, vist på bildet på samme side, og tre lånte
+spillere fra Langevåg og Rollon. Mot Tatran Presov er fem navn feil. De tre
+andre kampene, Canto do Rio 1961, Željezničar 1962 og Gjøvik-Lyn 1962, har
+laget slik bladet fører det. Sidetallene for 1957 og 1961 er seks for lave i
+arkivet: referatene står på side 44 og 37–38, ikke 38 og 31–32.
+
+**Medlemsbladet for 1962.** Side 59 er ført inn med feil resultat for fire av
+seks høstkamper. Riktige er Hødd 0–0 og Langevåg 0–2.
+
+**Avisinnhøstingen for 1955.** De tre kampene er bygd på OCR-tekst fra
+Sunnmørsposten uten at faksimilen er lest. To fikk feil hjemmelag, og én fikk
+et resultat fra en annen kamp på samme side.
+
+Felles for alle: påstanden ble aldri holdt opp mot siden den viser til. De
+fire innhøstingene av medlemsbladene 1957–1962 har resultater, datoer og navn
+som ikke står i bladene, ved siden av mye som er riktig lest.
+
+## Kontroll av kildepåstandene mot OCR-teksten
+
+`pnpm research:source-results-ocr-check` henter OCR-fila for siden hver
+kildepåstand viser til, og ser etter motstanderen og resultatet på samme linje.
+Med `-- --whole-volume` leter den også på de andre sidene i bindet, og med
+`-- --source <tekst>` velges andre kilder enn medlemsbladene. Rapporten
+skrives til `.cache/source-results-ocr-check/`.
+
+OCR-teksten avgjør ingenting. En påstand uten støtte kan være riktig lest fra
+en side OCR-en ikke klarte, fra løpende tekst eller fra en terminliste uten
+resultat. Verktøyet peker ut hva som må leses i faksimile.
+
+| Årgang | Påstander | Står på linjen sin | Uten støtte | Står på en annen side | Uten støtte og koblet til kamp |
+|---|---|---|---|---|---|
+| 1950 | 21 | 5 | 16 | 1 | 7 |
+| 1951 | 13 | 2 | 11 | 4 | 5 |
+| 1952 | 9 | 4 | 4 | 1 | 4 |
+| 1953 | 5 | 0 | 5 | 4 | 0 |
+| 1954 | 30 | 1 | 29 | 12 | 2 |
+| 1955 | 1 | 0 | 1 | 1 | 0 |
+| 1956 | 6 | 4 | 2 | 1 | 1 |
+| 1957 | 28 | 0 | 28 | 27 | 3 |
+| 1958 | 9 | 3 | 6 | 6 | 0 |
+| 1959 | 29 | 7 | 22 | 14 | 1 |
+| 1960 | 19 | 1 | 18 | 11 | 3 |
+| 1961 | 15 | 0 | 15 | 12 | 3 |
+| 1962 | 34 | 14 | 20 | 13 | 14 |
+| 1963 | 5 | 5 | 0 | – | 0 |
+| 1964 | 5 | 3 | 2 | 0 | 2 |
+| 1965 | 1031 | 805 | 224 | – | 38 |
+| 1967 | 11 | 10 | 1 | 0 | 1 |
+| 1972 | 6 | 5 | 1 | 0 | 1 |
+| 1973 | 4 | 3 | 1 | 0 | 1 |
+| 1974 | 6 | 6 | 0 | – | 0 |
+| 1975 | 7 | 7 | 0 | – | 0 |
+| 1976 | 9 | 9 | 0 | – | 0 |
+| 1977 | 4 | 4 | 0 | – | 0 |
+| 1980 | 39 | 32 | 7 | 0 | 7 |
+| **Alle** | **1346** | **930** | **413** | **107** | **93** |
+
+«Står på en annen side» teller påstandene som ikke sto på linjen sin, men som
+står med motstander og resultat på en annen side i samme bind. Da er det
+sidehenvisningen som er feil. For 1965 og årgangene uten påstander uten
+støtte er det ikke lett. En strek betyr det.
+
+50-årsoversikten i medlemsbladet for 1965 er den best belagte kilden: 805 av
+1031 påstander står på linjen sin. Den er også en uavhengig kontroll av de
+eldre årgangene, og det var den som viste at listene fra 1959 og 1960 ikke
+kunne være kilden til arkivets resultater.
+
+De 196 påstandene uten støtte i de andre årgangene er holdt mot 1965-listen:
+
+| Mot 1965-listen | Påstander | Koblet til kamp |
+|---|---|---|
+| Samme resultat mot samme motstander det året | 110 | 40 |
+| Annet resultat | 51 | 9 |
+| Motstanderen står ikke i 1965-listen det året | 35 | 12 |
+
+De ni som er koblet til en kamp og har et annet resultat, er de sju fra 1960
+og 1962 i tabellen over, Tatran Presov 1959 og cupkampen mot Kvik Halden i
+1929. Den siste er ingen feil: bladet for 1950 gjengir 2–2 etter ordinær tid,
+og arkivet fører 2–3 etter ekstraomganger. De 42 uten kobling fordeler seg på
+1960 (12), 1959 (12), 1954 (6), 1961 (5) og sju andre. De påvirker ingen
+kampfil. Utenom 1959 og 1960 er de ikke lest i faksimile.
+
+## Resultatlisten i medlemsbladet for 1959
+
+Slik side 60 fører «A-lagsresultater», med Aalesunds mål først. Stjerne betyr
+bortekamp. Listen har ingen datoer. Tallene er lest i faksimile, lagnavnene
+fra OCR-teksten.
+
+| Turnering | Kamper |
+|---|---|
+| Privatkamper | Spjelkavik* 2–0, Guard 6–2, Skarbøvik* 3–1, Rollon 2–2, Hødd 1–0, Ørsta* 4–0, Aksla 3–0, Tatran Presov 0–3 |
+| Vårcupen | Aksla 3–0, Langevåg 0–1 (2 × 20 minutter) |
+| Sommercupen | Spjelkavik 2–0, Skarbøvik 6–1, Herd 3–1 (finale) |
+| Cupen | 1. runde Skarbøvik 1–0 etter ekstraomganger, 2. runde Kvik Trondheim* 1–2 etter ekstraomganger |
+| Serien, vår | Langevåg* 0–4, Dahle* 1–0, Clausenengen 2–2, Molde* 1–1, Volda 5–2 |
+| Serien, høst | KFK* 2–1, Langevåg 1–0, Clausenengen* 2–0, Molde 0–0, Braatt 4–1, Hødd* 3–0, Skarbøvik* 1–1, KFK 1–5, Langevåg* 4–1 |
+
+29 kamper, 64–31 i mål. Det er summen bladet selv oppgir under listen.
+
+Arkivet fører disse fjorten annerledes: Rollon 1–0, Hødd 4–0, Ørsta 3–0,
+Aksla 0–1 og Tatran Presov 1–4 blant privatkampene, Aksla 2–2 og Langevåg 2–0
+i Vårcupen, Spjelkavik 6–1, Skarbøvik 3–1 og Herd 1–0 i Sommercupen,
+Skarbøvik 2–1 i cupen, og Braatt 3–0, Hødd 4–1 og KFK 1–3 i høstserien.
+
+## Resultatlisten i medlemsbladet for 1960
+
+Slik side 60 fører «A-lagets resultater», med Aalesunds mål først. Stjerne
+betyr bortekamp. Listen har ingen datoer.
+
+| Turnering | Kamper |
+|---|---|
+| Privatkamper | Langevåg* 1–4, Aksla 1–1, Langevåg 3–3, Aksla 3–1, Juniorkretslaget 5–1, Ørsta* 7–2, Vigra* 13–1 |
+| Sunnmørscupen | Herd 1–0, Valder 3–0, Langevåg 4–1, Spjelkavik 3–0, VRF* 8–3, Hødd 1–0 (finale) |
+| Sommercupen | Langevåg 5–4, Rollon 3–0, Herd 3–1 |
+| Cupen, 1. runde | Herd 2–3 etter ekstraomganger |
+| Langevågs jubileumsturnering | Spjelkavik 1–1, Hødd 2–4 |
+| Serien, vår | Braatt* 1–1, Molde* 1–2, Skarbøvik 3–2, Hødd 0–5, Clausenengen 1–1 |
+| Serien, høst | Framtid* 2–0, Molde 2–0, Herd 3–1, KFK 2–1, Langevåg* 2–4, Braatt* 0–1, Framtid 5–1, Molde 1–1, Hødd 1–2 |
+
+33 kamper, 19 seire, 6 uavgjort og 8 tap, 93–52 i mål. Summen stemmer med
+tallene bladet selv oppgir for vår- og høstserien på side 69.
+
+Medlemsbladet for 1965 har samme liste med tre forskjeller: Molde og Braatt
+om våren (se over), «Spjelkavik 3–2» der 1960-listen har Skarbøvik, og Framtid
+5–0 der 1960-listen har 5–1.
+
+## Slik rettes kampene
+
+Bevaringsvernet stanser enhver endring av et resultat som alt står i arkivet.
+Et unntak virker først når det ligger på `main`, og en endring som legger til
+unntak feller selv kontrollen, slik at et menneske må godkjenne den. Rettingen
+går derfor i tre steg:
+
+1. **Denne endringen** fører inn konfliktene, verifiseringssakene og den
+   manglende kampen. Den endrer ingen eksisterende verdi.
+2. **Unntakene** legges inn i `data/preservation-exceptions.yaml` i en egen
+   endring. De ligger ferdig i
+   [`MEDLEMSBLAD_KONTROLL_BEVARINGSUNNTAK.yaml`](MEDLEMSBLAD_KONTROLL_BEVARINGSUNNTAK.yaml),
+   76 i alt, med stiene slik kontrollen selv melder dem.
+3. **Rettingen** gjøres når unntakene er på `main`:
+   - Sett resultatene fra tabellen over i de sju kampfilene fra 1960 og 1962,
+     og merk konfliktene som løst med `decision: independent_source`.
+   - I kampene fra 1960: bytt kildehenvisningen til side 69 med side 60.
+     I kampene fra 1962: rett noten til side 59.
+   - Før de to KFK-kampene fra 1955 på nytt med riktig hjemmelag
+     (`1955-08-14-aalesunds-fk-kfk` og `1955-10-09-kfk-aalesunds-fk`), og slett
+     de gamle filene og `1955-09-25-langevag-aalesunds-fk`.
+   - Flytt `matchId` i de tre observasjonene under
+     `data/observations/nasjonalbiblioteket/` (`sunnmorsposten-1955-08-15-s2-kfk`,
+     `sunnmorsposten-1955-09-26-s2-langevag`, `sunnmorsposten-1955-10-10-s2-kfk`).
+     Den midterste settes til `null`.
+   - Rett de fire påstandene fra side 59 i
+     `data/source-results/medlemsblad-for-aalesunds-fotb-1962-5664.yaml`, og
+     flytt `matchId` for «ÅFK—KFK* 2—3» i fila for 1965.
+   - Fjern de seksten påstandene med side 69 i fila for 1960, og før inn
+     listen fra side 60. Oppdater innhøstingsmanifestet
+     `data/harvests/medlemsblad-1957-1960.yaml`.
+   - Før Tatran Presov-kampen på nytt som
+     `1959-07-12-aalesunds-fk-tatran-presov` med 0–3 (0–0), 3 900 tilskuere,
+     laget fra side 39 og Kjell Iversen som innbytter, og slett den gamle
+     fila. Flytt pekerne i `data/discovery/newspaper-enrichment-reviews.yaml`,
+     `data/discovery/newspaper-enrichment-status.yaml` og innhøstingsmanifestet,
+     og rett påstanden i fila for 1959.
+   - Sett laget fra side 44 i Westbahn Linz-kampen og rett sidetallet. Datoen
+     venter på verifiseringssaken.
+
+Rettingene i de elleve kampfilene, Westbahn Linz-kampen, observasjonene og
+filene for 1959, 1962 og 1965 er prøvd mot bevaringskontrollen. Den meldte
+nøyaktig de stiene unntakene dekker. Unntakene for konfliktene
+(`conflicts[0]` og `conflicts[1]`) og for de seksten påstandene fra 1960
+kunne ikke prøves på samme måte og må kontrolleres når rettingen gjøres.
+
+De tretten andre feilførte radene fra 1959 er ikke med blant unntakene. De
+er ikke koblet til noen kamp, og hele fila bør føres inn på nytt fra listen
+over, slik som fila for 1960.
+
+## Det som ikke er gjort
+
+- Påstandene uten støtte i tabellen over er ikke lest i faksimile, utenom
+  1959, 1960 og side 59 i 1962.
+- De 42 påstandene som avviker fra 1965-listen uten å være koblet til en
+  kamp, er ikke rettet.
+- Datoene, pausestillingene og tilskuertallene i kampene som bygger på
+  medlemsbladene 1957–1962, er bare kontrollert for kampene som er nevnt her.
+  Westbahn Linz-kampen viser at en dato kan mangle i kilden selv om
+  resultatet stemmer.
+- Cupkampen mot Kvik Halden i 1929 fører 0–0 i ekstraomgangene, mens bladet
+  for 1950 sier 2–2 etter ordinær tid. Det er ikke rettet.
+- De tre første påstandene i fila for 1960 viser til side 19 og 43 og er ikke
+  kontrollert. Side 19 er en annonseside i OCR-teksten.
+- Sunnmørsposten etter 1935 er ikke lest for noen av kampene.
+- Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
+  avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har
+  vært forskjøvet før, se
+  [reparasjonen av årsforskyvningen](../MEDLEMSBLAD_1965_YEAR_SHIFT_REPAIR.md).
+  De er ikke undersøkt videre.

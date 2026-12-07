@@ -27,7 +27,25 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 23.5.1960 s. 5, lest i faksimile: «Hødd trillet ball i hatt med Aalesund F.K.». Resultatspaltene har 0–5.'
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1960 s. 60: «ÅFK—Hødd 0—5».'
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 15.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []

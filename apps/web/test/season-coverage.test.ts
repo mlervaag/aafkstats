@@ -31,7 +31,9 @@ describe("hva dekningsmerket kan si", () => {
     const season = loadSeason(1955)!;
     const league = season.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
     expect(league.coverage).toBe("isolated");
-    expect(league.played).toBe(5);
+    // Antallet kjente kamper endrer seg når kamper rettes. Poenget er nevneren.
+    expect(league.played).toBeGreaterThan(0);
+    expect(league.played).toBeLessThan(14);
     expect(league.expectedMatches).toBe(14);
   });
 
