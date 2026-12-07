@@ -1,0 +1,50 @@
+id: 1960-05-29-aalesunds-fk-clausenengen
+date: 1960-05-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: clausenengen
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/8fa5f82945718c02d464f5f158fb3c32?page=3
+    date: 1960-05-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8fa5f82945718c02d464f5f158fb3c32?page=3
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 30.5.1960 s. 4 og s. 5. Referatet sier at «gårsdagens seriekamp» mot C.F.K. på Aksla stadion endte 1–1. Resultatspalten på s. 5 fører Ålesund–Clausenengen 1–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Clausenengen 1–1 i vårens seriekamper. Begge terminlistene (s. 5 og s. 16) setter kampen opp som hjemmekamp 29/5.
