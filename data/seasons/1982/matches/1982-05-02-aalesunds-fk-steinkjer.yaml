@@ -15,8 +15,19 @@ away:
   clubId: steinkjer
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2000
+referee: Per Berge
+events:
+  - minute: 60
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 79
+    type: penalty_goal
+    team: away
+    player: Joar Vaadal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1ee913e82809210c87ce8ad582f37dbe?page=8
@@ -44,13 +55,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99012"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1ee913e82809210c87ce8ad582f37dbe?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1982-05-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820503-1ee913e82809210c87ce8ad582f37dbe
     page: "9"
@@ -61,5 +72,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2000
-referee: Per Berge
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99012"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

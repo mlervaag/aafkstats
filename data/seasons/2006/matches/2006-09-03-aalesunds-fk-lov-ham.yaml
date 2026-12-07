@@ -20,16 +20,18 @@ neutralVenue: false
 attendance: 9028
 referee: Kjell Alseth
 events:
-  - minute: 32
+  - minute: 33
     type: goal
     team: away
     player: Endre Hansen
-  - minute: 40
+  - minute: 39
     type: own_goal
     team: home
-  - minute: 61
+    player: Arve Walde
+  - minute: 62
     type: own_goal
     team: home
+    player: Knut Walde
 lineups:
   home:
     starters:
@@ -99,9 +101,72 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-09-04, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9e0a93272e152a81b010a24d9c4a9e5c?page=27
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Bergensavisen 2006-09-04, side 28, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Den gir også de to selvmålene til Arve Walde og Knut Walde, som Sunnmørsposten. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 32
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. september 2006, side 26.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. september 2006, side 21.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 4. september 2006, side 28.
+    resolved: true
+    chosen: 33
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Bergensavisen har 33. minutt, Dagsavisen 32.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[1].minute
+    values:
+      - value: 40
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. september 2006, side 26.
+      - value: 39
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. september 2006, side 21.
+      - value: 39
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 4. september 2006, side 28.
+    resolved: true
+    chosen: 39
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Bergensavisen har 39. minutt, Dagsavisen 40.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[2].minute
+    values:
+      - value: 61
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. september 2006, side 26.
+      - value: 62
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. september 2006, side 21.
+      - value: 62
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 4. september 2006, side 28.
+    resolved: true
+    chosen: 62
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Bergensavisen har 62. minutt, Dagsavisen 61.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-09-03-aalesunds-fk-lov-ham

@@ -16,8 +16,24 @@ away:
   score: 3
   halfTimeScore: null
 neutralVenue: false
-events: []
-externalReports: []
+referee: Oddmund Kaldhussæther
+events:
+  - minute: 41
+    type: goal
+    team: away
+    player: Stig Kavli
+  - minute: 54
+    type: goal
+    team: away
+    player: Stig Kavli
+  - minute: 79
+    type: goal
+    team: away
+    player: John Helge Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/966ce31513194bf1a20a31f2c08f943a?page=8
+    date: 1982-05-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1982/Cup.html
@@ -35,18 +51,29 @@ providers:
     url: https://www.nb.no/items/966ce31513194bf1a20a31f2c08f943a?page=8
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/966ce31513194bf1a20a31f2c08f943a?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-05-28, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1982
+    page: "25"
+    fields:
+      - home.score
+      - away.score
+      - competition.round
+    note: Senior-NM-resultat i eksplisitt årsrapporttabell.
+  - sourceId: sunnmorsposten-19820528-966ce31513194bf1a20a31f2c08f943a
+    page: "9"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1982-cup-1982-05-27-hareid-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1982
-    page: "25"
-    fields: [home.score, away.score, competition.round]
-    note: Senior-NM-resultat i eksplisitt årsrapporttabell.
-  - sourceId: sunnmorsposten-19820528-966ce31513194bf1a20a31f2c08f943a
-    page: "9"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

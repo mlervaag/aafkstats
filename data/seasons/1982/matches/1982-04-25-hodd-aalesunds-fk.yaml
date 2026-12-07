@@ -15,8 +15,27 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1500
+referee: Steinar Aas
+events:
+  - minute: 21
+    type: penalty_goal
+    team: home
+    player: Otto Sundgot
+  - minute: 35
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 58
+    type: goal
+    team: home
+    player: Jan Arild Roppen
+  - minute: 87
+    type: goal
+    team: away
+    player: Stig Kavli
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e59945b6ba0cb34aa13e406605d16767?page=6
@@ -43,13 +62,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99002"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e59945b6ba0cb34aa13e406605d16767?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1982-04-26, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820426-e59945b6ba0cb34aa13e406605d16767
     page: "7"
@@ -59,4 +79,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1500
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99002"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

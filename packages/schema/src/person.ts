@@ -219,6 +219,61 @@ export const declaredCoachSpell = z
 
 export type DeclaredCoachSpell = z.infer<typeof declaredCoachSpell>;
 
+/**
+ * Sesongene navnene i fila gjelder for i kampdataene.
+ *
+ * ## Hvorfor dette finnes
+ *
+ * Laguttakene er navn, og et navn kobles til den personfila som bærer det. Det
+ * holder så lenge ingen deler navn. Sigurd Tafjord står i AaFKs lag i 1957 og
+ * 1962, og en annen Sigurd Tafjord hadde draktnummer 39 i 2016. Uten en periode
+ * fikk dagens spiller kampene fra 1957 og 1962 på sin side, og arkivet kunne
+ * ikke si at de er to.
+ *
+ * ## Når den brukes
+ *
+ * Der to filer deler et navn. Da må begge ha en periode, og periodene kan ikke
+ * overlappe; valideringen krever det. En fil uten periode gjelder alle sesonger,
+ * som før. Et navn i en sesong ingen periode dekker, kobles ikke til noen: et
+ * ukoblet navn er bedre enn en kamp på feil person.
+ */
+export const matchSeasons = z
+  .object({
+    /** Første sesong navnene gjelder for. Uten den: fra arkivets begynnelse. */
+    from: seasonYear.optional(),
+    /** Siste sesong navnene gjelder for. Uten den: til i dag og videre. */
+    to: seasonYear.optional(),
+  })
+  .strict()
+  .refine((value) => value.from !== undefined || value.to !== undefined, {
+    message: "en periode må ha from, to eller begge",
+  })
+  .refine((value) => value.from === undefined || value.to === undefined || value.from <= value.to, {
+    message: "perioden slutter før den begynner",
+  });
+
+export type MatchSeasons = z.infer<typeof matchSeasons>;
+
+/** Om navnene i fila gjelder for kampene i en sesong. */
+export function coversSeason(entry: { matchSeasons?: MatchSeasons | undefined }, season: number): boolean {
+  const window = entry.matchSeasons;
+  if (window === undefined) return true;
+  return (window.from === undefined || season >= window.from) && (window.to === undefined || season <= window.to);
+}
+
+/** Om to filer kan dele et navn: begge har en periode, og periodene møtes ikke. */
+export function disjointSeasons(
+  a: { matchSeasons?: MatchSeasons | undefined },
+  b: { matchSeasons?: MatchSeasons | undefined },
+): boolean {
+  const x = a.matchSeasons;
+  const y = b.matchSeasons;
+  if (x === undefined || y === undefined) return false;
+  const before = (first: MatchSeasons, second: MatchSeasons) =>
+    first.to !== undefined && second.from !== undefined && first.to < second.from;
+  return before(x, y) || before(y, x);
+}
+
 export const person = z
   .object({
     /** Slug av navnet. `mathias-kristensen` og `mathias-christensen` er to. */
@@ -233,6 +288,8 @@ export const person = z
      * translitterasjon, og bare et menneske eller en kilde kan si det.
      */
     names: z.array(z.string().min(1)).default([]),
+    /** Sesongene navnene gjelder for i kampdataene. Bare for navnebrødre; se `matchSeasons`. */
+    matchSeasons: matchSeasons.optional(),
     /** Nasjonalitet slik kilden skrev den. Norsk Wikipedia skriver «Danmark». */
     nationality: z.string().min(1).optional(),
     position: playingPosition.optional(),
