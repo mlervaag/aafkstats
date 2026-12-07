@@ -10,11 +10,11 @@ competition:
 home:
   clubId: levanger
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
 attendance: 826
 referee: Kjetil Thorsø Hansen
@@ -27,7 +27,28 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Marius Aam
+      - Rune Johansen
+      - Erlend Holm
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Abdoulaye M'Baye
+      - Eirik Hoseth
+      - Oddbjørn Lie
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0ec907c17b9833904f7d99a2feb2b1f3?page=22
+    date: 2005-05-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Cup.html
@@ -49,6 +70,15 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ec907c17b9833904f7d99a2feb2b1f3?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-19, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"

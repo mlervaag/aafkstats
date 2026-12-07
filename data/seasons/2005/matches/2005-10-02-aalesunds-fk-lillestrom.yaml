@@ -24,7 +24,46 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Gustave Bahoken
+      - Christian Steen
+      - Peter Werni
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Bechara Oliveira
+      - Frode Fagermo
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Trond Fredriksen
+      - Morten Moldskred
+      - Haraldur Gudmundsson
+  away:
+    formation: 4-2-1-3
+    starters:
+      - Claus Reitmaier
+      - Christoffer Andersson
+      - Pål Steffen Andresen
+      - Anders Rambekk
+      - Pål Strand
+      - Kasey Wehrman
+      - Espen Søgård
+      - Arild Sundgot
+      - Bjørn Helge Riise
+      - Robert Koren
+      - Magnus Powell
+    subs:
+      - Magnus Myklebust
+      - Andreas Haddad
+      - Frode Kippe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/73832a9d21ad0059234ebcf35d3eb1d7?page=16
+    date: 2005-10-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -54,6 +93,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/73832a9d21ad0059234ebcf35d3eb1d7?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-10-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -28,7 +28,44 @@ events:
     type: penalty_goal
     team: home
     player: Bechara Oliveira
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Marius Aam
+      - Peter Werni
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Bechara Oliveira
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Eirik Hoseth
+      - Frode Fagermo
+  away:
+    formation: 4-4-2
+    starters:
+      - Ali Al-Habsi
+      - Lars Kristian Eriksen
+      - Tommy Berntsen
+      - Steven Lustü
+      - Daniel Theorin
+      - Enrique Ortiz
+      - Tomasz Sokolowski
+      - Stefan Gislason
+      - Kevin Larsen
+      - Jan-Derek Sørensen
+      - Jo Tessem
+    subs:
+      - Ezekiel Bala
+      - Keijo Huusko
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/784ca68a1f63c7ca0e9664bfc4ba8f06?page=18
+    date: 2005-10-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -58,6 +95,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/784ca68a1f63c7ca0e9664bfc4ba8f06?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-10-24, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -24,7 +24,45 @@ events:
     type: goal
     team: away
     player: Lars Iver Strand
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Lasse Olsen
+      - Morten Moldskred
+    subs:
+      - Kim Deinoff
+      - Rune Johansen
+      - Stian Johnsen
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Bo Andersen
+      - Thomas Hafstad
+      - Arne Vidar Moen
+      - Benjamin Kibebe
+      - Janne Hietanen
+      - Patrice Bernier
+      - Jonas Johansen
+      - Ole Andreas Nilsen
+      - Lars Iver Strand
+      - Hans Åge Yndestad
+      - Ole Martin Årst
+    subs:
+      - Bjørn Johansen
+      - Daniel Torres
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d036402ab7ec4816d581a9ed61d2f147?page=16
+    date: 2005-05-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -54,6 +92,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d036402ab7ec4816d581a9ed61d2f147?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

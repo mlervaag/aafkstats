@@ -36,7 +36,46 @@ events:
     type: goal
     team: home
     player: Thorstein Helstad
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Christer Basma
+      - Bjørn Tore Kvarme
+      - Vidar Riseth
+      - Ståle Stensaas
+      - Roar Strand
+      - Ørjan Berg
+      - Fredrik Winsnes
+      - Daniel Braaten
+      - Frode Johnsen
+      - Øyvind Storflor
+    subs:
+      - Erik Hoftun
+      - Jan Gunnar Solli
+      - Thorstein Helstad
+  away:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Rune Johansen
+      - Stian Johnsen
+      - Eirik Hoseth
+      - Abdoulaye M'Baye
+    subs:
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2dc2545657165dbe0bef18f5f239e842?page=18
+    date: 2005-04-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -66,6 +105,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2dc2545657165dbe0bef18f5f239e842?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-04-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

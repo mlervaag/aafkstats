@@ -72,6 +72,13 @@ spillerbørsen og motstanderens i boksen:
   minutter for Sandø»), regnes minuttet fra 90, her 62. «Etter pause» eller 45 minutter
   gir 46. Motstanderens innbyttere står i boksen som «(Navn fra NN.)» etter spilleren de
   erstattet.
+- 2005: boksen gir resultat og pause, bane, tilskuere, målrekka med minutt, målsjanser,
+  dommer med klubb, gule og røde kort, og motstanderens lag med formasjon («LILLESTRØM
+  (4-2-1-3)»). Tilleggstid står i målrekka som «90+1». AaFKs lag står i spillerbørsen
+  som før, med innbytterne på egne rader («Inn 87. minutt for Ekeberg»). Står det «inn
+  for dos Santos etter 85 minutter», føres 85, fordi avisa bruker uttrykket slik hele
+  sesongen. Cupkampene har ingen spillerbørs. Der gir boksen begge lagene, eller bare
+  det ene.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -95,7 +102,7 @@ listet. En berikelse oppretter ikke baner.
 
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
 fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, og 2003 (alle 31 kamper)
-i Tippeligaen og NM. For Velledalen/Ringen–AaFK
+og 2005 (alle 30 kamper) i Tippeligaen og NM. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

@@ -18,6 +18,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 10903
+referee: Tom Henning Øvrebø
 events:
   - minute: 67
     type: goal
@@ -27,7 +28,46 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Morten Moldskred
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Paulo dos Santos
+      - Lasse Olsen
+    subs:
+      - Eirik Hoseth
+      - Erlend Holm
+      - Frode Fagermo
+  away:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Axel Smeets
+      - Joachim Sørum
+      - Jarl André Storbæk
+      - Ramiro Corrales
+      - Jan Michaelsen
+      - Kenneth Dokken
+      - Espen Haug
+      - Marius Gullerud
+      - Espen Olsen
+      - Markus Ringberg
+    subs:
+      - Vegar Bjerke
+      - Jess Thorup
+      - Geir Frigård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dd1107d84bdf40188b4fd4977c673482?page=20
+    date: 2005-08-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -49,6 +89,15 @@ providers:
       - away.halfTimeScore
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd1107d84bdf40188b4fd4977c673482?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-08-04, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:
