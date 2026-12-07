@@ -16,4 +16,14 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: person
+    id: tellef-ytterland
+    path: file
+    change: delete_file
+    reason: >
+      «Tellef Ytterland» og «Tellef Brattberg Ytterland» er samme spiller. Begge filene gjelder
+      en AaFK-spiller fra akademiet i 2024–2026, og laguttakene 2024–2025 bruker bare den lange
+      formen. Proffkontrakten 15. juni 2025 sto på den korte fila, og samme dag står han i
+      laguttaket mot Stabæk. De to overgangene på fila (inn-academy-2025 og ut-levanger-2026)
+      flyttes uendret til tellef-brattberg-ytterland, og «Tellef Ytterland» føres i names der.
