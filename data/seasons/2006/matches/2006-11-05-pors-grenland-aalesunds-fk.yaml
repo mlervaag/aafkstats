@@ -17,7 +17,7 @@ away:
   halfTimeScore: null
 neutralVenue: false
 attendance: 654
-referee: Frank Vig
+referee: Frank Vik
 events:
   - minute: 18
     type: goal
@@ -121,9 +121,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-11-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6396ba96a6a39c94121f88b9853ce205?page=41
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+    note: Lest i faksimile av Varden 2006-11-06, side 42, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om dommerens navn. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Frank Vig
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. november 2006, side 27.
+      - value: Frank Vik
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. november 2006, side 24.
+      - value: Frank Vik
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Varden 6. november 2006, side 42.
+    resolved: true
+    chosen: Frank Vik
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Varden har Frank Vik, Dagsavisen Frank Vig. Han heter Frank Vik i seks andre kamper i arkivet.
+    locked: false
+    note: Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-11-05-pors-grenland-aalesunds-fk

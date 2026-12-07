@@ -108,9 +108,53 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-08-14, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c682ae720b849dad5b433f1dc27a880d?page=15
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Sogn Avis 2006-08-14, side 16, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttene for Ayes og Furebotns mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 61
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 14. august 2006, side 27.
+      - value: 62
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 14. august 2006, side 24.
+      - value: 61
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sogn Avis 14. august 2006, side 16.
+    resolved: true
+    chosen: 61
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Sogn Avis har 61. minutt, Sunnmørsposten 62. Arkivet beholder 61.
+    locked: false
+    note: Sunnmørsposten og Sogn Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[2].minute
+    values:
+      - value: 73
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 14. august 2006, side 27.
+      - value: 74
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 14. august 2006, side 24.
+      - value: 73
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sogn Avis 14. august 2006, side 16.
+    resolved: true
+    chosen: 73
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Sogn Avis har 73. minutt, Sunnmørsposten 74. Arkivet beholder 73.
+    locked: false
+    note: Sunnmørsposten og Sogn Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-08-13-sogndal-aalesunds-fk

@@ -28,7 +28,7 @@ events:
     type: goal
     team: home
     player: Arild Sundgot
-  - minute: 82
+  - minute: 81
     type: goal
     team: home
     player: Arild Sundgot
@@ -113,9 +113,34 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2005-06-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4151221af89925007c46e3a6fa7efa36?page=21
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Romerikes Blad 2005-06-13, side 22, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Sundgots andre mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[2].minute
+    values:
+      - value: 82
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 81
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. juni 2005, side 17.
+      - value: 81
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Romerikes Blad 13. juni 2005, side 22.
+    resolved: true
+    chosen: 81
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Romerikes Blad har 81. minutt, RSSSF 82.
+    locked: false
+    note: Sunnmørsposten og Romerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-06-12-lillestrom-aalesunds-fk

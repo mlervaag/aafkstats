@@ -22,7 +22,7 @@ events:
   - minute: 23
     type: goal
     team: away
-    player: Haraldur Gudmundson
+    player: Haraldur Gudmundsson
   - minute: 29
     type: goal
     team: home
@@ -102,6 +102,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-07-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4cf36f170341546ae13b8a65d8170138?page=27
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Bergensavisen 2006-07-06, side 28, som tredje kilde der RSSSF og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2006
     page: "19"
@@ -110,7 +116,64 @@ sources:
       - away.score
       - competition.round
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 23
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 24
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. juli 2006, side 24.
+      - value: 23
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 6. juli 2006, side 28.
+    resolved: true
+    chosen: 23
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: RSSSF og Bergensavisen har 23. minutt, Sunnmørsposten 24. Arkivet beholder 23.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[1].minute
+    values:
+      - value: 29
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 30
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. juli 2006, side 24.
+      - value: 29
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 6. juli 2006, side 28.
+    resolved: true
+    chosen: 29
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: RSSSF og Bergensavisen har 29. minutt, Sunnmørsposten 30. Arkivet beholder 29.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[2].minute
+    values:
+      - value: 84
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 85
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. juli 2006, side 24.
+      - value: 84
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 6. juli 2006, side 28.
+    resolved: true
+    chosen: 84
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: RSSSF og Bergensavisen har 84. minutt, Sunnmørsposten 85. Arkivet beholder 84.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-cup-2006-07-05-lov-ham-aalesunds-fk
