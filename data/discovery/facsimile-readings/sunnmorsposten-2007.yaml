@@ -1,0 +1,1009 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2007.
+# Bare fakta fra faktaboksene og spillerbørsen ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2007.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  H. Gudmundsson: Haraldur Gudmundsson
+  H. Frey Gudmundsson: Haraldur Gudmundsson
+  Halli Gudmundsson: Haraldur Gudmundsson
+  Gus Bahoken: Gustave Bahoken
+  J. Alexandersson: Joakim Alexandersson
+  Joachim Alexandersson: Joakim Alexandersson
+  Joakim Alexanderson: Joakim Alexandersson
+  Jeffery Aubynn: Jeffrey Aubynn
+  Jeffey Aubynn: Jeffrey Aubynn
+  Benjamin Kiebebe: Benjamin Kibebe
+  Mathias Nylund: Mattias Nylund
+  Erik M. Bråthen: Erik Bråthen
+  Dennis Selimovic: Denis Selimovic
+  Somen A Tchoyi: Somen A. Tchoyi
+  Marak Sappara: Marek Sapara
+  Yssouf Kone: Yssouf Koné
+  Didier Konan Ya: Didier Ya Konan
+  Fredrik L. Nordkvelle: Fredrik Nordkvelle
+  Nicolai Stokholm: Nikolai Stokholm
+  Jonathan Tollås: Jonatan Tollås
+  Eirik Mjelde: Erik Mjelde
+  Olafur Ørn Bjarnason: Olafur Örn Bjarnason
+  Kristjan Ørn Sigurdsson: Kristjan Örn Sigurdsson
+  Patrick Gerrbrand: Patrik Gerrbrand
+  Allan K. Jepsen: Allan Jepsen
+  Douglas Sequeiras: Douglas Sequeira
+  Martin Knutsen: Martin Knudsen
+  Chukwuma Akabueze: Chukwuma Bentley Akabueze
+readings:
+  - matchId: 2007-04-09-aalesunds-fk-start
+    issueId: "da3c1d3d5e23c9441549fb1fee3dc82c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070410_125_82_1
+    issued: 2007-04-10
+    page: 19
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 10720
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 2, type: goal, team: away, player: Espen Børufsen }
+      - { minute: 19, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 49, type: goal, team: home, player: Amund Skiri }
+      - { minute: 71, type: goal, team: away, player: Stefan Bärlin }
+      - { minute: 75, type: goal, team: away, player: Morten Hæstad }
+      - { minute: 82, type: goal, team: away, player: Kristofer Hæstad }
+      - { minute: 73, type: second_yellow_card, team: home, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Steinar Pedersen }
+      - { type: yellow_card, team: home, player: Gustave Bahoken }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Benjamin Kibebe, Amund Skiri, Haraldur Gudmundsson, Gustave Bahoken, Dag Roar Ørsal, Magnus Kihlberg, Karl Oskar Fjørtoft, Tor Hogne Aarøy, Lasse Olsen, Joakim Austnes]
+        substitutes:
+          - { player: Erlend Holm, minute: 75, replaced: Dag Roar Ørsal }
+          - { player: Jonathan Parr, minute: 80, replaced: Lasse Olsen }
+          - { player: Trond Fredriksen, minute: 90, replaced: Karl Oskar Fjørtoft }
+      - team: away
+        formation: 4-3-3
+        starters: [Rune Nilssen, Steinar Pedersen, Atle Roar Håland, Ygor Marciel Santiago, Kristoffer Paulsen, Fredrik Strømstad, Anthony Annan, Kristofer Hæstad, Alex Valencia, Stefan Bärlin, Espen Børufsen]
+        substitutes:
+          - { player: Bjarte Lunde Aarsheim, minute: 74, replaced: Anthony Annan }
+          - { player: Morten Hæstad, minute: 27, replaced: Alex Valencia }
+          - { player: Ben Wright, minute: 87, replaced: Stefan Bärlin }
+    note: AaFKs lag er lest av spillerbørsen på side 20. Holm kom inn i 75. minutt, da Ørsal gikk ut, etter at Bahoken var utvist.
+  - matchId: 2007-04-15-sandefjord-aalesunds-fk
+    issueId: "15d4ca8e7581153366db325032183417"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070416_125_87_1
+    issued: 2007-04-16
+    page: 21
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Storstadion
+    attendance: 4722
+    referee: Roy Helge Olsen
+    refereeClub: Flekkerøy
+    events:
+      - { minute: 23, type: goal, team: home, player: Fredrik Thorsen }
+      - { minute: 64, type: goal, team: home, player: Samuel Isaksen }
+      - { minute: 86, type: goal, team: home, player: Tommy Knarvik }
+      - { type: yellow_card, team: home, player: Ebrima Sohna }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Espen Bugge Pettersen, Sampo Koskinen, Birger Madsen, Fredrik Kjølner, Martin Jensen, Samuel Isaksen, Ebrima Sohna, Tommy Knarvik, Kari Arkivuo, Andreas Tegstrøm, Fredrik Thorsen]
+        substitutes:
+          - { player: Mikael Andersson, minute: 83, replaced: Ebrima Sohna }
+          - { player: Jon André Røyrane, minute: 90, replaced: Andreas Tegstrøm }
+          - { player: Adriano Munoz, minute: 41, replaced: Fredrik Thorsen }
+      - team: away
+        starters: [Adin Brown, Benjamin Kibebe, Amund Skiri, Joakim Alexanderson, Erlend Holm, Trond Fredriksen, Magnus Kihlberg, Karl Oskar Fjørtoft, Joakim Austnes, Lasse Olsen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonathan Parr, minute: 75, replaced: Lasse Olsen }
+          - { player: Dag Roar Ørsal, minute: 81, replaced: Trond Fredriksen }
+          - { player: Mattias Nylund, minute: 88, replaced: Erlend Holm }
+    note: AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2007-04-22-aalesunds-fk-fredrikstad
+    issueId: "082c7b002ad28105d9bdf6fb76d2b0d6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070423_125_93_1
+    issued: 2007-04-23
+    page: 19
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 3, away: 2 }
+    venue: Color Line stadion
+    attendance: 10415
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar IL
+    events:
+      - { minute: 17, type: goal, team: away, player: John Anders Bjørkøy }
+      - { minute: 22, type: penalty_goal, team: home, player: Dag Roar Ørsal }
+      - { minute: 25, type: goal, team: home, player: Magnus Kihlberg }
+      - { minute: 27, type: penalty_goal, team: away, player: John Anders Bjørkøy }
+      - { minute: 39, type: goal, team: home, player: Dag Roar Ørsal }
+      - { minute: 47, type: goal, team: away, player: Tarik Elyounoussi }
+      - { type: yellow_card, team: home, player: Magnus Kihlberg }
+      - { type: yellow_card, team: away, player: Raymond Kvisvik }
+      - { type: yellow_card, team: away, player: Tarik Elyounoussi }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Benjamin Kibebe, Amund Skiri, Joachim Alexandersson, Erlend Holm, Karl Oskar Fjørtoft, Magnus Kihlberg, Dag Roar Ørsal, Tor Hogne Aarøy, Lasse Olsen, Joakim Austnes]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 72, replaced: Magnus Kihlberg }
+          - { player: Jonathan Parr, minute: 83, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Rami Shaaban, Pål André Czwartek, Patrick Gerrbrand, Vidar Martinsen, Anders Prytz, Tarik Elyounoussi, Hans Erik Ramberg, John Anders Bjørkøy, Raymond Kvisvik, Ismael Beko Fofana, Øyvind Hoås]
+        substitutes:
+          - { player: Erik M. Bråthen, minute: 46, replaced: Rami Shaaban }
+          - { player: Anders Stadheim, minute: 84, replaced: Raymond Kvisvik }
+          - { player: Cirian Martyn, minute: 65, replaced: Øyvind Hoås }
+    note: AaFKs lag er lest av spillerbørsen på side 21.
+  - matchId: 2007-04-29-odds-ballklubb-aalesunds-fk
+    issueId: "1462dab261db52f11f2bbe75b871fc2b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070430_125_99_1
+    issued: 2007-04-30
+    page: 19
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Skagerak Arena
+    attendance: 5125
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 78, type: penalty_goal, team: home, player: Espen Ruud }
+      - { minute: 80, type: goal, team: home, player: Fredrik Gulsvik }
+      - { minute: 88, type: goal, team: home, player: Zbynek Pospech }
+      - { type: yellow_card, team: home, player: Zbynek Pospech }
+      - { type: yellow_card, team: away, player: Lasse Olsen }
+      - { type: yellow_card, team: away, player: Adin Brown }
+      - { type: yellow_card, team: away, player: Haraldur Gudmundsson }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Rune Almenning Jarstein, Espen Ruud, Per Nilsson, Steffen Hagen, Tuomo Könönen, Olof Hvidèn Watson, Tommy Svindal Larsen, Jan Tore Amundsen, Jacob Sørensen, Fernando de Ornelas, Zbynek Pospech]
+        substitutes:
+          - { player: Fredrik Gulsvik, minute: 78, replaced: Olof Hvidèn Watson }
+          - { player: Trond Viggo Toresen, minute: 84, replaced: Tommy Svindal Larsen }
+          - { player: Chris Joyce, minute: 89, replaced: Zbynek Pospech }
+      - team: away
+        starters: [Adin Brown, Benjamin Kibebe, Amund Skiri, H. Gudmundsson, Erlend Holm, Karl Oskar Fjørtoft, Magnus Kihlberg, Dag Roar Ørsal, Jonathan Parr, Lasse Olsen, Joakim Austnes]
+        substitutes:
+          - { player: Thomas Pedersen, minute: 61, replaced: Jonathan Parr }
+          - { player: Trond Fredriksen, minute: 72, replaced: Dag Roar Ørsal }
+          - { player: J. Alexandersson, minute: 84, replaced: Lasse Olsen }
+    note: AaFKs lag er lest av spillerbørsen på side 19.
+  - matchId: 2007-05-07-aalesunds-fk-lillestrom
+    issueId: "ca6732e6925eaa7005a84e58d1ceaccd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070508_125_105_1
+    issued: 2007-05-08
+    page: 19
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 3 }
+    venue: Color Line stadion
+    attendance: 10308
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 24, type: goal, team: away, player: Arild Sundgot }
+      - { minute: 28, type: own_goal, team: away, player: Benjamin Kibebe }
+      - { minute: 32, type: goal, team: away, player: Magnus Myklebust }
+      - { minute: 54, type: goal, team: home, player: Magnus Kihlberg }
+      - { type: yellow_card, team: home, player: Lasse Olsen }
+      - { type: yellow_card, team: home, player: Mattias Nylund }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Magnus Myklebust }
+      - { type: yellow_card, team: away, player: Frode Kippe }
+      - { type: yellow_card, team: away, player: Kasey Wehrman }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Benjamin Kibebe, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Magnus Kihlberg, Karl Oskar Fjørtoft, Dag Roar Ørsal, Joakim Austnes, Lasse Olsen]
+        substitutes:
+          - { player: Amund Skiri, minute: 52, replaced: Karl Oskar Fjørtoft }
+          - { player: Jonathan Parr, minute: 53, replaced: Dag Roar Ørsal }
+          - { player: Thomas Pedersen, minute: 88, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-3-3
+        starters: [Heinz Müller, Anders Rambekk, Pål Steffen Andresen, Frode Kippe, Shane Stefanutto, Bjørn Helge Riise, Kasey Wehrman, Espen Søgård, Magnus Myklebust, Arild Sundgot, Olivier Occean]
+        substitutes:
+          - { player: Simen Brenne, minute: 87, replaced: Arild Sundgot }
+    note: AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2007-05-13-lyn-aalesunds-fk
+    issueId: "e20bf34519ee70bab7361d885def4917"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070514_125_110_1
+    issued: 2007-05-14
+    page: 18
+    printed: { home: 0, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 4805
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { type: yellow_card, team: home, player: Stefan Gislason }
+      - { type: yellow_card, team: away, player: Mattias Nylund }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Amund Skiri }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Rasmus Daugaard, Christian Brink, Indridi Sigurdsson, Ståle Stensaas, Erling Knudtzon, Tomasz Sokolowski, Stefan Gislason, Espen Hoff, Chinedu Obasi Ogbuke, Magnus Powell]
+        substitutes:
+          - { player: Kim André Madsen, minute: 78, replaced: Indridi Sigurdsson }
+          - { player: Matias Almeyda, minute: 64, replaced: Erling Knudtzon }
+          - { player: Kim Holmen, minute: 76, replaced: Magnus Powell }
+      - team: away
+        starters: [Adin Brown, Gus Bahoken, Haraldur Gudmundsson, Benjamin Kibebe, Mattias Nylund, Trond Fredriksen, Amund Skiri, Magnus Kihlberg, Jonathan Parr, Joakim Austnes, Lasse Olsen]
+        substitutes:
+          - { player: Erlend Holm, minute: 46, replaced: Lasse Olsen }
+          - { player: Karl Oskar Fjørtoft, minute: 66, replaced: Jonathan Parr }
+    note: AaFKs lag er lest av spillerbørsen på side 19.
+  - matchId: 2007-05-16-stromsgodset-aalesunds-fk
+    issueId: "4d2c745d5f7c228880b569df4ad42d7a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070518_125_113_1
+    issued: 2007-05-18
+    page: 21
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Marienlyst stadion
+    attendance: 6700
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 37, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 64, type: goal, team: away, player: Magnus Kihlberg }
+      - { minute: 68, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 87, type: goal, team: away, player: Joakim Austnes }
+      - { type: yellow_card, team: away, player: Joakim Austnes }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Adam Larsen, André Bergdølmo, Ronny Deila, Alexander Aas, Samir Fazlagic, Christer George, Ousman Nyan, Keijo Huusko, Stian Ohr, Peter Kovacs, Trygve Åse Lunde]
+        substitutes:
+          - { player: Glenn Andersen, minute: 83, replaced: Ronny Deila }
+          - { player: Kenneth Dokken, minute: 35, replaced: Christer George }
+          - { player: Kristian Sørli, minute: 75, replaced: Ousman Nyan }
+      - team: away
+        starters: [Adin Brown, Gus Bahoken, H. Frey Gudmundsson, Benjamin Kibebe, Mattias Nylund, Amund Skiri, Trond Fredriksen, Magnus Kihlberg, Karl Oskar Fjørtoft, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Lasse Olsen, minute: 75, replaced: Tor Hogne Aarøy }
+          - { player: Enar Jääger, minute: 86, replaced: Gus Bahoken }
+          - { player: Thomas Pedersen, minute: 90, replaced: Joakim Austnes }
+    note: AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2007-05-20-fk-sykkylven-aalesunds-fk
+    issueId: "978c6a0d7df75bd6fdc6d748111232fc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070521_125_115_1
+    issued: 2007-05-21
+    page: 20
+    printed: { home: 0, away: 7 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sykkylven kunstgras
+    attendance: 1260
+    referee: Helge Roar Åndal
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 9, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 47, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 72, type: goal, team: away, player: Amund Skiri }
+      - { minute: 79, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 81, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 83, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 86, type: goal, team: away, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: home, player: Ole Johnny Myrseth }
+      - { type: yellow_card, team: home, player: Hans Furnes }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Benjamin Kibebe }
+    lineups:
+      - team: away
+        formation: 4-2-1-3
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Mattias Nylund, Trond Fredriksen, Amund Skiri, Karl Oskar Fjørtoft, Thomas Pedersen, Dag Roar Ørsal, Joakim Austnes]
+        substitutes:
+          - { player: Gustave Bahoken, minute: 46, replaced: Mattias Nylund }
+          - { player: Denis Selimovic, minute: 78, replaced: Trond Fredriksen }
+          - { player: Jonathan Parr, minute: 46, replaced: Thomas Pedersen }
+    note: Boksen er på nynorsk og gir bare AaFKs lag. Søket fant ingen spillerbørs i utgaven.
+  - matchId: 2007-05-28-aalesunds-fk-viking
+    issueId: "f91501b9941cfe2c60e8d8802520e92f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070529_125_121_1
+    issued: 2007-05-29
+    page: 18
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10522
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 81, type: goal, team: away, player: Ragnvald Soma }
+      - { minute: 83, type: goal, team: away, player: Razak Pimpong }
+      - { type: yellow_card, team: home, player: Karl Oskar Fjørtoft }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Mattias Nylund, Amund Skiri, Magnus Kihlberg, Trond Fredriksen, Karl Oskar Fjørtoft, Tor Hogne Aarøy, Joakim Austnes]
+        substitutes:
+          - { player: Lasse Olsen, minute: 59, replaced: Magnus Kihlberg }
+          - { player: Joakim Alexandersson, minute: 75, replaced: Haraldur Gudmundsson }
+      - team: away
+        formation: 4-3-3
+        starters: [Iven Austbø, Maurice Ross, Ragnvald Soma, Børre Steenslid, Thomas Pereira, André Danielsen, Jone Samuelsen, Nicolai Stokholm, Søren Berg, Hannes Sigurdsson, Alexander Ødegaard]
+        substitutes:
+          - { player: Allan Gaarde, minute: 71, replaced: Jone Samuelsen }
+          - { player: Peter Abelsson, minute: 89, replaced: Hannes Sigurdsson }
+          - { player: Razak Pimpong, minute: 46, replaced: Alexander Ødegaard }
+    note: AaFKs lag er lest av spillerbørsen på side 19.
+  - matchId: 2007-06-10-tromso-aalesunds-fk
+    issueId: "e4e7944c9d8d7899c98957c895c4b469"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070611_125_132_1
+    issued: 2007-06-11
+    page: 21
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Alfheim stadion
+    attendance: 5856
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar
+    events:
+      - { minute: 76, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 88, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Lars Iver Strand }
+      - { type: yellow_card, team: home, player: Tore Reginiussen }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Karl Oskar Fjørtoft }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Sead Ramovic, Tore Reginiussen, Christian Steen, Henrik Nordnes, Hans Åge Yndestad, Martin Knudsen, Douglas Sequeiras, Lars Iver Strand, Joel Lindpere, Ole Martin Årst, Sigurd Rushfeldt]
+        substitutes:
+          - { player: Vegard Braathen, minute: 89, replaced: Henrik Nordnes }
+          - { player: Morten Moldskred, minute: 78, replaced: Douglas Sequeiras }
+          - { player: Ruben Yttergård Jenssen, minute: 61, replaced: Joel Lindpere }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Halli Gudmundsson, Gustave Bahoken, Lasse Olsen, Trond Fredriksen, Amund Skiri, Karl Oskar Fjørtoft, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Mattias Nylund, minute: 17, replaced: Gustave Bahoken }
+          - { player: Jonathan Parr, minute: 66, replaced: Mattias Nylund }
+    note: AaFKs lag er lest av spillerbørsen på side 20. Nylund kom inn for Bahoken og ble selv byttet ut med Parr.
+  - matchId: 2007-06-13-volda-aalesunds-fk
+    issueId: "b0207effc7587463944a40c05503462d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070614_125_135_1
+    issued: 2007-06-14
+    page: 25
+    printed: { home: 1, away: 3 }
+    venue: Volda Stadion
+    attendance: 972
+    referee: Helge Roar Aandal
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 92, type: goal, team: away, player: Jonathan Parr }
+      - { minute: 113, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 114, type: goal, team: away, player: Joakim Austnes }
+      - { type: goal, team: home }
+    eventsWithheld: Boksen fører bare AaFKs tre mål. Voldas mål mangler, så målrekka har et hull.
+    lineups:
+      - team: home
+        starters: [Tore Sørheim, Bård Sjøberg, Knut Arne Grimstad, Jan Fredrik Bjørntvedt, Lars Johan Holsvik, Anders Heggen, Johnny Nerbø, Atle Driveklepp, Espen Viddal, Cato Ryste, Kim Bjørge]
+        substitutes:
+          - { player: Kjetil Kalvatn, minute: 82, replaced: Johnny Nerbø }
+          - { player: Vegard Opsahl, minute: 112, replaced: Atle Driveklepp }
+          - { player: Øystein Skare, minute: 73, replaced: Espen Viddal }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Haraldur Gudmundsson, Joakim Alexandersson, Jonathan Parr, Trond Fredriksen, Amund Skiri, Dag Roar Ørsal, Joakim Austnes, Lasse Olsen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Denis Selimovic, minute: 116, replaced: Trond Fredriksen }
+          - { player: Karl Oskar Fjørtoft, minute: 66, replaced: Dag Roar Ørsal }
+          - { player: Jonathan Tollås, minute: 118, replaced: Lasse Olsen }
+    note: Boksen er på nynorsk. Kampen endte 0–0 etter ordinær tid og 1–3 etter ekstraomgangene. Søket fant ingen spillerbørs i utgaven.
+  - matchId: 2007-06-17-aalesunds-fk-stabaek
+    issueId: "62c8d1dca12b1dd20d6086143752a289"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070618_125_138_1
+    issued: 2007-06-18
+    page: 19
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Color Line stadion
+    attendance: 10406
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 3, type: goal, team: away, player: Somen A. Tchoyi }
+      - { minute: 37, type: goal, team: away, player: Daniel Nannskog }
+      - { minute: 57, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 59, type: goal, team: away, player: Alanzinho }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: away, player: Henning Hauger }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Haraldur Gudmundsson, Benjamin Kibebe, Gustave Bahoken, Lasse Olsen, Karl Oskar Fjørtoft, Amund Skiri, Trond Fredriksen, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonathan Parr, minute: 74, replaced: Joakim Austnes }
+          - { player: Dag Roar Ørsal, minute: 80, replaced: Karl Oskar Fjørtoft }
+          - { player: Joakim Alexandersson, minute: 87, replaced: Trond Fredriksen }
+      - team: away
+        formation: 4-4-2
+        starters: [Jon Knudsen, Tom Stenvoll, Morten M. Skjønsberg, Pontus Segerström, Bjørnar Holmvik, Christian Keller, Somen A. Tchoyi, Henning Hauger, Alanzinho, Daniel Nannskog, Veigar Pall Gunnarsson]
+        substitutes:
+          - { player: Jens Waltorp Sørensen, minute: 64, replaced: Jon Knudsen }
+          - { player: Tommy Stenersen, minute: 77, replaced: Alanzinho }
+          - { player: Espen Nystuen, minute: 84 }
+    note: AaFKs lag er lest av spillerbørsen på side 19. Boksen fører både Stenersen (77.) og Nystuen (84.) etter Alanzinho, så hvem Nystuen erstattet, er uklart.
+  - matchId: 2007-06-20-sk-brann-aalesunds-fk
+    issueId: "88997371c27d989f11f82111d2a32b3b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070621_125_141_1
+    issued: 2007-06-21
+    page: 25
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 17112
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 46, type: goal, team: home, player: Petter Vaagan Moen }
+      - { minute: 48, type: goal, team: home, player: Bengt Sæternes }
+      - { minute: 90, type: goal, team: away, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: home, player: Bengt Sæternes }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Dag Roar Ørsal }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Johan Thorbjørnsen, Cato Guntveit, Kristjan Örn Sigurdsson, Olafur Örn Bjarnason, Ramiro Corrales, Jan Gunnar Solli, Martin Andresen, Ardian Gashi, Petter Vaagan Moen, Bengt Sæternes, Robbie Winters]
+        substitutes:
+          - { player: Erik Huseklepp, minute: 71, replaced: Petter Vaagan Moen }
+          - { player: Eirik Bakke, minute: 84, replaced: Bengt Sæternes }
+          - { player: Thorstein Helstad, minute: 71, replaced: Robbie Winters }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Haraldur Gudmundsson, Benjamin Kibebe, Gustave Bahoken, Dag Roar Ørsal, Amund Skiri, Karl Oskar Fjørtoft, Joakim Austnes, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Denis Selimovic, minute: 70, replaced: Dag Roar Ørsal }
+          - { player: Jonathan Parr, minute: 80, replaced: Joakim Austnes }
+          - { player: Erlend Holm, minute: 84, replaced: Gustave Bahoken }
+    note: AaFKs lag er lest av spillerbørsen på samme side. Boksen oppgir ikke bane.
+  - matchId: 2007-06-23-aalesunds-fk-valerenga
+    issueId: "6c065f991d12125b09ac85d5f0c7f28d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070625_125_144_1
+    issued: 2007-06-25
+    page: 20
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10778
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 6, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Jan Derek Sørensen }
+      - { type: yellow_card, team: away, player: Sebastian Mila }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Erlend Holm, Amund Skiri, Magnus Kihlberg, Trond Fredriksen, Karl Oskar Fjørtoft, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Mattias Nylund, minute: 48, replaced: Erlend Holm }
+          - { player: Denis Selimovic, minute: 84, replaced: Trond Fredriksen }
+          - { player: Jonathan Parr, minute: 86, replaced: Karl Oskar Fjørtoft }
+      - team: away
+        formation: 4-4-2
+        starters: [Arni Gautur Arason, Jarl André Storbæk, André Muri, Kjetil Wæhler, Allan Jepsen, Freddy dos Santos, Jørgen Jalland, Christian Grindheim, Kristian Brix, Morten Berre, Rune Lange]
+        substitutes:
+          - { player: Sebastian Mila, minute: 75, replaced: Jørgen Jalland }
+          - { player: Jan Derek Sørensen, minute: 39, replaced: Kristian Brix }
+          - { player: Glenn Roberts, minute: 75, replaced: Rune Lange }
+    note: AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2007-06-27-aalesunds-fk-alta
+    issueId: "390830d7c14776c7b9f475cc03bb1498"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070628_125_147_1
+    issued: 2007-06-28
+    page: 24
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 2051
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 22, type: penalty_goal, team: home, player: Haraldur Gudmundsson }
+      - { minute: 70, type: goal, team: home, player: Dag Roar Ørsal }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Adin Brown, Enar Jääger, Joakim Alexandersson, Haraldur Gudmundsson, Gustave Bahoken, Karl Oskar Fjørtoft, Magnus Kihlberg, Trond Fredriksen, Denis Selimovic, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Dag Roar Ørsal, minute: 64, replaced: Denis Selimovic }
+          - { player: Jonathan Parr, minute: 42, replaced: Tor Hogne Aarøy }
+    note: Boksen gir bare AaFKs lag og sier «Ingen kort». Søket fant ingen spillerbørs i utgaven.
+  - matchId: 2007-07-02-rosenborg-bk-aalesunds-fk
+    issueId: "5fd94615b756697f8056ad5fbecfc32c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070703_125_151_1
+    issued: 2007-07-03
+    page: 20
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lerkendal stadion
+    attendance: 20320
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 47, type: goal, team: away, player: Jeffrey Aubynn }
+      - { minute: 55, type: goal, team: home, player: Steffen Iversen }
+      - { minute: 62, type: goal, team: home, player: Daniel Braaten }
+      - { minute: 90, stoppage: 4, printedMinute: "90+4", type: goal, team: away, player: Adin Brown }
+      - { type: yellow_card, team: home, player: Lars Hirschfeld }
+      - { type: yellow_card, team: home, player: Steffen Iversen }
+      - { type: yellow_card, team: away, player: Enar Jääger }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Lars Hirschfeld, Fredrik Stoor, Christer Basma, Alejandro Lago, Mikael Dorsin, Marek Sapara, Alexander Tettey, Per Ciljan Skjelbred, Didier Konan Ya, Steffen Iversen, Daniel Braaten]
+        substitutes:
+          - { player: Abdou Razack Traoré, minute: 89, replaced: Per Ciljan Skjelbred }
+          - { player: Øyvind Storflor, minute: 90, replaced: Didier Konan Ya }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, H. Gudmundsson, Gus Bahoken, Amund Skiri, Magnus Kihlberg, Karl Oskar Fjørtoft, Jeffrey Aubynn, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Diego Silva, minute: 68, replaced: Jeffrey Aubynn }
+          - { player: Trond Fredriksen, minute: 70, replaced: Karl Oskar Fjørtoft }
+          - { player: Lasse Olsen, minute: 82, replaced: Gus Bahoken }
+    note: AaFKs lag er lest av spillerbørsen på samme side. Keeper Adin Brown scoret utligningen på overtid.
+  - matchId: 2007-07-22-start-aalesunds-fk
+    issueId: "dddf09848ad38c92d41eb495209aa079"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070723_125_167_1
+    issued: 2007-07-23
+    page: 23
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Sør Arena
+    attendance: 11414
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 34, type: goal, team: home, player: Espen Børufsen }
+      - { minute: 65, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 80, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Enar Jääger }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Joakim Austnes }
+      - { type: yellow_card, team: away, player: Benjamin Kibebe }
+      - { type: yellow_card, team: home, player: Espen Børufsen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Kenneth Høie, Kristoffer Paulsen, Atle Roar Håland, Ygor Marciel Santiago, Lars Martin Engedal, Johannes Thor Hardarson, Fredrik Strømstad, Kristofer Hæstad, Morten Hæstad, Ben Wright, Espen Børufsen]
+        substitutes:
+          - { player: Bruno Silva da Costa, minute: 77, replaced: Morten Hæstad }
+          - { player: Jesper Mathisen, minute: 81, replaced: Ben Wright }
+          - { player: Aram Kahlili, minute: 86, replaced: Johannes Thor Hardarson }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Gustave Bahoken, Amund Skiri, Magnus Kihlberg, Jeffrey Aubynn, Joakim Austnes, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Karl Oskar Fjørtoft, minute: 56, replaced: Gustave Bahoken }
+          - { player: Lasse Olsen, minute: 72, replaced: Diego Silva }
+          - { player: Trond Fredriksen, minute: 86, replaced: Magnus Kihlberg }
+    note: AaFKs lag er lest av spillerbørsen på side 22.
+  - matchId: 2007-07-25-lillestrom-aalesunds-fk
+    issueId: "503816c4d6ba4b27b70a7d002015e565"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070726_125_170_1
+    issued: 2007-07-26
+    page: 24
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Åråsen stadion
+    attendance: 3405
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 85, type: penalty_goal, team: home, player: Khaled Mouelhi }
+      - { type: yellow_card, team: away, player: Diego Silva }
+      - { type: yellow_card, team: away, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Enar Jääger }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Heinz Müller, Anders Rambekk, Pål Steffen Andresen, Frode Kippe, Shane Stefanutto, Espen Søgård, Khaled Mouelhi, Simen Brenne, Bjørn Helge Riise, Magnus Myklebust, Olivier Occean]
+        substitutes:
+          - { player: Pål Strand, minute: 86, replaced: Simen Brenne }
+      - team: away
+        formation: 4-4-2
+        starters: [Adin Brown, Enar Jääger, Haraldur Gudmundsson, Benjamin Kibebe, Joakim Austnes, Magnus Kihlberg, Amund Skiri, Karl Oskar Fjørtoft, Jeffery Aubynn, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 75, replaced: Joakim Austnes }
+          - { player: Jonathan Parr, minute: 62, replaced: Jeffery Aubynn }
+          - { player: Lasse Olsen, minute: 65, replaced: Diego Silva }
+    note: NM, 4. runde. Boksen gir begge lag.
+  - matchId: 2007-07-29-aalesunds-fk-sandefjord
+    issueId: "6451a910858ac2b3923ea74976a67204"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070730_125_173_1
+    issued: 2007-07-30
+    page: 19
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line Stadion
+    attendance: 10545
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 39, type: goal, team: away, player: Adriano Munoz }
+      - { minute: 71, type: goal, team: home, player: Jonathan Parr }
+      - { minute: 78, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 86, type: goal, team: home, player: Haraldur Gudmundsson }
+      - { minute: 90, type: penalty_goal, team: home, player: Gustave Bahoken }
+      - { type: yellow_card, team: home, player: Gustave Bahoken }
+      - { type: yellow_card, team: home, player: Magnus Kihlberg }
+      - { type: yellow_card, team: home, player: Jeffrey Aubynn }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Thomas Sobotzik }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Haraldur Gudmundsson, Benjamin Kibebe, Gustave Bahoken, Magnus Kihlberg, Amund Skiri, Karl Oskar Fjørtoft, Jeffrey Aubynn, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Lasse Olsen, minute: 65, replaced: Diego Silva }
+          - { player: Jonathan Parr, minute: 65, replaced: Karl Oskar Fjørtoft }
+          - { player: Trond Fredriksen, minute: 87, replaced: Magnus Kihlberg }
+      - team: away
+        formation: 4-4-2
+        starters: [Espen Bugge Pettersen, Olav Zanetti, Fredrik Kjølner, Birger Madsen, Martin Jensen, Samuel Isaksen, Tommy Knarvik, Thomas Sobotzik, Kari Arkivuo, Fredrik Thorsen, Adriano Munoz]
+        substitutes:
+          - { player: Ebrima Fohna, minute: 86, replaced: Tommy Knarvik }
+          - { player: Eirik Mjelde, minute: 74, replaced: Fredrik Thorsen }
+          - { player: Ørjan Røyrane, minute: 86, replaced: Adriano Munoz }
+    note: AaFKs lag er lest av spillerbørsen på side 21.
+  - matchId: 2007-08-05-fredrikstad-aalesunds-fk
+    issueId: "434d78fa05c901f8494e3cff643b0ec1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070806_125_179_1
+    issued: 2007-08-06
+    page: 16
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Nye Fredrikstad stadion
+    attendance: 12227
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 3, type: goal, team: away, player: Diego Silva }
+      - { minute: 26, type: goal, team: home, player: Ardian Gashi }
+      - { minute: 58, type: goal, team: home, player: John Anders Bjørkøy }
+      - { type: yellow_card, team: home, player: Raymond Kvisvik }
+      - { type: yellow_card, team: away, player: Diego Silva }
+      - { type: yellow_card, team: away, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Jeffrey Aubynn }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Rami Shaaban, Johan Sjöberg, Patrik Gerrbrand, Raio Piiroja, Miika Multaharju, John Anders Bjørkøy, Ardian Gashi, Kasey Wehrman, Raymond Kvisvik, Tarik Elyounoussi, Gardar Johansson]
+        substitutes:
+          - { player: Christian Berg, minute: 90, replaced: Tarik Elyounoussi }
+          - { player: Ismael Beko Fofana, minute: 71, replaced: Gardar Johansson }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Halli Gudmundsson, Benjamin Kibebe, Mathias Nylund, Joakim Austnes, Magnus Kihlberg, Trond Fredriksen, Jeffrey Aubynn, Diego Silva, Lasse Olsen]
+        substitutes:
+          - { player: Amund Skiri, minute: 69, replaced: Halli Gudmundsson }
+          - { player: Karl Oskar Fjørtoft, minute: 69, replaced: Diego Silva }
+          - { player: Jonathan Parr, minute: 77, replaced: Jeffrey Aubynn }
+    note: AaFKs lag er lest av spillerbørsen på side 17.
+  - matchId: 2007-08-12-aalesunds-fk-odds-ballklubb
+    issueId: "6c7f3fb67572126fc9cb4cbc0bfd62a0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070813_125_185_1
+    issued: 2007-08-13
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line Stadion
+    attendance: 10479
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 38, type: goal, team: home, player: Diego Silva }
+      - { minute: 46, type: goal, team: home, player: Diego Silva }
+      - { minute: 82, type: goal, team: away, player: Chukwuma Akabueze }
+      - { type: yellow_card, team: home, player: Jeffrey Aubynn }
+      - { type: yellow_card, team: away, player: Tommy Svindal Larsen }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Gustave Bahoken, Joakim Austnes, Amund Skiri, Karl Oskar Fjørtoft, Jeffrey Aubynn, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Magnus Kihlberg, minute: 69, replaced: Diego Silva }
+          - { player: Trond Fredriksen, minute: 82, replaced: Jeffrey Aubynn }
+      - team: away
+        formation: 4-4-1-1
+        starters: [Rune Almenning Jarstein, Torjus Hansén, Nat Borchers, André Muri, Tuomo Könönen, Espen Ruud, Jacob Sørensen, Morten Fevang, Petter Bruer Hanssen, Tommy Svindal Larsen, Stefan Bärlin]
+        substitutes:
+          - { player: Chukwuma Akabueze, minute: 67, replaced: Jacob Sørensen }
+          - { player: Fredrik Gulsvik, minute: 46, replaced: Petter Bruer Hanssen }
+    note: AaFKs lag er lest av spillerbørsen på side 21.
+  - matchId: 2007-08-26-lillestrom-aalesunds-fk
+    issueId: "b21175f5d8f66a6cd512aab94cf05951"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070827_125_197_1
+    issued: 2007-08-27
+    page: 22
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 4, away: 0 }
+    attendance: 9232
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 10, type: goal, team: home, player: Arild Sundgot }
+      - { minute: 20, type: goal, team: home, player: Shane Stefanutto }
+      - { minute: 40, type: goal, team: home, player: Olivier Occean }
+      - { minute: 45, type: goal, team: home, player: Arild Sundgot }
+      - { minute: 46, type: goal, team: home, player: Olivier Occean }
+      - { minute: 68, type: goal, team: home, player: Arild Sundgot }
+      - { minute: 75, type: goal, team: home, player: Karim Essediri }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Otto Fredriksson, Anders Rambekk, Frode Kippe, Pål Steffen Andresen, Shane Stefanutto, Espen Søgård, Khaled Mouelhi, Simen Brenne, Olivier Occean, Arild Sundgot, Magnus Myklebust]
+        substitutes:
+          - { player: Dan Anton Johansen, minute: 81, replaced: Frode Kippe }
+          - { player: Pål Strand, minute: 76, replaced: Simen Brenne }
+          - { player: Karim Essediri, minute: 71, replaced: Magnus Myklebust }
+    note: Boksen sier «Ingen kort» og fører ikke bane. Spillerbørsen på samme side har bare ni av AaFKs startere, så AaFKs lag føres ikke.
+  - matchId: 2007-09-02-aalesunds-fk-lyn
+    issueId: "90988dee05f92b705d258c72b13fc7c3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070903_125_203_1
+    issued: 2007-09-03
+    page: 19
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line Stadion
+    attendance: 10198
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 17, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 23, type: goal, team: away, player: Kim Holmen }
+      - { minute: 60, type: goal, team: home, player: Jeffrey Aubynn }
+      - { minute: 62, type: goal, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Tomasz Sokolowski }
+      - { type: yellow_card, team: away, player: Kevin Larsen }
+      - { type: yellow_card, team: away, player: Lars Kristian Eriksen }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Gustave Bahoken, Joakim Austnes, Amund Skiri, Magnus Kihlberg, Jeffrey Aubynn, Diego Silva, Håvard Sakariassen]
+        substitutes:
+          - { player: Jonathan Parr, minute: 43, replaced: Gustave Bahoken }
+          - { player: Lasse Olsen, minute: 69, replaced: Diego Silva }
+          - { player: Trond Fredriksen, minute: 86, replaced: Håvard Sakariassen }
+      - team: away
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Lars Kristian Eriksen, Christian Brink, Kim André Madsen, Kevin Larsen, Erling Knudtzon, Tomasz Sokolowski, Paul Obiefule, Espen Hoff, Magnus Powell, Kim Holmen]
+        substitutes:
+          - { player: Mads Dahm, minute: 43, replaced: Christian Brink }
+          - { player: Jo Tessem, minute: 75, replaced: Paul Obiefule }
+          - { player: Bjarne K. Ingebretsen, minute: 69, replaced: Magnus Powell }
+    note: AaFKs lag er lest av spillerbørsen på side 18.
+  - matchId: 2007-09-17-aalesunds-fk-stromsgodset
+    issueId: "c376e661809ff2354576d3e169157b32"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070918_125_216_1
+    issued: 2007-09-18
+    page: 23
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 9686
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 7, type: penalty_goal, team: home, player: Diego Silva }
+      - { minute: 27, type: goal, team: away, player: Peter Kovacs }
+      - { minute: 56, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { minute: 68, type: goal, team: home, player: Benjamin Kibebe }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Jeffey Aubynn }
+      - { type: yellow_card, team: home, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Keijo Huusko }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Gustave Bahoken, Benjamin Kibebe, Haraldur Gudmundsson, Joakim Austnes, Magnus Kihlberg, Amund Skiri, Jeffrey Aubynn, Håvard Sakariassen, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Enar Jääger, minute: 37 }
+          - { player: Karl Oskar Fjørtoft, minute: 37 }
+          - { player: Trond Fredriksen, minute: 78, replaced: Magnus Kihlberg }
+      - team: away
+        formation: 4-3-3
+        starters: [Espen Johnsen, Alexander Aas, Ronny Deila, André Bergdølmo, Glenn Andersen, Ousman Nyan, Fredrik Winsnes, Øyvind Leonhardsen, Stian Ohr, Peter Kovacs, Christer George]
+        substitutes:
+          - { player: Keijo Huusko, minute: 63, replaced: Ousman Nyan }
+          - { player: Fredrik L. Nordkvelle, minute: 70, replaced: Øyvind Leonhardsen }
+          - { player: Steffen Nystrøm, minute: 86, replaced: Christer George }
+    note: AaFKs lag er lest av spillerbørsen på side 22. Jääger og Fjørtoft kom inn etter 37 minutter da Skiri og Silva gikk av, men børsen sier ikke hvem som erstattet hvem. Boksen fører ikke bane.
+  - matchId: 2007-09-22-viking-aalesunds-fk
+    issueId: "3da81cd4b0a4ab829c02ef3a89cac09a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20070924_125_221_1
+    issued: 2007-09-24
+    page: 23
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Viking stadion
+    attendance: 15642
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 29, type: goal, team: home, player: Alexander Ødegaard }
+      - { minute: 41, type: goal, team: home, player: Peter Ijeh }
+      - { minute: 68, type: goal, team: home, player: Allan Gaarde }
+      - { type: yellow_card, team: home, player: Jone Samuelsen }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+    lineups:
+      - team: home
+        formation: 4-5-1
+        starters: [Thomas Myhre, Maurice Ross, Børre Steenslid, Ragnvald Soma, Thomas Pereira, Jone Samuelsen, Nicolai Stokholm, Allan Gaarde, Søren Berg, Alexander Ødegaard, Peter Ijeh]
+        substitutes:
+          - { player: André Danielsen, minute: 66, replaced: Jone Samuelsen }
+          - { player: Birkir Bjarnason, minute: 83, replaced: Søren Berg }
+          - { player: Hannes Sigurdsson, minute: 78, replaced: Alexander Ødegaard }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Gustave Bahoken, Jonathan Parr, Trond Fredriksen, Amund Skiri, Joakim Austnes, Tor Hogne Aarøy, Håvard Sakariassen]
+        substitutes:
+          - { player: Diego Silva, minute: 56, replaced: Jonathan Parr }
+          - { player: Lasse Olsen, minute: 80, replaced: Tor Hogne Aarøy }
+          - { player: Peter Orry Larsen, minute: 87, replaced: Trond Fredriksen }
+    note: AaFKs lag er lest av spillerbørsen på side 22.
+  - matchId: 2007-09-30-aalesunds-fk-tromso
+    issueId: "02b543f27c5f838cc41bea318d5bda05"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20071001_125_227_1
+    issued: 2007-10-01
+    page: 17
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 10561
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 6, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 21, type: goal, team: home, player: Jeffrey Aubynn }
+      - { minute: 61, type: penalty_goal, team: home, player: Jeffrey Aubynn }
+      - { minute: 65, type: goal, team: away, player: Lars Iver Strand }
+      - { minute: 80, type: goal, team: away, player: Sigurd Rushfeldt }
+      - { type: yellow_card, team: home, player: Mattias Nylund }
+      - { type: yellow_card, team: home, player: Jeffrey Aubynn }
+      - { type: yellow_card, team: away, player: Helge Haugen }
+      - { type: yellow_card, team: away, player: Sead Ramovic }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Amund Skiri, Benjamin Kibebe, Mattias Nylund, Jeffrey Aubynn, Karl Oskar Fjørtoft, Trond Fredriksen, Joakim Austnes, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Håvard Sakariassen, minute: 63, replaced: Trond Fredriksen }
+          - { player: Jonathan Parr, minute: 76, replaced: Jeffrey Aubynn }
+          - { player: Denis Selimovic, minute: 82, replaced: Diego Silva }
+      - team: away
+        formation: 4-4-2
+        starters: [Sead Ramovic, Tore Reginiussen, Douglas Sequeira, Christian Steen, Hans Åge Yndestad, Martin Knutsen, Lars Iver Strand, Helge Haugen, Joel Lindpere, Sigurd Rushfeldt, Morten Moldskred]
+        substitutes:
+          - { player: Yngvar Håkonsen, minute: 90, replaced: Hans Åge Yndestad }
+          - { player: Roger Risholt, minute: 84, replaced: Joel Lindpere }
+    note: AaFKs lag er lest av spillerbørsen på side 19. Boksen fører ikke bane.
+  - matchId: 2007-10-07-stabaek-aalesunds-fk
+    issueId: "a5e7c79f5b7b0304b6ae7cf17b9eff1a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20071008_125_233_1
+    issued: 2007-10-08
+    page: 19
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    attendance: 5130
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 19, type: goal, team: home, player: Alanzinho }
+      - { minute: 31, type: goal, team: away, player: Amund Skiri }
+      - { minute: 37, type: goal, team: home, player: Daniel Nannskog }
+      - { minute: 42, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 57, type: goal, team: home, player: Veigar Pall Gunnarsson }
+      - { minute: 81, type: goal, team: home, player: Veigar Pall Gunnarsson }
+      - { type: yellow_card, team: home, player: Christian Keller }
+      - { type: yellow_card, team: away, player: Jeffrey Aubynn }
+      - { type: yellow_card, team: away, player: Joakim Austnes }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Jon Knudsen, Morten M. Skjønsberg, Mike Kjølø, Pontus Segerström, Tom Stenvoll, Christian Keller, Somen A Tchoyi, Henning Hauger, Alanzinho, Daniel Nannskog, Veigar Pall Gunnarsson]
+        substitutes:
+          - { player: Espen Olsen, minute: 85, replaced: Daniel Nannskog }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Gustave Bahoken, Jeffrey Aubynn, Amund Skiri, Karl Oskar Fjørtoft, Joakim Austnes, Håvard Sakariassen, Diego Silva]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 53, replaced: Diego Silva }
+          - { player: Lasse Olsen, minute: 80, replaced: Jeffrey Aubynn }
+          - { player: Dennis Selimovic, minute: 86, replaced: Karl Oskar Fjørtoft }
+    note: AaFKs lag er lest av spillerbørsen på side 18. Boksen fører ikke bane.
+  - matchId: 2007-10-20-aalesunds-fk-sk-brann
+    issueId: "ca5c2df6f72067dd66eed8d3e57279e5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20071022_125_245_1
+    issued: 2007-10-22
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Color Line Stadion
+    attendance: 10780
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 4, type: goal, team: home, player: Amund Skiri }
+      - { minute: 26, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 34, type: goal, team: away, player: Jan Gunnar Solli }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Kristjan Ørn Sigurdsson }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Halli Gudmundsson, Gustave Bahoken, Håvard Sakariassen, Amund Skiri, Trond Fredriksen, Karl Oskar Fjørtoft, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonathan Parr, minute: 46, replaced: Joakim Austnes }
+          - { player: Erlend Holm, minute: 75, replaced: Karl Oskar Fjørtoft }
+          - { player: Diego Silva, minute: 82, replaced: Håvard Sakariassen }
+      - team: away
+        formation: 4-4-2
+        starters: [Håkon Opdal, Cato Guntveit, Olafur Ørn Bjarnason, Kristjan Ørn Sigurdsson, Ramiro Corrales, Jan Gunnar Solli, Martin Andresen, Hassan El Fakiri, Petter Vaagan Moen, Armann Bjørnsson, Thorstein Helstad]
+        substitutes:
+          - { player: Erik Huseklepp, minute: 61, replaced: Jan Gunnar Solli }
+          - { player: Tijan Jaiteh, minute: 79, replaced: Martin Andresen }
+          - { player: Azar Karadas, minute: 54, replaced: Armann Bjørnsson }
+    note: AaFKs lag er lest av spillerbørsen på side 19. Parr kom inn for Austnes «til 2. omgang», ført som 46. minutt.
+  - matchId: 2007-10-28-valerenga-aalesunds-fk
+    issueId: "a4d90985ec2ef6fbfceb3e5148d8bd80"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20071029_125_251_1
+    issued: 2007-10-29
+    page: 22
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Ullevaal stadion
+    attendance: 11503
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar IL
+    events:
+      - { minute: 22, type: goal, team: home, player: Christian Grindheim }
+      - { minute: 33, type: goal, team: home, player: Daniel Fredheim Holm }
+      - { minute: 44, type: goal, team: away, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Daniel Fredheim Holm }
+      - { type: yellow_card, team: away, player: Joakim Austnes }
+      - { type: yellow_card, team: away, player: Enar Jääger }
+    lineups:
+      - team: home
+        formation: 4-3-1-2
+        starters: [Arni Gautur Arason, Jarl André Storbæk, Kjetil Wæhler, Dan Thomassen, Allan K. Jepsen, Sebastian Mila, Freddy dos Santos, Bojan Zajic, Christian Grindheim, Morten Berre, Daniel Fredheim Holm]
+        substitutes:
+          - { player: Alexander Mathisen, minute: 83, replaced: Sebastian Mila }
+      - team: away
+        starters: [Adin Brown, Jonathan Parr, Benjamin Kiebebe, Enar Jääger, Gustave Bahoken, Erlend Holm, Trond Fredriksen, Håvard Sakariassen, Jeffrey Aubynn, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Karl Oskar Fjørtoft, minute: 46, replaced: Erlend Holm }
+    note: AaFKs lag er lest av spillerbørsen på samme side. Holm «fikk bare en omgang» og Fjørtoft kom inn for ham, ført som 46. minutt. Diego Silva står også i børsen, men uten minutt eller hvem han erstattet, så han er ikke ført.
+  - matchId: 2007-11-03-aalesunds-fk-rosenborg-bk
+    issueId: "2a1720bef6d46557451f58fef942a654"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20071105_125_257_1
+    issued: 2007-11-05
+    page: 23
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line Stadion
+    attendance: 10780
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 6, type: own_goal, team: home, player: Miika Koppinen }
+      - { minute: 34, type: goal, team: away, player: Yssouf Kone }
+      - { minute: 72, type: goal, team: away, player: Marek Sapara }
+      - { minute: 53, type: second_yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Adin Brown }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Steffen Iversen }
+      - { type: yellow_card, team: away, player: Miika Koppinen }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Benjamin Kibebe, Haraldur Gudmundsson, Jonathan Parr, Trond Fredriksen, Amund Skiri, Håvard Sakariassen, Karl Oskar Fjørtoft, Jeffrey Aubynn, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Erlend Holm, minute: 49, replaced: Gustave Bahoken }
+          - { player: Peter Orry Larsen, minute: 56, replaced: Karl Oskar Fjørtoft }
+          - { player: Diego Silva, minute: 76, replaced: Jeffrey Aubynn }
+      - team: away
+        formation: 4-3-3
+        starters: [Lars Hirschfeld, Fredrik Stoor, Andreas Nordvik, Miika Koppinen, Abdou Razack Traoré, Per Ciljan Skjelbred, Alexander Tettey, Marak Sappara, Steffen Iversen, Yssouf Koné, Øyvind Storflor]
+        substitutes:
+          - { player: Jo Sondre Aas, minute: 90, replaced: Øyvind Storflor }
+    note: AaFKs lag er lest av spillerbørsen på side 22. Boksen skriver «Yssouf Kone» i målrekka og «Koné» i laget, og «Marek Sapara» i målrekka og «Marak Sappara» i laget.

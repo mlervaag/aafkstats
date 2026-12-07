@@ -36,7 +36,45 @@ events:
     type: goal
     team: away
     player: Adin Brown
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Lars Hirschfeld
+      - Fredrik Stoor
+      - Christer Basma
+      - Alejandro Lago
+      - Mikael Dorsin
+      - Marek Sapara
+      - Alexander Tettey
+      - Per Ciljan Skjelbred
+      - Didier Ya Konan
+      - Steffen Iversen
+      - Daniel Braaten
+    subs:
+      - Abdou Razack Traoré
+      - Øyvind Storflor
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Amund Skiri
+      - Magnus Kihlberg
+      - Karl Oskar Fjørtoft
+      - Jeffrey Aubynn
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Diego Silva
+      - Trond Fredriksen
+      - Lasse Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5fd94615b756697f8056ad5fbecfc32c?page=19
+    date: 2007-07-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -66,6 +104,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5fd94615b756697f8056ad5fbecfc32c?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-07-03, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

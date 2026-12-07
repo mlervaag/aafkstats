@@ -19,8 +19,71 @@ venueId: ullevaal
 neutralVenue: false
 attendance: 4805
 referee: Per Ivar Staberg
-events: []
-externalReports: []
+events:
+  - minute: 46
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Lasse Olsen
+  - minute: 64
+    type: substitution
+    team: home
+    player: Matias Almeyda
+    playerOff: Erling Knudtzon
+  - minute: 66
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Jonathan Parr
+  - minute: 76
+    type: substitution
+    team: home
+    player: Kim Holmen
+    playerOff: Magnus Powell
+  - minute: 78
+    type: substitution
+    team: home
+    player: Kim André Madsen
+    playerOff: Indridi Sigurdsson
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Rasmus Daugaard
+      - Christian Brink
+      - Indridi Sigurdsson
+      - Ståle Stensaas
+      - Erling Knudtzon
+      - Tomasz Sokolowski
+      - Stefan Gislason
+      - Espen Hoff
+      - Chinedu Obasi Ogbuke
+      - Magnus Powell
+    subs:
+      - Kim André Madsen
+      - Matias Almeyda
+      - Kim Holmen
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Amund Skiri
+      - Magnus Kihlberg
+      - Jonathan Parr
+      - Joakim Austnes
+      - Lasse Olsen
+    subs:
+      - Erlend Holm
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e20bf34519ee70bab7361d885def4917?page=17
+    date: 2007-05-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -47,6 +110,15 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e20bf34519ee70bab7361d885def4917?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-05-14, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
