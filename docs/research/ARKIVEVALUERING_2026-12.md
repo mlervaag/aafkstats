@@ -943,7 +943,8 @@ Tre ting dette arbeidet viste:
 Det som står igjen og bare krever arbeid:
 
 1. 26 kamper i 1. divisjon 2001–2006 uten boks, og 15 der målene ikke ble ført.
-2. Arbeiderbladet (åpen 1945–1997) som kilde til målscorere for 1982–1997. Ikke prøvd.
+2. Arbeiderbladet (åpen 1945–1997) og Dagsavisen (fra 1998) har resultatbokser for 1. divisjon
+   1990–1998. Prøvd på tolv kamper, se 15.6: boksene finnes, men må leses i faksimile.
 3. De 22 kampene fra 1994 står i aviskøen.
 4. Seriekampene for 1980, 1981, 1984 og 1988, og kamplista før 1982.
 5. Spillerregisteret før 2010.
@@ -1065,3 +1066,21 @@ Retningen er riktig, og den er smalere enn ambisjonen:
 7. **Les de 93 koblede medlemsbladpåstandene i faksimile** før flere medlemsblad høstes.
 8. **Skriv ned vilkårene for NB-tilgangen** i leverandørfila: hva innloggingen dekker,
    om en agent kan lese i brukerens økt, og om sider kan sendes til eksterne modeller.
+
+### 15.6 Prøve: resultatbokser for 1. divisjon på 1990-tallet
+
+1990–1998 er 206 seriekamper der seks har hendelser ført. To tørrkjøringer med
+`pnpm ingest:nb-result-box`, seks kamper hver, uten å skrive noe:
+
+| Avis og sesong | Boks funnet | Dommer lest | Målrekke som gikk opp | Tilskuertall lest |
+|---|---:|---:|---:|---:|
+| Arbeiderbladet 1996 | 5 av 6 | 4 | 1 | 1 |
+| Dagsavisen 1998 | 4 av 6 | 4 | 3 | 2 |
+
+Boksene finnes altså i åpne aviser også for nivå 2 på 1990-tallet. OCR-en er svakere enn
+for 2001–2006: den ene målrekka fra 1996 som gikk gjennom kontrollen, hadde «Erting
+Yttertand» for Erling Ytterland. Med feilratene i 15.2 bør disse boksene ikke skrives rett
+inn. Verktøyet er derimot en god veiviser: det finner utgave og side for kampen, og boksen
+kan så leses i faksimile, som er åpen for alle uten innlogging. Det er samme arbeidsmåte
+som faktaboksene i #303 og #304, og den gir dommer, pause og målscorere for 1990–1998 uten
+å vente på Sunnmørsposten.
