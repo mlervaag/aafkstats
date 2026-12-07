@@ -39,6 +39,40 @@ eventuelt matchId
 
 Et kilderesultat kan stoppe på første nivå selv om datoen er eksakt.
 
+### Trukne påstander
+
+Noen ganger viser det seg at en påstand ikke står i kilden den viser til. Da
+kan den ikke bare slettes: beslutningsloggene under `data/discovery/` peker på
+påstander med kilde, sesong og nummer, og et nummer som blir ledig og gitt til
+en ny påstand, får gamle beslutninger til å peke på noe annet enn det de
+gjaldt.
+
+En slik påstand flyttes derfor fra `results` til `withdrawn` i samme sesong:
+
+```yaml
+withdrawn:
+  - claimId: srcclaim-…
+    no: 5
+    opponent: Sverre
+    score: [1, 3]
+    page: 69
+    withdrawnAt: 2026-12-07
+    reason: Viste til side 69, som er en prosaoppsummering uten enkeltresultater.
+```
+
+- Nummeret og `claimId` er brukt opp. `results` teller videre forbi trukne
+  numre, og skjemaet avviser en påstand som tar et av dem.
+- En trukket påstand er ikke et kilderesultat. Den telles ikke, vises ikke på
+  sesongsiden og kan ikke kobles til en kamp.
+- Oppføringen sier hva påstanden hevdet, så en gammel beslutning fortsatt kan
+  leses mot det den gjaldt.
+- `pnpm data:source-claim -- <kilde>#<år>-<nr>` svarer at påstanden er
+  trukket. I statusrapporten for avisløypa avsluttes hypotesen som
+  `rejected_source_mismatch`, og en fellesskapssak for den må pensjoneres med
+  `retirement.reason: missing_claim`.
+- Å trekke en påstand er en fjerning i bevaringsvernet og krever et godkjent
+  unntak, som all annen fjerning.
+
 ### Redaksjonell regel: «Navnelikhet er et kandidatgrunnlag, ikke bevis»
 
 - **Samme normaliserte navn** er ikke bevis for samme klubb (KFK og KBK er regresjonseksempelet).

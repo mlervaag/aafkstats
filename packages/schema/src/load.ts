@@ -25,7 +25,7 @@ import { source as historicalSource } from "./source.js";
 import type { Source as HistoricalSource } from "./source.js";
 import { publicationExtraction } from "./extraction.js";
 import type { PublicationExtraction } from "./extraction.js";
-import { flattenSourceResults, sourceResultCollection } from "./source-result.js";
+import { flattenSourceResults, flattenWithdrawnSourceResults, sourceResultCollection } from "./source-result.js";
 import type { SourceResult, SourceResultCollection } from "./source-result.js";
 import { auditCommunityCases } from "./community-case-integrity.js";
 import { verificationCaseInput, verificationRevision } from "./verification-case.js";
@@ -656,6 +656,13 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         group.push({ file: collection.file, result });
         sourceResultsByGroup.set(result.resultGroupId, group);
       }
+    }
+    // En trukket påstand beholder ID-en sin, så den kan ikke gis til en ny.
+    for (const [index, entry] of flattenWithdrawnSourceResults(collection).entries()) {
+      if (seenClaimIds.has(entry.claimId)) {
+        at(`withdrawn.${index}.claimId`, `duplikat global claimId «${entry.claimId}» (først sett i ${seenClaimIds.get(entry.claimId)})`);
+      }
+      seenClaimIds.set(entry.claimId, collection.file);
     }
   }
 

@@ -3,7 +3,7 @@ import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { parseArchiveYaml as parseYaml } from "../yaml.js";
 import { loadArchive, repoRoot } from "../load.js";
-import { flattenSourceResults } from "../source-result.js";
+import { flattenSourceResults, flattenWithdrawnSourceResults } from "../source-result.js";
 import { sourceClaimLineageManifest } from "../historical/source-claim-lineage.js";
 import { buildSourceClaimIndex } from "../historical/source-claim-registry.js";
 
@@ -11,6 +11,7 @@ export interface IntegrityReport {
   valid: boolean;
   totalSourceResults: number;
   totalUniqueClaimIds: number;
+  withdrawnClaimIds: number;
   missingClaimIds: number;
   duplicateClaimIds: string[];
   invalidFormatClaimIds: string[];
@@ -80,6 +81,20 @@ export async function runSourceClaimIntegrityCheck(): Promise<IntegrityReport> {
     claimIds.add(cid);
   }
 
+  // En trukket påstand er ikke lenger et resultat, men ID-en lever videre: gamle
+  // beslutninger peker på den, og ingen ny påstand kan få den.
+  const withdrawnClaims = archive.sourceResults.flatMap(flattenWithdrawnSourceResults);
+  const knownClaimIds = new Set(claimIds);
+  for (const entry of withdrawnClaims) {
+    if (!regex.test(entry.claimId)) {
+      invalidFormatClaimIds.push(`${entry.sourceId} ${entry.season} #${entry.id} (trukket): "${entry.claimId}"`);
+    }
+    if (knownClaimIds.has(entry.claimId)) {
+      duplicateClaimIds.push(`${entry.sourceId} ${entry.season} #${entry.id} (trukket): "${entry.claimId}"`);
+    }
+    knownClaimIds.add(entry.claimId);
+  }
+
   // Check Lineage manifest if present
   const lineagePath = join(root, "data", "migrations", "source-claim-lineage.yaml");
   let lineageClaimsChecked = 0;
@@ -139,7 +154,7 @@ export async function runSourceClaimIntegrityCheck(): Promise<IntegrityReport> {
         const extracted = extractSourceClaimIds(data);
         for (const cid of extracted) {
           downstreamReferencesChecked += 1;
-          if (!claimIds.has(cid)) {
+          if (!knownClaimIds.has(cid)) {
             downstreamReferenceErrors.push(
               `Discovery fil ${file}: sourceClaimId «${cid}» finnes ikke i arkivets kildedata`,
             );
@@ -165,7 +180,7 @@ export async function runSourceClaimIntegrityCheck(): Promise<IntegrityReport> {
         const extracted = extractSourceClaimIds(data);
         for (const cid of extracted) {
           downstreamReferencesChecked += 1;
-          if (!claimIds.has(cid)) {
+          if (!knownClaimIds.has(cid)) {
             downstreamReferenceErrors.push(
               `Verification case ${file}: sourceClaimId «${cid}» finnes ikke i arkivet`,
             );
@@ -189,7 +204,7 @@ export async function runSourceClaimIntegrityCheck(): Promise<IntegrityReport> {
         const extracted = extractSourceClaimIds(data);
         for (const cid of extracted) {
           downstreamReferencesChecked += 1;
-          if (!claimIds.has(cid)) {
+          if (!knownClaimIds.has(cid)) {
             downstreamReferenceErrors.push(
               `Harvest manifest ${hFile}: sourceClaimId «${cid}» finnes ikke i arkivet`,
             );
@@ -212,6 +227,7 @@ export async function runSourceClaimIntegrityCheck(): Promise<IntegrityReport> {
     valid,
     totalSourceResults,
     totalUniqueClaimIds: claimIds.size,
+    withdrawnClaimIds: withdrawnClaims.length,
     missingClaimIds,
     duplicateClaimIds,
     invalidFormatClaimIds,
@@ -228,6 +244,7 @@ async function main() {
 
   console.log(`Source results total:           ${report.totalSourceResults}`);
   console.log(`Unique claim IDs:               ${report.totalUniqueClaimIds}`);
+  console.log(`Withdrawn claim IDs:            ${report.withdrawnClaimIds}`);
   console.log(`Missing claim IDs:              ${report.missingClaimIds}`);
   console.log(`Duplicate claim IDs:            ${report.duplicateClaimIds.length}`);
   console.log(`Invalid format claim IDs:       ${report.invalidFormatClaimIds.length}`);

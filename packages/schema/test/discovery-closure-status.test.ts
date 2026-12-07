@@ -30,6 +30,22 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(queued).toHaveLength(report.entries.length);
   }, 120_000);
 
+  it("avslutter hypoteser som bygde på påstander trukket fra kilden", async () => {
+    const report = await buildDiscoveryClosureStatus();
+    const withdrawn = report.entries.filter((entry) => entry.withdrawn);
+
+    // Medlemsbladet 1960, nr. 4–19: sto ikke i bladet.
+    expect(withdrawn).toHaveLength(16);
+    expect(withdrawn.every((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1960-146a")).toBe(true);
+    expect(withdrawn.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual(Array.from({ length: 16 }, (_, index) => index + 4));
+    expect(withdrawn.every((entry) => entry.terminalStatus === "rejected_source_mismatch" && entry.canonical.matchId === null && entry.community.status === "none")).toBe(true);
+    expect(report.totals.terminal_rejected_source_mismatch).toBe(16);
+    const waiting = new Set([...report.closureQueue.needsVisualReview, ...report.closureQueue.readyForCanonicalization, ...report.closureQueue.communityResearch]);
+    expect(withdrawn.some((entry) => waiting.has(entry.sourceClaimId))).toBe(false);
+    // De tre fellesskapskandidatene som var laget for dem, henger fortsatt på riktig oppføring.
+    expect(withdrawn.filter((entry) => entry.discoveryOrigins.includes("legacy_community_queue")).map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([4, 5, 10]);
+  }, 120_000);
+
   it("regner PR205-invalidering fra claim og review-koordinat", async () => {
     const report = await buildDiscoveryClosureStatus();
     const stale = report.entries.filter((entry) => entry.review.status === "stale_review");

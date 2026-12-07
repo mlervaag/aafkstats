@@ -15,8 +15,12 @@ menneske har ikke kontrollert lesingen.
   [Slik ble kampene rettet](#slik-ble-kampene-rettet).
 - **Fem kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
   eller bare én er lest.
-- **Seksten kildepåstander fra medlemsbladet for 1960 står ikke i bladet,** og
-  fjorten av de tjueni fra resultatlisten i bladet for 1959 har feil resultat.
+- **Seksten kildepåstander fra medlemsbladet for 1960 sto ikke i bladet.** De
+  er trukket, og resultatlisten på side 60 er ført inn rad for rad. Se
+  [Fila for 1960 ført inn på nytt](#fila-for-1960-ført-inn-på-nytt).
+- **Fjorten av de tjueni radene fra resultatlisten i bladet for 1959 har feil
+  resultat.** Én er rettet. De tretten andre venter på unntak fra
+  bevaringsvernet.
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -265,15 +269,54 @@ Kampen 14. august 1955 hadde målene på riktig plass og lagene på feil: 2–0
 til hjemmelaget, der hjemmelaget var Aalesund og ikke KFK. Kampen 9. oktober
 hadde både lag og mål byttet.
 
+## Fila for 1960 ført inn på nytt
+
+De seksten påstandene fra side 69 er trukket 7. desember 2026 med de seksten
+unntakene som alt var godkjent, og de 33 radene på side 60 er ført inn.
+
+**Numrene er ikke gitt videre.** Beslutningsloggene under `data/discovery/`
+viser til påstander med kilde, sesong og nummer. Hadde rad 4 blitt slettet og
+nummeret gitt til en ny rad, ville en gammel beslutning om «Træff 0–2» pekt på
+noe helt annet. De seksten står derfor igjen i fila under `withdrawn`, med
+nummeret sitt (4–19), det de hevdet, og hvorfor de ble trukket. Listen fra
+side 60 har fått nummer 20–52. Ordningen er beskrevet under «Trukne
+påstander» i [`DATAMODELL.md`](../DATAMODELL.md).
+
+- **Fire rader er koblet til kamper:** Vigra 13–1, Braatt 1–1, Molde 1–2 og
+  Hødd 0–5. Radene for Braatt og Molde har resultatene byttet om i trykken,
+  og det står i noten på hver av dem. De samme tre seriekampene er koblet i
+  fila for medlemsbladet 1965.
+- **26 rader er samlet med raden for samme oppgjør** i 1965-listen, og
+  VRF-kampen også med kretsens årsrapport for 1960. Sesongsiden viser dem som
+  ett uavklart resultat hver.
+- **Tre rader står alene,** fordi 1965-listen sier noe annet: Langevåg 1–4
+  borte (1965: 4–1), Skarbøvik 3–2 (1965: Spjelkavik) og Framtid 5–1
+  (1965: 5–0).
+- **Hypotesene som bygde på de trukne påstandene er avsluttet** i
+  statusrapporten for avisløypa som `rejected_source_mismatch`. Seksten færre
+  venter på visuell kontroll (576 mot 592).
+- **Tre fellesskapskandidater er pensjonert:** Træff 0–2, Sverre 1–3 og
+  Skarbøvik 3–1. Saken om Sverre var åpen for svar. Ingen av de tre
+  resultatene står i bladet.
+- De gamle beslutningene er ikke skrevet om. De forteller hva som ble
+  besluttet om påstander som nå er trukket.
+
+Sesongen viser fortsatt til side 69 i feltet `page`. Å rette det er en endring
+bevaringsvernet stanser, og det er med i forslaget under.
+
 ## Det som ikke er gjort
 
-- **De seksten påstandene fra side 69 i fila for 1960 står fortsatt,** og de
-  tretten andre feilførte radene fra 1959 likeså. Tre av påstandene fra 1960
-  er koblet til kamper som nå har et annet resultat. Påstandene er vevd inn i
-  beslutningsloggene under `data/discovery/` og i sporingen av
-  kildepåstander, så filene må føres inn på nytt som en egen innhøsting fra
-  listene over. De seksten unntakene som åpner for å fjerne dem, er ikke
-  brukt.
+- **De tretten andre feilførte radene fra 1959 står fortsatt.** Unntakene som
+  åpner for å rette dem, er foreslått i
+  [`MEDLEMSBLAD_1959_1960_BEVARINGSUNNTAK.yaml`](MEDLEMSBLAD_1959_1960_BEVARINGSUNNTAK.yaml)
+  og må godkjennes og ligge på `main` før rettingen.
+- **De to første påstandene i fila for 1960 står ikke på siden de viser til.**
+  «Sunnmørscupen: ÅFK–Aksla 4–1» og «ÅFK–Langevåg 1–3» viser til side 19.
+  Siden ble lest i faksimile 7. desember 2026. Den omtaler en treningskamp
+  mot Aksla som endte 1–1, og reservelagets kamper mot Aksla og Langevåg.
+  Resultatlisten på side 60 har ingen av de to resultatene i Sunnmørscupen.
+  Unntakene for å trekke dem er med i samme forslag. Den tredje, finalen mot
+  Hødd 1–0 på side 43, stemmer.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
   resultatlisten. Listen står på side 48. Det er ikke rettet.
 - Kampen mot Westbahn Linz står fortsatt på 28. juli 1957. Tidens Krav gir
@@ -292,8 +335,6 @@ hadde både lag og mål byttet.
   resultatet stemmer.
 - Cupkampen mot Kvik Halden i 1929 fører 0–0 i ekstraomgangene, mens bladet
   for 1950 sier 2–2 etter ordinær tid. Det er ikke rettet.
-- De tre første påstandene i fila for 1960 viser til side 19 og 43 og er ikke
-  kontrollert. Side 19 er en annonseside i OCR-teksten.
 - Sunnmørsposten etter 1935 er ikke lest for noen av kampene.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
   avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har
