@@ -25,6 +25,63 @@ ingen tilsvarende vei uten tilgang hos NB.
 Før løypa under kjøres igjen, bør det avklares om endringen er varig, eller om den
 skyldes hvor kallet kommer fra.
 
+## Faksimilelesing med innlogget tilgang (fra 7. desember 2026)
+
+Arkivet har fått innvilget tilgang hos NB til lukkede aviser for forsknings- og
+dokumentasjonsformål. Sunnmørsposten etter 1935 leses nå i faksimile, i NBs egen viser,
+etter at formålet er bekreftet for hver utgave. Det skjer for hånd, én kamp om gangen.
+Ingen side hentes automatisk, og ingen avistekst eller bilder lagres.
+
+API-et brukes fortsatt til å finne fram: IIIF-innholdssøket
+(`/catalog/v1/contentsearch/{id}/search?q=`) er åpent og gir side og koordinater for
+hvert treff. Med treff på motstanderen, «AaFK» og «tilskuere» på samme side kan
+faktaboksen ved referatet pekes ut, og bare den leses i viseren. Søket gir ingen tekst,
+så det kan ikke erstatte lesingen. Det gjør bare at en kamp koster én målrettet titt.
+
+Det som leses, føres i `data/discovery/facsimile-readings/<avis>-<sesong>.yaml`
+(kontrakt `nb-facsimile-readings@1`, skjema i
+`packages/schema/src/historical/facsimile-readings.ts`): utgave, URN, side,
+resultat og pause slik avisa trykte dem, bane, tilskuere, dommer med klubb, mål, kort og
+laguttak med formasjon og innbyttere. Kort uten minutt og omtrentlige tilskuertall
+(«ca. 500») står bare der, fordi kampfila krever minutt og eksakte tall. Navn som avisa
+skriver ulikt for samme spiller, føres i `names` med formen arkivet bruker. Det er
+leserens avgjørelse, og den står synlig i fila.
+
+Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
+kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i
+«Spillerbørsen» er en vurdering og føres aldri. Fra 2001 gir Sunnmørsposten AaFKs lag i
+spillerbørsen og motstanderens i boksen:
+
+- 2001: innbytteren står som «(Sub NN. minutt)» under spilleren han erstattet.
+- 2002: innbytteren står i parentes rett under spilleren han erstattet. «Sum 11
+  spillere» skiller de elleve som startet fra innbytterne. Står innbytteren øverst i
+  en ny spalte, eller uten parentes, er det uklart hvem han erstattet, og bare minuttet
+  føres.
+- En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
+  gir ikke laguttak. Det står i lesingens `note`.
+- Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
+  tilleggstid for innbyttere og kampfila skriver 90+2, ikke 92.
+
+```bash
+pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2000.yaml
+pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2000.yaml --write
+```
+
+Kommandoen henter ingenting. Den kontrollerer at hver lesing går opp i seg selv
+(målrekka mot resultatet og målene før pause mot pausen) og mot arkivets resultat, og
+fører så tomme felt inn etter regelen i `packages/ingest/src/enrich.ts`. Den lenker
+referatet fra `externalReports` og fører gjennomgangen i
+`newspaper-enrichment-reviews.yaml` som `reviewMethod: facsimile`,
+`facsimileReviewed: true`. Baner som ikke finnes i arkivet, blir stående tomme og
+listet. En berikelse oppretter ikke baner.
+
+Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
+fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM. For Velledalen/Ringen–AaFK
+i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
+straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
+som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i
+[`research/NB_INNLOGGET_ARBEIDSLISTE.md`](research/NB_INNLOGGET_ARBEIDSLISTE.md).
+
 ## Produksjonsflyt
 
 1. Regenerer køen med `pnpm data:newspaper-enrichment-status`.

@@ -10,15 +10,77 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: hamarkameratene
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
+attendance: 1175
 referee: Kristoffer Helgerud
-events: []
-externalReports: []
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 23
+    type: goal
+    team: away
+    player: Atle Maurud
+  - minute: 35
+    type: goal
+    team: away
+    player: Per Arne Gjerdalen
+  - minute: 68
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 69
+    type: goal
+    team: away
+    player: Daniel Novak
+  - minute: 75
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Joakim Austnes
+  - minute: 76
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+    playerOff: Paulo dos Santos
+  - minute: 84
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Hans Jørgen Andersen
+  - minute: 90
+    type: goal
+    team: away
+    player: Atle Maurud
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Fredrik Klock
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Joakim Austnes
+      - Nils Ottar Sandø
+      - Hans Jørgen Andersen
+    subs:
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7a7f8e0067bea98a40ae1d240c8af1f8?page=6
+    date: 2001-07-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -38,6 +100,18 @@ providers:
     fields:
       - referee
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-07-23, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a7f8e0067bea98a40ae1d240c8af1f8?page=6
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-07-23, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

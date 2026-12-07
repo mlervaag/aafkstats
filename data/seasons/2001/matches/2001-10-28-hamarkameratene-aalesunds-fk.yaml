@@ -10,14 +10,65 @@ competition:
 home:
   clubId: hamarkameratene
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: briskeby
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2394
+referee: Jonny Ditlefsen
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Sveinung Fjeldstad
+  - minute: 63
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Hans Jørgen Andersen
+  - minute: 69
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Trond Fredriksen
+  - minute: 70
+    type: goal
+    team: home
+    player: Per Johansson
+  - minute: 86
+    type: substitution
+    team: away
+    player: Ole Johnny Ødegaard
+    playerOff: Joakim Austnes
+  - minute: 88
+    type: goal
+    team: home
+    player: Stig K. Haaland
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Erling Ytterland
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Paulo dos Santos
+      - Nils Ottar Sandø
+      - Ole Johnny Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/18ccb89f168191d74faf3de2639dd3b5?page=15
+    date: 2001-10-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +82,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/18ccb89f168191d74faf3de2639dd3b5?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-10-29, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

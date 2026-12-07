@@ -15,7 +15,9 @@ away:
   clubId: orn-horten
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
+attendance: 1200
 referee: Kjetil Sælen
 events:
   - minute: 7
@@ -46,7 +48,45 @@ events:
     type: goal
     team: home
     player: Eirik Hoseth
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Erlend Holm
+      - Nils Ottar Sandø
+      - Jonny Hansen
+  away:
+    starters:
+      - Helge Fjeld
+      - Even Eriksen
+      - Morten Tollefsen
+      - Joakim Hermansen
+      - Kjell Andre Thu
+      - Eivind Evensen
+      - Ardian Gashi
+      - Glenn Andersen
+      - Bjørn Eirik Teigen
+      - Morten Føske
+      - Mohammed Idris
+    subs:
+      - Atle Kittelsen
+      - Rikard Lorentsen
+      - Ole Martin Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4df79c35a9ac06bbf0116259080c6054?page=21
+    date: 2002-05-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -69,6 +109,16 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-10, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4df79c35a9ac06bbf0116259080c6054?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-05-10, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

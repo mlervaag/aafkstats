@@ -10,14 +10,85 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: fk-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 874
+referee: Kjetil Sælen
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 9
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 54
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 58
+    type: substitution
+    team: home
+    player: Hans Jørgen Andersen
+    playerOff: Tor Hogne Aarøy
+  - minute: 60
+    type: goal
+    team: home
+    player: Øyvind Gjerde
+  - minute: 64
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Eirik Hoseth
+  - minute: 71
+    type: second_yellow_card
+    team: away
+    player: Hans Berggren
+  - minute: 76
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+  - minute: 77
+    type: substitution
+    team: home
+    player: Ole Johnny Ødegaard
+    playerOff: Øyvind Gjerde
+  - minute: 83
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 86
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Hans Jørgen Andersen
+      - Nils Ottar Sandø
+      - Ole Johnny Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b6bd364603b50098ddff2b149a9622be?page=16
+    date: 2001-09-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +102,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6bd364603b50098ddff2b149a9622be?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-09-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

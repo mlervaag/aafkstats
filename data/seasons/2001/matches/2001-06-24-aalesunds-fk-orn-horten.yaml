@@ -10,14 +10,69 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: orn-horten
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 880
+referee: Brage Sandmoen
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Øyvind Gjerde
+  - minute: 13
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 51
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 69
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Erling Ytterland
+  - minute: 83
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Hans Jørgen Andersen
+  - minute: 86
+    type: substitution
+    team: home
+    player: Ole Johnny Ødegaard
+    playerOff: Øyvind Gjerde
+  - minute: 87
+    type: goal
+    team: home
+    player: Eirik Hoseth
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Hans Jørgen Andersen
+      - Nils Ottar Sandø
+    subs:
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Ole Johnny Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4381e3e991f17efba63543867fdf6f60?page=16
+    date: 2001-06-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +86,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4381e3e991f17efba63543867fdf6f60?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-06-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -10,14 +10,60 @@ competition:
 home:
   clubId: nest-sotra
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 200
+referee: Ole P. Sognve
+events:
+  - minute: 54
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Jonny Hansen
+  - minute: 54
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Øystein Esjeholm
+  - minute: 62
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 73
+    type: goal
+    team: away
+    player: Paulo dos Santos
+  - minute: 78
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Tor Hogne Aarøy
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Øystein Esjeholm
+    subs:
+      - Frode Fagermo
+      - Nils Ottar Sandø
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/90cea847433438aedfbc5fc6b7f18489?page=21
+    date: 2002-06-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/Cup.html
@@ -31,6 +77,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/90cea847433438aedfbc5fc6b7f18489?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-06-13, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"

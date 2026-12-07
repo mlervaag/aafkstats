@@ -10,14 +10,50 @@ competition:
 home:
   clubId: skarbovik
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Tor Sannes
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Kai Birger Myrold
+  - minute: 9
+    type: goal
+    team: home
+    player: Kai Birger Myrold
+  - minute: 19
+    type: red_card
+    team: away
+    player: Ola Engvik
+  - minute: 50
+    type: goal
+    team: home
+    player: Christian Simonsen
+  - minute: 55
+    type: goal
+    team: home
+    player: Svein Arve Alnes
+  - minute: 73
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 76
+    type: goal
+    team: home
+    player: Svein Arve Alnes
+  - minute: 87
+    type: goal
+    team: home
+    player: Svein Arve Alnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/088da6fe4a08bf402de05b1c9d3bf803?page=16
+    date: 2000-08-07
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +68,16 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206087.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/088da6fe4a08bf402de05b1c9d3bf803?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-08-07, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fk-quiz-2008-fd43
     page: "27"

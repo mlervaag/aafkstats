@@ -27,7 +27,44 @@ events:
     type: goal
     team: away
     player: Paulo dos Santos
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Engen
+      - Arve Bjerkan
+      - Stian Numme
+      - Kurt Semb
+      - Geir A. Fredriksen
+      - Lasse Jørn Fredriksen
+      - Knut H. Hagen
+      - Andreas Nyhaug
+      - Øyvind Watle
+      - Morten Romsdalen
+      - Rune Eriksen
+    subs:
+      - Fahed Sobieh
+      - Jan E. Blomquist
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Øystein Esjeholm
+      - Marius Aam
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2d61496c53a1ef979004fd5bfcae6b40?page=18
+    date: 2002-05-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -51,6 +88,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-21, side 38. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d61496c53a1ef979004fd5bfcae6b40?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-05-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

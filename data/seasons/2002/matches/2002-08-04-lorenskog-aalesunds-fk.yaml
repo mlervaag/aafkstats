@@ -10,14 +10,73 @@ competition:
 home:
   clubId: lorenskog
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 396
+referee: Ole Kamben
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Lars Løkstad
+  - minute: 13
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 21
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 40
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 47
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 69
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Trond Fredriksen
+  - minute: 83
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Hans Jørgen Andersen
+  - minute: 89
+    type: substitution
+    team: away
+    player: Bjørnar Hoel
+    playerOff: Frank Mathiesen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Marius Aam
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Jonny Hansen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Joakim Austnes
+      - Johnny Vattøy
+      - Bjørnar Hoel
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c57e76bf4f0a91305d27bff0359adf92?page=14
+    date: 2002-08-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +90,19 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c57e76bf4f0a91305d27bff0359adf92?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-08-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

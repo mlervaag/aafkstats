@@ -44,7 +44,46 @@ events:
     type: goal
     team: home
     player: Herman Ekeberg
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Joakim Austnes
+      - Øyvind Gjerde
+      - Erlend Holm
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Bugge Pettersen
+      - Thomas Eftedal
+      - Hjalmar Johansen
+      - Jan Fredrik Bjørntvedt
+      - Martin Bratvold
+      - Jørgen Jalland
+      - Frode Fredriksen
+      - Geir Ludvig Fevang
+      - Fredrik Thorsen
+      - Tom Helge Jacobsen
+      - Jon Midttun Lie
+    subs:
+      - Terje Leonardsen
+      - Samuel Isaksen
+      - Mads Lehmann
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d41b9fcf7868a2a7818a5f9113d16d1a?page=18
+    date: 2002-10-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -68,6 +107,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-10-28, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d41b9fcf7868a2a7818a5f9113d16d1a?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-10-28, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
     fields:

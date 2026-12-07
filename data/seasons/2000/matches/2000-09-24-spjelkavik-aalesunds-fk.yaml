@@ -10,14 +10,27 @@ competition:
 home:
   clubId: spjelkavik
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1198
+referee: Tor Sannes
+events:
+  - minute: 26
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 30
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6f2319f7c376fbbfc846fde09fff43e8?page=20
+    date: 2000-09-25
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +45,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206128.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f2319f7c376fbbfc846fde09fff43e8?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-09-25, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

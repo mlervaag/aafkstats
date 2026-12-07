@@ -10,14 +10,85 @@ competition:
 home:
   clubId: fk-haugesund
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2272
+referee: Knut Ole Myrberg
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Jostein Grindhaug
+  - minute: 13
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 31
+    type: goal
+    team: home
+    player: Tarje Nordstrand Jacobsen
+  - minute: 44
+    type: goal
+    team: home
+    player: Arild Andersen
+  - minute: 54
+    type: goal
+    team: home
+    player: Bala Garba
+  - minute: 60
+    type: substitution
+    team: away
+    player: Hans Jørgen Andersen
+    playerOff: Joakim Austnes
+  - minute: 72
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 79
+    type: goal
+    team: home
+    player: Tarje Nordstrand Jacobsen
+  - minute: 85
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 85
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Paulo dos Santos
+  - minute: 88
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Nils Ottar Sandø
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Hans Jørgen Andersen
+      - Erlend Holm
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/40b191ce80e42cd64822816dfccf9e10?page=22
+    date: 2001-05-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +102,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40b191ce80e42cd64822816dfccf9e10?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-05-25, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

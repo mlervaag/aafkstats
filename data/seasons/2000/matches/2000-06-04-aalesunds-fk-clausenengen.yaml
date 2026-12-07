@@ -10,14 +10,49 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: clausenengen
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 778
+referee: Erik Ræstad
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Jan Trygve Pedersen
+  - minute: 12
+    type: goal
+    team: home
+    player: Roy Magne Sunde
+  - minute: 14
+    type: goal
+    team: away
+    player: Stig Arild Råket
+  - minute: 31
+    type: goal
+    team: away
+    player: Christoffer Michelsen
+  - minute: 55
+    type: goal
+    team: away
+    player: Leonard Totev
+  - minute: 65
+    type: goal
+    team: home
+    player: Roy Magne Sunde
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: away
+    player: Stig Arild Råket
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b0c4560b1cea941d776b7c393f53c00d?page=19
+    date: 2000-06-05
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +67,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206047.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0c4560b1cea941d776b7c393f53c00d?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-06-05, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

@@ -10,14 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: rosenborg-2
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 550
+referee: Jan Roger Strømsvåg
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 48
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 88
+    type: goal
+    team: home
+    player: Roy Magne Sunde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ca6b1317c6e58e540b3f8b8d5e757f57?page=22
+    date: 2000-09-18
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +50,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206125.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ca6b1317c6e58e540b3f8b8d5e757f57?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-09-18, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

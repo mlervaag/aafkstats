@@ -89,6 +89,8 @@ data/
 ├── observations/   <observasjon-id>.yaml    Kildeførte historiske fakta (kanoniske)
 │   └── rsssf/      <ekstern-id>.yaml        Hva kilden sa, før normalisering
 ├── harvests/       <batch-id>.yaml          Batchmanifest for en innhøstingsrunde
+├── discovery/                               Kø, gjennomganger og lesinger for kildeløypene
+│   └── facsimile-readings/<avis>-<år>.yaml  Faktabokser lest for hånd i NBs faksimile
 ├── preservation-exceptions.yaml             Godkjente unntak fra additivitetsvernet
 ├── people/         <person-id>.yaml         Hvem personen er, ikke når hun spilte
 ├── standings/

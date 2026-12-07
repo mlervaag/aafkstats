@@ -17,6 +17,7 @@ away:
 venueId: ullevaal
 neutralVenue: false
 attendance: 11301
+referee: Roy Helge Olsen
 events:
   - minute: 67
     type: goal
@@ -26,7 +27,48 @@ events:
     type: goal
     team: home
     player: Pa-Modou Kah
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Øyvind Bolthof
+      - Ronny Døhli
+      - Knut Henry Haraldsen
+      - Erik Hagen
+      - Tom Henning Hovi
+      - Stian Ohr
+      - Pa-Modou Kah
+      - David Hanssen
+      - Freddy dos Santos
+      - Tobias Grahn
+      - Petter Belsvik
+    subs:
+      - Kjetil Rekdal
+      - Jonas Krogstad
+      - Knut Hovel Heiaas
+      - Morten Bakke
+  away:
+    formation: 4-4-2
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Pål Stadsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bf6d2c7f1d11eebd3bbd59805990f950?page=16
+    date: 2002-09-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/Cup.html
@@ -50,6 +92,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bf6d2c7f1d11eebd3bbd59805990f950?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-09-23, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "56"

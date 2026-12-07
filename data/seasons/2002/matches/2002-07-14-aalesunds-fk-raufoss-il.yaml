@@ -10,11 +10,11 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: raufoss-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 venueId: kramyra-stadion
 neutralVenue: false
 attendance: 2238
@@ -40,7 +40,46 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Marius Aam
+      - Øystein Esjeholm
+  away:
+    formation: 4-4-2
+    starters:
+      - Cato Nilsen
+      - Tom Larsen
+      - Kai Erik Moen
+      - Arild Rebne
+      - Jarl André Storbæk
+      - Haraldur Ingolfsson
+      - Albert Cole
+      - Harald Lødemel
+      - Peter Eriksson
+      - Atle Maurud
+      - Jon Anders Bjørkøy
+    subs:
+      - Espen Haug
+      - Michael Øhrman
+      - Terje Olebakken
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14
+    date: 2002-07-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -63,6 +102,16 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-07-15, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-07-15, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

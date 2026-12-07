@@ -10,14 +10,103 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: skeid
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 976
+referee: Kristoffer Helgerud
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Erlend Holm
+  - minute: 20
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 30
+    type: substitution
+    team: away
+    player: Lars Søby Andresen
+    playerOff: Morten Hovland
+  - minute: 53
+    type: goal
+    team: home
+    player: Øystein Esjeholm
+  - minute: 58
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Øystein Esjeholm
+  - minute: 62
+    type: substitution
+    team: home
+    player: Jonny Hansen
+    playerOff: Erlend Holm
+  - minute: 75
+    type: substitution
+    team: away
+    player: Yngvar Ånensen
+    playerOff: Petter Halvorsen
+  - minute: 79
+    type: substitution
+    team: away
+    player: Marius Bjerke
+    playerOff: Jørgen Tengesdal
+  - minute: 82
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Hans Jørgen Andersen
+  - minute: 88
+    type: substitution
+    team: home
+    player: Bjørnar Hoel
+    playerOff: Frank Mathiesen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Øystein Esjeholm
+    subs:
+      - Nils Ottar Sandø
+      - Jonny Hansen
+      - Johnny Vattøy
+      - Bjørnar Hoel
+  away:
+    starters:
+      - Morten Hovland
+      - Patrick Holtet
+      - Anders Jacobsen
+      - Erik Noppi
+      - Erik Rudi
+      - Thomas Øverby
+      - Bjørnar Sund
+      - Thomas Mehlum
+      - Petter Halvorsen
+      - Jørgen Tengesdal
+      - Marius Lifvergren
+    subs:
+      - Lars Søby Andresen
+      - Yngvar Ånensen
+      - Marius Bjerke
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/93d44cf1430aa86c51ede96a5f0171c3?page=16
+    date: 2002-06-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +120,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/93d44cf1430aa86c51ede96a5f0171c3?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-06-10, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "91"

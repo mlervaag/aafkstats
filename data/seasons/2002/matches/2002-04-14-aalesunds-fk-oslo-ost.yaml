@@ -28,7 +28,44 @@ events:
     type: goal
     team: away
     player: Espen Grina
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Øyvind Gjerde
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Marius Aam
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Nils Ottar Sandø
+  away:
+    formation: 4-4-2
+    starters:
+      - Espen Isaksen
+      - Jo Andreas Gundersen
+      - Tom Reidar Haraldsen
+      - André Henriksen
+      - Finn Georg Tomulevski
+      - Espen Grina
+      - Mohammed Abdrahim
+      - Ståle Andersen
+      - Daniel Kanstad
+      - Kenneth Kvalheim
+      - Michael Vadseth
+    subs:
+      - Christian Petersen
+      - Christopher Michelsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4051fc6cad3b97e229b361c4203f97c6?page=16
+    date: 2002-04-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -53,6 +90,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-04-15, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4051fc6cad3b97e229b361c4203f97c6?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-04-15, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"
