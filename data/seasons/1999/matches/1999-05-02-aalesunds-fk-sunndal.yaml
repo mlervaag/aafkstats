@@ -10,16 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sunndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
 events: []
+lineups:
+  away:
+    starters:
+      - Harald Johnsen
+      - Odd H. Bach
+      - Roger Ellevseth
+      - Tor Oddvar Torve
+      - John Solbakk
+      - Ola Furu
+      - Sigbjørn Utne
+      - Geir O. Birkestøl
+      - Sigbjørn Svisdal
+      - Asbjørn Bonde Bakken
+      - Knut Megård
+    subs:
+      - Anders Nergård
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=22
+    date: 1999-05-03
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/d263f61ad89b1eca8a9df3e7bf9e3abe?page=14
     date: 1999-05-03
 providers:
   - providerId: fotball-no
@@ -40,6 +60,22 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d263f61ad89b1eca8a9df3e7bf9e3abe?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1999-05-03, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19990503-a42bb829256e2dcd2cdba7e5b3a50c5f
+    page: "23"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +83,3 @@ aliases:
   fotball-no: "15120206012"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19990503-a42bb829256e2dcd2cdba7e5b3a50c5f
-    page: "23"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

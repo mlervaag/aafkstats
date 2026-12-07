@@ -25,9 +25,10 @@ afterAll(() => {
 describe("Avisartikler i webarkivet", () => {
   it("lister alle kampkoblede artikler med kamp og faksimile", () => {
     const articles = getNewspaperArticles();
-    expect(articles).toHaveLength(601);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(584);
-    // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der.
+    expect(articles).toHaveLength(614);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(587);
+    // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
+    // og de tretten kampene mot klubbene på Nordmøre 1982–1999 som har faktaboks.
     expect(articles.every((article) => ["Søndmørsposten", "Sunnmørsposten", "Tidens Krav"].includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
   });

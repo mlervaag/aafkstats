@@ -10,17 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: clausenengen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 13
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+  - minute: 29
+    type: goal
+    team: away
+    player: Ola Lyngvær
+  - minute: 51
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 77
+    type: goal
+    team: home
+    player: Glenn Hartmann
+lineups:
+  away:
+    starters:
+      - Terje Sjøasæther
+      - Jan Erlend Kruse
+      - Ole Erik Stavrum
+      - Kjetil Johnsen
+      - Jan Trygve Pedersen
+      - Ola Lyngvær
+      - Ole Kristian Nilsen
+      - Halvor Lidal
+      - Eirik Hoseth
+      - Christian Michelsen
+      - Stig Arild Råket
+    subs:
+      - Terje Hammerås
+      - Rune Nordhaug
+      - Bjørn Ole Naalsund
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/00f4e12867aaa3be72c1199733c54cc6?page=10
     date: 1998-05-13
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/0e3b9b42f934b9e28551df485b396854?page=16
+    date: 1998-05-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1998/Cup.html
@@ -39,12 +81,17 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-cup-1998-05-13-aalesunds-fk-clausenengen
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e3b9b42f934b9e28551df485b396854?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1998-05-14, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980513-00f4e12867aaa3be72c1199733c54cc6
     page: "11"
@@ -53,4 +100,15 @@ sources:
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
   - sourceId: sunnmore-fotballkrets-arsrapport-1998
     page: "28"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-cup-1998-05-13-aalesunds-fk-clausenengen
+manual: []

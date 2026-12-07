@@ -100,7 +100,9 @@ export function readingRemarks(reading: FacsimileLedgerReading, names: Record<st
 export function readingEvents(reading: FacsimileLedgerReading, names: Record<string, string>): MatchEvent[] {
   if (!goalsHaveMinutes(reading)) return [];
   const name = (value: string) => names[value] ?? value;
-  const events = reading.events
+  // Holdes hendelsene tilbake, gjelder det mål og kort. Byttene kommer fra
+  // laguttaket og føres som før.
+  const events = (reading.eventsWithheld ? [] : reading.events)
     .filter((event) => event.minute !== undefined)
     .map((event): MatchEvent => ({
       minute: event.minute!,
@@ -164,6 +166,13 @@ export function renamedPlayers(readings: FacsimileLedgerReading[], names: Record
   return used;
 }
 
+/** Hvordan siden ble lest: åpent for alle, eller med innlogget tilgang. */
+export function accessPhrase(openAccess: boolean): string {
+  return openAccess
+    ? "hos Nasjonalbiblioteket, der avisa er åpen for alle"
+    : "med innlogget tilgang hos Nasjonalbiblioteket";
+}
+
 export interface FacsimileReviewEntry {
   matchId: string;
   status: "ocr_correlated";
@@ -214,6 +223,7 @@ export function reviewEntry(
   fieldsAdded: string[],
   newEvents: number,
   newPlayers = 0,
+  openAccess = false,
 ): FacsimileReviewEntry {
   const url = readingUrl(reading);
   const page = String(reading.page);
@@ -252,7 +262,7 @@ export function reviewEntry(
     newHistoricalObservations: 0,
     falsePositive: false,
     differentMatch: false,
-    note: `Faktaboksen i ${newspaper} ${reading.issued}, side ${page}, bekrefter ${label} ${score}. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket.`,
+    note: `Faktaboksen i ${newspaper} ${reading.issued}, side ${page}, bekrefter ${label} ${score}. Lest i faksimile ${accessPhrase(openAccess)}.`,
   };
 }
 

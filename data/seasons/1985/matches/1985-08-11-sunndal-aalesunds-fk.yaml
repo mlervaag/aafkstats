@@ -16,10 +16,27 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 500
+referee: Terje Wist
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Roald Nergård
+  - minute: 76
+    type: goal
+    team: home
+    player: Ola Torvaldsen
+  - minute: 89
+    type: goal
+    team: home
+    player: Ola Øyen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1559effe2d4a1cf0a520ad6a4b1acc89?page=8
+    date: 1985-08-12
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/cddedd52dec20611fee8cced1457c074?page=12
     date: 1985-08-12
 providers:
   - providerId: fotball-no
@@ -43,13 +60,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99078"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cddedd52dec20611fee8cced1457c074?page=12
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1985-08-12, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850812-1559effe2d4a1cf0a520ad6a4b1acc89
     page: "9"
@@ -59,4 +77,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99078"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

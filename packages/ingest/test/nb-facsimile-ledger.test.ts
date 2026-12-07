@@ -129,6 +129,28 @@ describe("fra lesing til kampfil", () => {
   it("fører ikke omtrentlig tilskuertall som tilskuertall", () => {
     expect(readingFacts(reading({ attendanceApprox: 500 }), {}).attendance).toBeUndefined();
   });
+
+  it("holder mål og kort tilbake når lesingen ber om det, men fører resten", () => {
+    // Lesingen må fortsatt gå opp i seg selv: det er målscorerne som ikke er
+    // bekreftet av en annen lesing, ikke resultatet.
+    const withheld = reading({ eventsWithheld: "Jev navnga ingen målscorer i referatet." });
+    expect(readingProblems(withheld)).toEqual([]);
+    const facts = readingFacts(withheld, {});
+    expect(facts.events).toBeUndefined();
+    expect(facts.referee).toBe("Sindre Eikrem");
+    expect(facts.homeHalfTime).toBe(1);
+  });
+
+  it("fører byttene fra laguttaket selv om mål og kort holdes tilbake", () => {
+    const starters = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"];
+    const withheld = reading({
+      eventsWithheld: "Ikke bekreftet.",
+      lineups: [{ team: "home", starters, substitutes: [{ player: "L", minute: 70, replaced: "K" }] }],
+    });
+    expect(readingEvents(withheld, {})).toEqual([
+      { minute: 70, type: "substitution", team: "home", player: "L", playerOff: "K" },
+    ]);
+  });
 });
 
 describe("loggen", () => {
@@ -142,6 +164,19 @@ describe("loggen", () => {
       readings: [reading(), reading()],
     };
     expect(facsimileReadings.safeParse(ledger).success).toBe(false);
+  });
+
+  it("fører gjennomgangen og regner avisa som lukket når lesefila ikke sier noe annet", () => {
+    const ledger = facsimileReadings.parse({
+      contract: "nb-facsimile-readings@1",
+      newspaper: "Sunnmørsposten",
+      providerId: "nasjonalbiblioteket",
+      readAt: "2026-12-07",
+      access: "Innlogget tilgang.",
+      readings: [reading()],
+    });
+    expect(ledger.reviewLog).toBe(true);
+    expect(ledger.openAccess).toBe(false);
   });
 });
 
@@ -189,5 +224,12 @@ describe("gjennomgangsloggen", () => {
       newEvents: 3,
     });
     expect(entry.note.length).toBeLessThanOrEqual(500);
+    expect(entry.note).toContain("med innlogget tilgang");
+  });
+
+  it("sier at avisa er åpen når lesingen ikke krevde innlogget tilgang", () => {
+    const entry = reviewEntry(reading(), "Tidens Krav", "KFK–Aalesund", [], 0, 0, true);
+    expect(entry.note).toContain("der avisa er åpen for alle");
+    expect(entry.note).not.toContain("innlogget");
   });
 });
