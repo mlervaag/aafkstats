@@ -239,15 +239,16 @@ Den tredje, Selbak 31. august 1930, fikk 0,71 og er ikke bekreftet.
 
 ## Resultat: Tidens Krav 1945–1999
 
-Kjørt 6. desember 2026 med `jev-1.14.0` på alle spilte kamper med eksakt dato
+Kjørt 6. desember 2026 med `jev-1.14.0`, og på nytt dagen etter med de nye
+navnereglene (se «Målt mot fasiten»), på alle spilte kamper med eksakt dato
 mot KFK, Clausenengen, Braatt, Nordlandet, Dahle, Averøykameratene, Sunndal og
 Surnadal.
 
 | Tiår | Kamper | Referat | Navngir målscorer | Faktaboks |
 |---|---|---|---|---|
-| 1940-tallet | 14 | 10 | 2 | 0 |
-| 1950-tallet | 10 | 10 | 2 | 0 |
-| 1960-tallet | 11 | 10 | 8 | 0 |
+| 1940-tallet | 14 | 10 | 3 | 0 |
+| 1950-tallet | 10 | 10 | 6 | 0 |
+| 1960-tallet | 11 | 10 | 10 | 0 |
 | 1970-tallet | 5 | 5 | 1 | 0 |
 | 1980-tallet | 15 | 14 | 8 | 7 |
 | 1990-tallet | 12 | 12 | 8 | 7 |
@@ -260,15 +261,17 @@ ikke, se «Begrensninger».
 
 | Utfall | Kamper |
 |---|---|
-| `candidates` | 16 |
-| `no_scorers_named` | 25 |
-| `needs_review` | 20 |
+| `candidates` | 18 |
+| `no_scorers_named` | 22 |
+| `needs_review` | 21 |
 | Ingen avsnitt om kampen | 4 |
 | Ingen åpen utgave | 2 |
 
-Fjorten kamper har faktaboks, og seks av dem en hel målrekke. I alle seks ga
-Jev de samme målscorerne for Aalesund som boksen. I to av dem scoret ikke
-Aalesund, og da er det eneste de to er enige om at ingen navn skal med.
+Fjorten kamper har faktaboks, og ni av dem en hel målrekke. I sju ga Jev de
+samme målscorerne for Aalesund som boksen. I to av de sju scoret ikke
+Aalesund, og da er det eneste de to er enige om at ingen navn skal med. I de to
+siste, 22. september 1991 og 2. mai 1999, var boksen og Jev uenige, og kampen
+stoppet.
 
 Det boksene sier om feltene arkivet fører:
 
@@ -281,7 +284,8 @@ Det boksene sier om feltene arkivet fører:
 Tilskuertallet avviker 20. juni 1984 (avisa 800, arkivet 500) og 11. august
 1985 (avisa 400, arkivet 500).
 
-Kjøringen brukte 2,06 millioner tokens, som er under ti cent.
+Første kjøring brukte 2,06 millioner tokens, som er under ti cent. Den andre
+trengte 45 nye kall og 0,35 millioner tokens; resten kom fra lagrede svar.
 
 ## Fasit fra faksimile
 
@@ -295,10 +299,12 @@ hadde hjemmebane og ikke noe Jev hadde svart.
 | Assistenten, fra utsnitt av faksimilen | 16 |
 
 Kreditten på OpenAI-kontoen tok slutt etter 49 sider. De 16 siste, 1947 og
-1988–1999, leste assistenten selv. Assistenten kontrollerte også 13 av
-bildemodellens sider i faksimilen. Modellen hadde rett på tolv av dem og
+1988–1999, leste assistenten selv. Assistenten kontrollerte også 14 av
+bildemodellens sider i faksimilen. Modellen hadde rett på tretten av dem og
 manglet en målscorer på én (6. august 1967, der referatet fortsetter fra en
-annen spalte). 36 sider har altså bare bildemodellens lesing bak seg.
+annen spalte). 35 sider har altså bare bildemodellens lesing bak seg. De står
+i [stikkprøvelista](research/JEV_FASIT_STIKKPROVE_TIDENS_KRAV.md), klare for
+kontroll av et menneske.
 
 En hel avisside sendt som ett bilde dikter modellen navn fra. Delt i tolv
 ruter i full oppløsning, med litt overlapp, leser den riktig. Det er grunnen
@@ -309,43 +315,69 @@ til at `facsimile-read-report` henter tolv utsnitt per side.
 | | Tidens Krav 1945–1999 |
 |---|---|
 | Sider med fasit | 65 |
-| Navngitte målscorere funnet | 55 av 68 |
-| Kandidater som var feil | 7 av 68 |
-| Riktige kandidater med OCR-ens feilstaving | 4 |
+| Navngitte målscorere funnet | 65 av 68 |
+| Kandidater som var feil | 7 av 80 |
+| Riktige kandidater med OCR-ens feilstaving | 6 |
 | Referater gjenkjent | 57 av 58 |
 | Sider uten referat tatt for referat | 1 av 4 |
-| Annet resultat enn arkivet fanget | 5 av 6 |
+| Annet resultat enn arkivet fanget | 4 av 6 |
 | Flagget annet resultat uten grunn | 2 av 54 |
 
 Hvor feilene ligger, etter utfallet piloten ga kampen:
 
 | Utfall | Kamper | Målscorere oversett | Kandidater feil |
 |---|---|---|---|
-| `candidates` | 16 | 2 | 2 |
-| `needs_review` | 20 | 8 | 5 |
-| `no_scorers_named` | 25 | 3 | 0 |
+| `candidates` | 18 | 0 | 2 |
+| `needs_review` | 21 | 3 | 5 |
+| `no_scorers_named` | 22 | 0 | 0 |
 | Ingen avsnitt om kampen | 4 | 0 | 0 |
 
-- **Ti av de tretten oversette målscorerne er fra 1945–1964.** For åtte av de
-  ti står etternavnet i avsnittene piloten beholdt. Navnet er altså oftest
-  ikke borte i OCR-en; det blir ikke knyttet til målet.
-- **Tre kamper med `no_scorers_named` navngir en målscorer.** Utfallet kan
-  ikke leses som at avisa tier om hvem som scoret.
-- **Fire kandidater har OCR-ens stavemåte og ikke avisas:** Neergård for
-  Nedregård, Refenes for Refsnes, Arøe for Årøe og Johanessen for Johannessen.
+Første måling mot fasiten fant 55 av 68. Ti av de tretten oversette var fra
+1945–1964, og årsaken var den samme for nesten alle:
+
+- **Plassforkortelsen foran navnet skjulte det.** Avisene fra den tida skriver
+  «ch. Hågensen», «cl. Finsnes», «ih. Rutgerson» og «i. v. Iversen». Punktumet
+  i forkortelsen fikk navnet til å se ut som første ord i en setning, og første
+  ord i en setning regnes ikke som navn. Navnet ble derfor aldri en kandidat,
+  og Jev ble aldri spurt om det. Samme feil rammet forbokstaven i «H. Ødegård».
+  Navn etter en plassforkortelse eller en forbokstav regnes nå som navn midt i
+  setningen. Det ga ti målscorere til og ingen nye feil.
+- **Ingen kamp med `no_scorers_named` navngir lenger en målscorer.** Før var
+  det tre.
+- **De tre som fortsatt mangler, står alle i kamper som stoppet i
+  `needs_review`:** Steinar Nedregård 13. mai 1962, Bugge-Aarø 6. august 1967
+  (referatet fortsetter fra en annen spalte) og Myrold 22. september 1991.
+- **Seks kandidater har OCR-ens stavemåte og ikke avisas,** blant dem Neergård
+  for Nedregård, Refenes for Refsnes, Toiås for Tolås og Odegård for Ødegård.
   Piloten fant rett mann, men navnet kan ikke skrives av uten faksimilen.
 - **Fornavn alene regnes som feil.** «Kjell» 3. juni 1962 kan være Iversen
   eller Lutentun, som begge scoret.
 - **Selvmål.** 30. juli 1989 skjøt Rekdal, og en motspiller styrte ballen i
-  eget mål. Fasiten fører det som selvmål, piloten som Rekdals mål.
-- **Faktaboksen kan føre stillingen feil vei.** 22. september 1991 står
-  Aalesunds ledermål som 1–0 i boksen, selv om Surnadal var hjemmelag. Koden
-  regner målet til hjemmelaget, og Myrold ble oversett.
-- **Den oversette resultatkonflikten** er kampen 14. juni 1964, som ble
-  avbrutt. Piloten fant ingen avsnitt om kampen på siden, enda notisen står
-  der.
+  eget mål. Fasiten fører det som selvmål, piloten som Rekdals mål. Dette og
+  «Kjell» er de to feilene blant kampene som endte som `candidates`.
+- **Faktaboksen 22. september 1991 ble ikke lest i det hele tatt.** Boksen
+  setter minuttet mellom stillingen og navnet, «1-0 (48) Kai Birger Myrold», og
+  det formatet kjente ikke koden. Nå leses det. Boksen fører Aalesunds ledermål
+  som 1–0 selv om Surnadal var hjemmelag, så målet regnes til feil lag, boksen
+  og brødteksten blir uenige, og kampen stopper på `factbox_disagrees`. Det er
+  riktig utfall: et menneske må se på den.
+- **To resultatkonflikter fanges ikke.** Kampen 14. juni 1964 ble avbrutt, og
+  piloten fant ingen avsnitt om den på siden, enda notisen står der. Kampen
+  14. august 1955 hadde samme sluttresultat i avisa som i arkivet, 2–0; feilen
+  er hjemmelaget, og det spør ikke piloten om. Den stopper likevel på
+  `unsettled_result`.
 - **Tippespalten 29. juni 1999** nevner 13–2 i forbifarten og ble tatt for et
   referat. Den ga ingen kandidater.
+
+Navnene piloten spurte om og la til side, følger nå med i beslutningen som
+`dismissed`. Da kan en oversett målscorer skilles i to slag: navnet ble aldri
+en kandidat, eller Jev svarte lavt på det.
+
+Sunnmørsposten 1915–1934 ble kjørt på nytt etter endringen: 21 av 23
+målscorere funnet og 3 av 27 kandidater feil, mot 22 av 23 og 2 av 27 før.
+Forskjellen ligger i én kamp, Gjøa 1. juni 1925, som stoppet i `needs_review`
+både før og etter. Et feillest navn falt under terskelen, og en ny OCR-variant
+kom over den.
 
 Fasiten bruker to merker. `|` skiller former for samme spiller, og `~` foran
 en form sier at den er OCR-tekstens feillesing. Etternavnet alene regnes som
@@ -353,60 +385,31 @@ samme mann som det fulle navnet, fornavnet alene gjør det ikke.
 
 ## Funn om arkivet
 
-Ingenting av dette er rettet i `data/`. Assistenten har lest sidene i
-faksimile hos Nasjonalbiblioteket, med ett unntak som er merket. Et menneske
-har ikke gjort det.
+Piloten leser avisa uten å stole på arkivets resultat. Det har avdekket feil i
+arkivet som ikke handler om målscorere. Sidene er lest i faksimile hos
+Nasjonalbiblioteket av assistenten, ikke av et menneske.
 
-### Resultater faksimilen motsier
+Funnene, kildene bak dem og hva som er gjort med hvert av dem står i
+[Medlemsbladene kontrollert mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
+I korte trekk:
 
-| Kamp | Arkivet | Faksimilen | Lest i |
-|---|---|---|---|
-| 8. september 1918, AaFK–Sverre | 0–5 | 1–5 (0–0), Flem scoret for Aalesund | Søndmørsposten 9.9.1918 s. 3 |
-| 12. september 1920, AaFK–Rollon | 2–1 | 2–0 (0–0), Ringdal og Johannesen | Søndmørsposten 13.9.1920 s. 4 |
-| 14. august 1955, KFK–AaFK | 2–0 til KFK | Spilt på Aksla stadion, 2–0 til Aalesund | Tidens Krav 15.8.1955 s. 2 |
-| 15. mai 1960, Braatt–AaFK | 1–4 | 2–1 til Braatt | Tidens Krav 16.5.1960 s. 4 |
-| 5. august 1962, Clausenengen–AaFK | 0–1 | 2–4 | Tidens Krav 6.8.1962 s. 5 og medlemsbladet s. 59 |
-| 9. september 1962, Molde–AaFK | 1–1 | 5–1, med Aalesund ført først | Medlemsbladet 1962 s. 59 |
-| 23. september 1962, AaFK–Braatt | 8–0 | 5–1 | Tidens Krav 24.9.1962 s. 5 (bildemodellen) og medlemsbladet s. 59 |
-| 30. september 1962, KFK–AaFK | 4–5 | 1–1 | Tidens Krav 1.10.1962 s. 5 og medlemsbladet s. 59 |
-| 14. juni 1964, AaFK–Braatt | 2–0 | Avbrutt etter første omgang i tåke, 0–0 | Tidens Krav 15.6.1964 s. 10 |
-
-- **1918.** Den forrige versjonen av dette dokumentet skrev «5–1 til
-  Aalesund». Det var feil lest: Sverre vant 5–1. Jubileumsboka fra 1939 sier
-  det samme, og arkivet mangler Aalesunds ene mål.
-- **1955.** Arkivet har både hjemmelag og vinner feil.
-- **1960.** Tre kilder, tre resultater. Medlemsbladet for 1960 fører 1–1 på
-  side 60, Tidens Krav 2–1 til Braatt i både referat og resultatspalte, og
-  arkivet 4–1 til Aalesund. Arkivets resultat har ingen kilde bak seg.
-  Sunnmørsposten, som er stengt herfra, bør avgjøre mellom de to andre.
-- **1962, Molde.** Bare medlemsbladet er lest. Arkivet viser også til
-  Sunnmørsposten 10. september, som ikke kan leses herfra.
-- **1964.** Om arkivets 2–0 er fra omkampen på en annen dato, er ikke
-  undersøkt.
+- **Ti kamper er feil ført, og to uavhengige kilder er enige mot arkivet.**
+  Sju har feil resultat (tre fra 1960, fire fra 1962), to har feil hjemmelag
+  (KFK 14. august og 9. oktober 1955), og én ble aldri spilt (Langevåg
+  25. september 1955, da Aalesund møtte Molde). Kampfilene har fått konflikten
+  ført inn. Selve rettingen venter på unntak fra bevaringsvernet.
+- **Fire kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
+  eller bare én er lest: Sverre 1918, Rollon 1920, Hødd 6. november 1955 og
+  den avbrutte kampen mot Braatt 14. juni 1964.
+- **Medlemsbladet for 1960 er ført inn fra feil side.** Arkivet viser til side
+  69, som er en prosaoppsummering. Resultatlisten står på side 60, og ingen av
+  de seksten påstandene med side 69 som kilde står i bladet.
 
 Kampen mot Sunndal 20. mai 1987 er ikke et avvik. Den endte 0–0, og Sunndal
 vant straffesparkkonkurransen 4–3. Selbak 31. august 1930, der Jev svarte
-0,71 på resultatspørsmålet, er fortsatt ikke kontrollert.
-
-### Medlemsbladene er feil ført inn
-
-Side 59 i medlemsbladet for 1962 er lest på nytt. Av seks høstkamper stemmer
-to med arkivet (Hødd 0–0 og Langevåg 0–2). De fire andre står i tabellen over.
-
-Medlemsbladet for 1960 er verre. Arkivet viser til side 69, men
-resultatlisten står på side 60. Alle de tre seriekampene arkivet har fra 1960
-avviker fra den. Med Aalesunds mål først: Molde 8. mai (arkivet 2–2, bladet
-1–2), Braatt 15. mai (4–1 mot 1–1) og Hødd 22. mai (0–1 mot 0–5). Fila
-`data/source-results/medlemsblad-for-aalesunds-fotb-1960-146a.yaml` har 19
-påstander med side 69 som kilde, og de gjengir ikke det bladet trykker, verken
-motstandere eller resultater.
-
-272 kampfiler viser til et medlemsblad, og 28 medlemsblad har en fil i
-`data/source-results/`. To årganger er kontrollert, og begge var feil. De
-andre bør leses mot faksimile før resultatene derfra regnes som belagt.
-
-Kampen mot Rollon 20. august 1922 er koblet til avisa samme dag, som bare har
-en notis. Referatet står dagen etter.
+0,71 på resultatspørsmålet, er fortsatt ikke kontrollert. Kampen mot Rollon
+20. august 1922 er koblet til avisa samme dag, som bare har en notis.
+Referatet står dagen etter.
 
 ## Begrensninger
 
@@ -417,17 +420,17 @@ en notis. Referatet står dagen etter.
   tekst, én ubekreftet. Faksimilen bekrefter de sju.
 - **To kamper mot samme motstander på én side** skilles ikke av
   avsnittsspørsmålet.
-- **Faktabokser med hull.** Åtte av fjorten bokser ga ikke hel målrekke, og
+- **Faktabokser med hull.** Fem av fjorten bokser ga ikke hel målrekke, og
   brukes da ikke som kontroll. Pause, dommer og tilskuere leses likevel.
 - **Antall mål per spiller leses ikke av Jev.** Faktaboksen gir det når den er
   hel.
 - **Motstanderens målscorere** leses bare fra faktaboksen.
-- **Fasiten er lest av maskiner.** 36 av 65 sider i Tidens Krav har bare
+- **Fasiten er lest av maskiner.** 35 av 65 sider i Tidens Krav har bare
   bildemodellens lesing bak seg, og ingen side er kontrollert av et menneske.
-  På de 13 sidene assistenten kontrollerte, manglet bildemodellen én målscorer.
-- **Navn skrives slik OCR-en leste dem.** Fire av 61 riktige kandidater har en
+  På de 14 sidene assistenten kontrollerte, manglet bildemodellen én målscorer.
+- **Navn skrives slik OCR-en leste dem.** Seks av 73 riktige kandidater har en
   stavemåte avisa ikke bruker.
-- **`candidates` er ikke feilfritt.** I Tidens Krav har 4 av 16 slike kamper en
+- **`candidates` er ikke feilfritt.** I Tidens Krav har 2 av 18 slike kamper en
   feil mot fasiten.
 - **Terskelen fra den forrige piloten gjelder ikke her.** 0,5865 ble kalibrert
   på `jev-1.13.0` for et annet spørsmål.
@@ -516,18 +519,16 @@ gått gjennom det: OCR-former og selvmål måtte føres inn for hånd.
 
 ## Veien videre
 
-1. Les alle medlemsbladenes resultatlister mot faksimile, og rett arkivet der
-   de er feil ført inn. De ni kampene i tabellen over hører med.
-2. La et menneske kontrollere et utvalg av fasiten for Tidens Krav, først de
-   36 sidene bare bildemodellen har lest.
-3. Se på målscorerne fra 1945–1964 som står i teksten uten at piloten knyttet
-   dem til målet. Det er åtte av dem.
-4. Regn ikke faktaboksens stilling til hjemmelaget uten kontroll mot
-   brødteksten.
-5. Kjør de andre avisene i tabellen, og legg til aviser for flere byer.
-6. Bygg spillerstall per sesong. Uten den gir personregisteret ingen forslag
+1. Gjennomfør rettingene i de ti kampene når unntakene fra bevaringsvernet er
+   godkjent. Framgangsmåten står i
+   [Medlemsbladene kontrollert mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
+2. La et menneske kontrollere et utvalg av fasiten for Tidens Krav. De 35
+   sidene bare bildemodellen har lest står i
+   [stikkprøvelista](research/JEV_FASIT_STIKKPROVE_TIDENS_KRAV.md).
+3. Legg til aviser for flere byer, og koble avisnavnene som Nasjonalbiblioteket
+   fører under en annen tittel enn tabellen bruker.
+4. Bygg spillerstall per sesong. Uten den gir personregisteret ingen forslag
    for 1945–1999.
-7. Avgjør om kandidatene skal skrives til et versjonert kandidatlag, slik
+5. Avgjør om kandidatene skal skrives til et versjonert kandidatlag, slik
    NB-discovery gjør, i stedet for bare til `.cache/`.
-8. Kjør Sunnmørsposten 1936–1999 fra en maskin i Norge. Den avgjør også
-   Braatt-kampen i 1960.
+6. Kjør Sunnmørsposten 1936–1999 fra en maskin i Norge.

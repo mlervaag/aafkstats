@@ -27,7 +27,43 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 16.5.1960 s. 4, lest i faksimile: Braatt vant 2–1, i både referat og resultatspalte.'
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1965 s. 15: «ÅFK—Bratt* 1—2».'
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1960 s. 60: «ÅFK—Braatt* 1—1». Raden har trolig byttet resultat med Molde-raden under.'
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
+  - field: away.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 16.5.1960 s. 4.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 15.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1960 s. 60.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []

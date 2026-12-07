@@ -16,6 +16,8 @@
 | [Medlemsblad](MEDLEMSBLAD_INNHOSTING.md) | Kildeprofil og spesialregler for AaFK Medlemsblad |
 | [Jev-pilot for avis-OCR](JEV_NEWSPAPER_PILOT.md) | Hvordan Jev evalueres og kan brukes til å rangere NB-discovery uten å forkaste kilder |
 | [Jev-pilot for kampreferater](JEV_REFERAT_PILOT.md) | Om Jev kan lese målscorere ut av avisreferater, også i motstanderens avis, og hvor koden stopper den |
+| [Stikkprøve av fasiten for Tidens Krav](research/JEV_FASIT_STIKKPROVE_TIDENS_KRAV.md) | Hvilke 35 fasitsider et menneske bør kontrollere, og hvordan |
+| [Medlemsbladene kontrollert mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md) | Hvilke kamper og kildepåstander som er feil ført, hvordan det skjedde, og hvordan de rettes |
 | [Review-mal for kilde](data/HISTORISK_KILDE_REVIEW_TEMPLATE.md) | Standardmal for enkeltkilde-review |
 | [Batchrapport-mal](data/HISTORISK_KILDE_BATCH_TEMPLATE.md) | Standardmal for flerårige samlerapporter |
 

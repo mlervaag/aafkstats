@@ -40,7 +40,22 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.clubId
+    values:
+      - value: langevag
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, bygd på OCR av Sunnmørsposten. Faksimilen er ikke lest.
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 26.9.1955 s. 2, lest i faksimile: Aalesund tapte 0–1 for Molde på Aksla 25. september. Samme dag vant Langevåg 2–0 over Træff i Molde.'
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1965 s. 14: «ÅFK—Molde 0—1» blant høstens seriekamper. Bladets sju høstresultater gir 7–12 i mål, som i avisens tabell.'
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet. Aalesund spilte ikke mot Langevåg denne dagen. Resultatet 2–0 er Langevågs kamp mot Træff. Den riktige kampen er ført som 1955-09-25-aalesunds-fk-molde-fk.
 tags: []
 aliases: {}
 manual: []

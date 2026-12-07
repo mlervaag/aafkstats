@@ -1,0 +1,24 @@
+id: aafk-braatt-avbrutt-1964-06-14
+status: open
+category: match
+claim: Kampen mellom AaFK og Braatt 14. juni 1964 ble avbrutt, og 2–0 er fra omkampen.
+question: Ble 2–0-seieren over Braatt i 1964 spilt på en annen dato enn 14. juni?
+context: Arkivet fører 2–0 på 14. juni. Datoen er fra terminlisten i medlemsbladet, resultatet fra sesongoversikten, som ikke har datoer. Tidens Krav 15. juni skriver at kampen ble avbrutt etter første omgang på grunn av tåke, på 0–0.
+whyItMatters: Hvis 2–0 er fra omkampen, står kampen på feil dato, og den avbrutte kampen mangler.
+yesMeaning: En kilde daterer omkampen. Arkivet får da to kamper, den avbrutte 14. juni og 2–0 på den nye datoen.
+noMeaning: En kilde viser at kampen 14. juni ble spilt ferdig og endte 2–0.
+inconclusiveMeaning: Omkampens dato er ikke funnet, og kampen blir stående med konflikten synlig.
+instructions:
+  - Les notisen i Tidens Krav 15. juni 1964, side 10.
+  - Let etter omkampen mot Braatt i avisene fra resten av juni og fra august 1964.
+  - Oppgi avis, dato og side for omkampen.
+target: { type: match, id: 1964-06-14-aalesunds-fk-braatt, field: date }
+sources:
+  - { providerId: nasjonalbiblioteket, page: "10", role: supports, note: "Tidens Krav 15. juni 1964, lest i faksimile av en assistent: avbrutt i tåke på 0–0." }
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1964-9418, page: "48", role: context, note: Sesongoversikten fører 2–0 uten dato. }
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1964-9418, page: "20", role: context, note: Terminlisten har 14. juni. }
+  - { sourceId: sunnmorsposten-19640615-7f97181e379880fafaaf1a3f713c6755, page: "2", role: independent_wanted, note: Sunnmørsposten dagen etter er ikke lest. }
+searchHint: Sunnmørsposten og Tidens Krav sommeren 1964. Sunnmørsposten etter 1935 kan bare leses fra norske nett.
+estimatedMinutes: 20
+priority: 55
+publishedAt: 2026-12-07

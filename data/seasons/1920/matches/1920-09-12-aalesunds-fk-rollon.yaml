@@ -44,3 +44,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: NFF-årboka 1920 s. 100. Medlemsbladet 1965 s. 8 fører også 2–1.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: 'Søndmørsposten 13.9.1920 s. 4, lest i faksimile: 2–0 (0–0), mål av Ringdal og Johannesen.'
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Avisen fra dagen etter og de to senere oversiktene er uenige. Se verifiseringssaken aafk-rollon-resultat-1920-09-12.
