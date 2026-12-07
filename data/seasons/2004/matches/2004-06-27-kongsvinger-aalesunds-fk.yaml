@@ -20,7 +20,7 @@ neutralVenue: false
 attendance: 1743
 referee: Jon E. Skjervold
 events:
-  - minute: 21
+  - minute: 23
     type: goal
     team: away
     player: Joakim Austnes
@@ -96,6 +96,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-06-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/39d0647171ebd2832dd1efcc96b41b37?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Glåmdalen 2004-06-28, side 16, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttet. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -104,7 +110,25 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 21
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 28. juni 2004, side 32.
+      - value: 23
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 28. juni 2004, side 17.
+      - value: 23
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Glåmdalen 28. juni 2004, side 16.
+    resolved: true
+    chosen: 23
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Glåmdalen har 23. minutt, Dagsavisen 21.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-06-27-kongsvinger-aalesunds-fk

@@ -23,7 +23,7 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
-  - minute: 53
+  - minute: 51
     type: goal
     team: away
     player: Morten Moldskred
@@ -97,9 +97,33 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-10-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e624f89abb420f0c68dabf9ff207fbaa?page=12
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Ringerikes Blad 2004-10-18, side 13, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 53
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 18. oktober 2004, side 32.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 18. oktober 2004, side 17.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 18. oktober 2004, side 13.
+    resolved: true
+    chosen: 51
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 51. minutt, Dagsavisen 53.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-17-honefoss-aalesunds-fk
