@@ -10,17 +10,82 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: bodo-glimt
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 9955
 referee: Svein Oddvar Moen
-events: []
-externalReports: []
+events:
+  - minute: 34
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 55
+    type: substitution
+    team: away
+    player: Thomas Jakobsen
+    playerOff: Stig Johansen
+  - minute: 62
+    type: goal
+    team: away
+    player: Trond Olsen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Dag Roar Ørsal
+  - minute: 75
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Tor Hogne Aarøy
+  - minute: 89
+    type: substitution
+    team: away
+    player: Dritan Stafsula
+    playerOff: Trond Olsen
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Haraldur Gudmundsson
+      - Joakim Alexandersson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Joakim Austnes
+  away:
+    formation: 4-3-3
+    starters:
+      - Jonas Kolstad
+      - Håvard Halvorsen
+      - Even Iversen
+      - Cato Hansen
+      - Ruben Imingen
+      - Runar Berg
+      - Olav Råstad
+      - Tom Høgli
+      - Stig Johansen
+      - Håvard Sakariassen
+      - Trond Olsen
+    subs:
+      - Thomas Jakobsen
+      - Dritan Stafsula
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/606b9c14589decd596518ab75df60dee?page=19
+    date: 2006-07-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -42,6 +107,17 @@ providers:
       - attendance
       - referee
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-07-10, side 24. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/606b9c14589decd596518ab75df60dee?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-07-10, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

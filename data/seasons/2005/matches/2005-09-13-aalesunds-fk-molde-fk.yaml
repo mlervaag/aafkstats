@@ -40,7 +40,46 @@ events:
     type: goal
     team: away
     player: Madio Konate
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Stian Johnsen
+      - Eirik Hoseth
+      - Lasse Olsen
+    subs:
+      - Bechara Oliveira
+      - Tor Hogne Aarøy
+      - Eamon Zayed
+  away:
+    formation: 4-4-2
+    starters:
+      - Knut Dørum Lillebakk
+      - Trond Strande
+      - Marcus Andreasson
+      - Petter Christian Singsaas
+      - Øyvind Gjerde
+      - John Andreas Husøy
+      - Petter Rudi
+      - Daniel Berg Hestad
+      - Tommy Eide Møster
+      - Stian Ohr
+      - Rob Friend
+    subs:
+      - Matej Mavric
+      - Toni Kallio
+      - Madio Konate
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6f252bc5af389a3cd518a0e5b08faa2c?page=19
+    date: 2005-09-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -70,6 +109,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f252bc5af389a3cd518a0e5b08faa2c?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-09-14, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

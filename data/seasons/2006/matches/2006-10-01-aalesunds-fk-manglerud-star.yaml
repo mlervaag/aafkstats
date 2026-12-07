@@ -28,7 +28,46 @@ events:
     type: goal
     team: home
     player: Amund Skiri
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Dedé Anderson
+    subs:
+      - Lasse Olsen
+      - Christian Negouai
+      - Kabba Samura
+  away:
+    formation: 4-4-2
+    starters:
+      - Kjell Petter Opheim
+      - Lars Sandbu
+      - Vadim Demidov
+      - Lorenzo Caroprese
+      - Alpha Nyan
+      - Christoffer Dahl
+      - Aleksander Midtsian
+      - Mike Dumboya
+      - Morten Enge
+      - Thomas Sørum
+      - Carl-Erik Torp
+    subs:
+      - Marius Ulekleive
+      - Boye Sørensen
+      - Christian Torp
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0d76040ef4bd2799ae1f45c5c16cd585?page=19
+    date: 2006-10-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -53,6 +92,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-02, side 23. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0d76040ef4bd2799ae1f45c5c16cd585?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-10-02, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

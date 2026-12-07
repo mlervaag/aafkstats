@@ -16,4 +16,75 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: events[1]
+    change: remove
+    reason: >
+      Holms mål sto i 65. minutt, lest av Dagsavisen 26. april 2004, side 32. Sunnmørsposten
+      (side 17) og Drammens Tidende (side 31) samme dag har 66. minutt. Målet føres på nytt i
+      66. minutt og ellers uendret.
+  - entity: match
+    id: 2004-05-31-aalesunds-fk-vard-haugesund
+    path: events[1]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 27. minutt, lest av Dagsavisen 1. juni 2004, side 36.
+      Sunnmørsposten (side 17) og Haugesunds Avis (side 29) samme dag har 28. minutt. Målet
+      føres på nytt i 28. minutt og ellers uendret.
+  - entity: match
+    id: 2004-06-27-kongsvinger-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Austnes' mål sto i 21. minutt, lest av Dagsavisen 28. juni 2004, side 32. Sunnmørsposten
+      (side 17) og Glåmdalen (side 16) samme dag har 23. minutt. Målet føres på nytt i 23.
+      minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Oyugas mål ble flyttet fra 52. til 51. minutt i #323 etter Sunnmørsposten og Jærbladet.
+      Rogalands Avis 4. oktober 2004, side 27, har 52 som Dagsavisen, så det står to mot to.
+      Målet føres tilbake i 52. minutt, verdien som sto der først.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Austnes' første mål sto i 85. minutt etter Dagsavisen 4. oktober 2004. Sunnmørsposten
+      (side 17) og Rogalands Avis (side 27) samme dag har 84. minutt, Jærbladet 83. Målet
+      føres på nytt i 84. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om Oyugas minutt sto som avgjort for 51. minutt. Med Rogalands Avis står det
+      to mot to, og konflikten føres på nytt som uavgjort med alle fire avisene.
+  - entity: match
+    id: 2004-10-17-honefoss-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 53. minutt, lest av Dagsavisen 18. oktober 2004, side 32.
+      Sunnmørsposten (side 17) og Ringerikes Blad (side 13) samme dag har 51. minutt. Målet
+      føres på nytt i 51. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet ble ført på «John André Fredriksen» i #323 etter Sunnmørsposten, som også er
+      kilden til laguttaket. Dagsavisen og Moss Avis (side 16) 1. november 2004 skriver Jon
+      André, Moss Avis med bindestrek. Målet føres tilbake på Jon André Fredriksen og ellers
+      uendret.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: lineups/home/subs[2]
+    change: remove
+    reason: >
+      Innbytteren sto som «John André Fredriksen» etter Sunnmørsposten. Dagsavisen og Moss
+      Avis skriver Jon André. Navnet føres som Jon André Fredriksen, likt med målet.

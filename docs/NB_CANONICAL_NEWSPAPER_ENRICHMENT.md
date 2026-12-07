@@ -79,6 +79,19 @@ spillerbørsen og motstanderens i boksen:
   og begge laguttakene er hentet derfra. Boksen kan stå på en annen side enn referatet,
   og et treff på «Dommer» kan høre til en annen kamp. Les derfor kamptittelen i boksen
   før noe føres.
+- 2005: boksen gir resultat og pause, bane, tilskuere, målrekka med minutt, målsjanser,
+  dommer med klubb, gule og røde kort, og motstanderens lag med formasjon («LILLESTRØM
+  (4-2-1-3)»). Tilleggstid står i målrekka som «90+1». AaFKs lag står i spillerbørsen
+  som før, med innbytterne på egne rader («Inn 87. minutt for Ekeberg»). Står det «inn
+  for dos Santos etter 85 minutter», føres 85, fordi avisa bruker uttrykket slik hele
+  sesongen. Cupkampene har ingen spillerbørs. Der gir boksen begge lagene, eller bare
+  det ene.
+- 2006: spillerbørsen er et bildegalleri med to bilder i bredden, øverst i venstre spalte,
+  og står ofte på siden før faktaboksen. Innbytterne har egne ruter, som regel med minutt
+  og hvem de erstattet («Inn for Olsen i 72. min.»). Mangler minuttet, føres innbyttet
+  uten. Boksen gir motstanderens lag med formasjon og innbyttere i parentes. Mot Hødd har
+  begge lagene egen spillerbørs, og Hødds laguttak er hentet derfra. NB stenger en utgave
+  i to timer etter at den er vist. Les derfor boksen og spillerbørsen i samme besøk.
 - 2007: AaFKs lag står i spillerbørsen, oftest på nabosiden til referatet, og
   motstanderens i boksen med formasjon og innbyttere. Børsen sier med egne ord når
   innbytterne kom inn og for hvem. «Til 2. omgang» eller «fikk bare en omgang» gir 46. Kom to
@@ -109,8 +122,9 @@ listet. En berikelse oppretter ikke baner.
 
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
 fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 kamper)
-i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2007 er lest med alle
-30 kamper i Tippeligaen og NM. For Velledalen/Ringen–AaFK
+i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
+med alle 30 kamper i Tippeligaen og NM, og 2006 med alle 34 i 1. divisjon og NM. For
+Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

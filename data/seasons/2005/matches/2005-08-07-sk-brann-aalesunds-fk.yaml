@@ -19,8 +19,44 @@ venueId: brann-stadion
 neutralVenue: false
 attendance: 13664
 referee: Espen Berntsen
-events: []
-externalReports: []
+events:
+  - minute: 59
+    type: substitution
+    team: away
+    player: Bjørn Erik Melland
+    playerOff: Gustave Bahoken
+  - minute: 61
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Abdoulaye M'Baye
+  - minute: 76
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Herman Ekeberg
+lineups:
+  away:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Abdoulaye M'Baye
+    subs:
+      - Bjørn Erik Melland
+      - Lasse Olsen
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/77cd8016d0830cd9584799841cd15774?page=16
+    date: 2005-08-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -47,6 +83,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/77cd8016d0830cd9584799841cd15774?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-08-08, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

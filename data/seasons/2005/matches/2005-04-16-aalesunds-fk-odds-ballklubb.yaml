@@ -28,7 +28,45 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Rune Johansen
+      - Stian Johnsen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Morten Moldskred
+      - Lasse Olsen
+      - Abdoulaye M'Baye
+  away:
+    formation: 4-3-3
+    starters:
+      - Erik Holtan
+      - Bent Inge Johnsen
+      - Pelle Nilsson
+      - Jan Frode Nornes
+      - Torjus Hansén
+      - Jan Tore Amundsen
+      - Somen A. Tchoyi
+      - Christian Flindt Bjerg
+      - Trond Viggo Toresen
+      - Olivier Occean
+      - Espen Hoff
+    subs:
+      - Sebastian Henriksson
+      - Fernando De Ornelas
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5f7fa8300fec9987758c37d8e3248632?page=16
+    date: 2005-04-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -55,6 +93,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f7fa8300fec9987758c37d8e3248632?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-04-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:

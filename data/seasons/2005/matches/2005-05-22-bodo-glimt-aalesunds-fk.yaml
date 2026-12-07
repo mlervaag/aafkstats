@@ -19,8 +19,71 @@ venueId: aspmyra-stadion
 neutralVenue: false
 attendance: 4224
 referee: Svein-Erik Edvartsen
-events: []
-externalReports: []
+events:
+  - minute: 46
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 52
+    type: substitution
+    team: away
+    player: Abdoulaye M'Baye
+    playerOff: Rune Johansen
+  - minute: 74
+    type: substitution
+    team: home
+    player: Per Ivar Steinbakk
+    playerOff: Christian Berg
+  - minute: 76
+    type: substitution
+    team: home
+    player: Aasmund Bjørkan
+    playerOff: Trond Olsen
+  - minute: 81
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Tor Hogne Aarøy
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Tor Egil Horn
+      - Kristoffer Paulsen
+      - Håvard Halvorsen
+      - Fredrik Kjølner
+      - Vegard Sannes
+      - Christian Berg
+      - Olav Råstad
+      - Stig Arild Råket
+      - Trond Fredrik Ludvigsen
+      - Håvard Sakariassen
+      - Trond Olsen
+    subs:
+      - Per Ivar Steinbakk
+      - Aasmund Bjørkan
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Haraldur Gudmundsson
+      - Peter Werni
+      - Marius Aam
+      - Rune Johansen
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+    subs:
+      - Eirik Hoseth
+      - Abdoulaye M'Baye
+      - Paulo dos Santos
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d3773628a57a112c77486044935e3194?page=16
+    date: 2005-05-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -47,6 +110,15 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3773628a57a112c77486044935e3194?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-23, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

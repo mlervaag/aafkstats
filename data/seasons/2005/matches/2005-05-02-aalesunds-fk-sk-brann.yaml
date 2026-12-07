@@ -36,7 +36,46 @@ events:
     type: goal
     team: away
     player: Bengt Sæternes
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Stian Johnsen
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Lasse Olsen
+      - Thomas Pedersen
+  away:
+    formation: 4-4-2
+    starters:
+      - Håkon Andre Opdal
+      - Cato Guntveit
+      - Olafur Örn Bjarnason
+      - Ragnvald Soma
+      - Erlend Hanstveit
+      - Charlie Miller
+      - Paul Scharner
+      - Martin Andresen
+      - Raymond Kvisvik
+      - Bengt Sæternes
+      - Robbie Winters
+    subs:
+      - Tom Sanne
+      - Kristjan Örn Sigurdsson
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0355a8516b30173020b0ff0adc146d22?page=18
+    date: 2005-05-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -66,9 +105,27 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0355a8516b30173020b0ff0adc146d22?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-03, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Roy Helge Olsen
+        providerId: wikipedia
+      - value: Kjell Alseth
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-05-02-aalesunds-fk-brann

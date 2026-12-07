@@ -32,7 +32,44 @@ events:
     type: goal
     team: home
     player: Haraldur Gudmundsson
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Christian Steen
+      - Gustave Bahoken
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Morten Moldskred
+      - Paulo dos Santos
+      - Lasse Olsen
+    subs:
+      - Erlend Holm
+      - Tor Hogne Aarøy
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Christer Basma
+      - Vidar Riseth
+      - Alejandro Lago
+      - Mikael Dorsin
+      - Roar Strand
+      - Jan Gunnar Solli
+      - Sebastian Eguren
+      - Alexander Ødegaard
+      - Thorstein Helstad
+      - Øyvind Storflor
+    subs:
+      - Daniel Braaten
+      - Fredrik Winsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3c9d3f46878da780fdcacdc5de5f5786?page=14
+    date: 2005-07-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -62,6 +99,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3c9d3f46878da780fdcacdc5de5f5786?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-07-25, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/e52c9ee1bfc1caa8998ecbd9776968e1?page=30
     retrievedAt: 2026-12-07
