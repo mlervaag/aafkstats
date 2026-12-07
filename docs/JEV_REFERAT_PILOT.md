@@ -207,10 +207,10 @@ Med `--newspaper` gjør piloten dette for hver kamp:
 
 Avisene piloten kjenner står i `OPPONENT_NEWSPAPERS` i
 `packages/ingest/src/adapters/nb-newspaper-issues.ts`, med klubbene fra avisas
-område og kampen der det er kontrollert at avisa har eget referat. Bare
-Tidens Krav er kjørt i sin helhet. Moss Dagblad, Moss Avis, Halden
-Arbeiderblad, Fredriksstad Blad og Nordlandsposten er kontrollert på én kamp
-hver.
+område og kampen der det er kontrollert at avisa har eget referat. Alle seks
+er kjørt i sin helhet, se resultatene for
+[Tidens Krav](#resultat-tidens-krav-19451999) og for
+[de fem avisene fra andre byer](#resultat-fem-aviser-fra-andre-byer).
 
 Klubbene i arkivet har ikke noe stedsfelt. Hvilken avis som hører til hvilken
 klubb, står derfor i tabellen og ikke i `data/`.
@@ -286,6 +286,70 @@ Tilskuertallet avviker 20. juni 1984 (avisa 800, arkivet 500) og 11. august
 
 Første kjøring brukte 2,06 millioner tokens, som er under ti cent. Den andre
 trengte 45 nye kall og 0,35 millioner tokens; resten kom fra lagrede svar.
+
+## Resultat: fem aviser fra andre byer
+
+Desember 2026. Moss Dagblad, Moss Avis, Halden Arbeiderblad, Fredriksstad Blad
+og Nordlandsposten er kjørt for alle kampene mot klubbene fra avisenes område.
+Tallene er ikke målt mot noen fasit. Ingen av sidene er lest i faksimile.
+
+| Avis | Kamper | Kandidater | Til gjennomgang | Ingen målscorer navngitt | Ikke lest |
+|---|---|---|---|---|---|
+| Moss Dagblad | 10 | 1 | 1 | 7 | 1 |
+| Moss Avis | 10 | 2 | 2 | 6 | 0 |
+| Halden Arbeiderblad | 2 | 1 | 1 | 0 | 0 |
+| Fredriksstad Blad | 4 | 1 | 1 | 2 | 0 |
+| Nordlandsposten | 11 | 5 | 4 | 1 | 1 |
+| **Alle** | **37** | **10** | **9** | **16** | **2** |
+
+De to som ikke ble lest: Moss Dagblad har ingen åpen utgave etter kampen
+7. juli 1953, og Nordlandsposten 5. juli 1948 har ingen avsnitt Jev kjenner
+igjen som referat. Kjøringene brukte 183 kall og 1,2 millioner tokens inn.
+
+Arkivet har ingen målscorere for noen av de 17 kampene der avisene navngir
+en. Navnene piloten fant:
+
+| Kamp | Avis | Navn |
+|---|---|---|
+| 13.9.1936, Torp | Fredriksstad Blad | Til gjennomgang, ingen over terskelen |
+| 9.7.1946, Kvik Halden | Halden Arbeiderblad | Smith |
+| 10.6.1951, Kvik Halden | Halden Arbeiderblad | Ole Walderhaug, Thor Refsnes (til gjennomgang, OCR-varianter) |
+| 1.8.1971, Bodø/Glimt | Nordlandsposten | Arnulf Klausen |
+| 11.5.1974, Moss | Begge Moss-avisene | Kjell Bjørn Røssevold (til gjennomgang i begge) |
+| 16.5.1976, Moss | Moss Avis | Hans Akslen (til gjennomgang) |
+| 16.4.1979, Bodø/Glimt | Nordlandsposten | Reidar Vågnes, Bjørn Andersen |
+| 9.10.1983, Bodø/Glimt | Nordlandsposten | Erik Fosse, Frode Furseth (til gjennomgang, faktaboksen er enig) |
+| 28.4.1985, Grand Bodø | Nordlandsposten | Stig Kavli |
+| 4.8.1985, Grand Bodø | Nordlandsposten | Tore Krogstad, Jan Erik Sørnes (til gjennomgang, faktaboksen er uenig med arkivet) |
+| 29.6.1986, Grand Bodø | Nordlandsposten | Tore Brogstad |
+| 12.10.1986, Grand Bodø | Nordlandsposten | Erling Ytterland, Arild Holm, Roth (til gjennomgang) |
+| 13.6.1987, Bodø/Glimt | Nordlandsposten | Rune Ulvestad, Erling Ytterland (til gjennomgang, faktaboksen er uenig med arkivet) |
+| 12.9.1987, Bodø/Glimt | Nordlandsposten | Tore Brokstad, Einar A. Roth, Erling Ytterland |
+| 9.7.1989, Fredrikstad | Fredriksstad Blad | Rune Sunde |
+| 15.8.1993, Moss | Moss Avis | Bjarte Skuseth |
+| 9.7.1995, Moss | Begge Moss-avisene | Kai Birger Myrvold |
+
+Det piloten lærte av disse avisene:
+
+- **To aviser fra samme by kontrollerer hverandre.** Moss Dagblad og Moss Avis
+  navngir samme målscorer i de to kampene begge har navn fra. Moss Avis
+  navngir i tillegg to som Moss Dagblad ikke har.
+- **Motstanderens avis navngir sjeldnere Aalesunds målscorere jo lenger unna
+  den ligger.** Moss-avisene navngir noen i 4 av 10 kamper, Nordlandsposten i
+  9 av 11. Bodø-avisa trykker faktaboks fra 1983. Moss-avisene skriver om
+  hjemmelaget.
+- **Faktaboksen i Moss Avis leses ikke.** Den skriver «Mål: 1-3 Bjarte
+  Skuseth (75)» uten overskriften med resultat og pausestilling som
+  faktaboksleseren krever. Navnet ble funnet i brødteksten i stedet.
+- **Bynavnet fulgte med navnet.** Fredriksstad Blad skriver «Rune Sunde,
+  Ålesunds», og OCR-en mister ringen over Å-en. Kandidaten ble «Rune Sunde
+  Alesunds». «Alesund» og «Alesunds» regnes nå ikke som navn.
+- **Samme mann har flere skrivemåter.** Brogstad, Brokstad og Krogstad er
+  trolig én spiller, lest på tre måter over tre sesonger. Uten spillerstall
+  kan ikke piloten slå dem sammen.
+
+To faktabokser er uenige med arkivets resultat, 4. august 1985 og 13. juni
+1987. De er ikke lest i faksimile.
 
 ## Fasit fra faksimile
 
@@ -393,17 +457,23 @@ Funnene, kildene bak dem og hva som er gjort med hvert av dem står i
 [Medlemsbladene kontrollert mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
 I korte trekk:
 
-- **Ti kamper er feil ført, og to uavhengige kilder er enige mot arkivet.**
-  Sju har feil resultat (tre fra 1960, fire fra 1962), to har feil hjemmelag
-  (KFK 14. august og 9. oktober 1955), og én ble aldri spilt (Langevåg
-  25. september 1955, da Aalesund møtte Molde). Kampfilene har fått konflikten
-  ført inn. Selve rettingen venter på unntak fra bevaringsvernet.
-- **Fire kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
-  eller bare én er lest: Sverre 1918, Rollon 1920, Hødd 6. november 1955 og
-  den avbrutte kampen mot Braatt 14. juni 1964.
+- **Elleve kamper er feil ført, og to uavhengige kilder er enige mot
+  arkivet.** Sju har feil resultat (tre fra 1960, fire fra 1962), to har feil
+  hjemmelag (KFK 14. august og 9. oktober 1955), én ble aldri spilt (Langevåg
+  25. september 1955, da Aalesund møtte Molde), og én har feil dato, resultat
+  og lag (Tatran Presov 1959). Kampfilene har fått konflikten ført inn. Selve
+  rettingen venter på unntak fra bevaringsvernet.
+- **Fem kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
+  eller bare én er lest: Sverre 1918, Rollon 1920, Hødd 6. november 1955,
+  datoen for Westbahn Linz-kampen i 1957 og den avbrutte kampen mot Braatt
+  14. juni 1964.
 - **Medlemsbladet for 1960 er ført inn fra feil side.** Arkivet viser til side
   69, som er en prosaoppsummering. Resultatlisten står på side 60, og ingen av
   de seksten påstandene med side 69 som kilde står i bladet.
+- **Medlemsbladet for 1959 er ført inn med feil tall.** Fjorten av tjueni
+  rader fra resultatlisten har et annet resultat i arkivet enn i bladet.
+- **To lagoppstillinger står ikke i kilden de viser til,** mot Westbahn Linz
+  i 1957 og Tatran Presov i 1959.
 
 Kampen mot Sunndal 20. mai 1987 er ikke et avvik. Den endte 0–0, og Sunndal
 vant straffesparkkonkurransen 4–3. Selbak 31. august 1930, der Jev svarte
@@ -432,6 +502,10 @@ Referatet står dagen etter.
   stavemåte avisa ikke bruker.
 - **`candidates` er ikke feilfritt.** I Tidens Krav har 2 av 18 slike kamper en
   feil mot fasiten.
+- **De fem avisene fra andre byer er ikke målt.** Det finnes ingen fasit for
+  dem, og ingen av sidene er lest i faksimile.
+- **Faktaboksen må ha overskrift med resultat og pausestilling.** Bokser uten
+  den, som i Moss Avis, leses ikke.
 - **Terskelen fra den forrige piloten gjelder ikke her.** 0,5865 ble kalibrert
   på `jev-1.13.0` for et annet spørsmål.
 
@@ -519,16 +593,20 @@ gått gjennom det: OCR-former og selvmål måtte føres inn for hånd.
 
 ## Veien videre
 
-1. Gjennomfør rettingene i de ti kampene når unntakene fra bevaringsvernet er
-   godkjent. Framgangsmåten står i
+1. Gjennomfør rettingene i de elleve kampene og de to lagoppstillingene når
+   unntakene fra bevaringsvernet er godkjent. Framgangsmåten står i
    [Medlemsbladene kontrollert mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
 2. La et menneske kontrollere et utvalg av fasiten for Tidens Krav. De 35
    sidene bare bildemodellen har lest står i
    [stikkprøvelista](research/JEV_FASIT_STIKKPROVE_TIDENS_KRAV.md).
-3. Legg til aviser for flere byer, og koble avisnavnene som Nasjonalbiblioteket
-   fører under en annen tittel enn tabellen bruker.
-4. Bygg spillerstall per sesong. Uten den gir personregisteret ingen forslag
-   for 1945–1999.
-5. Avgjør om kandidatene skal skrives til et versjonert kandidatlag, slik
+3. Les sidene bak de ti kandidatene fra de fem andre avisene i faksimile, og
+   de to faktaboksene som er uenige med arkivet (4. august 1985 og 13. juni
+   1987).
+4. Lær faktaboksleseren formatet i Moss Avis, og legg til aviser for flere
+   byer.
+5. Bygg spillerstall per sesong. Uten den gir personregisteret ingen forslag
+   for 1945–1999, og skrivemåter som Brogstad, Brokstad og Krogstad blir ikke
+   slått sammen.
+6. Avgjør om kandidatene skal skrives til et versjonert kandidatlag, slik
    NB-discovery gjør, i stedet for bare til `.cache/`.
-6. Kjør Sunnmørsposten 1936–1999 fra en maskin i Norge.
+7. Kjør Sunnmørsposten 1936–1999 fra en maskin i Norge.

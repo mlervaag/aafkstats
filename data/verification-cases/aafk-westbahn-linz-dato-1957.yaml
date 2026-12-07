@@ -1,0 +1,23 @@
+id: aafk-westbahn-linz-dato-1957
+status: open
+category: match
+claim: Kampen mellom AaFK og Westbahn Linz i 1957 ble spilt 28. juli.
+question: Ble kampen mot Westbahn Linz på Aksla stadion spilt 28. juli 1957?
+context: Arkivet fører 28. juli med medlemsbladet for 1957 som kilde. Bladet skriver bare at kampen ble spilt «i sommer». Tidens Krav melder at laget spilte i Bodø 17. juli og i Harstad 19. juli, og Sunnmørsposten og Sunnmøre Arbeideravis nevner laget 24. juli.
+whyItMatters: Datoen står ikke i kilden arkivet viser til, og avisene tyder på at kampen ble spilt tidligere i uka.
+yesMeaning: En avis daterer kampen til 28. juli, og datoen blir stående med avisen som kilde.
+noMeaning: En avis daterer kampen til en annen dag. Kampen flyttes dit.
+inconclusiveMeaning: Datoen er ikke funnet, og kampen blir stående med konflikten synlig.
+instructions:
+  - Les Sunnmørsposten 24. juli 1957 og let etter referatet fra kampen mot Westbahn Linz.
+  - Oppgi avis, dato og side, og hvilken dag kampen ble spilt.
+  - Kontroller samtidig resultatet, 0–1, og laget mot medlemsbladet.
+target: { type: match, id: 1957-07-28-aalesunds-fk-westbahn-linz, field: date }
+sources:
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1957-7672, page: "44", role: context, note: "Referatet, lest i faksimile: 0–1, 2 500 tilskuere og laget, men ingen dato." }
+  - { providerId: nasjonalbiblioteket, role: context, note: "Tidens Krav 19. og 20. juli 1957: Westbahn Linz spilte i Bodø 17. juli og i Harstad 19. juli." }
+  - { providerId: nasjonalbiblioteket, role: independent_wanted, note: Sunnmørsposten og Sunnmøre Arbeideravis 24. juli 1957 nevner laget og er ikke lest. }
+searchHint: Sunnmørsposten og Sunnmøre Arbeideravis 20.–29. juli 1957. Begge kan bare leses fra norske nett.
+estimatedMinutes: 15
+priority: 50
+publishedAt: 2026-12-07

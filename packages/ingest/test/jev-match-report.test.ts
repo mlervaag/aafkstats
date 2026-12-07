@@ -193,6 +193,12 @@ describe("navn som kandidater", () => {
     expect(nameCandidates(report, ["Aalesund"]).map((entry) => entry.name)).toEqual(["Kavli"]);
   });
 
+  it("tar ikke bynavnet med i mannens navn når OCR-en har mistet ringen over Å-en", () => {
+    // Fredriksstad Blad 10. juli 1989: «Rune Sunde Alesunds» ble én kandidat.
+    const report = "Kampens eneste mål kom ved Rune Sunde. Alesunds forsvar holdt unna resten av kampen, og Sunde Alesunds beste mann.";
+    expect(nameCandidates(report, ["Aalesund"]).map((entry) => entry.name)).toEqual(["Rune Sunde"]);
+  });
+
   it("teller navn som kan være samme mann som én", () => {
     expect(fewestPeople(["Bobo Aam", "John H. Aam", "Stig Kavli"])).toBe(2);
     expect(fewestPeople(["Hollevik", "Jørgen", "Langva"])).toBe(3);

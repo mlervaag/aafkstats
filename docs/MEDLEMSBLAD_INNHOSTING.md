@@ -92,6 +92,11 @@ Medlemsbladet for 1960 ble ført inn fra oppsummeringen på side 69, mens
 resultatlisten står på side 60. Seksten påstander sto ikke i bladet, se
 [kontrollen mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
 
+Det samme gjelder dato, pausestilling, tilskuertall og lag. Kampene mot
+Westbahn Linz i 1957 og Tatran Presov i 1959 fikk lagoppstillinger som ikke
+står i bladet, og den siste også dato og resultat. Et felt uten dekning på
+siden skal stå tomt.
+
 Kjør `pnpm research:source-results-ocr-check` etter en innhøsting. Verktøyet
 holder hver påstand opp mot OCR-teksten på siden og lister dem som ikke står
 der med motstander og resultat på samme linje. De skal leses i faksimile før

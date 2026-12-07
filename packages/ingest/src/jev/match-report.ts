@@ -181,7 +181,8 @@ export function relevantBlocks(blocks: NewspaperBlock[], nouls: Map<string, numb
 
 /** Ord som begynner med stor bokstav uten å være et personnavn. */
 const NOT_A_NAME = new Set([
-  "aalesund", "ålesund", "ålesunds", "aales", "åles", "aal", "ål", "aafk", "afk", "åfk", "norge", "norges", "norgesmesterskapet", "kristiania", "oslo",
+  // «alesund» er Ålesund slik OCR-en leser det når ringen over Å-en faller bort.
+  "aalesund", "ålesund", "ålesunds", "alesund", "alesunds", "aales", "åles", "aal", "ål", "aafk", "afk", "åfk", "norge", "norges", "norgesmesterskapet", "kristiania", "oslo",
   "bergen", "trondhjem", "trondheim", "stavanger", "molde", "kristiansund", "søndmørsposten", "sunnmørsposten",
   "søndag", "mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag",
   "januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember",

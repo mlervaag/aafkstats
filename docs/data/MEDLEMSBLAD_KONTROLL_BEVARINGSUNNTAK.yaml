@@ -549,3 +549,107 @@ exceptions:
   sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
     page: '60'
+- entity: match
+  id: 1959-07-16-aalesunds-fk-tatran-presov
+  path: file
+  change: delete_file
+  reason: Kampen ble spilt 12. juli og endte 0–3, ikke 1–4 den 16. juli. Tidens Krav 13.7.1959 s. 2 og medlemsbladet 1959 s. 39 og 60 er enige. Arkivets dato, resultat, pausestilling, tilskuertall og lag står ikke på side 26, som kampen viser til. Datoen er en del av ID-en, så kampen føres på nytt som 1959-07-12-aalesunds-fk-tatran-presov.
+  sources:
+  - &id001
+    sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: '39'
+  - &id002
+    sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: '60'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/score[0]
+  change: remove
+  reason: Resultatlisten på side 60 fører «Presov 0—3», lest i faksimile. Påstanden sa 1–4.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/score[1]
+  change: remove
+  reason: Resultatlisten på side 60 fører «Presov 0—3», lest i faksimile. Påstanden sa 1–4.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/date
+  change: mutate
+  reason: Kampen ble spilt 12. juli, ikke 16. juli. Medlemsbladet 1959 s. 39 og Tidens Krav 13.7.1959 s. 2.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/matchId
+  change: mutate
+  reason: Kampen får ny ID når datoen rettes.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/note
+  change: mutate
+  reason: Merknaden gjentar resultatet 1–4, som ikke står i bladet.
+  sources:
+  - *id001
+  - *id002
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[0]
+  change: remove
+  reason: 'Einar Aas står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: &id003
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: '44'
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[3]
+  change: remove
+  reason: 'Asbjørn Korsnes står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[4]
+  change: remove
+  reason: 'Asbjørn Rutgerson står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[7]
+  change: remove
+  reason: 'Torid Fladmark står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[8]
+  change: remove
+  reason: 'Kjell Iversen står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[10]
+  change: remove
+  reason: 'Arne Finsnes står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: sources/medlemsblad-for-aalesunds-fotb-1957-7672:38
+  change: remove
+  reason: Referatet står på side 44, ikke side 38. Kildehenvisningen føres på nytt med riktig side.
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten om laget ble ført inn uløst da avviket ble funnet. Den løses når laget rettes etter medlemsbladet 1957 s. 44.
+  sources: *id003
