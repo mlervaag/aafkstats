@@ -189,6 +189,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc14771c1709512936a2328c34850b09?page=25
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -198,10 +203,16 @@ conflicts:
         providerId: fotmob
       - value: Dag Vidar Hafsås
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Ola Hobber Nilsen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2020-11-30, side 26, resultatboks lest med OCR: https://www.nb.no/items/dc14771c1709512936a2328c34850b09?page=25"
+    resolved: true
+    chosen: Ola Hobber Nilsen
+    chosenProviderId: fotmob
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2020-11-30, side 26, oppgir Ola Hobber Nilsen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "3237849"
