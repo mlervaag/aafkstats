@@ -87,9 +87,26 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-09-24, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 31 str. Erling Ytterland (b), 66 Hans Jørgen Andersen (b), 85 Nils Ottar Sandø (b), 90 str. Stian Theting (h)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/21bf9274afe851dd0e36d92edf182a24?page=25
+      - value: 31 str. Erling Ytterland (b), 68 Hans Jørgen Andersen (b), 85 Nils Ottar Sandø (b), 90 Stian Theting (h)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-09-23-kjelsas-aalesunds-fk

@@ -107,9 +107,26 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-08-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 27 Erlend Falkgjerdet (h), 44 Tor Olve Fagnastøl (h), 55 Øyvind Gjerde (b), 72 Tom Sagebakken (h), 75 Tor Henning Hamre (h), 76 str. Atle Roar Håland (h), 85 Tor Olve Fagnastøl (h), 87 Eirik Hoseth (b), 90 Eirik Hoseth (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/ba6d749a5262cca5aca0f5ed599704ae?page=26
+      - value: 28 Erlend Falkgjerdet (h), 45 Tor Olve Fagnastøl (h), 55 Øyvind Gjerde (b), 70 Tom Sagebakken (h), 73 Tom Henning Hamre (h), 75 Atle Roar Håland (h), 85 Tor Olve Fagnastøl (h), 86 Eirik Hoseth (b), 90 Eirik Hoseth (b)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-08-12-mandalskameratene-aalesunds-fk
