@@ -1,0 +1,138 @@
+# Lesinger fra faksimilen av Moss Avis, fire kamper mot Moss 1993–1997.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Hver boks er lest tre ganger: av kode fra OCR-teksten, av Jev fra referatet ved siden av
+# (bare Aalesunds målscorere), og av assistenten fra utsnitt av faksimilen. Det som står
+# her, er lesingen fra faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# Moss Avis trykker Moss' lag i 1993 og 1995, og bare innbytterne i 1997. «(Navn i 12
+# min)» betyr at innbytteren spilte 12 minutter, og føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/moss-avis-1993-1997.yaml
+newspaper: Moss Avis
+access: >-
+  Moss Avis er åpen for alle hos Nasjonalbiblioteket for disse årgangene. Utgave og side
+  står ved hver lesing, så den kan etterprøves av hvem som helst.
+contract: nb-facsimile-readings@1
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Trykt «Myrvold» i 1995 og «Myrold» i 1997. Arkivet og Tidens Krav skriver «Myrold».
+  Kai Birger Myrvold: Kai Birger Myrold
+  # Samme spiller uten mellominitial i boksen fra 1993.
+  Pål R. Lystad: Pål Lystad
+readings:
+  - matchId: 1993-08-15-aalesunds-fk-moss
+    issueId: "38b0442e8adc7c880dff1346eba12f8f"
+    urn: URN:NBN:no-nb_digavis_mossavis_null_null_19930816_117_186_1
+    issued: 1993-08-16
+    page: 16
+    printed: { home: 2, away: 5 }
+    venue: Kråmyra stadion
+    attendance: 1196
+    referee: Geir Tore Mathisen
+    refereeClub: Stjørdal
+    events:
+      - { minute: 36, type: goal, team: away, player: Terje Pedersen }
+      - { minute: 51, type: goal, team: away, player: Terje Pedersen }
+      - { minute: 63, type: goal, team: away, player: Ronny Andersen }
+      - { minute: 75, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 78, type: goal, team: away, player: Kjell Olofsson }
+      - { minute: 81, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 86, type: goal, team: away, player: Kjell Olofsson }
+    lineups:
+      - team: away
+        starters:
+          - Ronny Hvambsal
+          - Thomas Meyer Hansen
+          - Roar Jensen
+          - Johnny Melbye
+          - Pål Lystad
+          - Ronny Andersen
+          - Lars Jensen
+          - Rune Buer Johansen
+          - Kjell Olofsson
+          - Kjell Ove Henriksen
+          - Terje Pedersen
+        substitutes:
+          - { player: Andreas Nyhaug, replaced: Rune Buer Johansen }
+          - { player: Bård Erik Olsen, replaced: Terje Pedersen }
+    note: Boksen fører ikke pausen.
+  - matchId: 1995-07-09-moss-aalesunds-fk
+    issueId: "9e3e82c3d9b11419f7aa467fb91c52a9"
+    urn: URN:NBN:no-nb_digavis_mossavis_null_null_19950710_119_155_1
+    issued: 1995-07-10
+    page: 16
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Melløs stadion
+    attendance: 976
+    referee: Steinar Roland
+    refereeClub: Gjøvik/Lyn
+    events:
+      - { minute: 10, type: goal, team: home, player: Rune Tangen }
+      - { minute: 43, type: goal, team: away, player: Kai Birger Myrvold }
+      - { type: yellow_card, team: home, player: Andreas Nyhaug }
+      - { type: yellow_card, team: home, player: Trond Kvale }
+    lineups:
+      - team: home
+        starters:
+          - Rino Hansen
+          - Trond Kvale
+          - Rune Tangen
+          - Leif-Erik Andersen
+          - Geir Johansen
+          - Bård Erik Olsen
+          - Andreas Nyhaug
+          - Pål R. Lystad
+          - Kjell Olofsson
+          - Martin Andresen
+          - Kjell Ove Henriksen
+        substitutes:
+          - { player: Martin Steffensen, replaced: Bård Erik Olsen }
+          - { player: Eivind Arnesen, replaced: Pål R. Lystad }
+          - { player: Rune Skarsfjord }
+    note: >-
+      Boksen fører to innbyttere etter Pål R. Lystad, Eivind Arnesen i 43 minutter og Rune
+      Skarsfjord i 18. Hvem Skarsfjord erstattet, står ikke.
+  - matchId: 1997-05-08-moss-aalesunds-fk
+    issueId: "810e9147f44fdd88fd3fd2fa66155074"
+    urn: URN:NBN:no-nb_digavis_mossavis_null_null_19970509_121_104_1
+    issued: 1997-05-09
+    page: 24
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Melløs stadion
+    attendance: 1927
+    referee: Svein Haugom
+    refereeClub: Rælingen
+    events:
+      - { minute: 87, type: goal, team: home, player: Thomas Pereira }
+      - { type: yellow_card, team: away, player: Kristian Klausen }
+    note: >-
+      Boksen fører tre innbyttere for Moss, Andreas G. Olsen for Anders Kiel, Per Morten
+      Haugen for Martin Steffensen og Anders Juliussen for Sigbjørn Kollnes, men ikke laget.
+  - matchId: 1997-08-10-aalesunds-fk-moss
+    issueId: "82e877cd7ffb2e7b4766f7e908786054"
+    urn: URN:NBN:no-nb_digavis_mossavis_null_null_19970811_121_182_1
+    issued: 1997-08-11
+    page: 18
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 85, type: goal, team: away, player: Anders Kiel }
+      - { type: yellow_card, team: away, player: Geir Johansen }
+      - { type: yellow_card, team: away, player: Kenneth Løvlien }
+      - { type: red_card, team: home, player: Kai Birger Myrold }
+    note: >-
+      Boksen skriver «Kråmyra». Den fører tre innbyttere for Moss, Kenneth Løvlien for Pål
+      A. Czwartek, Chris Price for Per Morten Haugen og Andreas G. Olsen for Tommy Sylte,
+      men ikke laget.

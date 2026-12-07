@@ -35,7 +35,9 @@ export function readingProblems(reading: FacsimileLedgerReading): string[] {
   if (reading.events.some((event) => event.stoppage !== undefined && event.minute !== 45 && event.minute !== 90 && event.minute !== 105 && event.minute !== 120)) {
     problems.push("tilleggstid etter et minutt som ikke avslutter en omgang");
   }
-  if (goals.some((event) => event.type !== "own_goal" && !event.player)) {
+  // Et mål uten navn stanser lesingen bare når målene skal føres. Holdes de tilbake,
+  // kan pause, dommer og tilskuere fra samme boks fortsatt føres.
+  if (!reading.eventsWithheld && goals.some((event) => event.type !== "own_goal" && !event.player)) {
     problems.push("mål uten målscorer");
   }
   const count = (team: "home" | "away", only = (_: (typeof goals)[number]) => true) =>

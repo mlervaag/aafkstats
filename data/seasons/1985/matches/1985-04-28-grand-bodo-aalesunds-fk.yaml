@@ -10,14 +10,39 @@ competition:
 home:
   clubId: grand-bodo
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 525
+referee: Knut Skoglung
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Stig Kavli
+lineups:
+  home:
+    starters:
+      - Stig Lommedal
+      - Erling Ole Karlsen
+      - Terje Buseth
+      - Viggo Bendiksen
+      - Per Erik Thoresen
+      - Kurt Andersen
+      - Morten Kristiansen
+      - Lasse Tjønnøy
+      - Lars Petter Karlsen
+      - Kjell Torbergsen
+      - Tommy Hansen
+    subs:
+      - Stig Eggesvik
+externalReports:
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/81c68cda834b8e8dfbba3952f5d943bb?page=7
+    date: 1985-04-29
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83032&underside=kamper
@@ -32,6 +57,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99002.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81c68cda834b8e8dfbba3952f5d943bb?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1985-04-29, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

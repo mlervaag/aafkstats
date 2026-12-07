@@ -1,0 +1,127 @@
+# Lesinger fra faksimilen av Fredriksstad Blad, de to kampene mot Fredrikstad i 1989.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Hver boks er lest tre ganger: av kode fra OCR-teksten, av Jev fra referatet ved siden av
+# (bare Aalesunds målscorere), og av assistenten fra utsnitt av faksimilen. Det som står
+# her, er lesingen fra faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# Fredriksstad Blad trykker begge lag. «(Navn i 8 min.)» betyr at innbytteren spilte
+# 8 minutter, og føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/fredriksstad-blad-1989.yaml
+newspaper: Fredriksstad Blad
+access: >-
+  Fredriksstad Blad er åpen for alle hos Nasjonalbiblioteket for denne årgangen. Utgave og
+  side står ved hver lesing, så den kan etterprøves av hvem som helst.
+contract: nb-facsimile-readings@1
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Trykt «Ingolf» 10. juli og «Ingold» 9. oktober.
+  Ingold Røren: Ingolf Røren
+  # Samme spiller med og uten aksent i de to boksene.
+  Renè Karstensen: Rene Karstensen
+readings:
+  - matchId: 1989-07-09-aalesunds-fk-fredrikstad
+    issueId: "6cfdb82fe8f2a85c644978794759a184"
+    urn: URN:NBN:no-nb_digavis_fredriksstadblad_null_null_19890710_101_155_1
+    issued: 1989-07-10
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1200
+    referee: Arild Haugstad
+    refereeClub: Faaberg
+    events:
+      - { minute: 23, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Tore Pedersen }
+      - { type: yellow_card, team: away, player: Geir Johansen }
+      - { type: red_card, team: away, player: Ståle Gundrosen }
+    lineups:
+      - team: home
+        starters:
+          - Frank Mathiesen
+          - Helge Bortne
+          - Jan Erik Halkjelsvik
+          - Eivind Syversen
+          - Tore Brogstad
+          - Ingolf Røren
+          - Sture Fladmark
+          - Roger Hauknes
+          - Petter Hagen
+          - Frank Austdal
+          - Rune Sunde
+        substitutes:
+          - { player: Frank Dyb-Sandnes, replaced: Ingolf Røren }
+          - { player: Gunnar Engeseth, replaced: Frank Austdal }
+      - team: away
+        starters:
+          - Roar Hagen
+          - Geir Johansen
+          - Ståle Gundrosen
+          - Tore Pedersen
+          - Stig Lindahl
+          - Sander Solberg
+          - Espen Engebretsen
+          - Frode Hauge
+          - Lars Jensen
+          - Glenn Holm
+          - Morten Hanssen
+        substitutes:
+          - { player: Renè Karstensen, replaced: Sander Solberg }
+          - { player: Morten Vedahl, replaced: Lars Jensen }
+    note: Tilskuertallet er trykt «1.200 stk.». Fredrikstads siste spiller er trykt «Morten Hanssen» her og «Morten Hansen» 9. oktober.
+  - matchId: 1989-10-08-fredrikstad-aalesunds-fk
+    issueId: "7a2ef014bb1f920dfd499c27a44e4dc8"
+    urn: URN:NBN:no-nb_digavis_fredriksstadblad_null_null_19891009_101_233_1
+    issued: 1989-10-09
+    page: 20
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Fredrikstad stadion
+    attendance: 382
+    referee: Ivar Eriksen
+    refereeClub: Vikersund
+    events:
+      - { minute: 3, type: goal, team: home, player: Sander Solberg }
+      - { minute: 57, type: goal, team: home, player: Lars Jensen }
+    lineups:
+      - team: home
+        starters:
+          - Roar Hagen
+          - Geir Johansen
+          - Tore Pedersen
+          - Ståle Gundrosen
+          - Stig Lindahl
+          - Espen Engebretsen
+          - Lars Jensen
+          - Rene Karstensen
+          - Sander Solberg
+          - Frode Hauge
+          - Morten Hansen
+        substitutes:
+          - { player: Fredrik Gulliksen, replaced: Rene Karstensen }
+          - { player: Bjørn Arild Syversen, replaced: Sander Solberg }
+      - team: away
+        starters:
+          - Stein Arve Skoge
+          - Helge Bortne
+          - Jan Erik Halkjelsvik
+          - Eivind Syversen
+          - Tore Brogstad
+          - Petter Hagen
+          - Sture Fladmark
+          - Ingold Røren
+          - Tor Vikenes
+          - Rune Sunde
+          - Frank Austdal
+        substitutes:
+          - { player: Thomas Mala, replaced: Helge Bortne }
+          - { player: Christian Busæt, replaced: Rune Sunde }
+    note: Tilskuertallet er «382 betalende».

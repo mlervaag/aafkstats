@@ -141,6 +141,13 @@ describe("fra lesing til kampfil", () => {
     expect(facts.homeHalfTime).toBe(1);
   });
 
+  it("lar et mål uten navn stå i en lesing som holder målene tilbake", () => {
+    // Moss Dagblad 18.5.1976 gir minuttet for Aalesunds mål, men ikke målscoreren.
+    const nameless = { printed: { home: 1, away: 0 }, halfTime: undefined, events: [{ minute: 20, type: "goal" as const, team: "home" as const }] };
+    expect(readingProblems(reading(nameless))).toContain("mål uten målscorer");
+    expect(readingProblems(reading({ ...nameless, eventsWithheld: "Boksen navngir ikke målscoreren." }))).toEqual([]);
+  });
+
   it("fører byttene fra laguttaket selv om mål og kort holdes tilbake", () => {
     const starters = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"];
     const withheld = reading({

@@ -10,16 +10,26 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: moss
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 991
+referee: Tommy Skjerven
+events:
+  - minute: 8
+    type: goal
+    team: away
+    player: Rune Tangen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/af077092985e4874d28596893a6620c9?page=16
+    date: 1995-10-02
+  - publisher: Moss Dagblad
+    url: https://www.nb.no/items/5ae40276a15031bc7dc16aa5bccffc2a?page=16
     date: 1995-10-02
 providers:
   - providerId: fotball-no
@@ -43,13 +53,15 @@ providers:
       - attendance
       - referee
       - venueId
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99130"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5ae40276a15031bc7dc16aa5bccffc2a?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Moss Dagblad 1995-10-02, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19951002-af077092985e4874d28596893a6620c9
     page: "17"
@@ -59,6 +71,10 @@ sources:
       - referee
       - venueId
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 991
-referee: Tommy Skjerven
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99130"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

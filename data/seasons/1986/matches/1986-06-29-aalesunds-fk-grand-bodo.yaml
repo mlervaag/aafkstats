@@ -10,14 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: grand-bodo
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 500
+referee: Egil Nervik
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 22
+    type: goal
+    team: away
+    player: Tommy Hansen
+externalReports:
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/347e503e15b247872112c768d9f63808?page=7
+    date: 1986-06-30
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -32,6 +46,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99066.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/347e503e15b247872112c768d9f63808?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1986-06-30, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

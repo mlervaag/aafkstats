@@ -15,11 +15,58 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: fredrikstad-stadion
 neutralVenue: false
-events: []
+attendance: 392
+referee: Ivar Eriksen
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Sander Solberg
+  - minute: 57
+    type: goal
+    team: home
+    player: Lars Jensen
+lineups:
+  home:
+    starters:
+      - Roar Hagen
+      - Geir Johansen
+      - Tore Pedersen
+      - Ståle Gundrosen
+      - Stig Lindahl
+      - Espen Engebretsen
+      - Lars Jensen
+      - Rene Karstensen
+      - Sander Solberg
+      - Frode Hauge
+      - Morten Hansen
+    subs:
+      - Fredrik Gulliksen
+      - Bjørn Arild Syversen
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Petter Hagen
+      - Sture Fladmark
+      - Ingolf Røren
+      - Tor Vikenes
+      - Rune Sunde
+      - Frank Austdal
+    subs:
+      - Thomas Mala
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/420cf51e14000236508f06283d1ea612?page=13
+    date: 1989-10-09
+  - publisher: Fredriksstad Blad
+    url: https://www.nb.no/items/7a2ef014bb1f920dfd499c27a44e4dc8?page=19
     date: 1989-10-09
 providers:
   - providerId: fotball-no
@@ -45,13 +92,15 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99130"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a2ef014bb1f920dfd499c27a44e4dc8?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Fredriksstad Blad 1989-10-09, side 20, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19891009-420cf51e14000236508f06283d1ea612
     page: "14"
@@ -63,6 +112,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 392
-referee: Ivar Eriksen
-venueId: fredrikstad-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99130"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

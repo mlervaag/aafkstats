@@ -9,16 +9,54 @@ competition:
 home:
   clubId: moss
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: mellos-stadion
 neutralVenue: false
-events: []
+attendance: 2060
+referee: Rolf Nalteig
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Ole Johnny Henriksen
+  - minute: 28
+    type: goal
+    team: home
+    player: Einar Aas
+  - minute: 34
+    type: goal
+    team: home
+    player: Geir Henæs
+  - minute: 47
+    type: goal
+    team: home
+    player: Ole Johnny Henriksen
+  - minute: 61
+    type: goal
+    team: home
+    player: Ole Johnny Henriksen
+  - minute: 62
+    type: goal
+    team: home
+    player: Ole Johnny Henriksen
+  - minute: 67
+    type: goal
+    team: home
+    player: Ole Johnny Henriksen
+  - minute: 68
+    type: goal
+    team: home
+    player: Einar Aas
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3164360bda62d529f6e5c194e8ea048e?page=5
+    date: 1976-08-23
+  - publisher: Moss Dagblad
+    url: https://www.nb.no/items/6b181f078ee8267d0178d41e75e912ae?page=5
     date: 1976-08-23
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +64,18 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b181f078ee8267d0178d41e75e912ae?page=5
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Moss Dagblad 1976-08-23, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
     page: "3"
@@ -52,3 +97,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
