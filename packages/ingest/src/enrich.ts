@@ -153,6 +153,21 @@ export function goalLine(events: MatchEvent[]): string {
 }
 
 /**
+ * En kortere form av samme navn: «Tenden» for «Steinar Tenden», eller «Pablo
+ * Herrera» for «Pablo Herrera Barrantes», der avisa dropper det siste av to
+ * etternavn. Et etternavn alene er en opplysning som mangler, som et mål uten
+ * navn, ikke en annen målscorer. Regelen brukes bare i målrekka, der målene
+ * alt er paret på lag og rekkefølge.
+ */
+function shorterFormOfName(a: string, b: string): boolean {
+  const tokens = (value: string) => foldNordic(value).split(/\s+/).filter(Boolean);
+  const [short, long] = [tokens(a), tokens(b)].sort((x, y) => x.length - y.length) as [string[], string[]];
+  if (short.length === 0 || long.length <= short.length) return false;
+  if (short.length === 1) return short[0] === long.at(-1);
+  return short.every((token, index) => long[index] === token);
+}
+
+/**
  * Hvordan to målrekker for samme kamp skiller seg.
  *
  * «scorer» når de er uenige om hvem som scoret, for hvilket lag, om det var
@@ -178,7 +193,8 @@ export function compareGoals(a: MatchEvent[], b: MatchEvent[]): "same" | "minute
       // uenighet. Selvmål står ofte uten navn i resultatboksene.
       const samePlayer = goal.player === undefined || other.player === undefined
         || goal.player === other.player
-        || sameNameWrittenDifferently(goal.player, other.player);
+        || sameNameWrittenDifferently(goal.player, other.player)
+        || shorterFormOfName(goal.player, other.player);
       if (!samePlayer) return "scorer";
       if (goal.minute !== other.minute || (goal.stoppage ?? 0) !== (other.stoppage ?? 0)) minuteOnly = true;
     }

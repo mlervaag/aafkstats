@@ -35,7 +35,47 @@ events:
     type: goal
     team: home
     player: Khari Stephenson
-externalReports: []
+lineups:
+  home:
+    formation: 3-5-2
+    starters:
+      - Andreas Lie
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jonatan Tollås Nation
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Khari Stephenson
+      - Johan Arneng
+      - Demar Phillips
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Trond Fredriksen
+      - Didrik Fløtre
+      - Alexander Mathisen
+  away:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Tom Stenvoll
+      - Morten M. Skjønsberg
+      - Thomas Rogne
+      - Vegar Eggen Hedenstad
+      - Espen Hoff
+      - Pontus Farnerud
+      - Mikkel Diskerud
+      - Daigo Kobayashi
+      - Daniel Nannskog
+      - Palmi Rafn Palmason
+    subs:
+      - Johan Andersson
+      - Torstein Andersen Aase
+      - Jørgen Skjelvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9d1dcb78cda2124c023c47ce5f745be6?page=15
+    date: 2009-08-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -60,6 +100,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d1dcb78cda2124c023c47ce5f745be6?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-08-10, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"

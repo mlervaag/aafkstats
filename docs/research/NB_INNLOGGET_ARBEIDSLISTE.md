@@ -17,6 +17,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2005 | Sunnmørsposten | 30 av 30 | |
 | 2006 | Sunnmørsposten | 34 av 34 | |
 | 2007 | Sunnmørsposten | 30 av 30 | |
+| 2009 | Sunnmørsposten | 37 av 37 | |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
 `ingest:nb-facsimile-ledger`, og en ny kjøring endrer ingenting.
@@ -203,6 +204,29 @@ Regelen over gjelder også her.
   Mayard» (Pors). Arkivet kjente ingen av dem fra før, så de er ført slik de sto. Det bør
   avklares før spillerne får egne sider.
 
+### 2009
+
+Disse må rettes i en egen PR, med unntak først:
+
+- `2009-11-08-aalesunds-fk-molde-fk` (NM-finalen): arkivet har 2–2 etter ordinær tid og
+  `extraTime` 0–0, men har selv målene i 96. og 115. minutt. Boksen gir 1–1 etter 90 minutter
+  (Mame Biram Diouf 27, Roberts 54) og 1–1 i ekstraomgangene (Diouf 96, Aarøy 115), som
+  Volda–AaFK i 2007.
+- `2009-08-30-aalesunds-fk-bodo-glimt`: arkivet har selvmålet i 44. minutt på Runar Berg,
+  avisa på Johan Lædre Bjørdal, som også scoret Glimts mål i 42. Uenigheten står som
+  konflikt i kampfila.
+- Skrivemåter i arkivets målrekker: «P. Diouf» (`2009-08-22`, som i boksen, men laguttaket
+  har Pape Pate Diouf), «Diego Pelicles da Silva» (`2009-05-10`, ellers Diego Silva) og
+  «Pablo Herrera Barrantes» (`2009-09-19` og `2009-10-04`, i personregisteret Pablo Herrera).
+- Dommer i `2009-04-19-aalesunds-fk-start`: «Svein-Erik Edvardsen» i arkivet, «Svein Erik
+  Edvartsen» hos avisa.
+
+Målminutter som skiller med ett eller to minutter. Kommandoen melder dem som `MINUTT` og
+fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vålerenga (to mål),
+`2009-05-02` Molde (59 eller 60), `2009-05-10` Brattvåg (to mål), `2009-05-28` Kristiansund
+(46 eller 48), `2009-10-04` Sandefjord (43 eller 42), `2009-10-25` Rosenborg (62 eller 63) og
+`2009-11-01` Strømsgodset (18 eller 19). Regelen over gjelder også her.
+
 ## Andre funn
 
 - Spillerbørsen har innbytteren «Jan Arild Austnes» i to kamper (`2002-09-15` og `2002-10-06`).
@@ -218,8 +242,9 @@ Regelen over gjelder også her.
   «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
   «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan
   gressbane», fra 2006 «Tromsdalen Idrettspark», «SIF stadion», «Krohnsminde stadion» og
-  «Krohnsminde Idrettsplass», «Hønefoss Idrettspark» og «Ski stadion», og fra 2007
-  «Sykkylven kunstgras» og «Volda Stadion».
+  «Krohnsminde Idrettsplass», «Hønefoss Idrettspark» og «Ski stadion», fra 2007
+  «Sykkylven kunstgras» og «Volda Stadion», og fra 2009 «Telenor Arena» og «Brattvåg
+  stadion». Telenor Arena er trolig `fornebu-arena`.
 - 2004: avisa staver flere av motstandernes spillere ulikt fra utgave til utgave, for
   eksempel «Mikael Öhrman» og «Michael Øhrman» (Raufoss), «Engdal» og «Engedal» (Start) og
   «Geir Ludvig» og «Geir Ludvik» Fevang (Sandefjord). Der arkivet ikke kjenner spilleren, er
@@ -257,12 +282,16 @@ Regelen over gjelder også her.
 - Navn i boksene som ser feiltrykte ut, men som ikke kunne kontrolleres, står slik avisa
   trykte dem: «Cirian Martyn» (Fredrikstad, `2007-04-22`) og «Olof Hvidèn Watson» (Odd,
   `2007-04-29`). Skrivemåter som veksler i avisa, er samlet i lesingens `names`.
+- `2009-05-21-bodo-glimt-aalesunds-fk`: tilskuertallet er trykt «418.», trolig avkuttet. Det
+  er ikke ført. Arkivet har 4 187.
+- `2009-05-06-stromsgodset-aalesunds-fk`: omtalen nevner bare Winsnes' straffe, ikke hvem som
+  scoret Godsets andre mål. Hendelsene er holdt tilbake, og arkivets målrekke står.
 - Kampene fra 2001 og 2002 der et mål mangler minutt (`2001-04-22` Sandefjord og
   `2001-05-09` Spjelkavik), har fortsatt ingen hendelser. Minuttet må finnes i en annen kilde.
 
 ## Gjenstår
 
-1. Sunnmørsposten 2008 og 2009, sesong for sesong, med samme løype. Oppdraget
+1. Sunnmørsposten 2008, med samme løype. Oppdraget
    for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.

@@ -32,7 +32,44 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Håkon Opdal
+      - Hassan El Fakiri
+      - Olafur Örn Bjarnason
+      - Kristjan Örn Sigurdsson
+      - Birkir Sævarsson
+      - Jan Gunnar Solli
+      - Tijan Jaiteh
+      - Eirik Bakke
+      - Petter Vaagan Moen
+      - Erik Huseklepp
+      - David Nielsen
+    subs:
+      - Rodolph Austin
+      - Azar Karadas
+  away:
+    starters:
+      - Anders Lindegaard
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Demar Phillips
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Ville Jalasto
+      - Jonathan Parr
+      - Diego Silva
+      - Peter Kopteff
+    subs:
+      - Tor Hogne Aarøy
+      - Khari Stephenson
+      - Alexander Mathisen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1b70f4305383e97cef6ec85be4e49758?page=22
+    date: 2009-06-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -62,6 +99,14 @@ providers:
     fields:
       - venueId
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b70f4305383e97cef6ec85be4e49758?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-06-26, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

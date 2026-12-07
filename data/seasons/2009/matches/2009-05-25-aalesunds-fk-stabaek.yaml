@@ -24,7 +24,45 @@ events:
     type: goal
     team: home
     player: Khari Stephenson
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Alexander Mathisen
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Khari Stephenson
+      - Demar Phillips
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Glenn Roberts
+      - Ville Jalasto
+      - Trond Fredriksen
+  away:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Morten M. Skjønsberg
+      - Inge André Olsen
+      - Fredrik Risp
+      - Vegar Eggen Hedenstad
+      - Daigo Kobayashi
+      - Henning Hauger
+      - Pontus Farnerud
+      - Espen Hoff
+      - Fredrik Berglund
+      - Daniel Nannskog
+    subs:
+      - Palmi Rafn Palmason
+      - Jørgen Skjelvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ce8946e6d34d64924a5950f9b02050aa?page=19
+    date: 2009-05-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -49,6 +87,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ce8946e6d34d64924a5950f9b02050aa?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-05-26, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "192"

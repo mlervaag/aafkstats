@@ -10,13 +10,15 @@ competition:
 home:
   clubId: kristiansund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: atlanten
 neutralVenue: false
+attendance: 1162
+referee: Kristoffer Helgerud
 events:
   - minute: 46
     type: goal
@@ -26,7 +28,29 @@ events:
     type: goal
     team: away
     player: Peter Orry Larsen
-externalReports: []
+lineups:
+  away:
+    formation: 4-3-3
+    starters:
+      - Andreas Lie
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Amund Skiri
+      - Demar Phillips
+      - Johan Arneng
+      - Reinieri Mayorquin
+      - Trond Fredriksen
+      - Jonathan Parr
+      - Tor Hogne Aarøy
+      - Peter Kopteff
+    subs:
+      - Enar Jääger
+      - Diego Silva
+      - Peter Orry Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cdac13bdcfc82f6804d5722ace309aac?page=22
+    date: 2009-05-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -47,6 +71,17 @@ providers:
       - venueId
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cdac13bdcfc82f6804d5722ace309aac?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-05-29, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"
