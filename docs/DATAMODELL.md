@@ -808,6 +808,7 @@ kampdataene rekker.
 id: mathias-kristensen
 name: Mathias Kristensen
 names: [Mathias Kristensen Jr.]   # skrivemåter kildene bruker
+matchSeasons: { from: 2016 }      # bare for navnebrødre, se under
 nationality: Danmark              # slik kilden skrev den
 position: midtbane                # keeper | forsvar | midtbane | angrep
 wikidata: Q138807730
@@ -830,10 +831,24 @@ roles:                            # verv og tilknytninger som kilden uttrykkelig
 | Regel | Hvorfor |
 |---|---|
 | To filer kan ikke dele Wikidata-ID | Q-ID-en er den eneste identiteten her som ikke er en gjetning. Deler to filer den, er de samme person |
-| En skrivemåte kan bare stå på én person | Ellers vet ikke oppslaget fra oppstillingen hvem navnet gjelder |
+| En skrivemåte kan bare stå på én person, med ett unntak: navnebrødre | Ellers vet ikke oppslaget fra oppstillingen hvem navnet gjelder |
+| Navnebrødre har hver sin `matchSeasons`, og periodene overlapper ikke | Da er det sesongen som avgjør hvem en kamp hører til |
+| Står et delt navn i et laguttak, må en av filene dekke sesongen | Ellers hører kampen til ingen, og den utledede spillersiden ville fått samme adresse som personfila |
 | Ett draktnummer per sesong | To betyr at innhøstingen har lest to rader som samme mann |
 | Ingen biografi | Fødselsdato og karriere ligger på Wikidata. En peker holder seg oppdatert; en kopi blir gammel uten at noen merker det |
 | Alle roller har kilde og side | Organisasjonshistorikk uten proveniens blir raskt en navneliste ingen kan kontrollere |
+
+### Navnebrødre
+
+To personer kan ha samme navn. Sigurd Tafjord sto i mål for AaFK i 1957, og en annen
+Sigurd Tafjord spilte for klubben fra 2016. Navnenøkkelen alene kan ikke skille dem, så
+begge filene har en `matchSeasons`-periode, `{ to: 1962 }` og `{ from: 2016 }`. Feltet er
+valgfritt, har `from`, `to` eller begge, og skal bare brukes når to filer deler et navn.
+
+Kampene kobles til personer i byggesteget, per sesong, med `personIndex()` i
+`packages/schema`. Det samme oppslaget brukes av debutrapporten. Viewene, nettsidene og
+spørreverktøyet leser resultatet fra `core_appearances.person_id`, slik at alle fire svarer
+likt.
 
 ### Roller og organisasjon
 
@@ -937,6 +952,11 @@ står som to, fordi det kan være samme mann feilstavet og det kan være to menn
 `pnpm data:duplicates` rapporterer paret slik at et menneske kan avgjøre.
 
 Navnet som vises er den skrevne formen når begge finnes: «Määttä», ikke «Maeaettae».
+
+Hvilken personfil et navn hører til, avgjøres i byggesteget og lagres som
+`core_appearances.person_id`. Oppslaget går på navnenøkkelen og sesongen, slik at to
+navnebrødre i hver sin epoke får hver sine kamper (se «Navnebrødre» under Person). `squad` og
+`people` leser person_id, og `squad` får derfor én rad per person per sesong, ikke per navn.
 
 **Tre ting tallene ikke sier.** `appearances` teller oppsatte tropper, ikke spilletid, fordi
 kilden ikke skiller mellom en som satt på benken og en som kom inn. «Ny» betyr at spilleren

@@ -6,6 +6,7 @@ import {
   completeness,
   missingFields,
   nameAt,
+  personIndex,
   personKey,
   preferredPersonName,
   toAafkPerspective,
@@ -228,7 +229,8 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       );
     }
     const insertPersonName = db.prepare(
-      `INSERT OR IGNORE INTO core_person_names (person_id, person_key, name) VALUES (?, ?, ?)`,
+      `INSERT OR IGNORE INTO core_person_names (person_id, person_key, name, from_season, to_season)
+       VALUES (?, ?, ?, ?, ?)`,
     );
     const insertSquadNumber = db.prepare(
       `INSERT INTO core_squad_numbers (person_id, season, number) VALUES (?, ?, ?)`,
@@ -253,7 +255,9 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         p.position ?? null, p.wikidata ?? null, json(p.sources ?? []), json(p.conflicts), p.note ?? null,
       );
       for (const written of [p.name, ...p.names]) {
-        insertPersonName.run(p.id, personKey(written), written);
+        insertPersonName.run(
+          p.id, personKey(written), written, p.matchSeasons?.from ?? null, p.matchSeasons?.to ?? null,
+        );
       }
       for (const entry of p.squadNumbers) insertSquadNumber.run(p.id, entry.season, entry.number);
       for (const spell of p.coachSpells) {
@@ -503,13 +507,19 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       display.set(key, preferredPersonName([...forKey].map(([name, count]) => ({ name, count }))));
     }
 
+    // Personen avgjøres her, per sesong, og ikke i SQL på navnenøkkelen. To
+    // navnebrødre i hver sin epoke har samme nøkkel; det er sesongen som sier
+    // hvem av dem som sto i laguttaket. Viewene og nettsidene leser person_id.
+    const people = personIndex(archive.people);
     const insertAppearance = db.prepare(
-      `INSERT OR IGNORE INTO core_appearances (match_id, season, person_key, name, role)
-       VALUES (?, ?, ?, ?, ?)`,
+      `INSERT OR IGNORE INTO core_appearances (match_id, season, person_key, person_id, name, role)
+       VALUES (?, ?, ?, ?, ?, ?)`,
     );
     for (const a of appearances) {
       const key = personKey(a.name);
-      insertAppearance.run(a.matchId, a.season, key, display.get(key) ?? a.name, a.role);
+      insertAppearance.run(
+        a.matchId, a.season, key, people.find(a.name, a.season)?.id ?? null, display.get(key) ?? a.name, a.role,
+      );
     }
 
     const insertCoachMatch = db.prepare(
