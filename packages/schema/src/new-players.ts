@@ -2,6 +2,7 @@ import { AAFK_CLUB_ID } from "./entities.js";
 import { isLongerNameForm, personKey } from "./identity.js";
 import type { Archive } from "./load.js";
 import type { Match } from "./match.js";
+import { personIndex } from "./person-index.js";
 import type { Person, Transfer, TransferKind } from "./person.js";
 import { transferSeason } from "./person.js";
 
@@ -80,15 +81,6 @@ export interface NewPlayer {
   arrival: Arrival;
 }
 
-/** Slår en skrivemåte i en oppstilling opp mot personfilene. */
-function personIndex(people: Person[]): Map<string, Person> {
-  const index = new Map<string, Person>();
-  for (const person of people) {
-    for (const written of [person.name, ...person.names]) index.set(personKey(written), person);
-  }
-  return index;
-}
-
 /** AaFKs egen side av oppstillingen, uansett om vi spilte hjemme eller borte. */
 function ourLineup(match: Match): { starters: string[]; subs: string[] } | undefined {
   return match.home.clubId === AAFK_CLUB_ID ? match.lineups?.home : match.lineups?.away;
@@ -137,11 +129,16 @@ export function debutsIn(matches: Match[], people: Person[], known: Set<string> 
     for (const [role, players] of [["start", ours.starters], ["bench", ours.subs]] as const) {
       for (const name of players) {
         const key = personKey(name);
-        if (key === "" || known.has(key) || first.has(key)) continue;
-        first.set(key, {
+        if (key === "" || known.has(key)) continue;
+        // Personfila er identiteten der den finnes. To navnebrødre i hver sin
+        // epoke har samme nøkkel, men hver sin debut.
+        const person = index.find(name, match.competition.season);
+        const identity = person?.id ?? key;
+        if (first.has(identity)) continue;
+        first.set(identity, {
           personKey: key,
           name,
-          personId: index.get(key)?.id,
+          personId: person?.id,
           matchId: match.id,
           date: match.date,
           season: match.competition.season,

@@ -217,10 +217,17 @@ CREATE TABLE core_organizations (
 
 -- Skrivemåtene en person er kjent under, én rad per form. Brukes til å knytte et
 -- navn fra en oppstilling til registeret når kildene staver det ulikt.
+--
+-- from_season og to_season er personfilas matchSeasons. De er satt bare når to
+-- personer deler et navn i hver sin epoke, og da er det sesongen som skiller dem.
+-- Koblingen er allerede gjort i byggesteget (core_appearances.person_id);
+-- kolonnene er her så den kan forklares og etterprøves.
 CREATE TABLE core_person_names (
   person_id    TEXT NOT NULL REFERENCES core_people(id),
   person_key   TEXT NOT NULL,
   name         TEXT NOT NULL,
+  from_season  INTEGER,
+  to_season    INTEGER,
   PRIMARY KEY (person_key, person_id)
 );
 
@@ -319,16 +326,24 @@ CREATE TABLE core_organization_snapshot_people (
 --
 -- person_key slår sammen skrivemåter av samme navn; se personKey() i
 -- packages/schema. name er den skrivemåten vi viser.
+--
+-- person_id er personfila navnet hører til den sesongen, avgjort i byggesteget
+-- med personIndex(). Navnenøkkelen alene holder ikke: Sigurd Tafjord i 1957 og
+-- Sigurd Tafjord i 2016 er to personer. NULL betyr at ingen fil dekker navnet.
 CREATE TABLE core_appearances (
   match_id    TEXT NOT NULL REFERENCES core_matches(id),
   season      INTEGER NOT NULL,
   person_key  TEXT NOT NULL,
+  person_id   TEXT REFERENCES core_people(id),
   name        TEXT NOT NULL,
   -- 'start' eller 'bench'. Benken er de som sto oppført, ikke nødvendigvis de
   -- som kom inn: kilden skiller ikke, og å påstå noe annet ville vært å gjette.
   role        TEXT NOT NULL CHECK (role IN ('start','bench')),
   PRIMARY KEY (match_id, person_key)
 );
+-- people-viewet teller kampene per personfil. Uten indeksen leser hver rad der
+-- hele tabellen.
+CREATE INDEX appearances_person_idx ON core_appearances (person_id);
 
 -- Én rad per trener per kamp. Samme utledning, fra lineups.coach.
 CREATE TABLE core_coach_matches (
@@ -895,15 +910,14 @@ SELECT
   min(a.name)                                       AS name,
   -- Registeret når personen står der. Draktnummer er per sesong; posisjon og
   -- nasjonalitet gjelder personen.
-  (SELECT n.person_id FROM core_person_names n WHERE n.person_key = a.person_key) AS person_id,
-  (SELECT p.position FROM core_person_names n JOIN core_people p ON p.id = n.person_id
-    WHERE n.person_key = a.person_key)              AS position,
-  (SELECT p.nationality FROM core_person_names n JOIN core_people p ON p.id = n.person_id
-    WHERE n.person_key = a.person_key)              AS nationality,
-  (SELECT p.wikidata FROM core_person_names n JOIN core_people p ON p.id = n.person_id
-    WHERE n.person_key = a.person_key)              AS wikidata,
-  (SELECT s.number FROM core_person_names n JOIN core_squad_numbers s ON s.person_id = n.person_id
-    WHERE n.person_key = a.person_key AND s.season = a.season) AS number,
+  -- person_id er avgjort per sesong i byggesteget, så navnebrødre i hver sin
+  -- epoke havner på hver sin person.
+  a.person_id,
+  (SELECT p.position FROM core_people p WHERE p.id = a.person_id)    AS position,
+  (SELECT p.nationality FROM core_people p WHERE p.id = a.person_id) AS nationality,
+  (SELECT p.wikidata FROM core_people p WHERE p.id = a.person_id)    AS wikidata,
+  (SELECT s.number FROM core_squad_numbers s
+    WHERE s.person_id = a.person_id AND s.season = a.season)         AS number,
   count(*)                                          AS appearances,
   sum(CASE WHEN a.role = 'start' THEN 1 ELSE 0 END) AS starts,
   min(m.match_date)                                 AS first_match,
@@ -917,7 +931,7 @@ SELECT
                                                     AS goals
 FROM core_appearances a
 JOIN core_played m ON m.id = a.match_id
-GROUP BY a.season, a.person_key;
+GROUP BY a.season, a.person_key, a.person_id;
 
 -- Trenerperioder: én rad per sammenhengende periode en trener hadde laget.
 --
@@ -1081,15 +1095,11 @@ SELECT
   p.conflicts,
   p.note,
   CASE WHEN json_array_length(p.conflicts) > 0 THEN 1 ELSE 0 END AS has_conflicts,
-  (SELECT min(a.season) FROM core_appearances a
-    WHERE a.person_key IN (SELECT n.person_key FROM core_person_names n WHERE n.person_id = p.id)) AS first_season,
-  (SELECT max(a.season) FROM core_appearances a
-    WHERE a.person_key IN (SELECT n.person_key FROM core_person_names n WHERE n.person_id = p.id)) AS last_season,
+  (SELECT min(a.season) FROM core_appearances a WHERE a.person_id = p.id) AS first_season,
+  (SELECT max(a.season) FROM core_appearances a WHERE a.person_id = p.id) AS last_season,
+  (SELECT count(*) FROM core_appearances a WHERE a.person_id = p.id)      AS appearances,
   (SELECT count(*) FROM core_appearances a
-    WHERE a.person_key IN (SELECT n.person_key FROM core_person_names n WHERE n.person_id = p.id)) AS appearances,
-  (SELECT count(*) FROM core_appearances a
-    WHERE a.role = 'start'
-      AND a.person_key IN (SELECT n.person_key FROM core_person_names n WHERE n.person_id = p.id)) AS starts,
+    WHERE a.role = 'start' AND a.person_id = p.id)                        AS starts,
   (SELECT count(*) FROM core_person_roles r WHERE r.person_id = p.id)
     + (SELECT count(*) FROM core_declared_coach_spells d WHERE d.person_id = p.id) AS role_count,
   (SELECT min(year) FROM (

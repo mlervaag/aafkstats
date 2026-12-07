@@ -1038,8 +1038,9 @@ function loadPersonIds(db: Db): Set<string> {
  *
  * Bare AaFKs egen oppstilling er med. Et navneoppslag på motstanderlaget ville
  * truffet en AaFK-spiller med samme navn, og det er verre enn ingen lenke.
- * Oppslaget på person_id speiler `squad`-viewet, så lenken peker dit stallen og
- * personregisteret allerede har plassert spilleren.
+ * person_id er avgjort per sesong i byggesteget, det samme som `squad`-viewet
+ * leser, så lenken peker dit stallen og personregisteret allerede har plassert
+ * spilleren — også når to navnebrødre i hver sin epoke deler navnet.
  */
 export function loadMatchPlayerLinks(matchId: string): Map<string, string> {
   const db = open();
@@ -1047,8 +1048,7 @@ export function loadMatchPlayerLinks(matchId: string): Map<string, string> {
     const personIds = loadPersonIds(db);
     const rows = all<{ name: string; person_key: string; person_id: string | null }>(
       db,
-      `SELECT DISTINCT a.name, a.person_key,
-              (SELECT n.person_id FROM core_person_names n WHERE n.person_key = a.person_key) AS person_id
+      `SELECT DISTINCT a.name, a.person_key, a.person_id
          FROM core_appearances a
         WHERE a.match_id = ?`,
       matchId,

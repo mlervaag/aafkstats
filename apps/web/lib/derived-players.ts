@@ -55,8 +55,8 @@ export {
  * Alle spillere uten personfil, flest kamper først.
  *
  * En ID som allerede tilhører en personfil slippes. Det skal ikke kunne skje —
- * en spiller hvis `person_key` finnes i `core_person_names` får `person_id` satt
- * og er dermed ikke utledet — men filnavnet er valgt for hånd og trenger ikke
+ * en spiller som en personfil dekker den sesongen, får `person_id` satt i
+ * byggesteget og er dermed ikke utledet — men filnavnet er valgt for hånd og trenger ikke
  * være `slugify(navnet)`. Skulle de to likevel kollidere, er det personfila som
  * eier adressen, og den utledede sida som skal vike. `derived-players.test.ts`
  * feiler hvis det inntreffer, slik at det oppdages i stedet for å bli en side
