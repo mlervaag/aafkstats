@@ -24,6 +24,9 @@
 #
 # Desember 2026: Sunnmørsposten 2003 er lest i faksimile. Fire mål i tre kamper sto i
 # 90. minutt uten tilleggstid. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+#
+# Desember 2026: Sunnmørsposten 2004 er lest i faksimile. To mål sto i 90. minutt uten
+# tilleggstid. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
 exceptions:
   - entity: match
     id: 1964-05-10-aalesunds-fk-hodd
@@ -2430,3 +2433,17 @@ exceptions:
         page: "19"
       - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
         page: "60"
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: events[2]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 90. minutt. Sunnmørsposten 26. april 2004, side 17, fører det på
+      overtid (90+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2004-10-24-aalesunds-fk-kongsvinger
+    path: events[3]
+    change: remove
+    reason: >
+      Moldskreds andre mål sto i 90. minutt. Sunnmørsposten 25. oktober 2004, side 17, fører
+      det på overtid (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
