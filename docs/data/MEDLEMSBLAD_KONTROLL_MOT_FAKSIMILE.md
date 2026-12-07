@@ -15,12 +15,12 @@ menneske har ikke kontrollert lesingen.
   [Slik ble kampene rettet](#slik-ble-kampene-rettet).
 - **Fem kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
   eller bare én er lest.
-- **Seksten kildepåstander fra medlemsbladet for 1960 sto ikke i bladet.** De
+- **Atten kildepåstander fra medlemsbladet for 1960 sto ikke i bladet.** De
   er trukket, og resultatlisten på side 60 er ført inn rad for rad. Se
   [Fila for 1960 ført inn på nytt](#fila-for-1960-ført-inn-på-nytt).
-- **Fjorten av de tjueni radene fra resultatlisten i bladet for 1959 har feil
-  resultat.** Én er rettet. De tretten andre venter på unntak fra
-  bevaringsvernet.
+- **Fjorten av de tjueni radene fra resultatlisten i bladet for 1959 var ført
+  med feil resultat.** Alle er rettet. Se
+  [Radene fra 1959 rettet](#radene-fra-1959-rettet).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -201,7 +201,7 @@ fra OCR-teksten.
 
 29 kamper, 64–31 i mål. Det er summen bladet selv oppgir under listen.
 
-Arkivet fører disse fjorten annerledes: Rollon 1–0, Hødd 4–0, Ørsta 3–0,
+Arkivet førte disse fjorten annerledes fram til rettingen: Rollon 1–0, Hødd 4–0, Ørsta 3–0,
 Aksla 0–1 og Tatran Presov 1–4 blant privatkampene, Aksla 2–2 og Langevåg 2–0
 i Vårcupen, Spjelkavik 6–1, Skarbøvik 3–1 og Herd 1–0 i Sommercupen,
 Skarbøvik 2–1 i cupen, og Braatt 3–0, Hødd 4–1 og KFK 1–3 i høstserien.
@@ -301,25 +301,47 @@ påstander» i [`DATAMODELL.md`](../DATAMODELL.md).
 - De gamle beslutningene er ikke skrevet om. De forteller hva som ble
   besluttet om påstander som nå er trukket.
 
-Sesongen viser fortsatt til side 69 i feltet `page`. Å rette det er en endring
-bevaringsvernet stanser. Se [Det som ikke er gjort](#det-som-ikke-er-gjort).
+**De to første påstandene i fila er også trukket.** «Sunnmørscupen: ÅFK–Aksla
+4–1» og «ÅFK–Langevåg 1–3» viste til side 19. Siden ble lest i faksimile
+7. desember 2026. Den omtaler en treningskamp mot Aksla som endte 1–1, og
+reservelagets kamper mot Aksla og Langevåg. Resultatlisten på side 60 har
+ingen av de to resultatene i Sunnmørscupen. Av de nitten opprinnelige
+påstandene står bare finalen mot Hødd 1–0 på side 43 igjen. Sesongen viser nå
+til side 60.
+
+## Radene fra 1959 rettet
+
+De tretten radene er rettet 7. desember 2026 etter listen over, med 31
+godkjente unntak. Motstander og rekkefølge stemte med bladet, så radene er
+rettet på stedet og har beholdt nummer og ID, slik raden for Tatran Presov
+ble rettet.
+
+- **Det gamle resultatet står igjen på hver rad,** under `corrections`.
+  Avisløypa hadde lett etter resultatene slik de var ført. De tretten
+  hypotesene er avsluttet i statusrapporten som `rejected_source_mismatch`,
+  merket `corrected`. Ordningen er beskrevet under «Rettede påstander» i
+  [`DATAMODELL.md`](../DATAMODELL.md).
+- **Medlemsbladet for 1965 har de samme tretten resultatene** på side 15.
+  Radene er samlet med raden for samme oppgjør der. Kretsens årsrapport for
+  1959 har tre av dem: Aksla 3–0 og Langevåg 0–1 i Vårcupen og Skarbøvik 1–0
+  i cupen.
+- **Ingen av radene var koblet til en kamp,** så ingen kampfil er endret.
+- **Tolv kandidatlister er tatt ut av søkeloggen**
+  `nb-dateless-discovery-1955-1959.yaml`. Loggen er arbeidskøen for
+  påstander som venter på kontroll, og listene var rangert etter de gale
+  resultatene. Beslutningene i `nb-dateless-canonical-review-1950-1971.yaml`
+  står urørt. De fant ikke resultatene i avisene, og det stemmer med at
+  resultatene aldri sto i bladet.
+- Raden for cupkampen mot Skarbøvik sier «etter ekstraomganger» i noten, men
+  feltet `extraTime` er ikke satt. Det er en endring bevaringsvernet stanser,
+  og det finnes ikke unntak for den.
+- De tretten rettede radene har ingen gyldig hypotese i avisløypa og må søkes
+  opp på nytt før de kan bli kamper.
 
 ## Det som ikke er gjort
 
-- **De tretten andre feilførte radene fra 1959 står fortsatt.** Rettingen
-  trenger 31 unntak: resultatet og noten i hver rad. De er foreslått i en
-  egen endring og må godkjennes og ligge på `main` før rettingen. Radene
-  rettes på stedet og beholder nummer og ID, slik raden for Tatran Presov ble
-  rettet: motstander og rekkefølge stemmer med bladet, det er tallene som er
-  feil.
-- **De to første påstandene i fila for 1960 står ikke på siden de viser til.**
-  «Sunnmørscupen: ÅFK–Aksla 4–1» og «ÅFK–Langevåg 1–3» viser til side 19.
-  Siden ble lest i faksimile 7. desember 2026. Den omtaler en treningskamp
-  mot Aksla som endte 1–1, og reservelagets kamper mot Aksla og Langevåg.
-  Resultatlisten på side 60 har ingen av de to resultatene i Sunnmørscupen.
-  Unntakene for å trekke dem er med i samme forslag, sammen med unntaket for
-  å rette sesongens `page` fra 69 til 60. Den tredje påstanden, finalen mot
-  Hødd 1–0 på side 43, stemmer.
+- **De rettede radene fra 1959 og de nye radene fra 1960 er ikke søkt opp i
+  avisene.** Avisløypa har bare hypoteser om det som sto før.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
   resultatlisten. Listen står på side 48. Det er ikke rettet.
 - Kampen mot Westbahn Linz står fortsatt på 28. juli 1957. Tidens Krav gir

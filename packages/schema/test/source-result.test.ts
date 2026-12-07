@@ -25,6 +25,29 @@ describe("kildedokumenterte resultater", () => {
     expect(parsed.success).toBe(false);
   });
 
+  describe("rettede påstander", () => {
+    const row = (score: [number, number], previousScore: [number, number]) => ({
+      sourceId: "medlemsblad", scorePerspective: "aafk",
+      seasons: [{ year: 1959, page: 60, results: [{
+        claimId: `srcclaim-${"1".padStart(32, "0")}`, no: 1, opponent: "Rollon", score,
+        corrections: [{ correctedAt: "2026-12-07", previousScore, reason: "Raden var ført med feil resultat." }],
+      }] }],
+    });
+
+    it("bevarer det raden sa før rettingen", () => {
+      // Medlemsbladet 1959: Rollon var ført 1–0, lista har 2–2.
+      const [result] = flattenSourceResults(sourceResultCollection.parse(row([2, 2], [1, 0])));
+      expect(result).toMatchObject({ aafkGoals: 2, opponentGoals: 2 });
+      expect(result!.corrections).toEqual([{ correctedAt: "2026-12-07", aafkGoals: 1, opponentGoals: 0, reason: "Raden var ført med feil resultat." }]);
+    });
+
+    it("avviser en retting som ikke endret resultatet", () => {
+      const parsed = sourceResultCollection.safeParse(row([2, 2], [2, 2]));
+      expect(parsed.success).toBe(false);
+      expect(JSON.stringify(parsed.error?.issues)).toContain("samme resultat som påstanden har nå");
+    });
+  });
+
   describe("trukne påstander", () => {
     const claim = (no: number) => `srcclaim-${String(no).padStart(32, "0")}`;
     const result = (no: number) => ({ claimId: claim(no), no, opponent: "Hødd", score: [1, 0] });
