@@ -15,6 +15,7 @@ away:
   clubId: hodd
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
 attendance: 2839
 referee: Bjarne Hansen
@@ -23,7 +24,10 @@ events:
     type: goal
     team: away
     player: Tommy Sylte
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b65442172c574e06141feab778d0a2c0?page=8
+    date: 2002-05-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -47,6 +51,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-18, side 47. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b65442172c574e06141feab778d0a2c0?page=8
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-05-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

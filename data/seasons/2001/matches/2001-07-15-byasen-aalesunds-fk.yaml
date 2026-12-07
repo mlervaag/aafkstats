@@ -31,7 +31,27 @@ events:
     type: goal
     team: away
     player: Frode Fagermo
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Nils Ottar Sandø
+      - Hans Jørgen Andersen
+      - Erling Ytterland
+    subs:
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6827765bb0ee80301be34843d6183fc7?page=6
+    date: 2001-07-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -55,6 +75,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-07-16, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6827765bb0ee80301be34843d6183fc7?page=6
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-07-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

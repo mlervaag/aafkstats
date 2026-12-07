@@ -10,14 +10,57 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: raufoss-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 571
+referee: Kim Rune Borgersen
+events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: Hans Jørgen Andersen
+    playerOff: Nils Ottar Sandø
+  - minute: 51
+    type: goal
+    team: away
+    player: Marino Rahmberg
+  - minute: 58
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Tor Hogne Aarøy
+  - minute: 74
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Paulo dos Santos
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Hans Jørgen Andersen
+      - Eirik Hoseth
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/20a4a144746f09a36939d1851ad94519?page=16
+    date: 2001-05-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +74,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/20a4a144746f09a36939d1851ad94519?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-05-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

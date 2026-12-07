@@ -16,8 +16,46 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 435
+referee: Stig Rune Krokdal
+events:
+  - minute: 80
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Paulo dos Santos
+  - minute: 86
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Erling Ytterland
+  - minute: 89
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Nils Ottar Sandø
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Erling Ytterland
+      - Nils Ottar Sandø
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9ed3f4b81126a5ab8709bf0a6d65fda9?page=17
+    date: 2001-06-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +69,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ed3f4b81126a5ab8709bf0a6d65fda9?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-06-18, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -35,7 +35,28 @@ events:
     type: penalty_goal
     team: home
     player: Stian Theting
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Ole Johnny Ødegaard
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Nils Ottar Sandø
+      - Johnny Vattøy
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    date: 2001-09-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -59,6 +80,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-09-24, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-09-24, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

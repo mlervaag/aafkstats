@@ -10,14 +10,91 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: stromsgodset
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2722
+referee: Frank Vik
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 24
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 52
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 58
+    type: substitution
+    team: away
+    player: Peter Lindau
+    playerOff: Anders Michelsen
+  - minute: 58
+    type: substitution
+    team: away
+    player: Vegard Strøm
+    playerOff: Rune Hagen
+  - minute: 83
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 87
+    type: substitution
+    team: home
+    player: Øyvind Gjerde
+    playerOff: Pål Stadsnes
+  - minute: 90
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Johnny Vattøy
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Øystein Esjeholm
+      - Øyvind Gjerde
+      - Fredrik Klock
+  away:
+    formation: 4-5-1
+    starters:
+      - Thomas Solvoll
+      - Bjørn Stephansen
+      - Vidar Evensen
+      - Thomas Wæhler
+      - Robert Holmen
+      - Anders Michelsen
+      - Paal Alsaker
+      - Kenneth Karlsen
+      - Lars Granaas
+      - Rune Hagen
+      - Jostein Flo
+    subs:
+      - Peter Lindau
+      - Vegard Strøm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a0fa23e070d4fbeb8cc71372e5a08d8f?page=16
+    date: 2002-09-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +108,21 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a0fa23e070d4fbeb8cc71372e5a08d8f?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-09-30, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

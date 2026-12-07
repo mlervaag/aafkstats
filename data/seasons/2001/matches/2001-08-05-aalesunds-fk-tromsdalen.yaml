@@ -40,7 +40,27 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Nils Ottar Sandø
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2d4d1e044c497b7ea1e2c5b9840cd7a0?page=14
+    date: 2001-08-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -65,6 +85,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-06, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d4d1e044c497b7ea1e2c5b9840cd7a0?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-08-06, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -55,7 +55,28 @@ events:
     type: goal
     team: away
     player: Eirik Hoseth
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    date: 2001-08-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -79,6 +100,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-13, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-08-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

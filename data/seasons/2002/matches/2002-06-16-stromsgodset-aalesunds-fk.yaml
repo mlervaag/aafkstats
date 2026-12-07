@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: marienlyst-stadion
 neutralVenue: false
 attendance: 1804
 referee: Tor Arne Fiskum
@@ -27,7 +28,45 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Thomas Solvoll
+      - Bjørn Fr. Stephansen
+      - Robert Holmen
+      - Kenneth Karlsen
+      - Thomas Wæhler
+      - Lars Granaas
+      - Peter Lindau
+      - Paal Chr. Alsaker
+      - Hans Erik Ødegaard
+      - Jostein Flo
+      - Lasse Olsen
+    subs:
+      - Thomas Sørum
+      - Vegard Strøm
+      - Anders Michelsen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Marius Aam
+      - Øystein Esjeholm
+      - Jonny Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ce1e8cb075c349e0507626a46293a6e2?page=19
+    date: 2002-06-17
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -51,6 +90,15 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-06-17, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ce1e8cb075c349e0507626a46293a6e2?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-06-17, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "91"

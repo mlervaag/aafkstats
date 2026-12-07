@@ -31,7 +31,44 @@ events:
     type: goal
     team: away
     player: Hans Jørgen Andersen
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Knut Borch
+      - Svein Morten Johansen
+      - Arne Vidar Moen
+      - Mika Koppinen
+      - Hans Åge Yndestad
+      - Ole Talberg
+      - Roar Christensen
+      - Bjørn Johansen
+      - Ole Andreas Nilsen
+      - Peter Kovacs
+      - Morten Gamst Pedersen
+    subs:
+      - Thomas Hafstad
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Pål Stadsnes
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Hans Jørgen Andersen
+      - Øyvind Gjerde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4e94da3f711d2f172dbf264faa28d88a?page=16
+    date: 2002-10-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -55,6 +92,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-10-20, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4e94da3f711d2f172dbf264faa28d88a?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-10-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "95"

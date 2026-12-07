@@ -18,6 +18,7 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 attendance: 670
+referee: Per Ivar Staberg
 events:
   - minute: 48
     type: goal
@@ -39,7 +40,47 @@ events:
     type: goal
     team: home
     player: Øystein Esjeholm
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Marius Aam
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Jonny Hansen
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Øystein Esjeholm
+      - Johnny Vattøy
+      - Eirik Hoseth
+  away:
+    formation: 4-3-3
+    starters:
+      - Terje Skjeldestad
+      - Robbie Russel
+      - Eirik Hillestad
+      - Kjetil Holvik
+      - Terje Flugheim
+      - Rune Bolseth
+      - Dag Christian Sørum
+      - Anders Stadheim
+      - Alexander Ødegaard
+      - Håvard Flo
+      - Tommy Øren
+    subs:
+      - Rune Buer Johansen
+      - Kristian Ystaas
+      - Kurt Heggestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ab7ba0370c00c6a233606dd08e2a8d12?page=19
+    date: 2002-06-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/Cup.html
@@ -63,6 +104,15 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab7ba0370c00c6a233606dd08e2a8d12?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-06-27, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"

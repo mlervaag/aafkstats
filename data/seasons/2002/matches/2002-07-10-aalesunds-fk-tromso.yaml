@@ -44,7 +44,46 @@ events:
     type: goal
     team: home
     player: Eirik Hoseth
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Jonny Hansen
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Eirik Hoseth
+      - Joakim Austnes
+      - Marius Aam
+  away:
+    formation: 4-4-2
+    starters:
+      - Thomas Tøllefsen
+      - Svein Morten Johansen
+      - Roger Lange
+      - Arne Vidar Moen
+      - Miika Koppinen
+      - Thomas Hafstad
+      - Roar Christensen
+      - Bjørn Johansen
+      - Ole Andreas Nilsen
+      - Vegard Berg Johansen
+      - Morten Gamst Pedersen
+    subs:
+      - Leo Olsen
+      - Lars Iver Strand
+      - Rune Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5b4d79803e14f086bde6da4e887012d8?page=19
+    date: 2002-07-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -69,6 +108,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-07-11, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b4d79803e14f086bde6da4e887012d8?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-07-11, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

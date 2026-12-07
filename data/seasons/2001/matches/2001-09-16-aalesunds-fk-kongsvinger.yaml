@@ -36,7 +36,28 @@ events:
     type: goal
     team: home
     player: Amund Skiri
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Bjørnar Hoel
+      - Bjørn Erik Melland
+      - Nils Ottar Sandø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/282c3fd8650288b41c728f269530430a?page=16
+    date: 2001-09-17
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -61,6 +82,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-09-17, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/282c3fd8650288b41c728f269530430a?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-09-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

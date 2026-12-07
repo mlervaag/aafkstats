@@ -1,0 +1,193 @@
+import { describe, expect, it } from "vitest";
+import { parse } from "yaml";
+import { facsimileReadings } from "@aafkstats/schema";
+import type { FacsimileLedgerReading } from "@aafkstats/schema";
+import {
+  readingEvents,
+  readingFacts,
+  readingLineups,
+  readingProblems,
+  readingRemarks,
+  readingUrl,
+  reviewEntry,
+  upsertReviews,
+} from "../src/facsimile/ledger.js";
+
+function reading(overrides: Partial<FacsimileLedgerReading> = {}): FacsimileLedgerReading {
+  return {
+    matchId: "2000-05-28-aalesunds-fk-orkla-fk",
+    issueId: "5b04ea0ac8e3f6e7608e029a6fb7cc5b",
+    urn: "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000529_118_117_1",
+    issued: "2000-05-29",
+    page: 19,
+    genre: "match_report",
+    printed: { home: 2, away: 1 },
+    halfTime: { home: 1, away: 0 },
+    referee: "Sindre Eikrem",
+    events: [
+      { minute: 45, stoppage: 2, type: "goal", team: "home", player: "Trond Fredriksen" },
+      { type: "yellow_card", team: "away", player: "Uten Minutt" },
+      { minute: 50, type: "own_goal", team: "home" },
+      { minute: 12, type: "red_card", team: "away", player: "Ola Engvik" },
+      { minute: 88, type: "penalty_goal", team: "away", player: "Paolo dos Santos" },
+    ],
+    lineups: [],
+    ...overrides,
+  };
+}
+
+describe("lesing holdt opp mot seg selv", () => {
+  it("godtar en lesing der målrekka går opp i resultat og pause", () => {
+    // 45+2 er første omgang, selvmålet teller for laget som fikk det.
+    expect(readingProblems(reading())).toEqual([]);
+  });
+
+  it("melder når målrekka ikke går opp i resultatet", () => {
+    expect(readingProblems(reading({ printed: { home: 3, away: 1 } })))
+      .toContain("målrekka gir 2-1, resultatet er 3-1");
+  });
+
+  it("melder når målene før pause ikke går opp i pausen", () => {
+    expect(readingProblems(reading({ halfTime: { home: 0, away: 0 } })))
+      .toContain("målene før pause gir 1-0, pausen er 0-0");
+  });
+
+  it("melder tilleggstid etter et minutt som ikke avslutter en omgang", () => {
+    const problems = readingProblems(reading({
+      printed: { home: 1, away: 0 },
+      halfTime: undefined,
+      events: [{ minute: 30, stoppage: 1, type: "goal", team: "home", player: "A" }],
+    }));
+    expect(problems).toContain("tilleggstid etter et minutt som ikke avslutter en omgang");
+  });
+
+  it("godtar et mål uten minutt når pausen kan gå opp begge veier, men fører ingen hendelser", () => {
+    // Sandefjord–AaFK 2001: 2–2-målet står uten minutt, pausen var 2–1.
+    const sandefjord = reading({
+      printed: { home: 3, away: 3 },
+      halfTime: { home: 2, away: 1 },
+      events: [
+        { minute: 7, type: "goal", team: "home", player: "Fredrik Thorsen" },
+        { minute: 15, type: "goal", team: "away", player: "Tor Hogne Aarøy" },
+        { minute: 38, type: "goal", team: "home", player: "Fredrik Thorsen" },
+        { type: "goal", team: "away", player: "Erling Ytterland" },
+        { minute: 69, type: "goal", team: "away", player: "Amund Skiri" },
+        { minute: 75, type: "penalty_goal", team: "home", player: "Tom Roger Ellefsen" },
+      ],
+    });
+    expect(readingProblems(sandefjord)).toEqual([]);
+    expect(readingEvents(sandefjord, {})).toEqual([]);
+    expect(readingFacts(sandefjord, {}).events).toBeUndefined();
+  });
+});
+
+describe("laguttaket", () => {
+  const starters = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "Tor Hogne Aarøy"];
+  const lineups = [{ team: "away" as const, starters, substitutes: [{ player: "Joakim Austnes", minute: 74, replaced: "Tor Hogne Aarøy" }, { player: "Uten Minutt" }] }];
+
+  it("gir byttet som hendelse når avisa sier minutt og hvem som gikk ut", () => {
+    const events = readingEvents(reading({ printed: { home: 0, away: 0 }, halfTime: undefined, events: [], lineups }), {});
+    expect(events).toEqual([{ minute: 74, type: "substitution", team: "away", player: "Joakim Austnes", playerOff: "Tor Hogne Aarøy" }]);
+    expect(readingLineups(reading({ lineups }), { A: "Anders" })).toEqual([
+      { team: "away", starters: ["Anders", ...starters.slice(1)], subs: ["Joakim Austnes", "Uten Minutt"] },
+    ]);
+  });
+
+  it("melder et laguttak som ikke har elleve fra start, eller et bytte for en som ikke spilte", () => {
+    const problems = readingProblems(reading({
+      lineups: [{ team: "away", starters: starters.slice(1), substitutes: [{ player: "X", minute: 60, replaced: "Ukjent" }] }],
+    }));
+    expect(problems).toContain("10 spillere fra start for away");
+    expect(problems).toContain("X erstattet Ukjent, som ikke står i laguttaket");
+  });
+
+  it("sier fra om en målscorer som ikke står i laguttaket til laget sitt", () => {
+    const remarks = readingRemarks(reading({
+      events: [{ minute: 10, type: "goal", team: "away", player: "Paolo dos Santos" }, { minute: 20, type: "goal", team: "away", player: "Aarøy" }],
+      lineups,
+    }), { "Paolo dos Santos": "Paulo dos Santos" });
+    // Etternavnet alene holder: avisa skriver ofte bare «Aarøy» i målrekka.
+    expect(remarks).toEqual(["Paulo dos Santos (goal) står ikke i laguttaket"]);
+  });
+});
+
+describe("fra lesing til kampfil", () => {
+  it("tar med hendelser med minutt, i rekkefølge, med navnene arkivet bruker", () => {
+    const events = readingEvents(reading(), { "Paolo dos Santos": "Paulo dos Santos" });
+    expect(events.map((event) => [event.minute, event.stoppage, event.type, event.player])).toEqual([
+      [12, undefined, "red_card", "Ola Engvik"],
+      [45, 2, "goal", "Trond Fredriksen"],
+      [50, undefined, "own_goal", undefined],
+      [88, undefined, "penalty_goal", "Paulo dos Santos"],
+    ]);
+  });
+
+  it("lenker siden i viseren, som teller fra 0", () => {
+    expect(readingUrl(reading())).toBe("https://www.nb.no/items/5b04ea0ac8e3f6e7608e029a6fb7cc5b?page=18");
+  });
+
+  it("fører ikke omtrentlig tilskuertall som tilskuertall", () => {
+    expect(readingFacts(reading({ attendanceApprox: 500 }), {}).attendance).toBeUndefined();
+  });
+});
+
+describe("loggen", () => {
+  it("avviser samme kamp lest to ganger", () => {
+    const ledger = {
+      contract: "nb-facsimile-readings@1",
+      newspaper: "Sunnmørsposten",
+      providerId: "nasjonalbiblioteket",
+      readAt: "2026-12-07",
+      access: "Innlogget tilgang.",
+      readings: [reading(), reading()],
+    };
+    expect(facsimileReadings.safeParse(ledger).success).toBe(false);
+  });
+});
+
+describe("gjennomgangsloggen", () => {
+  const text = [
+    "contract: newspaper-enrichment-reviews@2",
+    "entries:",
+    "  - matchId: 1999-01-01-a",
+    "    status: ocr_correlated",
+    "    genres: &a1",
+    "      - match_report",
+    "    note: første",
+    "  - matchId: 2001-01-01-c",
+    "    status: not_found",
+    "    genres: *a1",
+    "",
+  ].join("\n");
+  const entry = reviewEntry(reading({ matchId: "2000-05-28-b" }), "Sunnmørsposten", "AaFK–Orkla", ["events"], 3);
+
+  it("legger en ny kamp inn på plass og lar resten stå urørt", () => {
+    const out = upsertReviews(text, [entry]);
+    expect(parse(out).entries.map((item: { matchId: string }) => item.matchId))
+      .toEqual(["1999-01-01-a", "2000-05-28-b", "2001-01-01-c"]);
+    // Ankeret som en annen kommando skrev, står der fortsatt.
+    expect(out).toContain("genres: &a1");
+    expect(out).toContain("genres: *a1");
+  });
+
+  it("bytter ut en eldre gjennomgang av samme kamp", () => {
+    const again = upsertReviews(upsertReviews(text, [entry]), [{ ...entry, newEvents: 4 }]);
+    const entries = parse(again).entries as Array<{ matchId: string; newEvents?: number }>;
+    expect(entries).toHaveLength(3);
+    expect(entries.find((item) => item.matchId === "2000-05-28-b")?.newEvents).toBe(4);
+  });
+
+  it("fører faksimilelesingen slik statusen regner en kamp som ferdig", () => {
+    expect(entry).toMatchObject({
+      status: "ocr_correlated",
+      reviewMethod: "facsimile",
+      facsimileReviewed: true,
+      canonicalLinked: true,
+      issued: "2000-05-29",
+      page: "19",
+      genres: ["match_report"],
+      newEvents: 3,
+    });
+    expect(entry.note.length).toBeLessThanOrEqual(500);
+  });
+});

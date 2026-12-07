@@ -31,7 +31,27 @@ events:
     type: goal
     team: home
     player: Frode Fagermo
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Bjørnar Hoel
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Erling Ytterland
+      - Nils Ottar Sandø
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/55e65ae14b32e8d216f4a04a66f73dcb?page=18
+    date: 2001-06-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -55,6 +75,13 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-06-11, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/55e65ae14b32e8d216f4a04a66f73dcb?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-06-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

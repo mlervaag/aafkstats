@@ -43,7 +43,44 @@ events:
     type: goal
     team: home
     player: Christian Johnsen
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Kim Deinoff
+      - Espen Haug
+      - Jarl A. Storbæk
+      - Tomas Nygård
+      - Tom Larsen
+      - Jon A. Bjørkøy
+      - Arild Rebne
+      - Harald Lødemel
+      - Haraldur Ingolfsson
+      - Kristian Johnsen
+      - Marino Rahmberg
+    subs:
+      - Albert Cole
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Øystein Esjeholm
+    subs:
+      - Marius Aam
+      - Frode Fagermo
+      - Hans Jørgen Andersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    date: 2002-04-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -67,6 +104,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-04-22, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-04-22, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"
