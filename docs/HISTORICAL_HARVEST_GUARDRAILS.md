@@ -196,7 +196,7 @@ Kildekritikken og historieskrivingen forblir et redaksjonelt og menneskelig ansv
 Et unntak virker **først når det finnes i BASE-commit**. Det betyr at en endring som trenger et unntak må deles i to:
 
 1. En egen PR som legger inn unntaket i `data/preservation-exceptions.yaml`, med begrunnelse og kildehenvisning. Filen er dekket av `CODEOWNERS`, så et menneske må se den.
-2. PR-en som utfører selve endringen.
+2. PR-en som utfører selve endringen. Den tar også unntaket ut av fila igjen, se «Et unntak brukes én gang» under.
 
 Legges unntaket og endringen inn samtidig, rapporteres unntaket som **selvgodkjent**, det gjelder ikke, og kjøringen feller.
 
@@ -217,9 +217,21 @@ exceptions:
 
 Identiteten er `entity + id + path + change`. Begrunnelse og kildehenvisninger kan omformuleres uten at dispensasjonen regnes som ny — men endrer du sti eller endringstype, er det et nytt unntak som må godkjennes på nytt.
 
+### Et unntak brukes én gang
+
+Godkjenningen ligger i BASE. Endringen som bruker unntaket, kan derfor ta det ut av fila i samme PR, og skal gjøre det:
+
+```bash
+pnpm data:historical-preservation -- --base origin/main --consume
+```
+
+Kommandoen kjører kontrollen, og går den gjennom, flytter den unntakene endringen brukte, til `data/preservation-exceptions-archive.yaml`. Vernet leser ikke arkivfila. Den finnes fordi begrunnelsene sier hvorfor en verdi ble endret.
+
+Før desember 2026 ble unntakene stående etter bruk. Da lå det 318 unntak i fila, alle brukt, og hvert av dem ville godkjent en ny endring på samme sti uten at noen hadde sett på den. `data/preservation-exceptions.yaml` skal være tom når ingen endring venter.
+
 ### Ubrukte unntak
 
-Et unntak som ikke matcher noen faktisk endring rapporteres som `stale`. Det feller ikke bygget, men bør ryddes bort: et unntak som ligger igjen er en åpen dør ingen lenger holder øye med.
+Et unntak som ikke matcher noen faktisk endring rapporteres som `stale`. Det feller ikke bygget, men bør ryddes bort: et unntak som ligger igjen er en åpen dør ingen lenger holder øye med. Et brukt unntak som fortsatt står i fila, meldes med «MERK».
 
 ---
 
