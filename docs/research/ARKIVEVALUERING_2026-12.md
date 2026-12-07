@@ -871,3 +871,64 @@ Arbeiderbladet, som Dagsavisen het før 1998, er åpen for 1945–1997. Trykket 
 resultatbokser for 2. divisjon på 1980- og 1990-tallet, er dette også veien til
 målscorerne for 1982–1997, som evalueringen ellers la til Sunnmørsposten. Det er ikke
 prøvd ennå.
+
+## 14. Samlet oversikt over det som er gjort
+
+Alt under er merget til `main` 6.–7. desember 2026. Tabellen gjelder arbeidet som fulgte
+av denne evalueringen. Samtidig ble #295 og #296 merget fra et annet arbeid (målscorere
+fra avisreferater med Jev, og kontroll av medlemsbladene 1957–1965 mot faksimile); de
+er ikke med her, men teller med i «nå»-tallene der det er sagt.
+
+| PR | Hva |
+|---|---|
+| #291 | Denne evalueringen, og godkjenning av unntakene fra bevaringsvernet for de 72 kampene i #292 |
+| #292 | 68 seriekamper og 1988-sesongfila til riktig divisjon. 1996-tabellen og NM-kvartfinalen 2019 rettet. 1994-sesongen, NM 2010 og Superfinalen 2010 ført inn. Sluttabeller for 1980, 1981, 1984 og 1988. Målscorere, pause, tilskuertall, bane og dommer fra RSSSF for toppserien 2003–2015 og cupen 2001–2009 |
+| #293 | 151 kamper beriket fra italiensk Wikipedia. Felles berikelsesmodul. Kildeuenighet føres i `conflicts[]` |
+| #294 | 91 kamper i 1. divisjon 2001, 2002, 2004 og 2006 beriket fra Dagsavisens resultatbokser. NB-API-endringen dokumentert. Leseliste for Sunnmørsposten 2000–2009 |
+
+Tre nye kommandoer, alle med tørrkjøring som standard og samme regel (fyll tomme felt,
+rør ikke det som står, før uenighet som konflikt):
+
+- `pnpm ingest:rsssf-round-stats`
+- `pnpm ingest:wikipedia-season`
+- `pnpm ingest:nb-result-box`
+
+Tallene, før og etter:
+
+| | 6. desember | Nå |
+|---|---:|---:|
+| Kamper | 1 725 | 1 751 (1 752 med kampen fra #295) |
+| Komplette sesonger | 40 | 42 |
+| Mål før 2010 med målscorer | 7 | 786 |
+| 2001–2009: kamper med målhendelser | 1 av 296 | 238 av 296 |
+| 2001–2009: kamper med tilskuertall | 4 av 296 | 243 av 296 |
+| 2001–2009: kamper med dommer | 0 av 296 | 212 av 296 |
+| Obligatoriske kamper siden 2010 uten tilskuertall | 262 | 92 |
+| Obligatoriske kamper siden 2010 uten dommer | 349 | 93 |
+| Uavgjorte kildekonflikter på kamper | 1 | 41 (67 med dem fra #295) |
+
+Det som ikke ble som evalueringen antok:
+
+- 1996 hadde ikke feil i kampene. Det var tabellen fra fotball.no som var feil.
+- Italiensk Wikipedia har ikke kampene for 2006, bare stallen.
+- Sunnmørsposten-løypa ga ingenting, fordi NBs API ikke lenger gir tekst rundt treffet.
+- 1984 var ikke en Møre-avdeling; motstanderne var fra Sunnmøre og Hordaland.
+
+Det som står igjen og krever en avgjørelse:
+
+1. De 40 uavgjorte konfliktene om tilskuertall og dommer som berikelsene førte.
+2. Baner som finnes under flere ID-er (Fosshaugane, Sør Arena, Mjøndalen, Sandnes,
+   Strømmen, Komplett Arena).
+3. Dommernavn fra FotMob uten æ, ø og å.
+4. Cupfinalen 2009 står som ikke-nøytral bane på Ullevaal.
+5. Superfinalen er lagt som type `friendly`. Skjemaet har ingen type for supercup.
+6. Norgesserien 1937–1948 har ingen konkurranse i arkivet, så tabellene er ikke hentet.
+7. RSSSFs «Paolo dos Santos» i AaFK–Fredrikstad 2005 er trolig «Paulo».
+
+Det som står igjen og bare krever arbeid:
+
+1. 26 kamper i 1. divisjon 2001–2006 uten boks, og 15 der målene ikke ble ført.
+2. Arbeiderbladet (åpen 1945–1997) som kilde til målscorere for 1982–1997. Ikke prøvd.
+3. De 22 kampene fra 1994 står i aviskøen.
+4. Seriekampene for 1980, 1981, 1984 og 1988, og kamplista før 1982.
+5. Spillerregisteret før 2010.
