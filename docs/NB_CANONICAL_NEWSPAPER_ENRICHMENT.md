@@ -127,10 +127,9 @@ fører så tomme felt inn etter regelen i `packages/ingest/src/enrich.ts`. Den l
 referatet fra `externalReports` og fører gjennomgangen i
 `newspaper-enrichment-reviews.yaml` som `reviewMethod: facsimile`,
 `facsimileReviewed: true`. Baner som ikke finnes i arkivet, blir stående tomme og
-listet. En berikelse oppretter ikke baner. En ny kjøring med `--write` skriver
-gjennomgangen for kampen på nytt, med bare feltene den kjøringen fylte. Kjøres en lesing
-inn igjen, for eksempel fordi en bane har fått én ID, må `fieldsAdded` fra den første
-kjøringen tas vare på.
+listet. En berikelse oppretter ikke baner. Kjøres samme utgave inn igjen med `--write`,
+beholder gjennomgangen `fieldsAdded` fra første kjøring. Er avisa uenig med kampfila om hvem
+som scoret, føres uenigheten som konflikt på kampen. Rene minuttavvik meldes som `MINUTT`.
 
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
 fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 kamper)
