@@ -136,7 +136,19 @@ describe("newspaper enrichment status", () => {
   it("låser massebatchen 1915–1962 og avistittelgrensen", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
-    const scaled = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
+    // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
+    // og 1960 som Tidens Krav daterte etterpå, står i kø; de hører ikke til låsen.
+    const datertSenere = new Set([
+      "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
+      "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
+      "1959-10-04-langevag-aalesunds-fk", "1960-05-19-aalesunds-fk-skarbovik", "1960-05-29-aalesunds-fk-clausenengen",
+      "1960-07-31-framtid-aalesunds-fk", "1960-08-06-aalesunds-fk-molde-fk", "1960-09-11-braatt-aalesunds-fk",
+      "1960-10-09-molde-fk-aalesunds-fk", "1960-10-16-aalesunds-fk-hodd",
+    ]);
+    const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
+    expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(Array(14).fill("pending"));
+    const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{
       matchId: string;

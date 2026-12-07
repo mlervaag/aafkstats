@@ -1,0 +1,52 @@
+id: 1960-05-19-aalesunds-fk-skarbovik
+date: 1960-05-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: skarbovik
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/c9c9ccff86afae036c46b0664c53454f?page=7
+    date: 1960-05-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c9c9ccff86afae036c46b0664c53454f?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 20.5.1960 s. 8. Notisen sier at Ålesund slo Skarbøvik 3–2 i en annendivisjonskamp på Aksla stadion «i går», torsdag 19. mai, og at det sto 0–0 ved pause. Kampen var satt opp til 1. mai, men Tidens Krav 2.5.1960 s. 2 melder den avlyst. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Skarbøvik 3–2 i vårens seriekamper. Begge terminlistene (s. 5 og s. 16) setter kampen opp som hjemmekamp.

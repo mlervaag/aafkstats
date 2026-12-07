@@ -2447,3 +2447,524 @@ exceptions:
     reason: >
       Moldskreds andre mål sto i 90. minutt. Sunnmørsposten 25. oktober 2004, side 17, fører
       det på overtid (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+#
+# Desember 2026, opprydding etter arkivevalueringen (kap. 11 og 14): samme bane under flere
+# ID-er, dommernavn FotMob har skrevet uten æ, ø og å, to cupfinaler ført som ikke-nøytral
+# bane, og én målscorer med RSSSFs skrivefeil.
+  - entity: match
+    id: 2006-08-13-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2009-07-08-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2010-07-04-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2010-08-22-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2011-07-31-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2011-10-30-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2012-05-24-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2012-09-30-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2013-08-18-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2013-10-06-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2014-04-28-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2015-06-27-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «soer-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2015-09-13-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «aaraasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2015-11-01-mjondalen-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «mjoendalen-stadion» og «isachsen-stadion» er samme bane, Mjøndalens hjemmebane. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «isachsen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2016-04-21-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «aaraasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2016-09-09-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «soer-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2017-10-30-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «aaraasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2018-11-11-strommen-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «stroemmen-stadion» og «strommen-stadion» er samme bane, Strømmen stadion. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «strommen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2019-03-30-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «soer-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2019-05-12-strommen-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «stroemmen-stadion» og «strommen-stadion» er samme bane, Strømmen stadion. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «strommen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2020-08-30-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «sparebanken-sor-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2021-05-30-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «sparebanken-sor-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2021-06-18-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2022-05-19-fjora-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2024-04-06-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «sparebanken-sor-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2024-10-05-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2025-04-05-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2016-03-19-fk-haugesund-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-04-17-aalesunds-fk-viking
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-04-24-aalesunds-fk-tromso
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-05-22-bodo-glimt-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-07-10-odds-ballklubb-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-08-05-tromso-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-08-21-stabaek-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-08-26-aalesunds-fk-sarpsborg-08
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-09-18-aalesunds-fk-stromsgodset
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-04-09-stromsgodset-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-04-23-rosenborg-bk-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-05-06-molde-fk-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-05-12-aalesunds-fk-valerenga
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-07-01-sogndal-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-07-16-fk-haugesund-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-09-18-odds-ballklubb-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-10-21-aalesunds-fk-kristiansund
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-06-24-aalesunds-fk-sk-brann
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-06-28-stromsgodset-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Marius Hansen Groetta», uten æ, ø og å. Samme dommer står som «Marius Hansen Grøtta» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-07-01-aalesunds-fk-mjondalen
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Sivert Oeksnes Amland», uten æ, ø og å. Samme dommer står som «Sivert Øksnes Amland» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-07-15-sandefjord-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Sivert Oeksnes Amland», uten æ, ø og å. Samme dommer står som «Sivert Øksnes Amland» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-08-30-start-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-10-18-stabaek-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-11-08-bodo-glimt-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-12-02-aalesunds-fk-sandefjord
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Marius Hansen Groetta», uten æ, ø og å. Samme dommer står som «Marius Hansen Grøtta» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-12-09-aalesunds-fk-stromsgodset
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Sivert Oeksnes Amland», uten æ, ø og å. Samme dommer står som «Sivert Øksnes Amland» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-12-22-mjondalen-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2026-03-15-aalesunds-fk-lillestrom
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2026-05-20-aalesunds-fk-sk-brann
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Joergen Haugen», uten æ, ø og å. Samme dommer står som «Jørgen Haugen» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2026-05-29-aalesunds-fk-hamarkameratene
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Mathias Stoefringshaug», uten æ, ø og å. Samme dommer står som «Mathias Støfringshaug» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2009-11-08-aalesunds-fk-molde-fk
+    path: neutralVenue
+    change: mutate
+    reason: >
+      Cupfinalen 2009 mot Molde ble spilt på Ullevaal i Oslo, som ikke er hjemmebanen til noen av lagene.
+      Kampen sto som ikke-nøytral bane fordi kilden den først ble hentet fra, ikke skiller.
+    sources: []
+  - entity: match
+    id: 2011-11-06-sk-brann-aalesunds-fk
+    path: neutralVenue
+    change: mutate
+    reason: >
+      Cupfinalen 2011 mot Brann ble spilt på Ullevaal i Oslo, som ikke er hjemmebanen til noen av lagene.
+      Kampen sto som ikke-nøytral bane fordi kilden den først ble hentet fra, ikke skiller.
+    sources: []
+  - entity: match
+    id: 2005-05-29-aalesunds-fk-fredrikstad
+    path: events[0]
+    change: remove
+    reason: >
+      Målscoreren sto som «Paolo dos Santos», slik RSSSF skriver ham i denne ene kampen.
+      Han står som «Paulo dos Santos» i 27 andre mål i arkivet, fra Dagsavisen og
+      Sunnmørsposten. Målet føres på nytt med samme minutt, lag og type.
+    sources: []
