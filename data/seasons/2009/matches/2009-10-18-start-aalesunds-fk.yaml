@@ -24,7 +24,46 @@ events:
     type: goal
     team: away
     player: Glenn Roberts
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-1-1
+    starters:
+      - Kenneth Høie
+      - Hunter Freeman
+      - Bård Borgersen
+      - Jesper Mathisen
+      - Rolf Daniel Vikstøl
+      - Morten Hæstad
+      - Solomon James Owello
+      - Oladapo Olufemi
+      - Espen Børufsen
+      - Geir Ludvig Fevang
+      - Mads Stokkelien
+    subs:
+      - Christian Bolanos
+      - Branislav Milicevic
+      - Bernt Hulsker
+  away:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jonatan Tollås Nation
+      - Jonathan Parr
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Trond Fredriksen
+      - Khari Stephenson
+      - Glenn Roberts
+      - Diego Silva
+    subs:
+      - Alexander Mathisen
+      - Amund Skiri
+      - Peter Orry Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/605e3bb425be0a608ddeec0272103cb0?page=32
+    date: 2009-10-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -49,6 +88,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/605e3bb425be0a608ddeec0272103cb0?page=32
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-10-19, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Didrik Fløtre
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Jonathan Parr
+      - Daniel Arnefjord
+      - Ville Jalasto
+      - Demar Phillips
+      - Johan Arneng
+      - Khari Stephenson
+      - Peter Orry Larsen
+      - Trond Fredriksen
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Didrik Fløtre
+      - Reinieri Mayorquin
+      - Glenn Roberts
+  away:
+    formation: 4-3-3
+    starters:
+      - Arni Gautur Arason
+      - Steffen Hagen
+      - Torjus Hansén
+      - Morten Fevang
+      - Anders Rambekk
+      - Magnus Lekven
+      - Tommy Svindal Larsen
+      - Simen Brenne
+      - Alex Valencia
+      - Chukwuma Akabueze
+      - Peter Kovacs
+    subs:
+      - Kenneth Dokken
+      - Håvard Storbæk
+      - Jacob Sørensen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a5bd3d7ff53ac0e00af0728570323991?page=16
+    date: 2009-08-17
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -57,6 +96,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5bd3d7ff53ac0e00af0728570323991?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-08-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

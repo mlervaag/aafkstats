@@ -23,6 +23,19 @@ permissionNote: >
 note: >
   Digitaliserte aviser, særlig Sunnmørsposten. Beste kilde for kamper før 1990.
   Avistekst er opphavsrettsbeskyttet — referat skrives om, med lenke til originalen.
-  Fra desember 2026 også resultatboksene i Dagsavisen for 1. divisjon 2001–2006. Bare
-  utgaver Nasjonalbiblioteket slipper alle inn til blir lest, og bare fakta fra boksen
-  lagres. Navnene der er lest med OCR og ikke kontrollert mot faksimilen.
+  Fra desember 2026 også resultatboksene i Dagsavisen for 1. divisjon 2001–2006, lest med
+  OCR fra utgaver Nasjonalbiblioteket slipper alle inn til. Bare fakta fra boksen lagres.
+
+  Fra 7. desember 2026 leses også lukkede utgaver av Sunnmørsposten i faksimile, med
+  prosjekteiers egen innloggede forsknings- og dokumentasjonstilgang, bekreftet per utgave
+  i NBs viser. Lesingen gjøres av en assistent i eierens nettleserøkt, og lesefilene i
+  data/discovery/facsimile-readings/ sier det med «reader». Bare fakta føres: resultat,
+  pause, bane, tilskuertall, dommer, mål, kort og laguttak. Ingen avistekst og ingen bilder
+  lagres, og ingenting høstes automatisk fra lukkede utgaver. Sider fra lukkede utgaver
+  sendes ikke til eksterne språkmodeller; arbeidsmåten står i
+  docs/research/NB_FAKSIMILE_AGENTOPPDRAG.md.
+
+  Det som ikke er avklart: «termsCheckedAt» gjelder det åpne API-et. NBs vilkår for den
+  innloggede tilgangen er ikke lest opp mot denne arbeidsmåten, verken at en assistent
+  leser i eierens økt eller at fakta derfra publiseres åpent. Statusen er derfor fortsatt
+  «pending» og «accepted_risk».

@@ -32,7 +32,29 @@ events:
     type: own_goal
     team: away
     player: Jonatan Tollås Nation
-externalReports: []
+lineups:
+  home:
+    formation: 4-2-1-3
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Johan Arneng
+      - Reinieri Mayorquin
+      - Khari Stephenson
+      - Glenn Roberts
+      - Tor Hogne Aarøy
+      - Peter Kopteff
+    subs:
+      - Trond Fredriksen
+      - Jonathan Parr
+      - Amund Skiri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0e9f1f812a1be30dd1a95ede31d2da13?page=23
+    date: 2009-06-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -57,6 +79,13 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e9f1f812a1be30dd1a95ede31d2da13?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-06-18, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"

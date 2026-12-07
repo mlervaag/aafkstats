@@ -17,7 +17,7 @@ away:
   halfTimeScore: 1
 venueId: kramyra-stadion
 neutralVenue: false
-attendance: 4444
+attendance: 4544
 referee: Svein Oddvar Moen
 events:
   - minute: 13
@@ -104,9 +104,33 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-09-27, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b14b9afc77bd46f648e4297da146ee4?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+    note: Lest i faksimile av Sandefjords Blad 2004-09-27, sidene 14 og 15, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet. Målminuttene der stemmer med arkivet. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 4444
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 27. september 2004, side 33.
+      - value: 4544
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 27. september 2004, side 17.
+      - value: 4544
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Sandefjords Blad 27. september 2004, side 15.
+    resolved: true
+    chosen: 4544
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Sandefjords Blad har 4544 tilskuere, Dagsavisen 4444.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-09-26-aalesunds-fk-sandefjord

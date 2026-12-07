@@ -28,7 +28,45 @@ events:
     type: goal
     team: home
     player: Diego Silva
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Alexander Mathisen
+      - Khari Stephenson
+      - Demar Phillips
+    subs:
+      - Diego Silva
+      - Pablo Herrera
+      - Trond Fredriksen
+  away:
+    starters:
+      - Adam Larsen Kwarasey
+      - Glenn Andersen
+      - Lars Sætra
+      - Alexander Aas
+      - Joel Riddez
+      - Fredrik Winsnes
+      - Komlan Amewou
+      - Fredrik Nordkvelle
+      - Samir Fazlagic
+      - Alfred Sankoh
+      - Muhamed Keita
+    subs:
+      - Kjetil Lundebakken
+      - Stian Ohr
+      - Ousman Nyan
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5f22e0354a70129db94dc1b0e24c6ac5?page=32
+    date: 2009-11-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -58,6 +96,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f22e0354a70129db94dc1b0e24c6ac5?page=32
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-11-02, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

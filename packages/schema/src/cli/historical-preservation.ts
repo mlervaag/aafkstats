@@ -1,7 +1,14 @@
-import { appendFileSync } from "node:fs";
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { getDefaultBaseRevision, resolveGitSha } from "../historical/git.js";
 import { runFullPreservationAudit, type FullPreservationResult } from "../historical/full-preservation.js";
 import { repoRoot } from "../load.js";
+import {
+  PRESERVATION_EXCEPTIONS_ARCHIVE,
+  appendToExceptionArchive,
+  preservationExceptionKey,
+  takeExceptionBlocks,
+} from "../preservation-exceptions.js";
 
 const RED = "\x1b[31m";
 const GREEN = "\x1b[32m";
@@ -17,6 +24,8 @@ export interface CliOptions {
   dir?: string;
   json?: boolean;
   summaryFile?: string;
+  /** Flytt unntakene endringen brukte, til arkivfila. Bare for arbeidstreet. */
+  consume?: boolean;
 }
 
 export function parsePreservationCliArgs(args: string[]): CliOptions {
@@ -33,6 +42,8 @@ export function parsePreservationCliArgs(args: string[]): CliOptions {
       options.summaryFile = args[++i]!;
     } else if (arg === "--json") {
       options.json = true;
+    } else if (arg === "--consume") {
+      options.consume = true;
     }
   }
   return options;
@@ -72,6 +83,12 @@ export function formatPreservationConsole(result: FullPreservationResult): strin
       lines.push(`  ${RED}✗${RESET} ${ex.entity}/${ex.id} (${ex.path}, ${ex.change})`);
     }
     lines.push(`  ${DIM}Et unntak må godkjennes i en egen endring før det kan brukes.${RESET}`);
+    lines.push("");
+  }
+
+  if (summary.unconsumedExceptions.length > 0) {
+    lines.push(`${YELLOW}${BOLD}MERK:${RESET} ${summary.unconsumedExceptions.length} brukte unntak står fortsatt i unntaksfila.`);
+    lines.push(`  ${DIM}Kjør med --consume før commit, så de ikke blir stående som en åpen dør.${RESET}`);
     lines.push("");
   }
 
@@ -162,6 +179,25 @@ export function formatPreservationStepSummary(result: FullPreservationResult): s
   return lines.join("\n");
 }
 
+/**
+ * Flytter unntakene endringen brukte, fra unntaksfila til arkivfila.
+ *
+ * Et unntak gjelder én endring. Blir det stående, dekker det også neste
+ * endring på samme sti, og den har ingen godkjent. Godkjenningen ligger i
+ * BASE, så kontrollen går gjennom også etter at unntaket er tatt ut.
+ */
+export function consumeUsedExceptions(root: string, result: FullPreservationResult): number {
+  const keys = new Set(result.summary.unconsumedExceptions.map(preservationExceptionKey));
+  if (keys.size === 0) return 0;
+  const file = join(root, "data", "preservation-exceptions.yaml");
+  const archive = join(root, "data", PRESERVATION_EXCEPTIONS_ARCHIVE);
+  const { kept, taken } = takeExceptionBlocks(readFileSync(file, "utf8"), keys);
+  if (taken.length === 0) return 0;
+  writeFileSync(archive, appendToExceptionArchive(existsSync(archive) ? readFileSync(archive, "utf8") : null, taken), "utf8");
+  writeFileSync(file, kept, "utf8");
+  return taken.length;
+}
+
 export async function main() {
   const options = parsePreservationCliArgs(process.argv.slice(2));
   const root = repoRoot();
@@ -200,6 +236,14 @@ export async function main() {
 
     if (!auditResult.passed) {
       process.exit(1);
+    }
+
+    if (options.consume) {
+      if (headRef !== "working-tree") throw new Error("--consume skriver i arbeidstreet og kan ikke brukes med --head");
+      const moved = consumeUsedExceptions(root, auditResult);
+      console.log(moved > 0
+        ? `${GREEN}✓${RESET} ${moved} brukte unntak er flyttet til data/${PRESERVATION_EXCEPTIONS_ARCHIVE}.`
+        : "Ingen brukte unntak å flytte.");
     }
     process.exit(0);
   } catch (err) {

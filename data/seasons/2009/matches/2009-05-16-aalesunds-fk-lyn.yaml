@@ -28,7 +28,45 @@ events:
     type: goal
     team: home
     player: Alexander Mathisen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Amund Skiri
+      - Jonatan Tollås Nation
+      - Ville Jalasto
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Jonathan Parr
+      - Khari Stephenson
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Alexander Mathisen
+      - Trond Fredriksen
+      - Glenn Roberts
+  away:
+    starters:
+      - Johan Dahlin
+      - Magne Simonsen
+      - Mads Dahm
+      - Vegar Gjermundstad
+      - Shane Stefanutto
+      - Thomas Jacobsen
+      - Stanley Ihugba
+      - Jo Inge Berget
+      - Theodor Elmar Bjarnason
+      - Diego Guastavino
+      - Kim Holmen
+    subs:
+      - Erling Knudtzon
+      - Fredrik Dahm
+      - Lucas Pratto
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ee7afb8bb6c6148cf93ae18fd23a1363?page=22
+    date: 2009-05-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -53,6 +91,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee7afb8bb6c6148cf93ae18fd23a1363?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-05-18, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

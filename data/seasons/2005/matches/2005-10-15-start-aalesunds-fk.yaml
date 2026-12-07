@@ -55,7 +55,45 @@ events:
     type: goal
     team: away
     player: Trond Fredriksen
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Rune Nilssen
+      - Steinar Pedersen
+      - Atle Roar Håland
+      - Bård Borgersen
+      - Marius Johnsen
+      - Fredrik Strømstad
+      - Bjarte Lunde Aarsheim
+      - Johannes Hardarson
+      - Alex Valencia
+      - Todi Jönsson
+      - Stefan Bärlin
+    subs:
+      - Lars Martin Engedal
+      - Bala Garba
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Christian Steen
+      - Peter Werni
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Bechara Oliveira
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Karl Oskar Fjørtoft
+      - Morten Moldskred
+      - Haraldur Gudmundsson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6fd1cc6ccf1a82bfff0cfb778c94d4c5?page=16
+    date: 2005-10-17
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -84,6 +122,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6fd1cc6ccf1a82bfff0cfb778c94d4c5?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-10-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

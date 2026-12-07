@@ -129,7 +129,10 @@ lineups:
       - Marcus Andreasson
       - Thomas Holm
       - José Mota
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ab22d006f1661c0dc0a0bbbb2c1653e9?page=28
+    date: 2009-11-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -156,13 +159,14 @@ providers:
       - referee
       - events
       - lineups
-    note: >
-      Mål, pause, bane, tilskuertall og dommer er lest med rsssf-round-stats@1. Kort med minutt,
-      bytter og lagoppstillinger er ført inn for hånd fra samme side. Benken har bare de tre som
-      kom inn; kilden lister ikke de som ble sittende. Kilden skriver «M.B. Diouf» og
-      «Tor Hogne Aaraøy» på de to siste målene og «Amund Robertsen Skiri» i oppstillingen;
-      navnene er ført som Mame Biram Diouf, Tor Hogne Aarøy og Amund Skiri. Kilden oppgir
-      ikke trenere.
+    note: |
+      Mål, pause, bane, tilskuertall og dommer er lest med rsssf-round-stats@1. Kort med minutt, bytter og lagoppstillinger er ført inn for hånd fra samme side. Benken har bare de tre som kom inn; kilden lister ikke de som ble sittende. Kilden skriver «M.B. Diouf» og «Tor Hogne Aaraøy» på de to siste målene og «Amund Robertsen Skiri» i oppstillingen; navnene er ført som Mame Biram Diouf, Tor Hogne Aarøy og Amund Skiri. Kilden oppgir ikke trenere.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab22d006f1661c0dc0a0bbbb2c1653e9?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-11-09, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"

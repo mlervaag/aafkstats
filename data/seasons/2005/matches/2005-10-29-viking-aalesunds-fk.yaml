@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Egil Østenstad
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Iven Austbø
+      - Bjørn Dahl
+      - Brede Paulsen Hangeland
+      - Frode Hansen
+      - Thomas Pereira
+      - Peter Kopteff
+      - Robert Mambo Mumba
+      - Sandro Grande
+      - Allan Gaarde
+      - Egil Østenstad
+      - Toni Nhleko
+    subs:
+      - Allan Borgvardt
+      - Jørgen Tengesdal
+      - Kristian Sørli
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Christian Steen
+      - Peter Werni
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Bechara Oliveira
+      - Trond Fredriksen
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Morten Moldskred
+      - Frode Fagermo
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0b98debb493ab6b056521fde067242e4?page=19
+    date: 2005-10-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -62,6 +101,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0b98debb493ab6b056521fde067242e4?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-10-31, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

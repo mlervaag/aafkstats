@@ -40,7 +40,46 @@ events:
     type: goal
     team: away
     player: Eirik Hoseth
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Håkon Andre Opdal
+      - Cato Guntveit
+      - Kristjan Örn Sigurdsson
+      - Ragnvald Soma
+      - Erlend Hanstveit
+      - Martin Knudsen
+      - Helge Haugen
+      - Paul Scharner
+      - Raymond Kvisvik
+      - Charlie Miller
+      - Robbie Winters
+    subs:
+      - Tom Sanne
+      - Christian Kalvenes
+  away:
+    formation: 4-4-2
+    starters:
+      - Adin Brown
+      - Marius Aam
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Eirik Hoseth
+      - Abdoulaye M'Baye
+    subs:
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3c27f9a66ebe54768660c87a7fabd321?page=21
+    date: 2005-06-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Cup.html
@@ -70,6 +109,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3c27f9a66ebe54768660c87a7fabd321?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-06-30, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"

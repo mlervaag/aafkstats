@@ -112,6 +112,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-07-03, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b2ae31220162cf8fe174396c13ed6f5?page=23
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -121,10 +126,16 @@ conflicts:
         providerId: rsssf
       - value: Per Ivar Staberg
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Terje Hauge
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2007-07-03, side 24, resultatboks lest med OCR: https://www.nb.no/items/4b2ae31220162cf8fe174396c13ed6f5?page=23"
+    resolved: true
+    chosen: Terje Hauge
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2007-07-03, side 24, oppgir Terje Hauge, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2007-premier-2007-07-02-rosenborg-aalesunds-fk

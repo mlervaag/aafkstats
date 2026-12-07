@@ -45,6 +45,8 @@ export interface EnrichmentReport {
   conflicts: string[];
   spellings: string[];
   unknownVenues: Map<string, number>;
+  /** Målrekker som er like på alt unntatt minuttet. Meldes, føres ikke. */
+  minutes: string[];
 }
 
 export interface PlannedEnrichment {
@@ -59,7 +61,7 @@ export interface PlannedEnrichment {
 }
 
 export function newEnrichmentReport(): EnrichmentReport {
-  return { conflicts: [], spellings: [], unknownVenues: new Map() };
+  return { conflicts: [], spellings: [], unknownVenues: new Map(), minutes: [] };
 }
 
 /**
@@ -108,13 +110,27 @@ function editDistance(a: string, b: string): number {
  * «Ken Henry Johnsen» og «Kim André Johnsen» er to dommere, og skal forbli det.
  */
 export function sameNameWrittenDifferently(a: string, b: string): boolean {
-  const norm = (value: string) => foldNordic(value).replace(/[-.]/g, " ").replace(/\s+/g, " ").trim();
+  // «Guðmundsson» og «Gudmundsson», «M'Baye» og «Mbaye», «André» og «Andre»:
+  // tegn norske aviser skriver om eller dropper, er ikke en annen person.
+  const norm = (value: string) => foldNordic(value)
+    .replace(/ð/g, "d").replace(/þ/g, "th")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/['’`´]/g, "")
+    .replace(/[-.]/g, " ").replace(/\s+/g, " ").trim();
   const left = norm(a);
   const right = norm(b);
   if (left === right) return true;
   if (editDistance(left, right) <= 2) return true;
   const leftTokens = left.split(" ");
   const rightTokens = right.split(" ");
+  // «Hans J. Andersen» og «Hans Jørgen Andersen»: samme antall navn, og der de
+  // skiller seg, er det ene forbokstaven til det andre.
+  if (leftTokens.length === rightTokens.length && leftTokens.length >= 3
+    && leftTokens[0] === rightTokens[0] && leftTokens.at(-1) === rightTokens.at(-1)
+    && leftTokens.every((token, index) => {
+      const other = rightTokens[index]!;
+      return token === other || (token.length === 1 && other.startsWith(token)) || (other.length === 1 && token.startsWith(other));
+    })) return true;
   const [short, long] = leftTokens.length <= rightTokens.length ? [leftTokens, rightTokens] : [rightTokens, leftTokens];
   return short.length >= 2
     && short[0] === long[0]
@@ -122,9 +138,73 @@ export function sameNameWrittenDifferently(a: string, b: string): boolean {
     && short.every((token) => long.includes(token));
 }
 
-/** Leverandøren som står oppført for feltet i dag, om noen gjør det. */
-function providerOf(target: ArchiveMatch, field: string): string | undefined {
-  return [...target.providers].reverse().find((entry) => entry.fields.includes(field))?.providerId;
+const GOAL_TYPES = new Set(["goal", "own_goal", "penalty_goal"]);
+
+/** Målrekka som én linje: «12 Navn (h), 45+2 str. Navn (b), 70 selvmål Navn (h)». */
+export function goalLine(events: MatchEvent[]): string {
+  return events
+    .filter((event) => GOAL_TYPES.has(event.type))
+    .map((event) => {
+      const minute = event.minute === undefined ? "?" : `${event.minute}${event.stoppage ? `+${event.stoppage}` : ""}`;
+      const kind = event.type === "penalty_goal" ? "str. " : event.type === "own_goal" ? "selvmål " : "";
+      return `${minute} ${kind}${event.player ?? "ukjent"} (${event.team === "home" ? "h" : "b"})`;
+    })
+    .join(", ");
+}
+
+/**
+ * En kortere form av samme navn: «Tenden» for «Steinar Tenden», eller «Pablo
+ * Herrera» for «Pablo Herrera Barrantes», der avisa dropper det siste av to
+ * etternavn. Et etternavn alene er en opplysning som mangler, som et mål uten
+ * navn, ikke en annen målscorer. Regelen brukes bare i målrekka, der målene
+ * alt er paret på lag og rekkefølge.
+ */
+function shorterFormOfName(a: string, b: string): boolean {
+  const tokens = (value: string) => foldNordic(value).split(/\s+/).filter(Boolean);
+  const [short, long] = [tokens(a), tokens(b)].sort((x, y) => x.length - y.length) as [string[], string[]];
+  if (short.length === 0 || long.length <= short.length) return false;
+  if (short.length === 1) return short[0] === long.at(-1);
+  return short.every((token, index) => long[index] === token);
+}
+
+/**
+ * Hvordan to målrekker for samme kamp skiller seg.
+ *
+ * «scorer» når de er uenige om hvem som scoret, for hvilket lag, om det var
+ * straffe eller selvmål, eller hvor mange mål som er ført. «minute» når alt
+ * det er likt og bare minuttene spriker. To aviser har hver sin klokke, og ett
+ * til tre minutters avvik er vanlig; det er ikke en uenighet om hva som
+ * skjedde.
+ */
+export function compareGoals(a: MatchEvent[], b: MatchEvent[]): "same" | "minute" | "scorer" {
+  const goals = (events: MatchEvent[], team: string) =>
+    events.filter((event) => GOAL_TYPES.has(event.type) && event.team === team);
+  let minuteOnly = false;
+  for (const team of ["home", "away"]) {
+    const left = goals(a, team);
+    const right = goals(b, team);
+    if (left.length !== right.length) return "scorer";
+    // Målene pares i rekkefølgen de står. Rekkefølgen innen laget er den
+    // samme i to aviser selv når minuttene ikke er det.
+    for (const [index, goal] of left.entries()) {
+      const other = right[index]!;
+      if (goal.type !== other.type) return "scorer";
+      // Et mål uten navn hos den ene er en opplysning som mangler, ikke en
+      // uenighet. Selvmål står ofte uten navn i resultatboksene.
+      const samePlayer = goal.player === undefined || other.player === undefined
+        || goal.player === other.player
+        || sameNameWrittenDifferently(goal.player, other.player)
+        || shorterFormOfName(goal.player, other.player);
+      if (!samePlayer) return "scorer";
+      if (goal.minute !== other.minute || (goal.stoppage ?? 0) !== (other.stoppage ?? 0)) minuteOnly = true;
+    }
+  }
+  return minuteOnly ? "minute" : "same";
+}
+
+/** Kildeoppføringen som står for feltet i dag, om noen gjør det. */
+function providerOf(target: ArchiveMatch, field: string): ArchiveMatch["providers"][number] | undefined {
+  return [...target.providers].reverse().find((entry) => entry.fields.includes(field));
 }
 
 /**
@@ -152,19 +232,32 @@ export function planEnrichment(
   // konflikten som finnes.
   const recordConflict = (field: string, existing: string | number, incoming: string | number): void => {
     const owner = providerOf(target, field);
-    if (!providerId || !owner || owner === providerId) return;
-    const open = target.conflicts.find((entry) => entry.field === field && entry.decision === "unresolved");
-    if (open?.values.some((entry) => entry.value === incoming)) return;
+    if (!providerId || !owner) return;
+    // Samme leverandør er ikke det samme som samme kilde: Nasjonalbiblioteket
+    // står for både Dagsavisen og Sunnmørsposten. Bare samme dokument lest på
+    // nytt er ingen uenighet. To aviser som spriker er det, og da må det stå
+    // hvilket dokument hver verdi kom fra, siden leverandøren er lik.
+    const sameProvider = owner.providerId === providerId;
+    if (sameProvider && owner.url === url) return;
+    // Verdien er kjent også når konflikten den sto i er avgjort. Ellers ville
+    // neste kjøring av samme kilde åpnet en avgjort sak på nytt.
+    const known = target.conflicts.some((entry) =>
+      entry.field === field && entry.values.some((value) => value.value === incoming));
+    if (known) return;
+    const said = { value: incoming, providerId, ...(sameProvider ? { note: `${source}: ${url}` } : {}) };
     conflictFields.push(field);
     steps.push((match) => {
       const current = match.conflicts.find((entry) => entry.field === field && entry.decision === "unresolved");
       if (current) {
-        current.values.push({ value: incoming, providerId });
+        current.values.push(said);
         return;
       }
       match.conflicts.push({
         field,
-        values: [{ value: existing, providerId: owner }, { value: incoming, providerId }],
+        values: [
+          { value: existing, providerId: owner.providerId, ...(sameProvider && owner.url ? { note: owner.url } : {}) },
+          said,
+        ],
         resolved: false,
         decision: "unresolved",
         locked: false,
@@ -235,6 +328,23 @@ export function planEnrichment(
     const events = facts.events;
     fields.push("events");
     steps.push((match) => { match.events = events; });
+  } else if (facts.events && facts.events.some((event) => GOAL_TYPES.has(event.type))
+    && target.events.some((event) => GOAL_TYPES.has(event.type))) {
+    // Målrekka som står, blir stående. Men er kilden uenig om hvem som scoret,
+    // skal det synes på kampen og ikke bare i loggen fra kjøringen.
+    const difference = compareGoals(target.events, facts.events);
+    const existing = goalLine(target.events);
+    const incoming = goalLine(facts.events);
+    if (difference === "scorer") {
+      report.conflicts.push(`${label}: mål «${existing}» i arkivet, «${incoming}» hos ${source}`);
+      // Står det alt konflikter på enkeltmål («events[1].type»), er uenigheten
+      // ført mer presist enn en hel målrekke kan si, og den føres ikke en gang til.
+      if (!target.conflicts.some((entry) => entry.field.startsWith("events["))) {
+        recordConflict("events", existing, incoming);
+      }
+    } else if (difference === "minute") {
+      report.minutes.push(`${label}: «${existing}» i arkivet, «${incoming}» hos ${source}`);
+    }
   }
 
   if (fields.length === 0 && conflictFields.length === 0) return undefined;

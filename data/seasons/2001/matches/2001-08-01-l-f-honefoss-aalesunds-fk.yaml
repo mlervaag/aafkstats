@@ -83,9 +83,26 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-08-02, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 9 Jon Kenneth Svendsen (h), 87 Espen Horsrud (h), 90 Erling Ytterland (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/b2ca1953a85cc87135796347e063eb23?page=24
+      - value: 10 Garret Kusch (h), 89 Espen Horsrud (h), 90+4 Erling Ytterland (b)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-08-01-l-f-honefoss-aalesunds-fk

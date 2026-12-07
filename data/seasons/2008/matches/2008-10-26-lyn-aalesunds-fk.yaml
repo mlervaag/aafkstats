@@ -104,9 +104,24 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-10-27, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d35654000c85597df0e8b4f5a19408cc?page=19
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 33 Tomasz Sokolowski (h), 62 Kim Holmen (h), 83 str. Diego Guastavino (h)
+        providerId: rsssf
+      - value: 33 Tomasz Sokolowski (h), 62 Espen Hoff (h), 82 str. Diego Guastavino (h)
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-10-26-lyn-aalesunds-fk

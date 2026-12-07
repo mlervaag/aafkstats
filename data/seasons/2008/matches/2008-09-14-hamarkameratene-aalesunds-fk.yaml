@@ -107,6 +107,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-09-15, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/60ca1f7068e68146f1d6df4f74ff10df?page=20
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -116,10 +121,16 @@ conflicts:
         providerId: rsssf
       - value: Ken Henry Johnsen
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Svein Oddvar Moen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2008-09-15, side 21, resultatboks lest med OCR: https://www.nb.no/items/60ca1f7068e68146f1d6df4f74ff10df?page=20"
+    resolved: true
+    chosen: Svein Oddvar Moen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2008-09-15, side 21, oppgir Svein Oddvar Moen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-09-14-hamarkameratene-aalesunds-fk

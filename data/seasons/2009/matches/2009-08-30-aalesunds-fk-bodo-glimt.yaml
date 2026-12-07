@@ -28,7 +28,46 @@ events:
     type: own_goal
     team: home
     player: Runar Berg
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Pablo Herrera
+      - Khari Stephenson
+      - Alexander Mathisen
+    subs:
+      - Diego Silva
+      - Trond Fredriksen
+      - Didrik Fløtre
+  away:
+    formation: 4-3-3
+    starters:
+      - Pavel Londak
+      - Mounir Hamoud
+      - Johan Lædre Bjørdal
+      - Per Verner Rønning
+      - Willis Forko
+      - Runar Berg
+      - Christian Berg
+      - Stian Theting
+      - Daniel Stensland
+      - Thiago Martins
+      - Trond Fredrik Ludvigsen
+    subs:
+      - Anders Konradsen
+      - André Hanssen
+      - Jan Derek Sørensen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c132822122fdbd6d9f4f4e1fe3a53492?page=19
+    date: 2009-08-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -53,9 +92,27 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c132822122fdbd6d9f4f4e1fe3a53492?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-08-31, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 42 Johan Lædre Bjørdal (b), 44 selvmål Runar Berg (h)
+        providerId: rsssf
+      - value: 42 Johan Lædre Bjørdal (b), 44 selvmål Johan Lædre Bjørdal (h)
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-08-30-aalesunds-fk-bodo-glimt

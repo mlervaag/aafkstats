@@ -27,7 +27,46 @@ events:
     type: penalty_goal
     team: home
     player: Ole Martin Årst
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Lars Hirschfeld
+      - Thomas Hafstad
+      - Benjamin Kibebe
+      - Morten Pedersen
+      - Tamas Szekeres
+      - Ole Andreas Nilsen
+      - Bjørn Johansen
+      - Patrice Bernier
+      - Hans Åge Yndestad
+      - Lars Iver Strand
+      - Ole Martin Årst
+    subs:
+      - Runar Normann
+      - Stephen Ademolu
+      - Rune Johansen
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Christian Steen
+      - Peter Werni
+      - Bjørn Erik Melland
+      - Morten Moldskred
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Erlend Holm
+      - Joakim Austnes
+      - Eirik Hoseth
+    subs:
+      - Lasse Olsen
+      - Stian Johnsen
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f3284065189be2a06e5048d7db1a3aab?page=16
+    date: 2005-08-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -56,6 +95,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f3284065189be2a06e5048d7db1a3aab?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-08-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

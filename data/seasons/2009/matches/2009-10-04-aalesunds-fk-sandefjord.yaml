@@ -28,7 +28,46 @@ events:
     type: goal
     team: home
     player: Pablo Herrera Barrantes
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Pablo Herrera
+      - Ville Jalasto
+      - Amund Skiri
+      - Jonathan Parr
+      - Alexander Mathisen
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Demar Phillips
+      - Tor Hogne Aarøy
+    subs:
+      - Jonatan Tollås Nation
+      - Khari Stephenson
+      - Diego Silva
+  away:
+    formation: 4-4-2
+    starters:
+      - Espen Bugge Pettersen
+      - Olav Zanetti
+      - Alexander Gabrielsen
+      - Espen Nystuen
+      - Martin Jensen
+      - Ørjan Røyrane
+      - Ebrima Sohna
+      - Samuel Camazzola
+      - Fenan Salcinovic
+      - Malick Mane
+      - Erik Mjelde
+    subs:
+      - Eirik André Lamøy
+      - Victor Demba Bindia
+      - Admir Rascic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/651a76890e37375678bb6182a0eea316?page=30
+    date: 2009-10-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -53,6 +92,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/651a76890e37375678bb6182a0eea316?page=30
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-10-05, side 31, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

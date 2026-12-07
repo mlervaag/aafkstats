@@ -52,7 +52,46 @@ events:
     type: goal
     team: home
     player: Peter Werni
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Dedé Anderson
+    subs:
+      - Joakim Austnes
+      - Stian Johnsen
+      - Bjørn Erik Melland
+  away:
+    formation: 4-5-1
+    starters:
+      - Rino Hansen
+      - Jørgen Pettersen
+      - Artur Faranchuk
+      - Richard Olsen
+      - Pål Anders Stubsveen
+      - Fredrik Dahm
+      - Bjørnar Johannessen
+      - Daniel Marcin Lubieniecki
+      - Tam Thien Tran
+      - Berat Jusufi
+      - Ronald Turner
+    subs:
+      - Ole Jørgen Halvorsen
+      - Ole Heieren Hansen
+      - Kim André Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8f78159a47f693f4a9d9dd406f2c5749?page=16
+    date: 2006-05-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -77,6 +116,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-08, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f78159a47f693f4a9d9dd406f2c5749?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-08, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -914,21 +914,196 @@ Det som ikke ble som evalueringen antok:
 - Sunnmørsposten-løypa ga ingenting, fordi NBs API ikke lenger gir tekst rundt treffet.
 - 1984 var ikke en Møre-avdeling; motstanderne var fra Sunnmøre og Hordaland.
 
-Det som står igjen og krever en avgjørelse:
+De sju punktene som krevde en avgjørelse, og hva som ble gjort med dem (#318, #319, #324
+og PR-en etter):
 
-1. De 40 uavgjorte konfliktene om tilskuertall og dommer som berikelsene førte.
-2. Baner som finnes under flere ID-er (Fosshaugane, Sør Arena, Mjøndalen, Sandnes,
-   Strømmen, Komplett Arena).
-3. Dommernavn fra FotMob uten æ, ø og å.
-4. Cupfinalen 2009 står som ikke-nøytral bane på Ullevaal.
-5. Superfinalen er lagt som type `friendly`. Skjemaet har ingen type for supercup.
-6. Norgesserien 1937–1948 har ingen konkurranse i arkivet, så tabellene er ikke hentet.
-7. RSSSFs «Paolo dos Santos» i AaFK–Fredrikstad 2005 er trolig «Paulo».
+| # | Punkt | Avgjørelse | Status |
+|---|---|---|---|
+| 1 | Uavgjorte konflikter om tilskuertall og dommer | Avgjøres bare der en tredje, uavhengig kilde er enig med nøyaktig én av verdiene | 13 av 33 avgjort med Dagsavisens resultatboks. I 12 av dem sto riktig verdi allerede. 20 står: ingen boks funnet (15), feltet mangler i boksen (3), avisa har en tredje verdi (2) |
+| 2 | Baner under flere ID-er | Slås sammen til én ID, med datert navn der banen har byttet navn | Åråsen, Alfheim, Sør Arena, Strømmen, Mjøndalen og Fosshaugane er slått sammen. Komplett/Release Arena, Sandnes/Øster Hus og Briskeby står |
+| 3 | Dommernavn uten æ, ø og å | Rettes til skrivemåten med norske bokstaver | 30 navn rettet. FotMob-adapteren er ikke endret |
+| 4 | Cupfinaler på Ullevaal som ikke-nøytral bane | Føres som nøytral | 2009 og 2011 rettet |
+| 5 | Superfinalen | Blir stående som type `friendly` | Ingen endring. Én kamp forsvarer ikke en ny type i skjemaet |
+| 6 | Norgesserien 1937–1948 | Egen konkurranse på nivå 1, sesongen ført på sluttåret | Konkurransen er opprettet. Åtte kamper fra 1947–48 er flyttet dit, og tabellene for 1938, 1939 og 1948 er hentet. Tabellene for 1949–1951 er hentet til 1. divisjon |
+| 7 | «Paolo dos Santos» | Rettes til «Paulo» | Rettet |
+
+Tre ting dette arbeidet viste:
+
+- **Italiensk Wikipedia er den svakeste av kildene for dommer og tilskuertall.** I 12 av
+  de 13 avgjorte konfliktene var det Wikipedia som tok feil. Den bør ikke fylle disse
+  feltene alene i sesonger der RSSSF eller en avis kan gjøre det.
+- **RSSSF kan føre en spiller som dommer.** Lillestrøm–AaFK 6. oktober 2013 sto med
+  Lillestrøms Fredrik Stoor som dommer. Riktig dommer er Ola Hobber Nilsen.
+- **Seriekampene 1949–1962 står på kalenderåret, tabellene på sluttåret.** Norgesserien
+  1947–48 er nå hel i sesongen 1948. De senere høst–vår-sesongene er delt på to år i
+  arkivet, så kampene kan ikke måles mot tabellen. De fire seriekampene fra høsten 1948
+  er ikke flyttet; to av dem er hjemmekamper mot Rollon i samme halvsesong, og det må
+  avklares først. Å flytte høstkampene 1949–1961 til sluttåret krever et unntak per kamp.
 
 Det som står igjen og bare krever arbeid:
 
 1. 26 kamper i 1. divisjon 2001–2006 uten boks, og 15 der målene ikke ble ført.
-2. Arbeiderbladet (åpen 1945–1997) som kilde til målscorere for 1982–1997. Ikke prøvd.
+2. Arbeiderbladet (åpen 1945–1997) og Dagsavisen (fra 1998) har resultatbokser for 1. divisjon
+   1990–1998. Prøvd på tolv kamper, se 15.6: boksene finnes, men må leses i faksimile.
 3. De 22 kampene fra 1994 står i aviskøen.
 4. Seriekampene for 1980, 1981, 1984 og 1988, og kamplista før 1982.
 5. Spillerregisteret før 2010.
+
+## 15. Gjennomgang av arbeidet 7. desember, og retningen
+
+7. desember ble over tjue PR-er merget fra flere parallelle arbeidsøkter. Dette kapittelet
+vurderer de 22 fra #295 til #317 (og ser #318–#324 i sammenheng). Tallene er målt ved å bygge databasen
+før (#294) og etter (#317), og ved å sammenligne lesingene mot hverandre. Kritikken gjelder
+også PR-ene fra denne evalueringen: Dagsavisen-dataene, hullet i konfliktføringen og to
+unntaks-PR-er merget på rød CI kom herfra.
+
+### 15.1 Hva som kom inn
+
+| Spor | PR-er | Omfang |
+|---|---|---|
+| Sunnmørsposten lest i faksimile med innlogget tilgang | #300, #306, #312, #314, rettinger i #301/#302, #307/#308, #316/#317 | 184 kamper fra 2000–2004 og 2007. Laguttak i 156 kamper (3 678 navn), dommer i 93, tilskuertall i 59, pause i 58, bane i 48, målrekke i 58, referatlenke i alle |
+| Faktabokser i åpne aviser | #303, #304 | 31 kamper 1976–1999. Målrekke i 23, dommer i 21, laguttak i 14. Seks målrekker holdt tilbake fordi boksen ikke gikk opp |
+| Medlemsbladene mot faksimile | #295–#298, #305, #309–#311 | 11 kamper rettet, 13 tabellrader fra 1959 rettet, 18 påstander trukket, 33 nye |
+| Datering med Tidens Krav | #315 | 14 nye seriekamper fra 1959 og 1960. Åtte holdt tilbake av datoregelen |
+
+| Epoke | Kamper | Med mål | Med laguttak | Med tilskuertall | Med dommer |
+|---|---:|---|---|---|---|
+| 1915–1948 | 105 | 1 → 1 | 0 → 0 | 1 → 1 | 2 → 2 |
+| 1949–1981 | 218 | 1 → 2 | 5 → 5 | 15 → 16 | 1 → 3 |
+| 1982–2000 | 418 | 0 → 44 | 0 → 14 | 151 → 183 | 58 → 100 |
+| 2001–2009 | 296 | 238 → 270 | 1 → 157 | 243 → 281 | 212 → 282 |
+| 2010–2026 | 714 | 665 → 665 | 554 → 554 | 501 → 501 | 500 → 500 |
+
+Faksimilelesingen er det som har gitt mest per arbeidsøkt i hele prosjektet. Laguttakene
+for 2001–2004 og 2007 er i praksis stallen for de årene.
+
+### 15.2 Hvor gode dataene er
+
+Lesingen av Sunnmørsposten gir for første gang en måling av de maskinelle kildene:
+
+| Felt | Dagsavisen, lest med OCR (59 kamper) | RSSSFs rundestatistikk (62 kamper) |
+|---|---|---|
+| Målscorer er en annen person | 4 av 206 | 0 av 204 |
+| Målscorer stavet annerledes | 10 av 206 | 5 av 204 |
+| Straffe eller ikke | 6 av 206 | 0 av 204 |
+| Tilskuertall | 5 av 55 | 0 av 61 |
+| Dommer | 8 av 60 (fire kuttet av parseren, rettet i #302) | 1 av 28 |
+| Pause | 0 av 54 | 0 av 60 |
+| Målminutt | 70 av 205 | 24 av 204 |
+
+RSSSF er klart renere enn OCR-lesingen av Dagsavisen. Minuttavvikene er for det meste ett
+til tre minutter i begge retninger, og ser ut som to journalisters klokker.
+
+Det som ikke er målt, er lesingen selv. Hver kamp er lest én gang av en språkmodell på
+utsnitt av siden, og 93 navn er normalisert til arkivets skrivemåte underveis. Likevel
+sier koden og skjemaet at lesingen er «gjort av et menneske», og gjennomgangene står med
+`confidence: high`. Ingen felt sier hvem som leste.
+
+### 15.3 Funn som bør rettes
+
+1. **Uenighet mellom to aviser ble ikke ført som konflikt.** Dagsavisen og Sunnmørsposten
+   har samme leverandør (`nasjonalbiblioteket`), og berikelsesmodulen hoppet over uenighet
+   innen samme leverandør. Arkivet viste OCR-verdien uten spor av at faksimilen sa noe
+   annet. *Rettet her:* to dokumenter fra samme leverandør kan nå være uenige, og hver
+   verdi sier hvilket dokument den kom fra. Åtte avvik er ført som konflikter (to fra
+   2004 er overlatt til #323). Uenighet om hendelser sammenlignes fortsatt ikke av kode;
+   85 minuttavvik, tre målscorere og seks straffer står bare som prosa.
+2. **Unntaksordningen er blitt en formalitet.** Tanken var at unntak godkjennes i en egen
+   PR før de brukes. I praksis åpnes og merges unntaks-PR og data-PR av samme konto med
+   9 til 97 sekunders mellomrom, alle 22 PR-er har null gjennomganger, `main` er ikke
+   beskyttet, og rød CI på unntaks-PR-er er normalisert. #300 (14 862 linjer) ble merget
+   før CI var ferdig.
+3. **Unntak ryddes aldri.** Fila har 318 unntak. De peker på indeks (`events[3]`), er
+   ikke bundet til verdien som endres, og blir stående etter bruk. Et gammelt unntak kan
+   dermed dekke en ny, utilsiktet endring på samme sti.
+4. **«Første verdi står» lar OCR vinne over faksimile.** Regelen er trygg mot tap, men
+   rangerer ikke kildene. Der Dagsavisen kom først, står OCR-verdien, også når en lest
+   faksimile sier noe annet.
+5. **Lesefilene kan ikke kjøres to ganger.** `ingest:nb-facsimile-ledger --write` skriver
+   gjennomgangene på nytt og tømmer `fieldsAdded` for kamper som alt er ført.
+6. **Identitetsgjelden vokser.** Spillernavn 1976–2009 gikk fra 335 til 1 177 ulike, og
+   1 147 har ingen personfil. AaFKs egne navn er rene (110 nøkler), motstandernes er det
+   ikke (83 variantpar).
+7. **413 av 1 346 medlemsbladpåstander har ikke støtte på siden de viser til,** og 93 av
+   dem er koblet til kamper. Bare 1959, 1960 og deler av 1962 er lest.
+8. **Vilkårene for den innloggede tilgangen står ikke skrevet noe sted.**
+   `data/providers/nasjonalbiblioteket.yaml` sier fortsatt at bare åpne utgaver leses, og
+   `facsimile-read-report.ts` sender hele avissider til en ekstern språkmodell (49 sider
+   av Tidens Krav, som er åpen).
+9. **Tre arbeidsspor rører de samme filene.** #313 har flettekonflikt i fem filer, og
+   #323, #313 og #321 endrer kamper som også denne PR-en rører.
+
+### 15.4 Retningen
+
+Retningen er riktig, og den er smalere enn ambisjonen:
+
+- **Kilden er riktig.** Lokalavisa lest i faksimile gir laguttak, dommer og tilskuertall
+  i ett grep, og er den eneste kilden som gjør det for 1982–2009.
+- **Innsatsen går dit det er lettest.** Alt nytt ligger i 2000–2009. Før 1982 har arkivet
+  fortsatt en tredel av seriekampene, og 1982–1999 har 418 kamper der 44 har målrekke.
+  Det er her arkivet er tynnest, og det er her Sunnmørsposten bør leses etter 2009.
+- **Kontrollen holder ikke følge med volumet.** Én lesing per kamp, merket som sikrere
+  enn den er, er samme feil som OCR-løypa gjorde i august, bare med bedre treffprosent.
+- **Laguttakene blir ikke til et spillerregister av seg selv.** Stallene 2001–2007 står
+  som navn i kamper. Personfiler for AaFKs egne spillere er neste naturlige steg, og
+  det er steg 3 i kapittel 8.
+
+### 15.5 Anbefalt rekkefølge
+
+1. **Si hvem som leste.** Legg `reader` i lesefilene (modell eller menneske), og la
+   `confidence: high` kreve to uavhengige lesinger eller en menneskelig stikkprøve.
+   Stikkprøv 20 kamper fra 2004 først, der minuttavvikene er flest.
+2. **Før hendelsesavvik som konflikt.** Minutt, målscorer og straffe sammenlignes av kode
+   på samme måte som tilskuertall og dommer nå gjøres.
+3. **Bind unntak til verdi og rydd dem.** Et unntak bør si «fra X til Y» og falle bort
+   når endringen er på `main`. Da blir egen unntaks-PR overflødig, og CI kan kreves grønn.
+4. **Beskytt `main`.** Krev grønn `test` for alt, og eierens godkjenning for unntaksfila.
+   Dette er eierens innstilling på GitHub.
+5. **Én økt per sesong, og PR-er som ikke blir liggende.** #313 har ligget åpen mens fire
+   andre PR-er har endret de samme filene.
+6. **Fullfør 2005–2009, så 1982–1999,** og bygg personfiler for AaFKs stall etter hvert
+   som laguttakene kommer.
+7. **Les de 93 koblede medlemsbladpåstandene i faksimile** før flere medlemsblad høstes.
+8. **Skriv ned vilkårene for NB-tilgangen** i leverandørfila: hva innloggingen dekker,
+   om en agent kan lese i brukerens økt, og om sider kan sendes til eksterne modeller.
+
+### 15.6 Prøve: resultatbokser for 1. divisjon på 1990-tallet
+
+1990–1998 er 206 seriekamper der seks har hendelser ført. To tørrkjøringer med
+`pnpm ingest:nb-result-box`, seks kamper hver, uten å skrive noe:
+
+| Avis og sesong | Boks funnet | Dommer lest | Målrekke som gikk opp | Tilskuertall lest |
+|---|---:|---:|---:|---:|
+| Arbeiderbladet 1996 | 5 av 6 | 4 | 1 | 1 |
+| Dagsavisen 1998 | 4 av 6 | 4 | 3 | 2 |
+
+Boksene finnes altså i åpne aviser også for nivå 2 på 1990-tallet. OCR-en er svakere enn
+for 2001–2006: den ene målrekka fra 1996 som gikk gjennom kontrollen, hadde «Erting
+Yttertand» for Erling Ytterland. Med feilratene i 15.2 bør disse boksene ikke skrives rett
+inn. Verktøyet er derimot en god veiviser: det finner utgave og side for kampen, og boksen
+kan så leses i faksimile, som er åpen for alle uten innlogging. Det er samme arbeidsmåte
+som faktaboksene i #303 og #304, og den gir dommer, pause og målscorere for 1990–1998 uten
+å vente på Sunnmørsposten.
+
+### 15.7 Det som er gjort etter gjennomgangen
+
+Eieren godkjente anbefalingene i 15.5 samme kveld. Status per punkt:
+
+| Punkt i 15.5 | Gjort | Står igjen |
+|---|---|---|
+| 1. Si hvem som leste | Lesefilene har `reader`. Alle tretten er merket `assistant`. Bare det et menneske har lest eller kontrollert, får `confidence: high`; 184 gjennomganger for 2000–2004 og 2007 er satt til `medium` | Gjennomgangene for 2005 og 2006 står som `high` til lesefilene kjøres på nytt. Stikkprøven på 20 kamper er eierens |
+| 2. Hendelsesavvik som konflikt | Målrekker sammenlignes av kode. Uenighet om hvem som scoret, straffe, selvmål eller antall mål føres som konflikt; rene minuttavvik meldes. Fire kamper fra 2001 og 2002 har fått konflikt | Kort og bytter sammenlignes ikke. 2005 og 2006 kjøres når de åpne PR-ene er inne |
+| 3. Rydd unntakene | Et unntak brukes nå én gang: PR-en som bruker det, flytter det til arkivfila med `--consume`. De 318 brukte er flyttet (#327) | Unntak er ikke bundet til verdi. Kravet om egen godkjennings-PR er uendret, så den PR-en er fortsatt rød |
+| 4. Beskytt `main` | Se under | |
+| 5. Lesefiler som tåler ny kjøring | En ny kjøring beholder det første kjøring fylte | |
+| 8. Vilkårene for NB-tilgangen | Leverandørfila beskriver arbeidsmåten og sier hva som ikke er avklart | NBs vilkår for innlogget tilgang er ikke lest opp mot arbeidsmåten |
+
+Oppryddingen i unntakene viste problemet i praksis: to av de ni unntakene som ventet på
+#330, hadde samme sti som et unntak som alt var brukt. De gamle ville godkjent den nye
+endringen uten at noen hadde sett på den.
+
+`main` kan ikke beskyttes meningsfullt slik arbeidet er satt opp nå. Agentene handler med
+eierens konto, så GitHub kan ikke skille en agent fra eieren, og en regel som krever
+grønn CI stopper godkjennings-PR-ene, som er røde med vilje. Skal porten være reell, må
+agentene ha egen identitet (en GitHub-app eller en maskinbruker), og eieren må godkjenne
+PR-ene som endrer unntaksfila.

@@ -219,6 +219,28 @@ describe("gjennomgangsloggen", () => {
     expect(entries.find((item) => item.matchId === "2000-05-28-b")?.newEvents).toBe(4);
   });
 
+  it("beholder det første kjøring fylte når samme utgave leses inn en gang til", () => {
+    const first = upsertReviews(text, [{ ...entry, fieldsAdded: ["events", "referee"], newEvents: 3, newPlayers: 28 }]);
+    const again = upsertReviews(first, [{ ...entry, fieldsAdded: ["venueId"], newEvents: 0, newPlayers: 0 }]);
+    const item = (parse(again).entries as Array<{ matchId: string; fieldsAdded: string[]; newEvents: number; newPlayers: number }>)
+      .find((candidate) => candidate.matchId === "2000-05-28-b")!;
+    expect(item.fieldsAdded).toEqual(["events", "referee", "venueId"]);
+    expect(item.newEvents).toBe(3);
+    expect(item.newPlayers).toBe(28);
+  });
+
+  it("gir bare «high» til det et menneske har lest eller kontrollert", () => {
+    const by = (reader: "assistant" | "human", checkedByHuman: boolean) =>
+      reviewEntry(reading(), "Sunnmørsposten", "AaFK–Orkla", [], 0, 0, false, { reader, checkedByHuman });
+    expect(by("assistant", false).confidence).toBe("medium");
+    expect(by("assistant", false).evidenceIssues[0]!.confidence).toBe("medium");
+    expect(by("assistant", false).note).toContain("ikke kontrollert av et menneske");
+    expect(by("assistant", true).confidence).toBe("high");
+    expect(by("human", false).confidence).toBe("high");
+    // Uten opplysning om hvem som leste, er det forsiktige valget en assistent.
+    expect(reviewEntry(reading(), "Sunnmørsposten", "AaFK–Orkla", [], 0).confidence).toBe("medium");
+  });
+
   it("fører faksimilelesingen slik statusen regner en kamp som ferdig", () => {
     expect(entry).toMatchObject({
       status: "ocr_correlated",

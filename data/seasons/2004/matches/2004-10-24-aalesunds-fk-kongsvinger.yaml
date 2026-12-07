@@ -17,7 +17,7 @@ away:
   halfTimeScore: 0
 venueId: kramyra-stadion
 neutralVenue: false
-attendance: 4789
+attendance: 5046
 referee: Kristoffer Helgerud
 events:
   - minute: 41
@@ -115,7 +115,25 @@ sources:
       - home.score
       - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 4789
+        providerId: aafk-no
+        note: Klubbens historieside om Kråmyra Stadion på aafk.no, 2018.
+      - value: 5046
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 25. oktober 2004, side 17.
+      - value: 5046
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 25. oktober 2004, side 31.
+    resolved: true
+    chosen: 5046
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Dagsavisen, begge fra dagen etter kampen, har 5046 tilskuere. 4789 står på klubbens historieside om Kråmyra fra 2018.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-24-aalesunds-fk-kongsvinger

@@ -117,6 +117,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-06-18, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df6c8d3bfe61178673d4108921c281b3?page=22
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -126,10 +131,16 @@ conflicts:
         providerId: rsssf
       - value: Tom Harald Hagen
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Kjetil Sælen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2007-06-18, side 23, resultatboks lest med OCR: https://www.nb.no/items/df6c8d3bfe61178673d4108921c281b3?page=22"
+    resolved: true
+    chosen: Kjetil Sælen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2007-06-18, side 23, oppgir Kjetil Sælen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2007-premier-2007-06-17-aalesunds-fk-stabaek

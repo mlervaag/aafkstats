@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { Archive } from "@aafkstats/schema/load";
 import {
+  compareGoals,
+  goalLine,
   newEnrichmentReport,
   planEnrichment,
   sameNameWrittenDifferently,
@@ -107,6 +109,125 @@ describe("planEnrichment", () => {
     // Samme verdi en gang til er ikke en ny uenighet.
     const again = planEnrichment(archive, target, { attendance: 7365 }, "u", "RSSSF", newEnrichmentReport(), "rsssf");
     expect(again).toBeUndefined();
+  });
+
+  it("åpner ikke en avgjort konflikt på nytt når kilden leses igjen", () => {
+    const target = match({
+      attendance: 7362,
+      providers: [{ providerId: "fotmob", url: "http://f", retrievedAt: "2026-08-03", fields: ["attendance"] }],
+      conflicts: [{
+        field: "attendance", resolved: true, decision: "independent_source", locked: false,
+        chosen: 7362, chosenProviderId: "fotmob", decidedAt: "2026-12-07", reason: "En tredje kilde sier 7362.",
+        values: [{ value: 7362, providerId: "fotmob" }, { value: 7365, providerId: "rsssf" }],
+      }],
+    } as Partial<ArchiveMatch>);
+    expect(planEnrichment(archive, target, { attendance: 7365 }, "u", "RSSSF", newEnrichmentReport(), "rsssf")).toBeUndefined();
+  });
+
+  it("fører uenighet mellom to aviser hos samme leverandør, med dokumentet på hver verdi", () => {
+    const target = match({
+      attendance: 4447,
+      providers: [{ providerId: "nasjonalbiblioteket", url: "https://www.nb.no/items/a?page=36", retrievedAt: "2026-12-07", fields: ["attendance"] }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    const url = "https://www.nb.no/items/b?page=16";
+    const plan = planEnrichment(archive, target, { attendance: 4477 }, url, "Sunnmørsposten", report, "nasjonalbiblioteket");
+    expect(plan!.conflictFields).toEqual(["attendance"]);
+    const after = apply(target, plan);
+    expect(after.attendance).toBe(4447);
+    expect(after.conflicts[0]!.values).toEqual([
+      { value: 4447, providerId: "nasjonalbiblioteket", note: "https://www.nb.no/items/a?page=36" },
+      { value: 4477, providerId: "nasjonalbiblioteket", note: `Sunnmørsposten: ${url}` },
+    ]);
+    // Samme dokument lest en gang til er ingen uenighet med seg selv.
+    const same = planEnrichment(archive, target, { attendance: 4477 }, "https://www.nb.no/items/a?page=36", "Dagsavisen", newEnrichmentReport(), "nasjonalbiblioteket");
+    expect(same).toBeUndefined();
+  });
+
+  it("fører uenighet om målscorer som konflikt, og lar målrekka som står, stå", () => {
+    const events = [
+      { minute: 9, type: "goal", team: "home", player: "Jon Kenneth Svendsen" },
+      { minute: 90, type: "goal", team: "away", player: "Erling Ytterland" },
+    ];
+    const target = match({
+      events,
+      providers: [{ providerId: "nasjonalbiblioteket", url: "https://www.nb.no/items/a?page=30", retrievedAt: "2026-12-07", fields: ["events"] }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    const incoming = [
+      { minute: 10, type: "goal", team: "home", player: "Garret Kusch" },
+      { minute: 90, stoppage: 4, type: "goal", team: "away", player: "Erling Ytterland" },
+    ] as ArchiveMatch["events"];
+    const plan = planEnrichment(archive, target, { events: incoming }, "https://www.nb.no/items/b?page=16", "Sunnmørsposten", report, "nasjonalbiblioteket");
+    expect(plan!.fields).toEqual([]);
+    expect(plan!.conflictFields).toEqual(["events"]);
+    const after = apply(target, plan);
+    expect(after.events).toEqual(events);
+    expect(after.conflicts[0]).toMatchObject({
+      field: "events",
+      decision: "unresolved",
+      values: [
+        { value: "9 Jon Kenneth Svendsen (h), 90 Erling Ytterland (b)" },
+        { value: "10 Garret Kusch (h), 90+4 Erling Ytterland (b)" },
+      ],
+    });
+  });
+
+  it("fører ikke målrekka som konflikt når enkeltmålene alt er ført som konflikter", () => {
+    const target = match({
+      events: [{ minute: 33, type: "penalty_goal", team: "home", player: "Bård Karlsen" }],
+      providers: [{ providerId: "nasjonalbiblioteket", url: "https://www.nb.no/items/a?page=30", retrievedAt: "2026-12-07", fields: ["events"] }],
+      conflicts: [{
+        field: "events[0].type", resolved: true, decision: "independent_source", locked: false,
+        chosen: "penalty_goal", chosenProviderId: "nasjonalbiblioteket", decidedAt: "2026-12-07", reason: "En tredje avis fører straffe.",
+        values: [{ value: "goal", providerId: "nasjonalbiblioteket" }, { value: "penalty_goal", providerId: "nasjonalbiblioteket" }],
+      }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    const incoming = [{ minute: 34, type: "goal", team: "home", player: "Bård Karlsen" }] as ArchiveMatch["events"];
+    expect(planEnrichment(archive, target, { events: incoming }, "https://www.nb.no/items/b?page=16", "Sunnmørsposten", report, "nasjonalbiblioteket")).toBeUndefined();
+    expect(report.conflicts).toHaveLength(1);
+  });
+
+  it("melder minuttavvik uten å føre konflikt", () => {
+    const target = match({
+      events: [{ minute: 66, type: "goal", team: "away", player: "Hans Jørgen Andersen" }],
+      providers: [{ providerId: "rsssf", url: "http://rsssf", retrievedAt: "2026-12-06", fields: ["events"] }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    const incoming = [{ minute: 68, type: "goal", team: "away", player: "Hans J. Andersen" }] as ArchiveMatch["events"];
+    expect(planEnrichment(archive, target, { events: incoming }, "u", "Sunnmørsposten", report, "nasjonalbiblioteket")).toBeUndefined();
+    expect(report.minutes).toHaveLength(1);
+    expect(report.conflicts).toHaveLength(0);
+  });
+
+  it("skiller straffe, selvmål, antall mål og lag fra rene minuttavvik", () => {
+    const goal = (minute: number, player: string, team = "home", type = "goal") =>
+      ({ minute, type, team, player }) as ArchiveMatch["events"][number];
+    expect(compareGoals([goal(10, "A B")], [goal(10, "A B")])).toBe("same");
+    expect(compareGoals([goal(10, "A B")], [goal(12, "A B")])).toBe("minute");
+    expect(compareGoals([goal(10, "A B")], [goal(10, "A B", "home", "penalty_goal")])).toBe("scorer");
+    expect(compareGoals([goal(10, "A B")], [goal(10, "A B", "away")])).toBe("scorer");
+    expect(compareGoals([goal(10, "A B")], [goal(10, "A B"), goal(80, "C D")])).toBe("scorer");
+    expect(compareGoals([goal(10, "Kim André Hansen")], [goal(10, "Ole Hansen")])).toBe("scorer");
+    expect(compareGoals([goal(6, "Haraldur Freyr Guðmundsson")], [goal(6, "Haraldur Gudmundsson")])).toBe("same");
+    expect(compareGoals([goal(70, "Abdoulaye Mbaye")], [goal(70, "Abdoulaye M'Baye")])).toBe("same");
+    // Avisa dropper det andre etternavnet; et annet etternavn er en annen spiller.
+    expect(compareGoals([goal(45, "Pablo Herrera Barrantes")], [goal(45, "Pablo Herrera")])).toBe("same");
+    expect(compareGoals([goal(45, "Pablo Herrera")], [goal(45, "Pablo Barrantes")])).toBe("scorer");
+    // Et etternavn alene mangler fornavnet, men er ikke en annen spiller.
+    expect(compareGoals([goal(90, "Tenden", "home", "penalty_goal")], [goal(90, "Steinar Tenden", "home", "penalty_goal")])).toBe("same");
+    expect(compareGoals([goal(105, "Gjesdal")], [goal(105, "Jon-Peder Gjesdal")])).toBe("same");
+    expect(compareGoals([goal(61, "Lubieniecki", "away", "own_goal")], [goal(60, "Lukasz Nadolski", "away", "own_goal")])).toBe("scorer");
+    expect(compareGoals([goal(45, "Herrera")], [goal(45, "Herrera Barrantes")])).toBe("scorer");
+    // Et selvmål uten navn hos den ene er ikke en uenighet om hvem som scoret.
+    expect(compareGoals(
+      [{ minute: 40, type: "own_goal", team: "home" } as ArchiveMatch["events"][number]],
+      [goal(39, "Arve Walde", "home", "own_goal")],
+    )).toBe("minute");
+    // Kort teller ikke med i målrekka.
+    expect(goalLine([goal(10, "A B", "away", "penalty_goal"), { minute: 20, type: "yellow_card", team: "home", player: "X" } as ArchiveMatch["events"][number]]))
+      .toBe("10 str. A B (b)");
   });
 
   it("fører ikke konflikt når ingen vet hvem som sa det som står der", () => {

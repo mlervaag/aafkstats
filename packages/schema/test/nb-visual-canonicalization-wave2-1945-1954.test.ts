@@ -1,5 +1,6 @@
 import { describe, expect, it, beforeAll } from "vitest";
 import { readFile, writeFile, unlink } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { stringify as stringifyYaml } from "yaml";
@@ -332,7 +333,12 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
 
     for (const item of canonicalItems) {
       // 1. Match file exists
-      const matchPath = `${root}/data/seasons/${item.season}/matches/${item.proposedMatchId}.yaml`;
+      // Planen fører høstkampene 1947 under 1947. De hører til Norgesserien
+      // 1947–48 og ligger nå under sluttåret, så fila letes opp der også.
+      const candidates = [item.season, Number(item.season) + 1].map(
+        (season) => `${root}/data/seasons/${season}/matches/${item.proposedMatchId}.yaml`,
+      );
+      const matchPath = candidates.find((path) => existsSync(path)) ?? candidates[0]!;
       const matchRaw = await readFile(matchPath, "utf8");
       const matchData = parseYaml(matchRaw);
 

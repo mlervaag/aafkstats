@@ -101,6 +101,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Fredriksstad Blad 1989-10-09, side 20, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a2ef014bb1f920dfd499c27a44e4dc8?page=19
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: sunnmorsposten-19891009-420cf51e14000236508f06283d1ea612
     page: "14"
@@ -113,7 +118,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 392
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/420cf51e14000236508f06283d1ea612?page=13
+      - value: 382
+        providerId: nasjonalbiblioteket
+        note: "Fredriksstad Blad: https://www.nb.no/items/7a2ef014bb1f920dfd499c27a44e4dc8?page=19"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99130"

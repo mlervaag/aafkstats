@@ -110,6 +110,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-11-10, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa5963554333c830fb4d1b646ede8622?page=19
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -118,6 +123,16 @@ conflicts:
       - value: Roy Helge Olsen
         providerId: wikipedia
       - value: Kristoffer Helgerud
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: events
+    values:
+      - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 61 selvmål Lubieniecki (b), 90 Diego Pelicles da Silva (b)
+        providerId: wikipedia
+      - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 60 selvmål Lukasz Nadolski (b), 90+4 Diego Silva (b)
         providerId: nasjonalbiblioteket
     resolved: false
     decision: unresolved

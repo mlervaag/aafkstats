@@ -1,0 +1,1181 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2009.
+# Bare fakta fra faktaboksene og spillerbørsen ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2009.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Abdou Razack Traoré: Abdou Razack Traore
+  Pablo Herrera Barrantes: Pablo Herrera
+  Jonatan Tollås: Jonatan Tollås Nation
+  Amund Robertsen Skiri: Amund Skiri
+  Anders Lindegård: Anders Lindegaard
+  Demar Philips: Demar Phillips
+  Demar Phillip: Demar Phillips
+  Didrik K. Fløtre: Didrik Fløtre
+  Andre Muri: André Muri
+  Jarl Andrè Storbæk: Jarl André Storbæk
+  Mostafa Abdellauoe: Mostafa Abdellaoue
+  Makhtar Thiouné: Makhtar Thioune
+  Morten Morisbak Skjønsberg: Morten M. Skjønsberg
+  Olafur Bjarnason: Olafur Örn Bjarnason
+  Per Verner Vågan Rønning: Per Verner Rønning
+  Rudolph Austin: Rodolph Austin
+  Rune A. Jarstein: Rune Almenning Jarstein
+  Tommy Høyland: Tommy Høiland
+  Vegard Hedenstad: Vegar Eggen Hedenstad
+  Inge Andre Olsen: Inge André Olsen
+  S. Ohr: Stian Ohr
+  O. Nyan: Ousman Nyan
+  Cristian Bolaños: Christian Bolanos
+  Reinieri Mayoriquin: Reinieri Mayorquin
+  Reinieri Mayorqín: Reinieri Mayorquin
+  Fenan Selcinovic: Fenan Salcinovic
+  Mame Diouf Niang: Mame Niang
+  Kristjan Sigurdsson: Kristjan Örn Sigurdsson
+  Lunan Ruben Gabrielsen: Ruben Gabrielsen
+  Didier Konan Ya: Didier Ya Konan
+  Otto Fredrikson: Otto Fredriksson
+  Theodor Bjarnason: Theodor Elmar Bjarnason
+  Fernando Pereira Wallace: Wallace Fernando Pereira
+readings:
+  - matchId: 2009-03-15-aalesunds-fk-tromso
+    issueId: "34fed79ed9416febe52c37a19d2c7aff"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090316_127_63_1
+    issued: 2009-03-16
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10320
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 45, type: goal, team: home, player: Fredrik Carlsen }
+      - { minute: 48, type: goal, team: away, player: Sigurd Rushfeldt }
+      - { type: yellow_card, team: home, player: Demar Phillips }
+      - { type: yellow_card, team: home, player: Enar Jääger }
+      - { type: yellow_card, team: away, player: Sead Ramovic }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Alexander Mathisen, Johan Arneng, Amund Skiri, Fredrik Carlsen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 71, replaced: Fredrik Carlsen }
+          - { player: Jonathan Parr, minute: 84, replaced: Alexander Mathisen }
+      - team: away
+        formation: 4-4-2
+        starters: [Sead Ramovic, Tom Høgli, Tore Reginiussen, Miika Koppinen, Hans Åge Yndestad, Ruben Yttergård Jenssen, Tommy Knarvik, Helge Haugen, Joel Lindpere, Morten Moldskred, Sigurd Rushfeldt]
+        substitutes:
+          - { player: Kevin Larsen, minute: 66, replaced: Hans Åge Yndestad }
+          - { player: Martin Knudsen, minute: 46, replaced: Ruben Yttergård Jenssen }
+    note: Boksen gir bare Tromsøs lag. AaFKs lag er lest av spillerbørsen på side 16.
+  - matchId: 2009-03-21-valerenga-aalesunds-fk
+    issueId: "70708f174efb3a2dfe0e05cd5ba5b07a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090323_127_69_1
+    issued: 2009-03-23
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Ullevaal stadion
+    attendance: 9392
+    referee: Kristoffer Helgerud
+    refereeClub: Tranby
+    events:
+      - { minute: 28, type: goal, team: home, player: Bengt Sæternes }
+      - { minute: 33, type: goal, team: away, player: Peter Kopteff }
+      - { type: yellow_card, team: away, player: Anders Lindegaard }
+      - { type: yellow_card, team: away, player: Enar Jääger }
+      - { type: yellow_card, team: away, player: Daniel Arnefjord }
+      - { type: yellow_card, team: home, player: Martin Andresen }
+    lineups:
+      - team: home
+        formation: 4-2-3-1
+        starters: [Troy Perkins, Jarl Andrè Storbæk, Erik Hagen, Andre Muri, Juan Fuenmayor, Martin Andresen, Kristofer Hæstad, Dawda Leigh, Daniel Fredheim Holm, Bengt Sæternes, Mohammed Abdellaoue]
+        substitutes:
+          - { player: Bojan Zajic, minute: 79, replaced: Daniel Fredheim Holm }
+          - { player: Mostafa Abdellauoe, minute: 75, replaced: Mohammed Abdellaoue }
+      - team: away
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Peter Kopteff, Fredrik Carlsen, Amund Skiri, Johan Arneng, Jonathan Parr, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 60, replaced: Fredrik Carlsen }
+          - { player: Alexander Mathisen, minute: 89, replaced: Peter Kopteff }
+          - { player: Diego Silva, replaced: Jonathan Parr }
+    note: Boksen gir bare Vålerengas lag. AaFKs lag er lest av spillerbørsen på side 16, som fører Silva inn i «94.min». Det står uten minutt.
+  - matchId: 2009-04-05-aalesunds-fk-lillestrom
+    issueId: "17a9a4423d651dfba8af58e2a29ba660"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090406_127_81_1
+    issued: 2009-04-06
+    page: 21
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Color Line stadion
+    attendance: 10579
+    referee: Kjetil Sælen
+    refereeClub: Arna Bjørnar
+    events:
+      - { minute: 8, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 36, type: goal, team: home, player: Amund Skiri }
+      - { minute: 52, type: goal, team: away, player: Bjørn Helge Riise }
+      - { minute: 58, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Magnus Myklebust }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Alexander Mathisen, Amund Skiri, Johan Arneng, Fredrik Carlsen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonathan Parr, minute: 46, replaced: Peter Kopteff }
+          - { player: Trond Fredriksen, minute: 83, replaced: Fredrik Carlsen }
+          - { player: Peter Orry Larsen, minute: 90, replaced: Alexander Mathisen }
+      - team: away
+        formation: 4-4-2
+        starters: [Otto Fredrikson, Håvard Nordtveit, Pål Steffen Andresen, Frode Kippe, Stian Ringstad, Bjørn Helge Riise, Alhassane Dosso, Khaled Mouelhi, Magnus Myklebust, Olivier Occean, Edwin Eziyodawe]
+        substitutes:
+          - { player: Lunan Ruben Gabrielsen, minute: 62, replaced: Pål Steffen Andresen }
+          - { player: Espen Søgård, minute: 46, replaced: Alhassane Dosso }
+          - { player: Arild Sundgot, minute: 46, replaced: Edwin Eziyodawe }
+    note: Boksen gir bare Lillestrøms lag. AaFKs lag er lest av spillerbørsen på side 20, som fører Parr inn «i pausen» for Kopteff. Det er ført som 46.
+  - matchId: 2009-04-13-odds-ballklubb-aalesunds-fk
+    issueId: "a5c9f8586037e247d464d9557dae18f5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090414_127_85_1
+    issued: 2009-04-14
+    page: 20
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    attendance: 5599
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 5, type: goal, team: away, player: Amund Skiri }
+      - { minute: 15, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 24, type: goal, team: home, player: Anders Rambekk }
+      - { minute: 45, type: goal, team: home, player: Peter Kovacs }
+      - { minute: 70, type: goal, team: home, player: Simen Brenne }
+      - { minute: 79, type: goal, team: home, player: Alex Valencia }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Demar Phillips }
+      - { type: yellow_card, team: away, player: Johan Arneng }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Arni Gautur Arason, Steffen Hagen, Morten Fevang, Torjus Hansén, Anders Rambekk, Håvard Storbæk, Kenneth Dokken, Simen Brenne, Alex Valencia, Peter Kovacs, Chukwuma Akabueze]
+        substitutes:
+          - { player: Magnus Lekven, minute: 65, replaced: Håvard Storbæk }
+          - { player: Fredrik Gulsvik, minute: 90, replaced: Alex Valencia }
+          - { player: Jacob Sørensen, minute: 82, replaced: Chukwuma Akabueze }
+      - team: away
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Jonathan Parr, Amund Skiri, Johan Arneng, Fredrik Carlsen, Peter Orry Larsen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Diego Silva, minute: 81, replaced: Amund Skiri }
+          - { player: Glenn Roberts, minute: 82, replaced: Peter Orry Larsen }
+          - { player: Ville Jalasto, minute: 86, replaced: Enar Jääger }
+    note: Boksen gir bare Odds lag og fører ikke bane. Den skriver Akabueze med kallenavnet «Bentley». AaFKs lag er lest av spillerbørsen på samme side, der Orry Larsen står blant de elleve. Børsen sier at han kom inn for den skadde Mathisen.
+  - matchId: 2009-04-19-aalesunds-fk-start
+    issueId: "732875b556068ff30e4249dcfdfaee5d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090420_127_90_1
+    issued: 2009-04-20
+    page: 19
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10165
+    referee: Svein Erik Edvartsen
+    refereeClub: Hamar IL
+    events:
+      - { minute: 31, type: penalty_goal, team: home, player: Johan Arneng }
+      - { minute: 86, type: goal, team: away, player: Cristian Bolaños }
+      - { type: yellow_card, team: home, player: Fredrik Carlsen }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Johan Arneng, Amund Skiri, Fredrik Carlsen, Glenn Roberts, Tor Hogne Aarøy, Jonathan Parr]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 57, replaced: Glenn Roberts }
+          - { player: Trond Fredriksen, minute: 78, replaced: Fredrik Carlsen }
+          - { player: Diego Silva, minute: 88, replaced: Jonathan Parr }
+      - team: away
+        formation: 4-4-1-1
+        starters: [Kenneth Høie, Hunter Freeman, Bård Borgersen, Jesper Mathisen, Branislav Milicevic, Cristian Bolaños, Solomon James Owello, Petter Bruer Hansen, Espen Børufsen, Geir Ludvig Fevang, Aram Khalili]
+        substitutes:
+          - { player: Morten Hæstad, minute: 8, replaced: Hunter Freeman }
+          - { player: Christer Kleiven, minute: 62, replaced: Solomon James Owello }
+          - { player: Mads Stokkelien, minute: 79, replaced: Espen Børufsen }
+    note: Boksen gir bare Starts lag og skriver «Color Line staion». AaFKs lag er lest av spillerbørsen på side 18.
+  - matchId: 2009-04-26-fredrikstad-aalesunds-fk
+    issueId: "61c5c0dfb907c4e6a14077b044df11ad"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090427_127_96_1
+    issued: 2009-04-27
+    page: 21
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 10156
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 50, type: goal, team: away, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Ville Jalasto }
+      - { type: yellow_card, team: home, player: Raio Piiroja }
+    lineups:
+      - team: home
+        starters: [Lasse Staw, Amin Askar, Vidar Martinsen, Raio Piiroja, Joachim Thomassen, Hans Erik Ramberg, Kasey Wehrman, Ardian Gashi, Raymond Kvisvik, Andreas Tegström, Everton Santos da Costa]
+        substitutes:
+          - { player: Levon Pachajyan, minute: 60, replaced: Hans Erik Ramberg }
+          - { player: Celso Borges, minute: 71, replaced: Kasey Wehrman }
+          - { player: Gardar Jóhannsson, minute: 63, replaced: Everton Santos da Costa }
+      - team: away
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås, Daniel Arnefjord, Demar Phillips, Ville Jalasto, Amund Skiri, Fredrik Carlsen, Johan Arneng, Diego Silva, Jonathan Parr]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 46, replaced: Fredrik Carlsen }
+          - { player: Khari Stephenson, minute: 73, replaced: Diego Silva }
+          - { player: Tor Hogne Aarøy, minute: 82, replaced: Ville Jalasto }
+    note: Boksen gir bare Fredrikstads lag, uten formasjon, og fører ikke bane. AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2009-05-02-aalesunds-fk-molde-fk
+    issueId: "44a8602650e20be897c0797479cc5249"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090504_127_101_1
+    issued: 2009-05-04
+    page: 20
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10778
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 60, type: goal, team: away, player: Mame Biram Diouf }
+      - { minute: 63, type: goal, team: away, player: Magne Hoseth }
+      - { type: yellow_card, team: home, player: Fredrik Carlsen }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Daniel Arnefjord }
+      - { type: yellow_card, team: away, player: José Mota }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Fredrik Carlsen, Amund Skiri, Johan Arneng, Alexander Mathisen, Tor Hogne Aarøy, Jonathan Parr]
+        substitutes:
+          - { player: Ville Jalasto, minute: 8, replaced: Demar Phillips }
+          - { player: Peter Orry Larsen, minute: 48, replaced: Johan Arneng }
+          - { player: Diego Silva, minute: 63, replaced: Jonatan Tollås Nation }
+      - team: away
+        formation: 4-3-3
+        starters: [Jan Kjell Larsen, Kristoffer Paulsen Vatshaug, Marcus Andreasson, Vegard Forren, Knut Olav Rindarøy, Makhtar Thiouné, Thomas Holm, Daniel Berg Hestad, Mame Biram Diouf, José Mota, Pape Pate Diouf]
+        substitutes:
+          - { player: Aksel Berget Skjølsvik, minute: 90, replaced: Makhtar Thiouné }
+          - { player: Magne Hoseth, minute: 55, replaced: Thomas Holm }
+          - { player: Rune Ertsås, minute: 83, replaced: José Mota }
+    note: Boksen gir bare Moldes lag. AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2009-05-06-stromsgodset-aalesunds-fk
+    issueId: "01d7b11353ad7d3ac38dd28645c3795a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090507_127_104_1
+    issued: 2009-05-07
+    page: 24
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { type: penalty_goal, team: home, player: Fredrik Winsnes }
+      - { type: goal, team: home }
+      - { type: yellow_card, team: away, player: Daniel Arnefjord }
+    eventsWithheld: Omtalen nevner bare straffemålet til Winsnes. Godsets andre mål står uten målscorer og minutt.
+    lineups:
+      - team: away
+        starters: [Anders Lindegaard, Ville Jalasto, Jonatan Tollås, Daniel Arnefjord, Enar Jääger, Johan Arneng, Amund Skiri, Trond Fredriksen, Alexander Mathisen, Tor Hogne Aarøy, Jonathan Parr]
+        substitutes:
+          - { player: Fredrik Carlsen, minute: 46, replaced: Jonatan Tollås }
+          - { player: Peter Orry Larsen, minute: 46, replaced: Jonathan Parr }
+          - { player: Didrik Fløtre, minute: 69, replaced: Alexander Mathisen }
+    note: Utgaven har ingen kampfaktaboks for kampen. AaFKs lag er lest av spillerbørsen på side 24. Pausestillingen, straffemålet til Winsnes og Arnefjords gule kort på overtid står i omtalen på side 24.
+  - matchId: 2009-05-10-brattvag-aalesunds-fk
+    issueId: "c8c4cf2d21c64a00c7a991e3e45aae44"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090511_127_107_1
+    issued: 2009-05-11
+    page: 19
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Brattvåg stadion
+    attendance: 1082
+    referee: Helge Roar Åndal
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 17, type: goal, team: away, player: Diego Silva }
+      - { minute: 34, type: goal, team: away, player: Daniel Arnefjord }
+      - { minute: 53, type: goal, team: away, player: Daniel Arnefjord }
+      - { minute: 55, type: goal, team: away, player: Diego Silva }
+      - { minute: 89, type: goal, team: away, player: Alexander Mathisen }
+      - { type: yellow_card, team: home, player: Even Heggdal }
+      - { type: yellow_card, team: home, player: Lasse Leirstad }
+      - { type: yellow_card, team: away, player: Didrik Fløtre }
+    lineups:
+      - team: away
+        formation: 3-5-2
+        starters: [Andreas Lie, Trond Fredriksen, Amund Skiri, Daniel Arnefjord, Enar Jääger, Peter Orry Larsen, Fredrik Carlsen, Khari Stephenson, Ville Jalasto, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Alexander Mathisen, minute: 46, replaced: Enar Jääger }
+          - { player: Reinieri Mayorquin, minute: 60, replaced: Peter Orry Larsen }
+          - { player: Didrik Fløtre, minute: 46, replaced: Fredrik Carlsen }
+    note: Boksen gir bare AaFKs lag. Tallet etter dommerens klubb er en karakter og er ikke ført.
+  - matchId: 2009-05-16-aalesunds-fk-lyn
+    issueId: "ee7afb8bb6c6148cf93ae18fd23a1363"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090518_127_113_1
+    issued: 2009-05-18
+    page: 23
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10152
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 34, type: goal, team: home, player: Diego Silva }
+      - { minute: 88, type: goal, team: home, player: Alexander Mathisen }
+      - { type: yellow_card, team: home, player: Glenn Roberts }
+      - { type: yellow_card, team: away, player: Theodor Bjarnason }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Amund Skiri, Jonatan Tollås Nation, Ville Jalasto, Johan Arneng, Peter Orry Larsen, Jonathan Parr, Khari Stephenson, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Alexander Mathisen, minute: 72, replaced: Khari Stephenson }
+          - { player: Trond Fredriksen, minute: 80, replaced: Johan Arneng }
+          - { player: Glenn Roberts, minute: 87, replaced: Diego Silva }
+      - team: away
+        starters: [Johan Dahlin, Magne Simonsen, Mads Dahm, Vegar Gjermundstad, Shane Stefanutto, Thomas Jacobsen, Stanley Ihugba, Jo Inge Berget, Theodor Bjarnason, Diego Guastavino, Kim Holmen]
+        substitutes:
+          - { player: Erling Knudtzon, minute: 73, replaced: Thomas Jacobsen }
+          - { player: Fredrik Dahm, minute: 58, replaced: Jo Inge Berget }
+          - { player: Lucas Pratto, minute: 78, replaced: Kim Holmen }
+    note: Boksen gir bare Lyns lag og skriver formasjonen «4-2-2», men laget står oppstilt fire, fire og to. Formasjonen er derfor ikke ført. AaFKs lag er lest av spillerbørsen på side 22.
+  - matchId: 2009-05-21-bodo-glimt-aalesunds-fk
+    issueId: "2394d34b71dd457f6cd12c94f66ec083"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090522_127_116_1
+    issued: 2009-05-22
+    page: 25
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    referee: Dag Vidar Hafsås
+    refereeClub: Kolstad
+    events:
+      - { minute: 24, type: goal, team: home, player: Thomas Rønning }
+      - { minute: 47, type: goal, team: home, player: Trond Fredrik Ludvigsen }
+      - { minute: 70, type: goal, team: home, player: Jan-Derek Sørensen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Pavel Londak, Mounir Hamoud, Stian Theting, Per Verner Vågan Rønning, Ruben Imingen, Runar Berg, Christian Berg, Thomas Rønning, Trond Fredrik Ludvigsen, Stig Johansen, Jan-Derek Sørensen]
+        substitutes:
+          - { player: Oduro Kwakye, minute: 76, replaced: Trond Fredrik Ludvigsen }
+          - { player: Karl Morten Eek, minute: 82, replaced: Stig Johansen }
+          - { player: Anders Konradsen, minute: 72, replaced: Jan-Derek Sørensen }
+      - team: away
+        starters: [Anders Lindegaard, Enar Jääger, Amund Skiri, Daniel Arnefjord, Demar Phillips, Trond Fredriksen, Peter Orry Larsen, Ville Jalasto, Johan Arneng, Jonathan Parr, Diego Silva]
+        substitutes:
+          - { player: Alexander Mathisen, minute: 29, replaced: Ville Jalasto }
+          - { player: Tor Hogne Aarøy, minute: 46, replaced: Diego Silva }
+          - { player: Khari Stephenson, minute: 61, replaced: Trond Fredriksen }
+    note: Boksen gir bare Glimts lag og fører verken bane eller kort. Den skriver tilskuertallet som «418.», som ser avkortet ut, så tallet er ikke ført. AaFKs lag er lest av spillerbørsen på side 24.
+  - matchId: 2009-05-25-aalesunds-fk-stabaek
+    issueId: "ce8946e6d34d64924a5950f9b02050aa"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090526_127_119_1
+    issued: 2009-05-26
+    page: 20
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 9409
+    referee: Ken Henry Johansen
+    refereeClub: Flint
+    events:
+      - { minute: 61, type: goal, team: home, player: Khari Stephenson }
+      - { type: yellow_card, team: home, player: Johan Arneng }
+      - { type: yellow_card, team: home, player: Glenn Roberts }
+      - { type: yellow_card, team: away, player: Henning Hauger }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Amund Skiri, Daniel Arnefjord, Alexander Mathisen, Johan Arneng, Peter Orry Larsen, Khari Stephenson, Demar Phillips, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Glenn Roberts, minute: 72, replaced: Diego Silva }
+          - { player: Ville Jalasto, minute: 77, replaced: Alexander Mathisen }
+          - { player: Trond Fredriksen, minute: 84, replaced: Khari Stephenson }
+      - team: away
+        formation: 4-4-2
+        starters: [Jon Knudsen, Morten M. Skjønsberg, Inge Andre Olsen, Fredrik Risp, Vegard Hedenstad, Daigo Kobayashi, Henning Hauger, Pontus Farnerud, Espen Hoff, Fredrik Berglund, Daniel Nannskog]
+        substitutes:
+          - { player: Palmi Rafn Palmason, minute: 76, replaced: Henning Hauger }
+          - { player: Jørgen Skjelvik, minute: 66, replaced: Espen Hoff }
+    note: Boksen gir bare Stabæks lag. AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2009-05-28-kristiansund-aalesunds-fk
+    issueId: "cdac13bdcfc82f6804d5722ace309aac"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090529_127_122_1
+    issued: 2009-05-29
+    page: 23
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Idrett kunstgrasbane
+    attendance: 1162
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 48, type: goal, team: away, player: Johan Arneng }
+      - { minute: 68, type: goal, team: away, player: Peter Orry Larsen }
+      - { type: yellow_card, team: home, player: John Erik Klinge }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Andreas Lie, Ville Jalasto, Daniel Arnefjord, Amund Skiri, Demar Phillips, Johan Arneng, Reinieri Mayorquin, Trond Fredriksen, Jonathan Parr, Tor Hogne Aarøy, Peter Kopteff]
+        substitutes:
+          - { player: Enar Jääger, minute: 64, replaced: Ville Jalasto }
+          - { player: Diego Silva, minute: 58, replaced: Demar Phillips }
+          - { player: Peter Orry Larsen, minute: 46, replaced: Trond Fredriksen }
+    note: Boksen gir bare AaFKs lag og sier at Orry Larsen kom inn «fra 45». Tallet etter dommerens klubb er en karakter og er ikke ført.
+  - matchId: 2009-06-01-sandefjord-aalesunds-fk
+    issueId: "1d7fafdad6c492977574c12698ef298c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090602_127_124_1
+    issued: 2009-06-02
+    page: 21
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Komplett.no Arena
+    attendance: 5279
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 58, type: goal, team: home, player: Birger Madsen }
+      - { minute: 71, type: goal, team: away, player: Peter Kopteff }
+      - { minute: 81, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Marciano Jose de Nascimento }
+      - { type: yellow_card, team: away, player: Jonathan Parr }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Espen Bugge Pettersen, Olav Zanetti, Birger Madsen, Espen Nystuen, Martin Jensen, Fenan Salcinovic, Ebrima Sohna, Marciano Jose de Nascimento, Erik Mjelde, Admir Rascic, Malick Mane]
+        substitutes:
+          - { player: Samir Saric, minute: 85, replaced: Fenan Salcinovic }
+          - { player: Samuel Isaksen, minute: 79, replaced: Erik Mjelde }
+          - { player: Ørjan Røyrane, minute: 79, replaced: Malick Mane }
+      - team: away
+        starters: [Anders Lindegaard, Enar Jääger, Amund Skiri, Daniel Arnefjord, Jonathan Parr, Johan Arneng, Peter Orry Larsen, Alexander Mathisen, Khari Stephenson, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Reinieri Mayorquin, minute: 64, replaced: Peter Orry Larsen }
+          - { player: Ville Jalasto, minute: 69, replaced: Alexander Mathisen }
+          - { player: Peter Kopteff, minute: 69, replaced: Johan Arneng }
+    note: Boksen gir bare Sandefjords lag. AaFKs lag er lest av spillerbørsen på side 20, som skriver «Peter Koptreff».
+  - matchId: 2009-06-14-aalesunds-fk-viking
+    issueId: "6e53ad574caa584fb302b157e8536631"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090615_127_135_1
+    issued: 2009-06-15
+    page: 21
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10001
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 17, type: goal, team: away, player: Martin Fillo }
+      - { type: yellow_card, team: home, player: Johan Arneng }
+      - { type: yellow_card, team: home, player: Diego Silva }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Vidar Nisja }
+      - { type: yellow_card, team: away, player: Mame Niang }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Amund Skiri, Daniel Arnefjord, Alexander Mathisen, Johan Arneng, Khari Stephenson, Peter Orry Larsen, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonatan Tollås Nation, minute: 27, replaced: Alexander Mathisen }
+          - { player: Peter Kopteff, minute: 63, replaced: Peter Orry Larsen }
+          - { player: Demar Phillips, minute: 77, replaced: Jonathan Parr }
+      - team: away
+        formation: 4-5-1
+        starters: [Thomas Myhre, Trond Erik Bertelsen, Børre Steenslid, Ragnvald Soma, Håkon Skogseid, Jone Samuelsen, Tomasz Sokolowski, André Danielsen, Martin Fillo, Birkir Bjarnason, Peter Ijeh]
+        substitutes:
+          - { player: Vidar Nisja, minute: 15, replaced: Jone Samuelsen }
+          - { player: Tommy Høyland, minute: 86, replaced: Martin Fillo }
+          - { player: Mame Niang, minute: 78, replaced: Peter Ijeh }
+    note: Boksen gir bare Vikings lag. AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2009-06-17-aalesunds-fk-stavanger-if
+    issueId: "0e9f1f812a1be30dd1a95ede31d2da13"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090618_127_138_1
+    issued: 2009-06-18
+    page: 24
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 1178
+    referee: Trygve Kjensli
+    refereeClub: Nesodden
+    events:
+      - { minute: 50, type: goal, team: home, player: Glenn Roberts }
+      - { minute: 53, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 62, type: own_goal, team: away, player: Jonatan Tollås Nation }
+      - { type: yellow_card, team: home, player: Khari Stephenson }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Peter Kopteff }
+      - { type: yellow_card, team: away, player: Cato André Hansen }
+      - { type: yellow_card, team: away, player: Anders Karlsen }
+      - { type: yellow_card, team: away, player: Lennox Kanu }
+    lineups:
+      - team: home
+        formation: 4-2-1-3
+        starters: [Andreas Lie, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Philips, Johan Arneng, Reinieri Mayorqín, Khari Stephenson, Glenn Roberts, Tor Hogne Aarøy, Peter Kopteff]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 90, replaced: Reinieri Mayorqín }
+          - { player: Jonathan Parr, minute: 73, replaced: Khari Stephenson }
+          - { player: Amund Skiri, minute: 83, replaced: Glenn Roberts }
+    note: Boksen gir bare AaFKs lag. Tallet etter dommerens klubb er en karakter og er ikke ført.
+  - matchId: 2009-06-20-aalesunds-fk-rosenborg-bk
+    issueId: "ddd2cdd01b199f6d5d9f2d7561692811"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090622_127_141_1
+    issued: 2009-06-22
+    page: 20
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Color Line stadion
+    attendance: 10778
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 9, type: goal, team: away, player: Didier Konan Ya }
+      - { minute: 20, type: goal, team: away, player: Trond Olsen }
+      - { minute: 76, type: goal, team: away, player: Rade Prica }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Demar Phillips, Alexander Mathisen, Amund Skiri, Khari Stephenson, Peter Orry Larsen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Diego Silva, minute: 30, replaced: Alexander Mathisen }
+          - { player: Jonathan Parr, minute: 62, replaced: Demar Phillips }
+          - { player: Sverre Økland, minute: 87, replaced: Peter Orry Larsen }
+      - team: away
+        formation: 4-2-3-1
+        starters: [Rune A. Jarstein, Roar Strand, Kris Stadsgaard, Alejandro Lago, Andreas Nordvik, Alexander Tettey, Vadim Demidov, Didier Konan Ya, Per Ciljan Skjelbred, Trond Olsen, Rade Prica]
+        substitutes:
+          - { player: Pål André Helland, minute: 87, replaced: Roar Strand }
+          - { player: Steffen Iversen, minute: 46, replaced: Didier Konan Ya }
+          - { player: Kjell Rune Sellin, minute: 72, replaced: Trond Olsen }
+    note: Boksen er merket NTB, gir bare Rosenborgs lag og sier at ingen fikk gult kort. Den sier at Iversen kom inn «fra 45». AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2009-06-25-sk-brann-aalesunds-fk
+    issueId: "1b70f4305383e97cef6ec85be4e49758"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090626_127_145_1
+    issued: 2009-06-26
+    page: 23
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Brann stadion
+    attendance: 15542
+    referee: Kristoffer Helgerud
+    refereeClub: Lier IL
+    events:
+      - { minute: 9, type: goal, team: home, player: Erik Huseklepp }
+      - { minute: 61, type: goal, team: home, player: Eirik Bakke }
+      - { minute: 90, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: David Nielsen }
+    lineups:
+      - team: home
+        starters: [Håkon Opdal, Hassan El Fakiri, Olafur Bjarnason, Kristjan Sigurdsson, Birkir Sævarsson, Jan Gunnar Solli, Tijan Jaiteh, Eirik Bakke, Petter Vaagan Moen, Erik Huseklepp, David Nielsen]
+        substitutes:
+          - { player: Rudolph Austin, minute: 68, replaced: Eirik Bakke }
+          - { player: Azar Karadas, minute: 59, replaced: David Nielsen }
+      - team: away
+        starters: [Anders Lindegaard, Daniel Arnefjord, Enar Jääger, Jonatan Tollås Nation, Demar Phillips, Johan Arneng, Peter Orry Larsen, Ville Jalasto, Jonathan Parr, Diego Silva, Peter Kopteff]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 73, replaced: Ville Jalasto }
+          - { player: Khari Stephenson, minute: 78, replaced: Diego Silva }
+          - { player: Alexander Mathisen, minute: 82, replaced: Jonathan Parr }
+    note: Boksen gir bare Branns lag, uten formasjon. AaFKs lag er lest av spillerbørsen på side 22.
+  - matchId: 2009-06-28-tromso-aalesunds-fk
+    issueId: "aab565537f0aa1834e684d3e20cbfdf9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090629_127_147_1
+    issued: 2009-06-29
+    page: 21
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Alfheim stadion
+    attendance: 4736
+    referee: Roy Helge Olsen
+    refereeClub: Fløy
+    events:
+      - { minute: 26, type: goal, team: home, player: Adriano Munoz }
+      - { minute: 45, type: goal, team: away, player: Khari Stephenson }
+      - { minute: 72, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 80, type: own_goal, team: home, player: Enar Jääger }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Sead Ramovic, Tom Høgli, Douglas Sequeira, Tore Reginiussen, Hans Åge Yndestad, Lars Iver Strand, Ruben Yttergård Jenssen, Helge Haugen, Joel Lindpere, Adriano Munoz, Morten Moldskred]
+        substitutes:
+          - { player: Martin Knudsen, minute: 76, replaced: Lars Iver Strand }
+          - { player: Kevin Larsen, minute: 46, replaced: Joel Lindpere }
+          - { player: Sigurd Rushfeldt, minute: 69, replaced: Kevin Larsen }
+      - team: away
+        starters: [Anders Lindegaard, Jonatan Tollås, Enar Jääger, Daniel Arnefjord, Ville Jalasto, Johan Arneng, Peter Orry Larsen, Peter Kopteff, Demar Phillips, Tor Hogne Aarøy, Khari Stephenson]
+        substitutes:
+          - { player: Diego Silva, minute: 64, replaced: Khari Stephenson }
+          - { player: Alexander Mathisen, minute: 67, replaced: Ville Jalasto }
+          - { player: Glenn Roberts, minute: 81, replaced: Peter Kopteff }
+    note: Boksen gir bare Tromsøs lag og sier at det ikke ble delt ut kort. Rushfeldt kom inn for Kevin Larsen, som selv var byttet inn i pausen. AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2009-07-05-aalesunds-fk-valerenga
+    issueId: "912ba268e59a637487fe2fa874ee8af9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090706_127_153_1
+    issued: 2009-07-06
+    page: 22
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 3, away: 1 }
+    venue: Color Line stadion
+    attendance: 10630
+    referee: Dag Vidar Hafsås
+    refereeClub: Kolstad
+    events:
+      - { minute: 4, type: goal, team: home, player: Alexander Mathisen }
+      - { minute: 23, type: goal, team: home, player: Johan Arneng }
+      - { minute: 32, type: goal, team: away, player: André Muri }
+      - { minute: 41, type: goal, team: home, player: Alexander Mathisen }
+      - { minute: 90, type: goal, team: away, player: Mohamed Fellah }
+      - { type: yellow_card, team: home, player: Daniel Arnefjord }
+      - { type: yellow_card, team: away, player: Erik Hagen }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Ville Jalasto, Amund Skiri, Daniel Arnefjord, Jonathan Parr, Peter Orry Larsen, Johan Arneng, Fredrik Carlsen, Alexander Mathisen, Tor Hogne Aarøy, Khari Stephenson]
+        substitutes:
+          - { player: Reinieri Mayorquin, minute: 57, replaced: Fredrik Carlsen }
+          - { player: Trond Fredriksen, minute: 71, replaced: Alexander Mathisen }
+          - { player: Diego Silva, minute: 82, replaced: Peter Orry Larsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Øyvind Bolthof, Amin Nouri, André Muri, Erik Hagen, Jarl André Storbæk, Morten Berre, Kristofer Hæstad, Martin Andresen, Harmeet Singh, Bengt Sæternes, Mohammed Abdellaoue]
+        substitutes:
+          - { player: Juan Fuenmayor, minute: 81, replaced: Erik Hagen }
+          - { player: Mohamed Fellah, minute: 61, replaced: Harmeet Singh }
+          - { player: Bojan Zajic, minute: 58, replaced: Mohammed Abdellaoue }
+    note: Boksen gir bare Vålerengas lag. AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2009-07-08-sogndal-aalesunds-fk
+    issueId: "67e560357476b1876c3eaded2177f32d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090709_127_156_1
+    issued: 2009-07-09
+    page: 20
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 3512
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 56, type: goal, team: away, player: Alexander Mathisen }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Anders Lindegaard, Ville Jalasto, Daniel Arnefjord, Amund Skiri, Jonathan Parr, Johan Arneng, Peter Orry Larsen, Fredrik Carlsen, Alexander Mathisen, Tor Hogne Aarøy, Khari Stephenson]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 81, replaced: Alexander Mathisen }
+    note: Boksen gir bare AaFKs lag, fører ikke bane og sier at det ikke ble delt ut kort. Den skriver keeperen som «Andreas Lindegaard».
+  - matchId: 2009-07-12-lillestrom-aalesunds-fk
+    issueId: "fa1ad92731e4d61d2d0ababb934b8c62"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090713_127_159_1
+    issued: 2009-07-13
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Åråsen stadion
+    attendance: 6907
+    referee: Ken Henry Johnsen
+    refereeClub: IL Flint
+    events:
+      - { minute: 39, type: goal, team: away, player: Peter Kopteff }
+      - { minute: 65, type: goal, team: home, player: Edwin Eziyodawe }
+      - { type: yellow_card, team: home, player: Stian Ringstad }
+      - { type: yellow_card, team: away, player: Anders Lindegaard }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Otto Fredrikson, Karim Essediri, Håvard Nordtveit, Frode Kippe, Stian Ringstad, Kristoffer Tokstad, Khaled Mouelhi, Nosa Igiebor, Bjørn Helge Riise, Arild Sundgot, Edwin Eziyodawe]
+        substitutes:
+          - { player: Oliver Occean, minute: 57, replaced: Kristoffer Tokstad }
+          - { player: John Anders Bjørkøy, minute: 90, replaced: Khaled Mouelhi }
+      - team: away
+        starters: [Anders Lindegaard, Ville Jalasto, Daniel Arnefjord, Amund Skiri, Jonathan Parr, Peter Orry Larsen, Johan Arneng, Fredrik Carlsen, Alexander Mathisen, Tor Hogne Aarøy, Peter Kopteff]
+        substitutes:
+          - { player: Khari Stephenson, minute: 61, replaced: Alexander Mathisen }
+          - { player: Trond Fredriksen, minute: 84, replaced: Fredrik Carlsen }
+    note: Boksen gir bare Lillestrøms lag og skriver dommeren «Ken Henry Johnsen». AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2009-07-27-aalesunds-fk-fredrikstad
+    issueId: "87871f055d2b4bfd71ee755053c7fde6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090728_127_172_1
+    issued: 2009-07-28
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 10521
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 48, type: goal, team: home, player: Jonathan Parr }
+      - { minute: 77, type: goal, team: away, player: Everton Santos da Costa }
+      - { type: yellow_card, team: home, player: Jonatan Tollås Nation }
+      - { type: yellow_card, team: away, player: Abgar Barsom }
+      - { type: yellow_card, team: away, player: Celso Borges }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Jonatan Tollås, Amund Skiri, Daniel Arnefjord, Ville Jalasto, Peter Orry Larsen, Johan Arneng, Jonathan Parr, Khari Stephenson, Tor Hogne Aarøy, Peter Kopteff]
+        substitutes:
+          - { player: Diego Silva, minute: 73, replaced: Peter Kopteff }
+          - { player: Trond Fredriksen, minute: 81, replaced: Peter Orry Larsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Lasse Staw, Amin Asgar, Vidar Martinsen, Jan Tore Ophaug, Joachim Thomassen, Raymond Kvisvik, Kasey Wehrman, Ardian Gashi, Abgar Barsom, Everton Santos da Costa, Celso Borges]
+        substitutes:
+          - { player: Fernando Pereira Wallace, minute: 63, replaced: Raymond Kvisvik }
+          - { player: Andreas Tegström, minute: 71, replaced: Abgar Barsom }
+    note: Boksen gir bare Fredrikstads lag og fører ikke bane. AaFKs lag er lest av spillerbørsen på side 14.
+  - matchId: 2009-08-02-stabaek-aalesunds-fk
+    issueId: "eda2e586bdb3d8424864c1792dead4c4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090803_127_177_1
+    issued: 2009-08-03
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Telenor Arena
+    attendance: 8430
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 5, type: goal, team: home, player: Fredrik Berglund }
+      - { minute: 21, type: goal, team: home, player: Pontus Farnerud }
+      - { minute: 62, type: goal, team: home, player: Espen Hoff }
+      - { type: yellow_card, team: away, player: Jonatan Tollås Nation }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Jon Knudsen, Morten Morisbak Skjønsberg, Pontus Segerström, Thomas Rogne, Vegar Eggen Hedenstad, Espen Hoff, Palmi Rafn Palmason, Henning Hauger, Pontus Farnerud, Daniel Nannskog, Fredrik Berglund]
+        substitutes:
+          - { player: Mikkel Diskerud, minute: 70, replaced: Palmi Rafn Palmason }
+          - { player: Torstein Andersen Aase, minute: 79, replaced: Pontus Farnerud }
+          - { player: Daigo Kobayashi, minute: 57, replaced: Fredrik Berglund }
+      - team: away
+        starters: [Andreas Lie, Jonatan Tollås Nation, Amund Skiri, Daniel Arnefjord, Ville Jalasto, Johan Arneng, Khari Stephenson, Demar Phillips, Alexander Mathisen, Diego Silva, Jonathan Parr]
+        substitutes:
+          - { player: Glenn Roberts, minute: 60, replaced: Ville Jalasto }
+          - { player: Reinieri Mayoriquin, minute: 68, replaced: Johan Arneng }
+          - { player: Tor Hogne Aarøy, minute: 68, replaced: Diego Silva }
+    note: Boksen gir bare Stabæks lag og fører ikke bane. Banen er tatt fra kampomtalen under spillerbørsen på side 16, som sier at kampen ble spilt i Telenor Arena. AaFKs lag er lest av den samme børsen.
+  - matchId: 2009-08-08-aalesunds-fk-stabaek
+    issueId: "9d1dcb78cda2124c023c47ce5f745be6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090810_127_183_1
+    issued: 2009-08-10
+    page: 16
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line Stadion
+    attendance: 4652
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 8, type: goal, team: away, player: Palmi Rafn Palmason }
+      - { minute: 35, type: goal, team: home, player: Jonathan Parr }
+      - { minute: 78, type: goal, team: home, player: Ville Jalasto }
+      - { minute: 85, type: goal, team: home, player: Khari Stephenson }
+      - { type: yellow_card, team: home, player: Daniel Arnefjord }
+      - { type: yellow_card, team: home, player: Khari Stephenson }
+      - { type: yellow_card, team: home, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Tom Stenvoll }
+      - { type: yellow_card, team: away, player: Morten Morisbak Skjønsberg }
+      - { type: yellow_card, team: away, player: Espen Hoff }
+    lineups:
+      - team: home
+        formation: 3-5-2
+        starters: [Andreas Lie, Ville Jalasto, Daniel Arnefjord, Jonatan Tollås Nation, Jonathan Parr, Peter Orry Larsen, Khari Stephenson, Johan Arneng, Demar Phillips, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 84, replaced: Peter Orry Larsen }
+          - { player: Didrik K. Fløtre, minute: 88, replaced: Khari Stephenson }
+          - { player: Alexander Mathisen, minute: 73, replaced: Diego Silva }
+      - team: away
+        formation: 4-4-2
+        starters: [Jon Knudsen, Tom Stenvoll, Morten Morisbak Skjønsberg, Thomas Rogne, Vegar Eggen Hedenstad, Espen Hoff, Pontus Farnerud, Mikkel Diskerud, Daigo Kobayashi, Daniel Nannskog, Palmi Rafn Palmason]
+        substitutes:
+          - { player: Johan Andersson, minute: 82, replaced: Tom Stenvoll }
+          - { player: Torstein Andersen Aase, minute: 82, replaced: Espen Hoff }
+          - { player: Jørgen Skjelvik, minute: 86, replaced: Mikkel Diskerud }
+    note: Cupkvartfinale. Boksen gir begge lag. Den fører stillingen fra lederens side («1-0 Palmi Rafn Palmason (8)» før AaFKs tre mål), så Stabæks mål er ført som bortemål.
+  - matchId: 2009-08-16-aalesunds-fk-odds-ballklubb
+    issueId: "a5bd3d7ff53ac0e00af0728570323991"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090817_127_189_1
+    issued: 2009-08-17
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line Stadion
+    attendance: 9659
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 15, type: goal, team: away, player: Simen Brenne }
+      - { minute: 85, type: goal, team: away, player: Jacob Sørensen }
+      - { minute: 90, type: goal, team: home, player: Didrik Fløtre }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Alex Valencia }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Jonathan Parr, Daniel Arnefjord, Ville Jalasto, Demar Phillips, Johan Arneng, Khari Stephenson, Peter Orry Larsen, Trond Fredriksen, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Didrik Fløtre, minute: 70, replaced: Diego Silva }
+          - { player: Reinieri Mayorquin, minute: 80, replaced: Peter Orry Larsen }
+          - { player: Glenn Roberts, minute: 84, replaced: Khari Stephenson }
+      - team: away
+        formation: 4-3-3
+        starters: [Arni Gautur Arason, Steffen Hagen, Torjus Hansén, Morten Fevang, Anders Rambekk, Magnus Lekven, Tommy Svindal Larsen, Simen Brenne, Alex Valencia, Chukwuma Akabueze, Peter Kovacs]
+        substitutes:
+          - { player: Kenneth Dokken, minute: 86, replaced: Tommy Svindal Larsen }
+          - { player: Håvard Storbæk, minute: 72, replaced: Simen Brenne }
+          - { player: Jacob Sørensen, minute: 46, replaced: Alex Valencia }
+    note: Boksen gir bare Odds lag. AaFKs lag er lest av spillerbørsen på side 16. Boksen fører Fløtres mål i 90. minutt; børsen sier at det kom på overtid.
+  - matchId: 2009-08-22-molde-fk-aalesunds-fk
+    issueId: "37d59f0d5f62ac1721788b647d5ed091"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090824_127_195_1
+    issued: 2009-08-24
+    page: 15
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aker Stadion
+    attendance: 11154
+    referee: Roy Helge Olsen
+    refereeClub: Flekkerøy
+    events:
+      - { minute: 2, type: goal, team: home, player: Pape Pate Diouf }
+      - { minute: 25, type: goal, team: home, player: P. Diouf }
+      - { minute: 80, type: penalty_goal, team: away, player: Khari Stephenson }
+      - { minute: 81, type: goal, team: home, player: Mattias Moström }
+      - { type: yellow_card, team: away, player: Demar Phillips }
+      - { type: yellow_card, team: away, player: Khari Stephenson }
+      - { minute: 72, type: second_yellow_card, team: away, player: Demar Phillips }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Knut Dørum Lillebakk, Kristoffer Paulsen Vatshaug, Christian Steen, Vegard Forren, Knut Olav Rindarøy, Daniel Berg Hestad, Makhtar Thioune, Magne Hoseth, Mattias Moström, Mame Biram Diouf, Pape Pate Diouf]
+        substitutes:
+          - { player: Øyvind Gjerde, minute: 51, replaced: Knut Olav Rindarøy }
+          - { player: José Mota, minute: 85, replaced: Mame Biram Diouf }
+          - { player: Rune Ertsås, minute: 60, replaced: Pape Pate Diouf }
+      - team: away
+        starters: [Sten Grytebust, Jonathan Parr, Ville Jalasto, Daniel Arnefjord, Jonatan Tollås Nation, Demar Phillips, Peter Orry Larsen, Johan Arneng, Fredrik Carlsen, Glenn Roberts, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Pablo Herrera, minute: 27, replaced: Jonathan Parr }
+          - { player: Khari Stephenson, minute: 62, replaced: Fredrik Carlsen }
+          - { player: Diego Silva, minute: 69, replaced: Glenn Roberts }
+    note: "Boksen gir bare Moldes lag. AaFKs lag er lest av spillerbørsen på side 14. Boksen skriver det andre målet som «P. Diouf» og Phillips som «Demar Philips» i lista over gule kort. Rødt kort i 72. minutt er ført som andre gule, slik boksen sier."
+  - matchId: 2009-08-30-aalesunds-fk-bodo-glimt
+    issueId: "c132822122fdbd6d9f4f4e1fe3a53492"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090831_127_201_1
+    issued: 2009-08-31
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 9762
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 42, type: goal, team: away, player: Johan Lædre Bjørdal }
+      - { minute: 44, type: own_goal, team: home, player: Johan Lædre Bjørdal }
+      - { type: yellow_card, team: home, player: Peter Orry Larsen }
+      - { type: yellow_card, team: away, player: André Hanssen }
+      - { type: yellow_card, team: away, player: Thiago Martins }
+    lineups:
+      - team: home
+        starters: [Anders Lindegård, Ville Jalasto, Amund Skiri, Daniel Arnefjord, Jonathan Parr, Johan Arneng, Peter Orry Larsen, Fredrik Carlsen, Pablo Herrera, Khari Stephenson, Alexander Mathisen]
+        substitutes:
+          - { player: Diego Silva, minute: 69, replaced: Pablo Herrera }
+          - { player: Trond Fredriksen, minute: 69, replaced: Fredrik Carlsen }
+          - { player: Didrik Fløtre, minute: 85, replaced: Khari Stephenson }
+      - team: away
+        formation: 4-3-3
+        starters: [Pavel Londak, Mounir Hamoud, Johan Lædre Bjørdal, Per Verner Rønning, Willis Forko, Runar Berg, Christian Berg, Stian Theting, Daniel Stensland, Thiago Martins, Trond Fredrik Ludvigsen]
+        substitutes:
+          - { player: Anders Konradsen, minute: 80, replaced: Runar Berg }
+          - { player: André Hanssen, minute: 29, replaced: Christian Berg }
+          - { player: Jan Derek Sørensen, minute: 61, replaced: Daniel Stensland }
+    note: Boksen gir bare Glimts lag. AaFKs lag er lest av spillerbørsen på samme side, som skriver keeperen «Anders Lindegård».
+  - matchId: 2009-09-13-lyn-aalesunds-fk
+    issueId: "923834883bd9bf260729b0a4b37aabf7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090914_127_213_1
+    issued: 2009-09-14
+    page: 15
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Ullevaal stadion
+    attendance: 2708
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 3, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 38, type: goal, team: away, player: Glenn Roberts }
+      - { type: yellow_card, team: home, player: Kasey Wehrman }
+      - { type: yellow_card, team: home, player: Paul Obiefule }
+      - { type: yellow_card, team: away, player: Johan Arneng }
+      - { type: yellow_card, team: away, player: Demar Phillips }
+      - { minute: 65, type: second_yellow_card, team: away, player: Demar Phillips }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Tyrel Lacey, Jimmy Tamandi, Vegar Gjermundstad, Mads Dahm, Rikard Nilsson, Magne Simonsen, Kasey Wehrman, Paul Obiefule, Endre Fotland Knudsen, Jo Inge Berget, Davy Claude Angan]
+        substitutes:
+          - { player: Adama Diomande, minute: 74, replaced: Jimmy Tamandi }
+          - { player: Oliver Risser, minute: 83, replaced: Vegar Gjermundstad }
+          - { player: Kim Holmen, minute: 62, replaced: Endre Fotland Knudsen }
+      - team: away
+        starters: [Anders Lindegaard, Ville Jalasto, Amund Skiri, Daniel Arnefjord, Pablo Herrera Barrantes, Johan Arneng, Fredrik Carlsen, Demar Phillips, Khari Stephenson, Glenn Roberts, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 59, replaced: Khari Stephenson }
+          - { player: Jonathan Parr, minute: 67, replaced: Glenn Roberts }
+          - { player: Peter Kopteff, minute: 84, replaced: Fredrik Carlsen }
+    note: Boksen gir bare Lyns lag. AaFKs lag er lest av spillerbørsen på side 14. Børsen skriver innbytteren «Peter Koptreff» i overskriften og «Kopteff» i omtalen av Carlsen. Rødt kort i 65. minutt er ført som andre gule, slik boksen sier.
+  - matchId: 2009-09-19-aalesunds-fk-sk-brann
+    issueId: "cf91240cd43837375a16b957a975453a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090921_127_219_1
+    issued: 2009-09-21
+    page: 16
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10756
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 51, type: goal, team: home, player: Pablo Herrera Barrantes }
+      - { minute: 63, type: own_goal, team: home, player: Olafur Örn Bjarnason }
+      - { minute: 71, type: goal, team: home, player: Alexander Mathisen }
+      - { type: yellow_card, team: home, player: Fredrik Carlsen }
+      - { type: yellow_card, team: away, player: Diego Guastavino }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Pablo Herrera, Ville Jalasto, Daniel Arnefjord, Jonathan Parr, Alexander Mathisen, Peter Orry Larsen, Amund Skiri, Fredrik Carlsen, Khari Stephenson, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 60, replaced: Peter Orry Larsen }
+          - { player: Diego Silva, minute: 76, replaced: Khari Stephenson }
+          - { player: Didrik Fløtre, minute: 83, replaced: Fredrik Carlsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Nils Kenneth Udjus, Hassan El Fakiri, Olafur Örn Bjarnason, Kristian Flittie Onstad, Bjørnar Holmvik, Jan Gunnar Solli, Tijan Jaiteh, Eirik Bakke, Rodolph Austin, Diego Guastavino, Erik Huseklepp]
+        substitutes:
+          - { player: Gylfi Einarsson, minute: 77, replaced: Eirik Bakke }
+          - { player: David Nielsen, minute: 84, replaced: Rodolph Austin }
+          - { player: Petter Vaagan Moen, minute: 59, replaced: Diego Guastavino }
+    note: Boksen gir bare Branns lag. AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2009-09-24-aalesunds-fk-odds-ballklubb
+    issueId: "e781d201dcff6981f347fb9ac6827fb4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090925_127_223_1
+    issued: 2009-09-25
+    page: 35
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line Stadion
+    attendance: 10236
+    referee: Roy Helge Olsen
+    refereeClub: Flekkerøy
+    events:
+      - { minute: 60, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Johan Arneng }
+      - { type: yellow_card, team: home, player: Daniel Arnefjord }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Pablo Herrera, Ville Jalasto, Daniel Arnefjord, Jonathan Parr, Amund Skiri, Alexander Mathisen, Johan Arneng, Fredrik Carlsen, Demar Phillips, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 83, replaced: Johan Arneng }
+          - { player: Trond Fredriksen, minute: 87, replaced: Fredrik Carlsen }
+          - { player: Diego Silva, replaced: Demar Phillips }
+      - team: away
+        formation: 4-3-3
+        starters: [Arni Gautur Arason, Steffen Hagen, Morten Fevang, Torjus Hansén, Anders Rambekk, Håvard Storbæk, Kenneth Dokken, Simen Brenne, Jacob Sørensen, Peter Kovacs, Chukwuma Akabueze]
+        substitutes:
+          - { player: Magnus Lekven, minute: 63, replaced: Håvard Storbæk }
+          - { player: Tommy Svindal Larsen, minute: 67, replaced: Simen Brenne }
+          - { player: Fredrik Gulsvik, minute: 80, replaced: Jacob Sørensen }
+    note: Cupsemifinale. Boksen gir bare Odds lag og skriver spissen «Chukwuma «Bentley» Akabueze». AaFKs lag er lest av spillerbørsen på side 34. Silva kom inn i 91. minutt og står derfor uten minutt.
+  - matchId: 2009-09-27-viking-aalesunds-fk
+    issueId: "0c474111041866ea0e16aa4c007ea22b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20090928_127_225_1
+    issued: 2009-09-28
+    page: 33
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Viking Stadion
+    attendance: 11888
+    referee: Dag Vidar Hafsås
+    refereeClub: Kolstad
+    events:
+      - { minute: 19, type: goal, team: home, player: Børre Steenslid }
+      - { minute: 78, type: goal, team: away, player: Khari Stephenson }
+      - { type: yellow_card, team: away, player: Daniel Arnefjord }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Thomas Myhre, Håkon Skogseid, Børre Steenslid, Jørgen Horn, Indridi Sigurdsson, Tomasz Sokolowski, Jone Samuelsen, Birkir Bjarnason, Vidar Nisja, Alexander Ødegaard, Peter Ijeh]
+        substitutes:
+          - { player: Tommy Høiland, minute: 85, replaced: Jørgen Horn }
+          - { player: Mame Diouf Niang, minute: 85, replaced: Birkir Bjarnason }
+          - { player: Andreas Ulland Andersen, minute: 85, replaced: Vidar Nisja }
+      - team: away
+        starters: [Anders Lindegaard, Pablo Herrera, Ville Jalasto, Daniel Arnefjord, Jonathan Parr, Amund Skiri, Fredrik Carlsen, Peter Orry Larsen, Khari Stephenson, Demar Phillips, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Glenn Roberts, minute: 46, replaced: Demar Phillips }
+          - { player: Trond Fredriksen, minute: 86, replaced: Khari Stephenson }
+          - { player: Jonatan Tollås Nation, minute: 90, replaced: Peter Orry Larsen }
+    note: Boksen gir bare Vikings lag. AaFKs lag er lest av spillerbørsen på side 32.
+  - matchId: 2009-10-04-aalesunds-fk-sandefjord
+    issueId: "651a76890e37375678bb6182a0eea316"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20091005_127_231_1
+    issued: 2009-10-05
+    page: 31
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 9643
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 42, type: goal, team: away, player: Malick Mane }
+      - { minute: 45, type: goal, team: home, player: Pablo Herrera }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Ebrima Sohna }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Pablo Herrera, Ville Jalasto, Amund Skiri, Jonathan Parr, Alexander Mathisen, Johan Arneng, Peter Orry Larsen, Fredrik Carlsen, Demar Phillips, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonatan Tollås Nation, minute: 52, replaced: Johan Arneng }
+          - { player: Khari Stephenson, minute: 52, replaced: Demar Phillips }
+          - { player: Diego Silva, minute: 71, replaced: Alexander Mathisen }
+      - team: away
+        formation: 4-4-2
+        starters: [Espen Bugge Pettersen, Olav Zanetti, Alexander Gabrielsen, Espen Nystuen, Martin Jensen, Ørjan Røyrane, Ebrima Sohna, Samuel Camazzola, Fenan Selcinovic, Malick Mane, Erik Mjelde]
+        substitutes:
+          - { player: Eirik André Lamøy, minute: 74, replaced: Ørjan Røyrane }
+          - { player: Victor Demba Bindia, minute: 74, replaced: Fenan Selcinovic }
+          - { player: Admir Rascic, minute: 90, replaced: Malick Mane }
+    note: Boksen gir bare Sandefjords lag. AaFKs lag er lest av spillerbørsen på side 30.
+  - matchId: 2009-10-18-start-aalesunds-fk
+    issueId: "605e3bb425be0a608ddeec0272103cb0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20091019_127_243_1
+    issued: 2009-10-19
+    page: 33
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Sør Arena
+    attendance: 7090
+    referee: Dag Vidar Hafsås
+    refereeClub: Kolstad
+    events:
+      - { minute: 60, type: goal, team: away, player: Glenn Roberts }
+      - { type: yellow_card, team: home, player: Bård Borgersen }
+      - { type: yellow_card, team: home, player: Solomon James Owello }
+    lineups:
+      - team: home
+        formation: 4-4-1-1
+        starters: [Kenneth Høie, Hunter Freeman, Bård Borgersen, Jesper Mathisen, Rolf Daniel Vikstøl, Morten Hæstad, Solomon James Owello, Oladapo Olufemi, Espen Børufsen, Geir Ludvig Fevang, Mads Stokkelien]
+        substitutes:
+          - { player: Cristian Bolaños, minute: 46, replaced: Bård Borgersen }
+          - { player: Branislav Milicevic, minute: 72, replaced: Rolf Daniel Vikstøl }
+          - { player: Bernt Hulsker, minute: 59, replaced: Morten Hæstad }
+      - team: away
+        starters: [Anders Lindegaard, Ville Jalasto, Daniel Arnefjord, Jonatan Tollås, Jonathan Parr, Johan Arneng, Fredrik Carlsen, Trond Fredriksen, Khari Stephenson, Glenn Roberts, Diego Silva]
+        substitutes:
+          - { player: Alexander Mathisen, minute: 75, replaced: Glenn Roberts }
+          - { player: Amund Skiri, minute: 79, replaced: Khari Stephenson }
+          - { player: Peter Orry Larsen, minute: 81, replaced: Diego Silva }
+    note: Boksen er merket NTB og gir bare Starts lag. AaFKs lag er lest av spillerbørsen på side 32.
+  - matchId: 2009-10-25-rosenborg-bk-aalesunds-fk
+    issueId: "4db13f431de709891de2e2ec7cc33330"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20091026_127_249_1
+    issued: 2009-10-26
+    page: 33
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 21009
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 56, type: goal, team: away, player: Diego Silva }
+      - { minute: 63, type: goal, team: home, player: Abdou Razack Traoré }
+      - { minute: 76, type: goal, team: home, player: Rade Prica }
+      - { type: yellow_card, team: home, player: Juska Savolainen }
+      - { type: yellow_card, team: away, player: Johan Arneng }
+    lineups:
+      - team: home
+        formation: 4-2-3-1
+        starters: [Rune Almenning Jarstein, Mikael Lustig, Vadim Demidov, Kris Stadsgaard, Mikael Dorsin, Per Ciljan Skjelbred, Juska Savolainen, Abdou Razack Traoré, Steffen Iversen, Trond Olsen, Rade Prica]
+        substitutes:
+          - { player: Michael Karlsen, minute: 89, replaced: Per Ciljan Skjelbred }
+          - { player: Mushaga Bakenga, minute: 78, replaced: Abdou Razack Traoré }
+          - { player: Roar Strand, minute: 65, replaced: Trond Olsen }
+      - team: away
+        starters: [Anders Lindegaard, Pablo Herrera, Jonatan Tollås, Daniel Arnefjord, Demar Phillip, Amund Skiri, Fredrik Carlsen, Johan Arneng, Khari Stephenson, Diego Silva, Glenn Roberts]
+        substitutes:
+          - { player: Peter Kopteff, minute: 74, replaced: Glenn Roberts }
+          - { player: Peter Orry Larsen, minute: 78, replaced: Amund Skiri }
+          - { player: Alexander Mathisen, minute: 87, replaced: Johan Arneng }
+    note: Boksen gir bare Rosenborgs lag og fører ikke bane. AaFKs lag er lest av spillerbørsen på side 32, som skriver venstrebacken «Demar Phillip».
+  - matchId: 2009-11-01-aalesunds-fk-stromsgodset
+    issueId: "5f22e0354a70129db94dc1b0e24c6ac5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20091102_127_255_1
+    issued: 2009-11-02
+    page: 33
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10111
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 19, type: goal, team: away, player: Muhamed Keita }
+      - { minute: 68, type: goal, team: home, player: Diego Silva }
+      - { type: yellow_card, team: home, player: Daniel Arnefjord }
+      - { type: yellow_card, team: away, player: Lars Sætra }
+      - { type: yellow_card, team: away, player: Alfred Sankoh }
+      - { type: yellow_card, team: away, player: Muhamed Keita }
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Ville Jalasto, Jonatan Tollås, Daniel Arnefjord, Jonathan Parr, Johan Arneng, Peter Orry Larsen, Fredrik Carlsen, Alexander Mathisen, Khari Stephenson, Demar Phillips]
+        substitutes:
+          - { player: Diego Silva, minute: 21, replaced: Alexander Mathisen }
+          - { player: Pablo Herrera, minute: 46, replaced: Ville Jalasto }
+          - { player: Trond Fredriksen, minute: 80, replaced: Peter Orry Larsen }
+      - team: away
+        starters: [Adam Larsen Kwarasey, Glenn Andersen, Lars Sætra, Alexander Aas, Joel Riddez, Fredrik Winsnes, Komlan Amewou, Fredrik Nordkvelle, Samir Fazlagic, Alfred Sankoh, Muhamed Keita]
+        substitutes:
+          - { player: Kjetil Lundebakken, minute: 82, replaced: Glenn Andersen }
+          - { player: S. Ohr, minute: 46, replaced: Fredrik Nordkvelle }
+          - { player: O. Nyan, minute: 70, replaced: Alfred Sankoh }
+    note: Boksen gir bare Godsets lag, uten formasjon, og skriver to innbyttere bare med forbokstav. AaFKs lag er lest av spillerbørsen på side 32, som fører Herrera inn for Jalasto i pausen.
+  - matchId: 2009-11-08-aalesunds-fk-molde-fk
+    issueId: "ab22d006f1661c0dc0a0bbbb2c1653e9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20091109_127_261_1
+    issued: 2009-11-09
+    page: 29
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Ullevaal stadion
+    attendance: 25109
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 27, type: goal, team: away, player: Mame Biram Diouf }
+      - { minute: 54, type: goal, team: home, player: Glenn Roberts }
+      - { minute: 96, type: goal, team: away, player: Mame Biram Diouf }
+      - { minute: 115, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 17, type: yellow_card, team: away, player: Magne Hoseth }
+      - { minute: 40, type: yellow_card, team: away, player: Daniel Berg Hestad }
+      - { minute: 27, type: yellow_card, team: home, player: Fredrik Carlsen }
+      - { minute: 45, type: yellow_card, team: home, player: Johan Arneng }
+      - { minute: 51, type: second_yellow_card, team: home, player: Fredrik Carlsen }
+    lineups:
+      - team: home
+        formation: 4-2-3-1
+        starters: [Anders Lindegaard, Ville Jalasto, Jonatan Tollås Nation, Amund Robertsen Skiri, Jonathan Parr, Trond Fredriksen, Fredrik Carlsen, Johan Arneng, Diego Silva, Khari Stephenson, Glenn Roberts]
+        substitutes:
+          - { player: Demar Phillips, minute: 103, replaced: Trond Fredriksen }
+          - { player: Tor Hogne Aarøy, minute: 102, replaced: Diego Silva }
+          - { player: Pablo Herrera, minute: 60, replaced: Glenn Roberts }
+      - team: away
+        formation: 4-3-3
+        starters: [Knut Dørum Lillebakk, Kristoffer Paulsen Vatshaug, Christian Steen, Vegard Forren, Øyvind Gjerde, Daniel Berg Hestad, Magne Hoseth, Makhtar Thioune, Mattias Moström, Mame Biram Diouf, Pape Pate Diouf]
+        substitutes:
+          - { player: Marcus Andreasson, minute: 37, replaced: Øyvind Gjerde }
+          - { player: José Mota, minute: 90, replaced: Magne Hoseth }
+          - { player: Thomas Holm, minute: 62, replaced: Mattias Moström }
+    note: "Cupfinale. Boksen fører Molde først: 2-2 (1-0) e.o., 4-5 på straffer. Målene i 96. og 115. minutt gir 1-1 etter ordinær tid og 1-1 i ekstraomgangene. Arkivet har 2-2 i ordinær tid og 0-0 i ekstraomgangene. Andre Diouf-mål står som «M. B. Diouf»."

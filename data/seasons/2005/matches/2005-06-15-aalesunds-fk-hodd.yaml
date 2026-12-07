@@ -36,7 +36,28 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Herman Ekeberg
+      - Bjørn Erik Melland
+      - Haraldur Gudmundsson
+      - Marius Aam
+      - Morten Moldskred
+      - Frode Fagermo
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Paulo dos Santos
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/eb6b93925a3673ec74508970a1a74ab3?page=21
+    date: 2005-06-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Cup.html
@@ -66,6 +87,13 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb6b93925a3673ec74508970a1a74ab3?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-06-16, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"

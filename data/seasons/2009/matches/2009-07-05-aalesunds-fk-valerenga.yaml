@@ -40,7 +40,46 @@ events:
     type: goal
     team: away
     player: Mohamed Fellah
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Alexander Mathisen
+      - Tor Hogne Aarøy
+      - Khari Stephenson
+    subs:
+      - Reinieri Mayorquin
+      - Trond Fredriksen
+      - Diego Silva
+  away:
+    formation: 4-4-2
+    starters:
+      - Øyvind Bolthof
+      - Amin Nouri
+      - André Muri
+      - Erik Hagen
+      - Jarl André Storbæk
+      - Morten Berre
+      - Kristofer Hæstad
+      - Martin Andresen
+      - Harmeet Singh
+      - Bengt Sæternes
+      - Mohammed Abdellaoue
+    subs:
+      - Juan Fuenmayor
+      - Mohamed Fellah
+      - Bojan Zajic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/912ba268e59a637487fe2fa874ee8af9?page=21
+    date: 2009-07-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -70,6 +109,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/912ba268e59a637487fe2fa874ee8af9?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-07-06, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
