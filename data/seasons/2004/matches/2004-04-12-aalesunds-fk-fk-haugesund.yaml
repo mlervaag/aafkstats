@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: fk-haugesund
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 6098
+referee: Stig Rune Krokdal
+events:
+  - minute: 23
+    type: goal
+    team: away
+    player: Chris Pozniak
+  - minute: 32
+    type: goal
+    team: away
+    player: Rune Wiken
+  - minute: 61
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 72
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 75
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7190ef88abbb0491aa2e8ed57280c130?page=36
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-13, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

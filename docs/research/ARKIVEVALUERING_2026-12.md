@@ -847,6 +847,26 @@ resultatet må være det arkivet har. Navnene er lest med OCR og er ikke kontrol
 faksimilen. Det står i kildenoten på hver kamp, og faksimilen er åpen, så hvem som
 helst kan kontrollere.
 
+De fire 1. divisjonssesongene er kjørt:
+
+| Sesong | Kamper | Boks funnet | Målscorere | Tilskuertall | Dommer | Pause |
+|---|---:|---:|---:|---:|---:|---:|
+| 2001 | 30 | 20 | 18 | 19 | 20 | 18 |
+| 2002 | 30 | 22 | 19 | 18 | 22 | 18 |
+| 2004 | 30 | 25 | 22 | 20 | 19 | 21 |
+| 2006 | 30 | 27 | 20 | 25 | 26 | 20 |
+
+79 av 120 kamper som bare hadde resultat, har nå målscorere med minutt. 26 kamper
+fant kommandoen ingen boks for, og i 15 ble boksen funnet uten at målene ble ført,
+fordi målrekka ikke gikk opp mot resultatet. De står igjen til manuell lesing;
+faksimilen er åpen.
+
+Avisa er ikke alltid enig med seg selv. For Skeid–AaFK 18. april 2004 oppgir boksen
+3–0 til pause og Aarøys mål i det 44. minutt. Da føres ikke pausen. Samme spiller
+står også med flere skrivemåter, så kommandoen samler navnene for hele sesongen og
+bruker formen som går igjen. RSSSFs «Paolo dos Santos» i én 2005-kamp ser ut til å
+være skrivefeilen; Dagsavisen har «Paulo» i tolv mål.
+
 Arbeiderbladet, som Dagsavisen het før 1998, er åpen for 1945–1997. Trykket avisa
 resultatbokser for 2. divisjon på 1980- og 1990-tallet, er dette også veien til
 målscorerne for 1982–1997, som evalueringen ellers la til Sunnmørsposten. Det er ikke

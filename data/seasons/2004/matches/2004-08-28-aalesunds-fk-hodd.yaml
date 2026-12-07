@@ -10,13 +10,26 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: hodd
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Kjetil Sælen
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Dag Roar Ørsal
+  - minute: 60
+    type: goal
+    team: away
+    player: Dag Roar Ørsal
+  - minute: 69
+    type: goal
+    team: home
+    player: Paulo dos Santos
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +44,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e40379901f0d32a53627681e3b2f8420?page=38
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-08-29, side 39. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

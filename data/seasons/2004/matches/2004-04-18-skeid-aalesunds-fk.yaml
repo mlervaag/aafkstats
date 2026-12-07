@@ -16,7 +16,28 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+attendance: 1299
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Daniel Braaten
+  - minute: 37
+    type: goal
+    team: home
+    player: Stian Theting
+  - minute: 43
+    type: goal
+    team: home
+    player: Yngvar Ånensen
+  - minute: 44
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 80
+    type: goal
+    team: home
+    player: Daniel Braaten
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +52,13 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6179f2c016061d6f609aa6ae6017ff53?page=35
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-19, side 36. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

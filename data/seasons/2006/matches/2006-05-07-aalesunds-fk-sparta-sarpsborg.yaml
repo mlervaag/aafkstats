@@ -10,13 +10,48 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: sparta-sarpsborg
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 9579
+referee: Tom Harald Hagen
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Fredrik Dahm
+  - minute: 25
+    type: goal
+    team: away
+    player: Bjørnar Johannessen
+  - minute: 26
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 43
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 59
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 61
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 72
+    type: penalty_goal
+    team: home
+    player: Dedé Anderson
+  - minute: 90
+    type: goal
+    team: home
+    player: Peter Werni
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +66,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b762570e962ffdf23f8c0306194bf124?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-08, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

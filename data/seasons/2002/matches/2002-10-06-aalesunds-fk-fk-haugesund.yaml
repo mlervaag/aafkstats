@@ -10,13 +10,42 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: fk-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Bjarne Hansen
+events:
+  - minute: 13
+    type: penalty_goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 51
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 52
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 60
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 86
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 90
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +60,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aaba6fde4073efe2840f697e0aa45c8a?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-10-07, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

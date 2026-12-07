@@ -10,13 +10,40 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: kongsvinger
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10300
+referee: Kjell Alseth
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 12
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 41
+    type: goal
+    team: home
+    player: Karl Oskar Fjørtoft
+  - minute: 46
+    type: goal
+    team: away
+    player: Patrick Holtet
+  - minute: 50
+    type: goal
+    team: away
+    player: Kai Olav Ryen
+  - minute: 53
+    type: goal
+    team: away
+    player: Tor Andreas Gundersen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +58,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cfd4c6a6d649cb083273898e5adaf8a?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-30, side 23. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -5,7 +5,7 @@ import type { MatchEvent } from "@aafkstats/schema";
 import { fetchJson, fetchText } from "../http.js";
 import { assertMayFetch, assertMayPublish } from "../policy.js";
 import { joinLines, readPageText } from "../adapters/nb-pages.js";
-import { aafkSide, knownNameFor, parseResultBoxes } from "../adapters/nb-result-box.js";
+import { aafkSide, canonicalNames, parseResultBoxes } from "../adapters/nb-result-box.js";
 import type { ResultBox } from "../adapters/nb-result-box.js";
 import { newEnrichmentReport, planEnrichment, summarize, writeEnrichments } from "../enrich.js";
 import type { ArchiveMatch, PlannedEnrichment } from "../enrich.js";
@@ -118,19 +118,25 @@ async function findBox(target: ArchiveMatch, args: Args, log: string[]): Promise
       .map((id) => canvases.findIndex((canvas) => canvas["@id"] === id))
       .filter((index) => index >= 0);
 
+    // Samme kamp står ofte to steder i avisa: en kort boks ved referatet og den
+    // fulle i resultatservicen. Alle sidene leses, og den rikeste boksen vinner.
+    const worth = (box: ResultBox) =>
+      (box.issues.length === 0 ? 8 : 0) + (box.goals.length > 0 ? 4 : 0) + (box.referee ? 2 : 0) + (box.attendance ? 1 : 0);
+    let best: Found | undefined;
     for (const index of pages.slice(0, 8)) {
       const seeAlso = canvases[index]!["@seeAlso"];
       const altoUrl = Array.isArray(seeAlso) ? seeAlso.find((entry) => entry["@id"])?.["@id"] : seeAlso?.["@id"];
       if (!altoUrl) continue;
       const xml = await nb<string>("text", altoUrl, args.refresh);
-      const boxes = parseResultBoxes(joinLines(readPageText(xml)));
-      const box = boxes.find((entry) =>
-        aafkSide(entry.teams) === (home ? "home" : "away")
-        && entry.homeScore === target.home.score
-        && entry.awayScore === target.away.score,
-      );
-      if (box) return { box, url: `https://www.nb.no/items/${item.id}?page=${index}`, issued, page: index + 1 };
+      for (const box of parseResultBoxes(joinLines(readPageText(xml)))) {
+        if (aafkSide(box.teams) !== (home ? "home" : "away")) continue;
+        if (box.homeScore !== target.home.score || box.awayScore !== target.away.score) continue;
+        if (!best || worth(box) > worth(best.box)) {
+          best = { box, url: `https://www.nb.no/items/${item.id}?page=${index}`, issued, page: index + 1 };
+        }
+      }
     }
+    if (best) return best;
     log.push(`${issued}: fant ingen boks med riktig side og resultat på ${pages.length} sider`);
   }
   return undefined;
@@ -161,6 +167,9 @@ async function run(args: Args): Promise<void> {
   let found = 0;
   let complete = 0;
 
+  // Først finnes alle boksene. Navnene avgjøres etterpå, for sesongen under
+  // ett: én boks kan ikke si om «Ytteriand» er en lesefeil, men ti kan.
+  const hits: Array<{ target: ArchiveMatch; hit: Found }> = [];
   for (const target of targets) {
     // Ingenting å hente: da går vi ikke til kilden heller.
     if (target.events.length > 0 && target.attendance !== undefined && target.home.halfTimeScore !== null) {
@@ -176,27 +185,35 @@ async function run(args: Args): Promise<void> {
     }
     if (!hit) { report.skipped.push(`${target.id}: ${log.join("; ") || "ingen boks funnet"}`); continue; }
     found += 1;
+    hits.push({ target, hit });
+  }
+
+  const sideOf = (target: ArchiveMatch) => (target.home.clubId === "aalesunds-fk" ? "home" : "away");
+  const readings = hits.flatMap(({ target, hit }) => hit.box.issues.length > 0 ? [] : hit.box.goals
+    .filter((goal) => goal.team === sideOf(target) && goal.type !== "own_goal" && goal.player)
+    .map((goal) => goal.player!));
+  const names = canonicalNames(readings, known);
+  for (const [read, used] of names) {
+    if (read !== used) report.remarks.push(`navn: «${read}» føres som ${used}`);
+    else if (!known.has(read)) report.remarks.push(`navn: ${read} er ny for arkivet (${readings.filter((name) => name === read).length} mål)`);
+  }
+
+  for (const { target, hit } of hits) {
     const { box } = hit;
     // Hele boksen på én linje, så planen kan kontrolleres mot faksimilen før noe skrives.
     console.log(
-      `  ${target.id} ← ${hit.issued} s. ${hit.page}: «${box.teams}» ${box.homeScore}-${box.awayScore} (${box.homeHalfTime}-${box.awayHalfTime})`
+      `  ${target.id} ← ${hit.issued} s. ${hit.page}: «${box.teams}» ${box.homeScore}-${box.awayScore} (${box.homeHalfTime ?? "?"}-${box.awayHalfTime ?? "?"})`
       + ` · ${box.attendance ?? "?"} tilskuere${box.referee ? ` · dommer ${box.referee}` : ""}`
-      + ` · ${box.goals.map((goal) => `${goal.minute}${goal.type === "penalty_goal" ? " str." : goal.type === "own_goal" ? " selvmål" : ""} ${goal.player}`).join(", ") || "ingen mål lest"}`,
+      + ` · ${box.goals.map((goal) => `${goal.minute}${goal.type === "penalty_goal" ? " str." : goal.type === "own_goal" ? " selvmål" : ""} ${goal.player ?? ""}`.trim()).join(", ") || "ingen mål lest"}`,
     );
 
     let events: MatchEvent[] | undefined;
     if (box.issues.length === 0) {
-      const side = target.home.clubId === "aalesunds-fk" ? "home" : "away";
-      events = box.goals.map((goal) => {
-        if (goal.team !== side || goal.type === "own_goal" || !goal.player) return goal;
-        const fixed = knownNameFor(goal.player, known);
-        if (fixed && fixed !== goal.player) {
-          report.remarks.push(`${target.id}: «${goal.player}» lest som ${fixed}`);
-          return { ...goal, player: fixed };
-        }
-        if (!fixed) report.remarks.push(`${target.id}: AaFK-målscorer arkivet ikke kjenner fra før: ${goal.player}`);
-        return goal;
-      });
+      const side = sideOf(target);
+      events = box.goals.map((goal) =>
+        goal.team === side && goal.type !== "own_goal" && goal.player
+          ? { ...goal, player: names.get(goal.player) ?? goal.player }
+          : goal);
     } else {
       report.remarks.push(`${target.id}: målene er ikke ført (${box.issues.join("; ")})`);
     }
@@ -210,6 +227,7 @@ async function run(args: Args): Promise<void> {
       {
         homeHalfTime: halfTime ? box.homeHalfTime : undefined,
         awayHalfTime: halfTime ? box.awayHalfTime : undefined,
+        venue: box.venue,
         attendance: box.attendance,
         referee: box.referee,
         events,
