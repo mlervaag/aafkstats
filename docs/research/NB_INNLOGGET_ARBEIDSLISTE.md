@@ -91,7 +91,7 @@ sier noe annet, betyr ikke at avisa har rett.
 - `2005-04-16-aalesunds-fk-odds-ballklubb`: kampfila har bare to mål for 2–1. Boksen gir
   vinnermålet til Eirik Hoseth i 90. minutt.
 - `2005-08-03-aalesunds-fk-hamarkameratene`: Lasse Olsens utligning i 78. minutt står som
-  vanlig mål i arkivet. Boksen sier straffe.
+  vanlig mål i arkivet. Boksen sier straffe. Uenigheten står som konflikt i kampfila.
 - `2005-05-02-aalesunds-fk-sk-brann`: dommer Roy Helge Olsen hos Wikipedia, Kjell Alseth hos
   avisa. Uenigheten står som konflikt i kampfila.
 - Overtidsmål som står uten tilleggstid: `2005-04-10-rosenborg-bk-aalesunds-fk` (92 i
