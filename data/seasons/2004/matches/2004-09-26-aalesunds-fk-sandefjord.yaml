@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Rune Johansen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Rune Johansen
+      - Trond Fredriksen
+      - Eirik Hoseth
+      - Paulo dos Santos
+      - Morten Moldskred
+    subs:
+      - Erlend Holm
+      - Jonny Hansen
+      - Christian Simonsen
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Bugge Pettersen
+      - Ronny Døhli
+      - Andreas Augustsson
+      - Jan Fredrik Bjørntvedt
+      - Jørn Ove Rønning
+      - Geir Ludvik Fevang
+      - Frode Fredriksen
+      - Magne Sturød
+      - Samuel Isaksen
+      - Tom Helge Jacobsen
+      - Jon Midtun Lie
+    subs:
+      - Stig Krohn Haaland
+      - Hans Erik Ødegaard
+      - Fredrik Thorsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b90be9368e49ad6d5df283923299c721?page=16
+    date: 2004-09-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -57,6 +96,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-09-27, side 33. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b90be9368e49ad6d5df283923299c721?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-09-27, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

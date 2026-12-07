@@ -25,8 +25,8 @@ afterAll(() => {
 describe("Avisartikler i webarkivet", () => {
   it("lister alle kampkoblede artikler med kamp og faksimile", () => {
     const articles = getNewspaperArticles();
-    expect(articles).toHaveLength(707);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(667);
+    expect(articles).toHaveLength(740);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(700);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

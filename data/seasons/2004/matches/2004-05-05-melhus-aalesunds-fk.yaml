@@ -10,14 +10,81 @@ competition:
 home:
   clubId: melhus
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 4
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 350
+referee: Pål Jakobsen
+events:
+  - minute: 19
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 27
+    type: goal
+    team: away
+    player: Rune Johansen
+  - minute: 37
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 40
+    type: substitution
+    team: away
+    player: Thomas Gjørtz
+    playerOff: Fredrik Klock
+  - minute: 45
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 46
+    type: substitution
+    team: away
+    player: Vidar Nogva
+    playerOff: Kim Deinoff
+  - minute: 50
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 59
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Trond Fredriksen
+  - minute: 63
+    type: goal
+    team: home
+    player: Bjørn Høyem
+  - minute: 75
+    type: goal
+    team: away
+    player: Adam Skumawitz
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Fredrik Klock
+      - Christian Steen
+      - Amund Skiri
+      - Marius Aam
+      - Rune Johansen
+      - Trond Fredriksen
+      - Jonny Hansen
+      - Kristoffer Tollås
+      - Nils Ottar Sandø
+      - Adam Skumawitz
+    subs:
+      - Vidar Nogva
+      - Thomas Gjørtz
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/28271c80e2a9a0580e8a89440f1ba4cd?page=23
+    date: 2004-05-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/Cup.html
@@ -31,10 +98,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/28271c80e2a9a0580e8a89440f1ba4cd?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-05-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2004
     page: "18"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

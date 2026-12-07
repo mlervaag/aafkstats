@@ -10,14 +10,77 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: raufoss-il
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3794
+referee: Bjørn Hansen
+events:
+  - minute: 34
+    type: substitution
+    team: away
+    player: Petter Senstad
+    playerOff: Harald Lødemel
+  - minute: 46
+    type: goal
+    team: home
+    player: Jonny Hansen
+  - minute: 52
+    type: substitution
+    team: away
+    player: Albert Cole
+    playerOff: Arild Rebne
+  - minute: 82
+    type: substitution
+    team: away
+    player: Steffen Robben
+    playerOff: Tom Larsen
+  - minute: 83
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Morten Moldskred
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Joakim Austnes
+      - Jonny Hansen
+      - Trond Fredriksen
+      - Rune Johansen
+      - Eirik Hoseth
+      - Morten Moldskred
+      - Paulo dos Santos
+    subs:
+      - Nils Ottar Sandø
+  away:
+    starters:
+      - Dime Jankulovski
+      - Kai Erik Moen
+      - Fredrik Bryngelsson
+      - Michael Øhrman
+      - Tom Larsen
+      - Hrvoje Rodin
+      - Espen Haug
+      - Arild Rebne
+      - Harald Lødemel
+      - Mamadou Ashraf
+      - Hamilton Thorpe
+    subs:
+      - Steffen Robben
+      - Albert Cole
+      - Petter Senstad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5ac156c3795556f912ae0ac671dd9be2?page=14
+    date: 2004-09-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +94,21 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5ac156c3795556f912ae0ac671dd9be2?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-09-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -10,13 +10,14 @@ competition:
 home:
   clubId: skeid
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
 attendance: 1299
+referee: Svein Oddvar Moen
 events:
   - minute: 6
     type: goal
@@ -38,7 +39,45 @@ events:
     type: goal
     team: home
     player: Daniel Braaten
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sebastian Harung
+      - Christian Gulbrandsen
+      - Jo Andreas Gundersen
+      - Birger Madsen
+      - Sturla Eilertsen
+      - Espen Grina
+      - Yngvar Ånensen
+      - Stian Theting
+      - Michael Vadseth
+      - Mohammed Abdellaoue
+      - Daniel Braaten
+    subs:
+      - Simen Johansen
+      - Stian Kristoffersen
+      - Odd Kåre Stangnes
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Erlend Holm
+      - Fredrik Klock
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Christian Steen
+      - Paulo dos Santos
+      - Rune Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ad685a68941452ce17765dec4de7eca0?page=16
+    date: 2004-04-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -59,6 +98,17 @@ providers:
       - attendance
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-19, side 36. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ad685a68941452ce17765dec4de7eca0?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-04-19, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

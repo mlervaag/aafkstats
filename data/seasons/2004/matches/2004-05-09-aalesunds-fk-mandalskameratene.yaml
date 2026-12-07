@@ -48,7 +48,46 @@ events:
     type: goal
     team: home
     player: Erlend Holm
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Erlend Holm
+      - Herman Ekeberg
+      - Paulo dos Santos
+      - Christian Steen
+      - Tor Hogne Aarøy
+      - Amund Skiri
+      - Morten Moldskred
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+    subs:
+      - Rune Johansen
+      - Adam Skumawitz
+      - Nils Ottar Sandø
+  away:
+    formation: 4-5-1
+    starters:
+      - Bjørn Arild Hovstøl
+      - Sven Fredrik Stray
+      - André Herfindal
+      - Inge Nilsen
+      - Tor Olve Fagnastøl
+      - Pål Kristian Økland
+      - Kjetil Myrvold
+      - Leif Gunnar Smerud
+      - Håvard Karlsen
+      - Tore Hansen
+      - Eivind Karlsbakk
+    subs:
+      - Vetle Gulowsen
+      - Thor Arne Løvland
+      - Geir Hagen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/00f3c10ab23c65abbe0c27b6b0abf58d?page=16
+    date: 2004-05-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -73,6 +112,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-05-10, side 33. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00f3c10ab23c65abbe0c27b6b0abf58d?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-05-10, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

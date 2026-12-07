@@ -33,10 +33,49 @@ events:
     team: away
     player: Espen Nystuen
   - minute: 90
+    stoppage: 3
     type: goal
     team: home
     player: Morten Moldskred
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Jonny Hansen
+      - Morten Moldskred
+    subs:
+      - Kristoffer Tollås
+      - Rune Johansen
+      - Lasse Olsen
+  away:
+    formation: 4-3-3
+    starters:
+      - André Ulla
+      - John Reidar Jensen
+      - Jaakko Nyberg
+      - Kai Olav Ryen
+      - Kjetil Byfuglien
+      - Espen Nystuen
+      - Ole Marius Hansen
+      - Lars Erik Fremming
+      - Are Brodtkorb
+      - Frode Birkeland
+      - Einar Kalsæg
+    subs:
+      - Patrick Holtet
+      - Tore Andreas Gundersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b6195a385b134337e7f657c16405ae15?page=16
+    date: 2004-10-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -59,6 +98,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-25, side 31. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6195a385b134337e7f657c16405ae15?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
     fields:
