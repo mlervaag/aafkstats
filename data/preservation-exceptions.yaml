@@ -26,7 +26,9 @@
 # 90. minutt uten tilleggstid. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
 #
 # Desember 2026: Sunnmørsposten 2004 er lest i faksimile. To mål sto i 90. minutt uten
-# tilleggstid. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+# tilleggstid. Der Dagsavisen og Sunnmørsposten er uenige, er en tredje avis lest, og elleve
+# kamper rettes etter den eller etter skrivemåten ellers i arkivet. Se
+# docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
 exceptions:
   - entity: match
     id: 1964-05-10-aalesunds-fk-hodd
@@ -2968,3 +2970,180 @@ exceptions:
       Han står som «Paulo dos Santos» i 27 andre mål i arkivet, fra Dagsavisen og
       Sunnmørsposten. Målet føres på nytt med samme minutt, lag og type.
     sources: []
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: events[1]
+    change: remove
+    reason: >
+      2–0-målet sto på Rune Wiken i 32. minutt, lest av Dagsavisen 13. april 2004, side 37.
+      Sunnmørsposten (side 17) og Haugesunds Avis (side 29) samme dag gir det til Christian
+      Grindheim i 33. minutt. Målet føres på nytt med Grindheim og 33. minutt, og uenigheten
+      står som avgjort konflikt i kampfila.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Thetings mål sto som vanlig mål i 37. minutt, lest av Dagsavisen 19. april 2004, side
+      36. Sunnmørsposten (side 17) og Varden (side 55) samme dag fører det som straffe i 36.
+      minutt. Målet føres på nytt som straffe i 36. minutt.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Braatens andre mål sto i 80. minutt etter Dagsavisen 19. april 2004. Sunnmørsposten og
+      Varden samme dag har 79. minutt. Målet føres på nytt i 79. minutt og ellers uendret.
+  - entity: match
+    id: 2004-06-09-kongsvinger-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Selvmålet sto på «Kim Deinhoff». Keeperen heter Kim Deinoff i alle andre kamper i
+      arkivet og i Sunnmørsposten. Hendelsen føres på nytt med den skrivemåten og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 4447 er lest av Dagsavisen 21. juni 2004, side 32. Sunnmørsposten (side
+      17) og Ringerikes Blad (side 17) samme dag har 4477.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[0]
+    change: remove
+    reason: >
+      Ekebergs mål sto i 16. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 17. minutt. Målet føres på nytt i 17. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[1]
+    change: remove
+    reason: >
+      Steffensens mål sto i 18. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 19. minutt. Målet føres på nytt i 19. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[2]
+    change: remove
+    reason: >
+      Saalitis mål sto i 32. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 34. minutt. Målet føres på nytt i 34. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[3]
+    change: remove
+    reason: >
+      Aarøys første mål sto i 40. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 42. minutt. Målet føres på nytt i 42. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: events[0]
+    change: remove
+    reason: >
+      Ørsals første mål sto i 11. minutt, lest av Dagsavisen 29. august 2004, side 39.
+      Sunnmørsposten (side 17) og Varden (side 51) 30. august har 12. minutt. Målet føres på
+      nytt i 12. minutt og ellers uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: events[1]
+    change: remove
+    reason: >
+      Ørsals andre mål sto som vanlig mål etter Dagsavisen 29. august 2004. Sunnmørsposten og
+      Varden 30. august fører det som straffe. Målet føres på nytt som straffe i 60. minutt.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: events[2]
+    change: remove
+    reason: >
+      Dos Santos' mål sto i 69. minutt etter Dagsavisen 29. august 2004. Sunnmørsposten og
+      Varden 30. august har 68. minutt. Målet føres på nytt i 68. minutt og ellers uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Karlsens første mål sto i 6. minutt, lest av Dagsavisen 6. september 2004, side 31.
+      Sunnmørsposten (side 17) og Nordlys (side 24) samme dag har 7. minutt. Målet føres på
+      nytt i 7. minutt og ellers uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Karlsens andre mål sto som vanlig mål. Nordlys 6. september 2004, side 24, fører det som
+      straffe, og referatet sier at han scoret fra straffemerket etter en drøy halvtime. Målet
+      føres på nytt som straffe i 33. minutt.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto på «Vegard Berg-Johansen». Laguttaket i samme kamp, kampene i 2002,
+      Sunnmørsposten og Nordlys skriver Vegard Berg Johansen. Målet føres på nytt med den
+      skrivemåten og ellers uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Rune Johansens mål sto som vanlig mål i 89. minutt etter Dagsavisen 6. september 2004.
+      Sunnmørsposten og Nordlys samme dag fører det som straffe i 88. minutt. Målet føres på
+      nytt som straffe i 88. minutt.
+  - entity: match
+    id: 2004-09-19-vard-haugesund-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto på «Kristian Simonsen». Laguttaket i samme kamp og de andre kampene i arkivet
+      skriver Christian Simonsen. Målet føres på nytt med den skrivemåten og ellers uendret.
+  - entity: match
+    id: 2004-09-26-aalesunds-fk-sandefjord
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 4444 er lest av Dagsavisen 27. september 2004, side 33. Sunnmørsposten
+      (side 17) og Sandefjords Blad (side 15) samme dag har 4544.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Oyugas mål sto i 52. minutt, lest av Dagsavisen 4. oktober 2004, side 35. Sunnmørsposten
+      (side 17) og Jærbladet (side 15) samme dag har 51. minutt. Målet føres på nytt i 51.
+      minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Hoseths mål sto i 64. minutt, lest av Dagsavisen 4. oktober 2004, side 35.
+      Sunnmørsposten (side 17) og Jærbladet (side 15) samme dag har 65. minutt. Målet føres på
+      nytt i 65. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Austnes' andre mål sto i 87. minutt, lest av Dagsavisen 4. oktober 2004, side 35.
+      Sunnmørsposten (side 17) og Jærbladet (side 15) samme dag har 88. minutt. Målet føres på
+      nytt i 88. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-24-aalesunds-fk-kongsvinger
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 4789 er hentet fra klubbens historieside om Kråmyra Stadion fra 2018.
+      Sunnmørsposten (side 17) og Dagsavisen (side 31) 25. oktober 2004 har begge 5046.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto på «Jon André Fredriksen». Laguttaket i samme kamp og Sunnmørsposten skriver
+      John André Fredriksen. Målet føres på nytt med den skrivemåten og ellers uendret.
