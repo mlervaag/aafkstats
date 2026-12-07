@@ -156,22 +156,25 @@ export function takeExceptionBlocks(
   const taken: string[] = [];
   starts.forEach((start, index) => {
     const end = index + 1 < starts.length ? starts[index + 1]! : lines.length;
-    const block = lines.slice(start, end).join("\n").replace(/\n+$/, "");
+    const block = lines.slice(start, end).join("\n").trimEnd();
     const [entry] = parsePreservationExceptions(`exceptions:\n${block}\n`);
     if (entry && keys.has(preservationExceptionKey(entry))) taken.push(block);
     else kept.push(block);
   });
 
   // En tom liste må stå som «[]», ellers leser YAML «exceptions:» som null.
-  const head = header.join("\n").replace(/\n+$/, "");
-  const body = kept.length > 0 ? `${head}\n${kept.join("\n")}\n` : `${head.replace(/exceptions:\s*$/, "exceptions: []")}\n`;
+  const head = header.join("\n").trimEnd();
+  const body = kept.length > 0
+    ? `${head}\n${kept.join("\n")}\n`
+    : `${head.endsWith("exceptions:") ? `${head} []` : head}\n`;
   return { kept: body, taken };
 }
 
 /** Legger brukte unntak til arkivfila, som vernet ikke leser. */
 export function appendToExceptionArchive(archiveText: string | null, blocks: string[]): string {
-  const start = archiveText && /^exceptions:/m.test(archiveText)
-    ? archiveText.replace(/^exceptions:\s*\[\]\s*$/m, "exceptions:").replace(/\n+$/, "")
+  const lines = archiveText?.split("\n").map((line) => (line.trimEnd() === "exceptions: []" ? "exceptions:" : line));
+  const start = lines?.some((line) => line.trimEnd() === "exceptions:")
+    ? lines.join("\n").trimEnd()
     : [
       "# Brukte unntak fra bevaringsvernet.",
       "#",
