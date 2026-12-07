@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: molde-fk
-  score: 2
+  score: 1
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 2
+  score: 1
   halfTimeScore: null
 neutralVenue: false
 events: []
@@ -38,10 +38,13 @@ conflicts:
       - value: 2
         providerId: nasjonalbiblioteket
         note: 'Medlemsbladet 1960 s. 60: «ÅFK—Molde* 1—2». Raden har trolig byttet resultat med Braatt-raden over.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: away.score
     values:
       - value: 2
@@ -56,10 +59,13 @@ conflicts:
       - value: 1
         providerId: nasjonalbiblioteket
         note: Medlemsbladet 1960 s. 60.
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []
@@ -80,12 +86,10 @@ sources:
       - away.clubId
     note: Landsdelsseriens samlede vårterminliste (s. 16) oppgir samme kamp og samme hjemmelag.
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
-    page: "69"
+    page: "60"
     fields:
       - status
-      - home.score
-      - away.score
-    note: Sesongoversikten dokumenterer landsdelsseriekampen mot Molde borte med 2–2 sett fra AaFK.
+    note: "Resultatlisten (s. 60) fører «ÅFK—Molde* 1—2». Arkivet følger Tidens Krav og medlemsbladet 1965, som begge har 1–1."
   - sourceId: sunnmorsposten-19600509-57fe28ee9f99d55aaab18f6bb2c2a52a
     page: "5"
     fields: []

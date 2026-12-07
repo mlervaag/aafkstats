@@ -461,8 +461,7 @@ I korte trekk:
   arkivet.** Sju har feil resultat (tre fra 1960, fire fra 1962), to har feil
   hjemmelag (KFK 14. august og 9. oktober 1955), én ble aldri spilt (Langevåg
   25. september 1955, da Aalesund møtte Molde), og én har feil dato, resultat
-  og lag (Tatran Presov 1959). Kampfilene har fått konflikten ført inn. Selve
-  rettingen venter på unntak fra bevaringsvernet.
+  og lag (Tatran Presov 1959). Alle elleve er rettet.
 - **Fem kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
   eller bare én er lest: Sverre 1918, Rollon 1920, Hødd 6. november 1955,
   datoen for Westbahn Linz-kampen i 1957 og den avbrutte kampen mot Braatt
@@ -472,8 +471,8 @@ I korte trekk:
   de seksten påstandene med side 69 som kilde står i bladet.
 - **Medlemsbladet for 1959 er ført inn med feil tall.** Fjorten av tjueni
   rader fra resultatlisten har et annet resultat i arkivet enn i bladet.
-- **To lagoppstillinger står ikke i kilden de viser til,** mot Westbahn Linz
-  i 1957 og Tatran Presov i 1959.
+- **To lagoppstillinger sto ikke i kilden de viser til,** mot Westbahn Linz
+  i 1957 og Tatran Presov i 1959. Begge er rettet etter referatene.
 
 Kampen mot Sunndal 20. mai 1987 er ikke et avvik. Den endte 0–0, og Sunndal
 vant straffesparkkonkurransen 4–3. Selbak 31. august 1930, der Jev svarte
@@ -593,8 +592,8 @@ gått gjennom det: OCR-former og selvmål måtte føres inn for hånd.
 
 ## Veien videre
 
-1. Gjennomfør rettingene i de elleve kampene og de to lagoppstillingene når
-   unntakene fra bevaringsvernet er godkjent. Framgangsmåten står i
+1. Før inn kildepåstandene fra medlemsbladene for 1959 og 1960 på nytt fra
+   resultatlistene. Listene står i
    [Medlemsbladene kontrollert mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
 2. La et menneske kontrollere et utvalg av fasiten for Tidens Krav. De 35
    sidene bare bildemodellen har lest står i

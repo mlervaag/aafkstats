@@ -12,7 +12,7 @@ home:
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 1
+  score: 5
   halfTimeScore: null
 events: []
 externalReports:
@@ -38,10 +38,13 @@ conflicts:
       - value: 5
         providerId: nasjonalbiblioteket
         note: 'Medlemsbladet 1962 s. 59, lest i faksimile: 5–1 med Aalesund ført først.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 5
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
 tags: []
 aliases: {}
 manual: []
@@ -60,7 +63,7 @@ sources:
       - status
       - home.score
       - away.score
-    note: Høstoppsummeringen (s. 59) dokumenterer Molde mot AaFK 1–1.
+    note: Høstoppsummeringen (s. 59) fører 5–1 til AaFK borte mot Molde.
   - sourceId: sunnmorsposten-19620910-4f0445715b278790f48c24d6b8cf9e55
     page: "2"
     fields:

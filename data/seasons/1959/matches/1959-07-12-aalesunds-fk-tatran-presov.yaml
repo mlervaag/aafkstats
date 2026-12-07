@@ -1,5 +1,5 @@
-id: 1959-07-16-aalesunds-fk-tatran-presov
-date: 1959-07-16
+id: 1959-07-12-aalesunds-fk-tatran-presov
+date: 1959-07-12
 dateConfidence: exact
 status: played
 competition:
@@ -8,34 +8,39 @@ competition:
   stage: regular_season
 home:
   clubId: aalesunds-fk
-  score: 1
-  halfTimeScore: 1
+  score: 0
+  halfTimeScore: 0
 away:
   clubId: tatran-presov
-  score: 4
-  halfTimeScore: 2
+  score: 3
+  halfTimeScore: 0
 neutralVenue: false
 venueId: aksla-stadion
-attendance: 2000
+attendance: 3900
 lineups:
   home:
     starters:
       - Einar Aas
       - Karsten Vadseth
       - Thorbjørn Aarø
-      - Harald Johansen
+      - Mindor Sunde
       - Johan Pedersen
-      - Asbjørn Rutgerson
+      - Jan Larsen
       - Kjell Luthentun
-      - Kjell Iversen
       - Arne Finsnes
-      - Svein Holand
-      - Rolf Sperre
-externalReports: []
+      - Magne Fylling
+      - Lars Kornberg
+      - Tori Fladmark
+    subs:
+      - Kjell Iversen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/46d9f7302acae698a510c12b8d855b11?page=1
+    date: 1959-07-13
 providers: []
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
-    page: "26"
+    page: "39"
     fields:
       - date
       - venueId
@@ -44,8 +49,8 @@ sources:
       - away.score
       - home.halfTimeScore
       - away.halfTimeScore
-      - lineups.home.starters
-    note: "Kampreferat fra internasjonal privatkamp på Aksla stadion: ÅFK–1. FC Tatran Prešov (Tsjekkoslovakia) 1–4 (1–2), ca. 2 000 tilskuere."
+      - lineups.home
+    note: "Kampreferat fra privatkampen på Aksla stadion søndag 12. juli: Tatran Prešov vant 3–0 etter 0–0 ved pause, om lag 3 900 tilskuere."
   - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
     page: "60"
     fields:
@@ -69,10 +74,13 @@ conflicts:
       - value: "1959-07-12"
         providerId: nasjonalbiblioteket
         note: 'Tidens Krav 13.7.1959 s. 2, lest i faksimile: «Tatran Presov vant 3–0 i Ålesund i går», 0–0 ved pause, om lag 3 800 tilskuere.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: "1959-07-12"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: home.score
     values:
       - value: 1
@@ -90,10 +98,13 @@ conflicts:
       - value: 0
         providerId: nasjonalbiblioteket
         note: Medlemsbladet 1965 s. 15 fører 0–3.
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: away.score
     values:
       - value: 4
@@ -111,10 +122,13 @@ conflicts:
       - value: 3
         providerId: nasjonalbiblioteket
         note: Medlemsbladet 1965 s. 15 fører 0–3.
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: home.halfTimeScore
     values:
       - value: 1
@@ -126,10 +140,13 @@ conflicts:
       - value: 0
         providerId: nasjonalbiblioteket
         note: 'Medlemsbladet 1959 s. 39, lest i faksimile: kampen ble spilt søndag 12. juli, Tatran Presov vant 3–0, alle målene kom etter pause, om lag 3 900 tilskuere.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: away.halfTimeScore
     values:
       - value: 2
@@ -141,10 +158,13 @@ conflicts:
       - value: 0
         providerId: nasjonalbiblioteket
         note: 'Medlemsbladet 1959 s. 39, lest i faksimile: kampen ble spilt søndag 12. juli, Tatran Presov vant 3–0, alle målene kom etter pause, om lag 3 900 tilskuere.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet.
   - field: attendance
     values:
       - value: 2000
@@ -156,10 +176,13 @@ conflicts:
       - value: 3800
         providerId: nasjonalbiblioteket
         note: 'Tidens Krav 13.7.1959 s. 2, lest i faksimile: «Tatran Presov vant 3–0 i Ålesund i går», 0–0 ved pause, om lag 3 800 tilskuere.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: 3900
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. Begge kildene har nær det dobbelte av arkivets tall. Klubbens eget tall, 3 900, føres.
   - field: lineups.home.starters
     values:
       - value: Einar Aas, Karsten Vadseth, Thorbjørn Aarø, Harald Johansen, Johan Pedersen, Asbjørn Rutgerson, Kjell Luthentun, Kjell Iversen, Arne Finsnes, Svein Holand, Rolf Sperre
@@ -168,7 +191,10 @@ conflicts:
       - value: Einar Aas, Karsten Vadseth, Thorbjørn Aarø, Mindor Sunde, Johan Pedersen, Jan Larsen, Kjell Luthentun, Arne Finsnes, Magne Fylling, Lars Kornberg, Tori Fladmark
         providerId: nasjonalbiblioteket
         note: 'Medlemsbladet 1959 s. 39, lest i faksimile: «Laget var fra mål til ytre venstre». Kjell Iversen spilte andre omgang for Arne Finsnes. Magne Fylling kom fra Langevåg og Lars Kornberg fra VRF.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: Einar Aas, Karsten Vadseth, Thorbjørn Aarø, Mindor Sunde, Johan Pedersen, Jan Larsen, Kjell Luthentun, Arne Finsnes, Magne Fylling, Lars Kornberg, Tori Fladmark
+    chosenProviderId: nasjonalbiblioteket
+    decision: manual
+    decidedAt: 2026-12-07
+    reason: Laget er lest fra referatet i medlemsbladet. Arkivets lag sto ikke i kilden.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. Arkivets lag står ikke i kilden det viser til. Bladet er eneste kilde for laget.

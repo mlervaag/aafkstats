@@ -1,4 +1,4 @@
-id: 1955-08-14-kfk-aalesunds-fk
+id: 1955-08-14-aalesunds-fk-kfk
 date: 1955-08-14
 dateConfidence: exact
 status: played
@@ -7,11 +7,11 @@ competition:
   season: 1955
   stage: regular_season
 home:
-  clubId: kfk
+  clubId: aalesunds-fk
   score: 2
   halfTimeScore: null
 away:
-  clubId: aalesunds-fk
+  clubId: kfk
   score: 0
   halfTimeScore: null
 neutralVenue: false
@@ -52,10 +52,13 @@ conflicts:
       - value: aalesunds-fk
         providerId: nasjonalbiblioteket
         note: 'Medlemsbladet 1965 s. 14: «ÅFK—KFK 2—0», uten stjernen som merker bortekamp.'
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: aalesunds-fk
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
     locked: false
-    note: Rettes når bevaringsunntaket er godkjent. To uavhengige kilder er enige mot arkivet. Aalesund var hjemmelag og vant; kampen får da ny ID.
 tags: []
 aliases: {}
 manual: []

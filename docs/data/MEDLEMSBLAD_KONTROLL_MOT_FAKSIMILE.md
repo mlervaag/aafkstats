@@ -10,14 +10,16 @@ menneske har ikke kontrollert lesingen.
 ## Kort fortalt
 
 - **Elleve kamper er feil ført,** og for hver av dem er to uavhengige kilder
-  enige mot arkivet. Kampfilene har fått konflikten ført inn. Rettingen venter
-  på unntak fra bevaringsvernet, se [Slik rettes kampene](#slik-rettes-kampene).
+  enige mot arkivet. Alle elleve er rettet, og konflikten står igjen i
+  kampfila som løst, med kildene. Se
+  [Slik ble kampene rettet](#slik-ble-kampene-rettet).
 - **Fem kamper er lagt ut som verifiseringssaker,** fordi kildene spriker
   eller bare én er lest.
 - **Seksten kildepåstander fra medlemsbladet for 1960 står ikke i bladet,** og
   fjorten av de tjueni fra resultatlisten i bladet for 1959 har feil resultat.
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
-  og Tatran Presov 1959. Seks og fem av de elleve navnene er feil.
+  og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
+  lagene er rettet etter referatene.
 - **Én kamp manglet:** Aalesund–Molde 0–1, 25. september 1955. Den er ført inn.
 - **Et nytt verktøy** holder kildepåstandene opp mot OCR-teksten på siden de
   viser til, så slike feil blir synlige før de når kampfilene.
@@ -26,7 +28,7 @@ menneske har ikke kontrollert lesingen.
 
 Resultatene står med hjemmelaget først.
 
-| Kamp | Arkivet | Riktig | Kilder |
+| Kamp | Arkivet førte | Riktig | Kilder |
 |---|---|---|---|
 | 14. august 1955, KFK–AaFK | 2–0 til KFK | AaFK–KFK 2–0, spilt på Aksla | Tidens Krav 15.8.1955 s. 2; medlemsbladet 1965 s. 14 |
 | 25. september 1955, Langevåg–AaFK | 2–0 | Kampen ble ikke spilt. AaFK–Molde 0–1 på Aksla | Tidens Krav 26.9.1955 s. 2; medlemsbladet 1965 s. 14 |
@@ -222,58 +224,57 @@ Medlemsbladet for 1965 har samme liste med tre forskjeller: Molde og Braatt
 om våren (se over), «Spjelkavik 3–2» der 1960-listen har Skarbøvik, og Framtid
 5–0 der 1960-listen har 5–1.
 
-## Slik rettes kampene
+## Slik ble kampene rettet
 
 Bevaringsvernet stanser enhver endring av et resultat som alt står i arkivet.
 Et unntak virker først når det ligger på `main`, og en endring som legger til
 unntak feller selv kontrollen, slik at et menneske må godkjenne den. Rettingen
-går derfor i tre steg:
+gikk derfor i tre steg:
 
-1. **Denne endringen** fører inn konfliktene, verifiseringssakene og den
-   manglende kampen. Den endrer ingen eksisterende verdi.
-2. **Unntakene** legges inn i `data/preservation-exceptions.yaml` i en egen
-   endring. De ligger ferdig i
-   [`MEDLEMSBLAD_KONTROLL_BEVARINGSUNNTAK.yaml`](MEDLEMSBLAD_KONTROLL_BEVARINGSUNNTAK.yaml),
-   76 i alt, med stiene slik kontrollen selv melder dem.
-3. **Rettingen** gjøres når unntakene er på `main`:
-   - Sett resultatene fra tabellen over i de sju kampfilene fra 1960 og 1962,
-     og merk konfliktene som løst med `decision: independent_source`.
-   - I kampene fra 1960: bytt kildehenvisningen til side 69 med side 60.
-     I kampene fra 1962: rett noten til side 59.
-   - Før de to KFK-kampene fra 1955 på nytt med riktig hjemmelag
-     (`1955-08-14-aalesunds-fk-kfk` og `1955-10-09-kfk-aalesunds-fk`), og slett
-     de gamle filene og `1955-09-25-langevag-aalesunds-fk`.
-   - Flytt `matchId` i de tre observasjonene under
-     `data/observations/nasjonalbiblioteket/` (`sunnmorsposten-1955-08-15-s2-kfk`,
-     `sunnmorsposten-1955-09-26-s2-langevag`, `sunnmorsposten-1955-10-10-s2-kfk`).
-     Den midterste settes til `null`.
-   - Rett de fire påstandene fra side 59 i
-     `data/source-results/medlemsblad-for-aalesunds-fotb-1962-5664.yaml`, og
-     flytt `matchId` for «ÅFK—KFK* 2—3» i fila for 1965.
-   - Fjern de seksten påstandene med side 69 i fila for 1960, og før inn
-     listen fra side 60. Oppdater innhøstingsmanifestet
-     `data/harvests/medlemsblad-1957-1960.yaml`.
-   - Før Tatran Presov-kampen på nytt som
-     `1959-07-12-aalesunds-fk-tatran-presov` med 0–3 (0–0), 3 900 tilskuere,
-     laget fra side 39 og Kjell Iversen som innbytter, og slett den gamle
-     fila. Flytt pekerne i `data/discovery/newspaper-enrichment-reviews.yaml`,
-     `data/discovery/newspaper-enrichment-status.yaml` og innhøstingsmanifestet,
-     og rett påstanden i fila for 1959.
-   - Sett laget fra side 44 i Westbahn Linz-kampen og rett sidetallet. Datoen
-     venter på verifiseringssaken.
+1. **Avvikene ble ført inn** som uløste konflikter, sammen med
+   verifiseringssakene og den manglende kampen. Ingen eksisterende verdi ble
+   endret.
+2. **Unntakene ble lagt inn** i `data/preservation-exceptions.yaml` i en egen
+   endring, 76 i alt. Forslaget ligger i
+   [`MEDLEMSBLAD_KONTROLL_BEVARINGSUNNTAK.yaml`](MEDLEMSBLAD_KONTROLL_BEVARINGSUNNTAK.yaml).
+3. **Rettingen** brukte 60 av dem:
+   - De sju kampene fra 1960 og 1962 har fått resultatene fra tabellen over,
+     og konfliktene er løst med `decision: independent_source`.
+   - Kampene fra 1960 viser til side 60 i stedet for side 69. I kampene fra
+     1962 er noten til side 59 rettet.
+   - De to KFK-kampene fra 1955 er ført på nytt med riktig hjemmelag
+     (`1955-08-14-aalesunds-fk-kfk` og `1955-10-09-kfk-aalesunds-fk`), og de
+     gamle filene og `1955-09-25-langevag-aalesunds-fk` er slettet.
+   - Kampen mot Tatran Presov er ført på nytt som
+     `1959-07-12-aalesunds-fk-tatran-presov`, med 0–3 (0–0), 3 900 tilskuere,
+     laget fra side 39 og Kjell Iversen som innbytter.
+   - Kampen mot Westbahn Linz har fått laget fra side 44. Datoen venter på
+     verifiseringssaken.
+   - De fire påstandene fra side 59 i fila for 1962 og påstanden om Tatran
+     Presov i fila for 1959 er rettet.
+   - Pekerne til kampene som fikk ny ID er flyttet: tre observasjoner under
+     `data/observations/nasjonalbiblioteket/`, påstanden «ÅFK—KFK* 2—3» i fila
+     for 1965, beslutningsloggene under `data/discovery/` og
+     innhøstingsmanifestet. Aviskøen er regenerert.
 
-Rettingene i de elleve kampfilene, Westbahn Linz-kampen, observasjonene og
-filene for 1959, 1962 og 1965 er prøvd mot bevaringskontrollen. Den meldte
-nøyaktig de stiene unntakene dekker. Unntakene for konfliktene
-(`conflicts[0]` og `conflicts[1]`) og for de seksten påstandene fra 1960
-kunne ikke prøves på samme måte og må kontrolleres når rettingen gjøres.
-
-De tretten andre feilførte radene fra 1959 er ikke med blant unntakene. De
-er ikke koblet til noen kamp, og hele fila bør føres inn på nytt fra listen
-over, slik som fila for 1960.
+Kampen 14. august 1955 hadde målene på riktig plass og lagene på feil: 2–0
+til hjemmelaget, der hjemmelaget var Aalesund og ikke KFK. Kampen 9. oktober
+hadde både lag og mål byttet.
 
 ## Det som ikke er gjort
 
+- **De seksten påstandene fra side 69 i fila for 1960 står fortsatt,** og de
+  tretten andre feilførte radene fra 1959 likeså. Tre av påstandene fra 1960
+  er koblet til kamper som nå har et annet resultat. Påstandene er vevd inn i
+  beslutningsloggene under `data/discovery/` og i sporingen av
+  kildepåstander, så filene må føres inn på nytt som en egen innhøsting fra
+  listene over. De seksten unntakene som åpner for å fjerne dem, er ikke
+  brukt.
+- Kampen mot Westbahn Linz viser til side 44 for både referatet og
+  resultatlisten. Listen står på side 48. Det er ikke rettet.
+- Kampen som aldri ble spilt, `1955-09-25-langevag-aalesunds-fk`, står igjen
+  i tre beslutningslogger under `data/discovery/`. De forteller hva som ble
+  besluttet den gangen og er ikke skrevet om.
 - Påstandene uten støtte i tabellen over er ikke lest i faksimile, utenom
   1959, 1960 og side 59 i 1962.
 - De 42 påstandene som avviker fra 1965-listen uten å være koblet til en
