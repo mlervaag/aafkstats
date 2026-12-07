@@ -10,13 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: start
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 7000
+referee: Ken Henry Johnsen
+events:
+  - minute: 38
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 54
+    type: penalty_goal
+    team: away
+    player: Atle Roar Håland
+  - minute: 55
+    type: goal
+    team: away
+    player: Kristofer Hæstad
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b7f0004caa72b248d90388d4935274f?page=48
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-21, side 49. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

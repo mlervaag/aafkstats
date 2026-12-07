@@ -10,13 +10,27 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kjelsas
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 800
+referee: Svein Oddvar Moen
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Fredrik Henriksen
+  - minute: 40
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+  - minute: 51
+    type: goal
+    team: home
+    player: Frode Fagermo
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7996a45702f41c0ba3d0d15a772f0b0c?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-06-11, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

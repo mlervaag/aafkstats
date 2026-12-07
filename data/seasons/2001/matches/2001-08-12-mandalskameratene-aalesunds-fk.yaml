@@ -10,13 +10,51 @@ competition:
 home:
   clubId: mandalskameratene
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1379
+referee: Erik R
+events:
+  - minute: 27
+    type: goal
+    team: home
+    player: Erlend Falkgjerdet
+  - minute: 44
+    type: goal
+    team: home
+    player: Tor Olve Fagnastøl
+  - minute: 55
+    type: goal
+    team: away
+    player: Øyvind Gjerde
+  - minute: 72
+    type: goal
+    team: home
+    player: Tom Sagebakken
+  - minute: 75
+    type: goal
+    team: home
+    player: Tor Henning Hamre
+  - minute: 76
+    type: penalty_goal
+    team: home
+    player: Atle Roar Håland
+  - minute: 85
+    type: goal
+    team: home
+    player: Tor Olve Fagnastøl
+  - minute: 87
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 90
+    type: goal
+    team: away
+    player: Eirik Hoseth
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +69,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba6d749a5262cca5aca0f5ed599704ae?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-13, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

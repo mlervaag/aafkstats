@@ -10,13 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2927
+referee: Ole Kamben
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 27
+    type: goal
+    team: away
+    player: Steffen Karl
+  - minute: 62
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 63
+    type: goal
+    team: away
+    player: Aasmund Bjørkan
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a35d1324273228beedb2f507f2323fb4?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-05-21, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

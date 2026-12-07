@@ -10,13 +10,27 @@ competition:
 home:
   clubId: hamarkameratene
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 956
+referee: Kjetil Sælen
+events:
+  - minute: 50
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 60
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 65
+    type: goal
+    team: home
+    player: Espen Haug
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23e2dab598696e3ed722e021407e8ac0?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-09-09, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

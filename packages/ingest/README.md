@@ -103,6 +103,11 @@ pnpm ingest:rsssf-round-stats -- --season 2011 --competition eliteserien \
 pnpm ingest:rsssf-round-stats -- --season 2009 --competition nm \
   --pages 3cup,4cup,qcup,scup,fcup
 
+# Resultatboksene i en åpen riksavis hos Nasjonalbiblioteket. Dette er veien
+# til nivå 2, der verken RSSSF eller Wikipedia har mer enn resultatet.
+# Tørrkjøringen viser hver boks på én linje, så den kan kontrolleres først.
+pnpm ingest:nb-result-box -- --season 2004 --competition forstedivisjon
+
 # Sesongartikkelen på italiensk Wikipedia: dommer før 2007, de to første
 # cuprundene og sesonger utenfor toppserien. Samme regel som over.
 pnpm ingest:wikipedia-season -- --season 2019
@@ -186,6 +191,7 @@ kommandoen — å høste inn i et ødelagt arkiv gjør bare feilsøkingen vanske
 | `fotmob-profile` | FotMob | Én spiller per kjøring | Kandidater, navnekontroll, AaFK-periode, hovedposisjon og land |
 | `rsssf` | RSSSF Norway | ←2009 | Dato, lag, resultat, runde |
 | `rsssf-round-stats` | RSSSF Norway | Toppserien 2003→ | Beriker kamper som finnes: pause, bane, tilskuertall, dommer (fra 2007) og målscorere. Fyller bare tomme felt |
+| `nb-result-box` | Nasjonalbiblioteket, åpne riksaviser | Dagsavisen 1998→ | Beriker kamper som finnes fra resultatboksen dagen etter: pause, tilskuertall, bane, dommer og målscorere. Leser bare utgaver NB slipper alle inn til |
 | `wikipedia-season` | Wikipedia (it) | 2005→, der artikkelen har kampmaler | Beriker kamper som finnes: bane, tilskuertall, dommer og målscorere. Fyller bare tomme felt og fører uenighet i `conflicts[]` |
 | `rsssf-standings` | RSSSF Norway | 1937→ | Sluttabell for avdelingen AaFK står i, og plasseringskurve når sida har enkeltresultater |
 | `rsssf-discover` | RSSSF Norway | 1902→ | Kartlegging: hvilke sider finnes, og hva de inneholder |

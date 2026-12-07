@@ -10,13 +10,36 @@ competition:
 home:
   clubId: moss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: mellos-stadion
 neutralVenue: false
-events: []
+attendance: 2483
+referee: Svein-Erik Edvartsen
+events:
+  - minute: 45
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 49
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 78
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 82
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 90
+    type: goal
+    team: away
+    player: Joakim Austnes
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4711269682642812d091689fca8d01b?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-02, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

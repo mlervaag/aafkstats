@@ -10,13 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: kongsvinger
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 932
+referee: Brage Sandmoen
+events:
+  - minute: 25
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 30
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 63
+    type: goal
+    team: away
+    player: Odd Harald Konterud
+  - minute: 82
+    type: goal
+    team: home
+    player: Amund Skiri
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/49a240c7dfd9df093fc5aee9e950664b?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-09-17, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

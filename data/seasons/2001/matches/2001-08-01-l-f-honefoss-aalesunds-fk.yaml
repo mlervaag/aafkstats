@@ -10,13 +10,27 @@ competition:
 home:
   clubId: l-f-honefoss
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1130
+referee: Frank Vik
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Jon Kenneth Svendsen
+  - minute: 87
+    type: goal
+    team: home
+    player: Espen Horsrud
+  - minute: 90
+    type: goal
+    team: away
+    player: Erling Ytterland
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b2ca1953a85cc87135796347e063eb23?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-02, side 25. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

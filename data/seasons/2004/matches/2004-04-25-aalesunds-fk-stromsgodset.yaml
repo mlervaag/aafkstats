@@ -10,13 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: stromsgodset
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 4494
+referee: Svein-Erik Edvartsen
+events:
+  - minute: 44
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 65
+    type: goal
+    team: home
+    player: Erlend Holm
+  - minute: 90
+    type: goal
+    team: home
+    player: Morten Moldskred
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ebb5f6b0a9a3f8b7ecec52d82fae8d8?page=31
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-26, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

@@ -10,13 +10,24 @@ competition:
 home:
   clubId: bodo-glimt
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: aspmyra-stadion
 neutralVenue: false
-events: []
+attendance: 3245
+referee: Kjetil Sælen
+events:
+  - minute: 44
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 72
+    type: goal
+    team: away
+    player: Kabba Samura
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +42,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7364a54d45cb8fc1dcd652eec2d53c3f?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-23, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

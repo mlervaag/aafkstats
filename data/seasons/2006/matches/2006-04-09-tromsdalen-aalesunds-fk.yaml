@@ -10,13 +10,27 @@ competition:
 home:
   clubId: tromsdalen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 507
+referee: Jonny Ditlefsen
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Lasse Olsen
+  - minute: 60
+    type: goal
+    team: home
+    player: Preben Yttergård Hansen
+  - minute: 73
+    type: goal
+    team: away
+    player: Lasse Olsen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/319c81ce502b8dc496c446d096dd6d86?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-04-10, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+sources: []
 confidence: probable
 conflicts: []
 tags: []
