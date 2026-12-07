@@ -105,6 +105,8 @@ describe("knownNameFor", () => {
     expect(knownNameFor("Lasse Rune Olsen", known)).toBe("Lasse Olsen");
     expect(knownNameFor("Hoseth", known)).toBe("Eirik Hoseth");
     expect(knownNameFor("Nilsen", [...known, "Per Nilsen"])).toBeUndefined();
+    expect(knownNameFor("Joachim Austnes", ["Joakim Austnes", "Eirik Hoseth"])).toBe("Joakim Austnes");
+    expect(knownNameFor("Trond Olsen", ["Frode Olsen"])).toBeUndefined();
   });
 
   it("lar et ukjent navn stå", () => {

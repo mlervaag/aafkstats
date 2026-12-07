@@ -191,8 +191,19 @@ export function knownNameFor(name: string, known: Iterable<string>): string | un
   const lower = name.toLowerCase();
   const exact = all.find((entry) => entry.toLowerCase() === lower);
   if (exact) return exact;
+  // Samme etternavn og et fornavn to tegn unna: «Joachim Austnes» og «Joakim
+  // Austnes». Etternavnet må være helt likt for at fornavnet skal få slingre.
+  const sameSurnameCloseFirstName = (entry: string): boolean => {
+    const a = entry.toLowerCase().split(" ");
+    const b = lower.split(" ");
+    return a.length === b.length && a.length >= 2
+      && a.slice(1).join(" ") === b.slice(1).join(" ")
+      && a[0]![0] === b[0]![0]
+      && editDistance(a[0]!, b[0]!) <= 2;
+  };
   const candidates = all.filter((entry) =>
     (Math.abs(entry.length - name.length) <= 1 && editDistance(entry.toLowerCase(), lower) <= 1)
+    || sameSurnameCloseFirstName(entry)
     || (name.includes(" ") && entry.includes(" ") && sameNameWrittenDifferently(entry, name) && entry.split(" ").length !== name.split(" ").length)
     || (!name.includes(" ") && entry.toLowerCase().endsWith(` ${lower}`)),
   );
