@@ -40,7 +40,44 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Paulo dos Santos
+    subs:
+      - Eirik Hoseth
+      - Rune Johansen
+      - Adam Skumawitz
+  away:
+    formation: 4-4-2
+    starters:
+      - Thomas Solvoll
+      - Olav Zanetti
+      - Gudbrand Ensrud
+      - Frode Lafton
+      - Harald Hauge
+      - Thomas Øverby
+      - Christer Ellefsen
+      - John Anders Bjørkøy
+      - Lennart Steffensen
+      - Steffen Simonsen
+      - Kamal Saaliti
+    subs:
+      - Kenneth Kvalheim
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/49c62f9b4590a5fed42f369ef352aafd?page=16
+    date: 2004-06-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -65,6 +102,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-21, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/49c62f9b4590a5fed42f369ef352aafd?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

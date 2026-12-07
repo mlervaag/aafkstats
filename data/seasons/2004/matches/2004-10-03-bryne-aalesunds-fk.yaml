@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 0
+venueId: bryne-stadion
 neutralVenue: false
 attendance: 2080
 referee: Tom Harald Hagen
@@ -39,7 +40,46 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
-externalReports: []
+lineups:
+  home:
+    formation: 4-5-1
+    starters:
+      - Roger Eskeland
+      - Einar Braut
+      - Ronny Espedal
+      - Marek Lemsalu
+      - Jørn Hagen
+      - Jarle Mong
+      - Kai Ove Stokkeland
+      - Thomas Sandal
+      - Asle Andersen
+      - Bjørn Ingvar Kydland
+      - Paul Oyuga
+    subs:
+      - Richard Enge
+      - Espen Sola
+      - Vidar Nisja
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Rune Johansen
+      - Paulo dos Santos
+      - Erlend Holm
+      - Jonny Hansen
+      - Joakim Austnes
+    subs:
+      - Morten Moldskred
+      - Eirik Hoseth
+      - Christian Simonsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/04ae461c02e666c4d95eec1de933ca28?page=16
+    date: 2004-10-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -63,6 +103,15 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-04, side 35. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/04ae461c02e666c4d95eec1de933ca28?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

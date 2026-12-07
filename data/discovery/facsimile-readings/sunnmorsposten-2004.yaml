@@ -1,0 +1,1024 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2004.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2004.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  A. Skumawitz: Adam Skumawitz
+  Andre Nevstad: André Nevstad
+  Erik Hoseth: Eirik Hoseth
+  Fredrik Nordkvelde: Fredrik Nordkvelle
+  Hermann Ekeberg: Herman Ekeberg
+  John A. Bjørkøy: John Anders Bjørkøy
+  Johnny Hansen: Jonny Hansen
+  Kamel Saaliti: Kamal Saaliti
+  Kim Deinhoff: Kim Deinoff
+  Kjetil Bufuglien: Kjetil Byfuglien
+  Kristoffer Tollas: Kristoffer Tollås
+  Lars Granås: Lars Granaas
+  Mohammed Abdellaoui: Mohammed Abdellaoue
+  Sturla Mentzoni Eilertsen: Sturla Eilertsen
+readings:
+  - matchId: 2004-04-12-aalesunds-fk-fk-haugesund
+    issueId: "c8642533a046096b92715781cc23d65e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040413_122_85_1
+    issued: 2004-04-13
+    page: 17
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 6098
+    referee: Stig Rune Krokdal
+    refereeClub: Levanger
+    events:
+      - { minute: 26, type: goal, team: away, player: Chris Pozniak }
+      - { minute: 33, type: goal, team: away, player: Christian Grindheim }
+      - { minute: 61, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 72, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 75, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Kim Deinoff }
+      - { type: yellow_card, team: away, player: Trond Erik Bertelsen }
+      - { type: yellow_card, team: away, player: Chris Pozniak }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Fredrik Klock, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 79 }
+          - { player: Rune Johansen, minute: 84 }
+          - { player: Christian Steen, minute: 90 }
+      - team: away
+        starters: [Jan Kjell Larsen, Tor Arne Andreassen, Milan Kojic, Knut Walde, Trond Erik Bertelsen, Chris Pozniak, Jostein Grindhaug, Christian Grindheim, Paal Chr. Alsaker, Rune Wiken, Kjetil Rødal]
+        substitutes:
+          - { player: Simon Koch, minute: 66, replaced: Tor Arne Andreassen }
+          - { player: Espen Skogland, minute: 78, replaced: Kjetil Rødal }
+  - matchId: 2004-04-18-skeid-aalesunds-fk
+    issueId: "ad685a68941452ce17765dec4de7eca0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040419_122_90_1
+    issued: 2004-04-19
+    page: 17
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Vallhall
+    attendance: 1299
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 6, type: goal, team: home, player: Daniel Braaten }
+      - { minute: 36, type: penalty_goal, team: home, player: Stian Theting }
+      - { minute: 43, type: goal, team: home, player: Yngvar Ånensen }
+      - { minute: 44, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 79, type: goal, team: home, player: Daniel Braaten }
+      - { type: yellow_card, team: home, player: Espen Grina }
+      - { type: yellow_card, team: away, player: Christian Steen }
+    lineups:
+      - team: home
+        starters: [Sebastian Harung, Christian Gulbrandsen, Jo Andreas Gundersen, Birger Madsen, Sturla Eilertsen, Espen Grina, Yngvar Ånensen, Stian Theting, Michael Vadseth, Mohammed Abdellaoue, Daniel Braaten]
+        substitutes:
+          - { player: Simen Johansen, minute: 80, replaced: Sturla Eilertsen }
+          - { player: Stian Kristoffersen, minute: 69, replaced: Michael Vadseth }
+          - { player: Odd Kåre Stangnes, minute: 80, replaced: Mohammed Abdellaoue }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Erlend Holm, Fredrik Klock, Trond Fredriksen, Joakim Austnes, Morten Moldskred, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Christian Steen, minute: 46, replaced: Herman Ekeberg }
+          - { player: Paulo dos Santos, minute: 69, replaced: Bjørn Erik Melland }
+          - { player: Rune Johansen, minute: 82, replaced: Eirik Hoseth }
+    note: Målscoreren i 43. minutt står som «Yngvar Hågensen» ved målet og «Yngvar Ånensen» i laget. Arkivet har Ånensen her og Håkonsen i andre kamper. Skeids innbyttere står med spilletid, regnet fra 90.
+  - matchId: 2004-04-25-aalesunds-fk-stromsgodset
+    issueId: "2f437d9598f467a447c3c5e27c79ee27"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040426_122_96_1
+    issued: 2004-04-26
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4494
+    referee: Svein Erik Edvartsen
+    refereeClub: Hamar IL
+    events:
+      - { minute: 45, type: goal, team: home, player: Amund Skiri }
+      - { minute: 66, type: goal, team: home, player: Erlend Holm }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: home, player: Morten Moldskred }
+      - { type: yellow_card, team: home, player: Christian Steen }
+      - { type: yellow_card, team: away, player: Thomas Kolbjørnsen }
+      - { type: yellow_card, team: away, player: Lasse Olsen }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Erlend Holm, Paulo dos Santos, Morten Moldskred, Tor Hogne Aarøy, Adam Skumawitz]
+        substitutes:
+          - { player: Trond Fredriksen }
+          - { player: Rune Johansen }
+          - { player: Kristoffer Tollås }
+      - team: away
+        formation: 4-4-2
+        starters: [Thomas André Ødegaard, Lars Granås, Boureima Ouattara, Robert Holmen, Lars Erik Martinsen, Lasse Olsen, Johannes Strøm, Amir Sharif, Thomas Kolbjørnsen, Vegard Dokken, Kim Larsen]
+        substitutes:
+          - { player: Peter Lindau, minute: 80, replaced: Johannes Strøm }
+          - { player: Petter Larsen, minute: 60, replaced: Vegard Dokken }
+    note: Spillerbørsen gir AaFKs innbyttere uten minutt og uten hvem de erstattet.
+  - matchId: 2004-05-02-pors-grenland-aalesunds-fk
+    issueId: "429ba561bd56c5bbab97fceab2a13ba3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040503_122_101_1
+    issued: 2004-05-03
+    page: 18
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Pors stadion
+    attendance: 654
+    referee: Frank Vik
+    refereeClub: Begby
+    events:
+      - { minute: 16, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 58, type: goal, team: home, player: Torkild Lorentzen }
+      - { minute: 67, type: goal, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: home, player: Andreas Nyhaug }
+      - { type: yellow_card, team: away, player: Erlend Holm }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Einar Rossbach, Andreas Nyhaug, Vetle Odden, Trond Inge Haugeland, Marius Solberg, Erik Pedersen, Sami Mahlio, Knut Helge Hagen, Sandro Occhipinti, John Erling Kleppe, Torkild Lorentzen]
+        substitutes:
+          - { player: Fredrik Nordkvelle, minute: 51, replaced: Andreas Nyhaug }
+          - { player: Aleksander Svanberg, minute: 58, replaced: Sami Mahlio }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Paulo dos Santos, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Rune Johansen, minute: 67, replaced: Joakim Austnes }
+          - { player: Fredrik Klock, minute: 88, replaced: Morten Moldskred }
+          - { player: Adam Skumawitz, minute: 88, replaced: Tor Hogne Aarøy }
+  - matchId: 2004-05-05-melhus-aalesunds-fk
+    issueId: "28271c80e2a9a0580e8a89440f1ba4cd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040506_122_104_1
+    issued: 2004-05-06
+    page: 24
+    printed: { home: 1, away: 6 }
+    halfTime: { home: 0, away: 4 }
+    venue: Gruva stadion
+    attendance: 350
+    referee: Pål Jakobsen
+    refereeClub: Egge IL
+    events:
+      - { minute: 19, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 27, type: goal, team: away, player: Rune Johansen }
+      - { minute: 37, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 45, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 50, type: goal, team: away, player: Amund Skiri }
+      - { minute: 63, type: goal, team: home, player: Bjørn Høyem }
+      - { minute: 75, type: goal, team: away, player: Adam Skumawitz }
+      - { type: yellow_card, team: home, player: Henning Hårstad }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Kim Deinoff, Fredrik Klock, Christian Steen, Amund Skiri, Marius Aam, Rune Johansen, Trond Fredriksen, Johnny Hansen, Kristoffer Tollås, Nils Ottar Sandø, Adam Skumawitz]
+        substitutes:
+          - { player: Vidar Nogva, minute: 46, replaced: Kim Deinoff }
+          - { player: Thomas Gjørtz, minute: 40, replaced: Fredrik Klock }
+          - { player: Frode Fagermo, minute: 59, replaced: Trond Fredriksen }
+    note: Boksen skriver «Thomas Giørtz». Avisa skriver Gjørtz i cupkampen mot Hovding tre uker senere, og det er ført her.
+  - matchId: 2004-05-09-aalesunds-fk-mandalskameratene
+    issueId: "00f3c10ab23c65abbe0c27b6b0abf58d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040510_122_107_1
+    issued: 2004-05-10
+    page: 17
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 5176
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 24, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 30, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 32, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 47, type: goal, team: away, player: Tor Olve Fagnastøl }
+      - { minute: 57, type: goal, team: away, player: André Herfindal }
+      - { minute: 62, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 67, type: goal, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: away, player: Håvard Karlsen }
+      - { type: yellow_card, team: away, player: Tor Olve Fagnastøl }
+      - { type: yellow_card, team: away, player: Sven Fredrik Stray }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Erlend Holm, Herman Ekeberg, Paulo dos Santos, Christian Steen, Tor Hogne Aarøy, Amund Skiri, Morten Moldskred, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen]
+        substitutes:
+          - { player: Rune Johansen, minute: 73, replaced: Paulo dos Santos }
+          - { player: Adam Skumawitz, minute: 81, replaced: Morten Moldskred }
+          - { player: Nils Ottar Sandø, minute: 85, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-5-1
+        starters: [Bjørn Arild Hovstøl, Sven Fredrik Stray, André Herfindal, Inge Nilsen, Tor Olve Fagnastøl, Pål Kristian Økland, Kjetil Myrvold, Leif Gunnar Smerud, Håvard Karlsen, Tore Hansen, Eivind Karlsbakk]
+        substitutes:
+          - { player: Vetle Gulowsen, minute: 69, replaced: Tor Olve Fagnastøl }
+          - { player: Thor Arne Løvland, minute: 71, replaced: Pål Kristian Økland }
+          - { player: Geir Hagen, minute: 87, replaced: Tore Hansen }
+  - matchId: 2004-05-16-hodd-aalesunds-fk
+    issueId: "30d4c0c3a44f3cb12539ad67c17d0c71"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040518_122_113_1
+    issued: 2004-05-18
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Høddvoll
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 19, type: goal, team: home, player: Andre Nevstad }
+      - { minute: 60, type: goal, team: away, player: Eirik Hoseth }
+      - { type: second_yellow_card, team: home, player: Stig Haugland }
+      - { type: yellow_card, team: home, player: Mads Andre Værnes }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    note: Utgaven 17. mai kom ikke ut. Boksen står på en nynorsk side og har ikke tilskuere eller laguttak. Den har raudt kort for Stig Haugland, og referatet sier at det kom etter to gule kort innen 22 minutter.
+  - matchId: 2004-05-20-aalesunds-fk-tromsdalen
+    issueId: "2d0c3a96419fd243b10918683b8b3c03"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040521_122_115_1
+    issued: 2004-05-21
+    page: 4
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 5, away: 0 }
+    venue: Kråmyra
+    attendance: 3495
+    referee: Rune Nordby
+    refereeClub: Tveita
+    events:
+      - { minute: 2, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 4, type: penalty_goal, team: home, player: Rune Johansen }
+      - { minute: 25, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 27, type: goal, team: home, player: Rune Johansen }
+      - { minute: 31, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 54, type: penalty_goal, team: home, player: Rune Johansen }
+      - { type: yellow_card, team: away, player: Bjørn Strøm }
+      - { type: yellow_card, team: away, player: Bård Karlsen }
+    note: Referatet står på nyhetssidene, uten laguttak og spillerbørs.
+  - matchId: 2004-05-23-raufoss-il-aalesunds-fk
+    issueId: "9616fb097b88c509d474af25617a8dee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040524_122_117_1
+    issued: 2004-05-24
+    page: 18
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Raufoss stadion
+    attendance: 1142
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 77, type: own_goal, team: away, player: Mattias Andersson }
+      - { type: yellow_card, team: home, player: Albert Cole }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Olav Dalen, Kai Erik Moen, Fredrik Bryngelsson, Mikael Öhrman, Tom Larsen, Mattias Andersson, Albert Cole, Espen Haug, Harald Lødemel, Espen Minde, Neil Tarrant]
+        substitutes:
+          - { player: Peder Svartbæk, minute: 43, replaced: Mikael Öhrman }
+          - { player: Helge Jøndal, minute: 65, replaced: Espen Minde }
+          - { player: Petter Senstad, minute: 69, replaced: Neil Tarrant }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Morten Moldskred, Rune Johansen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Marius Aam, minute: 69, replaced: Herman Ekeberg }
+          - { player: Eirik Hoseth, minute: 70, replaced: Rune Johansen }
+          - { player: Adam Skumawitz, minute: 88, replaced: Morten Moldskred }
+  - matchId: 2004-05-26-aalesunds-fk-hovding
+    issueId: "604705f38e22f25b84723c50bf7e0c83"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040527_122_120_1
+    issued: 2004-05-27
+    page: 22
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 806
+    referee: Helge Roar Aandahl
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 15, type: goal, team: home, player: Adam Skumawitz }
+      - { minute: 33, type: penalty_goal, team: home, player: Rune Johansen }
+      - { minute: 61, type: goal, team: away, player: Alexander Orvedal }
+      - { minute: 63, type: goal, team: home, player: Rune Johansen }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Jonny Hansen }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Ove Fremseter }
+      - { type: yellow_card, team: away, player: Øystein Larsen }
+      - { type: yellow_card, team: away, player: Trond Kolbeinshavn }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Thomas Gjørtz, Christian Steen, Amund Skiri, Marius Aam, Rune Johansen, Frode Fagermo, Jonny Hansen, Eirik Hoseth, Adam Skumawitz, Nils Ottar Sandø]
+        substitutes:
+          - { player: Morten Moldskred, minute: 69, replaced: Rune Johansen }
+          - { player: Oddbjørn Lie, minute: 88, replaced: Frode Fagermo }
+          - { player: Joakim Austnes, minute: 83, replaced: Eirik Hoseth }
+  - matchId: 2004-05-31-aalesunds-fk-vard-haugesund
+    issueId: "257d06d75ec82aaa4db5aa2e612ce548"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040601_122_123_1
+    issued: 2004-06-01
+    page: 17
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 5147
+    referee: Harald Sjetne
+    refereeClub: Lørenskog IL
+    events:
+      - { minute: 6, type: goal, team: home, player: Amund Skiri }
+      - { minute: 28, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 71, type: goal, team: home, player: Herman Ekeberg }
+      - { minute: 90, type: goal, team: home, player: Amund Skiri }
+      - { minute: 41, type: red_card, team: away, player: Espen Skistad }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Erlend Holm, Herman Ekeberg, Morten Moldskred, Amund Skiri, Tor Hogne Aarøy, Christian Steen, Rune Johansen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 63, replaced: Rune Johansen }
+          - { player: Eirik Hoseth, minute: 78, replaced: Trond Fredriksen }
+          - { player: Nils Ottar Sandø, minute: 85, replaced: Joakim Austnes }
+      - team: away
+        formation: 4-5-1
+        starters: [Espen Skistad, Espen Bull-Tornøe, Odd Helge Bygnes, Eirik Horneland, Per Morten Sønstabø, Dag Martin Tverborgvik, Rune Røksund, Jarle Steinsland, Rune Thuestad, Jarle Wee, Kjell Sture Jensen]
+        substitutes:
+          - { player: Rolf Håkon Nesheim, minute: 42, replaced: Espen Bull-Tornøe }
+          - { player: Roger Jakobsen, minute: 66, replaced: Rune Røksund }
+          - { player: Kenneth Torstveit, minute: 78, replaced: Kjell Sture Jensen }
+    note: Gule kort ingen. Vard tok ut en back og satte inn reservekeeperen etter utvisningen.
+  - matchId: 2004-06-06-sandefjord-aalesunds-fk
+    issueId: "89b288b3e6d9469f87d3ab85561bee7c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040607_122_128_1
+    issued: 2004-06-07
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Storstadion
+    attendance: 2736
+    referee: Ole Kamben
+    refereeClub: Bamble
+    events:
+      - { minute: 2, type: goal, team: home, player: Fredrik Thorsen }
+      - { minute: 22, type: goal, team: home, player: Samuel Isaksen }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Christian Steen }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: home, player: Tom Helge Jacobsen }
+      - { minute: 45, type: red_card, team: home, player: Andreas Augustsson }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Espen Bugge Pettersen, Thomas Eftedal, Jan Fredrik Bjørntvedt, Andreas Augustsson, Trym Bergman, Geir Ludvig Fevang, Frode Fredriksen, Magne Sturød, Samuel Isaksen, Tom Helge Jacobsen, Fredrik Thorsen]
+        substitutes:
+          - { player: Jon Midttun Lie, minute: 76, replaced: Fredrik Thorsen }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy, Erik Hoseth]
+        substitutes:
+          - { player: A. Skumawitz, minute: 60, replaced: Trond Fredriksen }
+          - { player: Joakim Austnes, minute: 60, replaced: Erik Hoseth }
+          - { player: Jonny Hansen, minute: 76, replaced: Paulo dos Santos }
+    note: Laguttaket skriver «Augsutsson», kortlista Augustsson.
+  - matchId: 2004-06-09-kongsvinger-aalesunds-fk
+    issueId: "d4ca3b0dad46000ed147048857c799bf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040610_122_131_1
+    issued: 2004-06-10
+    page: 24
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Gjemselund stadion
+    attendance: 952
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 26, type: goal, team: away, player: Christian Steen }
+      - { minute: 37, type: own_goal, team: home, player: Kim Deinoff }
+      - { minute: 65, type: goal, team: home, player: Are Brodtkorb }
+      - { minute: 74, type: goal, team: away, player: Morten Moldskred }
+      - { type: yellow_card, team: home, player: Kim Roger Strand }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Kim Deinoff, Marius Aam, Christian Steen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Joakim Austnes, minute: 62, replaced: Paulo dos Santos }
+          - { player: Jonny Hansen, minute: 115, replaced: Eirik Hoseth }
+          - { player: Fredrik Klock, minute: 71, replaced: Tor Hogne Aarøy }
+    note: Avisa trykker 5-2 etter straffesparkkonkurranse og 2-2 etter ekstraomganger. Boksen har bare AaFKs lag.
+  - matchId: 2004-06-13-aalesunds-fk-bryne
+    issueId: "e6bb4c4da2131478c57fdf02b35db968"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040614_122_134_1
+    issued: 2004-06-14
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4017
+    referee: Kjell Ahlseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 71, type: goal, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: away, player: Jørn Hagen }
+      - { type: yellow_card, team: away, player: Paul Oyuga }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Fredrik Klock, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 64 }
+          - { player: Rune Johansen, minute: 75 }
+          - { player: Adam Skumawitz, minute: 85 }
+      - team: away
+        starters: [Roger Eskeland, Knut Sirevåg, Magnus Ueland, Marek Lemsalu, Jørn Hagen, Jarle Mong, Thomas Sandal, Ronny Espedal, Tor Stian Kjøllesdal, Paul Oyuga, Espen Sola]
+        substitutes:
+          - { player: Richard Enge, minute: 77, replaced: Tor Stian Kjøllesdal }
+          - { player: Paul Anders Holte, minute: 68, replaced: Espen Sola }
+    note: Laguttaket skriver «Paul Oyoga», kortlista Oyuga. Spillerbørsen gir AaFKs innbyttere med minutt, men ikke hvem de erstattet.
+  - matchId: 2004-06-16-start-aalesunds-fk
+    issueId: "bbd2bf2466c5f61323198954e2c14fb3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040617_122_137_1
+    issued: 2004-06-17
+    page: 22
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kristiansand stadion
+    attendance: 4388
+    referee: Bjørn Gunnar Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 30, type: goal, team: home, player: Bala Garba }
+      - { minute: 39, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 58, type: goal, team: home, player: Marius Johnsen }
+      - { minute: 70, type: goal, team: home, player: Marius Johnsen }
+      - { minute: 83, type: goal, team: home, player: Bala Garba }
+      - { type: yellow_card, team: home, player: Steinar Pedersen }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Rune Nilsen, Steinar Pedersen, Atle Roar Håland, Lars Martin Engdal, Marius Johnsen, Fredrik Strømstad, Tom Berhus, Kristofer Hæstad, Asbjørn Rike, Bala Garba, Ben Wright]
+        substitutes:
+          - { player: Leif Otto Paulsen, minute: 90, replaced: Fredrik Strømstad }
+          - { player: Glenn Andersen, minute: 82, replaced: Asbjørn Rike }
+          - { player: Kai Risholt, minute: 87, replaced: Bala Garba }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Morten Moldskred, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Rune Johansen, minute: 75, replaced: Joakim Austnes }
+          - { player: Eirik Hoseth, minute: 75, replaced: Paulo dos Santos }
+  - matchId: 2004-06-20-aalesunds-fk-honefoss
+    issueId: "49c62f9b4590a5fed42f369ef352aafd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040621_122_140_1
+    issued: 2004-06-21
+    page: 17
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 4477
+    referee: Ken Henry Johnsen
+    refereeClub: Flint IL
+    events:
+      - { minute: 17, type: goal, team: home, player: Herman Ekeberg }
+      - { minute: 19, type: goal, team: away, player: Lennart Steffensen }
+      - { minute: 34, type: goal, team: away, player: Kamal Saaliti }
+      - { minute: 42, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 69, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy, Paulo dos Santos]
+        substitutes:
+          - { player: Erik Hoseth, minute: 46, replaced: Morten Moldskred }
+          - { player: Rune Johansen, minute: 87, replaced: Paulo dos Santos }
+          - { player: Adam Skumawitz, replaced: Joakim Austnes }
+      - team: away
+        formation: 4-4-2
+        starters: [Thomas Solvoll, Olav Zanetti, Gudbrand Ensrud, Frode Lafton, Harald Hauge, Thomas Øverby, Christer Ellefsen, John A. Bjørkøy, Lennart Steffensen, Steffen Simonsen, Kamal Saaliti]
+        substitutes:
+          - { player: Kenneth Kvalheim, minute: 69, replaced: Steffen Simonsen }
+    note: Skumawitz kom inn i 91. minutt og står derfor uten minutt.
+  - matchId: 2004-06-27-kongsvinger-aalesunds-fk
+    issueId: "4a40b30ef2612e14ad5075fa50d3f603"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040628_122_146_1
+    issued: 2004-06-28
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Gjemselund stadion
+    attendance: 1743
+    referee: Jon E. Skjervold
+    refereeClub: Fet IL
+    events:
+      - { minute: 23, type: goal, team: away, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Vegar Landro }
+      - { type: yellow_card, team: away, player: Morten Moldskred }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [André Ulla, Vegar Landro, John Reidar Jensen, Kai Olav Ryen, Kjetil Byfuglien, Ole Marius Hansen, Thanh Tran, Are Brodtkorb, Paul Olausson, Einar Kalsæg, Patrick Holtet]
+        substitutes:
+          - { player: Lars Erik Fremming, minute: 52, replaced: Kjetil Byfuglien }
+          - { player: David Molnberg, minute: 52, replaced: Ole Marius Hansen }
+          - { player: Foday Scattred, minute: 34, replaced: Paul Olausson }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Rune Johansen, Eirik Hoseth, Paulo dos Santos, Adam Skumawitz]
+        substitutes:
+          - { player: Morten Moldskred, minute: 67, replaced: Paulo dos Santos }
+          - { player: Nils Ottar Sandø, minute: 83, replaced: Joakim Austnes }
+          - { player: Fredrik Klock, minute: 89, replaced: Eirik Hoseth }
+  - matchId: 2004-07-04-aalesunds-fk-moss
+    issueId: "d55a9ba5858929b7af73cf09d9b05bb1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040705_122_152_1
+    issued: 2004-07-05
+    page: 15
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4517
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 57, type: goal, team: home, player: Morten Moldskred }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Rune Johansen, Erlend Holm, Eirik Hoseth, Adam Skumawitz, Paulo dos Santos]
+        substitutes:
+          - { player: Morten Moldskred, minute: 46, replaced: Eirik Hoseth }
+          - { player: Trond Fredriksen, minute: 67, replaced: Paulo dos Santos }
+          - { player: Nils Ottar Sandø, minute: 86, replaced: Erlend Holm }
+      - team: away
+        starters: [Per Morten Kristiansen, Anders Østli, Vidar Martinsen, Tom Reidar Haraldsen, Anders Juliussen, Amin Askar, Christian Michelsen, Joachim Walltin, Gard Kristiansen, Håvard Sakariassen, Rob Friend]
+        substitutes:
+          - { player: Alex Forsberg, minute: 80, replaced: Vidar Martinsen }
+          - { player: Tor Erik Moen, minute: 73, replaced: Gard Kristiansen }
+    note: Ingen kort.
+  - matchId: 2004-07-11-fk-haugesund-aalesunds-fk
+    issueId: "6f4cd626ac4b7610302a961c441b075c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040712_122_158_1
+    issued: 2004-07-12
+    page: 15
+    printed: { home: 0, away: 1 }
+    events:
+      - { type: goal, team: away, player: Erlend Holm }
+    lineups:
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Rune Johansen, Erlend Holm, Morten Moldskred, Adam Skumawitz, Paulo dos Santos]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 74, replaced: Erlend Holm }
+          - { player: Eirik Hoseth, minute: 82, replaced: Paulo dos Santos }
+          - { player: Fredrik Klock, minute: 90, replaced: Morten Moldskred }
+    note: Utgaven har referat og spillerbørs, men ingen faktaboks for kampen. Resultatet står i tabellen på side 18, og målscoreren i referatet, uten minutt.
+  - matchId: 2004-07-18-aalesunds-fk-skeid
+    issueId: "7be5cbef539f09e32a6997e0b9c8b51a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040719_122_164_1
+    issued: 2004-07-19
+    page: 15
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4810
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 19, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 70, type: goal, team: home, player: Christian Steen }
+      - { minute: 89, type: goal, team: home, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Morten Moldskred }
+      - { type: yellow_card, team: away, player: Mohammed Abdellaoui }
+      - { type: yellow_card, team: away, player: Abdurahim Laajab }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Erlend Holm, Trond Fredriksen, Paulo dos Santos, Morten Moldskred, Adam Skumawitz]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 71, replaced: Adam Skumawitz }
+          - { player: Frode Fagermo, minute: 83, replaced: Erlend Holm }
+          - { player: Johnny Hansen, minute: 86, replaced: Morten Moldskred }
+      - team: away
+        formation: 4-4-2
+        starters: [Anders Søvik, Jo Andreas Gundersen, Stig Kallestad, Birger Madsen, Sturla Mentzoni Eilertsen, Espen Grina, Eivind Sæther, Simen Røine Johansen, Jonas Krogstad, Michael Vadseth, Mohammed Abdellaoui]
+        substitutes:
+          - { player: Odd Karl Stangnes, minute: 46, replaced: Eivind Sæther }
+          - { player: Dawda Leigh, minute: 66, replaced: Jonas Krogstad }
+          - { player: Abdurahim Laajab, minute: 74, replaced: Michael Vadseth }
+    note: Innbytteren «Odd Karl Stangnes» står som Odd Kåre Stangnes i boksen fra Skeid–AaFK i april.
+  - matchId: 2004-08-08-aalesunds-fk-pors-grenland
+    issueId: "4c4b1b87fd0127de22d4da33602f45f1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040809_122_182_1
+    issued: 2004-08-09
+    page: 15
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra
+    attendance: 4712
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 31, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 33, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 38, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 62, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 70, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 83, type: penalty_goal, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Sandro Occhipinti }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Morten Moldskred, Paulo dos Santos, Erik Hoseth]
+        substitutes:
+          - { player: Frode Fagermo, minute: 69, replaced: Bjørn Erik Melland }
+          - { player: Marius Aam, minute: 74, replaced: Christian Steen }
+          - { player: Kristoffer Tollas, minute: 79, replaced: Joakim Austnes }
+      - team: away
+        starters: [Sven Roger Dahlen, Knut Helge Hagen, Torkild Lorentzen, Vetle Odden, Knut Stian Knutsen, Andreas Nyhaug, Erik Pedersen, Jon Erling Kleppe, Marius Solberg, Olof Watson, Christer Fjeldstad]
+        substitutes:
+          - { player: Sandro Occhipinti, minute: 46, replaced: Torkild Lorentzen }
+          - { player: Jan Erik Suarez, minute: 79, replaced: Vetle Odden }
+          - { player: Fredrik Nordkvelde, minute: 71, replaced: Knut Stian Knutsen }
+    note: Boksen skriver «Jon Erling Kleppe», boksen fra Pors–AaFK i mai «John Erling Kleppe». Klubben til dommeren står som «Arna/Bjørnar».
+  - matchId: 2004-08-11-stromsgodset-aalesunds-fk
+    issueId: "37c6842df7ea011420cc3a9d8cbdcce7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040812_122_185_1
+    issued: 2004-08-12
+    page: 22
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 2, away: 2 }
+    venue: Marienlyst stadion
+    attendance: 1950
+    referee: Stig Rune Krokdal
+    refereeClub: Levanger
+    events:
+      - { minute: 7, type: goal, team: home, player: Eldar Hadzimehmedovic }
+      - { minute: 17, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 34, type: goal, team: home, player: Thomas Kolbjørnsen }
+      - { minute: 39, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 53, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 59, type: own_goal, team: away, player: Amir Sharif }
+      - { type: yellow_card, team: home, player: Robert Holmen }
+      - { type: yellow_card, team: home, player: Lars Erik Martinsen }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+    lineups:
+      - team: home
+        starters: [Thomas André Ødegaard, Lars Granaas, Kenneth Karlsen, Boureima Ouattara, Lars Erik Martinsen, Thomas Kolbjørnsen, Amir Sharif, Robert Holmen, Rune Hagen, Eldar Hadzimehmedovic, Kim Larsen]
+        substitutes:
+          - { player: Peter Lindau, minute: 65, replaced: Thomas Kolbjørnsen }
+          - { player: Petter Larsen, minute: 78 }
+          - { player: Vegard Dokken, minute: 58, replaced: Eldar Hadzimehmedovic }
+      - team: away
+        starters: [Kim Deinhoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Morten Moldskred, Paulo dos Santos, Eirik Hoseth]
+        substitutes:
+          - { player: Frode Fagermo, minute: 68, replaced: Herman Ekeberg }
+          - { player: Jonny Hansen, minute: 85, replaced: Erlend Holm }
+          - { player: Marius Aam }
+    note: Boksen fører Lindau og Petter Larsen i samme parentes etter Kolbjørnsen, så hvem Larsen erstattet, er uklart. Spillerbørsen har Marius Aam som innbytter uten minutt.
+  - matchId: 2004-08-22-mandalskameratene-aalesunds-fk
+    issueId: "3de0f9045bdb23d019924a28919a8d59"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040823_122_194_1
+    issued: 2004-08-23
+    page: 18
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 0 }
+    venue: Idrettsparken
+    attendance: 1016
+    referee: Roy Helge Olsen
+    refereeClub: Våg
+    events:
+      - { minute: 29, type: goal, team: home, player: Roger Rasmussen }
+      - { minute: 35, type: goal, team: home, player: Tore Hansen }
+      - { minute: 51, type: goal, team: home, player: Roger Rasmussen }
+      - { minute: 53, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 62, type: goal, team: away, player: Morten Moldskred }
+    lineups:
+      - team: home
+        formation: 5-4-1
+        starters: [Bjørn Arild Hovstøl, Stein Ove Abrahamsen, Tor Olve Fagnastøl, André Herfindal, Sven Fredrik Stray, Inge Nilsen, Tore Hansen, Roger Rasmussen, Håvard Karlsen, Eivind Karlsbakk, Pål Kristian Økland]
+        substitutes:
+          - { player: Geir Hagen, minute: 88, replaced: Tore Hansen }
+          - { player: Henrik Nyhus, minute: 81, replaced: Pål Kristian Økland }
+      - team: away
+        starters: [Kim Deinoff, Marius Aam, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Erlend Holm, Trond Fredriksen, Morten Moldskred, Lasse Olsen, Eirik Hoseth]
+        substitutes:
+          - { player: Adam Skumawitz, minute: 46, replaced: Marius Aam }
+          - { player: Frode Fagermo, minute: 63, replaced: Eirik Hoseth }
+          - { player: Rune Johansen, minute: 84, replaced: Lasse Olsen }
+    note: Boksen står på s. 18, og s. 17 er Hødd-siden. Boksen har «Ingen kort». AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-08-28-aalesunds-fk-hodd
+    issueId: "4894145acaa18967e3af9ce024777539"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040830_122_200_1
+    issued: 2004-08-30
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 6502
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 12, type: goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 57, type: red_card, team: home, player: Bjørn Erik Melland }
+      - { minute: 57, type: second_yellow_card, team: away, player: André Nevstad }
+      - { minute: 60, type: penalty_goal, team: away, player: Dag Roar Ørsal }
+      - { minute: 68, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 80, type: second_yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: home, player: Christian Steen }
+      - { type: yellow_card, team: home, player: Kim Deinoff }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Kenneth Giske }
+      - { type: yellow_card, team: away, player: Glenn Hartmann }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Paulo dos Santos, Morten Moldskred]
+        substitutes:
+          - { player: Lasse Olsen, minute: 69 }
+          - { player: Frode Fagermo, minute: 83 }
+          - { player: Rune Johansen, minute: 83 }
+      - team: away
+        starters: [Knut D. Lillebakk, Cato Eiksund Rogne, Øyvind Halkjelsvik, Georg Aursnes, Glenn Hartmann, Stig Haugland, André Nevstad, Dag Roar Ørsal, Kenneth Giske, Magnus Myklebust, Geir Televik]
+        substitutes:
+          - { player: Jan Egil Tryggestad, minute: 71 }
+          - { player: Ronny Jørgensen, minute: 76 }
+          - { player: Finn Erik Stavseng, minute: 85 }
+    note: Boksen har ikke laguttak. Begge lag er fra spillerbørsene, som ikke sier hvem innbytterne erstattet. Melland fikk direkte rødt kort.
+  - matchId: 2004-09-05-tromsdalen-aalesunds-fk
+    issueId: "5745f59fe612f67729296ac0662ed661"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040906_122_206_1
+    issued: 2004-09-06
+    page: 17
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Tromsdalen kunstgress
+    attendance: 133
+    referee: Frank Vik
+    refereeClub: Begby
+    events:
+      - { minute: 7, type: goal, team: home, player: Bård Karlsen }
+      - { minute: 34, type: goal, team: home, player: Bård Karlsen }
+      - { minute: 60, type: goal, team: home, player: Vegard Berg Johansen }
+      - { minute: 88, type: penalty_goal, team: away, player: Rune Johansen }
+      - { type: yellow_card, team: away, player: Rune Johansen }
+      - { type: yellow_card, team: home, player: Eirik Bertheussen }
+      - { type: yellow_card, team: home, player: Tom Erik Richardsen }
+      - { type: yellow_card, team: home, player: Vegard Berg Johansen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Hans Henrik Johansen, Tobias Appelbom, Eirik Bertheussen, Tom Erik Richardsen, Daniel Reinoso, Bjørn Strøm, Gaute Helstrup, Thomas Heide, Eirik Lamøy, Bård Karlsen, Vegard Berg Johansen]
+        substitutes:
+          - { player: Bjørn Vidar Stenersen, minute: 80, replaced: Bjørn Strøm }
+          - { player: David Lundblad, minute: 74, replaced: Eirik Lamøy }
+          - { player: Rudi Thomassen, minute: 83, replaced: Bård Karlsen }
+      - team: away
+        starters: [Kim Deinoff, Marius Aam, Christian Steen, Amund Skiri, Joakim Austnes, Eirik Hoseth, Trond Fredriksen, Frode Fagermo, Erlend Holm, Rune Johansen, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 46, replaced: Frode Fagermo }
+          - { player: Jonny Hansen, minute: 56, replaced: Morten Moldskred }
+          - { player: Kristoffer Tollås, minute: 74, replaced: Eirik Hoseth }
+    note: Boksen skriver dommerklubben «Begøy». Frank Vik er ført fra Begby i de andre kampene. AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-09-12-aalesunds-fk-raufoss-il
+    issueId: "5ac156c3795556f912ae0ac671dd9be2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040913_122_212_1
+    issued: 2004-09-13
+    page: 15
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 3794
+    referee: Bjørn Hansen
+    refereeClub: Kolbotn
+    events:
+      - { minute: 46, type: goal, team: home, player: Jonny Hansen }
+      - { type: yellow_card, team: away, player: Tom Larsen }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Joakim Austnes, Jonny Hansen, Trond Fredriksen, Rune Johansen, Eirik Hoseth, Morten Moldskred, Paulo dos Santos]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 83, replaced: Morten Moldskred }
+      - team: away
+        starters: [Dime Jankulovski, Kai Erik Moen, Fredrik Bryngelsson, Michael Øhrman, Tom Larsen, Hrvoje Rodin, Espen Haug, Arild Rebne, Harald Lødemel, Mamadou Ashraf, Hamilton Thorpe]
+        substitutes:
+          - { player: Steffen Robben, minute: 82, replaced: Tom Larsen }
+          - { player: Albert Cole, minute: 52, replaced: Arild Rebne }
+          - { player: Petter Senstad, minute: 34, replaced: Harald Lødemel }
+    note: Boksen gir Raufoss uten formasjon. Avisa skriver «Michael Øhrman» her og «Mikael Öhrman» i mai. AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-09-19-vard-haugesund-aalesunds-fk
+    issueId: "a1f3b5fd4fbbf74edcdcb7a98d269fba"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040920_122_218_1
+    issued: 2004-09-20
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Haugesund stadion
+    attendance: 414
+    referee: John Åge Mjåland
+    refereeClub: Imås IL
+    events:
+      - { minute: 31, type: goal, team: home, player: Odd Helge Bygnes }
+      - { minute: 51, type: penalty_goal, team: away, player: Rune Johansen }
+      - { minute: 84, type: goal, team: away, player: Christian Simonsen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Espen Skistad, Øyvind Pedersen, Eirik Horneland, Odd Helge Bygnes, Per Morten Sønstabø, Steinar Lein, Jarle Steinsland, Rune Thuestad, Sami Sakka, Kjell Sture Jensen, Jarle Wee]
+        substitutes:
+          - { player: Rune Røksund, minute: 46, replaced: Rune Thuestad }
+          - { player: Dag Martin Tverborgvik, minute: 64, replaced: Sami Sakka }
+          - { player: Kjetil Mosdal, minute: 79, replaced: Kjell Sture Jensen }
+      - team: away
+        starters: [Kim Deinoff, Joakim Austnes, Amund Skiri, Christian Steen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Rune Johansen, Eirik Hoseth, Jonny Hansen, Nils Ottar Sandø]
+        substitutes:
+          - { player: Herman Ekeberg, replaced: Nils Ottar Sandø }
+          - { player: Erlend Holm, minute: 54, replaced: Jonny Hansen }
+          - { player: Christian Simonsen, minute: 79, replaced: Eirik Hoseth }
+    note: Boksen har «Ingen kort». AaFKs laguttak er fra spillerbørsen, som ikke gir minuttet for Ekebergs innbytte.
+  - matchId: 2004-09-26-aalesunds-fk-sandefjord
+    issueId: "b90be9368e49ad6d5df283923299c721"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20040927_122_224_1
+    issued: 2004-09-27
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 4544
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 14, type: goal, team: away, player: Jørn Ove Rønning }
+      - { minute: 48, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 74, type: goal, team: home, player: Rune Johansen }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Rune Johansen }
+      - { type: yellow_card, team: away, player: Jon Midtun Lie }
+      - { type: yellow_card, team: away, player: Andreas Augustsson }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Rune Johansen, Trond Fredriksen, Eirik Hoseth, Paulo dos Santos, Morten Moldskred]
+        substitutes:
+          - { player: Erlend Holm, minute: 83, replaced: Rune Johansen }
+          - { player: Jonny Hansen, minute: 86, replaced: Eirik Hoseth }
+          - { player: Christian Simonsen, minute: 90, replaced: Morten Moldskred }
+      - team: away
+        formation: 4-3-3
+        starters: [Espen Bugge Pettersen, Ronny Døhli, Andreas Augustsson, Jan Fredrik Bjørntvedt, Jørn Ove Rønning, Geir Ludvik Fevang, Frode Fredriksen, Magne Sturød, Samuel Isaksen, Tom Helge Jacobsen, Jon Midtun Lie]
+        substitutes:
+          - { player: Stig Krohn Haaland, minute: 88, replaced: Ronny Døhli }
+          - { player: Hans Erik Ødegaard, minute: 39, replaced: Magne Sturød }
+          - { player: Fredrik Thorsen, minute: 67, replaced: Jon Midtun Lie }
+    note: Boksen skriver «Geir Ludvik Fevang» og «Jon Midtun Lie», boksen i juni «Ludvig» og «Midttun». AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-10-03-bryne-aalesunds-fk
+    issueId: "04ae461c02e666c4d95eec1de933ca28"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20041004_122_230_1
+    issued: 2004-10-04
+    page: 17
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 0 }
+    venue: Bryne stadion
+    attendance: 2080
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 51, type: goal, team: home, player: Paul Oyuga }
+      - { minute: 65, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 81, type: penalty_goal, team: away, player: Rune Johansen }
+      - { minute: 84, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 88, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        formation: 4-5-1
+        starters: [Roger Eskeland, Einar Braut, Ronny Espedal, Marek Lemsalu, Jørn Hagen, Jarle Mong, Kai Ove Stokkeland, Thomas Sandal, Asle Andersen, Bjørn Ingvar Kydland, Paul Oyuga]
+        substitutes:
+          - { player: Richard Enge, minute: 85, replaced: Jarle Mong }
+          - { player: Espen Sola, minute: 72, replaced: Kai Ove Stokkeland }
+          - { player: Vidar Nisja, minute: 77, replaced: Bjørn Ingvar Kydland }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Trond Fredriksen, Rune Johansen, Paulo dos Santos, Erlend Holm, Johnny Hansen, Joakim Austnes]
+        substitutes:
+          - { player: Morten Moldskred, minute: 60, replaced: Johnny Hansen }
+          - { player: Eirik Hoseth, minute: 60, replaced: Erlend Holm }
+          - { player: Christian Simonsen, minute: 89, replaced: Paulo dos Santos }
+    note: Boksen gir det fjerde AaFK-målet (88) til Trond Fredriksen. Arkivet har Austnes på to mål. AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-10-17-honefoss-aalesunds-fk
+    issueId: "ee3d8c740b6f7c8f4ee2bc1e2becb520"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20041018_122_242_1
+    issued: 2004-10-18
+    page: 17
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Hønefoss stadion
+    attendance: 878
+    referee: Øyvind Alapnes
+    refereeClub: Finnsnes
+    events:
+      - { minute: 4, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 51, type: goal, team: away, player: Morten Moldskred }
+    lineups:
+      - team: home
+        starters: [Thomas Solvoll, Frode Lafton, Olav Zanetti, Gudbrand Ensrud, Harald Hauge, Thomas Øverby, Lennart Steffensen, Christer Ellefsen, John Anders Bjørkøy, Kamel Saaliti, Knut Hovel Heiaas]
+        substitutes:
+          - { player: Fredrik Garshol, minute: 26, replaced: Gudbrand Ensrud }
+          - { player: Kenneth Kvalheim, minute: 63, replaced: Kamel Saaliti }
+          - { player: Petar Rnkovic, minute: 83, replaced: Knut Hovel Heiaas }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Rune Johansen, Trond Fredriksen, Erlend Holm, Paulo dos Santos, Joakim Austnes, Morten Moldskred]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 69, replaced: Paulo dos Santos }
+          - { player: Jonny Hansen, minute: 73, replaced: Joakim Austnes }
+          - { player: Kristoffer Tollas, minute: 78, replaced: Morten Moldskred }
+    note: Boksen har ikke kort og gir Hønefoss uten formasjon. AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-10-20-aalesunds-fk-start
+    issueId: "551edbc4f6747d9d6c5d2c361151f083"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20041021_122_245_1
+    issued: 2004-10-21
+    page: 22
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 7000
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 38, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 54, type: penalty_goal, team: away, player: Atle Roar Håland }
+      - { minute: 54, type: red_card, team: home, player: Paulo dos Santos }
+      - { minute: 55, type: goal, team: away, player: Kristofer Hæstad }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Tom Berhus }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Rune Johansen, Erik Hoseth, Morten Moldskred, Joakim Austnes]
+        substitutes:
+          - { player: Erlend Holm, minute: 76, replaced: Erik Hoseth }
+          - { player: Christian Simonsen, minute: 76, replaced: Morten Moldskred }
+          - { player: Jonny Hansen, minute: 85, replaced: Bjørn Erik Melland }
+      - team: away
+        starters: [Rune Nilsen, Steinar Pedersen, Atle Roar Håland, Lars Martin Engedal, Marius Johnsen, Fredrik Strømstad, Tom Berhus, Kristofer Hæstad, Alex Valencia, Bala Garba, Ben Wright]
+        substitutes:
+          - { player: Glenn Andersen, minute: 88, replaced: Fredrik Strømstad }
+          - { player: Kai Risholt, minute: 86, replaced: Alex Valencia }
+    note: Boksen fører dos Santos under både gult og rødt kort (54) og sier ikke om det røde kom etter to gule. Avisa skriver «Engedal» her og «Engdal» i juni. AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-10-24-aalesunds-fk-kongsvinger
+    issueId: "b6195a385b134337e7f657c16405ae15"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20041025_122_248_1
+    issued: 2004-10-25
+    page: 17
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 5046
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 41, type: goal, team: home, player: Amund Skiri }
+      - { minute: 56, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 63, type: goal, team: away, player: Espen Nystuen }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Morten Moldskred }
+      - { type: yellow_card, team: away, player: Ole Marius Hansen }
+      - { type: yellow_card, team: away, player: Espen Nystuen }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Marius Aam, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Frode Fagermo, Eirik Hoseth, Jonny Hansen, Morten Moldskred]
+        substitutes:
+          - { player: Kristoffer Tollas, minute: 47, replaced: Jonny Hansen }
+          - { player: Rune Johansen, minute: 64, replaced: Trond Fredriksen }
+          - { player: Lasse Olsen, minute: 83, replaced: Frode Fagermo }
+      - team: away
+        formation: 4-3-3
+        starters: [André Ulla, John Reidar Jensen, Jaakko Nyberg, Kai Olav Ryen, Kjetil Bufuglien, Espen Nystuen, Ole Marius Hansen, Lars Erik Fremming, Are Brodtkorb, Frode Birkeland, Einar Kalsæg]
+        substitutes:
+          - { player: Patrick Holtet, minute: 74, replaced: Are Brodtkorb }
+          - { player: Tore Andreas Gundersen, minute: 83, replaced: Einar Kalsæg }
+    note: AaFKs laguttak er fra spillerbørsen.
+  - matchId: 2004-10-31-moss-aalesunds-fk
+    issueId: "d54ce8047c1eb41b2d8b19ec66f4ac97"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20041101_122_254_1
+    issued: 2004-11-01
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Melløs stadion
+    attendance: 2208
+    referee: Ole Kamben
+    events:
+      - { minute: 61, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 72, type: penalty_goal, team: home, player: Christian Michelsen }
+      - { minute: 87, type: goal, team: home, player: John André Fredriksen }
+      - { type: yellow_card, team: home, player: Anders Østli }
+      - { type: yellow_card, team: away, player: Hermann Ekeberg }
+      - { type: yellow_card, team: away, player: Jonny Hansen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Per Morten Kristiansen, Anders Østli, Rune Tangen, Vidar Martinsen, Tom Reidar Haraldsen, Tor Erik Moen, Joachim Walltin, Alexander Forsberg, Anders Juliussen, Christian Michelsen, Håvard Sakariassen]
+        substitutes:
+          - { player: Andreas Johansen, minute: 66, replaced: Rune Tangen }
+          - { player: Lars Herbert Nordgård, minute: 87, replaced: Tor Erik Moen }
+          - { player: John André Fredriksen, minute: 66, replaced: Håvard Sakariassen }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Simonsen, Amund Skiri, Bjørn Erik Melland, Frode Fagermo, Rune Johansen, Erlend Holm, Jonny Hansen, Joakim Austnes, Morten Moldskred]
+        substitutes:
+          - { player: Lasse Olsen, minute: 54, replaced: Jonny Hansen }
+          - { player: Oddbjørn Lie, minute: 68, replaced: Erlend Holm }
+          - { player: Marius Aam, minute: 75, replaced: Joakim Austnes }
+    note: Boksen står på s. 19. Målrekka gir straffen til «Anders Michelsen», men laguttaket har bare Christian Michelsen. Boksen har ikke dommerklubb. AaFKs laguttak er fra spillerbørsen.

@@ -27,7 +27,45 @@ events:
     type: goal
     team: away
     player: Morten Moldskred
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Thomas Solvoll
+      - Frode Lafton
+      - Olav Zanetti
+      - Gudbrand Ensrud
+      - Harald Hauge
+      - Thomas Øverby
+      - Lennart Steffensen
+      - Christer Ellefsen
+      - John Anders Bjørkøy
+      - Kamal Saaliti
+      - Knut Hovel Heiaas
+    subs:
+      - Fredrik Garshol
+      - Kenneth Kvalheim
+      - Petar Rnkovic
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Trond Fredriksen
+      - Erlend Holm
+      - Paulo dos Santos
+      - Joakim Austnes
+      - Morten Moldskred
+    subs:
+      - Eirik Hoseth
+      - Jonny Hansen
+      - Kristoffer Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ee3d8c740b6f7c8f4ee2bc1e2becb520?page=16
+    date: 2004-10-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -51,6 +89,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-18, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee3d8c740b6f7c8f4ee2bc1e2becb520?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
