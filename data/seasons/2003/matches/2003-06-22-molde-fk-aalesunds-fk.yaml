@@ -10,13 +10,34 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 11167
+events:
+  - minute: 14
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 15
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 27
+    type: goal
+    team: home
+    player: David Ljung
+  - minute: 90
+    type: goal
+    team: home
+    player: Daniel Berg Hestad
+  - minute: 90
+    type: goal
+    team: away
+    player: Øyvind Gjerde
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +52,15 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/11s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

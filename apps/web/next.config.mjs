@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 /**
  * Innholdspolicyen.
  *
@@ -35,6 +37,9 @@ function externalAnalyticsOrigin() {
     return null;
   }
 }
+
+/** Utgåtte adresser med kjent etterfølger. Leses som fil, så Node slipper import-attributter. */
+const retiredPaths = JSON.parse(readFileSync(new URL("./retired-paths.json", import.meta.url), "utf8"));
 
 const analyticsOrigin = externalAnalyticsOrigin();
 const extra = analyticsOrigin ? ` ${analyticsOrigin}` : "";
@@ -87,46 +92,26 @@ export default {
     ];
   },
 
+  /**
+   * Adresser som har eksistert, og som skal fortsette å virke.
+   *
+   * Personer og motstandere står i `retired-paths.json`: når to personfiler
+   * slås sammen eller en klubb får ny id, finnes det ingenting i den gamle
+   * adressen som peker på den nye, så sammenhengen må skrives ned. En test
+   * holder lista ærlig — hvert mål må finnes, og ingen kilde kan være i bruk.
+   *
+   * Kamper står ikke her. Adressen deres har datoen i seg, og kampsiden finner
+   * selv riktig kamp når klubben har byttet id eller kampen er flyttet en dag;
+   * se `lib/retired-match.ts`.
+   */
   async redirects() {
-    return [
-      // Kampene ble flyttet én dag etter at sidene var indeksert. Datoen står i
-      // adressen, så den gamle ga 404 i Search Console.
-      {
-        source: "/kamp/2026-08-29-viking-aalesunds-fk",
-        destination: "/kamp/2026-08-30-viking-aalesunds-fk",
+    return Object.entries(retiredPaths).flatMap(([section, ids]) =>
+      Object.entries(ids).map(([from, to]) => ({
+        source: `/${section}/${from}`,
+        destination: `/${section}/${to}`,
         permanent: true,
-      },
-      {
-        source: "/kamp/2026-10-18-kristiansund-aalesunds-fk",
-        destination: "/kamp/2026-10-17-kristiansund-aalesunds-fk",
-        permanent: true,
-      },
-      {
-        source: "/kamp/2026-11-01-aalesunds-fk-sandefjord",
-        destination: "/kamp/2026-10-31-aalesunds-fk-sandefjord",
-        permanent: true,
-      },
-      {
-        source: "/kamp/2026-12-06-aalesunds-fk-bodo-glimt",
-        destination: "/kamp/2026-12-05-aalesunds-fk-bodo-glimt",
-        permanent: true,
-      },
-      {
-        source: "/kamp/1925-08-30-aalesunds-fk-kristiansund",
-        destination: "/kamp/1925-08-30-aalesunds-fk-kfk",
-        permanent: true,
-      },
-      {
-        source: "/kamp/1945-09-02-kristiansund-aalesunds-fk",
-        destination: "/kamp/1945-09-02-kfk-aalesunds-fk",
-        permanent: true,
-      },
-      {
-        source: "/kamp/1993-05-12-aalesunds-fk-kristiansund",
-        destination: "/kamp/1993-05-12-aalesunds-fk-kfk",
-        permanent: true,
-      },
-    ];
+      })),
+    );
   },
 
   // Arbeidspakkene distribueres som TypeScript-kilde, ikke ferdigbygget.

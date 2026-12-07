@@ -10,13 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: lillestrom
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10579
+referee: Kjetil Sælen
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 36
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 52
+    type: goal
+    team: away
+    player: Bjørn Helge Riise
+  - minute: 58
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

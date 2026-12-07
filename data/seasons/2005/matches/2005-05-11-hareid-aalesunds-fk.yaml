@@ -16,7 +16,25 @@ away:
   score: 4
   halfTimeScore: null
 neutralVenue: false
-events: []
+attendance: 1200
+referee: Helge Roar Åndal
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Haraldur Freyr Guðmundsson
+  - minute: 26
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 63
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 70
+    type: goal
+    team: away
+    player: Abdoulaye Mbaye
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,10 +49,21 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

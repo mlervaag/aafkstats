@@ -10,13 +10,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: bodo-glimt
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10370
+referee: Svein-Erik Edvartsen
+events:
+  - minute: 19
+    type: goal
+    team: away
+    player: Trond Olsen
+  - minute: 80
+    type: goal
+    team: home
+    player: Bechara Oliveira
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,8 +42,35 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/21s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 10370
+        providerId: rsssf
+      - value: 10651
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-09-18-aalesunds-fk-bodo-glimt

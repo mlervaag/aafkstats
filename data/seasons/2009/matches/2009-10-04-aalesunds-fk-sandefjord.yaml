@@ -10,13 +10,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: sandefjord
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 9643
+referee: Svein Oddvar Moen
+events:
+  - minute: 43
+    type: goal
+    team: away
+    player: Malick Mane
+  - minute: 45
+    type: goal
+    team: home
+    player: Pablo Herrera Barrantes
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +42,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/27s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

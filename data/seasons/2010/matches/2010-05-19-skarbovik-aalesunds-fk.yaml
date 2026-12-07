@@ -1,0 +1,68 @@
+id: 2010-05-19-skarbovik-aalesunds-fk
+date: 2010-05-19
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 2010
+  stage: regular_season
+  round: 2
+home:
+  clubId: skarbovik
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+neutralVenue: false
+referee: Sigurd Smehus Kringstad
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 17
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 35
+    type: own_goal
+    team: home
+    player: Sten Grytebust
+  - minute: 78
+    type: goal
+    team: away
+    player: Christian Myklebust
+  - minute: 79
+    type: goal
+    team: home
+    player: Jan Ove Austnes
+externalReports: []
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/Cup.html
+    retrievedAt: 2026-12-06
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2010&oldid=150017366
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources: []
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 2010-cup-2010-05-19-skarbovik-aalesunds-fk
+manual: []

@@ -10,13 +10,39 @@ competition:
 home:
   clubId: stabaek
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: nadderud-stadion
 neutralVenue: false
-events: []
+attendance: 1688
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 36
+    type: goal
+    team: home
+    player: Tommy Stenersen
+  - minute: 45
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 72
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 81
+    type: goal
+    team: home
+    player: Martin Andresen
+  - minute: 89
+    type: goal
+    team: away
+    player: Morten Moldskred
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +57,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/4cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

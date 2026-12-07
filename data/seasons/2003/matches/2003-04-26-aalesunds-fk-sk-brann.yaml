@@ -10,13 +10,39 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: sk-brann
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 6627
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 9
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 33
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 69
+    type: goal
+    team: away
+    player: Jan Tore Ophaug
+  - minute: 85
+    type: penalty_goal
+    team: away
+    player: Erlend Hanstveit
+  - minute: 90
+    type: goal
+    team: away
+    player: Alex Valencia
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +57,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

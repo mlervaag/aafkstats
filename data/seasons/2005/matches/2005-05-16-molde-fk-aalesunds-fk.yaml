@@ -10,13 +10,32 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aker-stadion
 neutralVenue: false
-events: []
+attendance: 11167
+referee: Tom Henning Øvrebø
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Toni Kallio
+  - minute: 54
+    type: goal
+    team: home
+    player: John Andreas Husøy
+  - minute: 79
+    type: goal
+    team: away
+    player: Abdoulaye M'Baye
+  - minute: 87
+    type: goal
+    team: away
+    player: Morten Moldskred
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,23 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/7s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

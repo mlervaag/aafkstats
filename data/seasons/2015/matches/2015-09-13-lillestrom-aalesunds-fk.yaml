@@ -19,6 +19,7 @@ away:
 venueId: aaraasen
 neutralVenue: false
 attendance: 5353
+referee: Tommy Skjerven
 events:
   - minute: 12
     type: goal
@@ -157,9 +158,30 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2015/23s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2015&oldid=152002540
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Tommy Skjerven
+        providerId: rsssf
+      - value: Svein Oddvar Moen
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1879370"

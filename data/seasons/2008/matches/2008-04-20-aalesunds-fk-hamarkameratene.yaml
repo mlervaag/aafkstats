@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: hamarkameratene
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10660
+referee: Kent Henry Johnsen
+events:
+  - minute: 34
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 43
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 47
+    type: goal
+    team: home
+    player: Diego Silva
+  - minute: 52
+    type: penalty_goal
+    team: home
+    player: Enar Jääger
+  - minute: 87
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/4s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

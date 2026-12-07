@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: sandnes-stadion
 neutralVenue: false
+attendance: 2850
+referee: Tore Hansen
 events:
   - minute: 10
     type: yellow_card
@@ -140,6 +142,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2013/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

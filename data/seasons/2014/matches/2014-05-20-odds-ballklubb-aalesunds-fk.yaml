@@ -19,6 +19,7 @@ away:
 venueId: skagerak-arena
 neutralVenue: false
 attendance: 5652
+referee: Tore Hansen
 events:
   - minute: 18
     type: goal
@@ -135,8 +136,30 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2014/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2014&oldid=147637209
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 5652
+        providerId: fotmob
+      - value: 5632
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1622799"

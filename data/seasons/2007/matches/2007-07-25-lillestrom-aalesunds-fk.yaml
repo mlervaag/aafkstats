@@ -10,13 +10,19 @@ competition:
 home:
   clubId: lillestrom
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 3405
+referee: Espen Berntsen
+events:
+  - minute: 85
+    type: penalty_goal
+    team: home
+    player: Khaled Mouelhi
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,10 +37,23 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/4cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007
     page: "20"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

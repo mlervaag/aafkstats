@@ -1,0 +1,280 @@
+import { writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { stringify } from "yaml";
+import { match as matchSchema } from "@aafkstats/schema";
+import type { Match, MatchEvent } from "@aafkstats/schema";
+import type { Archive } from "@aafkstats/schema/load";
+
+/**
+ * Berikelse av kamper som finnes: fyll det som står tomt, la resten være.
+ *
+ * `reconcile()` eier opprettelsen av kamper, og der har hver kamp én kilde. Her
+ * er utgangspunktet motsatt: kampen finnes, identiteten er avgjort, og en
+ * annen kilde vet noe den første ikke visste. Da er regelen enkel og den samme
+ * for alle kilder:
+ *
+ * - et tomt felt fylles, og kilden føres for akkurat det feltet
+ * - et felt med verdi røres ikke
+ * - sier kilden noe annet enn det som står, meldes det som avvik
+ *
+ * Uenighet om tilskuertall og dommer føres i kampens `conflicts[]`, uavgjort,
+ * med begge verdiene og hvem som sa hva. Arkivet velger ikke side: verdien som
+ * sto der blir stående, og konflikten sier at en annen kilde mener noe annet.
+ *
+ * To slags avvik føres ikke som konflikt, bare i rapporten. Baner, fordi de
+ * fleste avvikene der er to ID-er for samme bane. Og navn som bare er skrevet
+ * ulikt («Edvardsen» og «Edvartsen»), fordi det er en skrivemåte å rette og
+ * ikke en uenighet om hvem som dømte.
+ */
+
+export type ArchiveMatch = Archive["matches"][number];
+
+/** Det en kilde vet om én kamp, i arkivets egne enheter. */
+export interface MatchFacts {
+  homeHalfTime?: number;
+  awayHalfTime?: number;
+  /** Banenavnet slik kilden skriver det. Slås opp mot arkivets baner. */
+  venue?: string;
+  attendance?: number;
+  referee?: string;
+  /** Føres bare inn i en kamp uten hendelser. */
+  events?: MatchEvent[];
+}
+
+export interface EnrichmentReport {
+  conflicts: string[];
+  spellings: string[];
+  unknownVenues: Map<string, number>;
+}
+
+export interface PlannedEnrichment {
+  match: ArchiveMatch;
+  url: string;
+  fields: string[];
+  /** Felt der kilden er uenig med det som står, ført i `conflicts[]`. */
+  conflictFields: string[];
+  apply: (target: ArchiveMatch) => void;
+}
+
+export function newEnrichmentReport(): EnrichmentReport {
+  return { conflicts: [], spellings: [], unknownVenues: new Map() };
+}
+
+/**
+ * Banen i arkivet et kildenavn peker på.
+ *
+ * Kildene skriver «Kråmyra» i én runde og «Kråmyra stadion» i neste, og
+ * arkivet har «Kråmyra stadion». Det eneste som strykes er selve ordet
+ * «stadion», og bare et entydig treff teller. En bane arkivet ikke kjenner,
+ * blir stående tom og listet i rapporten — å opprette baner hører ikke hjemme
+ * i en berikelse.
+ */
+export function resolveVenue(archive: Archive, name: string): string | undefined {
+  const key = (value: string) => value.toLowerCase().replace(/\s+stadion$/u, "").replace(/\s+/g, " ").trim();
+  const wanted = key(name);
+  const hits = archive.venues.filter((venue) =>
+    [venue.name, ...venue.names.map((entry) => entry.name)].some((form) => key(form) === wanted),
+  );
+  return hits.length === 1 ? hits[0]!.id : undefined;
+}
+
+/** Navnet slik en kilde uten æ, ø og å ville skrevet det. */
+export function foldNordic(name: string): string {
+  return name.toLowerCase().replace(/ø/g, "oe").replace(/å/g, "aa").replace(/æ/g, "ae");
+}
+
+function editDistance(a: string, b: string): number {
+  const row = Array.from({ length: b.length + 1 }, (_, index) => index);
+  for (let i = 1; i <= a.length; i++) {
+    let previous = row[0]!;
+    row[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const current = row[j]!;
+      row[j] = Math.min(row[j]! + 1, row[j - 1]! + 1, previous + (a[i - 1] === b[j - 1] ? 0 : 1));
+      previous = current;
+    }
+  }
+  return row[b.length]!;
+}
+
+/**
+ * Samme person, skrevet ulikt?
+ *
+ * «Doevle» og «Døvle», «Svein-Erik Edvardsen» og «Svein Erik Edvartsen»,
+ * «Sivert Amland» og «Sivert Oeksnes Amland». Regelen er snever med vilje: to
+ * tegn fra hverandre, eller det ene navnet er det andre uten et mellomnavn.
+ * «Ken Henry Johnsen» og «Kim André Johnsen» er to dommere, og skal forbli det.
+ */
+export function sameNameWrittenDifferently(a: string, b: string): boolean {
+  const norm = (value: string) => foldNordic(value).replace(/[-.]/g, " ").replace(/\s+/g, " ").trim();
+  const left = norm(a);
+  const right = norm(b);
+  if (left === right) return true;
+  if (editDistance(left, right) <= 2) return true;
+  const leftTokens = left.split(" ");
+  const rightTokens = right.split(" ");
+  const [short, long] = leftTokens.length <= rightTokens.length ? [leftTokens, rightTokens] : [rightTokens, leftTokens];
+  return short.length >= 2
+    && short[0] === long[0]
+    && short[short.length - 1] === long[long.length - 1]
+    && short.every((token) => long.includes(token));
+}
+
+/** Leverandøren som står oppført for feltet i dag, om noen gjør det. */
+function providerOf(target: ArchiveMatch, field: string): string | undefined {
+  return [...target.providers].reverse().find((entry) => entry.fields.includes(field))?.providerId;
+}
+
+/**
+ * Hva som kan fylles i én kamp, og hva som spriker.
+ *
+ * `source` er navnet som står i avviksmeldingene: «RSSSF», «Wikipedia».
+ */
+export function planEnrichment(
+  archive: Archive,
+  target: ArchiveMatch,
+  facts: MatchFacts,
+  url: string,
+  source: string,
+  report: EnrichmentReport,
+  providerId?: string,
+): PlannedEnrichment | undefined {
+  const fields: string[] = [];
+  const conflictFields: string[] = [];
+  const steps: ((match: ArchiveMatch) => void)[] = [];
+  const label = target.id;
+
+  // Fører uenigheten på kampen når vi vet hvem som sa det som står der. Uten
+  // det ville konflikten hatt en verdi uten kilde, og da er den ikke
+  // etterprøvbar. Kommer en tredje kilde med en tredje verdi, legges den til
+  // konflikten som finnes.
+  const recordConflict = (field: string, existing: string | number, incoming: string | number): void => {
+    const owner = providerOf(target, field);
+    if (!providerId || !owner || owner === providerId) return;
+    const open = target.conflicts.find((entry) => entry.field === field && entry.decision === "unresolved");
+    if (open?.values.some((entry) => entry.value === incoming)) return;
+    conflictFields.push(field);
+    steps.push((match) => {
+      const current = match.conflicts.find((entry) => entry.field === field && entry.decision === "unresolved");
+      if (current) {
+        current.values.push({ value: incoming, providerId });
+        return;
+      }
+      match.conflicts.push({
+        field,
+        values: [{ value: existing, providerId: owner }, { value: incoming, providerId }],
+        resolved: false,
+        decision: "unresolved",
+        locked: false,
+        note: "Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.",
+      });
+    });
+  };
+
+  if (facts.homeHalfTime !== undefined && facts.awayHalfTime !== undefined) {
+    const home = facts.homeHalfTime;
+    const away = facts.awayHalfTime;
+    if (target.home.halfTimeScore === null && target.away.halfTimeScore === null) {
+      fields.push("home.halfTimeScore", "away.halfTimeScore");
+      steps.push((match) => { match.home.halfTimeScore = home; match.away.halfTimeScore = away; });
+    } else if (target.home.halfTimeScore !== home || target.away.halfTimeScore !== away) {
+      report.conflicts.push(
+        `${label}: pause ${target.home.halfTimeScore}-${target.away.halfTimeScore} i arkivet, ${home}-${away} hos ${source}`,
+      );
+    }
+  }
+
+  if (facts.venue) {
+    const venueId = resolveVenue(archive, facts.venue);
+    if (!venueId) {
+      if (target.venueId === undefined) {
+        report.unknownVenues.set(facts.venue, (report.unknownVenues.get(facts.venue) ?? 0) + 1);
+      }
+    } else if (target.venueId === undefined) {
+      fields.push("venueId");
+      steps.push((match) => { match.venueId = venueId; });
+    } else if (target.venueId !== venueId) {
+      report.conflicts.push(`${label}: bane ${target.venueId} i arkivet, ${venueId} («${facts.venue}») hos ${source}`);
+    }
+  }
+
+  if (facts.attendance !== undefined) {
+    const attendance = facts.attendance;
+    if (target.attendance === undefined) {
+      fields.push("attendance");
+      steps.push((match) => { match.attendance = attendance; });
+    } else if (target.attendance !== attendance) {
+      report.conflicts.push(`${label}: tilskuere ${target.attendance} i arkivet, ${attendance} hos ${source}`);
+      recordConflict("attendance", target.attendance, attendance);
+    }
+  }
+
+  if (facts.referee) {
+    const referee = facts.referee;
+    if (target.referee === undefined) {
+      fields.push("referee");
+      steps.push((match) => { match.referee = referee; });
+    } else if (target.referee !== referee) {
+      // «Doevle» og «Døvle» er samme mann. Kilder som ikke har æ, ø og å skriver
+      // dem ut, og det er en skrivemåte å rette, ikke en uenighet om hvem som dømte.
+      if (sameNameWrittenDifferently(target.referee, referee)) {
+        report.spellings.push(`${label}: dommer «${target.referee}» i arkivet, «${referee}» hos ${source}`);
+      } else {
+        report.conflicts.push(`${label}: dommer «${target.referee}» i arkivet, «${referee}» hos ${source}`);
+        recordConflict("referee", target.referee, referee);
+      }
+    }
+  }
+
+  // Hendelser føres bare inn i en kamp som ikke har noen. Har kampen hendelser
+  // fra en annen kilde, er de rikere (bytter, kort, minutt), og to lister som
+  // nesten er like er verre enn én.
+  if (target.events.length === 0 && facts.events && facts.events.length > 0) {
+    const events = facts.events;
+    fields.push("events");
+    steps.push((match) => { match.events = events; });
+  }
+
+  if (fields.length === 0 && conflictFields.length === 0) return undefined;
+  return { match: target, url, fields, conflictFields, apply: (match) => { for (const step of steps) step(match); } };
+}
+
+/** Skriver planen, med kilden ført for akkurat feltene den fylte. */
+export async function writeEnrichments(
+  root: string,
+  planned: PlannedEnrichment[],
+  provider: { providerId: string; retrievedAt: string; note: string },
+): Promise<void> {
+  for (const entry of planned) {
+    const { file, ...value } = structuredClone(entry.match);
+    entry.apply(value as ArchiveMatch);
+    (value as Match).providers.push({
+      providerId: provider.providerId,
+      url: entry.url,
+      retrievedAt: provider.retrievedAt,
+      fields: entry.fields,
+      note: entry.fields.length > 0
+        ? provider.note
+        : "Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.",
+    });
+    // Gjennom skjemaet før skriving: det validerer, og det legger de nye feltene
+    // der kampfilene ellers har dem. Uten det havner bane og tilskuertall
+    // nederst i fila, etter `manual`.
+    const ordered = matchSchema.parse(value);
+    await writeFile(resolve(root, file), stringify(ordered, { lineWidth: 0, defaultStringType: "PLAIN" }), "utf8");
+  }
+}
+
+/** Tellinger til kjøringsrapporten, like for alle kilder. */
+export function summarize(planned: PlannedEnrichment[]): Record<string, number> {
+  const count = (field: string) => planned.filter((entry) => entry.fields.includes(field)).length;
+  return {
+    kamperSomEndres: planned.length,
+    konflikterFørt: planned.reduce((total, entry) => total + entry.conflictFields.length, 0),
+    pause: count("home.halfTimeScore"),
+    bane: count("venueId"),
+    tilskuere: count("attendance"),
+    dommer: count("referee"),
+    målhendelser: count("events"),
+  };
+}

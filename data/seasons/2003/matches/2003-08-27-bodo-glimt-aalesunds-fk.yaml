@@ -9,13 +9,27 @@ competition:
 home:
   clubId: bodo-glimt
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aspmyra-stadion
 neutralVenue: false
-events: []
+attendance: 4853
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: André Hanssen
+  - minute: 42
+    type: goal
+    team: home
+    player: Christian Berg
+  - minute: 85
+    type: penalty_goal
+    team: home
+    player: Runar Berg
 externalReports: []
 providers:
   - providerId: rsssf
@@ -30,6 +44,16 @@ providers:
       - home.score
       - away.score
       - competition.stage
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/qcup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "15"
@@ -39,7 +63,10 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
   - sourceId: sunnmore-fotballkrets-arsrapport-2003
     page: "12"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

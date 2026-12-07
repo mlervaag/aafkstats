@@ -10,13 +10,26 @@ competition:
 home:
   clubId: lov-ham
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 291
+events:
+  - minute: 23
+    type: goal
+    team: away
+    player: Haraldur Gudmundson
+  - minute: 29
+    type: goal
+    team: home
+    player: Gjermund B. Hansen
+  - minute: 84
+    type: goal
+    team: away
+    player: Trond Fredriksen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,10 +44,22 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2006/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2006
     page: "19"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

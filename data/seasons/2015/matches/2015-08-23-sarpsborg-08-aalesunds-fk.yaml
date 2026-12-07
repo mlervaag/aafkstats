@@ -19,6 +19,7 @@ away:
 venueId: sarpsborg-stadion
 neutralVenue: false
 attendance: 3533
+referee: Tore Hansen
 events:
   - minute: 10
     type: goal
@@ -158,6 +159,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2015/21s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

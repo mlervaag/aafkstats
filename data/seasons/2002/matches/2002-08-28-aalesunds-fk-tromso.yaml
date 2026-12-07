@@ -9,16 +9,25 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: tromso
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 97
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 108
+    type: goal
+    team: home
+    player: Eirik Hoseth
 externalReports: []
 providers:
   - providerId: rsssf
@@ -34,6 +43,15 @@ providers:
       - away.score
       - competition.stage
       - extraTime
+  - providerId: rsssf
+    url: http://www.rsssf.no/2002/qcup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "15"

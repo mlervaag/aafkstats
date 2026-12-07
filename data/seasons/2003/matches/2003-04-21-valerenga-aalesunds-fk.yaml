@@ -10,13 +10,31 @@ competition:
 home:
   clubId: valerenga
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 7971
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 62
+    type: goal
+    team: home
+    player: Pa-Modou Kah
+  - minute: 68
+    type: goal
+    team: home
+    player: Kristen Viikmäe
+  - minute: 82
+    type: goal
+    team: home
+    player: David Hanssen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +49,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

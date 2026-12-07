@@ -10,13 +10,20 @@ competition:
 home:
   clubId: sandefjord
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: komplett-no-arena
 neutralVenue: false
-events: []
+attendance: 4604
+referee: Svein Erik Edvardsen
+events:
+  - minute: 58
+    type: goal
+    team: away
+    player: Diego Silva
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +38,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/8s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

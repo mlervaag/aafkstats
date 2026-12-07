@@ -18,6 +18,8 @@ away:
   halfTimeScore: 2
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 8362
+referee: Svein Oddvar Moen
 events:
   - minute: 6
     type: goal
@@ -153,6 +155,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2013/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

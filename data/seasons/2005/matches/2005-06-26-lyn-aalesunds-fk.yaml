@@ -15,7 +15,10 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: ullevaal
 neutralVenue: false
+attendance: 4475
+referee: Svein Oddvar Moen
 events: []
 externalReports: []
 providers:
@@ -31,6 +34,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/12s
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

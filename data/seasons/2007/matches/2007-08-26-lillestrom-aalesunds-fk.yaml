@@ -10,13 +10,43 @@ competition:
 home:
   clubId: lillestrom
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 9232
+referee: Espen Berntsen
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 20
+    type: goal
+    team: home
+    player: Shane Stefanutto
+  - minute: 40
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 45
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 46
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 68
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 75
+    type: goal
+    team: home
+    player: Karim Essediri
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,8 +61,34 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/18s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2007&oldid=152149853
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Espen Berntsen
+        providerId: rsssf
+      - value: Kjell Alseth
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2007-premier-2007-08-26-lillestrom-aalesunds-fk

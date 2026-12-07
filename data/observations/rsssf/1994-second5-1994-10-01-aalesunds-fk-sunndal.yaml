@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-10-01-aalesunds-fk-sunndal
+matchId: 1994-10-01-aalesunds-fk-sunndal
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:42f49ff145e6dd7f3fac04f8a06e64dad5d11a0c4fd72def1a6fb20da88011e5
+raw:
+  externalId: 1994-second5-1994-10-01-aalesunds-fk-sunndal
+  date: 1994-10-01
+  status: played
+  home: Aalesunds FK
+  homeId: aalesunds
+  away: Sunndal
+  awayId: sunndal
+  homeScore: 6
+  awayScore: 0
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 22
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-10-01
+  status: played
+  home.clubId: aalesunds-fk
+  away.clubId: sunndal
+  home.score: 6
+  away.score: 0
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 22
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

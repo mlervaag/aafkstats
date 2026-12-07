@@ -10,13 +10,27 @@ competition:
 home:
   clubId: sandefjord
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 4722
+referee: Roy Helge Olsen
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Fredrik Thorsen
+  - minute: 65
+    type: goal
+    team: home
+    player: Samuel Isaksen
+  - minute: 87
+    type: goal
+    team: home
+    player: Tommy Knarvik
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +45,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -128,6 +128,29 @@ export function finalTable(text: string): RawTableRow[] | undefined {
 }
 
 /**
+ * Sluttabellen for avdelingen et bestemt lag spilte i.
+ *
+ * Fra 1963 til 1990 trykker RSSSF alle avdelingene på nivå 2 og 3 på samme
+ * side, og alle har like mange kamper. `finalTable` tar da den første, som er
+ * avdeling A. For 1980, 1981, 1984 og 1988 var det feil avdeling, og kjøringen
+ * stoppet med rette på at AaFK ikke sto i tabellen.
+ *
+ * Her velges blokkene laget faktisk står i, og blant dem den med flest kamper
+ * — samme regel som over, så en halvveistabell fortsatt taper mot sluttabellen.
+ * `matches` avgjør hva som er samme lag; kallet eier navnenormaliseringen.
+ */
+export function finalTableFor(
+  text: string,
+  matches: (name: string) => boolean,
+): RawTableRow[] | undefined {
+  const blocks = parseTableBlocks(text).filter((block) => block.some((row) => matches(row.name)));
+  if (blocks.length === 0) return undefined;
+  const depth = (block: RawTableRow[]) => Math.max(...block.map((row) => row.played));
+  const deepest = Math.max(...blocks.map(depth));
+  return blocks.find((block) => depth(block) === deepest);
+}
+
+/**
  * Hva statusteksten betyr.
  *
  * RSSSF skriver den i fritekst og med varianter per årgang: «Promotion

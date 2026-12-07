@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: stromsgodset
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 9686
+referee: Terje Hauge
+events:
+  - minute: 7
+    type: penalty_goal
+    team: home
+    player: Diego Silva
+  - minute: 27
+    type: goal
+    team: away
+    player: Peter Kovacs
+  - minute: 56
+    type: goal
+    team: away
+    player: Øyvind Leonhardsen
+  - minute: 68
+    type: goal
+    team: home
+    player: Benjamin Kibebe
+  - minute: 90
+    type: goal
+    team: home
+    player: Jeffey Aubynn
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

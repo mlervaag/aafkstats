@@ -19,6 +19,7 @@ away:
 venueId: haugesund-stadion
 neutralVenue: false
 attendance: 4668
+referee: Martin Lundby
 events:
   - minute: 17
     type: substitution
@@ -165,6 +166,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2015/19s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 2010-cup-2010-05-13-volda-aalesunds-fk
+matchId: 2010-05-13-volda-aalesunds-fk
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:9a403bc3aea1d611e9bb3fc7ea1eb44fcb9392916d1ed261d3dd1a6e4d40c2df
+raw:
+  externalId: 2010-cup-2010-05-13-volda-aalesunds-fk
+  date: 2010-05-13
+  status: played
+  home: Volda
+  homeId: volda
+  away: Aalesunds FK
+  awayId: aalesunds
+  homeScore: 0
+  awayScore: 1
+  competition: Cup
+  competitionId: Cup
+  season: 2010
+  round: 1
+  url: http://www.rsssf.no/2010/Cup.html
+normalized:
+  date: 2010-05-13
+  status: played
+  home.clubId: volda
+  away.clubId: aalesunds-fk
+  home.score: 0
+  away.score: 1
+  competition.id: nm
+  competition.season: 2010
+  competition.round: 1
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

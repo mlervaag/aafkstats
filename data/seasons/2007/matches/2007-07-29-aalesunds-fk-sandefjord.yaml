@@ -10,13 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sandefjord
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10545
+referee: Tom Harald Hagen
+events:
+  - minute: 39
+    type: goal
+    team: away
+    player: Adriano Munoz
+  - minute: 71
+    type: goal
+    team: home
+    player: Jonathan Parr
+  - minute: 78
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 86
+    type: goal
+    team: home
+    player: Haraldur Gudmundsson
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Gustave Bahoken
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +54,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/15s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

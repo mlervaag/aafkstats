@@ -9,13 +9,23 @@ competition:
 home:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 11301
+events:
+  - minute: 67
+    type: goal
+    team: home
+    player: Tobias Grahn
+  - minute: 84
+    type: goal
+    team: home
+    player: Pa-Modou Kah
 externalReports: []
 providers:
   - providerId: rsssf
@@ -30,6 +40,16 @@ providers:
       - home.score
       - away.score
       - competition.stage
+  - providerId: rsssf
+    url: http://www.rsssf.no/2002/scup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "56"

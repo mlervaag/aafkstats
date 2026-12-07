@@ -10,13 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: stabaek
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 10483
+referee: Kristoffer Helgerud
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 34
+    type: goal
+    team: away
+    player: Mikkel Diskerud
+  - minute: 55
+    type: goal
+    team: home
+    player: Magnus Sylling Olsen
+  - minute: 90
+    type: goal
+    team: away
+    player: Pontus Farnerud
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +50,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []
