@@ -44,7 +44,44 @@ events:
     type: goal
     team: home
     player: Veigar Pall Gunnarsson
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Morten M. Skjønsberg
+      - Mike Kjølø
+      - Pontus Segerström
+      - Tom Stenvoll
+      - Christian Keller
+      - Somen A. Tchoyi
+      - Henning Hauger
+      - Alanzinho
+      - Daniel Nannskog
+      - Veigar Pall Gunnarsson
+    subs:
+      - Espen Olsen
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Jeffrey Aubynn
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Håvard Sakariassen
+      - Diego Silva
+    subs:
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+      - Denis Selimovic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a5e7c79f5b7b0304b6ae7cf17b9eff1a?page=18
+    date: 2007-10-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -69,6 +106,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5e7c79f5b7b0304b6ae7cf17b9eff1a?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-10-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

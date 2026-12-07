@@ -47,7 +47,29 @@ events:
     type: goal
     team: home
     player: Karim Essediri
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Otto Fredriksson
+      - Anders Rambekk
+      - Frode Kippe
+      - Pål Steffen Andresen
+      - Shane Stefanutto
+      - Espen Søgård
+      - Khaled Mouelhi
+      - Simen Brenne
+      - Olivier Occean
+      - Arild Sundgot
+      - Magnus Myklebust
+    subs:
+      - Dan Anton Johansen
+      - Pål Strand
+      - Karim Essediri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b21175f5d8f66a6cd512aab94cf05951?page=21
+    date: 2007-08-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -76,6 +98,13 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b21175f5d8f66a6cd512aab94cf05951?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-08-27, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

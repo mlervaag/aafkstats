@@ -38,7 +38,45 @@ events:
     type: penalty_goal
     team: home
     player: Johnny Nerbø
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Tore Sørheim
+      - Bård Sjøberg
+      - Knut Arne Grimstad
+      - Jan Fredrik Bjørntvedt
+      - Lars Johan Holsvik
+      - Anders Heggen
+      - Johnny Nerbø
+      - Atle Driveklepp
+      - Espen Viddal
+      - Cato Ryste
+      - Kim Bjørge
+    subs:
+      - Kjetil Kalvatn
+      - Vegard Opsahl
+      - Øystein Skare
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Joakim Alexandersson
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Amund Skiri
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+    subs:
+      - Denis Selimovic
+      - Karl Oskar Fjørtoft
+      - Jonatan Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b0207effc7587463944a40c05503462d?page=24
+    date: 2007-06-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Cup.html
@@ -61,6 +99,14 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0207effc7587463944a40c05503462d?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-14, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007
     page: "20"
