@@ -32,7 +32,44 @@ events:
     type: goal
     team: away
     player: Kristofer Hæstad
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Rune Johansen
+      - Eirik Hoseth
+      - Morten Moldskred
+      - Joakim Austnes
+    subs:
+      - Erlend Holm
+      - Christian Simonsen
+      - Jonny Hansen
+  away:
+    starters:
+      - Rune Nilsen
+      - Steinar Pedersen
+      - Atle Roar Håland
+      - Lars Martin Engedal
+      - Marius Johnsen
+      - Fredrik Strømstad
+      - Tom Berhus
+      - Kristofer Hæstad
+      - Alex Valencia
+      - Bala Garba
+      - Ben Wright
+    subs:
+      - Glenn Andersen
+      - Kai Risholt
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/551edbc4f6747d9d6c5d2c361151f083?page=21
+    date: 2004-10-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -57,6 +94,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-21, side 49. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/551edbc4f6747d9d6c5d2c361151f083?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-21, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

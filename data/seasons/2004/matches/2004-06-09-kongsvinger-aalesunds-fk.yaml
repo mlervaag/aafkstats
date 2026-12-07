@@ -24,6 +24,7 @@ penaltyShootout:
 venueId: gjemselund-stadion
 neutralVenue: false
 attendance: 952
+referee: Tom Henning Øvrebø
 events:
   - minute: 26
     type: goal
@@ -41,7 +42,29 @@ events:
     type: goal
     team: away
     player: Morten Moldskred
-externalReports: []
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Joakim Austnes
+      - Jonny Hansen
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4ca3b0dad46000ed147048857c799bf?page=23
+    date: 2004-06-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/Cup.html
@@ -67,6 +90,14 @@ providers:
       - attendance
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4ca3b0dad46000ed147048857c799bf?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-10, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

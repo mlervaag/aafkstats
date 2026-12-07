@@ -13,7 +13,9 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
 | 2003 | Sunnmørsposten | 31 av 31 | |
+| 2004 | Sunnmørsposten | 33 av 33 | |
 | 2005 | Sunnmørsposten | 30 av 30 | |
+| 2007 | Sunnmørsposten | 30 av 30 | |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
 `ingest:nb-facsimile-ledger`, og en ny kjøring endrer ingenting.
@@ -33,7 +35,8 @@ står avgjørelsen og begrunnelsen som en konflikt i kampfila.
   `2002-06-19-fk-haugesund-aalesunds-fk` (45+2) og `2002-10-06-aalesunds-fk-fk-haugesund`
   (90+2). Fra 2003: `2003-04-26-aalesunds-fk-sk-brann` (90+1),
   `2003-06-22-molde-fk-aalesunds-fk` (90+3 og 90+5) og `2003-08-16-aalesunds-fk-rosenborg-bk`
-  (90+1).
+  (90+1). Fra 2004: `2004-04-25-aalesunds-fk-stromsgodset` (90+2) og
+  `2004-10-24-aalesunds-fk-kongsvinger` (90+3).
 - OCR-feil i målscorerne: «Trond Fredrik Lundvigsen» er Trond Fredriksen
   (`2002-04-21-raufoss-il-aalesunds-fk`), og «Frednk Thorsen» er Fredrik Thorsen
   (`2001-07-29-aalesunds-fk-sandefjord`).
@@ -76,6 +79,10 @@ Skrivemåter der arkivet og avisa er uenige:
 - `2002-06-19-fk-haugesund-aalesunds-fk`: dommer «Thor» eller «Tor» Haaversen.
 - `2005-05-05-valerenga-aalesunds-fk`: dommer «Johnny» eller «Jonny» Ditlefsen.
 - `2005-05-18-levanger-aalesunds-fk`: dommer «Kjetil Hansen» eller «Kjetil Thorsø Hansen».
+- `2007-06-10-tromso-aalesunds-fk` og `2007-10-28-valerenga-aalesunds-fk`: arkivet har
+  dommeren som «Svein-Erik Edvardsen» og «Svein Erik Edvartsen», avisa «Svein-Erik Edvartsen»
+  begge gangene.
+- `2007-06-13-volda-aalesunds-fk`: dommer «Helge Roar Åndal» eller «Aandal».
 
 Arkivet skriver noen 2005-spillere ulikt fra kamp til kamp: «Paolo dos Santos»
 (`2005-05-29`) mot «Paulo dos Santos» ellers, «Oliver Occean» (`2005-07-31`) mot «Olivier
@@ -86,13 +93,53 @@ Tilskuere: `2001-06-10-aalesunds-fk-kjelsas` har 800 i arkivet, 703 hos avisa.
 `2001-07-15-byasen-aalesunds-fk` har 130 i arkivet, 120 hos avisa.
 `2003-10-18-aalesunds-fk-molde-fk` har 11 000 i arkivet, 9 667 hos avisa.
 
+Fra 2007. Disse må rettes i en egen PR, med unntak først:
+
+- Overtidsmål som står uten tilleggstid: `2007-06-17-aalesunds-fk-stabaek` (Hauger, 90+2),
+  `2007-07-02-rosenborg-bk-aalesunds-fk` (keeper Adin Brown, 90+4) og
+  `2007-09-17-aalesunds-fk-stromsgodset` (Aubynn, 90+3).
+- `2007-09-17-aalesunds-fk-stromsgodset`: scoreren heter «Jeffey Aubynn» i arkivet. Det er
+  Jeffrey Aubynn, som han heter i laguttaket.
+- `2007-06-13-volda-aalesunds-fk` (NM): kampen sto 0–0 etter ordinær tid, og alle fire målene
+  falt i ekstraomgangene. Arkivet har likevel `extraTime` 0–0. Arkivet har også Johnny Nerbø
+  som straffescorer i 119. minutt, men boksen viser at Nerbø ble byttet ut i 82. Boksen fører
+  ikke Voldas mål, så scoreren må finnes i en annen kilde.
+
 Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere mål),
 `2001-09-23` Kjelsås, `2002-05-20` Tollnes, `2002-06-16` Strømsgodset, `2002-07-07` Oslo Øst,
 `2002-09-08` HamKam, `2002-09-15` Åsane (54 eller 56), `2002-09-24` Skeid og
 `2002-08-28` Tromsø (97 eller 98) og `2003-10-18` Molde (straffe i 77 eller 78). Fra 2005:
 `2005-04-10` Rosenborg (57 eller 58), `2005-05-16` Molde (to mål), `2005-06-12` Lillestrøm,
-`2005-07-31` Odd, `2005-10-02` Lillestrøm og `2005-10-15` Start. Slike forskjeller er vanlige
-mellom kilder. De bør bare rettes når en tredje kilde avgjør.
+`2005-07-31` Odd, `2005-10-02` Lillestrøm og `2005-10-15` Start. Fra 2007: `2007-04-15`
+Sandefjord (alle tre), `2007-05-16` Strømsgodset, `2007-05-28` Viking (Soma 80 eller 81,
+Pimpong 81 eller 83), `2007-09-02` Lyn (tre mål) og `2007-09-30` Tromsø (tre mål). Slike
+forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde avgjør.
+
+### 2004
+
+Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
+Sunnmørsposten skiller seg fra dem i 17 av 33 kamper, oftest med ett eller to minutter. Det
+gjelder `2004-04-12` Haugesund, `2004-04-18` Skeid, `2004-04-25` Strømsgodset, `2004-05-02`
+Pors, `2004-05-09` Mandalskameratene, `2004-05-31` Vard, `2004-06-06` Sandefjord,
+`2004-06-09` Kongsvinger (NM), `2004-06-20` Hønefoss, `2004-06-27` Kongsvinger, `2004-07-04`
+Moss, `2004-08-28` Hødd, `2004-09-05` Tromsdalen, `2004-09-26` Sandefjord, `2004-10-03`
+Bryne, `2004-10-17` Hønefoss og `2004-10-31` Moss. Regelen over gjelder også her.
+
+- Målscorere: i `2004-04-12-aalesunds-fk-fk-haugesund` har arkivet Rune Wiken (32) og
+  avisa Christian Grindheim (33). I `2004-10-03-bryne-aalesunds-fk` har arkivet Austnes på
+  to mål (85 og 87), avisa Austnes i 84 og Trond Fredriksen i 88.
+- Straffe hos avisa, vanlig mål i arkivet: Theting for Skeid (`2004-04-18`, 36 eller 37),
+  Ørsal for Hødd (`2004-08-28`, 60) og Rune Johansen mot Tromsdalen (`2004-09-05`, 88
+  eller 89).
+- Tilskuere: `2004-06-20` Hønefoss har 4 447 i arkivet og 4 477 hos avisa, `2004-09-26`
+  Sandefjord 4 444 og 4 544, og `2004-10-24` Kongsvinger 4 789 og 5 046.
+- Skrivemåter i arkivet: dommer «Svein-Erik» eller «Svein Erik» Edvartsen (`2004-04-25`) og
+  «Kjell Alseth» eller «Kjell Ahlseth» (`2004-06-13`). Selvmålet i `2004-06-09` står på
+  «Kim Deinhoff», ellers heter keeperen Kim Deinoff. Arkivet har «Vegard Berg-Johansen»
+  (`2004-09-05`), «Kristian Simonsen» (`2004-09-19`) og «Jon André Fredriksen»
+  (`2004-10-31`), der avisa og de andre kampene har Vegard Berg Johansen, Christian
+  Simonsen og John André Fredriksen. Skeids scorer i `2004-04-18` heter Ånensen, Hågensen
+  eller Håkonsen.
 
 ## Andre funn
 
@@ -103,8 +150,18 @@ mellom kilder. De bør bare rettes når en tredje kilde avgjør.
   navn på baner arkivet har, for eksempel «Alfheim stadion», «Molde Stadion» og «Lerkendal
   Idrettspark». De kan få alias. Baner som virkelig mangler, opprettes for hånd. Fra 2003
   kom «Nordøy stadion», «Stryn stadion», «Åråsen stadion», «Tromsø stadion», «Stavanger
-  stadion» og «Odd stadion» til. Fra 2005 kom «Hareid stadion», «Moan gressbane» og
-  «Kristiansand stadion» til.
+  stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
+  «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
+  «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan
+  gressbane», og fra 2007 «Sykkylven kunstgras» og «Volda Stadion».
+- 2004: avisa staver flere av motstandernes spillere ulikt fra utgave til utgave, for
+  eksempel «Mikael Öhrman» og «Michael Øhrman» (Raufoss), «Engdal» og «Engedal» (Start) og
+  «Geir Ludvig» og «Geir Ludvik» Fevang (Sandefjord). Der arkivet ikke kjenner spilleren, er
+  navnet ført slik det sto i hver utgave. Det bør avklares før spillerne får egne sider.
+- `2004-10-20-aalesunds-fk-start`: boksen har Paulo dos Santos både med gult kort og med
+  rødt kort i 54. minutt. Den sier ikke om det røde kom etter to gule.
+- `2004-10-31-moss-aalesunds-fk`: målrekka gir straffen til «Anders Michelsen», men Moss
+  har bare Christian Michelsen i laguttaket. Lesingen fører Christian Michelsen, som arkivet.
 - Leselista for 2005 peker på utgaven 26. april for HamKam–AaFK. Referatet står i utgaven
   25. april. For AaFK–HamKam 3. august har lista ingen utgave. Referatet står 4. august.
 - `2005-08-07-sk-brann-aalesunds-fk`: faktaboksen ved referatet er en malboks med oppdiktede
@@ -118,12 +175,19 @@ mellom kilder. De bør bare rettes når en tredje kilde avgjør.
   `2005-09-18` Bodø/Glimt.
 - `2003-05-25-sogndal-aalesunds-fk`: Tom Henning Øvrebø ble byttet ut med Roe Vidar Lien
   fra 75. minutt. Kampfila har plass til én dommer, så byttet står bare i lesingens `note`.
+- `2007-08-26-lillestrom-aalesunds-fk` (7–0): spillerbørsen har bare ni av AaFKs startere, så
+  AaFKs lag er ikke ført. Bare Lillestrøms lag står i kampfila.
+- Navn i boksene som ser feiltrykte ut, men som ikke kunne kontrolleres, står slik avisa
+  trykte dem: «Cirian Martyn» (Fredrikstad, `2007-04-22`) og «Olof Hvidèn Watson» (Odd,
+  `2007-04-29`). Skrivemåter som veksler i avisa, er samlet i lesingens `names`.
 - Kampene fra 2001 og 2002 der et mål mangler minutt (`2001-04-22` Sandefjord og
   `2001-05-09` Spjelkavik), har fortsatt ingen hendelser. Minuttet må finnes i en annen kilde.
 
 ## Gjenstår
 
-1. Sunnmørsposten 2004 og 2006–2009, sesong for sesong, med samme løype. Søket i NB gir utgave, side
+1. Sunnmørsposten 2006, 2008 og 2009, sesong for sesong, med samme løype. Oppdraget
+   for en agent som leser en sesong parallelt med andre, står i
+   [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.
 2. Sunnmørsposten før 2000. Køen i `data/discovery/newspaper-enrichment-status.yaml` viser
    hvilke kamper som mangler referat.

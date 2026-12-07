@@ -32,7 +32,46 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Kenneth Høie
+      - Kristoffer Paulsen
+      - Atle Roar Håland
+      - Ygor Marciel Santiago
+      - Lars Martin Engedal
+      - Johannes Thor Hardarson
+      - Fredrik Strømstad
+      - Kristofer Hæstad
+      - Morten Hæstad
+      - Ben Wright
+      - Espen Børufsen
+    subs:
+      - Bruno Silva da Costa
+      - Jesper Mathisen
+      - Aram Kahlili
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Amund Skiri
+      - Magnus Kihlberg
+      - Jeffrey Aubynn
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Karl Oskar Fjørtoft
+      - Lasse Olsen
+      - Trond Fredriksen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dddf09848ad38c92d41eb495209aa079?page=22
+    date: 2007-07-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -57,6 +96,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dddf09848ad38c92d41eb495209aa079?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-07-23, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

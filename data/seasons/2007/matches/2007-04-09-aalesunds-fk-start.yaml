@@ -44,7 +44,46 @@ events:
     type: goal
     team: away
     player: Kristofer Hæstad
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Dag Roar Ørsal
+      - Magnus Kihlberg
+      - Karl Oskar Fjørtoft
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+      - Joakim Austnes
+    subs:
+      - Erlend Holm
+      - Jonathan Parr
+      - Trond Fredriksen
+  away:
+    formation: 4-3-3
+    starters:
+      - Rune Nilssen
+      - Steinar Pedersen
+      - Atle Roar Håland
+      - Ygor Marciel Santiago
+      - Kristoffer Paulsen
+      - Fredrik Strømstad
+      - Anthony Annan
+      - Kristofer Hæstad
+      - Alex Valencia
+      - Stefan Bärlin
+      - Espen Børufsen
+    subs:
+      - Bjarte Lunde Aarsheim
+      - Morten Hæstad
+      - Ben Wright
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/da3c1d3d5e23c9441549fb1fee3dc82c?page=18
+    date: 2007-04-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -69,6 +108,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/da3c1d3d5e23c9441549fb1fee3dc82c?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-04-10, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

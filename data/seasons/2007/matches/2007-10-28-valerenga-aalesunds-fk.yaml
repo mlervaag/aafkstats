@@ -32,7 +32,42 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-1-2
+    starters:
+      - Arni Gautur Arason
+      - Jarl André Storbæk
+      - Kjetil Wæhler
+      - Dan Thomassen
+      - Allan Jepsen
+      - Sebastian Mila
+      - Freddy dos Santos
+      - Bojan Zajic
+      - Christian Grindheim
+      - Morten Berre
+      - Daniel Fredheim Holm
+    subs:
+      - Alexander Mathisen
+  away:
+    starters:
+      - Adin Brown
+      - Jonathan Parr
+      - Benjamin Kibebe
+      - Enar Jääger
+      - Gustave Bahoken
+      - Erlend Holm
+      - Trond Fredriksen
+      - Håvard Sakariassen
+      - Jeffrey Aubynn
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a4d90985ec2ef6fbfceb3e5148d8bd80?page=21
+    date: 2007-10-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -57,6 +92,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4d90985ec2ef6fbfceb3e5148d8bd80?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-10-29, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

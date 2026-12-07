@@ -40,7 +40,45 @@ events:
     type: goal
     team: away
     player: Sigurd Rushfeldt
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Amund Skiri
+      - Benjamin Kibebe
+      - Mattias Nylund
+      - Jeffrey Aubynn
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Håvard Sakariassen
+      - Jonathan Parr
+      - Denis Selimovic
+  away:
+    formation: 4-4-2
+    starters:
+      - Sead Ramovic
+      - Tore Reginiussen
+      - Douglas Sequeira
+      - Christian Steen
+      - Hans Åge Yndestad
+      - Martin Knudsen
+      - Lars Iver Strand
+      - Helge Haugen
+      - Joel Lindpere
+      - Sigurd Rushfeldt
+      - Morten Moldskred
+    subs:
+      - Yngvar Håkonsen
+      - Roger Risholt
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/02b543f27c5f838cc41bea318d5bda05?page=16
+    date: 2007-10-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -65,6 +103,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/02b543f27c5f838cc41bea318d5bda05?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-10-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

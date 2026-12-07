@@ -27,7 +27,44 @@ events:
     type: goal
     team: home
     player: Samuel Isaksen
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Espen Bugge Pettersen
+      - Thomas Eftedal
+      - Jan Fredrik Bjørntvedt
+      - Andreas Augustsson
+      - Trym Bergman
+      - Geir Ludvig Fevang
+      - Frode Fredriksen
+      - Magne Sturød
+      - Samuel Isaksen
+      - Tom Helge Jacobsen
+      - Fredrik Thorsen
+    subs:
+      - Jon Midttun Lie
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Adam Skumawitz
+      - Joakim Austnes
+      - Jonny Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/89b288b3e6d9469f87d3ab85561bee7c?page=16
+    date: 2004-06-07
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -51,6 +88,14 @@ providers:
       - referee
       - events
     note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-07, side 34. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89b288b3e6d9469f87d3ab85561bee7c?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-07, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
