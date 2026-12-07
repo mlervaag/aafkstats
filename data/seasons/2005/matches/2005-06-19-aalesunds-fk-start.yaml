@@ -32,7 +32,46 @@ events:
     type: goal
     team: away
     player: Kai Risholt
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Marius Aam
+      - Erlend Holm
+      - Frode Fagermo
+      - Karl Oskar Fjørtoft
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Abdoulaye M'Baye
+  away:
+    formation: 4-3-3
+    starters:
+      - Rune Nilssen
+      - Steinar Pedersen
+      - Lars Martin Engedal
+      - Bård Borgersen
+      - Marius Johnsen
+      - Fredrik Strømstad
+      - Kristofer Hæstad
+      - Johannes Hardarson
+      - Alex Valencia
+      - Stefan Bärlin
+      - Jon Midttun Lie
+    subs:
+      - Ben Wright
+      - Kai Risholt
+      - Tom Berhus
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7bd9d2b9606bd6c1492f27af03222566?page=18
+    date: 2005-06-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -62,6 +101,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7bd9d2b9606bd6c1492f27af03222566?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-06-20, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
