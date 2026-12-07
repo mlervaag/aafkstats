@@ -157,9 +157,11 @@ Bryne (83, 84 eller 85). Regelen over gjelder også her.
   Arkivet kjenner bare Joakim Austnes. I Åsane-kampen er navnet ført slik avisa trykte det.
   Det bør avklares om det er samme spiller.
 - Banene som ikke finnes i arkivet, er listet av kommandoen. Flere av dem er trolig andre
-  navn på baner arkivet har, for eksempel «Alfheim stadion», «Molde Stadion» og «Lerkendal
-  Idrettspark». De kan få alias. Baner som virkelig mangler, opprettes for hånd. Fra 2003
-  kom «Nordøy stadion», «Stryn stadion», «Åråsen stadion», «Tromsø stadion», «Stavanger
+  navn på baner arkivet har, for eksempel «Molde Stadion» og «Lerkendal Idrettspark». De kan
+  få alias. Baner som virkelig mangler, opprettes for hånd. «Alfheim stadion» og «Åråsen
+  stadion» ble alias i #319, og de seks kampene der avisa oppga en av dem (`2002-10-19`,
+  `2003-06-01`, `2005-06-12`, `2005-08-28`, `2007-06-10` og `2007-07-25`), har fått bane fra
+  lesingen. Fra 2003 kom «Nordøy stadion», «Stryn stadion», «Tromsø stadion», «Stavanger
   stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
   «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
   «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan

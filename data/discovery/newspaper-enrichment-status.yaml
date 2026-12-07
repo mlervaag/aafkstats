@@ -38,7 +38,7 @@ totals:
   residualWeakCandidate: 19
   lineups: 727
   goalscorers: 978
-  arenas: 941
+  arenas: 943
   attendances: 983
   referees: 888
   halfTimeScores: 1154
@@ -47,7 +47,7 @@ totals:
   newPlayers: 4452
   newGoalscorers: 0
   newEvents: 363
-  newArenas: 119
+  newArenas: 125
   newAttendances: 216
   newReferees: 151
   newHalfTimeScores: 216
@@ -3208,7 +3208,7 @@ seasons:
     newPlayers: 838
     newGoalscorers: 0
     newEvents: 77
-    newArenas: 11
+    newArenas: 12
     newAttendances: 13
     newReferees: 12
     newHalfTimeScores: 10
@@ -3248,7 +3248,7 @@ seasons:
     newPlayers: 820
     newGoalscorers: 0
     newEvents: 13
-    newArenas: 0
+    newArenas: 1
     newAttendances: 2
     newReferees: 31
     newHalfTimeScores: 2
@@ -3319,7 +3319,7 @@ seasons:
     residualWeakCandidate: 0
     lineups: 29
     goalscorers: 27
-    arenas: 25
+    arenas: 27
     attendances: 30
     referees: 30
     halfTimeScores: 27
@@ -3328,7 +3328,7 @@ seasons:
     newPlayers: 774
     newGoalscorers: 0
     newEvents: 14
-    newArenas: 0
+    newArenas: 2
     newAttendances: 0
     newReferees: 1
     newHalfTimeScores: 2
@@ -3408,7 +3408,7 @@ seasons:
     newPlayers: 776
     newGoalscorers: 0
     newEvents: 5
-    newArenas: 0
+    newArenas: 2
     newAttendances: 0
     newReferees: 0
     newHalfTimeScores: 1
@@ -44691,6 +44691,7 @@ entries:
       genres:
         - match_report
       fieldsAdded:
+        - venueId
         - lineups.home
         - lineups.away
         - externalReports
@@ -45307,6 +45308,7 @@ entries:
       genres:
         - match_report
       fieldsAdded:
+        - venueId
         - referee
         - lineups.home
         - lineups.away
@@ -48620,7 +48622,7 @@ entries:
     conflictCandidate: false
     lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -48643,6 +48645,7 @@ entries:
       genres:
         - match_report
       fieldsAdded:
+        - venueId
         - lineups.home
         - lineups.away
         - externalReports
@@ -49171,7 +49174,7 @@ entries:
     conflictCandidate: false
     lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -49194,6 +49197,7 @@ entries:
       genres:
         - match_report
       fieldsAdded:
+        - venueId
         - lineups.home
         - lineups.away
         - externalReports
@@ -50862,6 +50866,7 @@ entries:
       genres:
         - match_report
       fieldsAdded:
+        - venueId
         - lineups.home
         - lineups.away
         - externalReports
@@ -51261,6 +51266,7 @@ entries:
       genres:
         - match_report
       fieldsAdded:
+        - venueId
         - lineups.home
         - lineups.away
         - externalReports
