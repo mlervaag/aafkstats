@@ -32,7 +32,44 @@ events:
     type: goal
     team: away
     player: Veigar Pall Gunnarsson
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås
+      - Daniel Arnefjord
+      - Haraldur Gudmundsson
+      - Denis Selimovic
+      - Karl Oskar Fjørtoft
+      - Khari Stephenson
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Peter Orry Larsen
+      - Trond Fredriksen
+  away:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Christian Keller
+      - Morten M. Skjønsberg
+      - Mike Kjølø
+      - Bjørnar Holmvik
+      - Johan Andersson
+      - Anthony Annan
+      - Pontus Farnerud
+      - Alanzinho
+      - Veigar Pall Gunnarsson
+      - Daniel Nannskog
+    subs:
+      - Tom Stenvoll
+      - Henning Hauger
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/22908619217dc783d62d2fa66d71807a?page=18
+    date: 2008-08-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -57,6 +94,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22908619217dc783d62d2fa66d71807a?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-08-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

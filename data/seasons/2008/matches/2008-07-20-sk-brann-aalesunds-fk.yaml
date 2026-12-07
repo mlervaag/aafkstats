@@ -32,7 +32,46 @@ events:
     type: goal
     team: home
     player: Jan Gunnar Solli
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Håkon Opdal
+      - Bjørn Dahl
+      - Azar Karadas
+      - Olafur Örn Bjarnason
+      - Erlend Hanstveit
+      - Jan Gunnar Solli
+      - Eirik Bakke
+      - Hassan El Fakiri
+      - Petter Vaagan Moen
+      - Njogu Demba-Nyrén
+      - Robbie Winters
+    subs:
+      - Gylfi Einarsson
+      - Erik Huseklepp
+      - Kristjan Örn Sigurdsson
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Jonatan Tollås
+      - Erlend Holm
+      - Trond Fredriksen
+      - Johan Arneng
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Lasse Olsen
+      - Peter Orry Larsen
+      - Pat Noonan
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fd95b5d7e3913bb140db1147512e1bb1?page=15
+    date: 2008-07-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -62,6 +101,14 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fd95b5d7e3913bb140db1147512e1bb1?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-21, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

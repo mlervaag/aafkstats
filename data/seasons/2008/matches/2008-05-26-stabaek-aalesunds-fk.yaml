@@ -32,7 +32,45 @@ events:
     type: goal
     team: away
     player: Jonathan Parr
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Jon Inge Høiland
+      - Morten M. Skjønsberg
+      - Pontus Segerström
+      - Bjørnar Holmvik
+      - Christian Keller
+      - Somen A. Tchoyi
+      - Anthony Annan
+      - Alanzinho
+      - Daniel Nannskog
+      - Veigar Pall Gunnarsson
+    subs:
+      - Johan Andersson
+      - Henning Hauger
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Amund Skiri
+      - Benjamin Kibebe
+      - Erlend Holm
+      - Alexander Mathisen
+      - Johan Arneng
+      - Trond Fredriksen
+      - Jonathan Parr
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Lasse Olsen
+      - Peter Orry Larsen
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8c550d66c4f9da01629462853ae25184?page=20
+    date: 2008-05-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -57,6 +95,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8c550d66c4f9da01629462853ae25184?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-05-27, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

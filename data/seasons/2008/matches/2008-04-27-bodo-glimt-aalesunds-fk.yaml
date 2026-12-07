@@ -32,7 +32,45 @@ events:
     type: goal
     team: away
     player: Diego Silva
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Pavel Londak
+      - Mounir Hamoud
+      - Alo Bärengrub
+      - Per Verner Rønning
+      - Willis Forko
+      - Runar Berg
+      - Christian Berg
+      - Birkir Bjarnason
+      - Jan-Derek Sørensen
+      - Thiago Martins
+      - Trond Olsen
+    subs:
+      - Thomas Rønning
+      - Stig Johansen
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Amund Skiri
+      - Benjamin Kibebe
+      - Erlend Holm
+      - Alexander Mathisen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Razak Pimpong
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Pat Noonan
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0bc436e9f4fa16ea8532fc0c9ddec9f0?page=18
+    date: 2008-04-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -57,6 +95,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0bc436e9f4fa16ea8532fc0c9ddec9f0?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-04-28, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

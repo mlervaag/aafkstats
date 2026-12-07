@@ -24,7 +24,46 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Nenad Novakovic
+      - Jonathan Parr
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Lasse Olsen
+      - Johan Arneng
+      - Amund Skiri
+      - Trond Fredriksen
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Khari Stephenson
+      - Alexander Mathisen
+      - Peter Orry Larsen
+  away:
+    formation: 4-3-3
+    starters:
+      - Pavel Londak
+      - Mounir Hamoud
+      - Stian Theting
+      - Alo Bärengrub
+      - Ruben Imingen
+      - Runar Berg
+      - Thomas Rønning
+      - Birkir Bjarnason
+      - Jan Derek Sørensen
+      - Thiago Martins
+      - Trond Olsen
+    subs:
+      - Håvard Zakariassen
+      - Olav Raastad
+      - Robert Vikestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/22d431e7a26d979cb876632d0fa4266d?page=19
+    date: 2008-10-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -49,6 +88,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22d431e7a26d979cb876632d0fa4266d?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-10-20, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

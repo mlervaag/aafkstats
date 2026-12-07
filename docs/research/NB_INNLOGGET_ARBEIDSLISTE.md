@@ -15,6 +15,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2003 | Sunnmørsposten | 31 av 31 | |
 | 2004 | Sunnmørsposten | 33 av 33 | |
 | 2007 | Sunnmørsposten | 30 av 30 | |
+| 2008 | Sunnmørsposten | 31 av 32 | Tromsø–AaFK 24. august er ikke lest ennå |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
 `ingest:nb-facsimile-ledger`, og en ny kjøring endrer ingenting.
@@ -122,6 +123,34 @@ Bryne, `2004-10-17` Hønefoss og `2004-10-31` Moss. Regelen over gjelder også h
   Simonsen og John André Fredriksen. Skeids scorer i `2004-04-18` heter Ånensen, Hågensen
   eller Håkonsen.
 
+### 2008
+
+Disse må rettes i en egen PR, med unntak først, som funnene fra 2007:
+
+- Overtidsmål som står uten tilleggstid: `2008-04-05-aalesunds-fk-sk-brann` (Selimovic,
+  90+3), `2008-07-09-hodd-aalesunds-fk` (Aarøy, 90+2), `2008-07-12-aalesunds-fk-tromso`
+  (Rushfeldt, 90+3) og `2008-11-08-sogndal-aalesunds-fk` (Silva, 90+4).
+- `2008-06-04-asane-aalesunds-fk` (NM): kampen sto 3–3 etter ordinær tid, og tre mål falt i
+  ekstraomgangene (Silva 95, Gjesdal 105 og Fløtre 114). Arkivet har likevel `extraTime`
+  0–0, som Volda-kampen fra 2007. Fem målminutter i ordinær tid skiller seg også, med opptil
+  sju minutter: Hansen 9 eller 8, Aarøy 53 eller 60, Silva 61 eller 64, Parr 63 eller 66 og
+  Raunehaug 78 eller 80 (arkivet først).
+- Målscorere: i `2008-10-26-lyn-aalesunds-fk` har arkivet Kim Holmen i 62. minutt, avisa
+  Espen Hoff. I `2008-11-08-sogndal-aalesunds-fk` har arkivet selvmål av «Lubieniecki» i 61.,
+  avisa selvmål av Lukasz Nadolski i 60. I `2008-07-09-hodd-aalesunds-fk` har arkivet selvmål
+  av Oddbjørn Lie. Avisa sier ikke hvem som laget det.
+- `2008-11-08-sogndal-aalesunds-fk`: dommer Roy Helge Olsen i arkivet, Kristoffer Helgerud
+  hos avisa.
+- Tilskuere: `2008-08-30-aalesunds-fk-fredrikstad` har 9 741 i arkivet og 9 731 hos avisa.
+- Målminutter som skiller med ett til fem minutter: `2008-05-12` Førde (Aarøy 86 eller 83),
+  `2008-06-28` Molde (Diouf 55 eller 56), `2008-07-02` Rosenborg (to mål), `2008-07-09` Hødd
+  (Sandal 60 eller 58), `2008-07-12` Tromsø (Moldskred 33 eller 28), `2008-09-14` HamKam
+  (alle tre), `2008-10-05` Strømsgodset, `2008-10-19` Bodø/Glimt og `2008-10-26` Lyn
+  (Guastavino 83 eller 82). Regelen over gjelder også her.
+- Skrivemåter i arkivets hendelser: «Amund Robertsen Skiri» (`2008-04-05`), «Tiago Martins»
+  (`2008-04-27`, avisa Thiago) og både «Diego Pelicles da Silva» og «Diego Silva» om samme
+  spiller. Åsane- og Førde-kampen har bare etternavn på motstanderens scorere.
+
 ## Andre funn
 
 - Spillerbørsen har innbytteren «Jan Arild Austnes» i to kamper (`2002-09-15` og `2002-10-06`).
@@ -134,7 +163,12 @@ Bryne, `2004-10-17` Hønefoss og `2004-10-31` Moss. Regelen over gjelder også h
   stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
   «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
   «Tromsdalen kunstgress» og «Hønefoss stadion» til, og fra 2007 «Sykkylven kunstgras» og
-  «Volda Stadion».
+  «Volda Stadion». 2008 ga ingen nye. «Åråsen stadion» var tvetydig så lenge arkivet hadde
+  banen under flere ID-er. Etter sammenslåingen fikk `2008-06-08-lillestrom-aalesunds-fk`
+  bane fra avisa.
+- 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
+  spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
+  «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
 - 2004: avisa staver flere av motstandernes spillere ulikt fra utgave til utgave, for
   eksempel «Mikael Öhrman» og «Michael Øhrman» (Raufoss), «Engdal» og «Engedal» (Start) og
   «Geir Ludvig» og «Geir Ludvik» Fevang (Sandefjord). Der arkivet ikke kjenner spilleren, er
@@ -155,7 +189,8 @@ Bryne, `2004-10-17` Hønefoss og `2004-10-31` Moss. Regelen over gjelder også h
 
 ## Gjenstår
 
-1. Sunnmørsposten 2005, 2006, 2008 og 2009, sesong for sesong, med samme løype. Oppdraget
+1. Sunnmørsposten 2005, 2006 og 2009, sesong for sesong, med samme løype, og Tromsø–AaFK
+   24. august 2008. Oppdraget
    for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.

@@ -40,7 +40,46 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Erlend Holm
+      - Alexander Mathisen
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Pat Noonan
+      - Razak Pimpong
+      - Haraldur Gudmundsson
+  away:
+    formation: 4-4-2
+    starters:
+      - Ivar Rønningen
+      - Truls Jevne Hagen
+      - Juha Pasoja
+      - Arnar Førsund
+      - Joachim Sørum
+      - Adem Güven
+      - Jan Michaelsen
+      - Markus Ringberg
+      - John Anders Rise
+      - Olivier Karekezi
+      - Roman Kienast
+    subs:
+      - Frode Bjørnevik
+      - Oluwasegun Abiodun
+      - Tommy Øren
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8d1c18c46dac22e730af022110afa18b?page=18
+    date: 2008-04-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -65,6 +104,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d1c18c46dac22e730af022110afa18b?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-04-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

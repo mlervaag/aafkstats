@@ -19,8 +19,65 @@ venueId: color-line-stadion
 neutralVenue: false
 attendance: 9741
 referee: Per Ivar Staberg
-events: []
-externalReports: []
+events:
+  - minute: 64
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Diego Silva
+  - minute: 73
+    type: substitution
+    team: away
+    player: Everton Santos da Costa
+    playerOff: Dominic Adiyiah
+  - minute: 76
+    type: substitution
+    team: home
+    player: Karl Oskar Fjørtoft
+    playerOff: Peter Orry Larsen
+  - minute: 82
+    type: substitution
+    team: away
+    player: Martin Elvestad
+    playerOff: Joachim Thomassen
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Daniel Arnefjord
+      - Jonatan Tollås
+      - Erlend Holm
+      - Alexander Mathisen
+      - Trond Fredriksen
+      - Khari Stephenson
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Diego Silva
+    subs:
+      - Lasse Olsen
+      - Karl Oskar Fjørtoft
+  away:
+    formation: 4-4-2
+    starters:
+      - Daniel Örlund
+      - Pål André Czwartek
+      - Patrik Gerrbrand
+      - Raio Piiroja
+      - Jan Tore Ophaug
+      - Joachim Thomassen
+      - Hans Erik Ramberg
+      - Ardian Gashi
+      - Wallace Fernando Pereira
+      - Raymond Kvisvik
+      - Dominic Adiyiah
+    subs:
+      - Martin Elvestad
+      - Everton Santos da Costa
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4546c0a493a5788ada78690731ca40e?page=19
+    date: 2008-09-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -47,6 +104,15 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4546c0a493a5788ada78690731ca40e?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-09-01, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

@@ -149,10 +149,13 @@ describe("newspaper enrichment status", () => {
     const reviews = allReviews
       .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962);
 
+    // De fjorten seriekampene fra 1959 og 1960 som Tidens Krav daterte, kom inn etter
+    // batchen. De står i kø og er grunnen til at 1952–1962 og restkøen er fjorten større.
     expect([[1915, 1924], [1925, 1934], [1935, 1944], [1945, 1951], [1952, 1962]].map(([from, to]) =>
-      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 73]);
+      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 87]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
-    expect(scaled).toHaveLength(189);
+    expect(scaled).toHaveLength(203);
+    expect(scaled.filter((entry) => entry.reviewStatus === "pending")).toHaveLength(16);
     expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(149);
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(130);
     expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
@@ -162,7 +165,7 @@ describe("newspaper enrichment status", () => {
     expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
     expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(111);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(78);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(92);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(1);
     expect(scaled.find((entry) => entry.matchId === "1962-09-05-aalesunds-fk-sk-brann")).toMatchObject({

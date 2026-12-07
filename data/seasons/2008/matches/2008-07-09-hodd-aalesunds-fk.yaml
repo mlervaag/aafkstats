@@ -32,7 +32,28 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Thomas Gjørtz
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Tor Hogne Aarøy
+      - Jonathan Parr
+    subs:
+      - Simen Solbak
+      - Lasse Olsen
+      - Denis Selimovic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/459e980540b83ed1a74710c365b43d93?page=20
+    date: 2008-07-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Cup.html
@@ -57,6 +78,13 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/459e980540b83ed1a74710c365b43d93?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-10, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2008
     page: "19"

@@ -86,6 +86,10 @@ spillerbørsen og motstanderens i boksen:
   kampfila får ingen innbyttehendelse for dem. Målsjansene og tallet etter dommerens navn,
   som er en karakter, føres ikke. NM-boksene fra kampene mot lag i distriktet er på nynorsk
   og gir ofte bare AaFKs lag.
+- 2008: som 2007, men boksen gir som regel bare motstanderens lag, også i seriekampene.
+  Børsen fører innbytteren med «Inn NN. min. for» og navnet, noen ganger bare «Inn 32.
+  minutt» uten hvem han erstattet. Da føres bare minuttet. I NM mot Hødd står innbytterne i
+  parentes under spilleren de erstattet, som i 2002.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -105,12 +109,16 @@ fører så tomme felt inn etter regelen i `packages/ingest/src/enrich.ts`. Den l
 referatet fra `externalReports` og fører gjennomgangen i
 `newspaper-enrichment-reviews.yaml` som `reviewMethod: facsimile`,
 `facsimileReviewed: true`. Baner som ikke finnes i arkivet, blir stående tomme og
-listet. En berikelse oppretter ikke baner.
+listet. En berikelse oppretter ikke baner. En ny kjøring med `--write` skriver
+gjennomgangen for kampen på nytt, med bare feltene den kjøringen fylte. Kjøres en lesing
+inn igjen, for eksempel fordi en bane har fått én ID, må `fieldsAdded` fra den første
+kjøringen tas vare på.
 
 Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
 fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 kamper)
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2007 er lest med alle
-30 kamper i Tippeligaen og NM. For Velledalen/Ringen–AaFK
+30 kamper i Tippeligaen og NM, og 2008 med 31 av 32 kamper i Tippeligaen, NM og
+kvalifiseringen mot Sogndal. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

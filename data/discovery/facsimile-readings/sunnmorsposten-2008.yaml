@@ -1,0 +1,1048 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2008.
+# Bare fakta fra faktaboksene og spillerbørsen ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2008.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Halli Gudmundsson: Haraldur Gudmundsson
+  Haraldur Freyr Gudmundsson: Haraldur Gudmundsson
+  Harladur Freyr Gudmundsson: Haraldur Gudmundsson
+  Jonathan Tollås: Jonatan Tollås
+  Nerad Novakovic: Nenad Novakovic
+  Razaik Pimpong: Razak Pimpong
+  Denise Selmovic: Denis Selimovic
+  Didier Konan Ya: Didier Ya Konan
+  Abdou Razack Traoré: Abdou Razack Traore
+  Rune A. Jarstein: Rune Almenning Jarstein
+  Michael Dorsin: Mikael Dorsin
+  Nicolai Stokholm: Nikolai Stokholm
+  Rene Klingbell: René Klingbeil
+  Shane Stafanutto: Shane Stefanutto
+  Stetten Nystrøm: Steffen Nystrøm
+  Olafur Bjarnason: Olafur Örn Bjarnason
+  Hassan El-Fakiri: Hassan El Fakiri
+  Njogu Demba Nyrén: Njogu Demba-Nyrén
+  Theodor Bjarnason: Theodor Elmar Bjarnason
+  Theodor Elmar Bjarnasson: Theodor Elmar Bjarnason
+  Tomaz Sokolowski: Tomasz Sokolowski
+  Erling Knutzon: Erling Knudtzon
+  Guastavino: Diego Guastavino
+  Jose Mota: José Mota
+  Kristoffer P. Vatshaug: Kristoffer Paulsen Vatshaug
+  Fernando Pereira Wallace: Wallace Fernando Pereira
+  Fernando Wallace Pereira: Wallace Fernando Pereira
+  Morten Morisbak Skjønsberg: Morten M. Skjønsberg
+  Trond Bertelsen: Trond Erik Bertelsen
+  Trond E. Bertelsen: Trond Erik Bertelsen
+  Allan K. Jepsen: Allan Jepsen
+  Joakim R. Austnes: Joakim Austnes
+  Frode Bjørenvik: Frode Bjørnevik
+  Olewasegun Abiodun: Oluwasegun Abiodun
+  Freddy Dos Santos: Freddy dos Santos
+  Jarle André Storbæk: Jarl André Storbæk
+  Mohammed Keita: Muhamed Keita
+  Stian Teting: Stian Theting
+  Mattis Bolly: Mathis Bolly
+  Otto Fredrikson: Otto Fredriksson
+  Daniel Lubienicki: Daniel Marcin Lubieniecki
+readings:
+  - matchId: 2008-03-29-valerenga-aalesunds-fk
+    issueId: "83db61dd4dc69ec41ab237bf23d2bc86"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080331_126_74_1
+    issued: 2008-03-31
+    page: 21
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ullevaal Stadion
+    attendance: 14260
+    referee: Roy Helge Olsen
+    refereeClub: Fløy
+    events:
+      - { minute: 73, type: goal, team: home, player: Morten Berre }
+      - { type: yellow_card, team: away, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Razak Pimpong }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Troy Perkins, Freddy dos Santos, Dan Thomassen, Kjetil Wæhler, Allan Jepsen, Lars Iver Strand, Martin Andresen, Kristofer Hæstad, Daniel Fredheim Holm, Bengt Sæternes, Morten Berre]
+        substitutes:
+          - { player: Ronny Johnsen, minute: 46, replaced: Kjetil Wæhler }
+          - { player: Bojan Zajic, minute: 66, replaced: Lars Iver Strand }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Halli Gudmundsson, Erlend Holm, Alexander Mathisen, Amund Skiri, Karl Oskar Fjørtoft, Jonathan Parr, Diego Silva, Razak Pimpong]
+        substitutes:
+          - { player: Øyvind Gram, minute: 69, replaced: Jonathan Parr }
+          - { player: Lasse Olsen, minute: 69, replaced: Diego Silva }
+          - { player: Peter Orry Larsen, minute: 83, replaced: Amund Skiri }
+    note: AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2008-04-05-aalesunds-fk-sk-brann
+    issueId: "f3b882902dc1de14644ea5e82513c836"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080407_126_80_1
+    issued: 2008-04-07
+    page: 21
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 10778
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 23, type: goal, team: home, player: Diego Silva }
+      - { minute: 45, type: own_goal, team: away, player: Jonathan Parr }
+      - { minute: 46, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 50, type: goal, team: home, player: Amund Skiri }
+      - { minute: 82, type: goal, team: away, player: Robbie Winters }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Denis Selimovic }
+      - { type: yellow_card, team: home, player: Denis Selimovic }
+      - { type: yellow_card, team: away, player: Kristjan Örn Sigurdsson }
+      - { minute: 65, type: second_yellow_card, team: away, player: Kristjan Örn Sigurdsson }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Amund Skiri, Erlend Holm, Alexander Mathisen, Karl Oskar Fjørtoft, Johan Arneng, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Razak Pimpong, minute: 72, replaced: Diego Silva }
+          - { player: Denis Selimovic, minute: 86, replaced: Johan Arneng }
+      - team: away
+        formation: 4-4-2
+        starters: [Håkon Opdal, Bjørn Dahl, Olafur Örn Bjarnason, Kristjan Örn Sigurdsson, Erlend Hanstveit, Jan Gunnar Solli, Eirik Bakke, Hassan El-Fakiri, Petter Vaagan Moen, Njogu Demba Nyrén, Thorstein Helstad]
+        substitutes:
+          - { player: Gylfi Einarsson, minute: 16, replaced: Eirik Bakke }
+          - { player: Azar Karadas, minute: 62, replaced: Hassan El-Fakiri }
+          - { player: Robbie Winters, minute: 80, replaced: Njogu Demba Nyrén }
+    note: AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2008-04-13-viking-aalesunds-fk
+    issueId: "92ca9e3af44ab08fbeab6a5b45c8b833"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080414_126_86_1
+    issued: 2008-04-14
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Viking stadion
+    attendance: 15652
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar
+    events:
+      - { minute: 43, type: goal, team: away, player: Erlend Holm }
+      - { minute: 56, type: penalty_goal, team: home, player: Nikolai Stokholm }
+      - { minute: 71, type: goal, team: home, player: Andrius Velicka }
+      - { type: yellow_card, team: away, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Adin Brown }
+      - { type: yellow_card, team: away, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Jone Samuelsen }
+      - { type: yellow_card, team: home, player: Børre Steenslid }
+    lineups:
+      - team: home
+        formation: 4-2-3-1
+        starters: [Kristian Nicht, René Klingbeil, Børre Steenslid, Ragnvald Soma, Trond Bertelsen, Jone Samuelsen, Nicolai Stokholm, Allan Gaarde, Martin Fillo, Alexander Ødegaard, Peter Ijeh]
+        substitutes:
+          - { player: André Danielsen, minute: 76, replaced: Martin Fillo }
+          - { player: Joakim R. Austnes, minute: 83, replaced: Alexander Ødegaard }
+          - { player: Andrius Velicka, minute: 60, replaced: Peter Ijeh }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Amund Skiri, Erlend Holm, Alexander Mathisen, Karl Oskar Fjørtoft, Jonathan Parr, Johan Arneng, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Razaik Pimpong, minute: 34, replaced: Tor Hogne Aarøy }
+          - { player: Pat Noonan, minute: 61, replaced: Jonathan Parr }
+          - { player: Denis Selimovic, minute: 67, replaced: Karl Oskar Fjørtoft }
+    note: AaFKs lag er lest av spillerbørsen på side 18. Dommeren står som «Svein-E. Edvartsen».
+  - matchId: 2008-04-20-aalesunds-fk-hamarkameratene
+    issueId: "8d1c18c46dac22e730af022110afa18b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080421_126_92_1
+    issued: 2008-04-21
+    page: 19
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Color Line stadion
+    attendance: 10660
+    referee: Kent Henry Johnsen
+    refereeClub: Flint
+    events:
+      - { minute: 34, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 43, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 47, type: goal, team: home, player: Diego Silva }
+      - { minute: 52, type: penalty_goal, team: home, player: Enar Jääger }
+      - { minute: 87, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: John Anders Rise }
+      - { type: yellow_card, team: away, player: Ivar Rønningen }
+      - { minute: 33, type: red_card, team: away, player: Juha Pasoja }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Amund Skiri, Erlend Holm, Alexander Mathisen, Karl Oskar Fjørtoft, Trond Fredriksen, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Pat Noonan, minute: 60, replaced: Alexander Mathisen }
+          - { player: Razak Pimpong, minute: 67, replaced: Jonathan Parr }
+          - { player: Haraldur Gudmundsson, minute: 74, replaced: Erlend Holm }
+      - team: away
+        formation: 4-4-2
+        starters: [Ivar Rønningen, Truls Jevne Hagen, Juha Pasoja, Arnar Førsund, Joachim Sørum, Adem Güven, Jan Michaelsen, Markus Ringberg, John Anders Rise, Olivier Karekezi, Roman Kienast]
+        substitutes:
+          - { player: Frode Bjørenvik, minute: 38, replaced: Truls Jevne Hagen }
+          - { player: Olewasegun Abiodun, minute: 67, replaced: Olivier Karekezi }
+          - { player: Tommy Øren, minute: 54, replaced: Roman Kienast }
+    note: AaFKs lag er lest av spillerbørsen på side 18.
+  - matchId: 2008-04-27-bodo-glimt-aalesunds-fk
+    issueId: "0bc436e9f4fa16ea8532fc0c9ddec9f0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080428_126_98_1
+    issued: 2008-04-28
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 6109
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 48, type: goal, team: home, player: Trond Olsen }
+      - { minute: 72, type: penalty_goal, team: home, player: Thiago Martins }
+      - { minute: 79, type: goal, team: away, player: Diego Silva }
+      - { type: yellow_card, team: home, player: Christian Berg }
+      - { type: yellow_card, team: home, player: Mounir Hamoud }
+      - { type: yellow_card, team: away, player: Razak Pimpong }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Pavel Londak, Mounir Hamoud, Alo Bärengrub, Per Verner Rønning, Willis Forko, Runar Berg, Christian Berg, Birkir Bjarnason, Jan-Derek Sørensen, Thiago Martins, Trond Olsen]
+        substitutes:
+          - { player: Thomas Rønning, minute: 14, replaced: Birkir Bjarnason }
+          - { player: Stig Johansen, minute: 85, replaced: Trond Olsen }
+      - team: away
+        starters: [Adin Brown, Enar Jääger, Amund Skiri, Benjamin Kibebe, Erlend Holm, Alexander Mathisen, Karl Oskar Fjørtoft, Johan Arneng, Razak Pimpong, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Jonathan Parr, minute: 63, replaced: Alexander Mathisen }
+          - { player: Trond Fredriksen, minute: 72, replaced: Karl Oskar Fjørtoft }
+          - { player: Pat Noonan, minute: 74, replaced: Razak Pimpong }
+    note: AaFKs lag er lest av spillerbørsen på side 18.
+  - matchId: 2008-05-04-aalesunds-fk-lyn
+    issueId: "7235519d41d08449a4718210d05827e2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080505_126_103_1
+    issued: 2008-05-05
+    page: 18
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Color Line stadion
+    attendance: 10591
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 41, type: penalty_goal, team: away, player: Espen Hoff }
+      - { minute: 45, type: penalty_goal, team: away, player: Espen Hoff }
+      - { minute: 49, type: goal, team: away, player: Espen Hoff }
+      - { minute: 56, type: goal, team: away, player: Kim Holmen }
+      - { type: yellow_card, team: home, player: Diego Silva }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Theodor Bjarnason }
+      - { minute: 45, type: red_card, team: home, player: Benjamin Kibebe }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Enar Jääger, Benjamin Kibebe, Amund Skiri, Erlend Holm, Alexander Mathisen, Karl Oskar Fjørtoft, Johan Arneng, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 46, replaced: Diego Silva }
+          - { player: Trond Fredriksen, minute: 58, replaced: Karl Oskar Fjørtoft }
+          - { player: Pat Noonan, minute: 60, replaced: Alexander Mathisen }
+      - team: away
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Magne Simonsen, Tommy Berntsen, Indridi Sigurdsson, Shane Stafanutto, Theodor Bjarnason, Tomasz Sokolowski, Paul Obiefule, Erling Knudtzon, Espen Hoff, Kim Holmen]
+        substitutes:
+          - { player: Mads Dahm, minute: 86, replaced: Tommy Berntsen }
+          - { player: Lars Kristian Eriksen, minute: 82, replaced: Theodor Bjarnason }
+          - { player: Endre Fotland Knudsen, minute: 56, replaced: Erling Knudtzon }
+    note: AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2008-05-12-forde-aalesunds-fk
+    issueId: "078a07facd42ddd1d41f945eee804f67"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080513_111_109_1
+    issued: 2008-05-13
+    page: 18
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Førde stadion
+    attendance: 1717
+    referee: Håvard Hakestad
+    refereeClub: Trott
+    events:
+      - { minute: 45, type: goal, team: away, player: Diego Silva }
+      - { minute: 83, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 90, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 90, type: penalty_goal, team: home, player: Steinar Tenden }
+      - { type: yellow_card, team: home, player: Roger Kandal }
+      - { type: yellow_card, team: home, player: Eirik Flatjord }
+      - { type: yellow_card, team: home, player: Tore Evensen }
+      - { type: yellow_card, team: away, player: Johan Arneng }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Andreas Lie, Enar Jääger, Amund Skiri, Peter Orry Larsen, Erlend Holm, Pat Noonan, Johan Arneng, Karl Oskar Fjørtoft, Denis Selimovic, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Lasse Olsen, minute: 86, replaced: Karl Oskar Fjørtoft }
+          - { player: Trond Fredriksen, minute: 59, replaced: Denis Selimovic }
+          - { player: Alexander Mathisen, minute: 73, replaced: Diego Silva }
+    note: NM, 1. runde. Boksen gir bare AaFKs lag.
+  - matchId: 2008-05-16-fredrikstad-aalesunds-fk
+    issueId: "7a5141cfd2fd4dacc2709abcbe188fbf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080519_126_113_1
+    issued: 2008-05-19
+    page: 20
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Fredrikstad stadion
+    attendance: 12276
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås IL
+    events:
+      - { minute: 29, type: goal, team: home, player: Fernando Pereira Wallace }
+      - { minute: 40, type: goal, team: home, player: Gardar Johansson }
+      - { minute: 45, type: goal, team: home, player: Gardar Johansson }
+      - { minute: 71, type: goal, team: home, player: Tarik Elyounoussi }
+      - { minute: 75, type: goal, team: home, player: Abgar Barsom }
+      - { type: yellow_card, team: home, player: Patrik Gerrbrand }
+      - { type: yellow_card, team: away, player: Erlend Holm }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Lasse Staw, Pål André Czwartek, Patrik Gerrbrand, Raio Piiroja, Fernando Pereira Wallace, Serge Konan Kouadio, Ardian Gashi, Kasey Wehrman, Abgar Barsom, Gardar Johansson, Tarik Elyounoussi]
+        substitutes:
+          - { player: Raymond Kvisvik, minute: 72, replaced: Serge Konan Kouadio }
+          - { player: Joachim Thomassen, minute: 77, replaced: Abgar Barsom }
+          - { player: Andreas Tegström, minute: 82, replaced: Gardar Johansson }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Amund Skiri, Haraldur Gudmundsson, Erlend Holm, Pat Noonan, Karl Oskar Fjørtoft, Johan Arneng, Alexander Mathisen, Razak Pimpong, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Jonathan Parr, minute: 26, replaced: Erlend Holm }
+          - { player: Trond Fredriksen, minute: 46 }
+          - { player: Diego Silva }
+    note: AaFKs lag er lest av spillerbørsen på samme side. Fredriksen kom inn «i 2. omgang», ført som 46. minutt. Silva kom også inn, men børsen sier ikke når, og ikke hvem Fredriksen og Silva erstattet.
+  - matchId: 2008-05-26-stabaek-aalesunds-fk
+    issueId: "8c550d66c4f9da01629462853ae25184"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080527_126_120_1
+    issued: 2008-05-27
+    page: 21
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nadderud stadion
+    attendance: 5804
+    referee: Kristoffer Helgerud
+    refereeClub: Lier IL
+    events:
+      - { minute: 25, type: goal, team: home, player: Veigar Pall Gunnarsson }
+      - { minute: 41, type: goal, team: home, player: Alanzinho }
+      - { minute: 69, type: goal, team: away, player: Jonathan Parr }
+      - { type: yellow_card, team: home, player: Morten M. Skjønsberg }
+      - { type: yellow_card, team: away, player: Benjamin Kibebe }
+      - { type: yellow_card, team: away, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Erlend Holm }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Jon Knudsen, Jon Inge Høiland, Morten M. Skjønsberg, Pontus Segerström, Bjørnar Holmvik, Christian Keller, Somen A. Tchoyi, Anthony Annan, Alanzinho, Daniel Nannskog, Veigar Pall Gunnarsson]
+        substitutes:
+          - { player: Johan Andersson, minute: 77, replaced: Somen A. Tchoyi }
+          - { player: Henning Hauger, minute: 87, replaced: Veigar Pall Gunnarsson }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Amund Skiri, Benjamin Kibebe, Erlend Holm, Alexander Mathisen, Johan Arneng, Trond Fredriksen, Jonathan Parr, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Lasse Olsen, minute: 29, replaced: Alexander Mathisen }
+          - { player: Peter Orry Larsen, minute: 75, replaced: Diego Silva }
+          - { player: Karl Oskar Fjørtoft, minute: 77, replaced: Trond Fredriksen }
+    note: AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2008-06-01-aalesunds-fk-stromsgodset
+    issueId: "2b411a8bea357301a9fa435b7bd7a6cb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080602_126_125_1
+    issued: 2008-06-02
+    page: 21
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 10246
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 5, type: goal, team: home, player: Benjamin Kibebe }
+      - { minute: 64, type: goal, team: away, player: Fredrik Nordkvelle }
+      - { minute: 75, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 90, type: goal, team: home, player: Peter Orry Larsen }
+      - { type: yellow_card, team: home, player: Johan Arneng }
+      - { type: yellow_card, team: home, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Espen Johnsen }
+      - { type: yellow_card, team: away, player: Alexander Aas }
+      - { type: yellow_card, team: away, player: Inge André Olsen }
+      - { type: yellow_card, team: away, player: Ousman Nyan }
+      - { type: yellow_card, team: away, player: Kristian Sørli }
+      - { type: yellow_card, team: away, player: Fredrik Nordkvelle }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Benjamin Kibebe, Amund Skiri, Jonathan Parr, Alexander Mathisen, Karl Oskar Fjørtoft, Johan Arneng, Denis Selimovic, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 26, replaced: Denis Selimovic }
+          - { player: Lasse Olsen, minute: 73, replaced: Diego Silva }
+          - { player: Jonatan Tollås, minute: 90, replaced: Alexander Mathisen }
+      - team: away
+        formation: 4-3-3
+        starters: [Espen Johnsen, Alexander Aas, Inge André Olsen, Glenn Andersen, Joel Riddez, Ousman Nyan, Fredrik Winsnes, Fredrik Nordkvelle, Stian Ohr, David Nielsen, Mattias Andersson]
+        substitutes:
+          - { player: Thomas Sørum, minute: 59, replaced: Joel Riddez }
+          - { player: Stetten Nystrøm, minute: 61, replaced: Stian Ohr }
+          - { player: Kristian Sørli, minute: 67, replaced: David Nielsen }
+    note: AaFKs lag er lest av spillerbørsen på side 20. Boksen fører ikke bane, og skriver «Stetten Nystrøm».
+  - matchId: 2008-06-04-asane-aalesunds-fk
+    issueId: "900e937d72d86be9219e3cd0f22e9d66"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080605_126_128_1
+    issued: 2008-06-05
+    page: 23
+    printed: { home: 4, away: 5 }
+    halfTime: { home: 1, away: 0 }
+    venue: Åsane Idrettspark
+    attendance: 278
+    referee: Jonny Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 8, type: goal, team: home, player: Endre Hansen }
+      - { minute: 47, type: penalty_goal, team: home, player: Endre Hansen }
+      - { minute: 60, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 64, type: goal, team: away, player: Diego Silva }
+      - { minute: 66, type: goal, team: away, player: Jonathan Parr }
+      - { minute: 80, type: goal, team: home, player: Karsten Raunehaug }
+      - { minute: 95, type: goal, team: away, player: Diego Silva }
+      - { minute: 105, type: goal, team: home, player: Jon-Peder Gjesdal }
+      - { minute: 114, type: goal, team: away, player: Didrik Fløtre }
+      - { type: yellow_card, team: away, player: Diego Silva }
+      - { type: yellow_card, team: home, player: Endre Hansen }
+      - { type: yellow_card, team: home, player: Kristoffer Thuen }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Andreas Lie, Thomas Gjørtz, Jonathan Tollås, Amund Skiri, Jonathan Parr, Peter Orry Larsen, Karl Oskar Fjørtoft, Johan Arneng, Diego Silva, Lasse Olsen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Tibor Samardzic, minute: 59, replaced: Thomas Gjørtz }
+          - { player: Torjus Aaland, minute: 17, replaced: Amund Skiri }
+          - { player: Didrik Fløtre, minute: 66, replaced: Lasse Olsen }
+    note: NM, 2. runde. Kampen endte 3–3 etter ordinær tid og 4–5 etter ekstraomgangene. Boksen gir bare AaFKs lag.
+  - matchId: 2008-06-08-lillestrom-aalesunds-fk
+    issueId: "941d45c077bc9ca8fd098744730dec52"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080609_126_131_1
+    issued: 2008-06-09
+    page: 19
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Åråsen stadion
+    attendance: 7590
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 75, type: goal, team: home, player: Olivier Occean }
+      - { minute: 80, type: goal, team: home, player: Olivier Occean }
+      - { minute: 83, type: goal, team: home, player: Arild Sundgot }
+      - { type: yellow_card, team: home, player: Karim Essediri }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Otto Fredrikson, Steinar Pedersen, Vidar Riseth, Frode Kippe, Jon Midttun Lie, Karim Essediri, Espen Søgård, Khaled Mouelhi, John Anders Bjørkøy, Olivier Occean, Arild Sundgot]
+        substitutes:
+          - { player: Marius Johnsen, minute: 88, replaced: Espen Søgård }
+          - { player: Tore Andreas Gundersen, minute: 75, replaced: John Anders Bjørkøy }
+      - team: away
+        starters: [Andreas Lie, Alexander Mathisen, Enar Jääger, Amund Skiri, Erlend Holm, Peter Orry Larsen, Trond Fredriksen, Johan Arneng, Jonathan Parr, Tor Hogne Aarøy, Diego Silva]
+        substitutes:
+          - { player: Karl Oskar Fjørtoft, minute: 61, replaced: Trond Fredriksen }
+          - { player: Lasse Olsen, minute: 68, replaced: Diego Silva }
+          - { player: Jonatan Tollås, minute: 67, replaced: Alexander Mathisen }
+    note: AaFKs lag er lest av spillerbørsen på side 18. Mathisens omtale sier at han gikk ut etter 64 minutter, Tollås' at han kom inn etter 67. Innbytterens minutt er ført.
+  - matchId: 2008-06-28-aalesunds-fk-molde-fk
+    issueId: "ef604cbb24b8b8b7396db8a9a6ff0442"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080630_126_149_1
+    issued: 2008-06-30
+    page: 18
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10778
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 40, type: goal, team: home, player: Jonathan Parr }
+      - { minute: 56, type: goal, team: away, player: Mame Biram Diouf }
+      - { type: yellow_card, team: home, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Toni Koskela }
+      - { type: yellow_card, team: away, player: Jose Mota }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Benjamin Kibebe, Haraldur Gudmundsson, Erlend Holm, Alexander Mathiesen, Karl Oskar Fjørtoft, Johan Arneng, Peter Orry Larsen, Jonathan Parr, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Razak Pimpong, minute: 58, replaced: Peter Orry Larsen }
+          - { player: Jonatan Tollås, minute: 68, replaced: Benjamin Kibebe }
+          - { player: Trond Fredriksen, minute: 77, replaced: Alexander Mathiesen }
+      - team: away
+        formation: 4-3-3
+        starters: [Jan Kjell Larsen, Kristoffer P. Vatshaug, Øyvind Gjerde, Vegard Forren, Knut Olav Rindarøy, Thomas Holm, Toni Koskela, Daniel Berg Hestad, Mame Biram Diouf, Jose Mota, Rune Ertsås]
+        substitutes:
+          - { player: Aksel Berget Skjølsvik, minute: 71, replaced: Thomas Holm }
+          - { player: Mattias Moström, minute: 60, replaced: Jose Mota }
+          - { player: Pape Pate Diouf, minute: 81, replaced: Rune Ertsås }
+    note: AaFKs lag er lest av spillerbørsen på side 19.
+  - matchId: 2008-07-02-rosenborg-bk-aalesunds-fk
+    issueId: "c3c8050e1a7de1fa8a203a7373327c3d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080703_126_152_1
+    issued: 2008-07-03
+    page: 24
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal
+    attendance: 17778
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 38, type: goal, team: away, player: Diego Silva }
+      - { minute: 56, type: goal, team: home, player: Alexander Tettey }
+      - { minute: 72, type: goal, team: home, player: Steffen Iversen }
+      - { minute: 86, type: goal, team: home, player: Steffen Iversen }
+      - { type: yellow_card, team: home, player: Abdou Razack Traoré }
+      - { type: yellow_card, team: away, player: Johan Arneng }
+      - { type: yellow_card, team: away, player: Diego Silva }
+      - { minute: 47, type: second_yellow_card, team: away, player: Diego Silva }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Rune A. Jarstein, Roar Strand, Vadim Demidov, Alejandro Lago, Roy Miller, Marek Sapara, Alexander Tettey, Per Ciljan Skjelbred, Didier Konan Ya, Steffen Iversen, Yssouf Koné]
+        substitutes:
+          - { player: Andreas Nordvik, minute: 87, replaced: Roar Strand }
+          - { player: Abdou Razack Traoré, minute: 65, replaced: Didier Konan Ya }
+          - { player: Jo Sondre Aas, minute: 89, replaced: Yssouf Koné }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Haraldur Gudmundsson, Jonatan Tollås, Erlend Holm, Alexander Mathisen, Trond Fredriksen, Johan Arneng, Peter Orry Larsen, Tor Hogne Aarøy, Jonathan Parr]
+        substitutes:
+          - { player: Diego Silva, minute: 23, replaced: Erlend Holm }
+          - { player: Lasse Olsen, minute: 68, replaced: Trond Fredriksen }
+          - { player: Razak Pimpong, minute: 77, replaced: Alexander Mathisen }
+    note: AaFKs lag er lest av spillerbørsen på samme side. Tollås står sist i børsen uten innbytternotis, og Gudmundssons omtale sier at han spilte i spann med Tollås, så Tollås er ført i startelleveren.
+  - matchId: 2008-07-09-hodd-aalesunds-fk
+    issueId: "459e980540b83ed1a74710c365b43d93"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080710_126_158_1
+    issued: 2008-07-10
+    page: 21
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 1630
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 9, type: own_goal, team: away }
+      - { minute: 58, type: goal, team: home, player: Erik Sandal }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Ulrik Wingsternes }
+      - { type: yellow_card, team: home, player: Fernando Caballero }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Andreas Lie }
+    lineups:
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Jonathan Tollås, Haraldur Gudmundsson, Thomas Gjørtz, Karl Oskar Fjørtoft, Trond Fredriksen, Johan Arneng, Peter Orry Larsen, Tor Hogne Aarøy, Jonathan Parr]
+        substitutes:
+          - { player: Simen Solbak, minute: 81, replaced: Thomas Gjørtz }
+          - { player: Lasse Olsen, minute: 65, replaced: Karl Oskar Fjørtoft }
+          - { player: Denis Selimovic, minute: 70, replaced: Jonathan Parr }
+    note: NM, 3. runde. Boksen gir ingen lag og ikke hvem som laget selvmålet. AaFKs lag er lest av spillerbørsen på side 22, som fører innbytterne i parentes under spilleren de erstattet.
+  - matchId: 2008-07-12-aalesunds-fk-tromso
+    issueId: "0f3ed27d868a8664e89b02c0475fa469"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080714_126_161_1
+    issued: 2008-07-14
+    page: 17
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10253
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 28, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 80, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 90, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: away, player: Sigurd Rushfeldt }
+      - { type: yellow_card, team: away, player: Ruben Yttergård Jenssen }
+      - { type: yellow_card, team: away, player: Tommy Knarvik }
+      - { type: yellow_card, team: away, player: Tore Reginiussen }
+      - { type: yellow_card, team: away, player: Roger Risholt }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Jonatan Tollås, Halli Gudmundsson, Erlend Holm, Alexander Mathisen, Karl Oskar Fjørtoft, Johan Arneng, Peter Orry Larsen, Jonathan Parr, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 27, replaced: Alexander Mathisen }
+          - { player: Thomas Pedersen, minute: 76, replaced: Peter Orry Larsen }
+          - { player: Lasse Olsen, minute: 81, replaced: Erlend Holm }
+      - team: away
+        formation: 4-4-2
+        starters: [Sead Ramovic, Roger Risholt, Tore Reginiussen, Miika Koppinen, Kevin Larsen, Tommy Knarvik, Helge Haugen, Douglas Sequeira, Ruben Yttergård Jenssen, Morten Moldskred, Sigurd Rushfeldt]
+        substitutes:
+          - { player: Adriano Munoz, minute: 75, replaced: Tommy Knarvik }
+          - { player: Joel Lindpere, minute: 63, replaced: Ruben Yttergård Jenssen }
+          - { player: Bjørn Lidin Hansen, minute: 90, replaced: Morten Moldskred }
+    note: AaFKs lag er lest av spillerbørsen på side 16.
+  - matchId: 2008-07-20-sk-brann-aalesunds-fk
+    issueId: "fd95b5d7e3913bb140db1147512e1bb1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080721_126_167_1
+    issued: 2008-07-21
+    page: 16
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Brann stadion
+    attendance: 17655
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 27, type: goal, team: away, player: Jonathan Parr }
+      - { minute: 38, type: goal, team: away, player: Jonathan Parr }
+      - { minute: 79, type: goal, team: home, player: Jan Gunnar Solli }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Haraldur Freyr Gudmundsson }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Håkon Opdal, Bjørn Dahl, Azar Karadas, Olafur Bjarnason, Erlend Hanstveit, Jan Gunnar Solli, Eirik Bakke, Hassan El Fakiri, Petter Vaagan Moen, Njogu Demba-Nyrén, Robbie Winters]
+        substitutes:
+          - { player: Gylfi Einarsson, minute: 71, replaced: Bjørn Dahl }
+          - { player: Erik Huseklepp, minute: 46, replaced: Petter Vaagan Moen }
+          - { player: Kristjan Örn Sigurdsson, minute: 46, replaced: Njogu Demba-Nyrén }
+      - team: away
+        starters: [Andreas Lie, Enar Jääger, Haraldur Gudmundsson, Jonatan Tollås, Erlend Holm, Trond Fredriksen, Johan Arneng, Karl Oskar Fjørtoft, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Lasse Olsen, minute: 69, replaced: Diego Silva }
+          - { player: Peter Orry Larsen, minute: 74, replaced: Trond Fredriksen }
+          - { player: Pat Noonan, minute: 80, replaced: Karl Oskar Fjørtoft }
+    note: AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2008-07-27-aalesunds-fk-viking
+    issueId: "2205e1bb147fa9d11b094f41666bdb63"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080728_126_173_1
+    issued: 2008-07-28
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line Stadion
+    attendance: 10056
+    referee: Jonny Ditlefsen
+    refereeClub: Mo
+    events:
+      - { minute: 33, type: goal, team: away, player: Allan Gaarde }
+      - { minute: 54, type: goal, team: away, player: Børre Steenslid }
+      - { minute: 63, type: goal, team: home, player: Diego Silva }
+      - { type: yellow_card, team: home, player: Enar Jääger }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Jonatan Tollås, Haraldur Gudmundsson, Thomas Gjørtz, Peter Orry Larsen, Karl Oskar Fjørtoft, Johan Arneng, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Denis Selimovic, minute: 54, replaced: Thomas Gjørtz }
+          - { player: Lasse Olsen, minute: 68, replaced: Peter Orry Larsen }
+          - { player: Pat Noonan, minute: 70, replaced: Karl Oskar Fjørtoft }
+      - team: away
+        formation: 4-4-2
+        starters: [Thomas Myhre, Maurice Ross, Børre Steenslid, Ragnvald Soma, Trond E. Bertelsen, André Danielsen, Nicolai Stokholm, Jone Samuelsen, Joakim Austnes, Allan Gaarde, Martin Fillo]
+        substitutes:
+          - { player: Rene Klingbell, minute: 88, replaced: Jone Samuelsen }
+          - { player: Alexander Ødegaard, minute: 79, replaced: Joakim Austnes }
+          - { player: Vidar Nisja, minute: 72, replaced: Martin Fillo }
+    note: AaFKs lag er lest av spillerbørsen på side 16. Boksen skriver «Rene Klingbell».
+  - matchId: 2008-07-30-aalesunds-fk-lyn
+    issueId: "9c9da475dc85af2e07b2acd6abee7edc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080731_126_176_1
+    issued: 2008-07-31
+    page: 22
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 2841
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 29, type: goal, team: away, player: Kim Holmen }
+      - { minute: 49, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 64, type: goal, team: away, player: Magne Simonsen }
+      - { minute: 88, type: goal, team: away, player: Kim Holmen }
+      - { minute: 90, type: goal, team: away, player: Guastavino }
+      - { type: yellow_card, team: home, player: Johan Arneng }
+      - { type: yellow_card, team: away, player: Espen Hoff }
+      - { type: yellow_card, team: away, player: Kim Holmen }
+      - { type: yellow_card, team: away, player: Tomaz Sokolowski }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Andreas Lie, Enar Jääger, Jonathan Tollås, Harladur Freyr Gudmundsson, Thomas Gjørtz, Pat Noonan, Trond Fredriksen, Johan Arneng, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 80, replaced: Thomas Gjørtz }
+          - { player: Karl Oskar Fjørtoft, minute: 72, replaced: Trond Fredriksen }
+          - { player: Thomas Pedersen, minute: 63, replaced: Diego Silva }
+      - team: away
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Lars Kristian Eriksen, Tommy Berntsen, Indridi Sigurdsson, Shane Stefanutto, Magne Simonsen, Tomaz Sokolowski, Paul Obiefule, Theodor Elmar Bjarnasson, Kim Holmen, Espen Hoff]
+        substitutes:
+          - { player: Erling Knutzon, minute: 72, replaced: Magne Simonsen }
+          - { player: Guastavino, minute: 87, replaced: Espen Hoff }
+    note: NM, 4. runde. Boksen gir begge lag og skriver «Color Line satdion».
+  - matchId: 2008-08-04-molde-fk-aalesunds-fk
+    issueId: "fc1716718de208a08aa813bf9fdb4434"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080805_126_180_1
+    issued: 2008-08-05
+    page: 19
+    printed: { home: 0, away: 0 }
+    attendance: 11011
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { type: yellow_card, team: away, player: Denise Selmovic }
+      - { type: yellow_card, team: away, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Daniel Arnefjord }
+      - { type: yellow_card, team: away, player: Pat Noonan }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Jan Kjell Larsen, Kristoffer Paulsen Vatshaug, Øyvind Gjerde, Vegard Forren, Knut Olav Rindarøy, Toni Koskela, Thomas Holm, Magne Hoseth, Mame Biram Diouf, José Mota, Pape Pate Diouf]
+        substitutes:
+          - { player: Rune Ertsås, minute: 66, replaced: José Mota }
+          - { player: Aksel Berget Skjølsvik, minute: 80, replaced: Pape Pate Diouf }
+      - team: away
+        formation: 4-4-2
+        starters: [Andreas Lie, Enar Jääger, Jonatan Tollås, Daniel Arnefjord, Haraldur Gudmundsson, Denis Selimovic, Johan Arneng, Khari Stephenson, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Pat Noonan, minute: 70, replaced: Haraldur Gudmundsson }
+          - { player: Trond Fredriksen, minute: 66, replaced: Denis Selimovic }
+          - { player: Lasse Olsen, minute: 54, replaced: Diego Silva }
+    note: Boksen er fra NTB, gir begge lag og fører ikke bane eller pausestilling. Den skriver «Denise Selmovic» blant de gule kortene. AaFKs innbyttere stemmer med spillerbørsen på side 20.
+  - matchId: 2008-08-10-aalesunds-fk-stabaek
+    issueId: "22908619217dc783d62d2fa66d71807a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080811_126_185_1
+    issued: 2008-08-11
+    page: 19
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 9928
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 42, type: goal, team: away, player: Johan Andersson }
+      - { minute: 58, type: goal, team: home, player: Peter Orry Larsen }
+      - { minute: 77, type: goal, team: away, player: Veigar Pall Gunnarsson }
+      - { type: yellow_card, team: home, player: Jonathan Parr }
+      - { type: yellow_card, team: home, player: Daniel Arnefjord }
+      - { type: yellow_card, team: away, player: Bjørnar Holmvik }
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Jonathan Tollås, Daniel Arnefjord, Haraldur Gudmundsson, Denis Selimovic, Karl Oskar Fjørtoft, Khari Stephenson, Jonathan Parr, Diego Silva, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 51, replaced: Karl Oskar Fjørtoft }
+          - { player: Trond Fredriksen, minute: 67, replaced: Denis Selimovic }
+      - team: away
+        formation: 4-4-2
+        starters: [Jon Knudsen, Christian Keller, Morten Morisbak Skjønsberg, Mike Kjølø, Bjørnar Holmvik, Johan Andersson, Anthony Annan, Pontus Farnerud, Alanzinho, Veigar Pall Gunnarsson, Daniel Nannskog]
+        substitutes:
+          - { player: Tom Stenvoll, minute: 78, replaced: Christian Keller }
+          - { player: Henning Hauger, minute: 86, replaced: Johan Andersson }
+    note: AaFKs lag er lest av spillerbørsen på side 18. Målrekka i boksen fører Gunnarssons mål som «2-1».
+  - matchId: 2008-08-30-aalesunds-fk-fredrikstad
+    issueId: "d4546c0a493a5788ada78690731ca40e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080901_126_203_1
+    issued: 2008-09-01
+    page: 20
+    printed: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 9731
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events: []
+    lineups:
+      - team: home
+        starters: [Andreas Lie, Enar Jääger, Daniel Arnefjord, Jonatan Tollås, Erlend Holm, Alexander Mathisen, Trond Fredriksen, Khari Stephenson, Jonathan Parr, Peter Orry Larsen, Diego Silva]
+        substitutes:
+          - { player: Lasse Olsen, minute: 64, replaced: Diego Silva }
+          - { player: Karl Oskar Fjørtoft, minute: 76, replaced: Peter Orry Larsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Daniel Örlund, Pål André Czwartek, Patrik Gerrbrand, Raio Piiroja, Jan Tore Ophaug, Joachim Thomassen, Hans Erik Ramberg, Ardian Gashi, Fernando Wallace Pereira, Raymond Kvisvik, Dominic Adiyiah]
+        substitutes:
+          - { player: Martin Elvestad, minute: 82, replaced: Joachim Thomassen }
+          - { player: Everton Santos da Costa, minute: 73, replaced: Dominic Adiyiah }
+    note: "AaFKs lag er lest av spillerbørsen på samme side. Boksen sier «Kort: Ingen» og fører ikke pausestilling."
+  - matchId: 2008-09-14-hamarkameratene-aalesunds-fk
+    issueId: "d5e6c3de14538b9778803a5785f21a81"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080915_126_214_1
+    issued: 2008-09-15
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nye Briskeby gressbane
+    attendance: 6865
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 1, type: goal, team: home, player: Vegar Bjerke }
+      - { minute: 30, type: goal, team: home, player: Olivier Karekezi }
+      - { minute: 50, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Ante Vitaic }
+      - { type: yellow_card, team: home, player: Tom Kristoffersen }
+      - { type: yellow_card, team: home, player: Vegar Bjerke }
+      - { type: yellow_card, team: away, player: Jonathan Parr }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Jon Masalin, Arnar Førsund, Knut Henry Haraldsen, Frode Bjørnevik, Tom Kristoffersen, Vegar Bjerke, Ante Vitaic, Markus Ringberg, Tommy Øren, Oluwasegun Abiodun, Olivier Karekezi]
+        substitutes:
+          - { player: John Anders Rise, minute: 90, replaced: Tommy Øren }
+      - team: away
+        starters: [Andreas Lie, Jonatan Tollås, Amund Skiri, Daniel Arnefjord, Enar Jääger, Khari Stephenson, Karl Oskar Fjørtoft, Johan Arneng, Erlend Holm, Tor Hogne Aarøy, Jonathan Parr]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 46, replaced: Karl Oskar Fjørtoft }
+          - { player: Peter Kopteff, minute: 46, replaced: Erlend Holm }
+          - { player: Diego Silva, minute: 80, replaced: Amund Skiri }
+    note: Boksen gir bare HamKams lag. AaFKs lag er lest av spillerbørsen på side 16, som fører de to første innbytterne «Inn 45.min». De er ført som 46, slik et bytte etter 45 minutter føres ellers.
+  - matchId: 2008-09-21-aalesunds-fk-valerenga
+    issueId: "4ddce50833778664adf5e935821403ac"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080922_126_221_1
+    issued: 2008-09-22
+    page: 21
+    printed: { home: 0, away: 0 }
+    venue: Color Line Stadion
+    attendance: 10637
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { type: yellow_card, team: away, player: Freddy Dos Santos }
+    lineups:
+      - team: home
+        starters: [Nenad Novakovic, Daniel Arnefjord, Haraldur Gudmundsson, Jonatan Tollås, Jonathan Parr, Alexander Mathisen, Amund Skiri, Johan Arneng, Peter Kopteff, Peter Orry Larsen, Khari Stephenson]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 55, replaced: Alexander Mathisen }
+          - { player: Diego Silva, minute: 79, replaced: Khari Stephenson }
+          - { player: Trond Fredriksen, minute: 86, replaced: Peter Orry Larsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Troy Perkins, Jarle André Storbæk, André Muri, Kjetil Wæhler, Allan K. Jepsen, Freddy dos Santos, Martin Andresen, Kristofer Hæstad, Lars Iver Strand, Bengt Sæternes, Luton Shelton]
+        substitutes:
+          - { player: Bojan Zajic, minute: 72, replaced: Freddy dos Santos }
+          - { player: Mohammed Abdellaoue, minute: 61, replaced: Luton Shelton }
+    note: Boksen gir bare Vålerengas lag og fører ikke pausestilling. AaFKs lag er lest av spillerbørsen på side 20.
+  - matchId: 2008-09-28-aalesunds-fk-rosenborg-bk
+    issueId: "78f54f99e35480972d5de97dda4b98c6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20080929_126_227_1
+    issued: 2008-09-29
+    page: 21
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10528
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 45, type: penalty_goal, team: home, player: Johan Arneng }
+      - { minute: 53, type: goal, team: away, player: Didier Konan Ya }
+      - { minute: 70, type: goal, team: away, player: Didier Konan Ya }
+      - { type: yellow_card, team: home, player: Peter Kopteff }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Abdou Razack Traoré }
+      - { type: yellow_card, team: away, player: Didier Konan Ya }
+      - { type: yellow_card, team: away, player: Andreas Nordvik }
+    lineups:
+      - team: home
+        starters: [Nenad Novakovic, Daniel Arnefjord, Jonatan Tollås, Haraldur Gudmundsson, Jonathan Parr, Lasse Olsen, Peter Orry Larsen, Johan Arneng, Khari Stephenson, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 32, replaced: Peter Orry Larsen }
+          - { player: Amund Skiri, minute: 81, replaced: Haraldur Gudmundsson }
+          - { player: Glenn Roberts, minute: 81, replaced: Khari Stephenson }
+      - team: away
+        formation: 4-3-3
+        starters: [Rune A. Jarstein, Andreas Nordvik, Kris Stadsgaard, Vadim Demidov, Michael Dorsin, Per Ciljan Skjelbred, Anthony Annan, Marek Sapara, Abdou Razack Traoré, Steffen Iversen, Didier Konan Ya]
+        substitutes:
+          - { player: Alejandro Lago, minute: 46, replaced: Kris Stadsgaard }
+          - { player: Besart Berisha, replaced: Marek Sapara }
+          - { player: Øyvind Storflor, minute: 63, replaced: Abdou Razack Traoré }
+    note: Boksen gir bare Rosenborgs lag og fører Berisha inn i «91. min.», som står uten minutt. AaFKs lag er lest av spillerbørsen på side 20. Børsen fører Fredriksen «Inn 32. minutt» uten å si for hvem, men omtalen av Larsen sier at han måtte forlate banen rett etter halvtimen.
+  - matchId: 2008-10-05-stromsgodset-aalesunds-fk
+    issueId: "f678a75a0d808980a3edf08a26ca6bc6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20081006_126_233_1
+    issued: 2008-10-06
+    page: 21
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Marienlyst stadion
+    attendance: 5125
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 60, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: David Nielsen }
+      - { type: yellow_card, team: away, player: Daniel Arnefjord }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Adam Larsen, Alexander Aas, Inge André Olsen, Glenn Andersen, Joel Riddez, Fredrik Winsnes, Komlan Amewou, Fredrik Nordkvelle, Stian Ohr, David Nielsen, Steffen Nystrøm]
+        substitutes:
+          - { player: André Bergdølmo, minute: 46, replaced: Komlan Amewou }
+          - { player: Thomas Sørum, minute: 61, replaced: Fredrik Nordkvelle }
+          - { player: Mohammed Keita, minute: 82, replaced: Stian Ohr }
+      - team: away
+        starters: [Nerad Novakovic, Daniel Arnefjord, Jonatan Tollås, Haraldur Gudmundsson, Enar Jääger, Amund Skiri, Lasse Olsen, Trond Fredriksen, Khari Stephenson, Jonathan Parr, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Glenn Roberts, minute: 90, replaced: Lasse Olsen }
+    note: Boksen gir bare Strømsgodsets lag. AaFKs lag er lest av spillerbørsen på side 20, som skriver «Nerad Novakovic».
+  - matchId: 2008-10-19-aalesunds-fk-bodo-glimt
+    issueId: "22d431e7a26d979cb876632d0fa4266d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20081020_126_245_1
+    issued: 2008-10-20
+    page: 20
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 9900
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 19, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Stian Teting }
+      - { minute: 49, type: second_yellow_card, team: away, player: Stian Theting }
+    lineups:
+      - team: home
+        starters: [Nenad Novakovic, Jonathan Parr, Jonatan Tollås, Haraldur Gudmundsson, Erlend Holm, Lasse Olsen, Johan Arneng, Amund Skiri, Trond Fredriksen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Khari Stephenson, minute: 82, replaced: Tor Hogne Aarøy }
+          - { player: Alexander Mathisen, minute: 90, replaced: Peter Kopteff }
+          - { player: Peter Orry Larsen, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-3-3
+        starters: [Pavel Londak, Mounir Hamoud, Stian Theting, Alo Bärengrub, Ruben Imingen, Runar Berg, Thomas Rønning, Birkir Bjarnason, Jan Derek Sørensen, Thiago Martins, Trond Olsen]
+        substitutes:
+          - { player: Håvard Zakariassen, minute: 33, replaced: Alo Bärengrub }
+          - { player: Olav Raastad, minute: 9, replaced: Birkir Bjarnason }
+          - { player: Robert Vikestad, minute: 74, replaced: Thiago Martins }
+    note: Boksen gir bare Bodø/Glimts lag og fører ikke bane. Den skriver «Stian Teting» blant de gule kortene og «Stian Theting (49, to gule)» under rødt kort. AaFKs lag er lest av spillerbørsen på samme side, som fører Larsen inn i «92. min.». Det står uten minutt.
+  - matchId: 2008-10-26-lyn-aalesunds-fk
+    issueId: "d35654000c85597df0e8b4f5a19408cc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20081027_126_251_1
+    issued: 2008-10-27
+    page: 20
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 4414
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { minute: 33, type: goal, team: home, player: Tomasz Sokolowski }
+      - { minute: 62, type: goal, team: home, player: Espen Hoff }
+      - { minute: 82, type: penalty_goal, team: home, player: Diego Guastavino }
+      - { type: yellow_card, team: home, player: Indridi Sigurdsson }
+      - { type: yellow_card, team: home, player: Lars Kristian Eriksen }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Lars Kristian Eriksen, Indridi Sigurdsson, Tommy Berntsen, Shane Stefanutto, Theodor Elmar Bjarnason, Tomasz Sokolowski, Paul Obiefule, Espen Hoff, Kim Holmen, Lucas Pratto]
+        substitutes:
+          - { player: Diego Guastavino, minute: 80, replaced: Espen Hoff }
+          - { player: Erling Knudtzon, minute: 59, replaced: Kim Holmen }
+          - { player: Adama Diomande, minute: 86, replaced: Lucas Pratto }
+      - team: away
+        starters: [Nenad Novakovic, Daniel Arnefjord, Amund Skiri, Haraldur Gudmundsson, Enar Jääger, Lasse Olsen, Johan Arneng, Trond Fredriksen, Khari Stephenson, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 52, replaced: Khari Stephenson }
+          - { player: Alexander Mathisen, minute: 68, replaced: Trond Fredriksen }
+          - { player: Glenn Roberts, minute: 70, replaced: Lasse Olsen }
+    note: Boksen gir bare Lyns lag. AaFKs lag er lest av spillerbørsen på samme side.
+  - matchId: 2008-11-02-aalesunds-fk-lillestrom
+    issueId: "e89d73657f57416b7ac41d1dbfcdd319"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20081103_126_257_1
+    issued: 2008-11-03
+    page: 21
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 10639
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 16, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 78, type: goal, team: home, player: Peter Kopteff }
+      - { minute: 81, type: goal, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Frode Kippe }
+      - { type: yellow_card, team: away, player: Espen Søgård }
+      - { type: yellow_card, team: away, player: Arild Sundgot }
+    lineups:
+      - team: home
+        starters: [Nenad Novakovic, Enar Jääger, Jonatan Tollås, Daniel Arnefjord, Jonathan Parr, Lasse Olsen, Johan Arneng, Amund Skiri, Trond Fredriksen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 89, replaced: Lasse Olsen }
+          - { player: Diego Silva, replaced: Peter Kopteff }
+      - team: away
+        formation: 4-4-2
+        starters: [Otto Fredriksson, John Anders Bjørkøy, Vidar Riseth, Frode Kippe, Steinar Pedersen, Bjørn Helge Riise, Espen Søgård, Khaled Mouelhi, Magnus Myklebust, Arild Sundgot, Olivier Occean]
+        substitutes:
+          - { player: Mattis Bolly, minute: 76, replaced: Magnus Myklebust }
+    note: Boksen gir bare Lillestrøms lag. AaFKs lag er lest av spillerbørsen på side 20, som fører Silva inn i «91. min.». Det står uten minutt.
+  - matchId: 2008-11-08-sogndal-aalesunds-fk
+    issueId: "aa5963554333c830fb4d1b646ede8622"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20081110_126_263_1
+    issued: 2008-11-10
+    page: 20
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Fosshaugane Campus
+    attendance: 3553
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 22, type: goal, team: away, player: Daniel Arnefjord }
+      - { minute: 50, type: goal, team: home, player: Rune Bolseth }
+      - { minute: 53, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 60, type: own_goal, team: away, player: Lukasz Nadolski }
+      - { minute: 90, stoppage: 4, printedMinute: "90+4", type: goal, team: away, player: Diego Silva }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        starters: [Piotr Leciejewski, Lukasz Nadolski, Lars Grorud, Morten Christensen, Per Egil Flo, Henrik Furebotn, Harald Stormoen, Rune Bolseth, Mats Solheim, Espen Olsen, Kai Risholt]
+        substitutes:
+          - { player: Daniel Lubienicki, minute: 73, replaced: Henrik Furebotn }
+          - { player: Tarjei Dale, minute: 65, replaced: Mats Solheim }
+          - { player: Anders Stadheim, minute: 46, replaced: Espen Olsen }
+      - team: away
+        starters: [Nenad Novakovic, Enar Jääger, Daniel Arnefjord, Jonatan Tollås, Jonathan Parr, Peter Orry Larsen, Johan Arneng, Amund Skiri, Trond Fredriksen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Haraldur Gudmundsson, minute: 26, replaced: Daniel Arnefjord }
+          - { player: Lasse Olsen, minute: 65, replaced: Peter Orry Larsen }
+          - { player: Diego Silva, minute: 90, replaced: Peter Kopteff }
+    note: Kvalik, første kamp. Boksen gir bare Sogndals lag, fører Silvas mål som «90 + 4» og skriver «Daniel Lubienicki», som er Daniel Marcin Lubieniecki i returkampen. AaFKs lag er lest av spillerbørsen på samme side, der Silva kom inn i 90. minutt og scoret etter 15 sekunder.
+  - matchId: 2008-11-12-aalesunds-fk-sogndal
+    issueId: "2113d051e7f37cb618de68dcc8c3a1e6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20081113_126_266_1
+    issued: 2008-11-13
+    page: 25
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    venue: Color Line stadion
+    attendance: 8646
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 14, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 31, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 43, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 67, type: goal, team: away, player: Håvard Flo }
+      - { type: yellow_card, team: home, player: Nenad Novakovic }
+      - { type: yellow_card, team: away, player: Daniel Marcin Lubieniecki }
+      - { type: yellow_card, team: away, player: Lukasz Nadolski }
+    lineups:
+      - team: home
+        starters: [Nenad Novakovic, Enar Jääger, Jonatan Tollås, Haraldur Gudmundsson, Jonathan Parr, Lasse Olsen, Johan Arneng, Amund Skiri, Trond Fredriksen, Peter Kopteff, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Diego Silva, minute: 64, replaced: Lasse Olsen }
+          - { player: Alexander Mathisen, minute: 84, replaced: Peter Kopteff }
+          - { player: Khari Stephenson, minute: 88, replaced: Trond Fredriksen }
+      - team: away
+        formation: 4-4-2
+        starters: [Piotr Leciejewski, Lukasz Nadolski, Lars Grorud, Morten Christensen, Per Egil Flo, Henrik Furebotn, Daniel Marcin Lubieniecki, Rune Bolseth, Mats Solheim, Tarjei Dale, Håvard Flo]
+        substitutes:
+          - { player: Kai Risholt, minute: 69, replaced: Per Egil Flo }
+          - { player: Harald Stormoen, minute: 64, replaced: Mats Solheim }
+          - { player: Anders Stadheim, minute: 64, replaced: Tarjei Dale }
+    note: Kvalifisering til Eliteserien, andre kamp, sammenlagt 7–2. Boksen gir bare Sogndals lag. AaFKs lag er lest av spillerbørsen på side 24.
