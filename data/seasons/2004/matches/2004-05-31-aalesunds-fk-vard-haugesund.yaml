@@ -24,7 +24,7 @@ events:
     type: goal
     team: home
     player: Amund Skiri
-  - minute: 27
+  - minute: 28
     type: goal
     team: home
     player: Morten Moldskred
@@ -108,6 +108,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-06-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b5617292a5f115299f711b1f5f83853?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Haugesunds Avis 2004-06-01, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -116,7 +122,25 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 27
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 1. juni 2004, side 36.
+      - value: 28
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 1. juni 2004, side 17.
+      - value: 28
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Haugesunds Avis 1. juni 2004, side 29.
+    resolved: true
+    chosen: 28
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Haugesunds Avis har 28. minutt, Dagsavisen 27.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-05-31-aalesunds-fk-vard-haugesund

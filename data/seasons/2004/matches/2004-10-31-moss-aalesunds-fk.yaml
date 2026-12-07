@@ -31,7 +31,7 @@ events:
   - minute: 86
     type: goal
     team: home
-    player: John André Fredriksen
+    player: Jon André Fredriksen
 lineups:
   home:
     formation: 4-4-2
@@ -50,7 +50,7 @@ lineups:
     subs:
       - Andreas Johansen
       - Lars Herbert Nordgård
-      - John André Fredriksen
+      - Jon André Fredriksen
   away:
     starters:
       - Kim Deinoff
@@ -104,9 +104,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-11-01, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed6d18706ddba6a4a0757417bb44f93a?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Moss Avis 2004-11-01, side 16, som tredje kilde for skrivemåten av Fredriksens fornavn. Målminuttene der stemmer med arkivet. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[2].player
+    values:
+      - value: Jon André Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 1. november 2004, side 34.
+      - value: John André Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 1. november 2004, side 19.
+      - value: Jon-André Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Moss Avis 1. november 2004, side 16.
+    resolved: true
+    chosen: Jon André Fredriksen
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Dagsavisen og Moss Avis skriver fornavnet Jon André, Moss Avis med bindestrek. Sunnmørsposten er alene om John André.
+    locked: false
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-31-moss-aalesunds-fk
