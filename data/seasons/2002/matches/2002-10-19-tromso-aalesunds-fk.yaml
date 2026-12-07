@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: alfheim-stadion
 neutralVenue: false
 attendance: 4626
 referee: Kjell Alseth
@@ -99,6 +100,12 @@ providers:
       - lineups.home
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-10-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4e94da3f711d2f172dbf264faa28d88a?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-10-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192

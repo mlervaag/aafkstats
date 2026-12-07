@@ -1,0 +1,81 @@
+competitionId: forstedivisjon
+season: 1950
+table:
+  - position: 1
+    name: Kristiansund
+    clubId: kfk
+    played: 10
+    wins: 5
+    draws: 5
+    losses: 0
+    goalsFor: 23
+    goalsAgainst: 12
+    points: 15
+    outcome: playoff
+    note: Play-off
+  - position: 2
+    name: Aalesund
+    clubId: aalesunds-fk
+    played: 10
+    wins: 5
+    draws: 5
+    losses: 0
+    goalsFor: 21
+    goalsAgainst: 13
+    points: 15
+    outcome: none
+  - position: 3
+    name: Molde
+    clubId: molde-fk
+    played: 10
+    wins: 4
+    draws: 3
+    losses: 3
+    goalsFor: 20
+    goalsAgainst: 13
+    points: 11
+    outcome: none
+  - position: 4
+    name: Braatt
+    clubId: braatt
+    played: 10
+    wins: 3
+    draws: 4
+    losses: 3
+    goalsFor: 18
+    goalsAgainst: 19
+    points: 10
+    outcome: none
+  - position: 5
+    name: Rollon
+    clubId: rollon
+    played: 10
+    wins: 1
+    draws: 3
+    losses: 6
+    goalsFor: 13
+    goalsAgainst: 27
+    points: 5
+    outcome: none
+  - position: 6
+    name: Clausenengen
+    clubId: clausenengen
+    played: 10
+    wins: 0
+    draws: 4
+    losses: 6
+    goalsFor: 10
+    goalsAgainst: 21
+    points: 4
+    outcome: relegated
+    note: Not relegated
+progression: []
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/1950/First.html
+    retrievedAt: 2026-12-07
+    fields:
+      - table
+    note: Lest med rsssf@1. Tabellen er hentet.
+sources: []
+note: "Plasseringskurven er utelatt: sida har bare tabeller, ingen enkeltresultater."

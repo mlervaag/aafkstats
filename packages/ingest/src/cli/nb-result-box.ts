@@ -1,4 +1,7 @@
+import { writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import { stringify } from "yaml";
+import { match as matchSchema } from "@aafkstats/schema";
 import { crossValidate, loadArchive, repoRoot } from "@aafkstats/schema/load";
 import type { Archive } from "@aafkstats/schema/load";
 import type { MatchEvent } from "@aafkstats/schema";
@@ -7,7 +10,7 @@ import { assertMayFetch, assertMayPublish } from "../policy.js";
 import { joinLines, readPageText } from "../adapters/nb-pages.js";
 import { aafkSide, canonicalNames, parseResultBoxes } from "../adapters/nb-result-box.js";
 import type { ResultBox } from "../adapters/nb-result-box.js";
-import { newEnrichmentReport, planEnrichment, summarize, writeEnrichments } from "../enrich.js";
+import { newEnrichmentReport, planEnrichment, sameNameWrittenDifferently, summarize, writeEnrichments } from "../enrich.js";
 import type { ArchiveMatch, PlannedEnrichment } from "../enrich.js";
 
 /**
@@ -41,6 +44,10 @@ interface Args {
   retrievedAt: string;
   refresh: boolean;
   write: boolean;
+  /** Avgjør åpne konflikter om tilskuertall og dommer i stedet for å berike. */
+  resolveConflicts: boolean;
+  /** Fil planen for konfliktene skrives til, så unntakene kan lages før noe endres. */
+  planOut?: string;
 }
 
 interface NbItem {
@@ -161,6 +168,11 @@ async function run(args: Args): Promise<void> {
     + `${args.write ? " (skriv)" : " (tørrkjøring)"}`,
   );
 
+  if (args.resolveConflicts) {
+    await resolveConflicts(root, all, args);
+    return;
+  }
+
   const known = knownAafkNames(archive, args.season);
   const report = { ...newEnrichmentReport(), skipped: [] as string[], remarks: [] as string[] };
   const planned: PlannedEnrichment[] = [];
@@ -275,6 +287,135 @@ async function run(args: Args): Promise<void> {
   console.log(`Skrev ${planned.length} kampfiler.`);
 }
 
+interface ConflictProposal {
+  matchId: string;
+  file: string;
+  conflictIndex: number;
+  field: "attendance" | "referee";
+  current: string | number | undefined;
+  chosen: string | number;
+  /** Det avisa selv trykket, som kan være en annen skrivemåte enn den valgte. */
+  said: string | number;
+  chosenProviderId: string;
+  valueChange: boolean;
+  issued: string;
+  page: number;
+  url: string;
+}
+
+/**
+ * Avgjør åpne konflikter med avisa som tredje kilde.
+ *
+ * Berikelsene fører uenighet om tilskuertall og dommer som uavgjort: to kilder,
+ * to verdier, ingen valgt. Resultatboksen er en tredje kilde, uavhengig av
+ * begge. Sier den det samme som nøyaktig én av dem, er konflikten avgjort på
+ * det grunnlaget, og det står i kampfila hvilken utgave og side som avgjorde.
+ * Sier den noe tredje, eller ingenting, blir konflikten stående.
+ *
+ * Å avgjøre en konflikt endrer en eksisterende kamp, og det godtar ikke
+ * bevaringsvernet uten unntak. Derfor skriver tørrkjøringen planen til fil
+ * (`--plan-out`), slik at unntakene kan legges inn og godkjennes først.
+ */
+async function resolveConflicts(root: string, all: ArchiveMatch[], args: Args): Promise<void> {
+  const isOpen = (entry: ArchiveMatch["conflicts"][number]) =>
+    entry.decision === "unresolved" && (entry.field === "attendance" || entry.field === "referee");
+  const targets = all.filter((match) => match.conflicts.some(isOpen));
+  console.log(
+    `${args.newspaper} som tredje kilde, ${args.season} → ${args.competition}: ${targets.length} kamper med åpen konflikt`
+    + `${args.write ? " (skriv)" : " (tørrkjøring)"}`,
+  );
+
+  const proposals: ConflictProposal[] = [];
+  for (const target of targets) {
+    const log: string[] = [];
+    let hit: Found | undefined;
+    try {
+      hit = await findBox(target, args, log);
+    } catch (error) {
+      log.push(error instanceof Error ? error.message : String(error));
+    }
+    if (!hit) { console.error(`IKKE FUNNET: ${target.id}: ${log.join("; ") || "ingen boks funnet"}`); continue; }
+
+    for (const [conflictIndex, conflict] of target.conflicts.entries()) {
+      if (!isOpen(conflict)) continue;
+      const field = conflict.field as "attendance" | "referee";
+      const said = field === "attendance" ? hit.box.attendance : hit.box.referee;
+      const values = conflict.values.map((entry) => `${entry.value} (${entry.providerId})`).join(" mot ");
+      if (said === undefined) { console.error(`UAVGJORT: ${target.id} ${field}: boksen oppgir ikke feltet. ${values}`); continue; }
+      const agreeing = conflict.values.filter((entry) =>
+        typeof said === "number"
+          ? entry.value === said
+          : typeof entry.value === "string" && (entry.value === said || sameNameWrittenDifferently(entry.value, said)));
+      if (agreeing.length !== 1) {
+        console.error(`UAVGJORT: ${target.id} ${field}: ${args.newspaper} sier ${said}. ${values}`);
+        continue;
+      }
+      const chosen = agreeing[0]!.value as string | number;
+      const current = field === "attendance" ? target.attendance : target.referee;
+      proposals.push({
+        matchId: target.id, file: target.file, conflictIndex, field, current, chosen, said,
+        chosenProviderId: agreeing[0]!.providerId, valueChange: current !== chosen,
+        issued: hit.issued, page: hit.page, url: hit.url,
+      });
+      console.log(`  ${target.id} ${field}: ${args.newspaper} ${hit.issued} s. ${hit.page} sier ${said} → ${chosen} (${agreeing[0]!.providerId})${current !== chosen ? `, arkivet har ${current}` : ""}. ${values}`);
+    }
+  }
+
+  console.log(JSON.stringify({
+    kamperMedÅpenKonflikt: targets.length,
+    avgjøres: proposals.length,
+    verdiEndres: proposals.filter((entry) => entry.valueChange).length,
+  }, null, 2));
+  if (args.planOut) await writeFile(resolve(args.planOut), `${JSON.stringify(proposals, null, 2)}\n`, "utf8");
+
+  if (!args.write) {
+    console.log("Ingen filer skrevet. Legg inn unntak for planen før --write.");
+    return;
+  }
+
+  const byMatch = new Map<string, ConflictProposal[]>();
+  for (const proposal of proposals) byMatch.set(proposal.matchId, [...(byMatch.get(proposal.matchId) ?? []), proposal]);
+  for (const [matchId, entries] of byMatch) {
+    const source = all.find((match) => match.id === matchId)!;
+    const { file, ...value } = structuredClone(source);
+    for (const entry of entries) {
+      const conflict = value.conflicts[entry.conflictIndex]!;
+      const date = `${entry.issued.slice(0, 4)}-${entry.issued.slice(4, 6)}-${entry.issued.slice(6, 8)}`;
+      conflict.resolved = true;
+      conflict.decision = "independent_source";
+      conflict.chosen = entry.chosen;
+      conflict.chosenProviderId = entry.chosenProviderId;
+      conflict.decidedAt = args.retrievedAt;
+      // Avisas egen verdi føres som en tredje verdi, så avgjørelsen kan
+      // etterprøves mot det den bygger på og ikke bare mot begrunnelsen.
+      conflict.values.push({
+        value: entry.said,
+        providerId: "nasjonalbiblioteket",
+        note: `${args.newspaper} ${date}, side ${entry.page}, resultatboks lest med OCR: ${entry.url}`,
+      });
+      conflict.reason = `Resultatboksen i ${args.newspaper} ${date}, side ${entry.page}, oppgir ${entry.said}, `
+        + "og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen "
+        + "«en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har "
+        + "sett på faksimilen, som er åpen hos Nasjonalbiblioteket.";
+      delete conflict.note;
+      if (entry.field === "attendance") value.attendance = entry.chosen as number;
+      else value.referee = entry.chosen as string;
+    }
+    value.providers.push({
+      providerId: "nasjonalbiblioteket",
+      url: entries[0]!.url,
+      retrievedAt: args.retrievedAt,
+      fields: [],
+      note: `Lest med ${NB_RESULT_BOX_ADAPTER} som tredje kilde for å avgjøre konflikt om ${entries.map((entry) => entry.field === "attendance" ? "tilskuertall" : "dommer").join(" og ")}; se conflicts.`,
+    });
+    await writeFile(resolve(root, file), stringify(matchSchema.parse(value), { lineWidth: 0, defaultStringType: "PLAIN" }), "utf8");
+  }
+  const after = await loadArchive(root);
+  const issues = [...after.issues, ...crossValidate(after)];
+  if (issues.length > 0) throw new Error(`skrev ${byMatch.size} kamper, men arkivet har ${issues.length} feil; se pnpm validate`);
+  console.log(`Avgjorde ${proposals.length} konflikter i ${byMatch.size} kampfiler.`);
+}
+
 function parseArgs(argv: string[]): Args {
   const values = new Map<string, string>();
   const flags = new Set<string>();
@@ -291,7 +432,7 @@ function parseArgs(argv: string[]): Args {
   if (!Number.isInteger(season) || !competition) {
     throw new Error(
       "bruk: --season ÅR --competition ARKIV-ID [--newspaper Dagsavisen] [--limit N] [--offset N] "
-      + "[--retrieved-at ÅÅÅÅ-MM-DD] [--refresh] [--write]",
+      + "[--resolve-conflicts [--plan-out FIL]] [--retrieved-at ÅÅÅÅ-MM-DD] [--refresh] [--write]",
     );
   }
   const newspaper = values.get("--newspaper") ?? "Dagsavisen";
@@ -316,6 +457,8 @@ function parseArgs(argv: string[]): Args {
     retrievedAt: retrievedAt ?? new Date().toISOString().slice(0, 10),
     refresh: flags.has("--refresh"),
     write: flags.has("--write"),
+    resolveConflicts: flags.has("--resolve-conflicts"),
+    planOut: values.get("--plan-out"),
   };
 }
 

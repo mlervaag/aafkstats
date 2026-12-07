@@ -122,9 +122,9 @@ export function sameNameWrittenDifferently(a: string, b: string): boolean {
     && short.every((token) => long.includes(token));
 }
 
-/** Leverandøren som står oppført for feltet i dag, om noen gjør det. */
-function providerOf(target: ArchiveMatch, field: string): string | undefined {
-  return [...target.providers].reverse().find((entry) => entry.fields.includes(field))?.providerId;
+/** Kildeoppføringen som står for feltet i dag, om noen gjør det. */
+function providerOf(target: ArchiveMatch, field: string): ArchiveMatch["providers"][number] | undefined {
+  return [...target.providers].reverse().find((entry) => entry.fields.includes(field));
 }
 
 /**
@@ -152,19 +152,32 @@ export function planEnrichment(
   // konflikten som finnes.
   const recordConflict = (field: string, existing: string | number, incoming: string | number): void => {
     const owner = providerOf(target, field);
-    if (!providerId || !owner || owner === providerId) return;
-    const open = target.conflicts.find((entry) => entry.field === field && entry.decision === "unresolved");
-    if (open?.values.some((entry) => entry.value === incoming)) return;
+    if (!providerId || !owner) return;
+    // Samme leverandør er ikke det samme som samme kilde: Nasjonalbiblioteket
+    // står for både Dagsavisen og Sunnmørsposten. Bare samme dokument lest på
+    // nytt er ingen uenighet. To aviser som spriker er det, og da må det stå
+    // hvilket dokument hver verdi kom fra, siden leverandøren er lik.
+    const sameProvider = owner.providerId === providerId;
+    if (sameProvider && owner.url === url) return;
+    // Verdien er kjent også når konflikten den sto i er avgjort. Ellers ville
+    // neste kjøring av samme kilde åpnet en avgjort sak på nytt.
+    const known = target.conflicts.some((entry) =>
+      entry.field === field && entry.values.some((value) => value.value === incoming));
+    if (known) return;
+    const said = { value: incoming, providerId, ...(sameProvider ? { note: `${source}: ${url}` } : {}) };
     conflictFields.push(field);
     steps.push((match) => {
       const current = match.conflicts.find((entry) => entry.field === field && entry.decision === "unresolved");
       if (current) {
-        current.values.push({ value: incoming, providerId });
+        current.values.push(said);
         return;
       }
       match.conflicts.push({
         field,
-        values: [{ value: existing, providerId: owner }, { value: incoming, providerId }],
+        values: [
+          { value: existing, providerId: owner.providerId, ...(sameProvider && owner.url ? { note: owner.url } : {}) },
+          said,
+        ],
         resolved: false,
         decision: "unresolved",
         locked: false,

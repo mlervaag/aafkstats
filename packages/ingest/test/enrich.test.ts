@@ -109,6 +109,39 @@ describe("planEnrichment", () => {
     expect(again).toBeUndefined();
   });
 
+  it("åpner ikke en avgjort konflikt på nytt når kilden leses igjen", () => {
+    const target = match({
+      attendance: 7362,
+      providers: [{ providerId: "fotmob", url: "http://f", retrievedAt: "2026-08-03", fields: ["attendance"] }],
+      conflicts: [{
+        field: "attendance", resolved: true, decision: "independent_source", locked: false,
+        chosen: 7362, chosenProviderId: "fotmob", decidedAt: "2026-12-07", reason: "En tredje kilde sier 7362.",
+        values: [{ value: 7362, providerId: "fotmob" }, { value: 7365, providerId: "rsssf" }],
+      }],
+    } as Partial<ArchiveMatch>);
+    expect(planEnrichment(archive, target, { attendance: 7365 }, "u", "RSSSF", newEnrichmentReport(), "rsssf")).toBeUndefined();
+  });
+
+  it("fører uenighet mellom to aviser hos samme leverandør, med dokumentet på hver verdi", () => {
+    const target = match({
+      attendance: 4447,
+      providers: [{ providerId: "nasjonalbiblioteket", url: "https://www.nb.no/items/a?page=36", retrievedAt: "2026-12-07", fields: ["attendance"] }],
+    } as Partial<ArchiveMatch>);
+    const report = newEnrichmentReport();
+    const url = "https://www.nb.no/items/b?page=16";
+    const plan = planEnrichment(archive, target, { attendance: 4477 }, url, "Sunnmørsposten", report, "nasjonalbiblioteket");
+    expect(plan!.conflictFields).toEqual(["attendance"]);
+    const after = apply(target, plan);
+    expect(after.attendance).toBe(4447);
+    expect(after.conflicts[0]!.values).toEqual([
+      { value: 4447, providerId: "nasjonalbiblioteket", note: "https://www.nb.no/items/a?page=36" },
+      { value: 4477, providerId: "nasjonalbiblioteket", note: `Sunnmørsposten: ${url}` },
+    ]);
+    // Samme dokument lest en gang til er ingen uenighet med seg selv.
+    const same = planEnrichment(archive, target, { attendance: 4477 }, "https://www.nb.no/items/a?page=36", "Dagsavisen", newEnrichmentReport(), "nasjonalbiblioteket");
+    expect(same).toBeUndefined();
+  });
+
   it("fører ikke konflikt når ingen vet hvem som sa det som står der", () => {
     const target = match({ attendance: 11000 } as Partial<ArchiveMatch>);
     const report = newEnrichmentReport();

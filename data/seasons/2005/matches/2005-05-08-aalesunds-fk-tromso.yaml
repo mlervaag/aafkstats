@@ -54,6 +54,11 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8eba82dd8cf6a7722a35aefeac695ba7?page=27
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om tilskuertall; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -63,10 +68,16 @@ conflicts:
         providerId: rsssf
       - value: 10400
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 10450
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2005-05-09, side 28, resultatboks lest med OCR: https://www.nb.no/items/8eba82dd8cf6a7722a35aefeac695ba7?page=27"
+    resolved: true
+    chosen: 10450
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2005-05-09, side 28, oppgir 10450, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-05-08-aalesunds-fk-tromso
