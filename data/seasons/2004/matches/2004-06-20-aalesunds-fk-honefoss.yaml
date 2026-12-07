@@ -116,7 +116,7 @@ providers:
     fields:
       - attendance
       - events
-    note: Lest i faksimile av Ringerikes Blad 2004-06-21, side 17, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet og målminuttene. Ingen avistekst er lagret.
+    note: Lest i faksimile av Ringerikes Blad 2004-06-21, side 17, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet og målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -144,6 +144,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Ringerikes Blad har 4477 tilskuere, Dagsavisen 4447.
     locked: false
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[0].minute
     values:
       - value: 16
@@ -162,6 +163,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Ringerikes Blad har 17. minutt, Dagsavisen 16.
     locked: false
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].minute
     values:
       - value: 18
@@ -180,6 +182,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Ringerikes Blad har 19. minutt, Dagsavisen 18.
     locked: false
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[2].minute
     values:
       - value: 32
@@ -198,6 +201,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Ringerikes Blad har 34. minutt, Dagsavisen 32.
     locked: false
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[3].minute
     values:
       - value: 40
@@ -216,6 +220,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Ringerikes Blad har 42. minutt, Dagsavisen 40.
     locked: false
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-06-20-aalesunds-fk-honefoss

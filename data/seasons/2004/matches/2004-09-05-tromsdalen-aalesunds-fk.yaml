@@ -111,7 +111,7 @@ providers:
     retrievedAt: 2026-12-07
     fields:
       - events
-    note: Lest i faksimile av Nordlys 2004-09-06, side 24, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Ingen avistekst er lagret.
+    note: Lest i faksimile av Nordlys 2004-09-06, side 24, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -133,6 +133,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Nordlys har 7. minutt, Dagsavisen 6.
     locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].type
     values:
       - value: goal
@@ -151,6 +152,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Nordlys fører Karlsens andre mål som straffe, og referatet sier at han scoret fra straffemerket etter en drøy halvtime. Dagsavisen og Sunnmørsposten har ikke straffemerket, men sier ikke noe annet.
     locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[3].minute
     values:
       - value: 89
@@ -169,6 +171,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Nordlys har 88. minutt, Dagsavisen 89.
     locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[3].type
     values:
       - value: goal
@@ -187,6 +190,7 @@ conflicts:
     decidedAt: 2026-12-07
     reason: Sunnmørsposten og Nordlys fører Rune Johansens mål som straffe. Dagsavisen har ikke straffemerket.
     locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-09-05-tromsdalen-aalesunds-fk
