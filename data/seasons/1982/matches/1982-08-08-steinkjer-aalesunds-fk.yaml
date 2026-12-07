@@ -16,10 +16,39 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Jan Gunnar Kvam
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Jan Ola Ertsås
+  - minute: 27
+    type: goal
+    team: home
+    player: Dag Granamo
+  - minute: 42
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 52
+    type: goal
+    team: home
+    player: Bjørn Johnsen
+  - minute: 71
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: home
+    player: Joar Vaadal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=6
+    date: 1982-08-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=7
     date: 1982-08-09
 providers:
   - providerId: fotball-no
@@ -42,13 +71,14 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99078"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-08-09, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820809-3ef7ef99bf971c17e9acd6f571141368
     page: "7"
@@ -57,3 +87,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99078"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

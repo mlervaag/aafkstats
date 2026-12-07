@@ -10,16 +10,30 @@ competition:
 home:
   clubId: haugar
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 929
+referee: Hans Olav Instefjord
+events:
+  - minute: 25
+    type: goal
+    team: home
+    player: Peter Osborne
+  - minute: 58
+    type: goal
+    team: home
+    player: Peter Osborne
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d57b43b3b55b7be5bde55fe7741522ea?page=7
+    date: 1982-06-21
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d57b43b3b55b7be5bde55fe7741522ea?page=8
     date: 1982-06-21
 providers:
   - providerId: fotball-no
@@ -40,6 +54,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d57b43b3b55b7be5bde55fe7741522ea?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-06-21, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19820621-d57b43b3b55b7be5bde55fe7741522ea
+    page: "8"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +79,3 @@ aliases:
   fotball-no: "99056"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19820621-d57b43b3b55b7be5bde55fe7741522ea
-    page: "8"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
