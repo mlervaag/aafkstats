@@ -24,6 +24,10 @@ menneske har ikke kontrollert lesingen.
 - **Fjorten seriekamper fra 1959 og 1960 er nye,** datert fra Tidens Krav og
   koblet til 27 kildepåstander. Se
   [Radene fra 1959 og 1960 søkt opp i Tidens Krav](#radene-fra-1959-og-1960-søkt-opp-i-tidens-krav).
+- **Åtte kamper til fra 1959 og 1960 er nye,** datert fra Sunnmørsposten der
+  Tidens Krav bare hadde resultatet. To er NM-kamper som gikk til
+  ekstraomganger. Se
+  [De åtte kampene datert fra Sunnmørsposten](#de-åtte-kampene-datert-fra-sunnmørsposten).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -374,7 +378,8 @@ merke i spalten kan være spilt lørdag.
 
 - **Avisa og medlemsbladet er enige om alle fjorten resultatene.** To av dem,
   Braatt 4–1 og KFK 1–5, er rader fra 1959 som ble rettet. Den tredje rettede
-  seriekampen, Hødd 3–0, står også i avisa, men er ikke kanonisert, se under.
+  seriekampen, Hødd 3–0, står også i avisa. Den ble kanonisert senere etter
+  Sunnmørsposten, se under.
 - **27 kildepåstander er koblet:** sju fra 1959-bladet, sju fra 1960-bladet og
   tretten fra 1965-bladet. Bare tomme felt er fylt, så ingen unntak trengs. I
   statusrapporten for avisløypa venter 548 påstander på visuell kontroll, mot
@@ -402,31 +407,62 @@ merke i spalten kan være spilt lørdag.
 - **Framtid 5–1, ikke 5–0.** Tidens Krav 3.10.1960 s. 8 har Ålesund–Framtid
   5–1, og referatet nevner det femte målet. Tabellen etter kampen,
   sju kamper og 16–8 i mål, stemmer med 5–1. Raden i 1965-bladet er feil.
-  Kampen er ikke kanonisert, fordi avisa ikke sier hvilken dag i helga den ble
-  spilt.
+  Tidens Krav sier ikke hvilken dag i helga kampen ble spilt. Den ble
+  kanonisert senere etter Sunnmørsposten, se under.
 - Langevåg 1–4 eller 4–1 våren 1960 er ikke funnet. Kampen var en privatkamp,
   og Tidens Krav skriver ikke om den.
 
-**Åtte kamper er funnet, men ikke kanonisert,** fordi avisa ikke sier hvilken
-dag de ble spilt:
+**Åtte kamper ble funnet, men ikke kanonisert,** fordi Tidens Krav ikke sier
+hvilken dag de ble spilt. Alle åtte er senere datert fra Sunnmørsposten, se
+[neste avsnitt](#de-åtte-kampene-datert-fra-sunnmørsposten).
 
-| Helg | Kamp | Resultat | Tidens Krav |
-|---|---|---|---|
-| 1959-06-13/14 | Kvik–AaFK, NM 2. runde | 2–1 e.e. | 15.6.1959 s. 2 |
-| 1959-09-05/06 | Hødd–AaFK | 0–3 | 7.9.1959 s. 2, «i Ulsteinvik» |
-| 1959-09-19/20 | Skarbøvik–AaFK | 1–1 | 21.9.1959 s. 8 |
-| 1960-06-04/06 | Herd–AaFK, NM 1. runde | 3–2 | 7.6.1960 s. 4 |
-| 1960-08-13/14 | Herd–AaFK | 1–3 | 15.8.1960 s. 4 |
-| 1960-08-20/21 | AaFK–KFK | 2–1 | 22.8.1960 s. 1 og s. 2, Aksla stadion |
-| 1960-09-03/04 | Langevåg–AaFK | 4–2 | 5.9.1960 s. 4 |
-| 1960-10-01/02 | AaFK–Framtid | 5–1 | 3.10.1960 s. 8 |
+## De åtte kampene datert fra Sunnmørsposten
 
-Herd–Ålesund i NM 1960 var satt opp til søndag 5. juni, men samme utgave
-viser at Skarbøvik–Hødd i samme runde ble spilt lørdag. Tidens Krav fører
-kampen som 3–2 uten ekstraomganger. Medlemsbladet sier «ekstraomg.». Herd
-spilte hjemmekampene sine i Ålesund, og Tidens Krav 12.8.1960 sier at
-seriekampen mot Herd skulle spilles «i Ålesund». Begge listene fører den uten
-stjerne. Sunnmørsposten vil trolig gi dagen for alle åtte.
+Sunnmørsposten for 1959 og 1960 er lest i faksimile 8. desember 2026, med
+innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Bare
+fakta er lagret, ingen avistekst utover korte sitater i kampfilene.
+
+Mandagsreferatet sier sjelden hvilken dag kampen ble spilt. Dagen kom derfor
+fra lørdagsannonsen eller forhåndsomtalen. Annonsen sier for eksempel «søndag
+kl. 16» og forhåndsomtalen fredag «kveldens kamp». Referatet etter kampen
+bekrefter resultatet. Kampene mot Herd viser hvorfor dette trengs: begge ble
+spilt fredag kveld på Aksla, og Tidens Krav førte dem i mandagsspalten.
+
+| Dato | Kamp | Resultat | Dagen fra | Mer fra avisa |
+|---|---|---|---|---|
+| 1959-06-14 | Kvik–AaFK, NM 2. runde | 2–1 e.e. | Referatet 15.6, «i går» | Lerkendal stadion, 850 tilskuere, 1–1 ved pause og etter ordinær tid |
+| 1959-09-06 | Hødd–AaFK | 0–3 | Referatet 7.9, «i Ulsteinvik søndag» | 0–2 ved pause |
+| 1959-09-20 | Skarbøvik–AaFK | 1–1 | Annonsen 19.9, «søndag kl. 16» | 1–0 ved pause, dommer Foss |
+| 1960-06-03 | Herd–AaFK, NM 1. runde | 3–2 e.e. | Forhåndsomtalen 3.6, «kveldens kamp» | Aksla, 2–2 etter ordinær tid, referat lørdag 4.6 |
+| 1960-08-12 | Herd–AaFK | 1–3 | Annonsen 12.8, «i kveld kl. 19,00» | Aksla stadion, referat lørdag 13.8, dommer Foss |
+| 1960-08-21 | AaFK–KFK | 2–1 | Annonsen 20.8, «søndag 21. august kl. 13» | Aksla stadion |
+| 1960-09-04 | Langevåg–AaFK | 4–2 | Annonsen 3.9, «sundag 4 sept. kl. 16.30» | Langevåg |
+| 1960-10-02 | AaFK–Framtid | 5–1 | Annonsen 1.10, «søndag 2. oktober kl. 16» | Aksla stadion |
+
+- **Avisa og medlemsbladene er enige om alle åtte resultatene.** Det gjelder
+  også de to NM-kampene, som gikk til ekstraomganger slik medlemsbladet og
+  kretsens årsrapport sier. Tidens Krav 7.6.1960 fører Herd–Ålesund 3–2 uten
+  ekstraomganger, og det er feil.
+- **NM-kampen mot Herd ble spilt fredag 3. juni,** ikke søndag 5. juni som
+  oppsatt. Sunnmørsposten hadde referatet allerede lørdag.
+- **Seriekampen mot Herd ble spilt fredag 12. august,** ikke i helga.
+  Medlemsbladet fører den uten stjerne. Herd spilte hjemmekampene sine på
+  Aksla, så kampen står som Herds hjemmekamp på Aksla stadion.
+- **Avsparket er ført der annonsen gir det.** Det gjelder fem av kampene. Det
+  er tiden annonsen oppga.
+- **Tilskuertallet er ført bare for Kvik-kampen.** Referatet fra AaFK–KFK
+  anslår publikum til 1200–1400, og et spenn føres ikke. Dommeren er bare
+  nevnt med etternavn, så den står i notatet og ikke i feltet.
+- **Sytten kildepåstander er koblet:** tre fra 1959-bladet, fem fra
+  1960-bladet, sju fra 1965-bladet og én fra hver av kretsens årsrapporter for
+  1959 og 1960. Bare tomme felt er fylt. Framtid 5–0 i 1965-bladet er ikke
+  koblet, fordi resultatet er feil. I statusrapporten for avisløypa venter nå
+  541 påstander på visuell kontroll, mot 548 før. For 1955–1964 er tallet 247,
+  mot 254. Kandidatlista for Kvik er tatt ut av søkeloggen
+  `nb-dateless-discovery-1955-1959.yaml`. To står igjen.
+- **Merknadene i årsrapportene sier fortsatt at datoen mangler.** Påstandene
+  for Kvik 1959 og Herd 1960 er koblet, men merknaden kan bare endres med et
+  godkjent unntak.
 
 ## Det som ikke er gjort
 
@@ -453,7 +489,9 @@ stjerne. Sunnmørsposten vil trolig gi dagen for alle åtte.
   resultatet stemmer.
 - Cupkampen mot Kvik Halden i 1929 fører 0–0 i ekstraomgangene, mens bladet
   for 1950 sier 2–2 etter ordinær tid. Det er ikke rettet.
-- Sunnmørsposten etter 1935 er ikke lest for noen av kampene.
+- Sunnmørsposten etter 1935 er bare lest for de åtte kampene fra 1959 og 1960.
+- Referatene i Sunnmørsposten nevner målscorere for de åtte kampene. De er
+  ikke ført.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
   avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har
   vært forskjøvet før, se
