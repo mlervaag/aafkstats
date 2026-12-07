@@ -286,14 +286,21 @@ hvis dokumentasjonen ikke stemmer med databasen.
 
 ## Kilder og rettigheter
 
-Fire kilder er i bruk for kampdata, og de utfyller hverandre gjennom historien:
+Seks kilder er i bruk for kampdata, og de utfyller hverandre gjennom historien:
 
 | Kilde | Periode | Gir |
 |---|---|---|
 | [FotMob](docs/data/FOTMOB_DEKNINGSTAK.md) | 2010→ | Kampfakta, hendelser, lagoppstillinger, statistikk, tilskuertall |
 | NFF Fotballdata (fotball.no) | 1982–2000 | Runde, dato, motstander, resultat og tabeller for utvalgte sesonger |
-| [RSSSF Norway](docs/data/RSSSF_DEKNING.md) | ←2010 | Dato, lag, resultat og runde for eldste sesonger |
+| [RSSSF Norway](docs/data/RSSSF_DEKNING.md) | ←2015 | Dato, lag, resultat, runde og sluttabeller. For toppserien 2003–2015 og cupen 2001–2009 også målscorere, pause, tilskuertall, bane og dommer |
+| Wikipedia (italiensk) | 2005, 2007–2020 | Dommer, tilskuertall, bane og målscorere fra kampmalene i sesongartiklene |
+| Dagsavisen hos Nasjonalbiblioteket | 2001–2006 | Resultatbokser for 1. divisjon: målscorere, pause, tilskuertall, bane og dommer |
 | [Sunnmøre Fotballkrets](docs/research/SFK_ARSRAPPORTER_INNHENTINGSPLAN.md) | 1952–2025 | Årsrapporter med historiske tabeller, cupresultater og kretsfakta |
+
+De tre i midten beriker kamper som finnes fra før: et tomt felt fylles, et felt med verdi
+røres ikke, og er kilden uenig om tilskuertall eller dommer, føres begge verdiene i
+`conflicts[]`. Hvor komplett arkivet er, og hva som står igjen, er gjennomgått i
+[arkivevalueringen](docs/research/ARKIVEVALUERING_2026-12.md).
 
 Dekningsdokumentene sier hvor kildene slutter og hvorfor — det er lettere å lese enn å
 gjenoppdage. Hvilke kilder som kan brukes, og hvordan, er kartlagt i
@@ -449,7 +456,9 @@ Kode under [MIT](LICENSE). Egne tekster og arkivets eget redaksjonelle innhold u
 
 Grunnmuren står: datamodell, database, guardrails, portal og datasettdokumentasjon.
 Arkivet dekker 1 751 kamper fra 1915 til i dag. FotMob gir kampdetaljer og hendelser for
-deler av perioden fra 2010, mens kampstatistikk finnes for deler av 2014–2026. Hovedfeltet
+deler av perioden fra 2010, mens kampstatistikk finnes for deler av 2014–2026. For 2001–2009
+har fire av fem kamper målscorere, tilskuertall og pause fra RSSSF, Wikipedia og Dagsavisen.
+Før 2001 er arkivet fortsatt nesten bare resultater. Hovedfeltet
 gir direkte kamptreff mens brukeren skriver år og motstander; Enter sender i stedet teksten
 til AI-søket.
 

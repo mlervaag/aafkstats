@@ -67,6 +67,21 @@ framfor å fylle tynt overalt.
 NB-kandidatlaget og de kildedokumenterte resultatene vokser konservativt i bakgrunnen. Det
 skal de fortsette å gjøre.
 
+Desember 2026 ble arkivet gjennomgått for bredde, dybde, kvalitet og kilder. Evalueringen
+og det som ble gjort etterpå står i
+[ARKIVEVALUERING_2026-12.md](research/ARKIVEVALUERING_2026-12.md). Kort:
+
+- 2001–2009 gikk fra bare resultater til målscorere, tilskuertall og pause for fire av
+  fem kamper. Før 2001 er det fortsatt nesten bare resultater.
+- 42 sesonger er komplette. Før 1982 har arkivet rundt en tredel av seriekampene
+  sluttabellene sier ble spilt.
+- Nasjonalbibliotekets API gir ikke lenger tekst rundt et søketreff. Avisløypa for
+  Sunnmørsposten står derfor stille; se
+  [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). Åpne
+  riksaviser kan fortsatt leses, og det er veien videre for 1982–2000.
+- 40 uavgjorte kildekonflikter om tilskuertall og dommer fra berikelsene venter på en
+  avgjørelse, i tillegg til dem kontrollen av medlemsbladene førte.
+
 ## Hva vi bevisst ikke gjør
 
 Dette er like mye status som lista over. Flere av punktene har vært foreslått og er valgt
