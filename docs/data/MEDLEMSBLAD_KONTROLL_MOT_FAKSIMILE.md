@@ -249,7 +249,11 @@ gikk derfor i tre steg:
      `1959-07-12-aalesunds-fk-tatran-presov`, med 0–3 (0–0), 3 900 tilskuere,
      laget fra side 39 og Kjell Iversen som innbytter.
    - Kampen mot Westbahn Linz har fått laget fra side 44. Datoen venter på
-     verifiseringssaken.
+     verifiseringssaken. Tidens Krav 11. juli 1957 side 3, lest i faksimile
+     7. desember 2026, sier at laget slo et forsterket ÅFK-lag 1–0 i Ålesund
+     «tirsdag kveld», altså 9. juli. Det er ført i saken. Kampfila er ikke
+     rørt: det er én avis, fra en annen by, og både en ny verdi i
+     datokonflikten og en ny dato krever et godkjent unntak.
    - De fire påstandene fra side 59 i fila for 1962 og påstanden om Tatran
      Presov i fila for 1959 er rettet.
    - Pekerne til kampene som fikk ny ID er flyttet: tre observasjoner under
@@ -272,6 +276,9 @@ hadde både lag og mål byttet.
   brukt.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
   resultatlisten. Listen står på side 48. Det er ikke rettet.
+- Kampen mot Westbahn Linz står fortsatt på 28. juli 1957. Tidens Krav gir
+  9. juli. Sunnmørsposten og Sunnmøre Arbeideravis 9. og 10. juli 1957 nevner
+  laget og er ikke lest.
 - Kampen som aldri ble spilt, `1955-09-25-langevag-aalesunds-fk`, står igjen
   i tre beslutningslogger under `data/discovery/`. De forteller hva som ble
   besluttet den gangen og er ikke skrevet om.
