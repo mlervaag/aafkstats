@@ -522,12 +522,16 @@ export interface SeasonYear {
   coverage: SeasonCoverage | null;
 }
 
+// Turneringene er ført som friendly fordi de ikke er nasjonale, men de har egne runder og
+// finaler og skal ikke drukne blant de løse privatkampene samme år.
+const regionalTournaments = new Set(["paivas-pokal", "more-distriktslagspokal", "sunnmorscupen", "sommercupen"]);
+
 function competitionPriority(s: SeasonSummary): number {
   if (s.competitionType === "league") return 0;
   if (s.competitionType === "national_cup") return 10;
   if (s.competitionType === "european") return 20;
   if (s.competitionType === "playoff") return 30;
-  if (s.competitionId === "paivas-pokal") return 40;
+  if (regionalTournaments.has(s.competitionId)) return 40;
   if (s.competitionType === "friendly") return 50;
   return 45;
 }
