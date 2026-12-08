@@ -16,7 +16,56 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 972
+referee: Knut Skoglund
+events:
+  - minute: 7
+    type: substitution
+    team: away
+    player: Vebjørn Saur
+    playerOff: Sverre Engeskar
+  - minute: 17
+    type: goal
+    team: home
+    player: Sigmund Forfang
+  - minute: 20
+    type: goal
+    team: home
+    player: Truls Jenssen
+  - minute: 32
+    type: goal
+    team: home
+    player: Kjetil Olsen
+  - minute: 55
+    type: substitution
+    team: away
+    player: John Helge Aam
+    playerOff: Frode Furseth
+  - minute: 78
+    type: goal
+    team: away
+    player: Hallgeir Austnes
+  - minute: 83
+    type: goal
+    team: home
+    player: Per Høgmo
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Olav Aarø
+      - Steinar Krøvel
+      - Hallgeir Austnes
+      - Jan Erik Sørnes
+      - Harald Thorsen
+      - Frode Furseth
+      - Erling Ytterland
+      - Tore Brogstad
+    subs:
+      - Vebjørn Saur
+      - John Helge Aam
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e5b764fd0d14548b271f11ef42a5b432?page=8
@@ -42,13 +91,15 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99120"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e5b764fd0d14548b271f11ef42a5b432?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1985-09-12, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850912-e5b764fd0d14548b271f11ef42a5b432
     page: "9"
@@ -57,3 +108,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99120"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

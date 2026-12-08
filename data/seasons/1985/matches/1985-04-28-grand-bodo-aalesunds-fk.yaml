@@ -39,9 +39,28 @@ lineups:
       - Tommy Hansen
     subs:
       - Stig Eggesvik
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Olav Aarø
+      - Jens Skarbø
+      - John Helge Aam
+      - Geir Eidskrem
+      - Harald Thorsen
+      - Tore Brogstad
+      - Stig Kavli
+      - Odd-Egil Nøstdahl
+    subs:
+      - Jan Erik Sørnes
+      - Roger Holand
 externalReports:
   - publisher: Nordlandsposten
     url: https://www.nb.no/items/81c68cda834b8e8dfbba3952f5d943bb?page=7
+    date: 1985-04-29
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5796e87ab296de47359222113cb5278b?page=8
     date: 1985-04-29
 providers:
   - providerId: fotball-no
@@ -69,6 +88,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Nordlandsposten 1985-04-29, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5796e87ab296de47359222113cb5278b?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-04-29, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

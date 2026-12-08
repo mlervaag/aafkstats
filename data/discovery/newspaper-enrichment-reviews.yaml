@@ -12062,28 +12062,47 @@ entries:
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1984-06-29, side 9, bekrefter Aalesunds FK–Lillestrøm 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-04-28-grand-bodo-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 5796e87ab296de47359222113cb5278b
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850429_103_97_1
+        url: https://www.nb.no/items/5796e87ab296de47359222113cb5278b?page=8
+        issued: 1985-04-29
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 5796e87ab296de47359222113cb5278b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850429_103_97_1
+    url: https://www.nb.no/items/5796e87ab296de47359222113cb5278b?page=8
+    issued: 1985-04-29
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - lineups.away
+      - externalReports
+    newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1985-04-29, side 9, bekrefter Grand Bodø–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-05-05-aalesunds-fk-sunndal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 0231d5572426e0e6016b94a07311f660
@@ -12091,40 +12110,40 @@ entries:
         url: https://www.nb.no/items/0231d5572426e0e6016b94a07311f660?page=8
         issued: 1985-05-06
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a268
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 0231d5572426e0e6016b94a07311f660
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850506_103_102_1
     url: https://www.nb.no/items/0231d5572426e0e6016b94a07311f660?page=8
     issued: 1985-05-06
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a268
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
+      - lineups.home
+    newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-05-06, side 9, bekrefter Aalesunds FK–Sunndal 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-05-12-aalesunds-fk-steinkjer
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: d1f74597a89ba239c5161b3a4a3da21c
@@ -12132,40 +12151,41 @@ entries:
         url: https://www.nb.no/items/d1f74597a89ba239c5161b3a4a3da21c?page=8
         issued: 1985-05-13
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a269
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
-          - advertisement
     issueId: d1f74597a89ba239c5161b3a4a3da21c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850513_103_108_1
     url: https://www.nb.no/items/d1f74597a89ba239c5161b3a4a3da21c?page=8
     issued: 1985-05-13
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a269
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-05-13, side 9, bekrefter Aalesunds FK–Steinkjer 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-05-16-alvdal-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: f8092ec31720e1f8e1d89703c0ad06c2
@@ -12173,37 +12193,39 @@ entries:
         url: https://www.nb.no/items/f8092ec31720e1f8e1d89703c0ad06c2?page=8
         issued: 1985-05-18
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a270
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - standings
-          - unknown
     issueId: f8092ec31720e1f8e1d89703c0ad06c2
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850518_103_111_1
     url: https://www.nb.no/items/f8092ec31720e1f8e1d89703c0ad06c2?page=8
     issued: 1985-05-18
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a270
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 1
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-05-18, side 9, bekrefter Alvdal–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-05-19-aalesunds-fk-strindheim
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: b3edc027d1b1a0e42817f92ae9256004
@@ -12211,36 +12233,39 @@ entries:
         url: https://www.nb.no/items/b3edc027d1b1a0e42817f92ae9256004?page=7
         issued: 1985-05-20
         page: "8"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a271
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
     issueId: b3edc027d1b1a0e42817f92ae9256004
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850520_103_112_1
     url: https://www.nb.no/items/b3edc027d1b1a0e42817f92ae9256004?page=7
     issued: 1985-05-20
     page: "8"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a271
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-05-20, side 8, bekrefter Aalesunds FK–Strindheim 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-05-25-harstad-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: ed37158cbe052f7e18462de02c18823a
@@ -12248,39 +12273,38 @@ entries:
         url: https://www.nb.no/items/ed37158cbe052f7e18462de02c18823a?page=8
         issued: 1985-05-28
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a272
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
-          - results_board
-          - standings
     issueId: ed37158cbe052f7e18462de02c18823a
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850528_103_118_1
     url: https://www.nb.no/items/ed37158cbe052f7e18462de02c18823a?page=8
     issued: 1985-05-28
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a272
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-05-28, side 9, bekrefter Harstad–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-02-aalesunds-fk-baerum
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: b7135eb2581d056045936c4689dab1ad
@@ -12288,39 +12312,41 @@ entries:
         url: https://www.nb.no/items/b7135eb2581d056045936c4689dab1ad?page=8
         issued: 1985-06-03
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a273
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - standings
     issueId: b7135eb2581d056045936c4689dab1ad
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850603_103_123_1
     url: https://www.nb.no/items/b7135eb2581d056045936c4689dab1ad?page=8
     issued: 1985-06-03
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a273
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-06-03, side 9, bekrefter Aalesunds FK–Bærum 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-09-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: a2183de4c457dcfb0235f816f5666bc6
@@ -12328,38 +12354,42 @@ entries:
         url: https://www.nb.no/items/a2183de4c457dcfb0235f816f5666bc6?page=8
         issued: 1985-06-10
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a274
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: a2183de4c457dcfb0235f816f5666bc6
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850610_103_129_1
     url: https://www.nb.no/items/a2183de4c457dcfb0235f816f5666bc6?page=8
     issued: 1985-06-10
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a274
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    newPlayers: 26
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-06-10, side 9, bekrefter Hødd–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-16-aalesunds-fk-tromso
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: aadbb8d57856e833e7aaa8e586ead4bb
@@ -12367,40 +12397,41 @@ entries:
         url: https://www.nb.no/items/aadbb8d57856e833e7aaa8e586ead4bb?page=7
         issued: 1985-06-17
         page: "8"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a275
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: aadbb8d57856e833e7aaa8e586ead4bb
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850617_103_135_1
     url: https://www.nb.no/items/aadbb8d57856e833e7aaa8e586ead4bb?page=7
     issued: 1985-06-17
     page: "8"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a275
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-06-17, side 8, bekrefter Aalesunds FK–Tromsø 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-22-mjolner-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 459f5456aecfbecd0984010723e504a4
@@ -12408,39 +12439,40 @@ entries:
         url: https://www.nb.no/items/459f5456aecfbecd0984010723e504a4?page=8
         issued: 1985-06-24
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a276
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: 459f5456aecfbecd0984010723e504a4
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850624_103_141_1
     url: https://www.nb.no/items/459f5456aecfbecd0984010723e504a4?page=8
     issued: 1985-06-24
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a276
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-06-24, side 9, bekrefter Mjølner–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-30-aalesunds-fk-strommen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e52a8ae13e10b94f38486555549e5927
@@ -12448,56 +12480,78 @@ entries:
         url: https://www.nb.no/items/e52a8ae13e10b94f38486555549e5927?page=8
         issued: 1985-07-01
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a277
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
-          - advertisement
     issueId: e52a8ae13e10b94f38486555549e5927
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850701_103_147_1
     url: https://www.nb.no/items/e52a8ae13e10b94f38486555549e5927?page=8
     issued: 1985-07-01
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a277
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
-    newPlayers: 0
-    newEvents: 0
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 12
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-07-01, side 9, bekrefter Aalesunds FK–Strømmen 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-04-aalesunds-fk-grand-bodo
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 7b79528b0e13a00a6979a6945341c044
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850805_103_177_1
+        url: https://www.nb.no/items/7b79528b0e13a00a6979a6945341c044?page=7
+        issued: 1985-08-05
+        page: "8"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 7b79528b0e13a00a6979a6945341c044
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850805_103_177_1
+    url: https://www.nb.no/items/7b79528b0e13a00a6979a6945341c044?page=7
+    issued: 1985-08-05
+    page: "8"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - lineups.home
+      - externalReports
+    newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1985-08-05, side 8, bekrefter Aalesunds FK–Grand Bodø 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-11-sunndal-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 1559effe2d4a1cf0a520ad6a4b1acc89
@@ -12505,39 +12559,37 @@ entries:
         url: https://www.nb.no/items/1559effe2d4a1cf0a520ad6a4b1acc89?page=8
         issued: 1985-08-12
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a278
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
-          - standings
     issueId: 1559effe2d4a1cf0a520ad6a4b1acc89
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850812_103_183_1
     url: https://www.nb.no/items/1559effe2d4a1cf0a520ad6a4b1acc89?page=8
     issued: 1985-08-12
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a278
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
+      - lineups.away
+    newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-08-12, side 9, bekrefter Sunndal–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-17-steinkjer-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -12546,39 +12598,40 @@ entries:
         url: https://www.nb.no/items/b5296b182cb1951a589a9e7e12f16bb3?page=8
         issued: 1985-08-19
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a279
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
     issueId: b5296b182cb1951a589a9e7e12f16bb3
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850819_103_189_1
     url: https://www.nb.no/items/b5296b182cb1951a589a9e7e12f16bb3?page=8
     issued: 1985-08-19
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a279
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-08-19, side 9, bekrefter Steinkjer–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-25-aalesunds-fk-alvdal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: dd64799a90a4fe9f5f365cbb5db7d25f
@@ -12586,79 +12639,84 @@ entries:
         url: https://www.nb.no/items/dd64799a90a4fe9f5f365cbb5db7d25f?page=8
         issued: 1985-08-26
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a280
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: dd64799a90a4fe9f5f365cbb5db7d25f
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850826_103_195_1
     url: https://www.nb.no/items/dd64799a90a4fe9f5f365cbb5db7d25f?page=8
     issued: 1985-08-26
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a280
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 12
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-08-26, side 9, bekrefter Aalesunds FK–Alvdal 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-29-strindheim-aalesunds-fk
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 759275b8d5e96b5b3c9c364bb87f4361
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850830_103_199_1
-        url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=0
+        url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=8
         issued: 1985-08-30
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a281
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 759275b8d5e96b5b3c9c364bb87f4361
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850830_103_199_1
-    url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=0
+    url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=8
     issued: 1985-08-30
-    page: "1"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a281
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 0-1
-      newspaper: 0-0
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1985-08-30, side 9, bekrefter Strindheim–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-09-01-aalesunds-fk-harstad
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: d2cda22e3fbf810fd36c1bdf34503195
@@ -12666,41 +12724,41 @@ entries:
         url: https://www.nb.no/items/d2cda22e3fbf810fd36c1bdf34503195?page=8
         issued: 1985-09-02
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a282
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: d2cda22e3fbf810fd36c1bdf34503195
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850902_103_201_1
     url: https://www.nb.no/items/d2cda22e3fbf810fd36c1bdf34503195?page=8
     issued: 1985-09-02
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a282
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-09-02, side 9, bekrefter Aalesunds FK–Harstad 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-09-08-baerum-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 6a90df45c2a71cae5fc21f90d1f2c37a
@@ -12708,40 +12766,41 @@ entries:
         url: https://www.nb.no/items/6a90df45c2a71cae5fc21f90d1f2c37a?page=8
         issued: 1985-09-09
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a283
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 6a90df45c2a71cae5fc21f90d1f2c37a
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850909_103_207_1
     url: https://www.nb.no/items/6a90df45c2a71cae5fc21f90d1f2c37a?page=8
     issued: 1985-09-09
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a283
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-09-09, side 9, bekrefter Bærum–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-09-11-tromso-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e5b764fd0d14548b271f11ef42a5b432
@@ -12749,38 +12808,40 @@ entries:
         url: https://www.nb.no/items/e5b764fd0d14548b271f11ef42a5b432?page=8
         issued: 1985-09-12
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a284
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
-          - standings
     issueId: e5b764fd0d14548b271f11ef42a5b432
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850912_103_210_1
     url: https://www.nb.no/items/e5b764fd0d14548b271f11ef42a5b432?page=8
     issued: 1985-09-12
     page: "9"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a284
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-09-12, side 9, bekrefter Tromsø–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-09-15-aalesunds-fk-hodd
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 7a0f8f5abaea6fb91661095f92266aa8
@@ -12788,38 +12849,41 @@ entries:
         url: https://www.nb.no/items/7a0f8f5abaea6fb91661095f92266aa8?page=8
         issued: 1985-09-16
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a285
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - unknown
     issueId: 7a0f8f5abaea6fb91661095f92266aa8
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850916_103_213_1
     url: https://www.nb.no/items/7a0f8f5abaea6fb91661095f92266aa8?page=8
     issued: 1985-09-16
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a285
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    newPlayers: 26
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-09-16, side 9, bekrefter Aalesunds FK–Hødd 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-09-29-aalesunds-fk-mjolner
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -12828,40 +12892,41 @@ entries:
         url: https://www.nb.no/items/0f309e8070e65e5e065294ab3881abe1?page=8
         issued: 1985-09-30
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a286
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
     issueId: 0f309e8070e65e5e065294ab3881abe1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850930_103_225_1
     url: https://www.nb.no/items/0f309e8070e65e5e065294ab3881abe1?page=8
     issued: 1985-09-30
     page: "9"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a286
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 9
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-09-30, side 9, bekrefter Aalesunds FK–Mjølner 2–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-10-06-strommen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 84840b006a46b85567bba45b332a6571
@@ -12869,30 +12934,36 @@ entries:
         url: https://www.nb.no/items/84840b006a46b85567bba45b332a6571?page=8
         issued: 1985-10-07
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a287
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: 84840b006a46b85567bba45b332a6571
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19851007_103_231_1
     url: https://www.nb.no/items/84840b006a46b85567bba45b332a6571?page=8
     issued: 1985-10-07
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a287
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 12
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1985-10-07, side 9, bekrefter Strømmen–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-04-27-aalesunds-fk-steinkjer
     status: ocr_correlated
     reviewMethod: ocr_api

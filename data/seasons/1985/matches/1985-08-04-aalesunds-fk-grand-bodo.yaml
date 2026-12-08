@@ -36,9 +36,29 @@ events:
     type: goal
     team: home
     player: Jan Erik Sørnes
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Geir Eidskrem
+      - Frode Furseth
+      - Steinar Krøvel
+      - Tore Kristoffersen
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Stig Kavli
+      - Tore Brogstad
+      - Harald Thorsen
+    subs:
+      - Hallgeir Austnes
+      - Harald Åkre
 externalReports:
   - publisher: Nordlandsposten
     url: https://www.nb.no/items/5507ca355b23ce3433a535876486dc57?page=7
+    date: 1985-08-05
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7b79528b0e13a00a6979a6945341c044?page=7
     date: 1985-08-05
 providers:
   - providerId: fotball-no
@@ -66,6 +86,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Nordlandsposten 1985-08-05, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b79528b0e13a00a6979a6945341c044?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-08-05, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

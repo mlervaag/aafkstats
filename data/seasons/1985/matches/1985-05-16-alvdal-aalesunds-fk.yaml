@@ -10,13 +10,19 @@ competition:
 home:
   clubId: alvdal
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 2200
+referee: Håkon O. Hofstad
+events:
+  - minute: 88
+    type: goal
+    team: away
+    player: Harald Thorsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f8092ec31720e1f8e1d89703c0ad06c2?page=8
@@ -40,6 +46,22 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f8092ec31720e1f8e1d89703c0ad06c2?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1985-05-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19850518-f8092ec31720e1f8e1d89703c0ad06c2
+    page: "9"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +69,3 @@ aliases:
   fotball-no: "99020"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19850518-f8092ec31720e1f8e1d89703c0ad06c2
-    page: "9"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
