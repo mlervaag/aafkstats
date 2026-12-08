@@ -16,6 +16,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1986 | Sunnmørsposten | 21 av 22 | Namsos–AaFK 24. mai (bare resultatlista) |
 | 1987 | Sunnmørsposten | 22 av 22 | |
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
+| 1989 | Sunnmørsposten | 22 av 22 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -298,6 +299,25 @@ Arkivet har bare de to NM-kampene fra 1988. Boksen er som i 1987.
   300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn, og ingen annen
   boks fra 1988 gir fornavnene, så laget er ikke ført.
 
+### 1989
+
+Alle 22 kampene i 2. divisjon er lest. Boksen heter «Fotball» i mai og «kampfakta» fra juni,
+ellers er den som i 1988.
+
+- `1989-07-09-aalesunds-fk-fredrikstad`: boksen har 1000 tilskuere, mens arkivet har 1200 fra
+  Fredriksstad Blad. Begge tallene står nå som konflikt i kampfila, og arkivet bruker fortsatt
+  1200. Boksen gir ikke bane. Laget fantes fra før og er ikke ført.
+- `1989-10-08-fredrikstad-aalesunds-fk`: arkivet har Lars Jensens mål i 57. minutt. Boksen har
+  67. Ingenting er endret. Laget står bare med etternavn og fantes fra før.
+- `1989-07-16-aalesunds-fk-stord`: boksen gir ikke tilskuertall. Innbyttet står «Ingolf Røren,
+  (Ernie Rekdal 78. min.) Rune Sunde» og er ført for Røren.
+- Navn: «Frank Dyb Sandnes», som Sunnmørsposten skriver i alle boksene, er ført som Frank
+  Dyb-Sandnes, slik arkivet har ham fra Fredriksstad Blad. «Gunnar Engeset» fra Strindheim
+  6. august er ført som Gunnar Engeseth, slik de fem andre boksene skriver.
+- Trykte former som er beholdt: dommer «Terje Singsaas» i mai og «Terje Singsås» i august,
+  «Bjørn Krohnborg» i juli og «Bjørn Kronborg» i august, og Djervs målscorer «Joe Blotchell»
+  i mai og «Joe Blochel» i august.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -429,7 +449,8 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   stadion» (Alvdal), «Kunstgressbanen» (Harstad), «Sande stadion» (Sunndal), «Gulbergaunet»
   (Steinkjer) og «Alvheim stadion» (Tromsø) til, og fra 1986 «Stavanger stadion» (Vidar). Fra
   1987 kom «Tønsberg grasbane» (Eik), «Lystlunden» (Ørn), «Kleppen stadion» (Namsos) og
-  «Voldsløkka matchbane» (Skeid) til.
+  «Voldsløkka matchbane» (Skeid) til, og fra 1989 «Stord stadion», «Varden kunstgress»
+  (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark».
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -480,7 +501,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1988 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1989 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

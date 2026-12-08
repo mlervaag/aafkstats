@@ -10,13 +10,49 @@ competition:
 home:
   clubId: bryne
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: bryne-stadion
 neutralVenue: false
-events: []
+attendance: 1043
+referee: Jonny Thaule
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Bjarne Lodden
+  - minute: 53
+    type: goal
+    team: away
+    player: Petter Hagen
+  - minute: 60
+    type: substitution
+    team: away
+    player: Gunnar Engeseth
+    playerOff: Ingolf Røren
+  - minute: 87
+    type: goal
+    team: home
+    player: Jo Laland
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Robert Vestre
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Ingolf Røren
+      - Roger Hauknes
+      - Rune Sunde
+      - Petter Hagen
+      - Tore Brogstad
+      - Frank Austdal
+    subs:
+      - Gunnar Engeseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c8d05c45299facb55714d443bf4c0983?page=13
@@ -40,6 +76,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8d05c45299facb55714d443bf4c0983?page=13
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1989-06-05, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19890605-c8d05c45299facb55714d443bf4c0983
+    page: "14"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +101,3 @@ aliases:
   fotball-no: "99032"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19890605-c8d05c45299facb55714d443bf4c0983
-    page: "14"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

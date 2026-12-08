@@ -16,7 +16,56 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 150
+referee: Terje Singsås
+events:
+  - minute: 43
+    type: goal
+    team: home
+    player: Håkon Jørgensen
+  - minute: 49
+    type: goal
+    team: home
+    player: Tor Leirstein
+  - minute: 60
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Petter Hagen
+  - minute: 65
+    type: goal
+    team: home
+    player: Bjørn Augdal
+  - minute: 69
+    type: goal
+    team: home
+    player: Ivar Sommervold
+  - minute: 74
+    type: goal
+    team: home
+    player: Tor Leirstein
+  - minute: 78
+    type: substitution
+    team: away
+    player: Gunnar Engeseth
+    playerOff: Ingolf Røren
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Roger Hauknes
+      - Sture Fladmark
+      - Ingolf Røren
+      - Petter Hagen
+      - Tor Vikenes
+      - Frank Austdal
+    subs:
+      - Gunnar Engeseth
+      - Ernie Rekdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7172587b8963e692326c245276fc2795?page=10
@@ -43,13 +92,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99080"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7172587b8963e692326c245276fc2795?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1989-08-07, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19890807-7172587b8963e692326c245276fc2795
     page: "11"
@@ -59,4 +109,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 150
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99080"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

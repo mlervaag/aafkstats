@@ -29,8 +29,8 @@ describe("Avisartikler i webarkivet", () => {
     // i 1965 mistet samtidig et OCR-treff i Sunnmørsposten som gjaldt en annen kamp. Femten
     // seriekamper fra sesongene 1948–49 til 1950–51 kom til med referatet i Tidens Krav, og
     // fjorten fra 3. divisjon 1977 og 1978.
-    expect(articles).toHaveLength(1079);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1020);
+    expect(articles).toHaveLength(1091);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1030);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
