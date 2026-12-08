@@ -111,9 +111,10 @@ describe("hele sesongen, ikke bare serien", () => {
     expect(coverage.status).toBe("complete");
   });
 
-  // 1954 fikk seriekamper fra Tidens Krav i 2026; 1951 har fortsatt ingen seriekamper i arkivet.
+  // 1954 og senere 1951 fikk seriekamper fra Tidens Krav i 2026. 1968 har fortsatt ingen, fordi
+  // avisa ikke gir spilledagen for noen av dem (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md).
   it("svarer unknown, ikke partial, for et år uten seriesesong i arkivet", () => {
-    const coverage = loadSeasonCoverage(1951)!;
+    const coverage = loadSeasonCoverage(1968)!;
     expect(coverage.status).toBe("unknown");
     expect(coverage.blocker).toBe("no_league_season");
   });

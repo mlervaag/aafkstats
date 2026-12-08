@@ -1,0 +1,48 @@
+id: 1949-09-25-molde-fk-aalesunds-fk
+date: 1949-09-25
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1950
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/daf438e651dbf470f53f01c04bb12071?page=0
+    date: 1949-09-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/daf438e651dbf470f53f01c04bb12071?page=0
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 26.9.1949 s. 1 av en assistent 8. desember 2026. Kommentaren til tabellen sier at Ålesund slo Molde i 1. divisjonskampene «igår», søndag 25. september, og tipperaden på samme side fører Molde–Ålesund 0–1. Tabellen viser Ålesund med 9–6 i mål etter seks kamper, mot 8–6 etter fem i Tidens Krav 21.9.1949. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1949 (s. 12) fører ÅFK–Molde 1–0 som bortekamp under «1. divisjon».

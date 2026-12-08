@@ -66,8 +66,8 @@ describe("generator for avisverifisering", () => {
     if (!existsSync(queueFile)) return;
     const raw = parse(readFileSync(queueFile, "utf8")) as unknown;
     const generation = generateNewspaperVerificationCases(raw);
-    expect(generation.cases).toHaveLength(224);
-    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(25);
+    expect(generation.cases).toHaveLength(223);
+    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(24);
     expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(199);
     for (const id of [
       "nb-avis-1946-23-e5805ff7ec",
@@ -77,8 +77,8 @@ describe("generator for avisverifisering", () => {
     ]) {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
-    expect(generation.skipped).toHaveLength(70);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(23);
+    expect(generation.skipped).toHaveLength(71);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(24);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });
