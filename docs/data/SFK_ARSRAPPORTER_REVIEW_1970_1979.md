@@ -119,6 +119,8 @@ egne, senere løp.
 ## Kildeavvik
 
 - **1970 (2. divisjon avd. B):** SFK side 13 trykker Raufoss med 26–27 og Aurskog med 13–30, mens RSSSF oppgir henholdsvis 25–27 og 13–29. SFKs tall er beholdt som primærkilde da tabellen balanserer 100% matematisk (173 scorede mot 173 innslupne mål).
+  - *Rettet desember 2026:* Tabellen som ble lagret, summerte til 150–150, ikke 173–173, og hadde Stabæk (raden fra avdeling A) i stedet for Drafn. Tidens Krav 12.10.1970 s. 3 og RSSSF er enige om alle åtte radene, og tabellen er erstattet med dem. Se `docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md`.
+- **1971 (2. divisjon avd. B):** *Rettet desember 2026:* Tabellen fra side 15 hadde Mjølner i stedet for Steinkjer og andre tall for seks av åtte lag. Tidens Krav 4.10.1971 s. 6 og RSSSF er enige om alle åtte radene, og tabellen er erstattet med dem. NM-kampene mot Bodø/Glimt og Mjølner er ikke berørt.
 - **1974 (2. divisjon avd. B):** SFK side 14 trykker Lyn med 31–15 og Aalesund med 17–21. RSSSF bemerker at disse er NFFs offisielle tall (RSSSF oppgir 33–15 og 17–23). SFK følger de offisielle tallene, og tabellen balanserer perfekt (237 scorede mot 237 innslupne mål).
 - **1976 (NM 3. runde Folldal–AaFK):** SFK side 12 dokumenterer resultatet som «2–2 e e.omg. 3–3» (2–2 etter ordinær tid og 3–3 etter ekstraomganger). Den eksisterende kanoniske kampen beholder sin struktur, og kildereferansen er lagret med `extraTime: true`.
 - **1976 (Kvalifisering om å bli stående i 2. divisjon):** SFK side 12 dokumenterer oppgjørene mot Nessegutten (0–1 hjemme, 2–2 borte, tap 2–3 sammenlagt), som førte til at AaFK spilte i 3. divisjon i 1977. Kampene er lagret i `data/source-results/` uten oppdiktet dato da kilden ikke oppgir eksakt dato.
