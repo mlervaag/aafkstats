@@ -1,0 +1,554 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1989.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «Fotball» i mai og «kampfakta» fra juni. Den gir resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb, kort uten minutt og AaFKs lag med
+# innbytterne i parentes. Stjernene etter laget er en vurdering og føres ikke. Målrekka gir
+# ofte en spiller som scorer igjen bare med etternavn; lesingen fører hele navnet fra samme boks.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1989.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Boksen fra Strindheim 6. august skriver Engeset. De fem andre boksene skriver Engeseth.
+  Gunnar Engeset: Gunnar Engeseth
+  # Sunnmørsposten skriver Frank Dyb Sandnes i alle boksene. Arkivet har ham fra Fredriksstad
+  # Blad som Frank Dyb-Sandnes, og navnet holdes likt så spilleren ikke deles i to.
+  Frank Dyb Sandnes: Frank Dyb-Sandnes
+readings:
+  - matchId: 1989-04-30-stord-aalesunds-fk
+    issueId: "dd11be5c6b595c958426e09310b4683e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890502_107_99_1
+    issued: 1989-05-02
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Stord stadion
+    attendance: 1702
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 13, type: goal, team: home, player: Roger Alsaker }
+      - { minute: 60, type: goal, team: home, player: Roger Alsaker }
+      - { type: yellow_card, team: home, player: Kjell Arne Halleraker }
+      - { type: yellow_card, team: away, player: Flemming Dyrkorn }
+      - { type: yellow_card, team: away, player: Sture Fladmark }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+      - { type: red_card, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Robert Vestre, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Tore Brogstad, Sture Fladmark, Roger Hauknes, Flemming Dyrkorn, Rune Sunde, Gunnar Engeseth]
+        substitutes:
+          - { player: Frank Dyb Sandnes, minute: 85, replaced: Tore Brogstad }
+          - { player: Ingolf Røren, minute: 62, replaced: Flemming Dyrkorn }
+    note: >-
+      Jan Erik Halkjelsvik står med både gult og rødt kort, uten at boksen sier om det røde kom
+      etter to gule. Dommerklubben er trykt «Lyngbø – 2.».
+  - matchId: 1989-05-07-aalesunds-fk-clausenengen
+    issueId: "509333a483bca2e147329a343f83752a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890508_107_103_1
+    issued: 1989-05-08
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 600
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 3, type: goal, team: home, player: Ingolf Røren }
+      - { minute: 58, type: goal, team: away, player: Terje Tolcsiner }
+      - { minute: 69, type: goal, team: away, player: Ola Lyngvær }
+      - { type: yellow_card, team: home, player: Flemming Dyrkorn }
+      - { type: yellow_card, team: away, player: Arnfinn Isaksen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Helge Bortne, Eivind Syversen, Robert Vestre, Roger Hauknes, Sture Fladmark, Flemming Dyrkorn, Rune Sunde, Ingolf Røren, Tore Brogstad]
+        substitutes:
+          - { player: Sindre Ryssevik, minute: 39, replaced: Frank Mathiesen }
+          - { player: Frank Dyb Sandnes, minute: 74, replaced: Flemming Dyrkorn }
+    note: >-
+      Dommerklubben er trykt «Stryn – 4.».
+  - matchId: 1989-05-15-aalesunds-fk-strindheim
+    issueId: "df2f60f05e06de63454c31f991176609"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890516_107_109_1
+    issued: 1989-05-16
+    page: 9
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1000
+    referee: Stig Eriksen
+    refereeClub: Steinkjer
+    events:
+      - { minute: 12, type: goal, team: home, player: Flemming Dyrkorn }
+      - { minute: 69, type: goal, team: away, player: Per Arne Gjelten }
+      - { minute: 79, type: goal, team: home, player: Rune Sunde }
+      - { minute: 84, type: goal, team: away, player: Stig Hasselvold }
+      - { type: yellow_card, team: home, player: Sture Fladmark }
+      - { type: yellow_card, team: away, player: Stein Erik Brekke }
+      - { type: yellow_card, team: away, player: Per Jørgensen }
+      - { type: yellow_card, team: away, player: Jørn Fossmo }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Robert Vestre, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Frank Austdal, Sture Fladmark, Rune Sunde, Tore Brogstad, Ingolf Røren, Flemming Dyrkorn]
+        substitutes:
+          - { player: Roger Hauknes, minute: 73, replaced: Flemming Dyrkorn }
+  - matchId: 1989-05-21-namsos-aalesunds-fk
+    issueId: "11d6e87c3d39c01ae9c968dad49a3382"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890522_107_113_1
+    issued: 1989-05-22
+    page: 9
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kleppen stadion
+    attendance: 1490
+    referee: Jonny Ditlefsen
+    refereeClub: Gruben
+    events:
+      - { minute: 33, type: goal, team: home, player: Jan Ove Gulstad }
+      - { minute: 36, type: goal, team: home, player: Håvard Moen }
+      - { minute: 58, type: goal, team: home, player: Jan Ove Gulstad }
+      - { minute: 60, type: penalty_goal, team: home, player: Yngve Helmersen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Per Arne Aase, Frank Austdal, Sture Fladmark, Rune Sunde, Tore Brogstad, Ingolf Røren, Flemming Dyrkorn]
+        substitutes:
+          - { player: Roger Hauknes, minute: 76, replaced: Ingolf Røren }
+          - { player: Petter Hagen, minute: 58, replaced: Flemming Dyrkorn }
+    note: Målrekka gir det andre målet til Gulstad bare med etternavn.
+  - matchId: 1989-05-28-aalesunds-fk-djerv-1919
+    issueId: "f994f469c9f3f14d4a9fa7a08b8bb831"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890529_107_119_1
+    issued: 1989-05-29
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 420
+    referee: Terje Singsaas
+    refereeClub: Steinkjer
+    events:
+      - { minute: 43, type: goal, team: away, player: Joe Blotchell }
+      - { minute: 47, type: goal, team: away, player: Joe Blotchell }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Helge Bortne, Eivind Syversen, Jan Erik Halkjelsvik, Petter Hagen, Frank Austdal, Sture Fladmark, Rune Sunde, Flemming Dyrkorn, Ingolf Røren, Tore Brogstad]
+        substitutes:
+          - { player: Roger Hauknes, minute: 72, replaced: Flemming Dyrkorn }
+          - { player: Gunnar Engeseth, minute: 46, replaced: Ingolf Røren }
+    note: Målrekka gir det andre målet til Blotchell bare med etternavn.
+  - matchId: 1989-06-04-bryne-aalesunds-fk
+    issueId: "c8d05c45299facb55714d443bf4c0983"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890605_107_125_1
+    issued: 1989-06-05
+    page: 14
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bryne stadion
+    attendance: 1043
+    referee: Jonny Thaule
+    refereeClub: Brann
+    events:
+      - { minute: 23, type: goal, team: home, player: Bjarne Lodden }
+      - { minute: 53, type: goal, team: away, player: Petter Hagen }
+      - { minute: 87, type: goal, team: home, player: Jo Laland }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Ulf Karlsen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Robert Vestre, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Ingolf Røren, Roger Hauknes, Rune Sunde, Petter Hagen, Tore Brogstad, Frank Austdal]
+        substitutes:
+          - { player: Gunnar Engeseth, minute: 60, replaced: Ingolf Røren }
+  - matchId: 1989-06-11-aalesunds-fk-vidar
+    issueId: "982d028a4c3fcf46b27c1fcd4475612b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890612_107_131_1
+    issued: 1989-06-12
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1000
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 12, type: penalty_goal, team: home, player: Rune Sunde }
+      - { minute: 14, type: goal, team: away, player: Svein Trædal }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Robert Vestre, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Tore Brogstad, Roger Hauknes, Sture Fladmark, Petter Hagen, Frank Austdal, Rune Sunde]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 77, replaced: Tore Brogstad }
+          - { player: Ingolf Røren, minute: 63, replaced: Petter Hagen }
+  - matchId: 1989-06-18-fyllingen-aalesunds-fk
+    issueId: "21a2cd305b230f8f28a7790de04cba95"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890619_107_137_1
+    issued: 1989-06-19
+    page: 15
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Varden kunstgress
+    attendance: 1200
+    referee: Geir Charles Grindheim
+    refereeClub: Djerv 1919
+    events:
+      - { minute: 14, type: goal, team: home, player: Elling Kjerstad }
+      - { minute: 19, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 25, type: penalty_goal, team: home, player: Trond Totland }
+      - { minute: 32, type: goal, team: away, player: Petter Hagen }
+      - { minute: 53, type: goal, team: home, player: Johnny Sivertsen }
+      - { minute: 67, type: goal, team: home, player: Trond Totland }
+      - { type: yellow_card, team: away, player: Robert Vestre }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Robert Vestre, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Tore Brogstad, Roger Hauknes, Sture Fladmark, Petter Hagen, Frank Austdal, Rune Sunde]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 80, replaced: Tore Brogstad }
+          - { player: Flemming Dyrkorn, minute: 65, replaced: Frank Austdal }
+  - matchId: 1989-06-25-aalesunds-fk-rade-il
+    issueId: "8a922ce3176c3367fd9dc254256414e5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890626_107_143_1
+    issued: 1989-06-26
+    page: 13
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Tor Sunde
+    refereeClub: KFK
+    events:
+      - { minute: 9, type: penalty_goal, team: away, player: Bjørn Tore Karlsen }
+      - { minute: 10, type: goal, team: home, player: Sture Fladmark }
+      - { minute: 27, type: goal, team: home, player: Petter Hagen }
+      - { minute: 48, type: goal, team: home, player: Eivind Syversen }
+      - { minute: 60, type: goal, team: away, player: John Kristiansen }
+      - { minute: 74, type: goal, team: away, player: Tore Rikter Svendsen }
+      - { type: yellow_card, team: away, player: Odd Skauen }
+      - { type: yellow_card, team: away, player: Svenn Sogn }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Ingolf Røren, Sture Fladmark, Roger Hauknes, Petter Hagen, Rune Sunde, Frank Austdal]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 81, replaced: Frank Austdal }
+    note: Dommerklubben er trykt «KFK - 3».
+  - matchId: 1989-07-02-vard-haugesund-aalesunds-fk
+    issueId: "0ecb32f0869c02c4f9e1626f67d76ef0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890703_107_149_1
+    issued: 1989-07-03
+    page: 13
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 791
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 78, type: goal, team: away, player: Sture Fladmark }
+      - { type: yellow_card, team: home, player: Bjørn Røkkum }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Rune Sunde, Sture Fladmark, Roger Hauknes, Petter Hagen, Frank Austdal, Ingolf Røren]
+        substitutes:
+          - { player: Gunnar Engeseth, minute: 71, replaced: Petter Hagen }
+          - { player: Frank Dyb Sandnes, minute: 80, replaced: Frank Austdal }
+  - matchId: 1989-07-09-aalesunds-fk-fredrikstad
+    issueId: "354d118cd2bfd087385e0c49a651fe3b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890710_107_155_1
+    issued: 1989-07-10
+    page: 11
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 1000
+    referee: Arild Haugstad
+    refereeClub: Faaberg
+    events:
+      - { minute: 23, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Tore Pedersen }
+      - { type: yellow_card, team: away, player: Geir Johansen }
+      - { type: red_card, team: away, player: Ståle Gundrosen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Roger Hauknes, Sture Fladmark, Ingolf Røren, Rune Sunde, Petter Hagen, Frank Austdal]
+        substitutes:
+          - { player: Frank Dyb Sandnes, minute: 83, replaced: Ingolf Røren }
+          - { player: Gunnar Engeseth, minute: 78, replaced: Frank Austdal }
+    note: Boksen gir ikke bane. Dommerklubben er trykt «Faaberg – 5.».
+  - matchId: 1989-07-16-aalesunds-fk-stord
+    issueId: "cb1e0c4bec956b621b5339f43712fc84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890717_107_160_1
+    issued: 1989-07-17
+    page: 11
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    referee: Bjørn Krohnborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 11, type: goal, team: home, player: Sture Fladmark }
+      - { minute: 30, type: goal, team: home, player: Rune Sunde }
+      - { minute: 38, type: goal, team: home, player: Frank Austdal }
+      - { minute: 51, type: goal, team: home, player: Rune Sunde }
+      - { minute: 53, type: goal, team: home, player: Helge Bortne }
+      - { type: yellow_card, team: away, player: Henning Bjelland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Roger Hauknes, Sture Fladmark, Ingolf Røren, Rune Sunde, Petter Hagen, Frank Austdal]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 78, replaced: Ingolf Røren }
+    note: >-
+      Boksen gir ikke tilskuertall. Innbyttet står «Ingolf Røren, (Ernie Rekdal 78. min.) Rune
+      Sunde» og er ført for Røren. Målrekka gir det andre målet til Sunde bare med etternavn.
+  - matchId: 1989-07-30-clausenengen-aalesunds-fk
+    issueId: "57684d9b32520066438ba5da3cce5cd0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890731_107_172_1
+    issued: 1989-07-31
+    page: 11
+    printed: { home: 1, away: 6 }
+    halfTime: { home: 0, away: 2 }
+    venue: Atlanten stadion
+    attendance: 988
+    referee: Kaare Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 7, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 27, type: goal, team: away, player: Frank Austdal }
+      - { minute: 46, type: goal, team: away, player: Frank Austdal }
+      - { minute: 59, type: penalty_goal, team: away, player: Sture Fladmark }
+      - { minute: 74, type: goal, team: home, player: Tom Røsand }
+      - { minute: 86, type: penalty_goal, team: away, player: Eivind Syversen }
+      - { minute: 90, type: goal, team: away, player: Ernie Rekdal }
+      - { type: yellow_card, team: home, player: Andre Flem }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Roger Hauknes, Sture Fladmark, Ingolf Røren, Petter Hagen, Tor Vikenes, Frank Austdal]
+        substitutes:
+          - { player: Stein Arve Skoge, minute: 75, replaced: Frank Mathiesen }
+          - { player: Ernie Rekdal, minute: 75, replaced: Ingolf Røren }
+    note: Målrekka gir det andre målet til Austdal bare med etternavn.
+  - matchId: 1989-08-06-strindheim-aalesunds-fk
+    issueId: "7172587b8963e692326c245276fc2795"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890807_107_178_1
+    issued: 1989-08-07
+    page: 11
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Dalgård
+    attendance: 150
+    referee: Terje Singsås
+    refereeClub: Steinkjer
+    events:
+      - { minute: 43, type: goal, team: home, player: Håkon Jørgensen }
+      - { minute: 49, type: goal, team: home, player: Tor Leirstein }
+      - { minute: 65, type: goal, team: home, player: Bjørn Augdal }
+      - { minute: 69, type: goal, team: home, player: Ivar Sommervold }
+      - { minute: 74, type: goal, team: home, player: Tor Leirstein }
+      - { type: yellow_card, team: home, player: Ørjan Berg Johansen }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Roger Hauknes, Sture Fladmark, Ingolf Røren, Petter Hagen, Tor Vikenes, Frank Austdal]
+        substitutes:
+          - { player: Gunnar Engeset, minute: 78, replaced: Ingolf Røren }
+          - { player: Ernie Rekdal, minute: 60, replaced: Petter Hagen }
+    note: >-
+      Målrekka gir det andre målet til Leirstein bare med etternavn. Dommeren er trykt «Terje
+      Singsås» her og «Terje Singsaas» mot Djerv 1919 i mai.
+  - matchId: 1989-08-13-aalesunds-fk-namsos
+    issueId: "a2523428d113990a0ed4324ae2919c2c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890814_107_185_1
+    issued: 1989-08-14
+    page: 13
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1138
+    referee: Bjørn Kronborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 29, type: goal, team: away, player: Pål Furre }
+      - { minute: 31, type: goal, team: home, player: Petter Hagen }
+      - { minute: 36, type: goal, team: home, player: Helge Bortne }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Ingolf Røren, Roger Hauknes, Sture Fladmark, Petter Hagen, Frank Austdal, Tor Vikenes]
+        substitutes:
+          - { player: Gunnar Engeseth, minute: 78, replaced: Ingolf Røren }
+          - { player: Ernie Rekdal, minute: 81, replaced: Tor Vikenes }
+    note: Dommeren er trykt «Bjørn Kronborg» her og «Bjørn Krohnborg» mot Stord i juli.
+  - matchId: 1989-08-20-djerv-1919-aalesunds-fk
+    issueId: "9c0f26d600cf102e2a3d3e33d25b716b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890821_107_191_1
+    issued: 1989-08-21
+    page: 14
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 0 }
+    venue: Haugesund stadion
+    attendance: 1093
+    referee: Arild Thorp
+    refereeClub: Stabæk
+    events:
+      - { minute: 14, type: goal, team: home, player: Joe Blochel }
+      - { minute: 42, type: goal, team: home, player: Georg Undheim }
+      - { minute: 48, type: goal, team: away, player: Åge Maridal }
+      - { minute: 72, type: goal, team: home, player: Asbjørn Helgeland }
+      - { minute: 85, type: goal, team: home, player: Asbjørn Helgeland }
+      - { minute: 88, type: goal, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Tore Lillenes }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Ingolf Røren, Roger Hauknes, Sture Fladmark, Petter Hagen, Åge Maridal, Frank Austdal]
+        substitutes:
+          - { player: Per Arne Aase, minute: 72, replaced: Tore Brogstad }
+          - { player: Ernie Rekdal, minute: 70, replaced: Petter Hagen }
+    note: >-
+      Målrekka gir det andre målet til Helgeland bare med etternavn. Djervs målscorer er trykt
+      «Joe Blochel» her og «Joe Blotchell» på Kråmyra i mai.
+  - matchId: 1989-08-27-aalesunds-fk-bryne
+    issueId: "6c33274523a622274359f65302ed81ea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890828_107_197_1
+    issued: 1989-08-28
+    page: 13
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1982
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 44, type: penalty_goal, team: away, player: Børre Meinseth }
+      - { minute: 73, type: penalty_goal, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Sture Fladmark }
+      - { type: yellow_card, team: home, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Paal Fjeldstad }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Helge Bortne, Eivind Syversen, Jan Erik Halkjelsvik, Tore Brogstad, Åge Maridal, Tor Vikenes, Sture Fladmark, Ingolf Røren, Rune Sunde, Frank Austdal]
+        substitutes:
+          - { player: Petter Hagen, minute: 64, replaced: Åge Maridal }
+  - matchId: 1989-09-03-vidar-aalesunds-fk
+    issueId: "fee8ec593fa54763620e03b22839af86"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890904_107_202_1
+    issued: 1989-09-04
+    page: 13
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Stavanger stadion
+    attendance: 250
+    referee: Jonny Thaule
+    refereeClub: Brann
+    events:
+      - { minute: 20, type: goal, team: home, player: Gunnar Øvestad }
+      - { minute: 86, type: goal, team: away, player: Petter Hagen }
+      - { type: yellow_card, team: home, player: Bjørn Eltervåg }
+      - { type: yellow_card, team: home, player: Atle Håland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Ingolf Røren, Tor Vikenes, Frank Austdal, Petter Hagen, Åge Maridal, Rune Sunde]
+        substitutes:
+          - { player: Frank Dyb Sandnes, minute: 72, replaced: Åge Maridal }
+  - matchId: 1989-09-10-aalesunds-fk-fyllingen
+    issueId: "7d18c6a6d8cc73586db0b88238fdb04a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890911_107_209_1
+    issued: 1989-09-11
+    page: 17
+    printed: { home: 6, away: 3 }
+    halfTime: { home: 3, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 1863
+    referee: Svein G. Hermansen
+    refereeClub: Viking
+    events:
+      - { minute: 7, type: goal, team: away, player: Paul Tengs }
+      - { minute: 10, type: goal, team: away, player: Paul Tengs }
+      - { minute: 29, type: goal, team: home, player: Frank Austdal }
+      - { minute: 35, type: goal, team: home, player: Frank Austdal }
+      - { minute: 38, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 58, type: goal, team: away, player: Terje Jacobsen }
+      - { minute: 62, type: goal, team: home, player: Rune Sunde }
+      - { minute: 72, type: penalty_goal, team: home, player: Tore Brogstad }
+      - { minute: 78, type: goal, team: home, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Helge Bortne, Eivind Syversen, Jan Erik Halkjelsvik, Tore Brogstad, Ingolf Røren, Sture Fladmark, Tor Vikenes, Petter Hagen, Rune Sunde, Frank Austdal]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 63, replaced: Petter Hagen }
+    note: Målrekka gir gjentatte scorere bare med etternavn.
+  - matchId: 1989-09-24-rade-il-aalesunds-fk
+    issueId: "1126fa8fd77793293e83df536261d501"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890925_107_221_1
+    issued: 1989-09-25
+    page: 13
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Råde Idrettspark
+    attendance: 500
+    referee: Christian Raabe
+    refereeClub: Strømsgodset
+    events:
+      - { minute: 30, type: goal, team: away, player: Tor Vikenes }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Ingolf Røren, Tor Vikenes, Sture Fladmark, Petter Hagen, Frank Austdal, Rune Sunde]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 81, replaced: Petter Hagen }
+          - { player: Åge Maridal, minute: 68, replaced: Frank Austdal }
+  - matchId: 1989-10-01-aalesunds-fk-vard-haugesund
+    issueId: "388d6304149e744483e51e7d95a57502"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19891002_107_227_1
+    issued: 1989-10-02
+    page: 13
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 700
+    referee: Tor Sunde
+    refereeClub: KFK
+    events:
+      - { minute: 5, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 25, type: goal, team: away, player: Hagbarth Jakobsen }
+      - { minute: 45, type: goal, team: home, player: Sture Fladmark }
+      - { minute: 48, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 54, type: penalty_goal, team: home, player: Tore Brogstad }
+      - { minute: 75, type: goal, team: away, player: Arve Sæther }
+      - { type: yellow_card, team: away, player: Jan Geir Hessen }
+      - { type: yellow_card, team: away, player: Bjørn Røkkum }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Helge Bortne, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Ingolf Røren, Sture Fladmark, Petter Hagen, Rune Sunde, Tor Vikenes, Åge Maridal]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 68, replaced: Åge Maridal }
+    note: Målrekka gir Brogstads andre og tredje mål bare med etternavn. Dommerklubben er trykt «KFK – 2.».
+  - matchId: 1989-10-08-fredrikstad-aalesunds-fk
+    issueId: "420cf51e14000236508f06283d1ea612"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19891009_107_233_1
+    issued: 1989-10-09
+    page: 14
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Fredrikstad stadion
+    attendance: 392
+    referee: Ivar Eriksen
+    refereeClub: Vikersund
+    events:
+      - { minute: 3, type: goal, team: home, player: Sander Solberg }
+      - { minute: 67, type: goal, team: home, player: Lars Jensen }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Helge Bortne, Eivind Syversen, Jan Erik Halkjelsvik, Tore Brogstad, Ingolf Røren, Sture Fladmark, Tor Vikenes, Petter Hagen, Frank Austdal, Rune Sunde]
+        substitutes:
+          - { player: Thomas Mala, minute: 46, replaced: Helge Bortne }
+          - { player: Christian Busæt, minute: 72, replaced: Tor Vikenes }
+    note: >-
+      Laget står bare med etternavn. Fornavnene er tatt fra de andre boksene i 1989, og for
+      innbytterne Mala og Busæt fra laget arkivet har fra Fredriksstad Blad for samme kamp.
