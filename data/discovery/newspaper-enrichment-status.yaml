@@ -19,8 +19,8 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1755
-  withSmpMention: 891
+  canonicalMatchesInScope: 1763
+  withSmpMention: 899
   matchReports: 819
   postMatchEvidence: 832
   canonicalLinked: 865
@@ -28,8 +28,8 @@ totals:
   facsimileReviewed: 341
   noOcrCandidate: 144
   notFound: 0
-  pending: 744
-  residualQueue: 976
+  pending: 752
+  residualQueue: 984
   enrichmentComplete: 779
   residualNoOcrCandidate: 144
   residualConflictCandidate: 40
@@ -38,10 +38,10 @@ totals:
   residualWeakCandidate: 18
   lineups: 829
   goalscorers: 1008
-  arenas: 964
-  attendances: 1000
+  arenas: 969
+  attendances: 1001
   referees: 916
-  halfTimeScores: 1182
+  halfTimeScores: 1185
   conflictCandidates: 40
   newLineups: 0
   newPlayers: 7109
@@ -1540,8 +1540,8 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3
   "1959":
-    canonicalMatchesInScope: 14
-    withSmpMention: 5
+    canonicalMatchesInScope: 17
+    withSmpMention: 8
     matchReports: 4
     postMatchEvidence: 4
     canonicalLinked: 4
@@ -1549,8 +1549,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 2
     notFound: 0
-    pending: 8
-    residualQueue: 10
+    pending: 11
+    residualQueue: 13
     enrichmentComplete: 4
     residualNoOcrCandidate: 2
     residualConflictCandidate: 0
@@ -1559,10 +1559,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 1
     goalscorers: 0
-    arenas: 5
-    attendances: 2
+    arenas: 6
+    attendances: 3
     referees: 0
-    halfTimeScores: 3
+    halfTimeScores: 6
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -1580,8 +1580,8 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 4
   "1960":
-    canonicalMatchesInScope: 11
-    withSmpMention: 4
+    canonicalMatchesInScope: 16
+    withSmpMention: 9
     matchReports: 4
     postMatchEvidence: 4
     canonicalLinked: 4
@@ -1589,8 +1589,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 0
     notFound: 0
-    pending: 7
-    residualQueue: 9
+    pending: 12
+    residualQueue: 14
     enrichmentComplete: 2
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
@@ -1599,7 +1599,7 @@ seasons:
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 0
-    arenas: 4
+    arenas: 8
     attendances: 0
     referees: 0
     halfTimeScores: 3
@@ -4278,21 +4278,29 @@ queue:
   - 1957-07-28-aalesunds-fk-westbahn-linz
   - 1959-04-07-aalesunds-fk-guard
   - 1959-05-24-molde-fk-aalesunds-fk
+  - 1959-06-14-kvik-trondheim-aalesunds-fk
   - 1959-07-12-aalesunds-fk-tatran-presov
   - 1959-08-02-kfk-aalesunds-fk
   - 1959-08-11-aalesunds-fk-langevag
   - 1959-08-16-clausenengen-aalesunds-fk
   - 1959-08-23-aalesunds-fk-molde-fk
   - 1959-08-30-aalesunds-fk-braatt
+  - 1959-09-06-hodd-aalesunds-fk
+  - 1959-09-20-skarbovik-aalesunds-fk
   - 1959-09-27-aalesunds-fk-kfk
   - 1959-10-04-langevag-aalesunds-fk
   - 1960-05-15-braatt-aalesunds-fk
   - 1960-05-19-aalesunds-fk-skarbovik
   - 1960-05-22-aalesunds-fk-hodd
   - 1960-05-29-aalesunds-fk-clausenengen
+  - 1960-06-03-herd-aalesunds-fk
   - 1960-07-31-framtid-aalesunds-fk
   - 1960-08-06-aalesunds-fk-molde-fk
+  - 1960-08-12-herd-aalesunds-fk
+  - 1960-08-21-aalesunds-fk-kfk
+  - 1960-09-04-langevag-aalesunds-fk
   - 1960-09-11-braatt-aalesunds-fk
+  - 1960-10-02-aalesunds-fk-framtid
   - 1960-10-09-molde-fk-aalesunds-fk
   - 1960-10-16-aalesunds-fk-hodd
   - 1961-04-30-velledalen-ringen-aalesunds-fk
@@ -12568,6 +12576,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1959-06-14-kvik-trondheim-aalesunds-fk
+    date: 1959-06-14
+    season: 1959
+    opponent: Kvik (Trondheim)
+    opponentClubId: kvik-trondheim
+    competition: nm
+    homeAway: away
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: true
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1959-07-12-aalesunds-fk-tatran-presov
     date: 1959-07-12
     season: 1959
@@ -12726,6 +12758,54 @@ entries:
     attendance: true
     referee: false
     halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-09-06-hodd-aalesunds-fk
+    date: 1959-09-06
+    season: 1959
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-3
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-09-20-skarbovik-aalesunds-fk
+    date: 1959-09-20
+    season: 1959
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -12983,6 +13063,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1960-06-03-herd-aalesunds-fk
+    date: 1960-06-03
+    season: 1960
+    opponent: Herd
+    opponentClubId: herd
+    competition: nm
+    homeAway: away
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1960-07-24-vigra-il-aalesunds-fk
     date: 1960-07-24
     season: 1960
@@ -13079,6 +13183,78 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1960-08-12-herd-aalesunds-fk
+    date: 1960-08-12
+    season: 1960
+    opponent: Herd
+    opponentClubId: herd
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-3
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-08-21-aalesunds-fk-kfk
+    date: 1960-08-21
+    season: 1960
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: forstedivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-09-04-langevag-aalesunds-fk
+    date: 1960-09-04
+    season: 1960
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: forstedivisjon
+    homeAway: away
+    score: 4-2
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1960-09-11-braatt-aalesunds-fk
     date: 1960-09-11
     season: 1960
@@ -13100,6 +13276,30 @@ entries:
     attendance: false
     referee: false
     halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-10-02-aalesunds-fk-framtid
+    date: 1960-10-02
+    season: 1960
+    opponent: Framtid
+    opponentClubId: framtid
+    competition: forstedivisjon
+    homeAway: home
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
