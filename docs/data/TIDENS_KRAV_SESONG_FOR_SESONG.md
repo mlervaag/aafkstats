@@ -21,9 +21,9 @@ menneske har ikke kontrollert lesingen.
   resultatet, men ofte bare i resultatspalter, tabeller og tipperader uten
   dag. Kampene står under «Holdt tilbake» med utgave og side, så de kan
   dateres fra en annen kilde senere.
-- **Seks kamper har en annen dato i Tidens Krav enn i arkivet.** Fem av dem
-  står i arkivet med datoen fra en terminliste. Ingen er flyttet; det er en
-  oppfølging.
+- **Seks kamper er flyttet til datoen Tidens Krav gir.** Fem av dem sto i
+  arkivet med datoen fra en terminliste, den sjette med en dato fra en
+  OCR-kobling. Sidene er lest på nytt i faksimile før flyttingen.
 - **Én kamp er rettet:** Rosenborg–AaFK 13.10.1963 var ført som 0–2, men endte
   5–1.
 - **Sluttabellene for 2. divisjon avdeling B 1970 og 1971 er rettet** i en
@@ -236,7 +236,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1964-08 (mellom 10.8 og 7.9) | Hødd–AaFK | 4–0 | ikke funnet i TK | TK 17.8 s. 15 og 31.8 s. 12–21 gir 404 i API-et |
 | 1964-09-13 | Langevåg–AaFK | 2–4 | TK 14.9.1964 s. 10 | bare spalten og tabellen |
 | 1964-10-04 | AaFK–Molde | 1–1 | TK 5.10.1964 s. 10 | referatet har ingen dag |
-| 1965-05-02 | AaFK–Herd | 1–1 | TK 3.5.1965 s. 12 | dagen er sikker («på Aksla stadion i går»), men arkivet har kampen 23.5 etter SMP; flytting er en oppfølging |
 | 1965-08-15 | Herd–AaFK | 1–1 | TK 16.8.1965 s. 8 | Aksla, referatet har ingen dag |
 | 1965-09-19 | CFK–AaFK | 3–4 | TK 20.9.1965 | bare tippelista og spalten |
 | 1965 | Langevåg–AaFK | 2–2 | ikke funnet i TK |  |
@@ -260,23 +259,37 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 
 ## Der Tidens Krav sier noe annet enn arkivet
 
-Ingen av disse kampene er endret i denne runden. En flytting av dato endrer
-kamp-id-en, og hver sak bør avgjøres for seg. De er samlet her som
-oppfølging.
+Datoavvikene er rettet. Avvikene i resultat, hjemmelag og kampens art er
+ikke endret; de er samlet her som oppfølging.
 
 ### Dato
 
-| Kamp i arkivet | Arkivet har | Tidens Krav sier | Kilde |
-|---|---|---|---|
-| AaFK–Hødd 1–1, 1964 | søndag 10.5 (terminlisten) | «kamp i Ålesund lørdag», altså 9.5 | TK 11.5.1964 s. 6 |
-| AaFK–Herd 1–1, 1965 | 23.5 (Sunnmørsposten) | Herd–ÅFK 1–1 «på Aksla stadion i går», 2.5, i serieåpningen; 23.5 var ÅFK i Kristiansund | TK 3.5.1965 s. 12 og 24.5.1965 s. 6 |
-| AaFK–Frigg 0–2, 1972 | søndag 30.4 (vårterminlisten) | 2. divisjonspremieren «på Aksla stadion lørdag», altså 29.4 | TK 2.5.1972 s. 6 |
-| Molde–AaFK 1–0, 1973 | søndag 24.6 (vårterminlisten) | «St. Hansaften på Molde stadion» og «Kampen mot Aalesund lørdag», altså 23.6 | TK 25.6.1973 s. 6 |
-| AaFK–Moss 2–1, 1974 | lørdag 11.5 (vårterminlisten) | «da Moss søndag ble slått 2-1», altså 12.5 | TK 13.5.1974 s. 8 |
-| Varegg–AaFK 1–1, 1975 | tirsdag 3.6 (terminlisten) | NTB: «på Krohnsminde i 2. divisjonsoppgjøret søndag», altså 25.5 | TK 26.5.1975 s. 6 |
+De seks sidene ble lest på nytt i faksimile 8. desember 2026 før kampene ble
+flyttet. En ny dato gir ny kamp-id, så unntakene for flyttingen ble lagt inn
+i en egen PR først (#353), slik bevaringskontrollen krever.
 
-Fem av de seks står i arkivet med datoen fra en terminliste. En terminliste
-sier når kampen var satt opp, ikke når den ble spilt.
+| Kamp | Arkivet hadde | Tidens Krav sier | Kilde | Ny kamp-id |
+|---|---|---|---|---|
+| AaFK–Hødd 1–1, 1964 | søndag 10.5 (terminlisten) | «kamp i Ålesund lørdag», altså 9.5 | TK 11.5.1964 s. 6 | `1964-05-09-aalesunds-fk-hodd` |
+| AaFK–Herd 1–1, 1965 | 23.5 (OCR-kobling mot Sunnmørsposten) | Ålesund–Herd 1–1 «på Aksla stadion i går», 2.5, i serieåpningen; 23.5 var ÅFK i Kristiansund | TK 3.5.1965 s. 12 og 24.5.1965 s. 6 | `1965-05-02-aalesunds-fk-herd` |
+| AaFK–Frigg 0–2, 1972 | søndag 30.4 (vårterminlisten) | 2. divisjonspremieren «på Aksla stadion lørdag», altså 29.4 | TK 2.5.1972 s. 6 | `1972-04-29-aalesunds-fk-frigg` |
+| Molde–AaFK 1–0, 1973 | søndag 24.6 (vårterminlisten) | «St. Hansaften på Molde stadion» og «Kampen mot Aalesund lørdag», altså 23.6 | TK 25.6.1973 s. 6 | `1973-06-23-molde-fk-aalesunds-fk` |
+| AaFK–Moss 2–1, 1974 | lørdag 11.5 (vårterminlisten) | «da Moss søndag ble slått 2-1», altså 12.5 | TK 13.5.1974 s. 8 | `1974-05-12-aalesunds-fk-moss` |
+| Varegg–AaFK 1–1, 1975 | tirsdag 3.6 (terminlisten) | NTB: «på Krohnsminde i 2. divisjonsoppgjøret søndag», altså 25.5 | TK 26.5.1975 s. 6 | `1975-05-25-varegg-fotball-men-aalesunds-fk` |
+
+Fem av de seks sto i arkivet med datoen fra en terminliste. En terminliste
+sier når kampen var satt opp, ikke når den ble spilt. Terminlisten står
+fortsatt som kilde for lagene og serien, men ikke for datoen. Hver kampfil
+har en løst konflikt om dato med begge verdiene, og kildepåstandene i
+medlemsbladene peker på den nye kamp-id-en.
+
+Herd-kampen hadde datoen fra en OCR-kobling mot Sunnmørsposten 24.5.1965
+s. 2, gjort i august 2026 uten at et menneske leste faksimilen. Samme dag
+spilte ÅFK i Kristiansund, og Herd spilte 1–1 mot CFK på Aksla; treffet
+gjelder trolig den kampen. Medlemsbladet for 1965 fører Herd-kampen først i
+serien. Sunnmørsposten er stengt uten innlogging, og siden er ikke lest på
+nytt. Kampen viser ikke lenger til Sunnmørsposten, og observasjonen av
+siden står uten kampkobling.
 
 ### Resultat, hjemmelag og kampens art
 
