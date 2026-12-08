@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: braatt
-  score: 1
+  score: 2
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 4
+  score: 1
   halfTimeScore: null
 neutralVenue: false
 events: []
@@ -27,7 +27,49 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 16.5.1960 s. 4, lest i faksimile: Braatt vant 2–1, i både referat og resultatspalte.'
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1965 s. 15: «ÅFK—Bratt* 1—2».'
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1960 s. 60: «ÅFK—Braatt* 1—1». Raden har trolig byttet resultat med Molde-raden under.'
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
+    locked: false
+  - field: away.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 16.5.1960 s. 4.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 15.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1960 s. 60.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
+    locked: false
 tags: []
 aliases: {}
 manual: []
@@ -48,12 +90,10 @@ sources:
       - away.clubId
     note: Landsdelsseriens samlede vårterminliste (s. 16) oppgir samme kamp og samme hjemmelag.
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
-    page: "69"
+    page: "60"
     fields:
       - status
-      - home.score
-      - away.score
-    note: Sesongoversikten dokumenterer landsdelsseriekampen mot Braatt borte med 4–1 sett fra AaFK.
+    note: "Resultatlisten (s. 60) fører «ÅFK—Braatt* 1—1». Arkivet følger Tidens Krav og medlemsbladet 1965, som begge har 2–1 til Braatt."
   - sourceId: sunnmorsposten-19600516-9cedf3e498ab0bf26b183df47694dc37
     page: "6"
     fields:

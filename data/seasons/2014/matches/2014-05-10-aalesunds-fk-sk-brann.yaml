@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 7198
+referee: Brage Sandmoen
 events:
   - minute: 20
     type: substitution
@@ -144,6 +145,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2014/8s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

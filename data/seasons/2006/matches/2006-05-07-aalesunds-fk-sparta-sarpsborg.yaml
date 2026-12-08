@@ -10,14 +10,88 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: sparta-sarpsborg
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 9579
+referee: Tom Harald Hagen
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Fredrik Dahm
+  - minute: 25
+    type: goal
+    team: away
+    player: Bjørnar Johannessen
+  - minute: 26
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 43
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 59
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 61
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 72
+    type: penalty_goal
+    team: home
+    player: Dedé Anderson
+  - minute: 90
+    type: goal
+    team: home
+    player: Peter Werni
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Dedé Anderson
+    subs:
+      - Joakim Austnes
+      - Stian Johnsen
+      - Bjørn Erik Melland
+  away:
+    formation: 4-5-1
+    starters:
+      - Rino Hansen
+      - Jørgen Pettersen
+      - Artur Faranchuk
+      - Richard Olsen
+      - Pål Anders Stubsveen
+      - Fredrik Dahm
+      - Bjørnar Johannessen
+      - Daniel Marcin Lubieniecki
+      - Tam Thien Tran
+      - Berat Jusufi
+      - Ronald Turner
+    subs:
+      - Ole Jørgen Halvorsen
+      - Ole Heieren Hansen
+      - Kim André Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8f78159a47f693f4a9d9dd406f2c5749?page=16
+    date: 2006-05-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,8 +105,53 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b762570e962ffdf23f8c0306194bf124?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-08, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f78159a47f693f4a9d9dd406f2c5749?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-08, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b70e9ebfb146cb6a4ca4943031b42aa6?page=23
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Sarpsborg Arbeiderblad 2006-05-08, side 24, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttet for Johannessens mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 25
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 8. mai 2006, side 26.
+      - value: 24
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 8. mai 2006, side 17.
+      - value: 25
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sarpsborg Arbeiderblad 8. mai 2006, side 24.
+    resolved: true
+    chosen: 25
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Sarpsborg Arbeiderblad har 25. minutt, Sunnmørsposten 24. Arkivet beholder 25.
+    locked: false
+    note: Sunnmørsposten og Sarpsborg Arbeiderblad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-05-07-aalesunds-fk-sparta-sarpsborg

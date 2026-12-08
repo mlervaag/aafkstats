@@ -1,0 +1,992 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2005.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne og dommeren er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2005.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Abdoulaie M'Baye: Abdoulaye M'Baye
+  Andre Skotheim: André Skotheim
+  Arni Gautur Arason: Árni Gautur Arason
+  Brede P. Hangeland: Brede Paulsen Hangeland
+  Håkon Opdal: Håkon Andre Opdal
+  Jan-Frode Nornes: Jan Frode Nornes
+  Kristian Flittie Onstad: Kristian Onstad
+  Pål Andre Czwartek: Pål André Czwartek
+  Rune Jarstein: Rune Almenning Jarstein
+  Somen Tchoyi: Somen A. Tchoyi
+  Stefan Gislasson: Stefan Gislason
+  Steven Lustu: Steven Lustü
+  Torjus Hansen: Torjus Hansén
+readings:
+  - matchId: 2005-04-10-rosenborg-bk-aalesunds-fk
+    issueId: "2dc2545657165dbe0bef18f5f239e842"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050411_123_82_1
+    issued: 2005-04-11
+    page: 19
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal stadion
+    attendance: 17061
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 33, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 58, type: goal, team: home, player: Roar Strand }
+      - { minute: 60, type: penalty_goal, team: away, player: Rune Johansen }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: home, player: Thorstein Helstad }
+      - { type: yellow_card, team: home, player: Erik Hoftun }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Espen Johnsen, Christer Basma, Bjørn Tore Kvarme, Vidar Riseth, Ståle Stensaas, Roar Strand, Ørjan Berg, Fredrik Winsnes, Daniel Braaten, Frode Johnsen, Øyvind Storflor]
+        substitutes:
+          - { player: Erik Hoftun, minute: 46, replaced: Bjørn Tore Kvarme }
+          - { player: Jan Gunnar Solli, minute: 66, replaced: Ørjan Berg }
+          - { player: Thorstein Helstad, minute: 75, replaced: Roar Strand }
+      - team: away
+        starters: [Adin Brown, Peter Werni, Christian Steen, Haraldur Gudmundsson, Bjørn Erik Melland, Herman Ekeberg, Trond Fredriksen, Rune Johansen, Stian Johnsen, Eirik Hoseth, Abdoulaye M'Baye]
+        substitutes:
+          - { player: Lasse Olsen, minute: 54, replaced: Herman Ekeberg }
+          - { player: Tor Hogne Aarøy, minute: 54, replaced: Abdoulaye M'Baye }
+          - { player: Frode Fagermo, minute: 71, replaced: Eirik Hoseth }
+    note: >-
+      Spillerbørsen gir spilletid og bytter i teksten. Aarøy spilte 36 minutter for M'Baye. Olsen kom inn
+      på høyreflanken i 54., der Ekeberg spilte i 54 minutter. Han er den eneste andre som gikk ut da.
+  - matchId: 2005-04-16-aalesunds-fk-odds-ballklubb
+    issueId: "5f7fa8300fec9987758c37d8e3248632"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050418_123_88_1
+    issued: 2005-04-18
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line Stadion
+    attendance: 10615
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 40, type: goal, team: away, player: Olivier Occean }
+      - { minute: 89, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 90, type: goal, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Jan Frode Nornes }
+      - { type: yellow_card, team: away, player: Erik Holtan }
+      - { type: yellow_card, team: away, player: Olivier Occean }
+      - { type: yellow_card, team: away, player: Pelle Nilsson }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Rune Johansen, Stian Johnsen, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Morten Moldskred, minute: 55, replaced: Peter Werni }
+          - { player: Lasse Olsen, minute: 75, replaced: Joakim Austnes }
+          - { player: Abdoulaye M'Baye, minute: 75, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-3-3
+        starters: [Erik Holtan, Bent Inge Johnsen, Pelle Nilsson, Jan Frode Nornes, Torjus Hansén, Jan Tore Amundsen, Somen A. Tchoyi, Christian Flindt Bjerg, Trond Viggo Toresen, Olivier Occean, Espen Hoff]
+        substitutes:
+          - { player: Sebastian Henriksson, minute: 72, replaced: Somen A. Tchoyi }
+          - { player: Fernando De Ornelas, minute: 81, replaced: Trond Viggo Toresen }
+  - matchId: 2005-04-24-hamarkameratene-aalesunds-fk
+    issueId: "8b754514c50e3d03731eb727045de8cd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050425_123_94_1
+    issued: 2005-04-25
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Briskeby gressbane
+    attendance: 6735
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 4, type: penalty_goal, team: home, player: Jan Michaelsen }
+      - { minute: 81, type: goal, team: home, player: Oluwasegun Abiodun }
+      - { minute: 83, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Rune Johansen }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Axel Smeets, Peter Sørensen, Joachim Sørum, Jarl André Storbæk, Espen Olsen, Jan Michaelsen, Espen Haug, Petter Vaagan Moen, Oluwasegun Abiodun, Geir Frigård]
+        substitutes:
+          - { player: Vegar Bjerke, minute: 64, replaced: Geir Frigård }
+          - { player: Kenneth Dokken, minute: 79, replaced: Espen Olsen }
+          - { player: Felix Ademola, minute: 88, replaced: Oluwasegun Abiodun }
+      - team: away
+        starters: [Adin Brown, Herman Ekeberg, Haraldur Gudmundsson, Bjørn Erik Melland, Stian Johnsen, Joakim Austnes, Rune Johansen, Trond Fredriksen, Lasse Olsen, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Morten Moldskred, minute: 46, replaced: Joakim Austnes }
+          - { player: Abdoulaye M'Baye, minute: 62, replaced: Lasse Olsen }
+          - { player: Frode Fagermo, minute: 76, replaced: Eirik Hoseth }
+    note: >-
+      Utgaven 25. april, ikke 26. som leselista viser. Spillerbørsen oppgir spilletid: Moldskred 45 minutter for
+      Austnes (ført som 46), M'Baye 28 for Olsen og Fagermo 14 for Hoseth.
+  - matchId: 2005-05-02-aalesunds-fk-sk-brann
+    issueId: "0355a8516b30173020b0ff0adc146d22"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050503_123_101_1
+    issued: 2005-05-03
+    page: 19
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10600
+    referee: Kjell Alseth
+    refereeClub: Stjørdals Blink
+    events:
+      - { minute: 26, type: goal, team: away, player: Robbie Winters }
+      - { minute: 57, type: own_goal, team: away, player: Paulo dos Santos }
+      - { minute: 77, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 90, type: goal, team: away, player: Bengt Sæternes }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Rune Johansen, Paulo dos Santos, Trond Fredriksen, Stian Johnsen, Morten Moldskred, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Erlend Holm, minute: 57, replaced: Trond Fredriksen }
+          - { player: Lasse Olsen, minute: 70, replaced: Tor Hogne Aarøy }
+          - { player: Thomas Pedersen, minute: 70, replaced: Bjørn Erik Melland }
+      - team: away
+        formation: 4-4-2
+        starters: [Håkon Andre Opdal, Cato Guntveit, Olafur Örn Bjarnason, Ragnvald Soma, Erlend Hanstveit, Charlie Miller, Paul Scharner, Martin Andresen, Raymond Kvisvik, Bengt Sæternes, Robbie Winters]
+        substitutes:
+          - { player: Tom Sanne, minute: 64, replaced: Charlie Miller }
+          - { player: Kristjan Örn Sigurdsson, minute: 71, replaced: Cato Guntveit }
+          - { player: Fredrik Klock, minute: 90, replaced: Paul Scharner }
+    note: Boksen sier «Ingen kort». Ingressen sier at 1–3 kom på tilleggstid, men boksen gir 90, og det er ført.
+  - matchId: 2005-05-05-valerenga-aalesunds-fk
+    issueId: "df8ba7993a7a058e95c7bbea608b6b37"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050506_123_103_1
+    issued: 2005-05-06
+    page: 21
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Ullevaal stadion
+    attendance: 15615
+    referee: Johnny Ditlefsen
+    refereeClub: Mo IL
+    events:
+      - { minute: 2, type: goal, team: away, player: Haraldur Gudmundsson }
+      - { minute: 9, type: penalty_goal, team: home, player: Steffen Iversen }
+      - { minute: 49, type: goal, team: home, player: Morten Berre }
+      - { minute: 70, type: goal, team: home, player: Stefan Ishizaki }
+      - { type: yellow_card, team: home, player: Christian Grindheim }
+      - { type: yellow_card, team: home, player: Kjetil Wæhler }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Árni Gautur Arason, David Brocken, Ronny Johnsen, Kjetil Wæhler, Tom Henning Hovi, Stefan Ishizaki, Thomas Holm, Christian Grindheim, Daniel Fredheim Holm, Steffen Iversen, Bernt Hulsker]
+        substitutes:
+          - { player: Morten Berre, minute: 46, replaced: Bernt Hulsker }
+          - { player: Freddy dos Santos, minute: 69, replaced: Daniel Fredheim Holm }
+          - { player: Amund Skiri, minute: 75, replaced: Christian Grindheim }
+      - team: away
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Rune Johansen, Erlend Holm, Stian Johnsen, Lasse Olsen]
+        substitutes:
+          - { player: Morten Moldskred, minute: 46, replaced: Stian Johnsen }
+          - { player: Eirik Hoseth, minute: 60, replaced: Paulo dos Santos }
+          - { player: Thomas Pedersen, minute: 81, replaced: Rune Johansen }
+  - matchId: 2005-05-08-aalesunds-fk-tromso
+    issueId: "d036402ab7ec4816d581a9ed61d2f147"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050509_123_105_1
+    issued: 2005-05-09
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10450
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 61, type: goal, team: away, player: Lars Iver Strand }
+      - { type: yellow_card, team: home, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Thomas Hafstad }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Lasse Olsen, Morten Moldskred]
+        substitutes:
+          - { player: Kim Deinoff, minute: 46, replaced: Adin Brown }
+          - { player: Rune Johansen, minute: 46, replaced: Trond Fredriksen }
+          - { player: Stian Johnsen, minute: 67, replaced: Bjørn Erik Melland }
+      - team: away
+        formation: 4-2-3-1
+        starters: [Bo Andersen, Thomas Hafstad, Arne Vidar Moen, Benjamin Kibebe, Janne Hietanen, Patrice Bernier, Jonas Johansen, Ole Andreas Nilsen, Lars Iver Strand, Hans Åge Yndestad, Ole Martin Årst]
+        substitutes:
+          - { player: Bjørn Johansen, minute: 60, replaced: Jonas Johansen }
+          - { player: Daniel Torres, minute: 75, replaced: Janne Hietanen }
+  - matchId: 2005-05-11-hareid-aalesunds-fk
+    issueId: "0d8a7ccbdee5e5de853ddc0c33aa51ec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050512_123_108_1
+    issued: 2005-05-12
+    page: 22
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Hareid stadion
+    attendance: 1200
+    referee: Helge Roar Åndal
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 6, type: goal, team: away, player: Haraldur Gudmundsson }
+      - { minute: 26, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 63, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 70, type: goal, team: away, player: Abdoulaye M'Baye }
+      - { type: yellow_card, team: home, player: Kim Tore Husøy }
+      - { type: yellow_card, team: home, player: Even Hansrud }
+      - { type: yellow_card, team: home, player: Eiliv Tore Hovlid }
+      - { type: yellow_card, team: home, player: Kenneth Moldskred }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Stig Engen, Andre Nupen, Kenneth Moldskred, Marius Rise, Joar Møller, Kim Tore Husøy, Tore Ytre-Hauge, Even Hansrud, Eiliv Tore Hovlid, Lars Roar Holstad, André Skotheim]
+        substitutes:
+          - { player: Kjell Roger Skarshaug, minute: 38, replaced: André Skotheim }
+          - { player: Ragnar Røyset, minute: 73, replaced: Even Hansrud }
+          - { player: Stian Myrene, minute: 87, replaced: Lars Roar Holstad }
+      - team: away
+        formation: 4-4-2
+        starters: [Kim Deinoff, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Stian Johnsen, Paulo dos Santos, Rune Johansen, Erlend Holm, Eirik Hoseth, Lasse Olsen, Morten Moldskred]
+        substitutes:
+          - { player: Karl Oskar Fjørtoft, minute: 46, replaced: Paulo dos Santos }
+          - { player: Abdoulaye M'Baye, minute: 46, replaced: Lasse Olsen }
+          - { player: Marius Aam, minute: 70, replaced: Erlend Holm }
+    note: Cupkamp uten spillerbørs. Boksen gir begge lag.
+  - matchId: 2005-05-16-molde-fk-aalesunds-fk
+    issueId: "29d6e693c2f05779bac5571602f5807d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050518_123_111_1
+    issued: 2005-05-18
+    page: 19
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Molde stadion
+    attendance: 11167
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 1, type: goal, team: home, player: Toni Kallio }
+      - { minute: 55, type: goal, team: home, player: John Andreas Husøy }
+      - { minute: 79, type: goal, team: away, player: Abdoulaye M'Baye }
+      - { minute: 88, type: goal, team: away, player: Morten Moldskred }
+      - { type: yellow_card, team: home, player: Magnus Kihlberg }
+      - { type: yellow_card, team: home, player: Thomas Mork }
+      - { type: yellow_card, team: away, player: Karl Oskar Fjørtoft }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+      - { minute: 90, type: red_card, team: home, player: Thomas Mork }
+    lineups:
+      - team: home
+        starters: [Lars Ivar Moldskred, Trond Strande, Marcus Andreasson, Matej Mavric, Toni Kallio, Dag Roar Ørsal, Magnus Kihlberg, John Andreas Husøy, Thomas Mork, Stian Ohr, Rob Friend]
+        substitutes:
+          - { player: Erlend Ormbostad, minute: 46, replaced: Trond Strande }
+          - { player: Tommy Eide Møster, minute: 70, replaced: Rob Friend }
+          - { player: Øyvind Gjerde, minute: 85, replaced: Dag Roar Ørsal }
+    note: >-
+      Mork fikk rødt for to gule i 90. Spillerbørsen har ti fra start og mangler målscoreren M'Baye, så AaFKs
+      laguttak er ikke ført. Innbyttene der: Johansen 60 for dos Santos, Fjørtoft 69 for Holm, Aarøy 76 for Hoseth.
+  - matchId: 2005-05-18-levanger-aalesunds-fk
+    issueId: "0ec907c17b9833904f7d99a2feb2b1f3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050519_123_112_1
+    issued: 2005-05-19
+    page: 23
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Moan gressbane
+    attendance: 826
+    referee: Kjetil Hansen
+    refereeClub: Rosenborg
+    events:
+      - { minute: 37, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 59, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Bjørn Arve Lund }
+      - { type: yellow_card, team: home, player: Vegard Voll }
+      - { type: yellow_card, team: home, player: Stig Gøran Brenne }
+    lineups:
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Marius Aam, Rune Johansen, Erlend Holm, Trond Fredriksen, Frode Fagermo, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Abdoulaye M'Baye, minute: 65, replaced: Tor Hogne Aarøy }
+          - { player: Eirik Hoseth, minute: 65, replaced: Morten Moldskred }
+          - { player: Oddbjørn Lie, minute: 90, replaced: Trond Fredriksen }
+    note: Cupkamp uten spillerbørs. Boksen gir bare AaFKs lag. Avisa skriver «Haraldur Freyr Gudmundsson».
+  - matchId: 2005-05-22-bodo-glimt-aalesunds-fk
+    issueId: "d3773628a57a112c77486044935e3194"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050523_123_115_1
+    issued: 2005-05-23
+    page: 17
+    printed: { home: 0, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 4224
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar
+    events:
+      - { type: yellow_card, team: home, player: Trond Olsen }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Erlend Holm }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Tor Egil Horn, Kristoffer Paulsen, Håvard Halvorsen, Fredrik Kjølner, Vegard Sannes, Christian Berg, Olav Råstad, Stig Arild Råket, Trond Fredrik Ludvigsen, Håvard Sakariassen, Trond Olsen]
+        substitutes:
+          - { player: Per Ivar Steinbakk, minute: 74, replaced: Christian Berg }
+          - { player: Aasmund Bjørkan, minute: 76, replaced: Trond Olsen }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Haraldur Gudmundsson, Peter Werni, Marius Aam, Rune Johansen, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 46, replaced: Karl Oskar Fjørtoft }
+          - { player: Abdoulaye M'Baye, minute: 52, replaced: Rune Johansen }
+          - { player: Paulo dos Santos, minute: 81, replaced: Tor Hogne Aarøy }
+    note: Boksen trykker ikke pausestilling. Hoseth «spilte 45 minutter for Karl Oskar Fjørtoft», ført som 46.
+  - matchId: 2005-05-29-aalesunds-fk-fredrikstad
+    issueId: "a55c621073dd79e438c15f81efc7edf3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050530_123_121_1
+    issued: 2005-05-30
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10406
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 67, type: goal, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Trond Erik Bertelsen }
+      - { type: yellow_card, team: away, player: Michael Røn }
+      - { type: yellow_card, team: away, player: Øyvind Hoås }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Peter Werni, Christian Steen, Haraldur Gudmundsson, Marius Aam, Morten Moldskred, Karl Oskar Fjørtoft, Trond Fredriksen, Erlend Holm, Lasse Olsen, Abdoulaye M'Baye]
+        substitutes:
+          - { player: Herman Ekeberg, minute: 19, replaced: Christian Steen }
+          - { player: Paulo dos Santos, minute: 65, replaced: Karl Oskar Fjørtoft }
+          - { player: Eirik Hoseth, minute: 78, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Steinar Sørlie, Lars Blixt, Roger Helland, Bora Zivkovic, Trond Erik Bertelsen, Martin Wiig, Hans Erik Ramberg, Simen Brenne, Øyvind Hoås, Markus Ringberg, Brian West]
+        substitutes:
+          - { player: Pål André Czwartek, minute: 46, replaced: Martin Wiig }
+          - { player: Michael Røn, minute: 46, replaced: Brian West }
+          - { player: Gherland MacDonald, minute: 78, replaced: Øyvind Hoås }
+    note: Avisa skriver «Paolo dos Santos» i boksen. Ekeberg kom inn i 19. for Steen, mens Steens rad sier at han ga seg etter 17 minutter. 19 er ført.
+  - matchId: 2005-06-12-lillestrom-aalesunds-fk
+    issueId: "e4860d934db700ffe4fa74c9e281a75a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050613_123_133_1
+    issued: 2005-06-13
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Åråsen stadion
+    attendance: 7212
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 13, type: goal, team: home, player: Michael Mifsud }
+      - { minute: 59, type: goal, team: home, player: Arild Sundgot }
+      - { minute: 81, type: goal, team: home, player: Arild Sundgot }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        starters: [Claus Reitmaier, Christoffer Andersson, Frode Kippe, Pål Steffen Andresen, Anders Rambekk, Espen Søgård, Kasey Wehrman, Arild Sundgot, Robert Koren, Magnus Powell, Michael Mifsud]
+        substitutes:
+          - { player: Pål Strand, minute: 67, replaced: Magnus Powell }
+          - { player: Magnus Myklebust, minute: 72, replaced: Michael Mifsud }
+          - { player: Johan Petter Winsnes, minute: 84, replaced: Espen Søgård }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Haraldur Gudmundsson, Peter Werni, Marius Aam, Morten Moldskred, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Abdoulaye M'Baye]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 60, replaced: Abdoulaye M'Baye }
+          - { player: Paulo dos Santos, minute: 60, replaced: Lasse Olsen }
+          - { player: Eirik Hoseth, minute: 77, replaced: Erlend Holm }
+  - matchId: 2005-06-15-aalesunds-fk-hodd
+    issueId: "eb6b93925a3673ec74508970a1a74ab3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050616_123_136_1
+    issued: 2005-06-16
+    page: 22
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Color Line stadion
+    attendance: 6349
+    referee: Stig Rune Krokdal
+    refereeClub: Levanger
+    events:
+      - { minute: 14, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 22, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 26, type: goal, team: away, player: Stig Haugland }
+      - { minute: 33, type: goal, team: home, player: Lasse Olsen }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Tor Einar Leira }
+      - { type: yellow_card, team: away, player: André Nevstad }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Andreas Lie, Herman Ekeberg, Bjørn Erik Melland, Haraldur Gudmundsson, Marius Aam, Morten Moldskred, Frode Fagermo, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 46, replaced: Lasse Olsen }
+          - { player: Karl Oskar Fjørtoft, minute: 73, replaced: Tor Hogne Aarøy }
+    note: >-
+      Cupkamp uten spillerbørs. Hødds lag står med «Einar Braut» to ganger i forsvaret og gir bare ti navn, så det er
+      ikke ført. Innbytterne der: Tommy Sylte fra 46. for Nils Ottar Sandø og Anders Vaagen fra 61. for Kristoffer Tollås.
+  - matchId: 2005-06-19-aalesunds-fk-start
+    issueId: "7bd9d2b9606bd6c1492f27af03222566"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050620_123_139_1
+    issued: 2005-06-20
+    page: 19
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10400
+    referee: Jonny Ditlefsen
+    refereeClub: Mo
+    events:
+      - { minute: 48, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 65, type: goal, team: away, player: Ben Wright }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: away, player: Kai Risholt }
+      - { type: yellow_card, team: home, player: Marius Aam }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Kristofer Hæstad }
+      - { type: yellow_card, team: away, player: Bård Borgersen }
+      - { type: yellow_card, team: away, player: Fredrik Strømstad }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Marius Aam, Erlend Holm, Frode Fagermo, Karl Oskar Fjørtoft, Morten Moldskred, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Bjørn Erik Melland, minute: 46, replaced: Marius Aam }
+          - { player: Paulo dos Santos, minute: 74, replaced: Lasse Olsen }
+          - { player: Abdoulaye M'Baye, minute: 84, replaced: Erlend Holm }
+      - team: away
+        formation: 4-3-3
+        starters: [Rune Nilssen, Steinar Pedersen, Lars Martin Engedal, Bård Borgersen, Marius Johnsen, Fredrik Strømstad, Kristofer Hæstad, Johannes Hardarson, Alex Valencia, Stefan Bärlin, Jon Midttun Lie]
+        substitutes:
+          - { player: Ben Wright, minute: 63, replaced: Stefan Bärlin }
+          - { player: Kai Risholt, minute: 82, replaced: Johannes Hardarson }
+          - { player: Tom Berhus, minute: 85, replaced: Fredrik Strømstad }
+  - matchId: 2005-06-26-lyn-aalesunds-fk
+    issueId: "a30466d3125a560ff4cd696335cade95"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050627_123_145_1
+    issued: 2005-06-27
+    page: 17
+    printed: { home: 0, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 4475
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { type: yellow_card, team: home, player: Daniel Theorin }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Ali Al-Habsi, Kristian Onstad, Tommy Berntsen, Steven Lustü, Daniel Theorin, Mounir Hamoud, Stefan Gislason, Tomasz Sokolowski, Øyvind Leonhardsen, Jo Tessem, Leif Gunnar Smerud]
+        substitutes:
+          - { player: Bjarne Ingebretsen, minute: 46, replaced: Leif Gunnar Smerud }
+          - { player: Kevin Larsen, minute: 57, replaced: Øyvind Leonhardsen }
+          - { player: Keijo Huusko, minute: 79, replaced: Mounir Hamoud }
+      - team: away
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Karl Oskar Fjørtoft, Morten Moldskred, Lasse Olsen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Frode Fagermo, minute: 52, replaced: Karl Oskar Fjørtoft }
+          - { player: Joakim Austnes, minute: 71, replaced: Lasse Olsen }
+          - { player: Eirik Hoseth, minute: 83, replaced: Paulo dos Santos }
+    note: >-
+      Boksen trykker bare «(0–0)» og ingen egen pausestilling. Ingressen forteller at Brown reddet et straffespark fra
+      Tessem, men boksen fører det ikke, og minuttet står ikke der.
+  - matchId: 2005-06-29-sk-brann-aalesunds-fk
+    issueId: "3c27f9a66ebe54768660c87a7fabd321"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050630_123_148_1
+    issued: 2005-06-30
+    page: 22
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Brann stadion
+    attendance: 5979
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 13, type: goal, team: home, player: Cato Guntveit }
+      - { minute: 41, type: goal, team: away, player: Erlend Holm }
+      - { minute: 64, type: goal, team: home, player: Charlie Miller }
+      - { minute: 73, type: goal, team: home, player: Charlie Miller }
+      - { minute: 89, type: goal, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Peter Werni }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Håkon Andre Opdal, Cato Guntveit, Kristjan Örn Sigurdsson, Ragnvald Soma, Erlend Hanstveit, Martin Knudsen, Helge Haugen, Paul Scharner, Raymond Kvisvik, Charlie Miller, Robbie Winters]
+        substitutes:
+          - { player: Tom Sanne, minute: 84, replaced: Martin Knudsen }
+          - { player: Christian Kalvenes, minute: 89, replaced: Charlie Miller }
+      - team: away
+        formation: 4-4-2
+        starters: [Adin Brown, Marius Aam, Peter Werni, Haraldur Gudmundsson, Bjørn Erik Melland, Morten Moldskred, Trond Fredriksen, Frode Fagermo, Erlend Holm, Eirik Hoseth, Abdoulaye M'Baye]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 67, replaced: Frode Fagermo }
+          - { player: Lasse Olsen, minute: 68, replaced: Abdoulaye M'Baye }
+          - { player: Karl Oskar Fjørtoft, minute: 84, replaced: Haraldur Gudmundsson }
+    note: Cupkamp uten spillerbørs. Boksen gir begge lag.
+  - matchId: 2005-07-03-aalesunds-fk-viking
+    issueId: "cff2f1cf25fd97955d867f1c3c56801a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050704_123_151_1
+    issued: 2005-07-04
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 10546
+    referee: Roy Helge Olsen
+    refereeClub: Våg
+    events:
+      - { minute: 21, type: goal, team: home, player: Haraldur Gudmundsson }
+      - { minute: 25, type: goal, team: away, player: Trygve Nygaard }
+      - { minute: 69, type: goal, team: away, player: Allan Gaarde }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Marius Aam, Haraldur Gudmundsson, Peter Werni, Bjørn Erik Melland, Morten Moldskred, Karl Oskar Fjørtoft, Trond Fredriksen, Joakim Austnes, Paulo dos Santos, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Lasse Olsen, minute: 61, replaced: Joakim Austnes }
+          - { player: Eirik Hoseth, minute: 66, replaced: Tor Hogne Aarøy }
+          - { player: Frode Fagermo, minute: 85, replaced: Paulo dos Santos }
+      - team: away
+        formation: 4-4-2
+        starters: [Anthony Basso, Bjørn Dahl, Ronny Deila, Frode Hansen, Thomas Pereira, Jørgen Tengesdal, Trygve Nygaard, Brede Paulsen Hangeland, Peter Kopteff, Toni Nhleko, Hannes Sigurdsson]
+        substitutes:
+          - { player: Robert Mambo Mumba, minute: 66, replaced: Brede Paulsen Hangeland }
+          - { player: Allan Gaarde, minute: 69, replaced: Peter Kopteff }
+          - { player: Bjørn Berland, minute: 76, replaced: Toni Nhleko }
+    note: Fagermo kom «inn for dos Santos etter 85 minutter», ført som 85 slik avisa bruker uttrykket ellers i sesongen.
+  - matchId: 2005-07-24-aalesunds-fk-rosenborg-bk
+    issueId: "3c9d3f46878da780fdcacdc5de5f5786"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050725_123_169_1
+    issued: 2005-07-25
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 10885
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 4, type: own_goal, team: home, player: Alejandro Lago }
+      - { minute: 40, type: goal, team: away, player: Thorstein Helstad }
+      - { minute: 52, type: goal, team: home, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: home, player: Peter Werni }
+      - { type: yellow_card, team: away, player: Sebastian Eguren }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Haraldur Gudmundsson, Christian Steen, Gustave Bahoken, Joakim Austnes, Trond Fredriksen, Karl Oskar Fjørtoft, Morten Moldskred, Paulo dos Santos, Lasse Olsen]
+        substitutes:
+          - { player: Erlend Holm, minute: 81, replaced: Karl Oskar Fjørtoft }
+          - { player: Tor Hogne Aarøy, minute: 81, replaced: Paulo dos Santos }
+      - team: away
+        formation: 4-3-3
+        starters: [Espen Johnsen, Christer Basma, Vidar Riseth, Alejandro Lago, Mikael Dorsin, Roar Strand, Jan Gunnar Solli, Sebastian Eguren, Alexander Ødegaard, Thorstein Helstad, Øyvind Storflor]
+        substitutes:
+          - { player: Daniel Braaten, minute: 61, replaced: Alexander Ødegaard }
+          - { player: Fredrik Winsnes, minute: 79, replaced: Sebastian Eguren }
+    note: Referatet nevner et brent straffespark for Rosenborg, men boksen fører det ikke, og minuttet står ikke der.
+  - matchId: 2005-07-31-odds-ballklubb-aalesunds-fk
+    issueId: "a6ba2ea720ca9f8d7175e8976b9a1501"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050801_123_175_1
+    issued: 2005-08-01
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Odd stadion
+    attendance: 5105
+    referee: Stig Rune Krokdal
+    refereeClub: Nessegutten
+    events:
+      - { minute: 34, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 50, type: goal, team: home, player: Olivier Occean }
+      - { minute: 72, type: goal, team: home, player: Patrick Suffo }
+      - { type: yellow_card, team: home, player: Jan Tore Amundsen }
+      - { type: yellow_card, team: home, player: Patrick Suffo }
+      - { type: yellow_card, team: home, player: Olivier Occean }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Haraldur Gudmundsson }
+    lineups:
+      - team: home
+        starters: [Rune Almenning Jarstein, Espen Ruud, Morten Fevang, Torjus Hansén, Jan Frode Nornes, Jan Tore Amundsen, Tommy Svindal Larsen, Christian Flindt Bjerg, Espen Hoff, Patrick Suffo, Olivier Occean]
+        substitutes:
+          - { player: Fernando De Ornelas, minute: 46, replaced: Jan Tore Amundsen }
+          - { player: Tarjei Dale, minute: 81, replaced: Christian Flindt Bjerg }
+          - { player: Somen A. Tchoyi, minute: 89, replaced: Fernando De Ornelas }
+      - team: away
+        starters: [Adin Brown, Peter Werni, Christian Steen, Haraldur Gudmundsson, Gustave Bahoken, Morten Moldskred, Trond Fredriksen, Karl Oskar Fjørtoft, Joakim Austnes, Paulo dos Santos, Lasse Olsen]
+        substitutes:
+          - { player: Erlend Holm, minute: 58, replaced: Karl Oskar Fjørtoft }
+          - { player: Stian Johnsen, minute: 83, replaced: Gustave Bahoken }
+          - { player: Tor Hogne Aarøy, minute: 89, replaced: Joakim Austnes }
+    note: >-
+      Odds lag står uten formasjon. Begge innbytterne står i parentesen etter Amundsen, «De Ornelas fra 46. Somen
+      Tchoyi fra 89.», og er lest som at Tchoyi erstattet De Ornelas.
+  - matchId: 2005-08-03-aalesunds-fk-hamarkameratene
+    issueId: "dd1107d84bdf40188b4fd4977c673482"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050804_123_178_1
+    issued: 2005-08-04
+    page: 21
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10903
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 67, type: goal, team: away, player: Espen Olsen }
+      - { minute: 78, type: penalty_goal, team: home, player: Lasse Olsen }
+      - { type: yellow_card, team: away, player: Espen Olsen }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Christian Steen, Haraldur Gudmundsson, Gustave Bahoken, Morten Moldskred, Karl Oskar Fjørtoft, Trond Fredriksen, Joakim Austnes, Paulo dos Santos, Lasse Olsen]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 62, replaced: Paulo dos Santos }
+          - { player: Erlend Holm, minute: 74, replaced: Joakim Austnes }
+          - { player: Frode Fagermo, minute: 84, replaced: Trond Fredriksen }
+      - team: away
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Axel Smeets, Joachim Sørum, Jarl André Storbæk, Ramiro Corrales, Jan Michaelsen, Kenneth Dokken, Espen Haug, Marius Gullerud, Espen Olsen, Markus Ringberg]
+        substitutes:
+          - { player: Vegar Bjerke, minute: 54, replaced: Kenneth Dokken }
+          - { player: Jess Thorup, minute: 74, replaced: Markus Ringberg }
+          - { player: Geir Frigård, minute: 88, replaced: Marius Gullerud }
+    note: Leselista har ingen utgave for kampen. Referatet står i utgaven 4. august. Boksen sier at utligningen kom på straffe.
+  - matchId: 2005-08-07-sk-brann-aalesunds-fk
+    issueId: "77cd8016d0830cd9584799841cd15774"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050808_123_181_1
+    issued: 2005-08-08
+    page: 17
+    printed: { home: 0, away: 0 }
+    lineups:
+      - team: away
+        starters: [Adin Brown, Herman Ekeberg, Peter Werni, Christian Steen, Haraldur Gudmundsson, Gustave Bahoken, Morten Moldskred, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Abdoulaye M'Baye]
+        substitutes:
+          - { player: Bjørn Erik Melland, minute: 59, replaced: Gustave Bahoken }
+          - { player: Lasse Olsen, minute: 61, replaced: Abdoulaye M'Baye }
+          - { player: Joakim Austnes, minute: 76, replaced: Herman Ekeberg }
+    note: >-
+      Faktaboksen ved referatet er en malboks med oppdiktede navn («AaFK – Molde 3-1», fire mål av «Amund Skiri»),
+      trykt ved en feil. Ingenting er ført fra den. Resultatet står i referatet, og AaFKs lag i spillerbørsen.
+  - matchId: 2005-08-13-aalesunds-fk-valerenga
+    issueId: "aa271b15c5ae13567be51885512fb090"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050815_123_187_1
+    issued: 2005-08-15
+    page: 19
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10875
+    referee: Jonny Ditlefsen
+    refereeClub: Mo
+    events:
+      - { minute: 43, type: goal, team: away, player: Magne Hoseth }
+      - { minute: 88, type: goal, team: away, player: Alexander Mathiesen }
+      - { minute: 84, type: red_card, team: home, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Christian Grindheim }
+      - { type: yellow_card, team: away, player: Mbulelo Mabizela }
+      - { type: yellow_card, team: home, player: Morten Moldskred }
+      - { type: yellow_card, team: home, player: Haraldur Gudmundsson }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Haraldur Gudmundsson, Christian Steen, Gustave Bahoken, Morten Moldskred, Trond Fredriksen, Karl Oskar Fjørtoft, Joakim Austnes, Paulo dos Santos, Lasse Olsen]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 64, replaced: Paulo dos Santos }
+          - { player: Erlend Holm, minute: 75, replaced: Gustave Bahoken }
+          - { player: Tor Hogne Aarøy, minute: 86, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Árni Gautur Arason, David Brocken, André Muri, Kjetil Wæhler, Freddy dos Santos, Amund Skiri, Morten Berre, Christian Grindheim, Daniel Fredheim Holm, Steffen Iversen, Magne Hoseth]
+        substitutes:
+          - { player: Ronny Johnsen, minute: 36, replaced: David Brocken }
+          - { player: Alexander Mathiesen, minute: 62, replaced: Daniel Fredheim Holm }
+          - { player: Mbulelo Mabizela, minute: 80, replaced: Morten Berre }
+    note: >-
+      Gudmundsson står både med gult og rødt kort (84). Boksen sier ikke om det var to gule. Spillerbørsen forteller at
+      Brown reddet et straffespark, men boksen fører det ikke.
+  - matchId: 2005-08-28-tromso-aalesunds-fk
+    issueId: "f3284065189be2a06e5048d7db1a3aab"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050829_123_199_1
+    issued: 2005-08-29
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Alfheim stadion
+    attendance: 4747
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 35, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 78, type: penalty_goal, team: home, player: Ole Martin Årst }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Karl Oskar Fjørtoft }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Lars Hirschfeld, Thomas Hafstad, Benjamin Kibebe, Morten Pedersen, Tamas Szekeres, Ole Andreas Nilsen, Bjørn Johansen, Patrice Bernier, Hans Åge Yndestad, Lars Iver Strand, Ole Martin Årst]
+        substitutes:
+          - { player: Runar Normann, minute: 46, replaced: Hans Åge Yndestad }
+          - { player: Stephen Ademolu, minute: 61, replaced: Ole Andreas Nilsen }
+          - { player: Rune Johansen, minute: 75, replaced: Lars Iver Strand }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Christian Steen, Peter Werni, Bjørn Erik Melland, Morten Moldskred, Karl Oskar Fjørtoft, Trond Fredriksen, Erlend Holm, Joakim Austnes, Eirik Hoseth]
+        substitutes:
+          - { player: Lasse Olsen, minute: 76, replaced: Joakim Austnes }
+          - { player: Stian Johnsen, minute: 79, replaced: Erlend Holm }
+          - { player: Frode Fagermo, minute: 87, replaced: Karl Oskar Fjørtoft }
+    note: Spillerbørsen skriver «Stian D. Johnsen».
+  - matchId: 2005-09-13-aalesunds-fk-molde-fk
+    issueId: "6f252bc5af389a3cd518a0e5b08faa2c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050914_123_213_1
+    issued: 2005-09-14
+    page: 20
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10775
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 37, type: goal, team: away, player: Tommy Eide Møster }
+      - { minute: 49, type: goal, team: away, player: Trond Strande }
+      - { minute: 69, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 76, type: goal, team: away, player: Stian Ohr }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: away, player: Madio Konate }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Haraldur Gudmundsson }
+      - { type: yellow_card, team: away, player: Petter Christian Singsaas }
+      - { type: yellow_card, team: away, player: Stian Ohr }
+      - { type: yellow_card, team: away, player: Madio Konate }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Peter Werni, Christian Steen, Haraldur Gudmundsson, Gustave Bahoken, Morten Moldskred, Trond Fredriksen, Karl Oskar Fjørtoft, Stian Johnsen, Eirik Hoseth, Lasse Olsen]
+        substitutes:
+          - { player: Bechara Oliveira, minute: 54, replaced: Stian Johnsen }
+          - { player: Tor Hogne Aarøy, minute: 65, replaced: Gustave Bahoken }
+          - { player: Eamon Zayed, minute: 74, replaced: Lasse Olsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Knut Dørum Lillebakk, Trond Strande, Marcus Andreasson, Petter Christian Singsaas, Øyvind Gjerde, John Andreas Husøy, Petter Rudi, Daniel Berg Hestad, Tommy Eide Møster, Stian Ohr, Rob Friend]
+        substitutes:
+          - { player: Matej Mavric, minute: 63, replaced: Petter Christian Singsaas }
+          - { player: Toni Kallio, minute: 80, replaced: Øyvind Gjerde }
+          - { player: Madio Konate, minute: 85, replaced: Stian Ohr }
+  - matchId: 2005-09-18-aalesunds-fk-bodo-glimt
+    issueId: "709762569e591280eda1e4aaac0c86a9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050919_123_217_1
+    issued: 2005-09-19
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 10370
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar
+    events:
+      - { minute: 19, type: goal, team: away, player: Trond Olsen }
+      - { minute: 80, type: goal, team: home, player: Bechara Oliveira }
+      - { type: yellow_card, team: home, player: Christian Steen }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Tom Høgli }
+      - { type: yellow_card, team: away, player: Trond Olsen }
+      - { type: yellow_card, team: away, player: Ole Arvid Pettersen Langnes }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Gustave Bahoken, Christian Steen, Peter Werni, Bjørn Erik Melland, Morten Moldskred, Trond Fredriksen, Karl Oskar Fjørtoft, Erlend Holm, Lasse Olsen, Eirik Hoseth]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 58, replaced: Eirik Hoseth }
+          - { player: Thomas Pedersen, minute: 69, replaced: Morten Moldskred }
+          - { player: Bechara Oliveira, minute: 79, replaced: Karl Oskar Fjørtoft }
+      - team: away
+        formation: 4-3-3
+        starters: [Ole Arvid Pettersen Langnes, Kristoffer Paulsen, Erik Hoftun, Fredrik Kjølner, Håvard Halvorsen, Stian Theting, Christian Berg, Tom Høgli, Harald Martin Brattbakk, Stig Johansen, Trond Olsen]
+        substitutes:
+          - { player: Vegard Sannes, minute: 29, replaced: Håvard Halvorsen }
+          - { player: Håvard Sakariassen, minute: 75, replaced: Trond Olsen }
+          - { player: Aasmund Bjørkan, minute: 89, replaced: Stig Johansen }
+    note: >-
+      Boksen gir gult kort til «Tom Fredriksen, Aalesund». Trond Fredriksen er den eneste Fredriksen i AaFKs lag, og
+      kortet er ført på ham. Spillerbørsen forteller at Olsen brente et straffespark, men boksen fører det ikke.
+  - matchId: 2005-09-25-fredrikstad-aalesunds-fk
+    issueId: "acc15ce7b81ce15ff636f6e7b91d5ccd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20050926_123_223_1
+    issued: 2005-09-26
+    page: 17
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Fredrikstad stadion
+    attendance: 7950
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 13, type: goal, team: away, player: Bechara Oliveira }
+      - { minute: 20, type: goal, team: away, player: Lasse Olsen }
+      - { minute: 64, type: goal, team: away, player: Erlend Holm }
+      - { minute: 68, type: goal, team: home, player: Raymond Kvisvik }
+      - { minute: 70, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: John Anders Bjørkøy }
+      - { type: yellow_card, team: home, player: Simen Brenne }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Steinar Sørlie, Pål André Czwartek, Roger Helland, Raio Piiroja, Trond Erik Bertelsen, Dagfinn Enerly, Hans Erik Ramberg, John Anders Bjørkøy, Raymond Kvisvik, Brian West, Simen Brenne]
+        substitutes:
+          - { player: Martin Wiig, minute: 65, replaced: Hans Erik Ramberg }
+          - { player: Gherland MacDonald, minute: 76, replaced: Brian West }
+          - { player: Mihaly Toth, minute: 87, replaced: Raymond Kvisvik }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Christian Steen, Peter Werni, Bjørn Erik Melland, Herman Ekeberg, Frode Fagermo, Bechara Oliveira, Erlend Holm, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Kim Deinoff, minute: 46, replaced: Adin Brown }
+          - { player: Morten Moldskred, minute: 71, replaced: Gustave Bahoken }
+          - { player: Eirik Hoseth, minute: 89, replaced: Lasse Olsen }
+  - matchId: 2005-10-02-aalesunds-fk-lillestrom
+    issueId: "73832a9d21ad0059234ebcf35d3eb1d7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20051003_123_229_1
+    issued: 2005-10-03
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Color Line stadion
+    attendance: 10545
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 57, type: goal, team: home, player: Lasse Olsen }
+      - { type: yellow_card, team: away, player: Anders Rambekk }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Gustave Bahoken, Christian Steen, Peter Werni, Bjørn Erik Melland, Herman Ekeberg, Bechara Oliveira, Frode Fagermo, Erlend Holm, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 46, replaced: Frode Fagermo }
+          - { player: Morten Moldskred, minute: 87, replaced: Herman Ekeberg }
+          - { player: Haraldur Gudmundsson, minute: 90, replaced: Erlend Holm }
+      - team: away
+        formation: 4-2-1-3
+        starters: [Claus Reitmaier, Christoffer Andersson, Pål Steffen Andresen, Anders Rambekk, Pål Strand, Kasey Wehrman, Espen Søgård, Arild Sundgot, Bjørn Helge Riise, Robert Koren, Magnus Powell]
+        substitutes:
+          - { player: Magnus Myklebust, minute: 59, replaced: Bjørn Helge Riise }
+          - { player: Andreas Haddad, minute: 82, replaced: Magnus Powell }
+          - { player: Frode Kippe, minute: 87, replaced: Espen Søgård }
+    note: >-
+      Boksen gir målet i 57. minutt. Arkivet har 56 fra RSSSF.
+  - matchId: 2005-10-15-start-aalesunds-fk
+    issueId: "6fd1cc6ccf1a82bfff0cfb778c94d4c5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20051017_123_241_1
+    issued: 2005-10-17
+    page: 17
+    printed: { home: 4, away: 5 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kristiansand stadion
+    attendance: 8792
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 17, type: goal, team: home, player: Alex Valencia }
+      - { minute: 32, type: goal, team: away, player: Erlend Holm }
+      - { minute: 45, type: penalty_goal, team: away, player: Bechara Oliveira }
+      - { minute: 47, type: penalty_goal, team: away, player: Bechara Oliveira }
+      - { minute: 47, type: red_card, team: home, player: Atle Roar Håland }
+      - { minute: 59, type: goal, team: home, player: Bård Borgersen }
+      - { minute: 74, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 79, type: goal, team: home, player: Fredrik Strømstad }
+      - { minute: 88, type: goal, team: home, player: Alex Valencia }
+      - { minute: 90, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Todi Jönsson }
+      - { type: yellow_card, team: away, player: Bechara Oliveira }
+      - { type: yellow_card, team: away, player: Gustave Bahoken }
+      - { type: yellow_card, team: away, player: Morten Moldskred }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Rune Nilssen, Steinar Pedersen, Atle Roar Håland, Bård Borgersen, Marius Johnsen, Fredrik Strømstad, Bjarte Lunde Aarsheim, Johannes Hardarson, Alex Valencia, Todi Jönsson, Stefan Bärlin]
+        substitutes:
+          - { player: Lars Martin Engedal, minute: 53, replaced: Bjarte Lunde Aarsheim }
+          - { player: Bala Garba, minute: 74, replaced: Johannes Hardarson }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Christian Steen, Peter Werni, Bjørn Erik Melland, Herman Ekeberg, Trond Fredriksen, Bechara Oliveira, Erlend Holm, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Karl Oskar Fjørtoft, minute: 61, replaced: Herman Ekeberg }
+          - { player: Morten Moldskred, minute: 83, replaced: Erlend Holm }
+          - { player: Haraldur Gudmundsson, replaced: Lasse Olsen }
+    note: >-
+      Boksen gir Holms utligning i 32. minutt. Arkivet har 33 fra RSSSF. Gudmundsson kom
+      inn «på overtid» og står uten minutt.
+  - matchId: 2005-10-23-aalesunds-fk-lyn
+    issueId: "784ca68a1f63c7ca0e9664bfc4ba8f06"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20051024_123_247_1
+    issued: 2005-10-24
+    page: 19
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Color Line stadion
+    attendance: 10712
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 15, type: goal, team: away, player: Jan-Derek Sørensen }
+      - { minute: 42, type: penalty_goal, team: home, player: Bechara Oliveira }
+      - { type: yellow_card, team: home, player: Peter Werni }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: home, player: Marius Aam }
+      - { type: yellow_card, team: away, player: Kevin Larsen }
+    lineups:
+      - team: home
+        starters: [Adin Brown, Marius Aam, Peter Werni, Christian Steen, Bjørn Erik Melland, Herman Ekeberg, Trond Fredriksen, Karl Oskar Fjørtoft, Bechara Oliveira, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 57, replaced: Herman Ekeberg }
+          - { player: Frode Fagermo, minute: 89, replaced: Karl Oskar Fjørtoft }
+      - team: away
+        formation: 4-4-2
+        starters: [Ali Al-Habsi, Lars Kristian Eriksen, Tommy Berntsen, Steven Lustü, Daniel Theorin, Enrique Ortiz, Tomasz Sokolowski, Stefan Gislason, Kevin Larsen, Jan-Derek Sørensen, Jo Tessem]
+        substitutes:
+          - { player: Ezekiel Bala, minute: 55, replaced: Daniel Theorin }
+          - { player: Keijo Huusko, minute: 80, replaced: Jo Tessem }
+    note: >-
+      Boksen mangler tankestreken mellom Kevin Larsen og Jan-Derek Sørensen. Rekkefølgen og
+      4-4-2 gir likevel elleve.
+  - matchId: 2005-10-29-viking-aalesunds-fk
+    issueId: "0b98debb493ab6b056521fde067242e4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20051031_123_253_1
+    issued: 2005-10-31
+    page: 20
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Viking stadion
+    attendance: 13334
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 20, type: goal, team: home, player: Allan Gaarde }
+      - { minute: 34, type: goal, team: home, player: Robert Mambo Mumba }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: home, player: Egil Østenstad }
+      - { type: yellow_card, team: home, player: Peter Kopteff }
+      - { type: yellow_card, team: home, player: Frode Hansen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Iven Austbø, Bjørn Dahl, Brede Paulsen Hangeland, Frode Hansen, Thomas Pereira, Peter Kopteff, Robert Mambo Mumba, Sandro Grande, Allan Gaarde, Egil Østenstad, Toni Nhleko]
+        substitutes:
+          - { player: Allan Borgvardt, minute: 76, replaced: Toni Nhleko }
+          - { player: Jørgen Tengesdal, minute: 80, replaced: Sandro Grande }
+          - { player: Kristian Sørli, minute: 87, replaced: Peter Kopteff }
+      - team: away
+        starters: [Adin Brown, Gustave Bahoken, Christian Steen, Peter Werni, Bjørn Erik Melland, Herman Ekeberg, Bechara Oliveira, Trond Fredriksen, Erlend Holm, Tor Hogne Aarøy, Lasse Olsen]
+        substitutes:
+          - { player: Morten Moldskred, minute: 34, replaced: Herman Ekeberg }
+          - { player: Frode Fagermo, minute: 61, replaced: Bechara Oliveira }
+          - { player: Karl Oskar Fjørtoft, minute: 79, replaced: Erlend Holm }
+    note: >-
+      Boksen gir Østenstads mål som 90+1. Arkivet har 90 fra RSSSF.

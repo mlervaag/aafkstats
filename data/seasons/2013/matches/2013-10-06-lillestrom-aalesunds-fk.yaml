@@ -16,9 +16,10 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
-venueId: arasen
+venueId: arasen-stadion
 neutralVenue: false
 attendance: 4065
+referee: Ola Hobber Nilsen
 events:
   - minute: 6
     type: yellow_card
@@ -129,8 +130,41 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2013/26s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2013&oldid=153081737
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5e703eaa3c64f816d062a720e8152df?page=32
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Fredrik Stoor
+        providerId: rsssf
+      - value: Ola Hobber Nilsen
+        providerId: wikipedia
+      - value: Ole Hobber Nilsen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2013-10-07, side 33, resultatboks lest med OCR: https://www.nb.no/items/d5e703eaa3c64f816d062a720e8152df?page=32"
+    resolved: true
+    chosen: Ola Hobber Nilsen
+    chosenProviderId: wikipedia
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2013-10-07, side 33, oppgir Ole Hobber Nilsen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   fotmob: "1375383"

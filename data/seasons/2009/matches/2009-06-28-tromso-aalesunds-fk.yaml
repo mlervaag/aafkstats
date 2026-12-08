@@ -10,14 +10,72 @@ competition:
 home:
   clubId: tromso
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: alfheim-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4736
+referee: Roy Helge Olsen
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Adriano Munoz
+  - minute: 45
+    type: goal
+    team: away
+    player: Khari Stephenson
+  - minute: 72
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 80
+    type: own_goal
+    team: home
+    player: Enar Jääger
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Sead Ramovic
+      - Tom Høgli
+      - Douglas Sequeira
+      - Tore Reginiussen
+      - Hans Åge Yndestad
+      - Lars Iver Strand
+      - Ruben Yttergård Jenssen
+      - Helge Haugen
+      - Joel Lindpere
+      - Adriano Munoz
+      - Morten Moldskred
+    subs:
+      - Martin Knudsen
+      - Kevin Larsen
+      - Sigurd Rushfeldt
+  away:
+    starters:
+      - Anders Lindegaard
+      - Jonatan Tollås Nation
+      - Enar Jääger
+      - Daniel Arnefjord
+      - Ville Jalasto
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Peter Kopteff
+      - Demar Phillips
+      - Tor Hogne Aarøy
+      - Khari Stephenson
+    subs:
+      - Diego Silva
+      - Alexander Mathisen
+      - Glenn Roberts
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aab565537f0aa1834e684d3e20cbfdf9?page=20
+    date: 2009-06-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +89,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab565537f0aa1834e684d3e20cbfdf9?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-06-29, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

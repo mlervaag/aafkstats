@@ -10,14 +10,77 @@ competition:
 home:
   clubId: lov-ham
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1051
+referee: Bjørn Hansen
+events:
+  - minute: 36
+    type: goal
+    team: away
+    player: Lasse Olsen
+  - minute: 44
+    type: substitution
+    team: home
+    player: Erlend Storesund
+    playerOff: Thomas Tennebø
+  - minute: 58
+    type: substitution
+    team: home
+    player: Erik Havnvik
+    playerOff: Jan Ove Wiik
+  - minute: 76
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 83
+    type: substitution
+    team: away
+    player: Kristoffer Tollås
+    playerOff: Dedé Anderson
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Martin Hollund
+      - Tor-Mattis Kåven
+      - Kristian Vange
+      - Knut Walde
+      - Marius Solberg
+      - Endre Hansen
+      - Gjermund B. Hansen
+      - Thomas Tennebø
+      - Jan Ove Wiik
+      - Ørjan Låstad
+      - Arve Walde
+    subs:
+      - Erlend Storesund
+      - Erik Havnvik
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Kristoffer Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ec43d758598531ed1cb3dbce2ae8a491?page=18
+    date: 2006-05-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +94,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec43d758598531ed1cb3dbce2ae8a491?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-15, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: skagerak-arena
 neutralVenue: false
+attendance: 4433
+referee: Svein-Erik Edvartsen
 events:
   - minute: 20
     type: goal
@@ -134,6 +136,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2012/29s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

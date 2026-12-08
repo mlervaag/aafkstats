@@ -1,0 +1,102 @@
+# Lesinger fra faksimilen av Moss Dagblad, fire kamper mot Moss 1976–1995.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Hver boks er lest tre ganger: av kode fra OCR-teksten, av Jev fra referatet ved siden av
+# (bare Aalesunds målscorere), og av assistenten fra utsnitt av faksimilen. Det som står
+# her, er lesingen fra faksimilen. Der boksen ikke navngir en målscorer, eller de to
+# Moss-avisene er uenige om minuttet, står `eventsWithheld`, og mål og kort føres ikke i
+# kampfila. Ingen lesing er kontrollert av et menneske.
+#
+# Kampene mot Moss der Moss Avis har boksen med mest i, står i moss-avis-1993-1997.yaml.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/moss-dagblad-1976-1995.yaml
+newspaper: Moss Dagblad
+access: >-
+  Moss Dagblad er åpen for alle hos Nasjonalbiblioteket for disse årgangene. Utgave og
+  side står ved hver lesing, så den kan etterprøves av hvem som helst.
+contract: nb-facsimile-readings@1
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1976-05-16-aalesunds-fk-moss
+    issueId: "9c531de09dc2742a95af0fc1a1c1eae2"
+    urn: URN:NBN:no-nb_digavis_mossdagblad_null_null_19760518_64_112_1
+    issued: 1976-05-18
+    page: 8
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Karl Gundersen
+    refereeClub: Dale
+    events:
+      - { minute: 20, type: goal, team: home }
+      - { minute: 52, type: goal, team: away, player: Ole Johnny Henriksen }
+      - { minute: 65, type: goal, team: away, player: Ole Johnny Henriksen }
+      - { minute: 89, type: goal, team: away, player: Geir Henæs }
+    eventsWithheld: Boksen gir minuttet for Aalesunds mål, men ikke målscoreren.
+    note: Jev leste Hans Akslen som Aalesunds målscorer i referatet i Moss Avis samme dag. Det er ikke kontrollert.
+  - matchId: 1976-08-21-moss-aalesunds-fk
+    issueId: "6b181f078ee8267d0178d41e75e912ae"
+    urn: URN:NBN:no-nb_digavis_mossdagblad_null_null_19760823_64_193_1
+    issued: 1976-08-23
+    page: 6
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Melløs stadion
+    attendance: 2060
+    referee: Rolf Nalteig
+    refereeClub: Ørn
+    events:
+      - { minute: 14, type: goal, team: home, player: Ole Johnny Henriksen }
+      - { minute: 28, type: goal, team: home, player: Einar Aas }
+      - { minute: 34, type: goal, team: home, player: Geir Henæs }
+      - { minute: 47, type: goal, team: home, player: Ole Johnny Henriksen }
+      - { minute: 61, type: goal, team: home, player: Ole Johnny Henriksen }
+      - { minute: 62, type: goal, team: home, player: Ole Johnny Henriksen }
+      - { minute: 67, type: goal, team: home, player: Ole Johnny Henriksen }
+      - { minute: 68, type: goal, team: home, player: Einar Aas }
+  - matchId: 1993-05-23-moss-aalesunds-fk
+    issueId: "6cec9df5985d2803c52ed5a46e610a33"
+    urn: URN:NBN:no-nb_digavis_mossdagblad_null_null_19930524_82_115_1
+    issued: 1993-05-24
+    page: 13
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Melløs stadion
+    attendance: 1282
+    referee: Lars Olav Rogstad
+    refereeClub: Gjerdrum
+    events:
+      - { minute: 4, type: goal, team: home, player: Terje Pedersen }
+      - { type: yellow_card, team: home, player: Bård Erik Olsen }
+      - { type: yellow_card, team: home, player: Leif-Erik Andersen }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Roger Lervik }
+    eventsWithheld: Moss Dagblad fører målet i 4. minutt, Moss Avis samme dag i 3. minutt.
+    note: >-
+      Boksen fører én innbytter, Thomas Meyer Hanssen for Johnny Melbye, men ikke laget.
+      Moss Avis, side 16, har samme bane, tilskuertall, dommer og kort, og ti av Moss'
+      spillere.
+  - matchId: 1995-10-01-aalesunds-fk-moss
+    issueId: "5ae40276a15031bc7dc16aa5bccffc2a"
+    urn: URN:NBN:no-nb_digavis_mossdagblad_null_null_19951002_84_227_1
+    issued: 1995-10-02
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 991
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 8, type: goal, team: away, player: Rune Tangen }
+    note: >-
+      Boksen fører tre innbyttere for Moss, Bård Erik Olsen for Martin Steffensen, Anders
+      Juliussen for Andreas Nyhaug og Joakim Braathu for Kjell Olofsson, men ikke laget.

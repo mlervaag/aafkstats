@@ -10,14 +10,27 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: skarbovik
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Robert Iversen
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Helge Skuseth
+  - minute: 42
+    type: penalty_goal
+    team: away
+    player: Bjørn Solvåg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e3f2f0b21086319bfd0c1d6a6e77a077?page=7
+    date: 1982-06-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1982/Cup.html
@@ -35,18 +48,32 @@ providers:
     url: https://www.nb.no/items/e3f2f0b21086319bfd0c1d6a6e77a077?page=8
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e3f2f0b21086319bfd0c1d6a6e77a077?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-06-24, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1982
+    page: "25"
+    fields:
+      - home.score
+      - away.score
+      - competition.round
+    note: Senior-NM-resultat i eksplisitt årsrapporttabell.
+  - sourceId: sunnmorsposten-19820624-e3f2f0b21086319bfd0c1d6a6e77a077
+    page: "9"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1982-cup-1982-06-23-aalesunds-fk-skarbovik
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1982
-    page: "25"
-    fields: [home.score, away.score, competition.round]
-    note: Senior-NM-resultat i eksplisitt årsrapporttabell.
-  - sourceId: sunnmorsposten-19820624-e3f2f0b21086319bfd0c1d6a6e77a077
-    page: "9"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

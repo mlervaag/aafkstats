@@ -10,14 +10,53 @@ competition:
 home:
   clubId: stjordals-blink
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Sven Kjelbrott
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Knut Sollihaug
+  - minute: 15
+    type: substitution
+    team: away
+    player: Frode Furseth
+    playerOff: Jens Skarbø
+  - minute: 75
+    type: substitution
+    team: away
+    player: Tore Kristoffersen
+    playerOff: Roger Holand
+  - minute: 77
+    type: goal
+    team: home
+    player: Tore Welde
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Gunnar Hagen
+      - Jarle Myking
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Tore Brogstad
+      - Roger Holand
+    subs:
+      - Frode Furseth
+      - Tore Kristoffersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a0bc7adf63ac54539eb2eb14baa40cfe?page=8
+    date: 1983-06-13
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
@@ -36,6 +75,22 @@ providers:
     url: https://www.nb.no/items/a0bc7adf63ac54539eb2eb14baa40cfe?page=8
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a0bc7adf63ac54539eb2eb14baa40cfe?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-06-13, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19830613-a0bc7adf63ac54539eb2eb14baa40cfe
+    page: "9"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +98,3 @@ aliases:
   fotball-no: "99051"
 manual: []
 note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
-sources:
-  - sourceId: sunnmorsposten-19830613-a0bc7adf63ac54539eb2eb14baa40cfe
-    page: "9"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

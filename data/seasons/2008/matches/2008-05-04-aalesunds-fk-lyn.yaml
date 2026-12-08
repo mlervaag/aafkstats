@@ -10,14 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lyn
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10591
+referee: Svein Oddvar Moen
+events:
+  - minute: 41
+    type: penalty_goal
+    team: away
+    player: Espen Hoff
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Espen Hoff
+  - minute: 49
+    type: goal
+    team: away
+    player: Espen Hoff
+  - minute: 56
+    type: goal
+    team: away
+    player: Kim Holmen
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Erlend Holm
+      - Alexander Mathisen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Peter Orry Larsen
+      - Trond Fredriksen
+      - Pat Noonan
+  away:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Magne Simonsen
+      - Tommy Berntsen
+      - Indridi Sigurdsson
+      - Shane Stefanutto
+      - Theodor Elmar Bjarnason
+      - Tomasz Sokolowski
+      - Paul Obiefule
+      - Erling Knudtzon
+      - Espen Hoff
+      - Kim Holmen
+    subs:
+      - Mads Dahm
+      - Lars Kristian Eriksen
+      - Endre Fotland Knudsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7235519d41d08449a4718210d05827e2?page=17
+    date: 2008-05-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,6 +89,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/6s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7235519d41d08449a4718210d05827e2?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-05-05, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

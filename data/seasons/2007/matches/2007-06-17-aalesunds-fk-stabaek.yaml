@@ -10,14 +10,76 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: stabaek
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10406
+referee: Kjetil Sælen
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Somen A. Tchoyi
+  - minute: 37
+    type: goal
+    team: away
+    player: Daniel Nannskog
+  - minute: 57
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 59
+    type: goal
+    team: away
+    player: Alanzinho
+  - minute: 90
+    type: goal
+    team: away
+    player: Henning Hauger
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Gustave Bahoken
+      - Lasse Olsen
+      - Karl Oskar Fjørtoft
+      - Amund Skiri
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Jonathan Parr
+      - Dag Roar Ørsal
+      - Joakim Alexandersson
+  away:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Tom Stenvoll
+      - Morten M. Skjønsberg
+      - Pontus Segerström
+      - Bjørnar Holmvik
+      - Christian Keller
+      - Somen A. Tchoyi
+      - Henning Hauger
+      - Alanzinho
+      - Daniel Nannskog
+      - Veigar Pall Gunnarsson
+    subs:
+      - Jens Waltorp Sørensen
+      - Tommy Stenersen
+      - Espen Nystuen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/62c8d1dca12b1dd20d6086143752a289?page=18
+    date: 2007-06-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,8 +93,54 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2007&oldid=152149853
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62c8d1dca12b1dd20d6086143752a289?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-18, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df6c8d3bfe61178673d4108921c281b3?page=22
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Kjetil Sælen
+        providerId: rsssf
+      - value: Tom Harald Hagen
+        providerId: wikipedia
+      - value: Kjetil Sælen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2007-06-18, side 23, resultatboks lest med OCR: https://www.nb.no/items/df6c8d3bfe61178673d4108921c281b3?page=22"
+    resolved: true
+    chosen: Kjetil Sælen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2007-06-18, side 23, oppgir Kjetil Sælen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2007-premier-2007-06-17-aalesunds-fk-stabaek

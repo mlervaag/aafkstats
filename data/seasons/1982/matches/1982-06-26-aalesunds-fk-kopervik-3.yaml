@@ -15,9 +15,14 @@ away:
   clubId: kopervik-3
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
+referee: Jan Gunnar Kvam
 events: []
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ce8d34376587b0846c0cd2db1f9bbf60?page=7
+    date: 1982-06-28
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -32,6 +37,15 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99063.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ce8d34376587b0846c0cd2db1f9bbf60?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-06-28, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

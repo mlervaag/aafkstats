@@ -16,7 +16,64 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 848
+referee: Terje Wist
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Bjørn Berg
+  - minute: 45
+    type: goal
+    team: home
+    player: Håvard Moen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Frank Austdal
+    playerOff: Jan Erik Halkjelsvik
+  - minute: 49
+    type: goal
+    team: home
+    player: Per Ivar Fornes
+  - minute: 55
+    type: goal
+    team: home
+    player: Håvard Moen
+  - minute: 64
+    type: goal
+    team: away
+    player: Lars Johan Bjerknes
+  - minute: 75
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Arild Holm
+  - minute: 85
+    type: goal
+    team: home
+    player: Bjørn Berg
+  - minute: 87
+    type: goal
+    team: home
+    player: Kevan Bird
+lineups:
+  away:
+    starters:
+      - Finn Saltskår
+      - Tore Kristoffersen
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Sture Fladmark
+      - Lars Johan Bjerknes
+      - Olav Aarø
+      - Morten Kristiansen
+      - Arild Holm
+      - Erling Ytterland
+      - Einar Arne Roth
+    subs:
+      - Frank Austdal
+      - Flemming Dyrkorn
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d5a8e3c957aa9acb366340f54ef2d205?page=10
@@ -43,13 +100,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99095"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5a8e3c957aa9acb366340f54ef2d205?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-08-31, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870831-d5a8e3c957aa9acb366340f54ef2d205
     page: "11"
@@ -59,4 +117,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 848
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99095"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

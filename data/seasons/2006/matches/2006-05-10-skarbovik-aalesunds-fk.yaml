@@ -10,14 +10,91 @@ competition:
 home:
   clubId: skarbovik
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+referee: Geir Tjervåg
+events:
+  - minute: 37
+    type: goal
+    team: away
+    player: Stian Johnsen
+  - minute: 46
+    type: goal
+    team: away
+    player: Haraldur Gudmundsson
+  - minute: 46
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Joakim Austnes
+  - minute: 58
+    type: substitution
+    team: home
+    player: Lars Conradi Andersen
+    playerOff: Krister Flytøren
+  - minute: 61
+    type: substitution
+    team: away
+    player: Marius Aam
+    playerOff: Trond Fredriksen
+  - minute: 63
+    type: substitution
+    team: home
+    player: Tom Erik Olsbø
+    playerOff: Trond Iversen
+  - minute: 71
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Dedé Anderson
+  - minute: 76
+    type: substitution
+    team: home
+    player: Øyvind Pickard
+    playerOff: Ove Fremsæther
+lineups:
+  home:
+    starters:
+      - Per Espen Thorsen
+      - Ove Fremsæther
+      - Thomas Gjøsund
+      - Svein Egil Løseth
+      - Asgeir Aarseth
+      - Krister Flytøren
+      - Jan Ove Austnes
+      - Gudmundur Gudjonsson
+      - Vegard Opsahl
+      - Nils Ottar Sandø
+      - Trond Iversen
+    subs:
+      - Lars Conradi Andersen
+      - Tom Erik Olsbø
+      - Øyvind Pickard
+  away:
+    starters:
+      - Adin Brown
+      - Thomas Gjørtz
+      - Joakim Alexandersson
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Dag Roar Ørsal
+      - Kristoffer Tollås
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Dedé Anderson
+      - Stian Johnsen
+    subs:
+      - Lasse Olsen
+      - Marius Aam
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3b4e1e66388954f7ef962b2f5b61185f?page=22
+    date: 2006-05-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/Cup.html
@@ -31,10 +108,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b4e1e66388954f7ef962b2f5b61185f?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-11, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2006
     page: "19"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

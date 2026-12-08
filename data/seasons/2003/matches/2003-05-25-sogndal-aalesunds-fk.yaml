@@ -10,14 +10,61 @@ competition:
 home:
   clubId: sogndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: fosshaugane-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3003
+referee: Tom Henning Øvrebø
+events:
+  - minute: 27
+    type: goal
+    team: home
+    player: Håvard Flo
+  - minute: 52
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Terje Skjeldestad
+      - Eirik Hillestad
+      - Raoul Kouakou
+      - Marco Reda
+      - Christian Kalvenes
+      - Kristian Ystaas
+      - Rune Buer Johansen
+      - Robbie Russel
+      - Alexander Ødegaard
+      - Håvard Flo
+      - Tommy Øren
+    subs:
+      - Kjetil Holvik
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Eirik Hoseth
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Marius Aam
+      - Morten Moldskred
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cebac59db746e4f91dfc775ee6cd6f24?page=18
+    date: 2003-05-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +78,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/7s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cebac59db746e4f91dfc775ee6cd6f24?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-05-26, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

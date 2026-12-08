@@ -15,8 +15,70 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Arild Ødegård
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Roger Holand
+  - minute: 52
+    type: goal
+    team: home
+    player: Jan Arild Roppen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Andre Gjerde
+    playerOff: Per Rune Tødenes
+  - minute: 66
+    type: substitution
+    team: away
+    player: John Helge Aam
+    playerOff: Tore Brogstad
+  - minute: 69
+    type: goal
+    team: home
+    player: John Åge Sundal
+  - minute: 84
+    type: substitution
+    team: away
+    player: Erik Fosse
+    playerOff: Jens Skarbø
+lineups:
+  home:
+    starters:
+      - Arve Løseth
+      - Helge Gjerde
+      - Audun Wingsternes
+      - Otto Sundgot
+      - Tor Hasund
+      - Per Dimmen
+      - Eldor Skeide
+      - Arnleif Gjerde
+      - John Åge Sundal
+      - Jan Arild Roppen
+      - Per Rune Tødenes
+    subs:
+      - Andre Gjerde
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Frode Furseth
+      - Steinar Krøvel
+      - Geir Sandal
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Jens Skarbø
+      - Tore Brogstad
+      - Roger Holand
+      - Stan Williams
+    subs:
+      - Erik Fosse
+      - John Helge Aam
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ef64711bee4ca7ddac3e2c5c11e11455?page=7
@@ -43,13 +105,16 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99094"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef64711bee4ca7ddac3e2c5c11e11455?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-08-29, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830829-ef64711bee4ca7ddac3e2c5c11e11455
     page: "8"
@@ -59,4 +124,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1000
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99094"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

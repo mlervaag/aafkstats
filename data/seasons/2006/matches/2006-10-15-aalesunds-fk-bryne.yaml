@@ -10,14 +10,73 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: bryne
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10217
+referee: Tom Harald Hagen
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Håvard Sakariassen
+  - minute: 33
+    type: substitution
+    team: away
+    player: Bernhard Nyheim
+    playerOff: Roger Eskeland
+  - minute: 57
+    type: goal
+    team: away
+    player: Kai Ove Stokkeland
+  - minute: 73
+    type: substitution
+    team: away
+    player: Bjørn Ingvar Kydland
+    playerOff: Håvard Sakariassen
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Peter Werni
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Lasse Olsen
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Dag Roar Ørsal
+      - Kabba Samura
+      - Erlend Holm
+  away:
+    formation: 4-4-2
+    starters:
+      - Roger Eskeland
+      - Knut Sirevåg
+      - Ronny Espedal
+      - Jaakko Nyberg
+      - Jørn Hagen
+      - Kai Ove Stokkeland
+      - Jarle Steinsland
+      - Quinton Jacobs
+      - Marius Helle
+      - Paul Oyuga
+      - Håvard Sakariassen
+    subs:
+      - Bernhard Nyheim
+      - Bjørn Ingvar Kydland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/eb40fed9899326bbfcead81ee830b22e?page=21
+    date: 2006-10-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +90,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bd44df910c5b912bc38a6d18fffbb634?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-16, side 23. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb40fed9899326bbfcead81ee830b22e?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-10-16, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

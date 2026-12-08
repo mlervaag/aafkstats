@@ -10,14 +10,76 @@ competition:
 home:
   clubId: bryne
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: bryne-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2080
+referee: Tom Harald Hagen
+events:
+  - minute: 52
+    type: goal
+    team: home
+    player: Paul Oyuga
+  - minute: 65
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 81
+    type: penalty_goal
+    team: away
+    player: Rune Johansen
+  - minute: 84
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 88
+    type: goal
+    team: away
+    player: Joakim Austnes
+lineups:
+  home:
+    formation: 4-5-1
+    starters:
+      - Roger Eskeland
+      - Einar Braut
+      - Ronny Espedal
+      - Marek Lemsalu
+      - Jørn Hagen
+      - Jarle Mong
+      - Kai Ove Stokkeland
+      - Thomas Sandal
+      - Asle Andersen
+      - Bjørn Ingvar Kydland
+      - Paul Oyuga
+    subs:
+      - Richard Enge
+      - Espen Sola
+      - Vidar Nisja
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Rune Johansen
+      - Paulo dos Santos
+      - Erlend Holm
+      - Jonny Hansen
+      - Joakim Austnes
+    subs:
+      - Morten Moldskred
+      - Eirik Hoseth
+      - Christian Simonsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/04ae461c02e666c4d95eec1de933ca28?page=16
+    date: 2004-10-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,8 +93,137 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3da1ddbb3f317933c19ee6b258855662?page=34
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-04, side 35. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/04ae461c02e666c4d95eec1de933ca28?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9312629253f916f32119d4ed895f3bd5?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Jærbladet 2004-10-04, side 15, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29ed79a3ebe490dae9656443b7b31c56?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Rogalands Avis 2004-10-04, side 27, som fjerde kilde for målminuttene der Dagsavisen, Sunnmørsposten og Jærbladet er uenige. Den har også 65. og 88. minutt og Austnes som scorer av 1–4-målet, som arkivet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 52
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+      - value: 52
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Rogalands Avis 4. oktober 2004, side 27.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Dagsavisen og Rogalands Avis har 52. minutt, Sunnmørsposten og Jærbladet 51. Arkivet bruker verdien som sto der først. Sunnmørsposten, Jærbladet og Rogalands Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[1].minute
+    values:
+      - value: 64
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: 65
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Jærbladet har 65. minutt, Dagsavisen 64.
+    locked: false
+    note: Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[4].minute
+    values:
+      - value: 87
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: 88
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Jærbladet har 88. minutt, Dagsavisen 87.
+    locked: false
+    note: Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[4].player
+    values:
+      - value: Joakim Austnes
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: Trond Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: Joakim Austnes
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+    resolved: true
+    chosen: Joakim Austnes
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Dagsavisen og Jærbladet gir 1–4-målet til Joakim Austnes. Sunnmørsposten er alene om Trond Fredriksen, og arkivet beholder Austnes.
+    locked: false
+    note: Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[3].minute
+    values:
+      - value: 85
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 4. oktober 2004, side 35.
+      - value: 84
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 4. oktober 2004, side 17.
+      - value: 83
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Jærbladet 4. oktober 2004, side 15.
+      - value: 84
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Rogalands Avis 4. oktober 2004, side 27.
+    resolved: true
+    chosen: 84
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Rogalands Avis har 84. minutt. Dagsavisen har 85 og Jærbladet 83, så ingen annen verdi har mer enn én avis bak seg.
+    locked: false
+    note: Sunnmørsposten, Jærbladet og Rogalands Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-03-bryne-aalesunds-fk

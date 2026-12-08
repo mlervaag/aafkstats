@@ -10,14 +10,67 @@ competition:
 home:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1301
+referee: Frode Kvam
+events:
+  - minute: 36
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 60
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 61
+    type: goal
+    team: home
+    player: Harald Aasland Ruse
+lineups:
+  home:
+    starters:
+      - Lars Ivar Moldskred
+      - Cato Eiksund Rogne
+      - Sindre Eid
+      - Geir Televik
+      - Jan Egil Tryggestad
+      - Bjørn Bakken
+      - Morten Moldskred
+      - Tommy Sylte
+      - André Nevstad
+      - André Skotheim
+      - Harald Aasland Riise
+    subs:
+      - Dag Roar Ørsal
+      - Mads André Værnes
+      - Stig Haugland
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Hans Jørgen Andersen
+      - Joakim Austnes
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4983cfeb31dd8f9c9b2f14e6aad45678?page=19
+    date: 2001-05-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +84,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85eac159eec4eb936c1441bcdd85f4df?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-05-18, side 22. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4983cfeb31dd8f9c9b2f14e6aad45678?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-05-18, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

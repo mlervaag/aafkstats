@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { newcomers, squadKeys } from "@aafkstats/schema";
-import type { NewPlayer } from "@aafkstats/schema";
+import { newcomers, squadKeys, syncReadmeFile } from "@aafkstats/schema";
+import type { NewPlayer, ReadmeStatChange } from "@aafkstats/schema";
 import { crossValidate, loadArchive, repoRoot } from "@aafkstats/schema/load";
 import type { Archive } from "@aafkstats/schema/load";
 import { fetchFotmobSeason, FOTMOB_ADAPTER } from "../adapters/fotmob.js";
@@ -67,6 +67,16 @@ import { lookupArrivals, planPersonWrite } from "../transfer-lookup.js";
  * oppslaget ingenting, sier rutinen hvem det gjelder og lar det være — det er en
  * oppgave til et menneske, ikke en feil.
  *
+ * ## Tallene i README følger med
+ *
+ * README har en tabell over hvor mange kamper, klubber, stadion og personer
+ * arkivet har, og en test som feller bygget når tallene ikke stemmer. Rutinen
+ * endrer nettopp de tallene: en overgang ført inn er én person mer, og en kamp
+ * spilt på en arena arkivet ikke kjente er ett stadion mer. Uten dette ble en
+ * kjøring som gjorde alt riktig rød i CI til noen rettet et tall for hånd.
+ * Rutinen retter derfor tallene i samme omgang, og sier fra at README.md hører
+ * til det som skal committes.
+ *
  * ## Stille når ingenting har skjedd
  *
  * En rutine som kjøres hver dag må kunne kjøres hver dag uten å etterlate spor.
@@ -118,6 +128,9 @@ async function main(): Promise<void> {
   }
 
   const written: string[] = [];
+  // Det en tørrkjøring ville skrevet. Uten denne meldte oppsummeringen «Ingenting
+  // endret seg» selv når kampen var hentet og planlagt, og ingen la ut en PR.
+  const pending: string[] = [];
   const stillOpen: Due[] = [];
   const plans: ReconcilePlan[] = [];
 
@@ -153,6 +166,12 @@ async function main(): Promise<void> {
     // Kilden er fasit på om kampen er over. Er den ikke det, er det ingenting å
     // arkivere ennå, og rutinen skal si det framfor å skrive en tom kamp.
     const notYet: Due[] = [];
+    // En sesong som ikke lot seg lese gir en tom kampliste, og det må ikke
+    // forveksles med en kamp som ikke er over: 2026-12-05 sto en ferdigspilt
+    // kamp som «ikke sluttresultat ennå» fordi FotMob svarte 401.
+    for (const failure of fetched.failures.filter((entry) => entry.scope === "season")) {
+      console.error(`FEIL kilden kunne ikke leses (${failure.message}) — kampene under er IKKE sjekket mot et sluttresultat`);
+    }
     for (const match of matches) {
       const source = sourceForDue(match, fetched.matches);
       if (source?.status === "played" && source.homeScore !== undefined) {
@@ -178,7 +197,10 @@ async function main(): Promise<void> {
     console.log(`  ${JSON.stringify(plan.summary)}`);
     plans.push(plan);
 
-    if (!args.write) continue;
+    if (!args.write) {
+      pending.push(...matches.filter((match) => !notYet.includes(match)).map((match) => `kamp: ${match.matchId}`));
+      continue;
+    }
     if (plan.issues.length > 0) throw new Error(`uløste reconcile-problemer for ${competitionId} ${season}; skriver ikke`);
     if (fetched.failures.length > 0) throw new Error(`ufullstendig høsting for ${competitionId} ${season}; skriver ikke`);
     await writePlan(root, plan);
@@ -214,7 +236,10 @@ async function main(): Promise<void> {
     }
     console.log(`  AaFK på ${result.position}. plass av ${result.teams} · ${result.playedInDivision} kamper spilt i divisjonen`);
     if (result.written) tables.push(result.relativePath);
-    else console.log("  (tørrkjøring — ingen fil skrevet)");
+    else {
+      console.log("  (tørrkjøring — ingen fil skrevet)");
+      pending.push(`tabell: ${result.relativePath}`);
+    }
   }
 
   // Kamptroppen leses av planen, ikke av disken: da svarer kontrollen likt i en
@@ -232,33 +257,53 @@ async function main(): Promise<void> {
     for (const player of arrivals) console.log(describeNewcomer(player));
   }
 
-  const people: { written: string[]; stillMissing: string[] } = unexplained.length === 0
-    ? { written: [], stillMissing: [] }
+  const people: { written: string[]; planned: string[]; stillMissing: string[] } = unexplained.length === 0
+    ? { written: [], planned: [], stillMissing: [] }
     : await lookUpArrivals({ archive, root, players: unexplained, write: args.write, retrievedAt: args.retrievedAt });
 
   // Etter alt som skrives, ikke bare etter kampene: en personfil som ikke
   // validerer er like ødeleggende som en kampfil som ikke gjør det, og den
   // kommer sist.
+  let readme: ReadmeStatChange[] = [];
   if (args.write && (written.length > 0 || tables.length > 0 || people.written.length > 0)) {
     const after = await loadArchive(root);
     const afterIssues = [...after.issues, ...crossValidate(after)];
     if (afterIssues.length > 0) {
       throw new Error(`skrev filer, men arkivet har ${afterIssues.length} feil; se pnpm validate`);
     }
+    // README beskriver det ekte arkivet. Kjøres rutinen mot et annet (fixture-
+    // arkivet i en test), har tallene derfra ingenting i README å gjøre.
+    if (root === resolve(repoRoot(), "data")) {
+      const synced = await syncReadmeFile(repoRoot(), after, { write: true });
+      readme = synced.changes;
+      for (const label of synced.missing) {
+        console.error(`KONTROLL: fant ikke raden for «${label}» i README.md. Tallet er ikke rettet.`);
+      }
+    }
   }
 
   console.log("\nOppsummering:");
+  pending.push(...people.planned.map((path) => `overgang: ${path}`));
   if (written.length === 0 && tables.length === 0 && people.written.length === 0) {
-    console.log("  Ingenting endret seg. Ingen filer skrevet.");
+    if (pending.length === 0) console.log("  Ingenting endret seg. Ingen filer skrevet.");
+    else {
+      console.log("  Det ER noe å oppdatere. Ingen filer skrevet (tørrkjøring). Ville skrevet:");
+      for (const line of pending) console.log(`  ${line}`);
+    }
   }
   for (const id of written) console.log(`  kamp: ${id}`);
   for (const path of tables) console.log(`  tabell: ${path}`);
   for (const path of people.written) console.log(`  overgang: ${path}`);
+  for (const change of readme) console.log(`  README.md: ${change.label} ${change.from} → ${change.to}`);
   if (!args.write && (due.length > 0 || leagues.length > 0)) {
     console.log(`  Kjør på nytt med --write for å skrive. Hentedato blir ${args.retrievedAt}.`);
   }
   if (args.write && (written.length > 0 || tables.length > 0 || people.written.length > 0)) {
-    console.log("  Neste steg: pnpm db:build && pnpm validate, og commit YAML-diffen.");
+    console.log(
+      readme.length > 0
+        ? "  Neste steg: pnpm db:build && pnpm validate, og commit YAML-diffen sammen med README.md."
+        : "  Neste steg: pnpm db:build && pnpm validate, og commit YAML-diffen.",
+    );
   }
   if (stillOpen.length > 0) {
     console.log(`  ${stillOpen.length} kamp(er) står fortsatt uten resultat. Kjør rutinen igjen senere.`);
@@ -298,7 +343,7 @@ interface LookupArgs {
  */
 async function lookUpArrivals(
   { archive, root, players, write, retrievedAt }: LookupArgs,
-): Promise<{ written: string[]; stillMissing: string[] }> {
+): Promise<{ written: string[]; planned: string[]; stillMissing: string[] }> {
   const seasons = new Set(players.map((player) => player.debut.season));
   console.log(`\nOverganger · slår opp ${players.length} nytt navn i vinduene for ${[...seasons].join(", ")}`);
 
@@ -317,6 +362,7 @@ async function lookUpArrivals(
   for (const issue of issues) console.error(`KONTROLL: ${issue}`);
 
   const written: string[] = [];
+  const wouldWrite: string[] = [];
   for (const arrival of found) {
     const { transfer } = arrival;
     const hvor = `${transfer.kind} fra ${transfer.club ?? "ukjent klubb"} (${transfer.date})`;
@@ -331,6 +377,7 @@ async function lookUpArrivals(
     const relative = `people/${arrival.personId}.yaml`;
     if (!write) {
       console.log(`  ${arrival.name}: ${hvor} → ${relative}${planned.fresh ? " (ny fil)" : ""} (tørrkjøring)`);
+      wouldWrite.push(relative);
       continue;
     }
     await mkdir(dirname(planned.absolute), { recursive: true });
@@ -343,7 +390,7 @@ async function lookUpArrivals(
     console.log(`  ${player.name}: ingen kildeført overgang i vinduene for ${player.season} — må føres for hånd`);
   }
 
-  return { written, stillMissing: missing.map((player) => player.name) };
+  return { written, planned: wouldWrite, stillMissing: missing.map((player) => player.name) };
 }
 
 /** Én linje per ny spiller: hvem han er, og hva arkivet vet om ankomsten. */

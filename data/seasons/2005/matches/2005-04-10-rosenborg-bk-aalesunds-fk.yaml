@@ -10,14 +10,73 @@ competition:
 home:
   clubId: rosenborg-bk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 17061
+referee: Per Ivar Staberg
+events:
+  - minute: 33
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 58
+    type: goal
+    team: home
+    player: Roar Strand
+  - minute: 60
+    type: penalty_goal
+    team: away
+    player: Rune Johansen
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: home
+    player: Thorstein Helstad
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Christer Basma
+      - Bjørn Tore Kvarme
+      - Vidar Riseth
+      - Ståle Stensaas
+      - Roar Strand
+      - Ørjan Berg
+      - Fredrik Winsnes
+      - Daniel Braaten
+      - Frode Johnsen
+      - Øyvind Storflor
+    subs:
+      - Erik Hoftun
+      - Jan Gunnar Solli
+      - Thorstein Helstad
+  away:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Rune Johansen
+      - Stian Johnsen
+      - Eirik Hoseth
+      - Abdoulaye M'Baye
+    subs:
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2dc2545657165dbe0bef18f5f239e842?page=18
+    date: 2005-04-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +90,58 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/1s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2dc2545657165dbe0bef18f5f239e842?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-04-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a224e9480358b9b6080cfa500e838025?page=28
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Dagsavisen 2005-04-11, side 29, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Strands mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 57
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 58
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 11. april 2005, side 19.
+      - value: 58
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 11. april 2005, side 29.
+    resolved: true
+    chosen: 58
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Dagsavisen har 58. minutt, RSSSF 57.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-04-10-rosenborg-aalesunds-fk

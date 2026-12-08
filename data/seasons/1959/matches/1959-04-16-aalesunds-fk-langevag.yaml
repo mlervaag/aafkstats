@@ -1,0 +1,76 @@
+id: 1959-04-16-aalesunds-fk-langevag
+date: 1959-04-16
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1959
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+neutralVenue: true
+referee: Arne Grimstad
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/15010004751e720575e9ec68b1d849b3?page=9
+    date: 1959-04-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c15af49168420ed94ed5bf5ad9778ea4?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten onsdag 15.4.1959 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Etter at Langevåg hadde slått ut Herd i Sunnmørscupen, skrev avisen at laget «møter nå ÅFK i neste runde torsdag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3709fa3d286a5780a6bd2d073ae2c60c?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten torsdag 16.4.1959 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen «Hektiske cupkamper på Nørve i kveld» sier at Langevåg og ÅFK møtes i første kamp, i semifinalen om avdelingsmesterskapet, med 2 × 20 minutter. Omtalen nevner Langevåg først. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/15010004751e720575e9ec68b1d849b3?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten fredag 17.4.1959 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Langevåg sikret seg finaleretten i sin avdeling av Sunnmørscupen ved å vinne over ÅFK «på Nørvebanen i går», torsdag 16. april. Kampens eneste mål kom midt i første omgang, så det sto 0–1 ved pause og 0–1 til slutt. Kampene ble spilt med 2 × 20 minutter. Dommer var Arne Grimstad fra Hareid. Kampen gikk på en bane som ikke var ÅFKs hjemmebane, og arkivet har ikke Nørvebanen som bane. ÅFK står først som i medlemsbladet. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Langevåg 0–1 i Vårcupen (2 × 20 minutter).
+  - sourceId: sunnmore-fotballkrets-arsrapport-1959
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Langevåg 0–1 i Sunnmørscupen 1959, avdeling VI.

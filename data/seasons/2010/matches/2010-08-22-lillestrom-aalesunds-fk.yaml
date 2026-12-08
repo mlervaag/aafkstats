@@ -16,8 +16,10 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
-venueId: arasen
+venueId: arasen-stadion
 neutralVenue: false
+attendance: 6623
+referee: Roy Helge Olsen
 events:
   - minute: 46
     type: substitution
@@ -120,6 +122,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/21s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

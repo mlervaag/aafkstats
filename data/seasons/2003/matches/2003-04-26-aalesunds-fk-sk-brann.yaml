@@ -10,14 +10,80 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: sk-brann
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 6627
+referee: Brage Sandmoen
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 9
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 33
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 69
+    type: goal
+    team: away
+    player: Jan Tore Ophaug
+  - minute: 85
+    type: penalty_goal
+    team: away
+    player: Erlend Hanstveit
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: away
+    player: Alex Valencia
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Christian Steen
+      - Øyvind Gjerde
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Morten Moldskred
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Marius Aam
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Ivar Rønningen
+      - Martin Knudsen
+      - Jan Tore Ophaug
+      - Roy Wassberg
+      - Erlend Hanstveit
+      - Joachim Walltin
+      - Tommy Knarvik
+      - Alex Valencia
+      - Seyi Olofinjana
+      - Petter Furuseth Olsen
+      - Thomas Lund
+    subs:
+      - Runar Normann
+      - Robbie Winters
+      - Kenneth Storvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c57fe873eafbac8924e773c4d417173b?page=16
+    date: 2003-04-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +97,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c57fe873eafbac8924e773c4d417173b?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-04-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

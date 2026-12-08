@@ -1,0 +1,82 @@
+id: 1974-05-12-aalesunds-fk-moss
+date: 1974-05-12
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1974
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: moss
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6dedb88fbcb676acf528273727a04f38?page=5
+    date: 1974-05-13
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/f2ab6e2baae393ff3b298bb507a3661f?page=7
+    date: 1974-05-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6dedb88fbcb676acf528273727a04f38?page=5
+    retrievedAt: 2026-08-23
+    fields:
+      - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f2ab6e2baae393ff3b298bb507a3661f?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 13.5.1974 s. 8 av en assistent 8. desember 2026. Notisen sier at Aalesund slo Moss 2–1 «søndag» i 2. divisjonskampen på Aksla, altså 12. mai. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: "1974-05-11"
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, fra vårterminlisten i medlemsbladet 1974 s. 9 («11. mai»). Terminlisten sier når kampen var satt opp, ikke når den ble spilt.
+      - value: "1974-05-12"
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 13.5.1974 s. 8, lest i faksimile: Aalesund slo Moss 2–1 «søndag» i 2. divisjonskampen på Aksla."
+    resolved: true
+    chosen: "1974-05-12"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Referatet dagen etter sier hvilken dag kampen ble spilt. Terminlisten sier bare hva som var planlagt.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
+    page: "9"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+    note: "Vårterminlisten (s. 9) satte kampen opp til «11. mai: AAFK—Moss». Den ble spilt dagen etter, se konflikten om dato."
+  - sourceId: medlemsblad-for-aalesunds-fotb-1974-db4e
+    page: "7"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: Sesongoversiktens seriekamper (s. 7) fører kampen mot Moss hjemme med 2–1 sett fra AaFK.
+  - sourceId: sunnmorsposten-19740513-6dedb88fbcb676acf528273727a04f38
+    page: "6"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

@@ -1,0 +1,65 @@
+id: 1955-08-14-aalesunds-fk-kfk
+date: 1955-08-14
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1955
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: kfk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1955-08-15 s. 2
+    date: 1955-08-15
+    url: https://www.nb.no/items/4d9e84e740e2ec7eabec81360c84b413?page=1
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4d9e84e740e2ec7eabec81360c84b413?page=1
+    retrievedAt: 2026-08-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+sources:
+  - sourceId: sunnmorsposten-19550815-4d9e84e740e2ec7eabec81360c84b413
+    page: "2"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts:
+  - field: home.clubId
+    values:
+      - value: kfk
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, bygd på OCR av Sunnmørsposten. Faksimilen er ikke lest.
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 15.8.1955 s. 2, lest i faksimile: spilt på Aksla stadion, Aalesund vant 2–0.'
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1965 s. 14: «ÅFK—KFK 2—0», uten stjernen som merker bortekamp.'
+    resolved: true
+    chosen: aalesunds-fk
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+note: "Sunnmørsposten 1955-08-15 s. 2: Kampreferat for AaFK mot KFK (0–2) spilt 1955-08-14."

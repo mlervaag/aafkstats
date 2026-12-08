@@ -16,8 +16,82 @@ away:
   score: 5
   halfTimeScore: null
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 654
+referee: Frank Vik
+events:
+  - minute: 18
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 24
+    type: goal
+    team: away
+    player: Dag Roar Ørsal
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Dag Roar Ørsal
+  - minute: 53
+    type: goal
+    team: away
+    player: Lasse Olsen
+  - minute: 60
+    type: goal
+    team: home
+    player: Christer Fjellstad
+  - minute: 77
+    type: substitution
+    team: home
+    player: Jørn Marius Therkelsen
+    playerOff: Christer Persson
+  - minute: 79
+    type: goal
+    team: away
+    player: Kabba Samura
+  - minute: 81
+    type: substitution
+    team: home
+    player: Eldar Hadzimehmedovic
+    playerOff: Erik Midtgarden
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Dag Ole Thommasen
+      - Sigurd Nilsen
+      - Knut Helge Hagen
+      - Jousé Mayard
+      - Andreas Nyhaug
+      - Glenn Bednarzcyk
+      - John-Erling Kleppe
+      - Christer Persson
+      - Erik Midtgarden
+      - Christer Fjellstad
+      - Sandro Occhipinti
+    subs:
+      - Jørn Marius Therkelsen
+      - Eldar Hadzimehmedovic
+  away:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Dag Roar Ørsal
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+      - Joakim Austnes
+    subs:
+      - Kabba Samura
+      - Erlend Holm
+      - Joakim Alexandersson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/11f1b112a1b1e9c0d6529cf4e1011500?page=23
+    date: 2006-11-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,8 +105,50 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cdb9f1819f0b670a49082aa6eb23091b?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-11-06, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11f1b112a1b1e9c0d6529cf4e1011500?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-11-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6396ba96a6a39c94121f88b9853ce205?page=41
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+    note: Lest i faksimile av Varden 2006-11-06, side 42, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om dommerens navn. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Frank Vig
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. november 2006, side 27.
+      - value: Frank Vik
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. november 2006, side 24.
+      - value: Frank Vik
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Varden 6. november 2006, side 42.
+    resolved: true
+    chosen: Frank Vik
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Varden har Frank Vik, Dagsavisen Frank Vig. Han heter Frank Vik i seks andre kamper i arkivet.
+    locked: false
+    note: Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-11-05-pors-grenland-aalesunds-fk

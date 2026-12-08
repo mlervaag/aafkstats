@@ -10,13 +10,50 @@ competition:
 home:
   clubId: stord
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1702
+referee: Terje Hauge
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Roger Alsaker
+  - minute: 60
+    type: goal
+    team: home
+    player: Roger Alsaker
+  - minute: 62
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Flemming Dyrkorn
+  - minute: 85
+    type: substitution
+    team: away
+    player: Frank Dyb-Sandnes
+    playerOff: Tore Brogstad
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Robert Vestre
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Tore Brogstad
+      - Sture Fladmark
+      - Roger Hauknes
+      - Flemming Dyrkorn
+      - Rune Sunde
+      - Gunnar Engeseth
+    subs:
+      - Frank Dyb-Sandnes
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/dd11be5c6b595c958426e09310b4683e?page=8
@@ -40,6 +77,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd11be5c6b595c958426e09310b4683e?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1989-05-02, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19890502-dd11be5c6b595c958426e09310b4683e
+    page: "9"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +101,3 @@ aliases:
   fotball-no: "99001"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19890502-dd11be5c6b595c958426e09310b4683e
-    page: "9"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

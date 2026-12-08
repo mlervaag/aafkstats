@@ -81,6 +81,27 @@ Fordi runbooken krever at `sourceId + page` er stabil, føres **skann-nummer** i
 `page` overalt. Forholdet mellom skann og trykt sidetall dokumenteres i
 review-loggen for batchen.
 
+### En påstand skal stå på siden den viser til
+
+En kildepåstand sier at bladet trykker et resultat på en bestemt side.
+Oppsummeringer i løpende tekst («ni høstkamper ga fem seire») er ikke
+enkeltresultater, og det er ikke lov å lage resultater som passer med dem.
+Finn resultatlisten og før inn det den trykker.
+
+Medlemsbladet for 1960 ble ført inn fra oppsummeringen på side 69, mens
+resultatlisten står på side 60. Seksten påstander sto ikke i bladet, se
+[kontrollen mot faksimile](data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md).
+
+Det samme gjelder dato, pausestilling, tilskuertall og lag. Kampene mot
+Westbahn Linz i 1957 og Tatran Presov i 1959 fikk lagoppstillinger som ikke
+står i bladet, og den siste også dato og resultat. Et felt uten dekning på
+siden skal stå tomt.
+
+Kjør `pnpm research:source-results-ocr-check` etter en innhøsting. Verktøyet
+holder hver påstand opp mot OCR-teksten på siden og lister dem som ikke står
+der med motstander og resultat på samme linje. De skal leses i faksimile før
+de kobles til en kamp.
+
 ---
 
 ## 4. Anbefalt batching og arbeidsmetode

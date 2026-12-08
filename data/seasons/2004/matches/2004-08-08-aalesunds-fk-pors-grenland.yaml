@@ -10,14 +10,109 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: pors-grenland
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4712
+referee: Kjetil Sælen
+events:
+  - minute: 31
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 33
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 38
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 46
+    type: substitution
+    team: away
+    player: Sandro Occhipinti
+    playerOff: Torkild Lorentzen
+  - minute: 62
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 69
+    type: substitution
+    team: home
+    player: Frode Fagermo
+    playerOff: Bjørn Erik Melland
+  - minute: 70
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 71
+    type: substitution
+    team: away
+    player: Fredrik Nordkvelle
+    playerOff: Knut Stian Knutsen
+  - minute: 74
+    type: substitution
+    team: home
+    player: Marius Aam
+    playerOff: Christian Steen
+  - minute: 79
+    type: substitution
+    team: home
+    player: Kristoffer Tollås
+    playerOff: Joakim Austnes
+  - minute: 79
+    type: substitution
+    team: away
+    player: Jan Erik Suarez
+    playerOff: Vetle Odden
+  - minute: 83
+    type: penalty_goal
+    team: home
+    player: Frode Fagermo
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Paulo dos Santos
+      - Eirik Hoseth
+    subs:
+      - Frode Fagermo
+      - Marius Aam
+      - Kristoffer Tollås
+  away:
+    starters:
+      - Sven Roger Dahlen
+      - Knut Helge Hagen
+      - Torkild Lorentzen
+      - Vetle Odden
+      - Knut Stian Knutsen
+      - Andreas Nyhaug
+      - Erik Pedersen
+      - Jon Erling Kleppe
+      - Marius Solberg
+      - Olof Watson
+      - Christer Fjeldstad
+    subs:
+      - Sandro Occhipinti
+      - Jan Erik Suarez
+      - Fredrik Nordkvelle
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4c4b1b87fd0127de22d4da33602f45f1?page=14
+    date: 2004-08-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +126,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c4b1b87fd0127de22d4da33602f45f1?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-08-09, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

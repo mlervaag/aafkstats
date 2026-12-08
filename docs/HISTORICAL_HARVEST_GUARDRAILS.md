@@ -70,6 +70,18 @@ Den kontrollerer at følgende elementer **ikke kan forsvinne uten et godkjent un
 10. **Personfiler:**
     - En hel personfil kan aldri slettes uten et godkjent unntak.
 
+### Kamper som ikke er spilt
+
+Kampene i `data/seasons/` vernes av det strukturelle additivitetsvernet: det som sto i `BASE`, skal stå i `HEAD`. Én gruppe kamper er likevel ikke historikk ennå. En kamp som står som `scheduled` eller `postponed` i `BASE`, har ikke fått et utfall, og det arkivet har om den er kildens terminliste. Den retter kilden til kampen går. Vernet godtar derfor dette uten unntak, og bare dette:
+
+- **Status:** fra `scheduled` eller `postponed` til en annen åpen status eller til et utfall (`played`, `abandoned`, `awarded`, `cancelled`). En utsatt kamp er ikke avgjort; den kan terminfestes på nytt og spilles.
+- **Planen:** `kickoff`, `venueId`, `neutralVenue`, `competition.round` og `referee` kan byttes mot en ny verdi. Slik stanset vernet Lillestrøm–AaFK i PR #275, der FotMob oppga «Aaraasen Stadion» på terminlista og «Åråsen Stadion» da kampen var spilt, og avsparket til Fredrikstad–AaFK i PR #258 og #261.
+- **Flytting:** får kampen ny dato, får den ny ID og ny fil. Den gamle fila regnes som flyttet, ikke slettet, når den nye kampen har samme ID hos kilden (`aliases`).
+
+Alt annet stanses som før. Et planfelt som forsvinner er tap. Lagene, konkurransen og sesongen er kampens identitet og kan ikke endres. Og har kampen et utfall i `BASE`, er arenaen, avsparket og dommeren historikk: da krever enhver endring et godkjent unntak.
+
+Dette er grunnen til at rutinen etter kamp (`pnpm etter-kamp`) kan kjøres på et fast skjema uten dispensasjoner. Den skal aldri skrive tilbake en gammel verdi for å få grønn CI.
+
 ### CLI-flagg
 ```sh
 # Sammenlign lokalt arbeidstre mot standard base (merge-base mot origin/main)
@@ -184,7 +196,7 @@ Kildekritikken og historieskrivingen forblir et redaksjonelt og menneskelig ansv
 Et unntak virker **først når det finnes i BASE-commit**. Det betyr at en endring som trenger et unntak må deles i to:
 
 1. En egen PR som legger inn unntaket i `data/preservation-exceptions.yaml`, med begrunnelse og kildehenvisning. Filen er dekket av `CODEOWNERS`, så et menneske må se den.
-2. PR-en som utfører selve endringen.
+2. PR-en som utfører selve endringen. Den tar også unntaket ut av fila igjen, se «Et unntak brukes én gang» under.
 
 Legges unntaket og endringen inn samtidig, rapporteres unntaket som **selvgodkjent**, det gjelder ikke, og kjøringen feller.
 
@@ -205,9 +217,23 @@ exceptions:
 
 Identiteten er `entity + id + path + change`. Begrunnelse og kildehenvisninger kan omformuleres uten at dispensasjonen regnes som ny — men endrer du sti eller endringstype, er det et nytt unntak som må godkjennes på nytt.
 
+### Et unntak brukes én gang
+
+Godkjenningen ligger i BASE. Endringen som bruker unntaket, kan derfor ta det ut av fila i samme PR, og skal gjøre det:
+
+```bash
+pnpm data:historical-preservation -- --base origin/main --consume
+```
+
+Kommandoen kjører kontrollen, og går den gjennom, flytter den unntakene endringen brukte, til `data/preservation-exceptions-archive.yaml`. Vernet leser ikke arkivfila. Den finnes fordi begrunnelsene sier hvorfor en verdi ble endret.
+
+Batch-sjekken (`pnpm data:historical-harvest:check`) leser unntakene på samme måte: bare det som sto i BASE, gjelder. Den kjører når en PR endrer en fil i `data/harvests/`, for eksempel når en kamp-id i en batch byttes ut. Fram til desember 2026 leste den bare HEAD. Da godtok den ikke unntak som endringen hadde brukt og flyttet, og den godtok unntak som ble lagt inn i samme endring.
+
+Før desember 2026 ble unntakene stående etter bruk. Da lå det 318 unntak i fila, alle brukt, og hvert av dem ville godkjent en ny endring på samme sti uten at noen hadde sett på den. `data/preservation-exceptions.yaml` skal være tom når ingen endring venter.
+
 ### Ubrukte unntak
 
-Et unntak som ikke matcher noen faktisk endring rapporteres som `stale`. Det feller ikke bygget, men bør ryddes bort: et unntak som ligger igjen er en åpen dør ingen lenger holder øye med.
+Et unntak som ikke matcher noen faktisk endring rapporteres som `stale`. Det feller ikke bygget, men bør ryddes bort: et unntak som ligger igjen er en åpen dør ingen lenger holder øye med. Et brukt unntak som fortsatt står i fila, meldes med «MERK».
 
 ---
 
@@ -272,6 +298,11 @@ et nytt funn til i en eksisterende batch, måles det som før.
 Konsekvens for rekonstruerte manifester: en batch som dokumenterer arbeid som
 alt står i arkivet, skal bruke `person_enriched` og `role_enriched`. Den
 oppretter ingenting nå, og skal ikke påstå at den gjør det.
+
+Får en kamp ny ID, for eksempel når en klubb slås sammen med en annen, peker
+funnet på et nytt mål og måles på nytt. Den nye ID-en finnes ikke i BASE, så
+funnet bytter fra `canonical_enriched` til `canonical_created`, slik PR #298
+gjorde da kampen mot Tatran Prešov i 1959 fikk ny dato.
 
 ### 8.10 Samme identitet kan forekomme flere ganger i én liste
 

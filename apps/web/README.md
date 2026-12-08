@@ -41,13 +41,17 @@ pnpm dev                                    # http://localhost:3000
 ```
 
 Uten en API-nøkkel — `ANTHROPIC_API_KEY` eller `OPENAI_API_KEY` — svarer `/api/chat` med 503,
-og resten av nettstedet virker som normalt. Se [`.env.example`](../../.env.example).
+og resten av nettstedet virker som normalt. Hva som mangler, står i serverloggen; den besøkende
+får bare beskjed om at spørrefunksjonen ikke er tilgjengelig. Se [`.env.example`](../../.env.example).
 
 ## Hvordan data kommer inn
 
-Sidene leser arkivfilen direkte gjennom `@aafkstats/db`, på serveren, ved forespørsel
-(`dynamic = "force-dynamic"`). Filen er lokal, skrivebeskyttet og allerede varm, så det er
-billig — og det finnes ikke et byggetidsledd som kan komme i utakt med dataene.
+Sidene leser arkivfilen direkte gjennom `@aafkstats/db`, på serveren. Arkivfilen bygges fra
+`data/` i samme `pnpm build`, så de fleste sidene — kamper, sesonger, motstandere, personer og
+kilder — forhåndsrendres ved bygging med `generateStaticParams`. Dataene endres bare ved en ny
+utrulling, og da bygges sidene på nytt; det finnes ikke et ledd som kan komme i utakt. Forsiden
+har `revalidate = 3600` fordi «neste kamp» avhenger av dagens dato.
+API-rutene leser filen ved forespørsel.
 
 Arkivfilen må spores inn i funksjonsbunten for å finnes i produksjon. Det er
 `outputFileTracingIncludes` i [`next.config.mjs`](next.config.mjs), sammen med to andre
@@ -152,6 +156,13 @@ YAML-strukturen, slug-reglene og PR-flyten først. Modellen gjør formatet, menn
 **Rettighetsstatusen vises offentlig.** `/om` rendrer `sources`-viewet med
 `automatedAccess`, `publicRedistribution` og `permissionStatus` slik de står i dataene. Et
 arkiv som lever av etterprøvbarhet bør ikke gjemme sin egen rettighetssituasjon.
+
+**En adresse som har virket, skal fortsette å virke.** Id-er endrer seg: klubber ført to
+ganger slås sammen, personfiler får rettet navn, kamper flyttes en dag. Kampsiden finner selv
+riktig kamp fra datoen i den gamle adressen ([`lib/retired-match.ts`](lib/retired-match.ts)),
+så der trengs ingen liste. Personer og motstandere har ikke noe slikt holdepunkt. Når en
+personfil eller klubb får ny id, føres den gamle inn i [`retired-paths.json`](retired-paths.json),
+og `next.config.mjs` lager viderekoblingen. En test feiler hvis et mål ikke finnes.
 
 **Jugend-linja er ikke pynt uten grunn.** Ålesund brant i 1904 og ble bygget opp igjen i
 jugendstil. Skillelinjene på nettstedet er hentet derfra, i stedet for en skygge.

@@ -15,7 +15,10 @@ away:
   clubId: sunndal
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
+attendance: 1500
+referee: Jonny Taule
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -40,6 +43,20 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7db830a5c5e4d98347f84b31a72acfb1?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1982-06-07, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19820607-7db830a5c5e4d98347f84b31a72acfb1
+    page: "7"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +64,3 @@ aliases:
   fotball-no: "99047"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19820607-7db830a5c5e4d98347f84b31a72acfb1
-    page: "7"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

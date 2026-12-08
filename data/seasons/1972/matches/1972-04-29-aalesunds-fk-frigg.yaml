@@ -1,0 +1,82 @@
+id: 1972-04-29-aalesunds-fk-frigg
+date: 1972-04-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1972
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: frigg
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/002f89f098db9d26927f113ff3fadf7f?page=5
+    date: 1972-05-02
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/54279551426934b2f3cdb4c75a42b99a?page=5
+    date: 1972-05-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/002f89f098db9d26927f113ff3fadf7f?page=5
+    retrievedAt: 2026-08-23
+    fields:
+      - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/54279551426934b2f3cdb4c75a42b99a?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 2.5.1972 s. 6 av en assistent 8. desember 2026. Referatet sier at Frigg vant 2–0 over Aalesund i 2. divisjonspremieren «på Aksla stadion lørdag», altså 29. april. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: "1972-04-30"
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, fra vårterminlisten i medlemsbladet 1972 s. 2 («30. april»). Terminlisten sier når kampen var satt opp, ikke når den ble spilt.
+      - value: "1972-04-29"
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 2.5.1972 s. 6, lest i faksimile: Frigg vant 2–0 over Aalesund i 2. divisjonspremieren «på Aksla stadion lørdag»."
+    resolved: true
+    chosen: "1972-04-29"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Referatet etter kampen sier hvilken dag den ble spilt. Terminlisten sier bare hva som var planlagt.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
+    page: "2"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+    note: "Vårterminlisten (s. 2) satte kampen opp til «30. april: AAFK—Frigg». Den ble spilt dagen før, se konflikten om dato."
+  - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+    page: "2"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: Sesongoversiktens seriekamper (s. 2) fører kampen mot Frigg hjemme med 0–2 sett fra AaFK.
+  - sourceId: sunnmorsposten-19720502-002f89f098db9d26927f113ff3fadf7f
+    page: "6"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

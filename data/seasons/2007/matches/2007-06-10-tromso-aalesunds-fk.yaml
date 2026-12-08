@@ -10,14 +10,63 @@ competition:
 home:
   clubId: tromso
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: alfheim-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5856
+referee: Svein-Erik Edvardsen
+events:
+  - minute: 76
+    type: goal
+    team: away
+    player: Lasse Olsen
+  - minute: 88
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Sead Ramovic
+      - Tore Reginiussen
+      - Christian Steen
+      - Henrik Nordnes
+      - Hans Åge Yndestad
+      - Martin Knudsen
+      - Douglas Sequeira
+      - Lars Iver Strand
+      - Joel Lindpere
+      - Ole Martin Årst
+      - Sigurd Rushfeldt
+    subs:
+      - Vegard Braathen
+      - Morten Moldskred
+      - Ruben Yttergård Jenssen
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Lasse Olsen
+      - Trond Fredriksen
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Mattias Nylund
+      - Jonathan Parr
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e4e7944c9d8d7899c98957c895c4b469?page=20
+    date: 2007-06-11
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +80,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/9s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e4e7944c9d8d7899c98957c895c4b469?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-11, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e4e7944c9d8d7899c98957c895c4b469?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2007-06-11, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

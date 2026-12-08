@@ -97,10 +97,11 @@ describe("Medlemsblad 1965 Scan 14 Year Shift Guardrails - PR 204", () => {
       "1955-05-19-aalesunds-fk-rollon",
       "1955-05-30-aalesunds-fk-molde-fk",
       "1955-07-11-aalesunds-fk-hodd",
-      "1955-08-14-kfk-aalesunds-fk",
+      // De to KFK-kampene hadde feil hjemmelag og er ført på nytt. Kampen mot Langevåg
+      // 25. september ble aldri spilt og er fjernet.
+      "1955-08-14-aalesunds-fk-kfk",
       "1955-09-12-aalesunds-fk-guard",
-      "1955-09-25-langevag-aalesunds-fk",
-      "1955-10-09-aalesunds-fk-kfk",
+      "1955-10-09-kfk-aalesunds-fk",
       "1955-11-06-hodd-aalesunds-fk",
     ];
 

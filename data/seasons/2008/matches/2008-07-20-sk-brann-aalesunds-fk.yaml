@@ -10,14 +10,68 @@ competition:
 home:
   clubId: sk-brann
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: brann-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 17655
+referee: Tom Henning Øvrebø
+events:
+  - minute: 27
+    type: goal
+    team: away
+    player: Jonathan Parr
+  - minute: 38
+    type: goal
+    team: away
+    player: Jonathan Parr
+  - minute: 79
+    type: goal
+    team: home
+    player: Jan Gunnar Solli
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Håkon Opdal
+      - Bjørn Dahl
+      - Azar Karadas
+      - Olafur Örn Bjarnason
+      - Erlend Hanstveit
+      - Jan Gunnar Solli
+      - Eirik Bakke
+      - Hassan El Fakiri
+      - Petter Vaagan Moen
+      - Njogu Demba-Nyrén
+      - Robbie Winters
+    subs:
+      - Gylfi Einarsson
+      - Erik Huseklepp
+      - Kristjan Örn Sigurdsson
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Jonatan Tollås
+      - Erlend Holm
+      - Trond Fredriksen
+      - Johan Arneng
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Lasse Olsen
+      - Peter Orry Larsen
+      - Pat Noonan
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fd95b5d7e3913bb140db1147512e1bb1?page=15
+    date: 2008-07-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,8 +85,43 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/14s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2008&oldid=152149855
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fd95b5d7e3913bb140db1147512e1bb1?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-21, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 17655
+        providerId: rsssf
+      - value: 17665
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-07-20-brann-aalesunds-fk

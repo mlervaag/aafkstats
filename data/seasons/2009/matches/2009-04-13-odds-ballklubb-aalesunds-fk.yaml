@@ -10,14 +10,80 @@ competition:
 home:
   clubId: odds-ballklubb
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: skagerak-arena
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5599
+referee: Tom Henning Øvrebø
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 15
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 24
+    type: goal
+    team: home
+    player: Anders Rambekk
+  - minute: 45
+    type: goal
+    team: home
+    player: Peter Kovacs
+  - minute: 70
+    type: goal
+    team: home
+    player: Simen Brenne
+  - minute: 79
+    type: goal
+    team: home
+    player: Alex Valencia
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Arni Gautur Arason
+      - Steffen Hagen
+      - Morten Fevang
+      - Torjus Hansén
+      - Anders Rambekk
+      - Håvard Storbæk
+      - Kenneth Dokken
+      - Simen Brenne
+      - Alex Valencia
+      - Peter Kovacs
+      - Chukwuma Akabueze
+    subs:
+      - Magnus Lekven
+      - Fredrik Gulsvik
+      - Jacob Sørensen
+  away:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Jonathan Parr
+      - Amund Skiri
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Tor Hogne Aarøy
+    subs:
+      - Diego Silva
+      - Glenn Roberts
+      - Ville Jalasto
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a5c9f8586037e247d464d9557dae18f5?page=19
+    date: 2009-04-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +97,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/4s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5c9f8586037e247d464d9557dae18f5?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-04-14, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

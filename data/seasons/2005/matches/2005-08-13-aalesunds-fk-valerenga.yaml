@@ -10,14 +10,64 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10875
+referee: Jonny Ditlefsen
+events:
+  - minute: 43
+    type: goal
+    team: away
+    player: Magne Hoseth
+  - minute: 88
+    type: goal
+    team: away
+    player: Alexander Mathiesen
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Christian Steen
+      - Gustave Bahoken
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Paulo dos Santos
+      - Lasse Olsen
+    subs:
+      - Eirik Hoseth
+      - Erlend Holm
+      - Tor Hogne Aarøy
+  away:
+    formation: 4-4-2
+    starters:
+      - Árni Gautur Arason
+      - David Brocken
+      - André Muri
+      - Kjetil Wæhler
+      - Freddy dos Santos
+      - Amund Skiri
+      - Morten Berre
+      - Christian Grindheim
+      - Daniel Fredheim Holm
+      - Steffen Iversen
+      - Magne Hoseth
+    subs:
+      - Ronny Johnsen
+      - Alexander Mathiesen
+      - Mbulelo Mabizela
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aa271b15c5ae13567be51885512fb090?page=18
+    date: 2005-08-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,6 +81,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/18s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa271b15c5ae13567be51885512fb090?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-08-15, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

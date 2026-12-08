@@ -2,7 +2,7 @@ id: 2026-12-05-aalesunds-fk-bodo-glimt
 date: 2026-12-05
 dateConfidence: exact
 kickoff: 16:00
-status: scheduled
+status: played
 competition:
   id: eliteserien
   season: 2026
@@ -10,27 +10,166 @@ competition:
   round: 29
 home:
   clubId: aalesunds-fk
-  score: null
-  halfTimeScore: null
+  score: 1
+  halfTimeScore: 1
 away:
   clubId: bodo-glimt
-  score: null
-  halfTimeScore: null
+  score: 4
+  halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 6323
+referee: Ola Hobber Nilsen
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Joshua Kitolano
+    assist: Fredrik Sjøvold
+  - minute: 12
+    type: goal
+    team: home
+    player: Paul Ngongo Iversen
+    assist: Endre Osenbroch
+  - minute: 17
+    type: substitution
+    team: home
+    player: Ólafur Guðmundsson
+    playerOff: Marius Andresen
+  - minute: 38
+    type: yellow_card
+    team: home
+    player: Aleksander Hammer Kjelsen
+  - minute: 42
+    type: substitution
+    team: away
+    player: Sondre Auklend
+    playerOff: Joshua Kitolano
+  - minute: 52
+    type: var_decision
+    team: home
+    player: Marcus Haagensen Reed
+  - minute: 71
+    type: substitution
+    team: home
+    player: Uba Charles
+    playerOff: Jakob Nyland Ørsahl
+  - minute: 71
+    type: substitution
+    team: home
+    player: Isak Gabriel Skotheim
+    playerOff: Endre Osenbroch
+  - minute: 74
+    type: substitution
+    team: away
+    player: Isak Dybvik Määttä
+    playerOff: Fredrik André Bjørkan
+  - minute: 74
+    type: substitution
+    team: away
+    player: Andreas Helmersen
+    playerOff: Ola Brynhildsen
+  - minute: 77
+    type: yellow_card
+    team: away
+    player: Andreas Helmersen
+  - minute: 78
+    type: substitution
+    team: home
+    player: Elias Heggland Myrlid
+    playerOff: Paul Ngongo Iversen
+  - minute: 82
+    type: goal
+    team: away
+    player: Andreas Helmersen
+    assist: Jens Petter Hauge
+  - minute: 85
+    type: goal
+    team: away
+    player: Jens Petter Hauge
+    assist: Andreas Helmersen
+  - minute: 86
+    type: substitution
+    team: away
+    player: Ulrik Saltnes
+    playerOff: Sondre Brunstad Fet
+  - minute: 88
+    type: goal
+    team: away
+    player: Patrick Berg
 lineups:
   home:
-    starters: []
-    subs: []
+    formation: 3-5-2
+    starters:
+      - Magnus Rugland Ree
+      - Marius Andresen
+      - Philip Sandvik Aukland
+      - Aleksander Hammer Kjelsen
+      - Kristoffer Nessø
+      - Mathias Christensen
+      - Elias Hagen
+      - Endre Osenbroch
+      - Jakob Nyland Ørsahl
+      - Marcus Haagensen Reed
+      - Paul Ngongo Iversen
+    subs:
+      - Ólafur Guðmundsson
+      - Uba Charles
+      - Isak Gabriel Skotheim
+      - Elias Heggland Myrlid
+      - Philip Storås
+      - Emil Engqvist
+      - Theodor Kvalsund Pedersen
+      - Mathias Kristensen
+      - Sander Erik Kartum
+    coach: Kjetil Rekdal
   away:
-    starters: []
-    subs: []
+    formation: 4-3-3
+    starters:
+      - Nikita Haikin
+      - Fredrik Sjøvold
+      - Odin Lurås Bjørtuft
+      - Jostein Gundersen
+      - Fredrik André Bjørkan
+      - Sondre Brunstad Fet
+      - Patrick Berg
+      - Joshua Kitolano
+      - Ole Blomberg
+      - Ola Brynhildsen
+      - Jens Petter Hauge
+    subs:
+      - Sondre Auklend
+      - Isak Dybvik Määttä
+      - Andreas Helmersen
+      - Ulrik Saltnes
+      - Julian Faye Lund
+      - Haitam Aleesami
+      - Magnus Bech Riisnæs
+      - Villads Nielsen
+      - Joel Mvuka
+    coach: Kjetil Knutsen
+stats:
+  home:
+    possession: 32
+    shots: 8
+    shotsOnTarget: 1
+    corners: 2
+    fouls: 14
+    offsides: 0
+    xg: 0.94
+  away:
+    possession: 68
+    shots: 27
+    shotsOnTarget: 9
+    corners: 7
+    fouls: 12
+    offsides: 3
+    xg: 3.69
 externalReports: []
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/bodoglimt-vs-aalesund/2c37nd#5105066
-    retrievedAt: 2026-09-05
+    retrievedAt: 2026-12-05
     fields:
       - date
       - kickoff
@@ -38,9 +177,18 @@ providers:
       - competition
       - home.clubId
       - away.clubId
+      - home.score
+      - away.score
       - competition.round
+      - attendance
       - venueId
+      - referee
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - stats
       - lineups
+    note: "Kildestatus: FT"
 sources: []
 confidence: probable
 conflicts: []

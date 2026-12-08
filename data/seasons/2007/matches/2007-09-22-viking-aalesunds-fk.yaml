@@ -10,14 +10,68 @@ competition:
 home:
   clubId: viking
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: viking-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 15642
+referee: Per Ivar Staberg
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Alexander Ødegaard
+  - minute: 41
+    type: goal
+    team: home
+    player: Peter Ijeh
+  - minute: 68
+    type: goal
+    team: home
+    player: Allan Gaarde
+lineups:
+  home:
+    formation: 4-5-1
+    starters:
+      - Thomas Myhre
+      - Maurice Ross
+      - Børre Steenslid
+      - Ragnvald Soma
+      - Thomas Pereira
+      - Jone Samuelsen
+      - Nikolai Stokholm
+      - Allan Gaarde
+      - Søren Berg
+      - Alexander Ødegaard
+      - Peter Ijeh
+    subs:
+      - André Danielsen
+      - Birkir Bjarnason
+      - Hannes Sigurdsson
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Amund Skiri
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Håvard Sakariassen
+    subs:
+      - Diego Silva
+      - Lasse Olsen
+      - Peter Orry Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3da81cd4b0a4ab829c02ef3a89cac09a?page=22
+    date: 2007-09-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +85,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/21s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3da81cd4b0a4ab829c02ef3a89cac09a?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-09-24, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

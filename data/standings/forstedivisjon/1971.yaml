@@ -9,19 +9,19 @@ table:
     draws: 2
     losses: 2
     goalsFor: 26
-    goalsAgainst: 13
+    goalsAgainst: 7
     points: 22
     outcome: promoted
   - position: 2
-    name: Raufoss
-    clubId: raufoss-il
+    name: Steinkjer
+    clubId: steinkjer
     played: 14
-    wins: 10
-    draws: 0
-    losses: 4
-    goalsFor: 27
-    goalsAgainst: 12
-    points: 20
+    wins: 7
+    draws: 2
+    losses: 5
+    goalsFor: 17
+    goalsAgainst: 16
+    points: 16
     outcome: none
   - position: 3
     name: Aalesund
@@ -42,19 +42,19 @@ table:
     draws: 4
     losses: 5
     goalsFor: 15
-    goalsAgainst: 14
+    goalsAgainst: 20
     points: 14
     outcome: none
   - position: 5
-    name: Mjølner
-    clubId: mjolner
+    name: Raufoss
+    clubId: raufoss-il
     played: 14
-    wins: 5
-    draws: 4
-    losses: 5
-    goalsFor: 13
-    goalsAgainst: 18
-    points: 14
+    wins: 6
+    draws: 1
+    losses: 7
+    goalsFor: 21
+    goalsAgainst: 20
+    points: 13
     outcome: none
   - position: 6
     name: Molde
@@ -69,31 +69,59 @@ table:
     outcome: none
   - position: 7
     name: Aurskog
-    clubId: null
+    clubId: aurskog
     played: 14
     wins: 3
-    draws: 3
-    losses: 8
-    goalsFor: 12
-    goalsAgainst: 21
-    points: 9
-    outcome: relegated
+    draws: 5
+    losses: 6
+    goalsFor: 7
+    goalsAgainst: 16
+    points: 11
+    outcome: relegation_playoff
+    note: Tapte kvalifiseringen mot Odd (0–0 og 0–2) og rykket ned.
   - position: 8
     name: Eidsvold Turn
-    clubId: null
+    clubId: eidsvold-turn
     played: 14
     wins: 2
-    draws: 3
-    losses: 9
-    goalsFor: 10
-    goalsAgainst: 25
-    points: 7
+    draws: 6
+    losses: 6
+    goalsFor: 7
+    goalsAgainst: 14
+    points: 10
     outcome: relegated
 progression: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b68d9ba6bb51377c9f5e1d93ab02e2a?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen i Tidens Krav 4.10.1971 s. 6, lest i faksimile av en assistent
+      8. desember 2026. Avisen gir kamper, mål og poeng for alle åtte lagene, ikke
+      seire, uavgjorte og tap. Siste runde står over tabellen: Eidsvoll T.–Molde 0–1,
+      Raufoss–Stabæk 1–3, Skeid–Aurskog 1–0 og Steinkjer–Ålesund 1–0.
+  - providerId: rsssf
+    url: https://www.rsssf.no/1971/Second.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Kamper, mål og poeng er de samme som i Tidens Krav
+      for alle åtte lagene. Seire, uavgjorte og tap er herfra, og de går opp i
+      poengene. Kvalifiseringen Aurskog–Odd 0–0 (10.10) og Odd–Aurskog 2–0 (17.10)
+      er også herfra.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1971
     page: "15"
-    fields:
-      - table
+    fields: []
+    note: >
+      Tabellen som ble lagret fra denne siden i august 2026, hadde Mjølner i stedet
+      for Steinkjer og andre tall for seks av åtte lag. Bare radene for Ålesund og
+      Molde stemte med Tidens Krav og RSSSF. Mjølner spilte i avdelingen for
+      Nord-Norge (distrikt IX–X) og møtte Ålesund i cupen det året. Tabellen er
+      erstattet i desember 2026; se docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md.
 note: >
-  2. divisjon avdeling B 1971. Sunnmøre Fotballkrets (side 15, s. 7 i rapporten) er primærkilde.
+  2. divisjon avdeling B 1971. Tidens Krav og RSSSF er enige om alle åtte radene.
+  Kretsens årsrapport var kilden til tabellen fram til desember 2026.

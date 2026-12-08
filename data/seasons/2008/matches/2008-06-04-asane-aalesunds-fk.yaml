@@ -10,17 +10,78 @@ competition:
 home:
   clubId: asane
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
+venueId: myrdal-gress
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 278
+referee: Jonny Skjerven
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Hansen
+  - minute: 47
+    type: penalty_goal
+    team: home
+    player: Hansen
+  - minute: 53
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 61
+    type: goal
+    team: away
+    player: Diego Pelicles da Silva
+  - minute: 63
+    type: goal
+    team: away
+    player: Jonathan Parr
+  - minute: 78
+    type: goal
+    team: home
+    player: Raunehaug
+  - minute: 95
+    type: goal
+    team: away
+    player: Diego Pelicles da Silva
+  - minute: 105
+    type: goal
+    team: home
+    player: Gjesdal
+  - minute: 114
+    type: goal
+    team: away
+    player: Didrik Fløtre
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Thomas Gjørtz
+      - Jonatan Tollås
+      - Amund Skiri
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Diego Silva
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+    subs:
+      - Tibor Samardzic
+      - Torjus Aaland
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/900e937d72d86be9219e3cd0f22e9d66?page=22
+    date: 2008-06-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Cup.html
@@ -35,15 +96,37 @@ providers:
       - away.score
       - competition.round
       - extraTime
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2008&oldid=152149855
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/900e937d72d86be9219e3cd0f22e9d66?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-06-05, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2008
+    page: "19"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 2008-cup-2008-06-04-asane-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2008
-    page: "19"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.
 note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.

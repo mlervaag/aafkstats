@@ -1,0 +1,56 @@
+id: 1959-07-15-aalesunds-fk-skarbovik
+date: 1959-07-15
+dateConfidence: exact
+status: played
+competition:
+  id: sommercupen
+  season: 1959
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 2
+away:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Rolf Larssen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/00bed0861ade8126f0da1187d08988fc?page=4
+    date: 1959-07-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00bed0861ade8126f0da1187d08988fc?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten torsdag 16.7.1959 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «gårsdagens 2. rundekamp på Aksla stadion», onsdag 15. juli, der ÅFK slo Skarbøvik 6–1 og ledet 2–1 ved pause. Seieren sendte ÅFK til finalen i Sommercupen mot Herd. Dommer var Rolf Larssen fra Rollon. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Skarbøvik 6–1 i Sommercupen.

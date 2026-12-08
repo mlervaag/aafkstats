@@ -220,6 +220,66 @@ describe("personfiler i fixturen", () => {
     const issues = crossValidate(archive);
     expect(issues.some((i) => i.message.includes("er også ført på"))).toBe(true);
   });
+
+  it("lar navnebrødre dele navn når sesongene de gjelder for ikke overlapper", async () => {
+    // Sigurd Tafjord i 1957 og Sigurd Tafjord i 2016 er to personer. Uten en
+    // periode på hver fil kan ikke arkivet si hvilken kamp som er hvems.
+    const archive = await loadArchive(root);
+    archive.people = [
+      { ...archive.people[0]!, names: ["Delt Navn"], matchSeasons: { to: 1962 } },
+      { ...archive.people[1]!, names: ["Delt Navn"], matchSeasons: { from: 2016 } },
+    ];
+    expect(crossValidate(archive).filter((i) => i.message.includes("er også ført på"))).toEqual([]);
+  });
+
+  it("fanger navnebrødre med perioder som overlapper, eller der den ene mangler periode", async () => {
+    const archive = await loadArchive(root);
+    archive.people = [
+      { ...archive.people[0]!, names: ["Delt Navn"], matchSeasons: { to: 2000 } },
+      { ...archive.people[1]!, names: ["Delt Navn"], matchSeasons: { from: 1990 } },
+    ];
+    expect(crossValidate(archive).some((i) => i.message.includes("er også ført på"))).toBe(true);
+
+    archive.people = [
+      { ...archive.people[0]!, names: ["Delt Navn"], matchSeasons: { to: 1962 } },
+      { ...archive.people[1]!, names: ["Delt Navn"], matchSeasons: undefined },
+    ];
+    expect(crossValidate(archive).some((i) => i.message.includes("er også ført på"))).toBe(true);
+  });
+
+  it("krever en personfil for navnebroren når navnet står i en sesong ingen fil dekker", async () => {
+    // Uten fila for 1957-spilleren ville kampene hans ikke hørt til noen, og den
+    // utledede spillersiden ville fått samme adresse som dagens Sigurd Tafjord.
+    const archive = await loadArchive(root);
+    const chosen = "1998-05-24-aalesunds-fk-molde-fk";
+    archive.matches = archive.matches.map((m) =>
+      m.id === chosen ? { ...m, lineups: { ...m.lineups, home: { starters: ["Delt Navn"], subs: [] } } } : m);
+    archive.people = [{ ...archive.people[0]!, names: ["Delt Navn"], matchSeasons: { from: 2016 } }];
+    const uncovered = (a: typeof archive) =>
+      crossValidate(a).filter((i) => i.message.includes("dekker ikke den sesongen"));
+    expect(uncovered(archive)).toHaveLength(1);
+
+    archive.people = [
+      ...archive.people,
+      { ...archive.people[0]!, id: "delt-navn-1998", name: "Delt Navn", names: [], matchSeasons: { to: 1999 } },
+    ];
+    expect(uncovered(archive)).toEqual([]);
+  });
+});
+
+describe("matchSeasons", () => {
+  const base = { id: "sigurd-tafjord", name: "Sigurd Tafjord" };
+
+  it("tar en åpen periode i hver ende", () => {
+    expect(person.safeParse({ ...base, matchSeasons: { from: 2016 } }).success).toBe(true);
+    expect(person.safeParse({ ...base, matchSeasons: { to: 1962 } }).success).toBe(true);
+    expect(person.safeParse({ ...base, matchSeasons: { from: 1957, to: 1962 } }).success).toBe(true);
+  });
+
+  it("avviser en tom periode og en som slutter før den begynner", () => {
+    expect(person.safeParse({ ...base, matchSeasons: {} }).success).toBe(false);
+    expect(person.safeParse({ ...base, matchSeasons: { from: 1962, to: 1957 } }).success).toBe(false);
+  });
 });
 
 describe("stadionskjema", () => {

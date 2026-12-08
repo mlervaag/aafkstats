@@ -94,6 +94,8 @@ export interface AuthorizedExceptionsResult {
   authorized: PreservationException[];
   /** Unntak som er lagt til i selve endringen, og som derfor ikke gjelder. */
   selfApproved: PreservationException[];
+  /** Godkjente unntak som endringen selv har tatt ut av fila. */
+  consumed: PreservationException[];
 }
 
 /**
@@ -103,22 +105,85 @@ export interface AuthorizedExceptionsResult {
  * samme commit både slette historikk og legge inn dispensasjonen som godkjenner
  * slettingen — porten ville hatt hengelåsen på innsiden. Et nytt unntak må
  * derfor inn via en egen endring som blir vurdert for seg.
+ *
+ * Godkjenningen ligger i BASE, ikke i HEAD. Endringen som bruker et unntak kan
+ * derfor ta det ut av fila i samme slengen: det er brukt, og skal ikke bli
+ * stående som en åpen dør for neste endring på samme sti. Å fjerne et unntak
+ * gir aldri mer rom, bare mindre.
  */
 export function resolveAuthorizedExceptions(
   baseExceptions: PreservationException[],
   headExceptions: PreservationException[],
 ): AuthorizedExceptionsResult {
   const baseKeys = new Set(baseExceptions.map(preservationExceptionKey));
+  const headByKey = new Map(headExceptions.map((ex) => [preservationExceptionKey(ex), ex]));
   const authorized: PreservationException[] = [];
+  const consumed: PreservationException[] = [];
   const selfApproved: PreservationException[] = [];
 
+  for (const ex of baseExceptions) {
+    const kept = headByKey.get(preservationExceptionKey(ex));
+    authorized.push(kept ?? ex);
+    if (!kept) consumed.push(ex);
+  }
   for (const ex of headExceptions) {
-    if (baseKeys.has(preservationExceptionKey(ex))) {
-      authorized.push(ex);
-    } else {
-      selfApproved.push(ex);
-    }
+    if (!baseKeys.has(preservationExceptionKey(ex))) selfApproved.push(ex);
   }
 
-  return { authorized, selfApproved };
+  return { authorized, selfApproved, consumed };
+}
+
+export const PRESERVATION_EXCEPTIONS_ARCHIVE = "preservation-exceptions-archive.yaml";
+
+/**
+ * Tar unntak ut av teksten i unntaksfila, uten å røre resten.
+ *
+ * Fila er skrevet for hånd, med kommentarer og brutte begrunnelser, så den
+ * skrives ikke ut på nytt fra YAML. Hver oppføring er en blokk som begynner
+ * med «  - entity:», og blokkene flyttes som de står.
+ */
+export function takeExceptionBlocks(
+  text: string,
+  keys: ReadonlySet<string>,
+): { kept: string; taken: string[] } {
+  const lines = text.split("\n");
+  const starts: number[] = [];
+  lines.forEach((line, index) => { if (/^ {2}- entity:/.test(line)) starts.push(index); });
+  if (starts.length === 0) return { kept: text, taken: [] };
+
+  const header = lines.slice(0, starts[0]);
+  const kept: string[] = [];
+  const taken: string[] = [];
+  starts.forEach((start, index) => {
+    const end = index + 1 < starts.length ? starts[index + 1]! : lines.length;
+    const block = lines.slice(start, end).join("\n").trimEnd();
+    const [entry] = parsePreservationExceptions(`exceptions:\n${block}\n`);
+    if (entry && keys.has(preservationExceptionKey(entry))) taken.push(block);
+    else kept.push(block);
+  });
+
+  // En tom liste må stå som «[]», ellers leser YAML «exceptions:» som null.
+  const head = header.join("\n").trimEnd();
+  const body = kept.length > 0
+    ? `${head}\n${kept.join("\n")}\n`
+    : `${head.endsWith("exceptions:") ? `${head} []` : head}\n`;
+  return { kept: body, taken };
+}
+
+/** Legger brukte unntak til arkivfila, som vernet ikke leser. */
+export function appendToExceptionArchive(archiveText: string | null, blocks: string[]): string {
+  const lines = archiveText?.split("\n").map((line) => (line.trimEnd() === "exceptions: []" ? "exceptions:" : line));
+  const start = lines?.some((line) => line.trimEnd() === "exceptions:")
+    ? lines.join("\n").trimEnd()
+    : [
+      "# Brukte unntak fra bevaringsvernet.",
+      "#",
+      "# Vernet leser ikke denne fila. Den finnes fordi begrunnelsene sier hvorfor en",
+      "# verdi i arkivet ble endret, og det skal kunne slås opp også etter at unntaket",
+      "# er brukt. Oppføringene flyttes hit fra preservation-exceptions.yaml av",
+      "# `pnpm data:historical-preservation -- --consume`.",
+      "",
+      "exceptions:",
+    ].join("\n");
+  return `${start}\n${blocks.join("\n")}\n`;
 }

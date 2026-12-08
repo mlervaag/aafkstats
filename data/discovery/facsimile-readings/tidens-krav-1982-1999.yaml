@@ -1,0 +1,421 @@
+# Lesinger fra faksimilen av Tidens Krav, kampene mot klubbene på Nordmøre 1982–1999.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Hver boks er lest tre ganger: av kode fra OCR-teksten, av Jev fra referatet ved siden av
+# (bare Aalesunds målscorere), og av assistenten fra utsnitt av faksimilen. Det som står
+# her, er lesingen fra faksimilen. Der Jev ikke navnga de samme målscorerne for Aalesund
+# som boksen, står `eventsWithheld`, og mål og kort føres ikke i kampfila.
+# Ingen lesing er kontrollert av et menneske.
+#
+# Tidens Krav trykker laget til klubben fra Nordmøre, ikke Aalesunds. «(Navn i 20 min.)»
+# betyr at innbytteren spilte 20 minutter, og føres uten minutt. «(Navn 34. min.)» er
+# minuttet for byttet.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1982-1999.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Boksen i 1984 skriver navnet fullt ut. Referatet i 1982 kaller ham også «Bobo Aam».
+  John H. Aam: John Helge Aam
+  # Boksen 5. mai 1985 skriver «Jonny» i mållista og «Johnny» i laget.
+  Jonny Sørvik: Johnny Sørvik
+  # Trykt «Thørvaldsen» i 1986. Samme boks året før har «Thorvaldsen».
+  Olav Thørvaldsen: Olav Thorvaldsen
+  Glen Hartmann: Glenn Hartmann
+  Roy M. Sunde: Roy Magne Sunde
+  Ole Johnny Ødegård: Ole Johnny Ødegaard
+readings:
+  - matchId: 1982-05-31-kfk-aalesunds-fk
+    issueId: "d2d901c7d41ef04ab1c465f57f95d423"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19820601_73_121_1
+    issued: 1982-06-01
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 800
+    referee: Leif Henriksen
+    refereeClub: Hamar
+    events:
+      - { minute: 15, type: goal, team: away, player: John H. Aam }
+      - { minute: 80, type: goal, team: away, player: Stig Kavli }
+    note: Boksen fører fire spillerbytter uten å si hvilket lag de gjelder. De er ikke ført.
+  - matchId: 1982-09-12-aalesunds-fk-kfk
+    issueId: "63349becf314d4c425e90139b48e79f2"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19820913_73_210_1
+    issued: 1982-09-13
+    page: 8
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 400
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { minute: 8, type: goal, team: away, player: Jan Åge Wiik }
+      - { minute: 32, type: goal, team: home, player: Elling Kjerstad }
+      - { minute: 65, type: goal, team: away, player: Bjørn Nordheim }
+      - { type: yellow_card, team: away, player: Jan Åge Wiik }
+      - { type: yellow_card, team: away, player: Rune Gregersen }
+    note: Boksen skriver stillingen med laget som scoret først, «KFK 1-0», «AaFK 1-1», «KFK 2-1».
+  - matchId: 1984-06-20-aalesunds-fk-clausenengen
+    issueId: "f1c8a45acc4c18fb85246de91512cc41"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19840621_76_140_1
+    issued: 1984-06-21
+    page: 8
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 800
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 10, type: own_goal, team: home }
+      - { minute: 21, type: goal, team: home, player: John Helge Aam }
+      - { minute: 38, type: goal, team: home, player: Jens Skarbø }
+      - { minute: 49, type: penalty_goal, team: home, player: Harald Thorsen }
+      - { minute: 77, type: goal, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Terje Bergsnev }
+      - { type: yellow_card, team: away, player: Håkon Løvik }
+    lineups:
+      - team: away
+        starters:
+          - Terje Bergsnev
+          - Per Ole Egstad
+          - Johan M. Teiseth
+          - Ole Erik Stavrum
+          - Roy Blakstad
+          - Per Sjøtrø
+          - Knut Utheim
+          - Åge Sivertsen
+          - Pat Schanzenbecker
+          - Ola Lyngvær
+          - Jan Arild Nasvik
+        substitutes:
+          - { player: Tom Røsand, minute: 34, replaced: Per Ole Egstad }
+          - { player: Håkon Løvik, minute: 58, replaced: Per Sjøtrø }
+  - matchId: 1985-05-05-aalesunds-fk-sunndal
+    issueId: "01e838f96360b73ac81ce1eb105bd615"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19850506_77_102_1
+    issued: 1985-05-06
+    page: 13
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    events:
+      - { minute: 9, type: goal, team: away, player: Jonny Sørvik }
+      - { minute: 88, type: goal, team: away, player: Olav Thorvaldsen }
+      - { type: yellow_card, team: away, player: Egil Ruud }
+    lineups:
+      - team: away
+        starters:
+          - Andreas Juliussen
+          - Willy Nikolaisen
+          - Ole Sveen
+          - Stein Erik Hegerberg
+          - Bjørnulf Sundstrøm
+          - Geir Rune Dyrseth
+          - Olav Thorvaldsen
+          - Egil Ruud
+          - Johan Øiestad
+          - Roald Negård
+          - Johnny Sørvik
+        substitutes:
+          - { player: Tor Oddvar Torve, minute: 89, replaced: Roald Negård }
+    note: Boksen har verken dommer eller tilskuertall.
+  - matchId: 1985-08-11-sunndal-aalesunds-fk
+    issueId: "cddedd52dec20611fee8cced1457c074"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19850812_77_183_1
+    issued: 1985-08-12
+    page: 13
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Sande stadion
+    attendance: 400
+    referee: Terje Wist
+    refereeClub: Nessegutten
+    events:
+      - { minute: 4, type: goal, team: home, player: Roald Nergård }
+      - { minute: 76, type: goal, team: home, player: Ola Torvaldsen }
+      - { minute: 89, type: goal, team: home, player: Ola Øyen }
+      - { type: yellow_card, team: home, player: Egil Ruud }
+      - { type: yellow_card, team: away, player: Steinar Trøvel }
+    note: >-
+      Navnene er ført slik boksen trykker dem. De to andre boksene fra Sunndals kamper
+      skriver «Roald Negård», «Olav Thorvaldsen» og «Ola Einar Øyen».
+  - matchId: 1986-06-08-sunndal-aalesunds-fk
+    issueId: "bb5653fa1657a8d279c74cbfc11270b3"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19860609_77_128_1
+    issued: 1986-06-09
+    page: 14
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Sande stadion
+    attendance: 500
+    referee: Steinar Aas
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 44, type: own_goal, team: away }
+      - { minute: 45, type: goal, team: away, player: Steinar Henden }
+      - { minute: 57, type: goal, team: home, player: Egil Ruud }
+      - { minute: 72, type: goal, team: away, player: Tore Brogstad }
+      - { type: goal, team: away, player: Steinar Henden }
+      - { type: yellow_card, team: home, player: Willy Nikolaisen }
+    lineups:
+      - team: home
+        starters:
+          - Andreas Juliussen
+          - Willy Nikolaisen
+          - Ole Sveen
+          - Stein Erik Hegerberg
+          - Lars Sæther
+          - Olav Thørvaldsen
+          - Gunnar Furu
+          - Ola Einar Øyen
+          - Egil Ruud
+          - Roald Negård
+          - Jon Helge Sæther
+        substitutes:
+          - { player: Bjørnulf Sundstrøm, minute: 78, replaced: Lars Sæther }
+          - { player: Edmund Kammen, minute: 82, replaced: Jon Helge Sæther }
+    note: Boksen oppgir ikke minuttet for det siste målet, 1–4 ved Steinar Henden.
+  - matchId: 1988-06-11-aalesunds-fk-clausenengen
+    issueId: "e31a79a121a0ecc7cf66daf13b1c0479"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19880613_79_133_1
+    issued: 1988-06-13
+    page: 11
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 300
+    referee: Carl Petter Carlsen
+    refereeClub: Herd
+    events:
+      - { minute: 18, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { minute: 35, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { minute: 68, type: goal, team: away, player: Ola Lyngvær }
+      - { minute: 84, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+    lineups:
+      - team: away
+        starters:
+          - Terje Sjøasæter
+          - Meier Brevik
+          - Andre Flem
+          - Johan M. Teiseth
+          - Kjell Arne Rød
+          - Jan Erik Mikalsen
+          - Øyvind Leonhardsen
+          - Hallstein Kvisvik
+          - Martin Gustad
+          - Ola Lyngvær
+          - Åsmund Brevik
+        substitutes:
+          - { player: Nils Jørgensen, minute: 85, replaced: Hallstein Kvisvik }
+          - { player: Jan K. Malin, minute: 82, replaced: Martin Gustad }
+  - matchId: 1991-09-08-kfk-aalesunds-fk
+    issueId: "1499ca271f8225ac73ba1eddb31bc8eb"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19910909_82_207_1
+    issued: 1991-09-09
+    page: 11
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Gressbanen
+    attendance: 692
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 63, type: goal, team: home, player: Ivar Pedersen }
+      - { minute: 77, type: goal, team: home, player: Ronald Wenaas }
+      - { minute: 77, type: goal, team: away, player: Tor Ola Pracy }
+      - { type: yellow_card, team: home, player: Arne Ingebrigtsen }
+      - { type: yellow_card, team: away, player: Frank Ausdal }
+    lineups:
+      - team: home
+        starters:
+          - Steinar Gjøstøl
+          - Alf Dahl
+          - Even Blakstad
+          - Kjell Neergaard
+          - Lars Helge Høvik
+          - Ole Gunnar Iversen
+          - Terje Tolcsiner
+          - Rolv Erik Wirum
+          - Ronald Wenaas
+          - Ivar Pedersen
+          - Andor Flatsetøy
+        substitutes:
+          - { player: Pål Forsnes, replaced: Rolv Erik Wirum }
+          - { player: Arne Ingebrigtsen, replaced: Andor Flatsetøy }
+    note: Boksen fører både 2–0 og 2–1 i det 77. minuttet.
+  - matchId: 1991-09-22-surnadal-aalesunds-fk
+    issueId: "cfff78e64009e7f28f7583421faabb25"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19910923_82_219_1
+    issued: 1991-09-23
+    page: 11
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Syltøran
+    attendance: 500
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 48, type: goal, team: away, player: Kai Birger Myrold }
+      - { minute: 75, type: penalty_goal, team: home, player: Steinar Sæter }
+      - { type: yellow_card, team: home, player: Steinar Sæter }
+      - { type: yellow_card, team: home, player: Arve Heggset }
+      - { type: yellow_card, team: home, player: Svein Inge Kvande }
+      - { type: yellow_card, team: away, player: Kai Birger Myrold }
+    eventsWithheld: >-
+      Jev navnga ingen målscorer i referatet. Boksen skriver «1-0» for Aalesunds
+      ledermål, så hvem som scoret for hvem, hviler på lesingen av boksen alene.
+    note: >-
+      Boksen skriver «500 betalende tilskuere». Laget til Surnadal er trykt med ti navn
+      og er ikke ført.
+  - matchId: 1998-05-13-aalesunds-fk-clausenengen
+    issueId: "0e3b9b42f934b9e28551df485b396854"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19980514_89_109_1
+    issued: 1998-05-14
+    page: 17
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    events:
+      - { minute: 4, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 13, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 29, type: goal, team: away, player: Ola Lyngvær }
+      - { minute: 51, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 77, type: goal, team: home, player: Glen Hartmann }
+    lineups:
+      - team: away
+        starters:
+          - Terje Sjøasæther
+          - Jan Erlend Kruse
+          - Ole Erik Stavrum
+          - Kjetil Johnsen
+          - Jan Trygve Pedersen
+          - Ola Lyngvær
+          - Ole Kristian Nilsen
+          - Halvor Lidal
+          - Eirik Hoseth
+          - Christian Michelsen
+          - Stig Arild Råket
+        substitutes:
+          - { player: Terje Hammerås, replaced: Terje Sjøasæther }
+          - { player: Rune Nordhaug, replaced: Ole Kristian Nilsen }
+          - { player: Bjørn Ole Naalsund, replaced: Christian Michelsen }
+    note: Boksen har verken dommer eller tilskuertall.
+  - matchId: 1999-05-02-aalesunds-fk-sunndal
+    issueId: "d263f61ad89b1eca8a9df3e7bf9e3abe"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19990503_90_99_1
+    issued: 1999-05-03
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    events:
+      - { minute: 20, type: goal, team: away, player: Sigbjørn Utne }
+      - { minute: 73, type: goal, team: home, player: Roy M. Sunde }
+    lineups:
+      - team: away
+        starters:
+          - Harald Johnsen
+          - Odd H. Bach
+          - Roger Ellevseth
+          - Tor Oddvar Torve
+          - John Solbakk
+          - Ola Furu
+          - Sigbjørn Utne
+          - Geir O. Birkestøl
+          - Sigbjørn Svisdal
+          - Asbjørn Bonde Bakken
+          - Knut Megård
+        substitutes:
+          - { player: Anders Nergård, replaced: Sigbjørn Svisdal }
+    eventsWithheld: >-
+      Jev navnga to målscorere for Aalesund i referatet, boksen én. Den andre, Stig Arne
+      Husby, står i Averøykameratenes lag senere samme år.
+    note: Boksen har verken dommer eller tilskuertall.
+  - matchId: 1999-07-10-sunndal-aalesunds-fk
+    issueId: "222510be9cb87aefb2b9d78472e932a0"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19990712_90_156_1
+    issued: 1999-07-12
+    page: 16
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Sande stadion
+    attendance: 303
+    referee: Svein Olav Aarskog
+    refereeClub: Vartdal
+    events:
+      - { minute: 10, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 15, type: goal, team: away, player: Ole Johnny Ødegård }
+      - { minute: 51, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 60, type: goal, team: away, player: Ole Johnny Ødegård }
+      - { minute: 86, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Espen Bolstad }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        starters:
+          - Harald Johnsen
+          - Odd Håkon Bach
+          - Tor Oddvar Torve
+          - Roger Ellevseth
+          - John Solbakk
+          - Knut Megård
+          - Sigbjørn Utne
+          - Geir Ove Birkestøl
+          - Ola Furu
+          - Espen Bolstad
+          - Asbjørn Bonde Bakken
+        substitutes:
+          - { player: Ronny Andreassen, replaced: Harald Johnsen }
+          - { player: Stian Tangen, replaced: John Solbakk }
+          - { player: Sigbjørn Svisdal, replaced: Espen Bolstad }
+  - matchId: 1999-09-26-averoykameratene-aalesunds-fk
+    issueId: "dae84b67958e42bfa0e9ee170df50563"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19990927_90_222_1
+    issued: 1999-09-27
+    page: 18
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Bruhagen stadion
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 26, type: goal, team: away, player: Ole Johnny Ødegård }
+      - { minute: 50, type: goal, team: away, player: Erik Brekken }
+      - { minute: 71, type: goal, team: away, player: Arnt Vidar Fiskarstrand }
+      - { minute: 80, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 90, type: goal, team: away, player: Geir Televik }
+      - { type: yellow_card, team: home, player: Kris Totev }
+      - { type: yellow_card, team: home, player: Jøran Sandøy }
+    lineups:
+      - team: home
+        starters:
+          - Bjørn Tore Hoseth
+          - Kris Totev
+          - Robert Tiedemandsen
+          - Jan Erik Øksenvåg
+          - Jan Erik Nordseth
+          - Martin Gustad
+          - Stig Arne Husby
+          - Jøran Sandøy
+          - Anders Hustad
+          - Vidar Vassgård
+          - Kenneth Kvalheim
+        substitutes:
+          - { player: Kjetil Sørvik, replaced: Martin Gustad }
+          - { player: Eirik Sivertsen, replaced: Stig Arne Husby }
+          - { player: Ingve Brevik, replaced: Jøran Sandøy }
+    note: Boksen har ikke tilskuertall. Tallene etter innbytterne er ført uten minutt.

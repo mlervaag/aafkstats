@@ -3,34 +3,44 @@ date: 1976-05-16
 dateConfidence: exact
 status: played
 competition:
-  id: andredivisjon
+  id: forstedivisjon
   season: 1976
   stage: regular_season
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: moss
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
+referee: Karl Gundersen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f40d9fa2d00da5f577c52ea4d52a7251?page=5
     date: 1976-05-14
+  - publisher: Moss Dagblad
+    url: https://www.nb.no/items/9c531de09dc2742a95af0fc1a1c1eae2?page=7
+    date: 1976-05-18
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/f40d9fa2d00da5f577c52ea4d52a7251?page=5
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c531de09dc2742a95af0fc1a1c1eae2?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Moss Dagblad 1976-05-18, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-2c84
     page: "4"
@@ -52,3 +62,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

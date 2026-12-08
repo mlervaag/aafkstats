@@ -10,14 +10,74 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: fk-haugesund
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 6098
+referee: Stig Rune Krokdal
+events:
+  - minute: 23
+    type: goal
+    team: away
+    player: Chris Pozniak
+  - minute: 33
+    type: goal
+    team: away
+    player: Christian Grindheim
+  - minute: 61
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 72
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 75
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Fredrik Klock
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Paulo dos Santos
+      - Rune Johansen
+      - Christian Steen
+  away:
+    starters:
+      - Jan Kjell Larsen
+      - Tor Arne Andreassen
+      - Milan Kojic
+      - Knut Walde
+      - Trond Erik Bertelsen
+      - Chris Pozniak
+      - Jostein Grindhaug
+      - Christian Grindheim
+      - Paal Chr. Alsaker
+      - Rune Wiken
+      - Kjetil Rødal
+    subs:
+      - Simon Koch
+      - Espen Skogland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c8642533a046096b92715781cc23d65e?page=16
+    date: 2004-04-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,8 +91,87 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7190ef88abbb0491aa2e8ed57280c130?page=36
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-04-13, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8642533a046096b92715781cc23d65e?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-04-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2be82b793f164bac9c04da710e511bcc?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Haugesunds Avis 2004-04-13, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].player
+    values:
+      - value: Rune Wiken
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 13. april 2004, side 37.
+      - value: Christian Grindheim
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. april 2004, side 17.
+      - value: Christian Grindheim
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
+    resolved: true
+    chosen: Christian Grindheim
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Haugesunds Avis gir 2–0-målet til Christian Grindheim. Dagsavisen er alene om Rune Wiken.
+    locked: false
+    note: Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[1].minute
+    values:
+      - value: 32
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 13. april 2004, side 37.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. april 2004, side 17.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
+    resolved: true
+    chosen: 33
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Haugesunds Avis har 33. minutt, Dagsavisen 32.
+    locked: false
+    note: Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[0].minute
+    values:
+      - value: 23
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 13. april 2004, side 37.
+      - value: 26
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. april 2004, side 17.
+      - value: 24
+        providerId: nasjonalbiblioteket
+        note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Tre aviser har tre ulike minutter for Pozniaks mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-12-aalesunds-fk-haugesund

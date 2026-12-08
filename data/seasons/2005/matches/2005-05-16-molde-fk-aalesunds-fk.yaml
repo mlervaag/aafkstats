@@ -10,14 +10,54 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aker-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 11167
+referee: Tom Henning Øvrebø
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Toni Kallio
+  - minute: 55
+    type: goal
+    team: home
+    player: John Andreas Husøy
+  - minute: 79
+    type: goal
+    team: away
+    player: Abdoulaye M'Baye
+  - minute: 88
+    type: goal
+    team: away
+    player: Morten Moldskred
+lineups:
+  home:
+    starters:
+      - Lars Ivar Moldskred
+      - Trond Strande
+      - Marcus Andreasson
+      - Matej Mavric
+      - Toni Kallio
+      - Dag Roar Ørsal
+      - Magnus Kihlberg
+      - John Andreas Husøy
+      - Thomas Mork
+      - Stian Ohr
+      - Rob Friend
+    subs:
+      - Erlend Ormbostad
+      - Tommy Eide Møster
+      - Øyvind Gjerde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/29d6e693c2f05779bac5571602f5807d?page=18
+    date: 2005-05-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +71,76 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/7s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29d6e693c2f05779bac5571602f5807d?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-18, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88f26633036b4512f349b5895545cc3f?page=33
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Dagsavisen 2005-05-18, side 34, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttene for Husøys og Moldskreds mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 54
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 55
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 18. mai 2005, side 19.
+      - value: 55
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 18. mai 2005, side 34.
+    resolved: true
+    chosen: 55
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Dagsavisen har 55. minutt, RSSSF 54.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[3].minute
+    values:
+      - value: 87
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 18. mai 2005, side 19.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 18. mai 2005, side 34.
+    resolved: true
+    chosen: 88
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Dagsavisen har 88. minutt, RSSSF 87.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-05-16-molde-aalesunds-fk

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { all, one, open } from "@aafkstats/db";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
 import { formatDate, formatDateShort } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
 import { Contributions } from "@/components/Contributions";
-import { loadContributions, loadMatchIndex } from "@/lib/archive";
+import { loadContributions, loadMatchIndex, loadMatchPlayerLinks } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd, matchJsonLd } from "@/lib/jsonld";
 import { matchDescription, matchTitle, pageMetadata } from "@/lib/metadata";
@@ -18,6 +18,7 @@ import { NewspaperArticleBadge } from "@/components/NewspaperArticleBadge";
 import { getMatchObservations } from "@/lib/historical-observations";
 import type { NewspaperReport } from "@/lib/newspaper-articles";
 import { getSourceTitles } from "@/lib/people";
+import { resolveRetiredMatchId } from "@/lib/retired-match";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -250,7 +251,8 @@ function matchMetaInput(match: MatchDetail): MatchMetaInput {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const match = getMatch(id);
-  if (!match) return { title: "Kamp" };
+  // Samme tittel som 404-siden, som er den som vises.
+  if (!match) return { title: "Fant ikke siden" };
 
   const meta = matchMetaInput(match);
   return pageMetadata(matchTitle(meta), matchDescription(meta), `/kamp/${id}`);
@@ -259,7 +261,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 export default async function MatchPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const match = getMatch(id);
-  if (!match) notFound();
+  if (!match) {
+    // Adressen kan ha vært riktig en gang. Klubber slås sammen og kamper flyttes,
+    // og da skal en gammel lenke ende på kampen, ikke på 404.
+    const current = resolveRetiredMatchId(id, loadMatchIndex());
+    if (current) permanentRedirect(`/kamp/${current}`);
+    notFound();
+  }
   const { previous, next } = loadNeighbours(match);
   const contributions = loadContributions(match.id, "match");
   // Observasjonene har pekt på kamper siden PR 142, men ingen side viste dem.
@@ -267,6 +275,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const observations = getMatchObservations(match.id);
 
   const events = json<EventRow[]>(match.events, []);
+  // Bare AaFKs side lenkes; se loadMatchPlayerLinks.
+  const aafkSide = match.is_home ? "home" : "away";
+  const playerLinks = loadMatchPlayerLinks(match.id);
+  const noLinks = new Map<string, string>();
   const lineups = json<{ home?: Lineup; away?: Lineup }>(match.lineups, {});
   const stats = json<{ home?: TeamStats; away?: TeamStats }>(match.stats, {});
   const providers = json<ProviderRef[]>(match.providers, []);
@@ -342,7 +354,6 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             date: match.match_date,
             kickoff: match.kickoff,
             status: match.status,
-            competition: match.competition_name,
             venue: match.venue_name,
             attendance: match.attendance,
             name: matchTitle(metaInput),
@@ -432,11 +443,15 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         </p>
       </header>
 
-      <dl className="facts">
-        {match.venue_name && <><dt>Stadion</dt><dd>{match.venue_name}</dd></>}
-        {match.attendance !== null && <><dt>Tilskuere</dt><dd className="num">{match.attendance.toLocaleString("nb-NO")}</dd></>}
-        {match.referee && <><dt>Dommer</dt><dd>{match.referee}</dd></>}
-      </dl>
+      {/* Bare når det finnes noe å vise. Eldre kamper har ofte ingen av de
+          tre, og en tom liste tegnet likevel sin egen skillestrek. */}
+      {(match.venue_name || match.attendance !== null || match.referee) && (
+        <dl className="facts">
+          {match.venue_name && <><dt>Stadion</dt><dd>{match.venue_name}</dd></>}
+          {match.attendance !== null && <><dt>Tilskuere</dt><dd className="num">{match.attendance.toLocaleString("nb-NO")}</dd></>}
+          {match.referee && <><dt>Dommer</dt><dd>{match.referee}</dd></>}
+        </dl>
+      )}
 
       <MatchNewspaperArticles articles={newspaperArticles} />
 
@@ -453,9 +468,11 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                 <span className="event-time num">{event.minute}{event.stoppage ? `+${event.stoppage}` : ""}′</span>
                 <span>
                   <strong>{eventNames[event.type] ?? event.type}</strong>{" "}
-                  {event.player ?? "Ukjent spiller"}
-                  {event.playerOff ? ` for ${event.playerOff}` : ""}
-                  {event.assist ? <span className="muted"> · {event.assist}</span> : null}
+                  {event.player
+                    ? <PlayerName name={event.player} links={event.team === aafkSide ? playerLinks : noLinks} />
+                    : "Ukjent spiller"}
+                  {event.playerOff ? <> for <PlayerName name={event.playerOff} links={event.team === aafkSide ? playerLinks : noLinks} /></> : null}
+                  {event.assist ? <span className="muted"> · <PlayerName name={event.assist} links={event.team === aafkSide ? playerLinks : noLinks} /></span> : null}
                   <span className="small muted"> · {event.team === "home" ? match.home_name : match.away_name}</span>
                 </span>
               </li>
@@ -469,8 +486,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <section>
           <h2>Lagoppstillinger</h2>
           <div className="two-column">
-            <LineupBlock name={match.home_name} lineup={lineups.home} />
-            <LineupBlock name={match.away_name} lineup={lineups.away} />
+            <LineupBlock name={match.home_name} lineup={lineups.home} links={aafkSide === "home" ? playerLinks : noLinks} />
+            <LineupBlock name={match.away_name} lineup={lineups.away} links={aafkSide === "away" ? playerLinks : noLinks} />
           </div>
         </section>
       )}
@@ -501,7 +518,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                   return (
                     <li key={`${entry.providerId}-${String(entry.value)}`} className={chosen ? "is-chosen" : undefined}>
                       <strong className="num">{entry.value === null ? "ingen verdi" : String(entry.value)}</strong>
-                      <span className="muted"> · {entry.providerId}</span>
+                      <span className="muted"> · {providerInfos.get(entry.providerId) ?? sourceInfos.get(entry.providerId) ?? entry.providerId}</span>
                       {chosen && <span className="conflict-chosen"> arkivet bruker denne</span>}
                       {entry.note && <span className="small muted conflict-note">{entry.note}</span>}
                     </li>
@@ -563,7 +580,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      <nav className="match-nav" aria-label="Andre kamper i samme turnering">
+      <nav className="match-nav" aria-label="Andre kamper i samme konkurranse">
         {previous
           ? <a href={`/kamp/${previous.id}`}>← {previous.opponent_name}<span className="small muted"> {formatDateShort(previous.match_date)}</span></a>
           : <span />}
@@ -650,13 +667,24 @@ function confidenceNote(confidence: string, played: boolean): string {
 }
 
 
-function LineupBlock({ name, lineup }: { name: string; lineup?: Lineup }) {
+function PlayerName({ name, links }: { name: string; links: Map<string, string> }) {
+  const url = links.get(name);
+  return url ? <Link href={url}>{name}</Link> : <>{name}</>;
+}
+
+function PlayerNames({ names, links }: { names: string[]; links: Map<string, string> }) {
+  return names.map((name, index) => (
+    <span key={`${name}-${index}`}>{index > 0 ? ", " : ""}<PlayerName name={name} links={links} /></span>
+  ));
+}
+
+function LineupBlock({ name, lineup, links }: { name: string; lineup?: Lineup; links: Map<string, string> }) {
   if (!lineup) return <div><h3>{name}</h3><p className="muted">Ikke registrert.</p></div>;
   return (
     <div>
       <h3>{name}{lineup.formation ? ` · ${lineup.formation}` : ""}</h3>
-      <p>{lineup.starters.join(", ")}</p>
-      {lineup.subs.length > 0 && <p className="small"><strong>Benk:</strong> {lineup.subs.join(", ")}</p>}
+      <p><PlayerNames names={lineup.starters} links={links} /></p>
+      {lineup.subs.length > 0 && <p className="small"><strong>Benk:</strong> <PlayerNames names={lineup.subs} links={links} /></p>}
       {lineup.coach && <p className="small muted">Trener: {lineup.coach}</p>}
     </div>
   );
@@ -673,8 +701,8 @@ function StatsTable({ homeName, awayName, home, away }: {
     ["corners", "Hjørnespark"], ["fouls", "Frispark mot"], ["offsides", "Offside"], ["xg", "xG"],
   ];
   return (
-    <div className="table-scroll"><table>
-      <thead><tr><th>Felt</th><th>{homeName}</th><th>{awayName}</th></tr></thead>
+    <div className="table-scroll"><table className="stats-table">
+      <thead><tr><th scope="col">Felt</th><th scope="col">{homeName}</th><th scope="col">{awayName}</th></tr></thead>
       <tbody>{rows.filter(([key]) => home?.[key] !== undefined || away?.[key] !== undefined).map(([key, label]) => (
         <tr key={key}><td>{label}</td><td className="num">{home?.[key] ?? "–"}</td><td className="num">{away?.[key] ?? "–"}</td></tr>
       ))}</tbody>

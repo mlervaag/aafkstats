@@ -37,7 +37,7 @@ export function StandingsTable({ rows, season }: { rows: StandingsRow[]; season:
             <th scope="col" className="num">U</th>
             <th scope="col" className="num">T</th>
             <th scope="col" className="num">Mål</th>
-            <th scope="col" className="num">±</th>
+            <th scope="col" className="num col-diff">±</th>
             <th scope="col" className="num">P</th>
           </tr>
         </thead>
@@ -63,7 +63,7 @@ export function StandingsTable({ rows, season }: { rows: StandingsRow[]; season:
               <td className="num">{row.goalsFor}–{row.goalsAgainst}</td>
               {/* Fortegnet skrives ut. «5» og «-5» ved siden av hverandre i en
                   kolonne uten fortegn leses feil av alle som skummer. */}
-              <td className="num">{row.goalDifference > 0 ? "+" : ""}{row.goalDifference}</td>
+              <td className="num col-diff">{row.goalDifference > 0 ? "+" : ""}{row.goalDifference}</td>
               <td className="num"><strong>{row.points}</strong></td>
             </tr>
             );
@@ -138,8 +138,9 @@ export function ProgressionChart({
         <polyline points={line} className="progression-line" vectorEffect="non-scaling-stroke" />
       </svg>
       <figcaption className="small muted">
-        Plassering runde for runde, best {best}. og dårligst {worst}. Regnet ut av
-        rundene hos kilden, ikke av kampene i arkivet.
+        Plassering runde for runde, best {best}. og dårligst {worst}. Den stiplede
+        linja er nedrykksstreken. Regnet ut av rundene hos kilden, ikke av kampene i
+        arkivet.
       </figcaption>
     </figure>
   );

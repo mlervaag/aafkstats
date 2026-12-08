@@ -10,14 +10,64 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10778
+referee: Espen Berntsen
+events:
+  - minute: 59
+    type: goal
+    team: away
+    player: Mame Biram Diouf
+  - minute: 63
+    type: goal
+    team: away
+    player: Magne Hoseth
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Fredrik Carlsen
+      - Amund Skiri
+      - Johan Arneng
+      - Alexander Mathisen
+      - Tor Hogne Aarøy
+      - Jonathan Parr
+    subs:
+      - Ville Jalasto
+      - Peter Orry Larsen
+      - Diego Silva
+  away:
+    formation: 4-3-3
+    starters:
+      - Jan Kjell Larsen
+      - Kristoffer Paulsen Vatshaug
+      - Marcus Andreasson
+      - Vegard Forren
+      - Knut Olav Rindarøy
+      - Makhtar Thioune
+      - Thomas Holm
+      - Daniel Berg Hestad
+      - Mame Biram Diouf
+      - José Mota
+      - Pape Pate Diouf
+    subs:
+      - Aksel Berget Skjølsvik
+      - Magne Hoseth
+      - Rune Ertsås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/44a8602650e20be897c0797479cc5249?page=19
+    date: 2009-05-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +81,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/7s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/44a8602650e20be897c0797479cc5249?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-05-04, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -10,14 +10,39 @@ competition:
 home:
   clubId: orn-horten
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 344
+referee: Bjarne Hansen
+events:
+  - minute: 8
+    type: goal
+    team: away
+    player: Paulo dos Santos
+  - minute: 12
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
+  - minute: 36
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
+  - minute: 43
+    type: penalty_goal
+    team: home
+    player: Mohammed Idris
+  - minute: 86
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/57e56683f01f413457abd14b5202189a?page=18
+    date: 2001-10-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +56,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/57e56683f01f413457abd14b5202189a?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-10-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

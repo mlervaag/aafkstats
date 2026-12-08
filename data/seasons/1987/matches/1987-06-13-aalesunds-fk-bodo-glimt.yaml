@@ -15,11 +15,58 @@ away:
   clubId: bodo-glimt
   score: 2
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1275
+referee: Egil Nervik
+events:
+  - minute: 43
+    type: goal
+    team: home
+    player: Rune Ulvestad
+  - minute: 48
+    type: goal
+    team: away
+    player: Lars Helbostad
+  - minute: 62
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 78
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 84
+    type: substitution
+    team: home
+    player: Steinar Henden
+    playerOff: Einar Arne Roth
+  - minute: 89
+    type: penalty_goal
+    team: away
+    player: Jahn Ivar Jakobsen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Olav Aarø
+      - Tore Brogstad
+      - Frank Austdal
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Rune Ulvestad
+    subs:
+      - Steinar Henden
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1de2180cf1f22253bd3861c56affb691?page=10
+    date: 1987-06-15
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/24328368141afafe040a7277e388117b?page=8
     date: 1987-06-15
 providers:
   - providerId: fotball-no
@@ -44,13 +91,20 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99041"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/24328368141afafe040a7277e388117b?page=8
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1987-06-15, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1de2180cf1f22253bd3861c56affb691?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1987-06-15, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870615-1de2180cf1f22253bd3861c56affb691
     page: "11"
@@ -61,5 +115,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1275
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99041"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

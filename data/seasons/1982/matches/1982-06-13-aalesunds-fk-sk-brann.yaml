@@ -15,8 +15,27 @@ away:
   clubId: sk-brann
   score: 2
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 3000
+referee: Torbjørn Aas
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Finn Krogh
+  - minute: 35
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 44
+    type: goal
+    team: home
+    player: Stan Williams
+  - minute: 64
+    type: goal
+    team: away
+    player: Geir Austvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8d3978ac24526910bb40b3d5c75b4b85?page=7
@@ -44,13 +63,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99054"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d3978ac24526910bb40b3d5c75b4b85?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1982-06-14, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820614-8d3978ac24526910bb40b3d5c75b4b85
     page: "8"
@@ -61,5 +80,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 3000
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99054"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

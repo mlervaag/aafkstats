@@ -10,14 +10,67 @@ competition:
 home:
   clubId: lillestrom
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: arasen-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 7212
+referee: Kjetil Sælen
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Michael Mifsud
+  - minute: 59
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 81
+    type: goal
+    team: home
+    player: Arild Sundgot
+lineups:
+  home:
+    starters:
+      - Claus Reitmaier
+      - Christoffer Andersson
+      - Frode Kippe
+      - Pål Steffen Andresen
+      - Anders Rambekk
+      - Espen Søgård
+      - Kasey Wehrman
+      - Arild Sundgot
+      - Robert Koren
+      - Magnus Powell
+      - Michael Mifsud
+    subs:
+      - Pål Strand
+      - Magnus Myklebust
+      - Johan Petter Winsnes
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Haraldur Gudmundsson
+      - Peter Werni
+      - Marius Aam
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Abdoulaye M'Baye
+    subs:
+      - Tor Hogne Aarøy
+      - Paulo dos Santos
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e4860d934db700ffe4fa74c9e281a75a?page=16
+    date: 2005-06-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +84,63 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e4860d934db700ffe4fa74c9e281a75a?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-06-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e4860d934db700ffe4fa74c9e281a75a?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2005-06-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4151221af89925007c46e3a6fa7efa36?page=21
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Romerikes Blad 2005-06-13, side 22, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Sundgots andre mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[2].minute
+    values:
+      - value: 82
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 81
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 13. juni 2005, side 17.
+      - value: 81
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Romerikes Blad 13. juni 2005, side 22.
+    resolved: true
+    chosen: 81
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Romerikes Blad har 81. minutt, RSSSF 82.
+    locked: false
+    note: Sunnmørsposten og Romerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-06-12-lillestrom-aalesunds-fk

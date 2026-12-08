@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { parseArchiveYaml as parseYaml } from "../yaml.js";
 import { loadArchive, repoRoot } from "../load.js";
-import type { SourceResult } from "../source-result.js";
+import type { SourceResult, WithdrawnSourceResult } from "../source-result.js";
 import { sourceClaimLineageManifest } from "./source-claim-lineage.js";
 import {
   buildSourceClaimIndex,
@@ -65,6 +65,14 @@ export interface DiscoveryClosureEntry {
     status: "published" | "resolved" | "unresolved" | "none";
     caseIds: string[];
   };
+  /**
+   * Satt når påstanden er trukket fra kilden. Oppføringen står igjen fordi
+   * hypotesen og kandidatene i loggene ble laget for den, og avsluttes som
+   * `rejected_source_mismatch`.
+   */
+  withdrawn?: { withdrawnAt: string; reason: string };
+  /** Hypotesen gjaldt det påstanden sa før den ble rettet. */
+  corrected?: { correctedAt: string; reason: string };
   workflowStatus: DiscoveryWorkflowStatus;
   terminalStatus: DiscoveryTerminalStatus | null;
 }
@@ -159,7 +167,7 @@ function sourceReference(raw: unknown, fallbackSeason?: number): {
   };
 }
 
-function samePayload(claim: SourceResult, ref: NonNullable<ReturnType<typeof sourceReference>>): boolean {
+function samePayload(claim: Pick<SourceResult, "opponent" | "aafkGoals" | "opponentGoals">, ref: NonNullable<ReturnType<typeof sourceReference>>): boolean {
   if (ref.opponent && claim.opponent !== ref.opponent) return false;
   if (ref.score && (claim.aafkGoals !== ref.score.aafk || claim.opponentGoals !== ref.score.opponent)) return false;
   return true;
@@ -168,13 +176,31 @@ function samePayload(claim: SourceResult, ref: NonNullable<ReturnType<typeof sou
 function resolveReference(
   ref: NonNullable<ReturnType<typeof sourceReference>>,
   index: SourceClaimIndex,
-): { claim?: SourceResult; ambiguity?: string; orphan?: string } {
+): { claim?: SourceResult; withdrawn?: WithdrawnSourceResult; corrected?: boolean; ambiguity?: string; orphan?: string } {
   const hypothesisId = `${ref.sourceId}#${ref.season}-${String(ref.no).padStart(3, "0")}`;
   const resolved = resolveLegacyHypothesisId(hypothesisId, index);
+  if (resolved.status === "withdrawn") {
+    return samePayload(resolved.withdrawn, ref)
+      ? { withdrawn: resolved.withdrawn }
+      : { ambiguity: `${hypothesisId}: source-result-payload matcher ikke den trukne påstanden ved koordinaten` };
+  }
   if (resolved.status === "exact_current" || resolved.status === "superseded_coordinate_alias") {
-    return samePayload(resolved.claim, ref)
-      ? { claim: resolved.claim }
-      : { ambiguity: `${hypothesisId}: source-result-payload matcher ikke claim ved koordinaten` };
+    const claim = resolved.claim;
+    if (samePayload(claim, ref)) return { claim };
+    // Raden er rettet etter at hypotesen ble laget. Hypotesen gjaldt det gamle
+    // resultatet, som ikke sto i kilden, og behandles som en trukket påstand.
+    const earlier = claim.corrections?.find((correction) => samePayload({ opponent: claim.opponent, aafkGoals: correction.aafkGoals, opponentGoals: correction.opponentGoals }, ref));
+    if (earlier) {
+      return {
+        corrected: true,
+        withdrawn: {
+          id: claim.id, claimId: claim.claimId, sourceId: claim.sourceId, season: claim.season, no: currentNo(claim), page: claim.page,
+          opponent: claim.opponent, aafkGoals: earlier.aafkGoals, opponentGoals: earlier.opponentGoals,
+          withdrawnAt: earlier.correctedAt, reason: earlier.reason,
+        },
+      };
+    }
+    return { ambiguity: `${hypothesisId}: source-result-payload matcher ikke claim ved koordinaten` };
   }
   if (resolved.status === "ambiguous_reused_coordinate") {
     const candidates = [resolved.currentClaim, ...resolved.historicalClaims]
@@ -188,6 +214,13 @@ function resolveReference(
 
 function currentNo(claim: SourceResult): number {
   return Number.parseInt(claim.id.slice(-3), 10);
+}
+
+/** Hvorfor hypotesen ikke lenger gjelder: påstanden er trukket, eller raden er rettet. */
+function goneMarker(gone: WithdrawnSourceResult, corrected: boolean): Pick<DiscoveryClosureEntry, "withdrawn" | "corrected"> {
+  return corrected
+    ? { corrected: { correctedAt: gone.withdrawnAt, reason: gone.reason } }
+    : { withdrawn: { withdrawnAt: gone.withdrawnAt, reason: gone.reason } };
 }
 
 function candidateSummary(raw: JsonRecord): DiscoveryClosureEntry["retrieval"]["bestCandidate"] {
@@ -208,6 +241,8 @@ function terminalFor(entry: Omit<DiscoveryClosureEntry, "workflowStatus" | "term
   workflowStatus: DiscoveryWorkflowStatus;
   terminalStatus: DiscoveryTerminalStatus | null;
 } {
+  // Påstanden står ikke i kilden. Da er det ingenting å lete etter i avisene.
+  if (entry.withdrawn || entry.corrected) return { workflowStatus: "rejected_source_mismatch", terminalStatus: "rejected_source_mismatch" };
   if (entry.canonical.status === "canonicalized") return { workflowStatus: "canonicalized", terminalStatus: "canonicalized" };
   if (entry.canonical.status === "existing_match") return { workflowStatus: "matched_existing_canonical", terminalStatus: "matched_existing_canonical" };
   if (!entry.retrieval.hasCandidates) return { workflowStatus: "no_candidate", terminalStatus: "no_candidate" };
@@ -279,17 +314,16 @@ export async function buildDiscoveryClosureStatus(root = repoRoot()): Promise<Di
     const hypothesisSeason = integer(hypothesis.season);
     const refs = list(hypothesis.sourceResults).map((item) => sourceReference(item, hypothesisSeason)).filter((ref): ref is NonNullable<typeof ref> => ref !== null);
     const resolvedClaims: SourceResult[] = [];
+    const withdrawnClaims: WithdrawnSourceResult[] = [];
+    const correctedClaimIds = new Set<string>();
     for (const ref of refs) {
       const resolution = resolveReference(ref, index);
+      if (resolution.corrected && resolution.withdrawn) correctedClaimIds.add(resolution.withdrawn.claimId);
       if (resolution.claim && !resolvedClaims.some((claim) => claim.claimId === resolution.claim?.claimId)) resolvedClaims.push(resolution.claim);
+      if (resolution.withdrawn && !withdrawnClaims.some((claim) => claim.claimId === resolution.withdrawn?.claimId)) withdrawnClaims.push(resolution.withdrawn);
       if (resolution.ambiguity) ambiguousInternalState.push(resolution.ambiguity);
       if (resolution.orphan) orphanDiscoveryReferences.push(resolution.orphan);
     }
-    if (resolvedClaims.length === 0) continue;
-
-    const matchedRef = sourceReference(record(visualCase?.matchedSourceResult), integer(visualCase?.season) ?? hypothesisSeason);
-    const matchedClaim = matchedRef ? resolveReference(matchedRef, index).claim : undefined;
-    const primary = matchedClaim ?? resolvedClaims[0]!;
     const candidates = list(hypothesis.candidates);
     const activeCandidate = list(visualCase?.reviewedCandidates)[0];
     const actualVisualSource = record(activeCandidate?.actualVisualSource);
@@ -297,6 +331,50 @@ export async function buildDiscoveryClosureStatus(root = repoRoot()): Promise<Di
     const status = text(visualCase?.reviewStatus);
     const belongsToTrueVisualPipeline = status === "visually_reviewed_pilot" || status === "visually_reviewed_wave_2";
     const basis = belongsToTrueVisualPipeline ? "true_visual_review" as const : "none" as const;
+
+    // Hypotesen bygde bare på påstander som siden er trukket. Den blir stående
+    // i universet, så tallene fra PR198 går opp, men den er avsluttet.
+    if (resolvedClaims.length === 0) {
+      const first = withdrawnClaims[0];
+      if (!first) continue;
+      const baseEntry = {
+        sourceClaimId: first.claimId,
+        relatedSourceClaimIds: withdrawnClaims.slice(1).map((claim) => claim.claimId).sort(),
+        sourceId: first.sourceId,
+        currentCoordinate: { season: first.season, no: first.no, hypothesisId: `${first.sourceId}#${first.id}` },
+        legacyHypothesisIds: [hypothesisId],
+        discoveryOrigins: ["pr198_wide_retrieval", ...(status === "visually_reviewed_pilot" ? ["pr199_pilot"] : []), ...(wave2Ids.has(hypothesisId) ? ["pr201_wave2"] : [])],
+        reviewUnitId: text(record(hypothesis.siblingGroup).id) ?? hypothesisId,
+        retrieval: {
+          hasCandidates: candidates.length > 0,
+          candidateCount: candidates.length,
+          candidatePriority: (text(record(candidates[0]?.retrieval).machinePriority) ?? (candidates.length ? "low" : "uncovered")) as DiscoveryClosureEntry["retrieval"]["candidatePriority"],
+          bestCandidate: candidates[0] ? candidateSummary(candidates[0]) : null,
+        },
+        selection: (status === "visually_reviewed_pilot" ? "pilot" : wave2Ids.has(hypothesisId) ? "wave2" : "final_remaining") as DiscoveryClosureEntry["selection"],
+        review: {
+          // En gjennomgang av en påstand som ikke sto i kilden, gjelder ikke lenger.
+          status: belongsToTrueVisualPipeline ? "superseded_review" as const : "never_reviewed" as const,
+          basis,
+          validity: "not_applicable" as const,
+          sourceCoordinateAtReview: null,
+          actualVisualSource: actualPageUrl ?? null,
+          claimResolution: text(visualCase?.claimResolution) ?? null,
+          canonicalEligibility: text(visualCase?.canonicalEligibility) ?? null,
+        },
+        canonical: { status: "not_canonicalized" as const, matchId: null },
+        community: { status: "none" as const, caseIds: [] },
+        ...goneMarker(first, correctedClaimIds.has(first.claimId)),
+      };
+      const entry: DiscoveryClosureEntry = { ...baseEntry, ...terminalFor(baseEntry) };
+      entries.push(entry);
+      for (const claimId of [entry.sourceClaimId, ...entry.relatedSourceClaimIds]) claimToEntry.set(claimId, entry);
+      continue;
+    }
+
+    const matchedRef = sourceReference(record(visualCase?.matchedSourceResult), integer(visualCase?.season) ?? hypothesisSeason);
+    const matchedClaim = matchedRef ? resolveReference(matchedRef, index).claim : undefined;
+    const primary = matchedClaim ?? resolvedClaims[0]!;
     let reviewValidity: ReviewValidityOutcome | "not_applicable" = "not_applicable";
     let sourceCoordinateAtReview: { season: number; no: number } | null = null;
     let reviewStatus: DiscoveryClosureEntry["review"]["status"] = "never_reviewed";
@@ -360,15 +438,47 @@ export async function buildDiscoveryClosureStatus(root = repoRoot()): Promise<Di
     const resolution = resolveReference(ref, index);
     if (resolution.ambiguity) ambiguousInternalState.push(resolution.ambiguity);
     if (resolution.orphan) orphanDiscoveryReferences.push(resolution.orphan);
-    const claim = resolution.claim;
-    if (!claim) continue;
     const legacyReviewed = aiCandidateIds.has(candidateId);
-    const existing = claimToEntry.get(claim.claimId);
+    const subjectClaimId = resolution.claim?.claimId ?? resolution.withdrawn?.claimId;
+    const existing = subjectClaimId ? claimToEntry.get(subjectClaimId) : undefined;
     if (existing) {
       if (!existing.discoveryOrigins.includes("legacy_community_queue")) existing.discoveryOrigins.push("legacy_community_queue");
       if (legacyReviewed && !existing.discoveryOrigins.includes("legacy_ai_review")) existing.discoveryOrigins.push("legacy_ai_review");
       continue;
     }
+    if (resolution.withdrawn) {
+      // Kandidaten ble laget for en påstand som siden er trukket.
+      const gone = resolution.withdrawn;
+      const baseEntry = {
+        sourceClaimId: gone.claimId,
+        relatedSourceClaimIds: [],
+        sourceId: gone.sourceId,
+        currentCoordinate: { season: gone.season, no: gone.no, hypothesisId: `${gone.sourceId}#${gone.id}` },
+        legacyHypothesisIds: [`${gone.sourceId}#${gone.id}`],
+        discoveryOrigins: ["legacy_community_queue", ...(legacyReviewed ? ["legacy_ai_review"] : [])],
+        reviewUnitId: `legacy:${gone.claimId}`,
+        retrieval: { hasCandidates: true, candidateCount: 1, candidatePriority: "low" as const, bestCandidate: candidateSummary(candidate) },
+        selection: "none" as const,
+        review: {
+          status: legacyReviewed ? "superseded_review" as const : "never_reviewed" as const,
+          basis: legacyReviewed ? "legacy_ai_review" as const : "none" as const,
+          validity: "not_applicable" as const,
+          sourceCoordinateAtReview: null,
+          actualVisualSource: null,
+          claimResolution: null,
+          canonicalEligibility: null,
+        },
+        canonical: { status: "not_canonicalized" as const, matchId: null },
+        community: { status: "none" as const, caseIds: [] },
+        ...goneMarker(gone, resolution.corrected === true),
+      };
+      const entry: DiscoveryClosureEntry = { ...baseEntry, ...terminalFor(baseEntry) };
+      entries.push(entry);
+      claimToEntry.set(entry.sourceClaimId, entry);
+      continue;
+    }
+    const claim = resolution.claim;
+    if (!claim) continue;
     const publication = text(record(candidate.publication).status);
     const bestCandidate = candidateSummary(candidate);
     const baseEntry = {

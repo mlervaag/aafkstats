@@ -10,14 +10,67 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: lillestrom
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4179
+referee: Kjell Alseth
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 34
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 54
+    type: goal
+    team: away
+    player: Magnus Powell
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Adam Skumawitz
+      - Fredrik Klock
+  away:
+    formation: 4-5-1
+    starters:
+      - Emille Baron
+      - Pål Steffen Andresen
+      - Frode Kippe
+      - Torgeir Bjarmann
+      - Gunnar Halle
+      - Stian Berget
+      - Johan Petter Winsnes
+      - Gylfi Einarsson
+      - Espen Søgård
+      - Pål Strand
+      - Arild Sundgot
+    subs:
+      - Magnus Powell
+      - Petter Werni
+      - Petter Belsvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4cc62148f3b53c286f545e79906d745b?page=16
+    date: 2003-09-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +84,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/22s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4cc62148f3b53c286f545e79906d745b?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-09-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

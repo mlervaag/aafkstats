@@ -10,14 +10,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: fredrikstad
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1200
+referee: Arild Haugstad
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Rune Sunde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Ingolf Røren
+      - Sture Fladmark
+      - Roger Hauknes
+      - Petter Hagen
+      - Frank Austdal
+      - Rune Sunde
+    subs:
+      - Frank Dyb-Sandnes
+      - Gunnar Engeseth
+  away:
+    starters:
+      - Roar Hagen
+      - Geir Johansen
+      - Ståle Gundrosen
+      - Tore Pedersen
+      - Stig Lindahl
+      - Sander Solberg
+      - Espen Engebretsen
+      - Frode Hauge
+      - Lars Jensen
+      - Glenn Holm
+      - Morten Hanssen
+    subs:
+      - Rene Karstensen
+      - Morten Vedahl
+externalReports:
+  - publisher: Fredriksstad Blad
+    url: https://www.nb.no/items/6cfdb82fe8f2a85c644978794759a184?page=16
+    date: 1989-07-10
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/354d118cd2bfd087385e0c49a651fe3b?page=10
+    date: 1989-07-10
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83052&underside=kamper
@@ -36,15 +82,47 @@ providers:
     url: https://www.nb.no/items/ec3886cddcbf61521fe6647c1eaf2c88?page=17
     retrievedAt: 2026-08-24
     fields: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99064"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cfdb82fe8f2a85c644978794759a184?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Fredriksstad Blad 1989-07-10, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/354d118cd2bfd087385e0c49a651fe3b?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-07-10, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19890708-ec3886cddcbf61521fe6647c1eaf2c88
     page: "18"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts:
+  - field: attendance
+    values:
+      - value: 1200
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/6cfdb82fe8f2a85c644978794759a184?page=16
+      - value: 1000
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/354d118cd2bfd087385e0c49a651fe3b?page=10"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases:
+  fotball-no: "99064"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

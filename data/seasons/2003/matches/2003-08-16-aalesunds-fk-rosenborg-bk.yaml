@@ -10,14 +10,65 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: rosenborg-bk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 8071
+referee: Jonny Ditlefsen
+events:
+  - minute: 28
+    type: goal
+    team: away
+    player: Azar Karadas
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: away
+    player: Øyvind Storflor
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Øyvind Gjerde
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Erlend Holm
+      - Nils Ottar Sandø
+      - Rune Johansen
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Christer Basma
+      - Erik Hoftun
+      - Vidar Riseth
+      - Ståle Stensaas
+      - Roar Strand
+      - Ørjan Berg
+      - Fredrik Winsnes
+      - Azar Karadas
+      - Frode Johnsen
+      - Harald Martin Brattbakk
+    subs:
+      - Jan Gunnar Solli
+      - Øyvind Storflor
+      - Odd Inge Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9affda2b55727d5907b08f43bb8d9993?page=14
+    date: 2003-08-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +82,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/17s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9affda2b55727d5907b08f43bb8d9993?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-08-18, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

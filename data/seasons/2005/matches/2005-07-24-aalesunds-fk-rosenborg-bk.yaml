@@ -10,14 +10,66 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: rosenborg-bk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10885
+referee: Per Ivar Staberg
+events:
+  - minute: 4
+    type: own_goal
+    team: home
+    player: Alejandro Lago
+  - minute: 40
+    type: goal
+    team: away
+    player: Thorstein Helstad
+  - minute: 52
+    type: goal
+    team: home
+    player: Haraldur Gudmundsson
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Christian Steen
+      - Gustave Bahoken
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Morten Moldskred
+      - Paulo dos Santos
+      - Lasse Olsen
+    subs:
+      - Erlend Holm
+      - Tor Hogne Aarøy
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Christer Basma
+      - Vidar Riseth
+      - Alejandro Lago
+      - Mikael Dorsin
+      - Roar Strand
+      - Jan Gunnar Solli
+      - Sebastian Eguren
+      - Alexander Ødegaard
+      - Thorstein Helstad
+      - Øyvind Storflor
+    subs:
+      - Daniel Braaten
+      - Fredrik Winsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3c9d3f46878da780fdcacdc5de5f5786?page=14
+    date: 2005-07-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +83,54 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/14s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3c9d3f46878da780fdcacdc5de5f5786?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-07-25, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e52c9ee1bfc1caa8998ecbd9776968e1?page=30
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om tilskuertall; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 10885
+        providerId: rsssf
+      - value: 17061
+        providerId: wikipedia
+      - value: 10885
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2005-07-25, side 31, resultatboks lest med OCR: https://www.nb.no/items/e52c9ee1bfc1caa8998ecbd9776968e1?page=30"
+    resolved: true
+    chosen: 10885
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2005-07-25, side 31, oppgir 10885, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2005-premier-2005-07-24-aalesunds-fk-rosenborg

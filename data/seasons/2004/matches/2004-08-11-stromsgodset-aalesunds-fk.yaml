@@ -10,14 +10,99 @@ competition:
 home:
   clubId: stromsgodset
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1950
+referee: Stig Rune Krokdal
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Eldar Hadzimehmedovic
+  - minute: 17
+    type: goal
+    team: away
+    player: Paulo dos Santos
+  - minute: 34
+    type: goal
+    team: home
+    player: Thomas Kolbjørnsen
+  - minute: 39
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 53
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 58
+    type: substitution
+    team: home
+    player: Vegard Dokken
+    playerOff: Eldar Hadzimehmedovic
+  - minute: 59
+    type: own_goal
+    team: away
+    player: Amir Sharif
+  - minute: 65
+    type: substitution
+    team: home
+    player: Peter Lindau
+    playerOff: Thomas Kolbjørnsen
+  - minute: 68
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Herman Ekeberg
+  - minute: 85
+    type: substitution
+    team: away
+    player: Jonny Hansen
+    playerOff: Erlend Holm
+lineups:
+  home:
+    starters:
+      - Thomas André Ødegaard
+      - Lars Granaas
+      - Kenneth Karlsen
+      - Boureima Ouattara
+      - Lars Erik Martinsen
+      - Thomas Kolbjørnsen
+      - Amir Sharif
+      - Robert Holmen
+      - Rune Hagen
+      - Eldar Hadzimehmedovic
+      - Kim Larsen
+    subs:
+      - Peter Lindau
+      - Petter Larsen
+      - Vegard Dokken
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Paulo dos Santos
+      - Eirik Hoseth
+    subs:
+      - Frode Fagermo
+      - Jonny Hansen
+      - Marius Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/37c6842df7ea011420cc3a9d8cbdcce7?page=21
+    date: 2004-08-12
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +116,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/37c6842df7ea011420cc3a9d8cbdcce7?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-08-12, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

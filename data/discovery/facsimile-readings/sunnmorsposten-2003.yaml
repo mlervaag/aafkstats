@@ -1,0 +1,1014 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2003.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2003.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Amund R. Skiri: Amund Skiri
+  Bjørn E. Melland: Bjørn Erik Melland
+  Hermann Ekeberg: Herman Ekeberg
+  Johnny Hansen: Jonny Hansen
+  Nils Ottar Sandøy: Nils Ottar Sandø
+  Paulo Dos Santos: Paulo dos Santos
+  Knut D. Lillebakk: Knut Dørum Lillebakk
+  Frank Maathiesen: Frank Mathiesen
+  Erik Hoseth: Eirik Hoseth
+  Kristen Vikmæe: Kristen Viikmäe
+  Harald M. Brattbakk: Harald Martin Brattbakk
+  Brede P. Hangeland: Brede Paulsen Hangeland
+  Thomaz Sokolowski: Tomasz Sokolowski
+  Fredrik L. Klock: Fredrik Klock
+  Alexander Ødegård: Alexander Ødegaard
+readings:
+  - matchId: 2003-04-13-aalesunds-fk-tromso
+    issueId: "db760225ee4f059caefbd10fa38218b1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030414_121_88_1
+    issued: 2003-04-14
+    page: 19
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 8713
+    referee: Rune Pedersen
+    refereeClub: Sprint-Jeløy
+    events:
+      - { minute: 13, type: goal, team: away, player: Morten Gamst Pedersen }
+      - { minute: 40, type: goal, team: home, player: Christian Steen }
+      - { minute: 47, type: goal, team: home, player: Amund Skiri }
+      - { minute: 61, type: goal, team: away, player: Peter Kovacs }
+      - { minute: 65, type: penalty_goal, team: away, player: Morten Gamst Pedersen }
+      - { type: yellow_card, team: home, player: Marius Aam }
+      - { type: yellow_card, team: away, player: Thomas Hafstad }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Amund Skiri, Christian Steen, Øyvind Gjerde, Marius Aam, Frode Fagermo, Trond Fredriksen, Erlend Holm, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 71, replaced: Erlend Holm }
+          - { player: Jonny Hansen, minute: 73, replaced: Marius Aam }
+          - { player: Rune Johansen, minute: 84, replaced: Trond Fredriksen }
+      - team: away
+        formation: 4-3-3
+        starters: [Thomas Tøllefsen, Steinar Nilsen, Arne Vidar Moen, Mika Koppinen, Hans Åge Yndestad, Thomas Hafstad, Roar Christensen, Bjørn Johansen, Ole Andreas Nilsen, Peter Kovacs, Morten Gamst Pedersen]
+        substitutes:
+          - { player: Morten Pedersen, minute: 90, replaced: Ole Andreas Nilsen }
+  - matchId: 2003-04-21-valerenga-aalesunds-fk
+    issueId: "7acb6cca6f3ec7068f44ab739cbe4101"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030422_121_92_1
+    issued: 2003-04-22
+    page: 19
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Ullevaal stadion
+    attendance: 7971
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 25, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 62, type: goal, team: home, player: Pa-Modou Kah }
+      - { minute: 68, type: goal, team: home, player: Kristen Viikmäe }
+      - { minute: 82, type: goal, team: home, player: David Hanssen }
+      - { type: yellow_card, team: home, player: David Hanssen }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Marius Aam }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Øyvind Bolthof, Ronny Døhli, Andreas Augustsson, Kjetil Wæhler, Tom Henning Hovi, Freddy dos Santos, Kjetil Rekdal, Pa-Modou Kah, David Hanssen, Tobias Grahn, Morten Berre]
+        substitutes:
+          - { player: Kristen Viikmäe, minute: 46, replaced: Tobias Grahn }
+          - { player: Jonas Krogstad, minute: 67, replaced: Morten Berre }
+          - { player: Stian Ohr, minute: 86, replaced: Freddy dos Santos }
+      - team: away
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Amund Skiri, Christian Steen, Øyvind Gjerde, Marius Aam, Trond Fredriksen, Frode Fagermo, Morten Moldskred, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 61, replaced: Marius Aam }
+          - { player: Jonny Hansen, minute: 67, replaced: Eirik Hoseth }
+          - { player: Erlend Holm, replaced: Frode Fagermo }
+    note: Spillerbørsen oppgir spilletiden til AaFKs innbyttere («spilte 29 minutter for Aam»). Minuttet er regnet som 90 minus spilletiden. Holm «spilte sluttminuttene» og står uten minutt. Avisa skriver «Kristen Vikmæe».
+  - matchId: 2003-04-26-aalesunds-fk-sk-brann
+    issueId: "c57fe873eafbac8924e773c4d417173b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030428_121_97_1
+    issued: 2003-04-28
+    page: 17
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 6627
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 2, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 9, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 33, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 69, type: goal, team: away, player: Jan Tore Ophaug }
+      - { minute: 85, type: penalty_goal, team: away, player: Erlend Hanstveit }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: away, player: Alex Valencia }
+      - { type: yellow_card, team: away, player: Jan Tore Ophaug }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Amund Skiri, Christian Steen, Øyvind Gjerde, Joakim Austnes, Trond Fredriksen, Frode Fagermo, Morten Moldskred, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Erlend Holm, minute: 69, replaced: Morten Moldskred }
+          - { player: Marius Aam, minute: 87, replaced: Øyvind Gjerde }
+      - team: away
+        formation: 4-2-3-1
+        starters: [Ivar Rønningen, Martin Knudsen, Jan Tore Ophaug, Roy Wassberg, Erlend Hanstveit, Joachim Walltin, Tommy Knarvik, Alex Valencia, Seyi Olofinjana, Petter Furuseth Olsen, Thomas Lund]
+        substitutes:
+          - { player: Runar Normann, minute: 46, replaced: Petter Furuseth Olsen }
+          - { player: Robbie Winters, minute: 65, replaced: Thomas Lund }
+          - { player: Kenneth Storvik, minute: 79, replaced: Tommy Knarvik }
+  - matchId: 2003-05-04-rosenborg-bk-aalesunds-fk
+    issueId: "0ab81b58ccd88c72f2dbcf515d5524cb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030505_121_102_1
+    issued: 2003-05-05
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Lerkendal stadion
+    attendance: 16004
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 30, type: goal, team: home, player: Frode Johnsen }
+      - { type: yellow_card, team: home, player: Janne Saarinen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Espen Johnsen, Christer Basma, Erik Hoftun, Vidar Riseth, Janne Saarinen, Frode Johnsen, Fredrik Winsnes, Ørjan Berg, Christer George, Azar Karadas, Harald M. Brattbakk]
+        substitutes:
+          - { player: Ståle Stensaas, minute: 55, replaced: Janne Saarinen }
+          - { player: Roar Strand, minute: 87, replaced: Christer George }
+      - team: away
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Amund Skiri, Christian Steen, Øyvind Gjerde, Morten Moldskred, Frode Fagermo, Trond Fredriksen, Erlend Holm, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Marius Aam, minute: 87, replaced: Morten Moldskred }
+          - { player: Jonny Hansen, minute: 87, replaced: Joakim Austnes }
+          - { player: Eirik Hoseth, minute: 87, replaced: Erlend Holm }
+  - matchId: 2003-05-07-haramsoy-nordoy-aalesunds-fk
+    issueId: "ac4d4d7a1e53070ad90c86cc7501b71b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030508_121_105_1
+    issued: 2003-05-08
+    page: 22
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nordøy stadion
+    attendance: 556
+    referee: Helge Roar Åndal
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 81, type: goal, team: away, player: Joakim Austnes }
+      - { minute: 89, type: goal, team: away, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Jan Egil Ulla }
+      - { type: yellow_card, team: home, player: Håkon Sæterøy }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Fredrik Klock, Øyvind Gjerde, Rune Johansen, Frode Fagermo, Trond Fredriksen, Jonny Hansen, Eirik Hoseth, Morten Moldskred]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 46, replaced: Herman Ekeberg }
+          - { player: Joakim Austnes, minute: 46, replaced: Morten Moldskred }
+          - { player: Nils Ottar Sandø, minute: 77, replaced: Jonny Hansen }
+          - { player: Vidar Nogva, minute: 90, replaced: Kim Deinoff }
+    note: Boksen gir bare AaFKs lag. Laget heter «HaNo» i boksen.
+  - matchId: 2003-05-11-lyn-aalesunds-fk
+    issueId: "077697dd265146adff4a5f7fc3d5d22c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030512_121_108_1
+    issued: 2003-05-12
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Ullevaal stadion
+    attendance: 3061
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 13, type: goal, team: away, player: Christian Steen }
+      - { minute: 43, type: goal, team: home, player: Jan Derek Sørensen }
+      - { minute: 45, type: goal, team: home, player: Helgi Sigurdsson }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Thomas André Ødegaard, Frode Hansen, Tommy Berntsen, Steven Lustü, Yngvar Håkonsen, Jan Derek Sørensen, Jonny Hanssen, Tomasz Sokolowski, Per Egil Swift, Helgi Sigurdsson, Johann Gudmundsson]
+        substitutes:
+          - { player: Jakob Augustsson, minute: 15, replaced: Frode Hansen }
+          - { player: Ole Bjørn Sundgot, minute: 78, replaced: Tomasz Sokolowski }
+      - team: away
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Amund Skiri, Christian Steen, Øyvind Gjerde, Eirik Hoseth, Frode Fagermo, Trond Fredriksen, Erlend Holm, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Morten Moldskred, minute: 68, replaced: Eirik Hoseth }
+          - { player: Jonny Hansen, minute: 68, replaced: Frode Fagermo }
+    note: Hansen «spilte de siste 22 minuttene», regnet som innbytte i 68. minutt.
+  - matchId: 2003-05-16-aalesunds-fk-viking
+    issueId: "d5078d3c3124d373f8046f5e061b140d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030519_121_113_1
+    issued: 2003-05-19
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 6901
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 31, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 47, type: goal, team: away, player: Tom Sanne }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Erik Nevland }
+      - { type: yellow_card, team: away, player: Kristian Sørli }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Frode Fagermo, Trond Fredriksen, Eirik Hoseth, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Morten Moldskred, minute: 72, replaced: Eirik Hoseth }
+          - { player: Marius Aam, minute: 75, replaced: Herman Ekeberg }
+      - team: away
+        formation: 4-4-2
+        starters: [Frode Olsen, Bjørn Dahl, Toni Kuivasto, Brede Paulsen Hangeland, Thomas Pereira, Tom Sanne, Kristian Sørli, Trygve Nygaard, Peter Kopteff, Erik Nevland, Bjørn Berland]
+        substitutes:
+          - { player: Bjarte Lunde Aarsheim, minute: 79, replaced: Bjørn Berland }
+          - { player: Hannes Sigurdsson, minute: 89, replaced: Tom Sanne }
+  - matchId: 2003-05-21-stryn-aalesunds-fk
+    issueId: "6f5ecdee449f1fd747fa77384c20707b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030522_121_116_1
+    issued: 2003-05-22
+    page: 20
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Stryn stadion
+    attendance: 500
+    referee: Sindre Eikrem
+    refereeClub: MSI
+    events:
+      - { minute: 4, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 15, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 50, type: goal, team: away, player: Frode Fagermo }
+      - { minute: 58, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Trond Leirgulen }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Frode Fagermo, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 59, replaced: Herman Ekeberg }
+          - { player: Rune Johansen, minute: 59, replaced: Tor Hogne Aarøy }
+          - { player: Pål Stadsnes, minute: 66, replaced: Eirik Hoseth }
+    note: Boksen gir bare AaFKs lag.
+  - matchId: 2003-05-25-sogndal-aalesunds-fk
+    issueId: "cebac59db746e4f91dfc775ee6cd6f24"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030526_121_119_1
+    issued: 2003-05-26
+    page: 19
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Fosshaugane stadion
+    attendance: 3003
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 27, type: goal, team: home, player: Håvard Flo }
+      - { minute: 52, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Alexander Ødegaard }
+      - { type: yellow_card, team: home, player: Robbie Russel }
+      - { type: yellow_card, team: home, player: Raoul Kouakou }
+      - { type: yellow_card, team: home, player: Rune Buer Johansen }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Terje Skjeldestad, Eirik Hillestad, Raoul Kouakou, Marco Reda, Christian Kalvenes, Kristian Ystaas, Rune Buer Johansen, Robbie Russel, Alexander Ødegaard, Håvard Flo, Tommy Øren]
+        substitutes:
+          - { player: Kjetil Holvik, minute: 58, replaced: Kristian Ystaas }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Frode Fagermo, Trond Fredriksen, Eirik Hoseth, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Marius Aam, minute: 46, replaced: Eirik Hoseth }
+          - { player: Morten Moldskred, minute: 59, replaced: Nils Ottar Sandø }
+    note: Dommer Øvrebø ble erstattet av Roe Vidar Lien, Malmefjorden, fra 75. minutt. Trond Fredriksen brente et straffespark mot slutten. Minuttet står ikke i boksen, så det er ikke ført som hendelse.
+  - matchId: 2003-05-29-aalesunds-fk-odds-ballklubb
+    issueId: "70306736b55420dbb4bfd4940030ed77"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030530_121_122_1
+    issued: 2003-05-30
+    page: 17
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 5500
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 6, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 47, type: goal, team: home, player: Morten Moldskred }
+      - { minute: 63, type: goal, team: away, player: Morten Fevang }
+      - { minute: 88, type: goal, team: away, player: Morten Fevang }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Espen Hoff }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Frode Fagermo, Trond Fredriksen, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Marius Aam, minute: 59, replaced: Joakim Austnes }
+          - { player: Erlend Holm, minute: 69, replaced: Eirik Hoseth }
+      - team: away
+        formation: 4-3-3
+        starters: [Erik Holtan, Alexander Aas, Ronny Deila, Jan-Frode Nordnes, Anders Rambekk, Morten Fevang, Bent Inge Johnsen, Jan Gunnar Solli, Espen Hoff, Sebastian Henriksson, Christian Flindt Bjerg]
+        substitutes:
+          - { player: Edwin van Ankeren, minute: 56, replaced: Bent Inge Johnsen }
+          - { player: Martin Wiig, minute: 77, replaced: Sebastian Henriksson }
+    note: Tilskuertallet er rundet (5.500). Aam «spilte 31 minutter» og Holm «21 minutter», regnet som innbytte i 59. og 69. minutt. Mathiesen reddet et straffespark fra Ronny Deila på overtid. Minuttet står ikke i boksen.
+  - matchId: 2003-06-01-lillestrom-aalesunds-fk
+    issueId: "1802631c505085651036b01a40d965c0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030602_121_124_1
+    issued: 2003-06-02
+    page: 17
+    printed: { home: 1, away: 1 }
+    venue: Åråsen stadion
+    attendance: 5860
+    referee: Per Ivar Staberg
+    refereeClub: Harstad IL
+    events:
+      - { minute: 27, type: goal, team: home, player: Frode Kippe }
+      - { minute: 31, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Gunnar Halle }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Emille Baron, Gunnar Halle, Torgeir Bjarmann, Frode Kippe, Indridi Sigurdsson, Stian Berget, David Vidarsson, Kasey Wehrman, Pål Strand, Magnus Powell, Tom Kristoffersen]
+        substitutes:
+          - { player: Petter Belsvik, minute: 49, replaced: Magnus Powell }
+          - { player: Rikhardur Dadason, minute: 69, replaced: Tom Kristoffersen }
+          - { player: Espen Søgård, minute: 83, replaced: Stian Berget }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Frode Fagermo, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 83, replaced: Joakim Austnes }
+          - { player: Fredrik Klock }
+    note: Boksen trykker pausestillingen som 1–0, men begge målene falt før pause (27. og 31. minutt). Pausestillingen er derfor ikke ført. Klock ble byttet inn i fjerde overtidsminutt, uten at det står hvem han erstattet.
+  - matchId: 2003-06-15-aalesunds-fk-bodo-glimt
+    issueId: "e67e35c03d0701d9b2e3b2ab0fe509f8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030616_121_135_1
+    issued: 2003-06-16
+    page: 17
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 6237
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 16, type: goal, team: away, player: Runar Berg }
+      - { minute: 78, type: goal, team: away, player: Stig Johansen }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: André Hanssen }
+      - { type: yellow_card, team: away, player: Aasmund Bjørkan }
+      - { type: yellow_card, team: away, player: Christian Berg }
+      - { type: yellow_card, team: away, player: Runar Berg }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Frode Fagermo, Trond Fredriksen, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 46, replaced: Joakim Austnes }
+          - { player: Paulo dos Santos, minute: 65, replaced: Frode Fagermo }
+          - { player: Erlend Holm, minute: 72, replaced: Eirik Hoseth }
+      - team: away
+        formation: 4-3-3
+        starters: [Tor Egil Horn, Kristoffer Paulsen, Cato Hansen, Fredrik Kjølner, Håvard Halvorsen, Runar Berg, Olav Råstad, André Hanssen, Aasmund Bjørkan, Stig Johansen, Christian Berg]
+        substitutes:
+          - { player: Vegard Sannes, minute: 58, replaced: Aasmund Bjørkan }
+          - { player: Hans Jørgen Andersen, minute: 88, replaced: Olav Råstad }
+    note: Sandø «spilte 45 minutter» for Austnes, som ble tatt av ved pause. Dos Santos «spilte 25 minutter», regnet som innbytte i 65. minutt.
+  - matchId: 2003-06-22-molde-fk-aalesunds-fk
+    issueId: "df5118dfba79b332cb0e9875fa027ee6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030623_121_141_1
+    issued: 2003-06-23
+    page: 17
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Molde stadion
+    attendance: 11167
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 14, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 15, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 27, type: goal, team: home, player: David Ljung }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Daniel Berg Hestad }
+      - { minute: 90, stoppage: 5, printedMinute: "90+5", type: goal, team: away, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Magne Hoseth }
+      - { type: yellow_card, team: away, player: Christian Steen }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Eddie Gustafsson, Trond Strande, Tobias Carlsson, David Ljung, Bjarni Thorsteinsson, Fredrik Gustafson, Magnus Kihlberg, Daniel Berg Hestad, Thomas Mork, Anders Hasselgård, Magne Hoseth]
+        substitutes:
+          - { player: Bernt Hulsker, minute: 55, replaced: Anders Hasselgård }
+          - { player: Kai Røberg, minute: 75, replaced: Fredrik Gustafson }
+          - { player: Stig Arild Råket, minute: 85, replaced: Trond Strande }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 86, replaced: Joakim Austnes }
+          - { player: Øyvind Gjerde, replaced: Tor Hogne Aarøy }
+    note: Gjerde kom inn «etter 92 minutter», altså i tilleggstid, og står uten minutt.
+  - matchId: 2003-06-25-aalesunds-fk-hodd
+    issueId: "05362f7130d21fbd211acf0c85e71549"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030626_121_144_1
+    issued: 2003-06-26
+    page: 20
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 4, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 2338
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 15, type: goal, team: home, player: Amund Skiri }
+      - { minute: 30, type: goal, team: home, player: Amund Skiri }
+      - { minute: 32, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 41, type: goal, team: away, player: Tommy Sylte }
+      - { minute: 44, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 68, type: penalty_goal, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: away, player: Georg Aursnes }
+      - { type: yellow_card, team: away, player: Cato Eiksund Rogne }
+      - { type: yellow_card, team: away, player: Jan Egil Tryggestad }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Kim Deinoff, Marius Aam, Amund Skiri, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Erlend Holm, Trond Fredriksen, Eirik Hoseth, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Rune Johansen, minute: 46, replaced: Eirik Hoseth }
+          - { player: Frode Fagermo, minute: 62, replaced: Trond Fredriksen }
+          - { player: Jonny Hansen, minute: 73, replaced: Bjørn Erik Melland }
+      - team: away
+        formation: 4-4-2
+        starters: [Lars Ivar Moldskred, Cato Eiksund Rogne, Georg Aursnes, Øyvind Halkjelsvik, Henning Nygård, Sindre Eid, André Nevstad, Tommy Sylte, Jan Egil Tryggestad, Magnus Myklebust, Geir Televik]
+        substitutes:
+          - { player: Mads André Værnes, minute: 46, replaced: Henning Nygård }
+          - { player: Dag Roar Ørsal, minute: 58, replaced: Geir Televik }
+          - { player: Stig Haugland, minute: 87, replaced: Sindre Eid }
+  - matchId: 2003-06-29-aalesunds-fk-stabaek
+    issueId: "801de34fb61292f0780c1618495483d2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030630_121_147_1
+    issued: 2003-06-30
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 6321
+    referee: Stig Rune Krokdal
+    refereeClub: Levanger
+    events:
+      - { minute: 47, type: goal, team: home, player: Christian Steen }
+      - { minute: 66, type: goal, team: away, player: Thomas Finstad }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Tryggvi Gudmundsson }
+      - { type: yellow_card, team: away, player: André Muri }
+      - { type: yellow_card, team: away, player: Martin Andresen }
+      - { type: yellow_card, team: away, player: Christian Michelsen }
+      - { type: yellow_card, team: away, player: Thomas Finstad }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 78, replaced: Joakim Austnes }
+          - { player: Rune Johansen, minute: 87, replaced: Morten Moldskred }
+      - team: away
+        formation: 4-4-2
+        starters: [Jon Knudsen, Tom Stenvoll, Mike Kjølø, André Muri, Inge André Olsen, Christian Michelsen, Martin Andresen, Peter Sand, Tommy Stenersen, Tryggvi Gudmundsson, Branimir Poljac]
+        substitutes:
+          - { player: Thomas Finstad, minute: 63, replaced: Branimir Poljac }
+          - { player: Samir Fazlagic, minute: 82, replaced: Christian Michelsen }
+  - matchId: 2003-07-20-bryne-aalesunds-fk
+    issueId: "c28057bee477a2f3946e1ed71d70064b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030721_121_164_1
+    issued: 2003-07-21
+    page: 15
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bryne stadion
+    attendance: 2407
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 14, type: goal, team: home, player: Pierre Gallo }
+      - { minute: 72, type: goal, team: home, player: Pierre Gallo }
+      - { type: yellow_card, team: home, player: Ville Väisänen }
+    lineups:
+      - team: home
+        starters: [Kenneth Høie, Kenneth Giske, Marcus Andreasson, Marek Lemsalu, Ole Hjelmhaug, Kai Ove Stakkeland, Ragnvald Soma, Pierre Gallo, Trond Bjørnsen, Dejan Pavlovic, Kim Rune Hellesund]
+        substitutes:
+          - { player: Dag Frode Hornseth, minute: 69, replaced: Kim Rune Hellesund }
+          - { player: Ville Väisänen, minute: 82, replaced: Kai Ove Stakkeland }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Fredrik Klock, Amund Skiri, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Frode Fagermo, minute: 46, replaced: Nils Ottar Sandø }
+          - { player: Eirik Hoseth, minute: 58, replaced: Erlend Holm }
+          - { player: Rune Johansen, minute: 78, replaced: Morten Moldskred }
+    note: Boksen har ikke Brynes formasjon. Innbytteren heter «Dag Frode Hornseth» i boksen og «Horntvedt» i referatet. Fagermo kom inn for Sandø etter pause, og Holm gikk ut i 58. Moldskred er den eneste andre som er «byttet ut», så Johansen (inn i 78.) er ført for ham.
+  - matchId: 2003-07-27-tromso-aalesunds-fk
+    issueId: "101a2cef046deddab2497d5c120b669d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030728_121_170_1
+    issued: 2003-07-28
+    page: 15
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Tromsø stadion
+    attendance: 4002
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 47, type: red_card, team: home, player: Peter Kovacs }
+      - { minute: 50, type: goal, team: away, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: home, player: Thomas Hafstad }
+      - { type: yellow_card, team: home, player: Bjørn Johansen }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Knut Borch, Svein Morten Johansen, Steinar Nilsen, Miika Koppinen, Morten Pedersen, Thomas Hafstad, Roar Christensen, Bjørn Johansen, Morten Gamst Pedersen, Ole Martin Årst, Peter Kovacs]
+        substitutes:
+          - { player: Hans Åge Yndestad, minute: 66, replaced: Morten Pedersen }
+          - { player: Arne Vidar Moen, minute: 82, replaced: Svein Morten Johansen }
+          - { player: Ole Andreas Nilsen, minute: 82, replaced: Thomas Hafstad }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Rune Johansen, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Adam Skumawitz]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 65, replaced: Adam Skumawitz }
+          - { player: Frode Fagermo, minute: 71, replaced: Trond Fredriksen }
+    note: Spillerbørsen sier at Hoseth gikk ut i 80. minutt, men har bare to innbyttere («Sum 13 spillere»). Den som erstattet Hoseth, er ikke kjent.
+  - matchId: 2003-08-03-aalesunds-fk-valerenga
+    issueId: "257fbbf3680ce18fb11e6e4d7ba2a142"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030804_121_176_1
+    issued: 2003-08-04
+    page: 15
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 7905
+    referee: Stig Rune Krokdal
+    refereeClub: Levanger
+    events:
+      - { minute: 4, type: goal, team: away, player: Freddy dos Santos }
+      - { minute: 42, type: goal, team: away, player: David Hanssen }
+      - { type: yellow_card, team: home, player: Adam Skumawitz }
+      - { type: yellow_card, team: home, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Tom Henning Hovi }
+      - { type: yellow_card, team: away, player: Kjetil Rekdal }
+      - { type: yellow_card, team: away, player: Kjetil Wæhler }
+      - { type: yellow_card, team: away, player: Pa-Modou Kah }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Rune Johansen, Frode Fagermo, Paulo dos Santos, Erlend Holm, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Adam Skumawitz, minute: 46, replaced: Erlend Holm }
+          - { player: Morten Moldskred, minute: 46, replaced: Rune Johansen }
+          - { player: Nils Ottar Sandø, minute: 71, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-4-2
+        starters: [Øyvind Bolthof, Ronny Døhli, Erik Hagen, Kjetil Wæhler, Tom Henning Hovi, Stian Ohr, Pa-Modou Kah, Kjetil Rekdal, David Hanssen, Freddy dos Santos, Tobias Grahn]
+        substitutes:
+          - { player: Thomas Holm, minute: 67, replaced: Tobias Grahn }
+          - { player: Ardian Gashi, minute: 78, replaced: Freddy dos Santos }
+          - { player: Jonas Krogstad, minute: 85, replaced: Stian Ohr }
+    note: Skumawitz og Moldskred spilte 45 minutter og kom inn ved pause. Sandø «19 minutter», regnet som innbytte i 71. minutt.
+  - matchId: 2003-08-07-stabaek-aalesunds-fk
+    issueId: "5d566bfc2eb9071d13fefcfd1e3718c5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030808_121_180_1
+    issued: 2003-08-08
+    page: 18
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Nadderud
+    attendance: 1688
+    referee: Roy Helge Olsen
+    refereeClub: IK Våg
+    events:
+      - { minute: 22, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 36, type: goal, team: home, player: Tommy Stenersen }
+      - { minute: 45, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 72, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 81, type: goal, team: home, player: Martin Andresen }
+      - { minute: 89, type: goal, team: away, player: Morten Moldskred }
+      - { type: yellow_card, team: home, player: Tom Stenvoll }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Jon Knudsen, Morten M. Skjønsberg, Mike Kjølø, Inge André Olsen, Christian Holter, Tom Stenvoll, Martin Andresen, Tommy Stenersen, Samir Fazlagic, Thomas Finstad, Peter Sand]
+        substitutes:
+          - { player: André Muri, minute: 65, replaced: Tom Stenvoll }
+          - { player: Christian Michelsen, minute: 72, replaced: Christian Holter }
+          - { player: Branimir Poljac, minute: 77, replaced: Thomas Finstad }
+      - team: away
+        formation: 4-4-2
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Rune Johansen, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Morten Moldskred, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 38, replaced: Erlend Holm }
+          - { player: Frode Fagermo, minute: 77, replaced: Rune Johansen }
+          - { player: Fredrik Klock, minute: 90, replaced: Paulo dos Santos }
+  - matchId: 2003-08-10-sk-brann-aalesunds-fk
+    issueId: "589f59771a21c0e2b0fbc1df4db34b97"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030811_121_182_1
+    issued: 2003-08-11
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Brann stadion
+    attendance: 12440
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 19, type: goal, team: home, player: Robbie Winters }
+      - { minute: 48, type: goal, team: home, player: Robbie Winters }
+      - { minute: 74, type: goal, team: home, player: Robbie Winters }
+      - { type: yellow_card, team: home, player: Cato Guntveit }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Ivar Rønningen, Jan Tore Ophaug, Egil Ulfstein, Roy Wassberg, Erlend Hanstveit, Martin Knudsen, Joachim Walltin, Seyi Olofinjana, Raymond Kvisvik, Robbie Winters, Petter Furuseth Olsen]
+        substitutes:
+          - { player: Cato Guntveit, minute: 72, replaced: Martin Knudsen }
+          - { player: Håkon Opdal, minute: 84, replaced: Ivar Rønningen }
+          - { player: Thomas Lund, minute: 87, replaced: Petter Furuseth Olsen }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Rune Johansen, Trond Fredriksen, Paulo dos Santos, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 75, replaced: Eirik Hoseth }
+          - { player: Frode Fagermo, minute: 75, replaced: Rune Johansen }
+          - { player: Marius Aam, minute: 81, replaced: Paulo dos Santos }
+    note: Innbyttene for AaFK er regnet fra spilletiden i spillerbørsen («15 minutter for Hoseth»). Deinoff reddet et straffespark. Minuttet står ikke i boksen.
+  - matchId: 2003-08-16-aalesunds-fk-rosenborg-bk
+    issueId: "9affda2b55727d5907b08f43bb8d9993"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030818_121_188_1
+    issued: 2003-08-18
+    page: 15
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 8071
+    referee: Jonny Ditlefsen
+    refereeClub: Mo IL
+    events:
+      - { minute: 28, type: goal, team: away, player: Azar Karadas }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: away, player: Øyvind Storflor }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Azar Karadas }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Øyvind Gjerde, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Erlend Holm, minute: 46, replaced: Tor Hogne Aarøy }
+          - { player: Nils Ottar Sandø, minute: 67, replaced: Øyvind Gjerde }
+          - { player: Rune Johansen, minute: 78, replaced: Paulo dos Santos }
+      - team: away
+        formation: 4-3-3
+        starters: [Espen Johnsen, Christer Basma, Erik Hoftun, Vidar Riseth, Ståle Stensaas, Roar Strand, Ørjan Berg, Fredrik Winsnes, Azar Karadas, Frode Johnsen, Harald Martin Brattbakk]
+        substitutes:
+          - { player: Jan Gunnar Solli, minute: 46, replaced: Roar Strand }
+          - { player: Øyvind Storflor, minute: 63, replaced: Azar Karadas }
+          - { player: Odd Inge Olsen, minute: 85, replaced: Harald Martin Brattbakk }
+    note: Holm kom inn for Aarøy til andre omgang. Spillerbørsen sier at Moldskred ble felt til straffe, men boksen har ikke noe straffespark.
+  - matchId: 2003-08-24-aalesunds-fk-lyn
+    issueId: "8cffc43973fc8efb82fe2d34db269955"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030825_121_194_1
+    issued: 2003-08-25
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4787
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 51, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 69, type: goal, team: home, player: Adam Skumawitz }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: home, player: Erlend Holm }
+      - { type: yellow_card, team: away, player: Ole Bjørn Sundgot }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Morten Moldskred, Paulo dos Santos, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Adam Skumawitz]
+        substitutes:
+          - { player: Jonny Hansen, minute: 79, replaced: Adam Skumawitz }
+          - { player: Øyvind Gjerde, minute: 84, replaced: Erlend Holm }
+          - { player: Fredrik Klock, replaced: Paulo dos Santos }
+      - team: away
+        formation: 4-5-1
+        starters: [Ali Al-Habsi, Frode Hansen, Kristian Onstad, Tommy Berntsen, Yngvar Håkonsen, Jan Derek Sørensen, Thomas Lagerlöf, Jonny Hanssen, Per Egil Swift, Johann Gudmundsson, Helgi Sigurdsson]
+        substitutes:
+          - { player: Tomasz Sokolowski, minute: 46, replaced: Jan Derek Sørensen }
+          - { player: Ole Bjørn Sundgot, minute: 54, replaced: Johann Gudmundsson }
+          - { player: Jakob Augustsson, minute: 76, replaced: Frode Hansen }
+    note: Gjerde «fikk seks minutter», regnet som innbytte i 84. minutt. Klock kom inn på overtid og står uten minutt.
+  - matchId: 2003-08-27-bodo-glimt-aalesunds-fk
+    issueId: "97d75f0b112479bc257c6e4f7e6aee35"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030828_121_197_1
+    issued: 2003-08-28
+    page: 23
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aspmyra
+    attendance: 4853
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 24, type: goal, team: home, player: André Hanssen }
+      - { minute: 42, type: goal, team: home, player: Christian Berg }
+      - { minute: 85, type: penalty_goal, team: home, player: Runar Berg }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Tor Egil Horn, Kristoffer Paulsen, Cato Hansen, Fredrik Kjølner, Håvard Halvorsen, Runar Berg, Olav Råstad, André Hanssen, Aasmund Bjørkan, Trond Fredrik Ludvigsen, Christian Berg]
+        substitutes:
+          - { player: Vegard Sannes, minute: 46, replaced: André Hanssen }
+          - { player: Per Ivar Steinbakk, minute: 74, replaced: Christian Berg }
+          - { player: Trond Olsen, minute: 87, replaced: Aasmund Bjørkan }
+          - { player: Jonas Kolstad, minute: 90, replaced: Tor Egil Horn }
+      - team: away
+        formation: 4-5-1
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Erlend Holm, Eirik Hoseth, Morten Moldskred]
+        substitutes:
+          - { player: Adam Skumawitz, minute: 42, replaced: Erlend Holm }
+          - { player: Tor Hogne Aarøy, minute: 69, replaced: Eirik Hoseth }
+          - { player: Nils Ottar Sandø, minute: 85, replaced: Frode Fagermo }
+  - matchId: 2003-08-31-viking-aalesunds-fk
+    issueId: "66c35ef776590e14c4a4fb30e142d501"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030901_121_200_1
+    issued: 2003-09-01
+    page: 17
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Stavanger stadion
+    attendance: 5760
+    referee: Stig Rune Krokdal
+    refereeClub: Levanger
+    events:
+      - { minute: 37, type: penalty_goal, team: home, player: André Schei Lindbæk }
+      - { minute: 43, type: goal, team: home, player: Tom Sanne }
+      - { minute: 54, type: red_card, team: away, player: Christian Steen }
+      - { minute: 56, type: second_yellow_card, team: away, player: Paulo dos Santos }
+      - { minute: 77, type: goal, team: home, player: Erik Nevland }
+      - { minute: 90, type: goal, team: home, player: Kristian Sørli }
+      - { type: yellow_card, team: home, player: Bjørn Dahl }
+      - { type: yellow_card, team: home, player: Kristian Sørli }
+      - { type: yellow_card, team: away, player: Adam Skumawitz }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Frode Olsen, Bjørn Dahl, Frode Hansen, Brede Paulsen Hangeland, Thomas Pereira, Tom Sanne, Trygve Nygaard, Bjarte Lunde Aarsheim, Peter Kopteff, Erik Nevland, André Schei Lindbæk]
+        substitutes:
+          - { player: Kristian Sørli, minute: 77, replaced: André Schei Lindbæk }
+          - { player: Hannes Sigurdsson, minute: 82, replaced: Bjørn Dahl }
+          - { player: Kjetil Thulin, minute: 86, replaced: Erik Nevland }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Jonny Hansen, Morten Moldskred, Adam Skumawitz, Eirik Hoseth]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 71, replaced: Morten Moldskred }
+          - { player: Fredrik Klock, minute: 82, replaced: Herman Ekeberg }
+          - { player: Frode Fagermo, minute: 84, replaced: Jonny Hansen }
+  - matchId: 2003-09-14-aalesunds-fk-sogndal
+    issueId: "2d550f2fadb1900cea96479cf77fe2b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030915_121_212_1
+    issued: 2003-09-15
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4088
+    referee: Per Ivar Staberg
+    refereeClub: Harstad IL
+    events:
+      - { minute: 17, type: penalty_goal, team: home, player: Frode Fagermo }
+      - { minute: 24, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 38, type: goal, team: home, player: Fredrik Klock }
+      - { minute: 56, type: red_card, team: away, player: Raoul Kouakou }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Fredrik Klock, Amund Skiri, Bjørn Erik Melland, Morten Moldskred, Trond Fredriksen, Frode Fagermo, Eirik Hoseth, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Adam Skumawitz, minute: 75, replaced: Tor Hogne Aarøy }
+          - { player: Øyvind Gjerde, minute: 87, replaced: Bjørn Erik Melland }
+          - { player: Erlend Holm, minute: 89, replaced: Eirik Hoseth }
+      - team: away
+        formation: 4-3-3
+        starters: [Terje Skjeldestad, Robbie Russel, Raoul Kouakou, Marco Reda, Eirik Hillestad, Kristian Ystaas, Rune Bolseth, Anders Stadheim, Alexander Ødegaard, Håvard Flo, Kurt Heggestad]
+        substitutes:
+          - { player: Kjetil Holvik, minute: 58, replaced: Kurt Heggestad }
+          - { player: Oskar Ørn Hauksson, minute: 76, replaced: Anders Stadheim }
+          - { player: Kim Tangedal, minute: 83, replaced: Alexander Ødegaard }
+    note: Ingen gule kort. Innbytteren for Stadheim står som «Oskar Øm Hauksson» i boksen, lest som Oskar Ørn Hauksson.
+  - matchId: 2003-09-21-odds-ballklubb-aalesunds-fk
+    issueId: "68eb3ca18df24d74238ef317e28d1d30"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030922_121_218_1
+    issued: 2003-09-22
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Odd stadion
+    attendance: 3727
+    referee: Jonny Ditlefsen
+    refereeClub: Mo IL
+    events:
+      - { minute: 20, type: goal, team: home, player: Alexander Aas }
+      - { minute: 39, type: goal, team: home, player: Ronny Deila }
+      - { minute: 76, type: goal, team: home, player: Christian Flindt Bjerg }
+      - { type: yellow_card, team: home, player: Brede Bomhoff }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Erik Holtan, Alexander Aas, Ronny Deila, Jan Frode Nornes, Brede Bomhoff, Christian Flindt Bjerg, Bent Inge Johnsen, Anders Rambekk, Espen Hoff, Martin Wiig, Sebastian Henriksson]
+        substitutes:
+          - { player: Tarjei Dale, minute: 62, replaced: Bent Inge Johnsen }
+          - { player: Espen Ruud, minute: 85, replaced: Brede Bomhoff }
+          - { player: Vegard Lie, minute: 89, replaced: Jan Frode Nornes }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Morten Moldskred, Trond Fredriksen, Frode Fagermo, Erlend Holm, Nils Ottar Sandø, Adam Skumawitz]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 61, replaced: Erlend Holm }
+          - { player: Jonny Hansen, minute: 69, replaced: Adam Skumawitz }
+          - { player: Øyvind Gjerde, minute: 83, replaced: Frode Fagermo }
+  - matchId: 2003-09-28-aalesunds-fk-lillestrom
+    issueId: "4cc62148f3b53c286f545e79906d745b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20030929_121_223_1
+    issued: 2003-09-29
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 4179
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 9, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 34, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 54, type: goal, team: away, player: Magnus Powell }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Johan Petter Winsnes }
+      - { type: yellow_card, team: away, player: Gunnar Halle }
+      - { type: yellow_card, team: away, player: Magnus Powell }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Adam Skumawitz, minute: 81, replaced: Paulo dos Santos }
+          - { player: Fredrik Klock, minute: 90, replaced: Herman Ekeberg }
+      - team: away
+        formation: 4-5-1
+        starters: [Emille Baron, Pål Steffen Andresen, Frode Kippe, Torgeir Bjarmann, Gunnar Halle, Stian Berget, Johan Petter Winsnes, Gylfi Einarsson, Espen Søgård, Pål Strand, Arild Sundgot]
+        substitutes:
+          - { player: Magnus Powell, minute: 41, replaced: Stian Berget }
+          - { player: Petter Werni, minute: 46, replaced: Torgeir Bjarmann }
+          - { player: Petter Belsvik, minute: 83, replaced: Pål Steffen Andresen }
+  - matchId: 2003-10-05-bodo-glimt-aalesunds-fk
+    issueId: "7f0d21270c4403201f661e831624d801"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20031006_121_230_1
+    issued: 2003-10-06
+    page: 17
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 4285
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 69, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 73, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Olav Råstad }
+      - { type: yellow_card, team: home, player: Jan Egil Brekke }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Tor Egil Horn, Kristoffer Paulsen, Håvard Halvorsen, Fredrik Kjølner, Jan Egil Brekke, Runar Berg, Olav Råstad, André Hanssen, Aasmund Bjørkan, Trond Fredrik Ludvigsen, Christian Berg]
+        substitutes:
+          - { player: Trond Olsen, minute: 63, replaced: André Hanssen }
+          - { player: Ville Lehtinen, minute: 73, replaced: Aasmund Bjørkan }
+          - { player: Hans Jørgen Andersen, minute: 83, replaced: Trond Fredrik Ludvigsen }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Eirik Hoseth, Paulo dos Santos, Frode Fagermo, Morten Moldskred, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Erlend Holm, minute: 66, replaced: Nils Ottar Sandø }
+          - { player: Joakim Austnes, minute: 82, replaced: Paulo dos Santos }
+          - { player: Fredrik Klock, minute: 88, replaced: Eirik Hoseth }
+  - matchId: 2003-10-18-aalesunds-fk-molde-fk
+    issueId: "46640099b46a7477c0827416a7a19030"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20031020_121_242_1
+    issued: 2003-10-20
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 9667
+    referee: Terje Hauge
+    refereeClub: Olsvik
+    events:
+      - { minute: 78, type: penalty_goal, team: home, player: Frode Fagermo }
+      - { minute: 90, type: goal, team: away, player: Trond Strande }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Magnus Kihlberg }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Amund Skiri, Christian Steen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Eirik Hoseth, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Joakim Austnes, minute: 63, replaced: Paulo dos Santos }
+          - { player: Adam Skumawitz, minute: 90, replaced: Morten Moldskred }
+          - { player: Fredrik Klock, minute: 90, replaced: Eirik Hoseth }
+      - team: away
+        formation: 4-3-3
+        starters: [Knut Dørum Lillebakk, Trond Strande, Petter Christian Singsaas, David Ljung, Bjarni Thorsteinsson, Daniel Berg Hestad, Magnus Kihlberg, Magne Hoseth, Fredrik Gustafson, Bernt Hulsker, Thomas Mork]
+        substitutes:
+          - { player: Anders Hasselgård, minute: 81, replaced: Magne Hoseth }
+          - { player: Kai Røberg, minute: 81, replaced: Fredrik Gustafson }
+          - { player: Stig Arild Råket, minute: 88, replaced: David Ljung }
+    note: Innbytteren for Ljung står som «Stig A. Råket» i boksen.
+  - matchId: 2003-10-26-stabaek-aalesunds-fk
+    issueId: "944f5bdefa04321724c1545c694518c2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20031027_121_248_1
+    issued: 2003-10-27
+    page: 15
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nadderud stadion
+    attendance: 5231
+    referee: Espen Berntsen
+    refereeClub: Vang
+    events:
+      - { minute: 27, type: goal, team: away, player: Morten Moldskred }
+      - { minute: 57, type: goal, team: home, player: Peter Sand }
+      - { minute: 59, type: goal, team: home, player: Martin Andresen }
+      - { minute: 76, type: goal, team: home, player: Samir Fazlagic }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Jon Knudsen, Inge André Olsen, Mike Kjølø, André Muri, Christian Holter, Stian Ohr, Martin Andresen, Tommy Stenersen, Tom Stenvoll, Thomas Finstad, Peter Sand]
+        substitutes:
+          - { player: Samir Fazlagic, minute: 75, replaced: Tom Stenvoll }
+          - { player: Mads Clausen, minute: 82, replaced: Tommy Stenersen }
+          - { player: Branimir Poljac, minute: 89, replaced: Thomas Finstad }
+      - team: away
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Joakim Austnes, Tor Hogne Aarøy, Morten Moldskred]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 71, replaced: Joakim Austnes }
+          - { player: Rune Johansen, minute: 81, replaced: Paulo dos Santos }
+          - { player: Fredrik Klock, minute: 81, replaced: Herman Ekeberg }
+  - matchId: 2003-11-01-aalesunds-fk-bryne
+    issueId: "2bbf9b59233fee0647164e32f1ee52c8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20031103_121_254_1
+    issued: 2003-11-03
+    page: 15
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 7184
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 35, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 88, type: goal, team: home, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Christian Steen }
+      - { type: yellow_card, team: home, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Ole Hjelmhaug }
+    lineups:
+      - team: home
+        starters: [Kim Deinoff, Herman Ekeberg, Christian Steen, Amund Skiri, Bjørn Erik Melland, Morten Moldskred, Trond Fredriksen, Frode Fagermo, Eirik Hoseth, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Joakim Austnes, minute: 62, replaced: Nils Ottar Sandø }
+          - { player: Fredrik Klock, minute: 82, replaced: Herman Ekeberg }
+          - { player: Adam Skumawitz, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-4-2
+        starters: [Roger Eskeland, Einar Braut, Marcus Andreasson, Marek Lemsalu, Ole Hjelmhaug, Ville Väisänen, Ragnvald Soma, Dejan Pavlovic, Trond Bjørnsen, Kim Rune Hellesund, Dag Frode Hornseth]
+        substitutes:
+          - { player: Lasse Strand, minute: 18, replaced: Dejan Pavlovic }
+          - { player: Paul Anders Holte, minute: 81, replaced: Kim Rune Hellesund }
+    note: Spillerbørsen sier at Austnes spilte 28 minutter og Klock åtte, og minuttene er regnet fra 90. Skumawitz kom inn «tre minutter på overtid», og står uten minutt.

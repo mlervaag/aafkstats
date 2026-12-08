@@ -10,16 +10,64 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 0
 venueId: kramyra-stadion
+neutralVenue: false
 attendance: 11000
-events: []
-externalReports: []
+referee: Terje Hauge
+events:
+  - minute: 77
+    type: penalty_goal
+    team: home
+    player: Frode Fagermo
+  - minute: 90
+    type: goal
+    team: away
+    player: Trond Strande
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Joakim Austnes
+      - Adam Skumawitz
+      - Fredrik Klock
+  away:
+    formation: 4-3-3
+    starters:
+      - Knut Dørum Lillebakk
+      - Trond Strande
+      - Petter Christian Singsaas
+      - David Ljung
+      - Bjarni Thorsteinsson
+      - Daniel Berg Hestad
+      - Magnus Kihlberg
+      - Magne Hoseth
+      - Fredrik Gustafson
+      - Bernt Hulsker
+      - Thomas Mork
+    subs:
+      - Anders Hasselgård
+      - Kai Røberg
+      - Stig Arild Råket
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/46640099b46a7477c0827416a7a19030?page=16
+    date: 2003-10-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -33,9 +81,30 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/24s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/46640099b46a7477c0827416a7a19030?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-10-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
-    fields: [venueId, attendance, home.score, away.score]
+    fields:
+      - venueId
+      - attendance
+      - home.score
+      - away.score
     note: Kilden oppgir tilskuertallet som cirka 11 000.
 confidence: probable
 conflicts: []

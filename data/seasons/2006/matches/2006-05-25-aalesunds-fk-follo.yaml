@@ -10,14 +10,106 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: follo
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 9869
+referee: Petter Kristiansen Toppe
+events:
+  - minute: 31
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 38
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 48
+    type: substitution
+    team: away
+    player: Per-Herman Puck
+    playerOff: Kristian Holm
+  - minute: 70
+    type: substitution
+    team: home
+    player: Dag Roar Ørsal
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 72
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 75
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Lasse Olsen
+  - minute: 75
+    type: substitution
+    team: home
+    player: Joakim Alexandersson
+    playerOff: Peter Werni
+  - minute: 75
+    type: substitution
+    team: away
+    player: Benjamin Dahl Hagen
+    playerOff: Jørgen Røssevold
+  - minute: 75
+    type: substitution
+    team: away
+    player: Shariar Ghaderifar
+    playerOff: Bonaventure Maruti
+  - minute: 84
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 86
+    type: goal
+    team: home
+    player: Joakim Austnes
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Joakim Alexandersson
+  away:
+    formation: 4-5-1
+    starters:
+      - Glenn Arne Hansen
+      - Jon Sundsbø
+      - Johan Nås
+      - Kristian Holm
+      - Kjetil Andreassen
+      - Jørgen Røssevold
+      - Stian Birkeland
+      - Øystein Grini
+      - Kjetil Nilsen
+      - Peter Enckell
+      - Bonaventure Maruti
+    subs:
+      - Per-Herman Puck
+      - Benjamin Dahl Hagen
+      - Shariar Ghaderifar
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c022010ef4a92ebd418af5be43258b21?page=27
+    date: 2006-05-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +123,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d2c41e1e96c30c48f6c34abef7f15c0?page=29
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-26, side 30. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c022010ef4a92ebd418af5be43258b21?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-26, side 28, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

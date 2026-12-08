@@ -19,8 +19,64 @@ extraTime:
   home: 0
   away: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 972
+referee: Helge Roar Åndal
+events:
+  - minute: 92
+    type: goal
+    team: away
+    player: Jonathan Parr
+  - minute: 113
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 114
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 119
+    type: penalty_goal
+    team: home
+    player: Johnny Nerbø
+lineups:
+  home:
+    starters:
+      - Tore Sørheim
+      - Bård Sjøberg
+      - Knut Arne Grimstad
+      - Jan Fredrik Bjørntvedt
+      - Lars Johan Holsvik
+      - Anders Heggen
+      - Johnny Nerbø
+      - Atle Driveklepp
+      - Espen Viddal
+      - Cato Ryste
+      - Kim Bjørge
+    subs:
+      - Kjetil Kalvatn
+      - Vegard Opsahl
+      - Øystein Skare
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Joakim Alexandersson
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Amund Skiri
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+    subs:
+      - Denis Selimovic
+      - Karl Oskar Fjørtoft
+      - Jonatan Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b0207effc7587463944a40c05503462d?page=24
+    date: 2007-06-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Cup.html
@@ -35,10 +91,29 @@ providers:
       - away.score
       - competition.round
       - extraTime
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2007&oldid=152149853
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0207effc7587463944a40c05503462d?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-14, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007
     page: "20"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

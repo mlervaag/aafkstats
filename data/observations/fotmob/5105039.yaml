@@ -1,18 +1,20 @@
 providerId: fotmob
 externalId: "5105039"
 matchId: 2026-10-31-aalesunds-fk-sandefjord
-retrievedAt: 2026-09-05
+retrievedAt: 2026-11-29
 adapter: fotmob@5
-payloadHash: sha256:aa4abf6558e72da1a916d306de2b878191279901c1aec9f17cb372abf16b561b
+payloadHash: sha256:489669cfc8ddf7e98d4c9042bb8e57ba6428c8a325fbd7a6232e5f533447328f
 raw:
   externalId: "5105039"
   date: 2026-10-31
   kickoff: 18:00
-  status: scheduled
+  status: FT
   home: Aalesund
   homeId: "8404"
   away: Sandefjord
   awayId: "8609"
+  homeScore: 3
+  awayScore: 4
   competition: Eliteserien
   competitionId: "59"
   season: 2026
@@ -21,9 +23,11 @@ raw:
 normalized:
   date: 2026-10-31
   kickoff: 18:00
-  status: scheduled
+  status: played
   home.clubId: aalesunds-fk
   away.clubId: sandefjord
+  home.score: 3
+  away.score: 4
   competition.id: eliteserien
   competition.season: 2026
   competition.round: 25
@@ -35,5 +39,7 @@ fields:
   - competition
   - home.clubId
   - away.clubId
+  - home.score
+  - away.score
   - competition.round
 warnings: []

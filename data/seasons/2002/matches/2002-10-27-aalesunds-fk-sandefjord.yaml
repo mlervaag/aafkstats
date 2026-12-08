@@ -10,15 +10,80 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: sandefjord
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 0
 venueId: kramyra-stadion
-events: []
-externalReports: []
+neutralVenue: false
+attendance: 8700
+referee: Jon E. Skjervold
+events:
+  - minute: 32
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 42
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 66
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 71
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 75
+    type: goal
+    team: away
+    player: Frode Fredriksen
+  - minute: 79
+    type: goal
+    team: home
+    player: Herman Ekeberg
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Joakim Austnes
+      - Øyvind Gjerde
+      - Erlend Holm
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Bugge Pettersen
+      - Thomas Eftedal
+      - Hjalmar Johansen
+      - Jan Fredrik Bjørntvedt
+      - Martin Bratvold
+      - Jørgen Jalland
+      - Frode Fredriksen
+      - Geir Ludvig Fevang
+      - Fredrik Thorsen
+      - Tom Helge Jacobsen
+      - Jon Midttun Lie
+    subs:
+      - Terje Leonardsen
+      - Samuel Isaksen
+      - Mads Lehmann
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d41b9fcf7868a2a7818a5f9113d16d1a?page=18
+    date: 2002-10-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -32,9 +97,30 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b9c167ace950b717b21acde58488813?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-10-28, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d41b9fcf7868a2a7818a5f9113d16d1a?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-10-28, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
-    fields: [venueId, home.score, away.score]
+    fields:
+      - venueId
+      - home.score
+      - away.score
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "95"
     fields:

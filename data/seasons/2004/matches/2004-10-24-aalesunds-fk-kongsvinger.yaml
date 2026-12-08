@@ -10,16 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kongsvinger
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 0
 venueId: kramyra-stadion
-attendance: 4789
-events: []
-externalReports: []
+neutralVenue: false
+attendance: 5046
+referee: Kristoffer Helgerud
+events:
+  - minute: 41
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 56
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 63
+    type: goal
+    team: away
+    player: Espen Nystuen
+  - minute: 90
+    stoppage: 3
+    type: goal
+    team: home
+    player: Morten Moldskred
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Jonny Hansen
+      - Morten Moldskred
+    subs:
+      - Kristoffer Tollås
+      - Rune Johansen
+      - Lasse Olsen
+  away:
+    formation: 4-3-3
+    starters:
+      - André Ulla
+      - John Reidar Jensen
+      - Jaakko Nyberg
+      - Kai Olav Ryen
+      - Kjetil Byfuglien
+      - Espen Nystuen
+      - Ole Marius Hansen
+      - Lars Erik Fremming
+      - Are Brodtkorb
+      - Frode Birkeland
+      - Einar Kalsæg
+    subs:
+      - Patrick Holtet
+      - Tore Andreas Gundersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b6195a385b134337e7f657c16405ae15?page=16
+    date: 2004-10-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -33,11 +89,52 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b69fe4af3e870d2cc2bf0147aa5aa6e?page=30
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-25, side 31. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6195a385b134337e7f657c16405ae15?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
-    fields: [date, venueId, attendance, home.score, away.score]
+    fields:
+      - date
+      - venueId
+      - attendance
+      - home.score
+      - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 4789
+        providerId: aafk-no
+        note: Klubbens historieside om Kråmyra Stadion på aafk.no, 2018.
+      - value: 5046
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 25. oktober 2004, side 17.
+      - value: 5046
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 25. oktober 2004, side 31.
+    resolved: true
+    chosen: 5046
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Dagsavisen, begge fra dagen etter kampen, har 5046 tilskuere. 4789 står på klubbens historieside om Kråmyra fra 2018.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-24-aalesunds-fk-kongsvinger

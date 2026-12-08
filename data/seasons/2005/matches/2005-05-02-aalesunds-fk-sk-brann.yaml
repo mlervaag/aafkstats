@@ -10,14 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sk-brann
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10600
+referee: Kjell Alseth
+events:
+  - minute: 26
+    type: goal
+    team: away
+    player: Robbie Winters
+  - minute: 57
+    type: own_goal
+    team: away
+    player: Paulo dos Santos
+  - minute: 77
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 90
+    type: goal
+    team: away
+    player: Bengt Sæternes
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Stian Johnsen
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+    subs:
+      - Erlend Holm
+      - Lasse Olsen
+      - Thomas Pedersen
+  away:
+    formation: 4-4-2
+    starters:
+      - Håkon Andre Opdal
+      - Cato Guntveit
+      - Olafur Örn Bjarnason
+      - Ragnvald Soma
+      - Erlend Hanstveit
+      - Charlie Miller
+      - Paul Scharner
+      - Martin Andresen
+      - Raymond Kvisvik
+      - Bengt Sæternes
+      - Robbie Winters
+    subs:
+      - Tom Sanne
+      - Kristjan Örn Sigurdsson
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0355a8516b30173020b0ff0adc146d22?page=18
+    date: 2005-05-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +89,56 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/4s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0355a8516b30173020b0ff0adc146d22?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-03, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c96ccf0f282c267c1b15554491db7278?page=21
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+    note: Lest i faksimile av Bergensavisen 2005-05-03, side 22, som tredje kilde der Wikipedia og Sunnmørsposten er uenige om dommeren. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Roy Helge Olsen
+        providerId: wikipedia
+      - value: Kjell Alseth
+        providerId: nasjonalbiblioteket
+      - value: Kjell Alseth
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Bergensavisen 3. mai 2005, side 22.
+    resolved: true
+    chosen: Kjell Alseth
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Bergensavisen har Kjell Alseth som dommer. Wikipedia er alene om Roy Helge Olsen.
+    locked: false
+    note: Sunnmørsposten og Bergensavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-05-02-aalesunds-fk-brann

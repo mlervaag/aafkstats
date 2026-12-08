@@ -10,14 +10,80 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: kongsvinger
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10310
+referee: Kjell Alseth
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 12
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 41
+    type: goal
+    team: home
+    player: Karl Oskar Fjørtoft
+  - minute: 46
+    type: goal
+    team: away
+    player: Patrick Holtet
+  - minute: 50
+    type: goal
+    team: away
+    player: Kai Olav Ryen
+  - minute: 53
+    type: goal
+    team: away
+    player: Tor Andreas Gundersen
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Peter Werni
+      - Amund Skiri
+      - Joakim Alexandersson
+      - Bjørn Erik Melland
+      - Christian Negouai
+      - Dag Roar Ørsal
+      - Karl Oskar Fjørtoft
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Joakim Austnes
+    subs:
+      - Erlend Holm
+      - Kabba Samura
+      - Herman Ekeberg
+  away:
+    formation: 4-3-3
+    starters:
+      - Fredrik Eriksen
+      - Kjetil Kamark
+      - Kai Olav Ryen
+      - Per Verner Rønning
+      - Kjetil Byfuglien
+      - Ørjan Berg Hansen
+      - Harald Stormoen
+      - Lars Erik Fremming
+      - Tor Andreas Gundersen
+      - Peter Lindau
+      - Patrick Holtet
+    subs:
+      - Mads Kristian Skjærvold
+      - Vanjel Mile
+      - Herman Odden
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c77bc02f9e45df3db274f4787168f6ee?page=22
+    date: 2006-10-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,8 +97,58 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cfd4c6a6d649cb083273898e5adaf8a?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-30, side 23. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c77bc02f9e45df3db274f4787168f6ee?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-10-30, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c77bc02f9e45df3db274f4787168f6ee?page=22
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e1f3e24741798e79848aac469843f745?page=17
+    retrievedAt: 2026-12-08
+    fields:
+      - attendance
+    note: Lest i faksimile av Glåmdalen 2006-10-30, side 18, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 10300
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/6cfd4c6a6d649cb083273898e5adaf8a?page=22
+      - value: 10310
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/c77bc02f9e45df3db274f4787168f6ee?page=22"
+      - value: 10310
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Glåmdalen 30. oktober 2006, side 18.
+    resolved: true
+    chosen: 10310
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Glåmdalen har 10310 tilskuere, Dagsavisen 10300.
+    locked: false
+    note: Sunnmørsposten og Glåmdalen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-10-29-aalesunds-fk-kongsvinger

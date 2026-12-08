@@ -10,14 +10,32 @@ competition:
 home:
   clubId: vard-haugesund
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 802
+referee: Hans Olav Instefjord
+events:
+  - minute: 45
+    type: goal
+    team: home
+    player: Egil Severeide
+  - minute: 59
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 90
+    type: goal
+    team: home
+    player: Egil Severeide
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6e370ae70b7e1d960dfbf19260007397?page=6
+    date: 1982-09-06
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -32,6 +50,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99101.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6e370ae70b7e1d960dfbf19260007397?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-09-06, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

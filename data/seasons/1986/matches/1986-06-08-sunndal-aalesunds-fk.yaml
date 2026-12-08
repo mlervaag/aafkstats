@@ -10,16 +10,83 @@ competition:
 home:
   clubId: sunndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 500
+referee: Steinar Aas
+events:
+  - minute: 42
+    type: own_goal
+    team: away
+  - minute: 43
+    type: goal
+    team: away
+    player: Steinar Henden
+  - minute: 56
+    type: goal
+    team: home
+    player: Egil Ruud
+  - minute: 69
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 74
+    type: goal
+    team: away
+    player: Steinar Henden
+  - minute: 77
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: Einar Arne Roth
+  - minute: 84
+    type: substitution
+    team: away
+    player: Tore Kristoffersen
+    playerOff: Stan Williams
+lineups:
+  home:
+    starters:
+      - Andreas Juliussen
+      - Willy Nikolaisen
+      - Ole Sveen
+      - Stein Erik Hegerberg
+      - Lars Sæther
+      - Olav Thorvaldsen
+      - Gunnar Furu
+      - Ola Einar Øyen
+      - Egil Ruud
+      - Roald Negård
+      - Jon Helge Sæther
+    subs:
+      - Bjørnulf Sundstrøm
+      - Edmund Kammen
+  away:
+    starters:
+      - Sverre Engeskar
+      - John Helge Aam
+      - Eivind Syversen
+      - Øyvind Stensøe
+      - Per Arne Aase
+      - Arild Holm
+      - Stan Williams
+      - Sture Fladmark
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Steinar Henden
+    subs:
+      - Tore Kristoffersen
+      - Erling Ytterland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3fc656179f4083aece19d83a215d7c02?page=10
+    date: 1986-06-09
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/bb5653fa1657a8d279c74cbfc11270b3?page=13
     date: 1986-06-09
 providers:
   - providerId: fotball-no
@@ -40,6 +107,30 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bb5653fa1657a8d279c74cbfc11270b3?page=13
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1986-06-09, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3fc656179f4083aece19d83a215d7c02?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1986-06-09, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19860609-3fc656179f4083aece19d83a215d7c02
+    page: "11"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +138,3 @@ aliases:
   fotball-no: "99047"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19860609-3fc656179f4083aece19d83a215d7c02
-    page: "11"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

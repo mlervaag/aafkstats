@@ -10,14 +10,76 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10630
+referee: Dag Vidar Hafsås
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Alexander Mathisen
+  - minute: 23
+    type: goal
+    team: home
+    player: Johan Arneng
+  - minute: 32
+    type: goal
+    team: away
+    player: André Muri
+  - minute: 41
+    type: goal
+    team: home
+    player: Alexander Mathisen
+  - minute: 90
+    type: goal
+    team: away
+    player: Mohamed Fellah
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Alexander Mathisen
+      - Tor Hogne Aarøy
+      - Khari Stephenson
+    subs:
+      - Reinieri Mayorquin
+      - Trond Fredriksen
+      - Diego Silva
+  away:
+    formation: 4-4-2
+    starters:
+      - Øyvind Bolthof
+      - Amin Nouri
+      - André Muri
+      - Erik Hagen
+      - Jarl André Storbæk
+      - Morten Berre
+      - Kristofer Hæstad
+      - Martin Andresen
+      - Harmeet Singh
+      - Bengt Sæternes
+      - Mohammed Abdellaoue
+    subs:
+      - Juan Fuenmayor
+      - Mohamed Fellah
+      - Bojan Zajic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/912ba268e59a637487fe2fa874ee8af9?page=21
+    date: 2009-07-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,8 +93,53 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/17s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2009&oldid=151957642
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/912ba268e59a637487fe2fa874ee8af9?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-07-06, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 10630
+        providerId: rsssf
+      - value: 10638
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: referee
+    values:
+      - value: Dag Vidar Hafsås
+        providerId: rsssf
+      - value: Kristoffer Helgerud
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-07-05-aalesunds-fk-valerenga

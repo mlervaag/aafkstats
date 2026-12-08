@@ -10,14 +10,63 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: pors-grenland
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 9610
+referee: Tom Harald Hagen
+events:
+  - minute: 18
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 81
+    type: goal
+    team: home
+    player: Joakim Austnes
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Lasse Olsen
+      - Dedé Anderson
+      - Joakim Austnes
+    subs:
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Kristoffer Tollås
+  away:
+    formation: 5-4-1
+    starters:
+      - Kim Engen
+      - Jørn Marius Therkelsen
+      - Jouse Mayar
+      - Torkild Lorentzen
+      - Knut Helge Hagen
+      - Andreas Nyhaug
+      - Sandro Occhipinti
+      - John-Erling Kleppe
+      - Glenn Bednarzcyk
+      - Fredrik Nordkvelle
+      - Christer Fjellstad
+    subs:
+      - Jeton Petisja
+      - Adel Tveråen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6acb9fe7a715bf1f6b715fca025455c4?page=20
+    date: 2006-07-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +80,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0fdda19e82b4fbf54d99231aeda1145a?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-07-24, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6acb9fe7a715bf1f6b715fca025455c4?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-07-24, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

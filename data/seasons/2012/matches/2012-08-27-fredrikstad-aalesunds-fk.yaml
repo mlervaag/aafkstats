@@ -18,6 +18,8 @@ away:
   halfTimeScore: 2
 venueId: fredrikstad-stadion
 neutralVenue: false
+attendance: 6279
+referee: Anders Johansen
 events:
   - minute: 4
     type: goal
@@ -140,6 +142,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2012&oldid=152007411
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

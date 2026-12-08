@@ -1,0 +1,65 @@
+id: 1955-10-09-kfk-aalesunds-fk
+date: 1955-10-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1955
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1955-10-10 s. 2
+    date: 1955-10-10
+    url: https://www.nb.no/items/a9aedb2a5737c37138532bb2910ad384?page=1
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a9aedb2a5737c37138532bb2910ad384?page=1
+    retrievedAt: 2026-08-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+sources:
+  - sourceId: sunnmorsposten-19551010-a9aedb2a5737c37138532bb2910ad384
+    page: "2"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts:
+  - field: home.clubId
+    values:
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, bygd på OCR av Sunnmørsposten. Faksimilen er ikke lest.
+      - value: kfk
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 10.10.1955 s. 2, lest i faksimile: «Ålesund spilte atskillig bedre enn siste gang de var her». KFK vant 3–2 i Kristiansund.'
+      - value: kfk
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1965 s. 14: «ÅFK—KFK* 2—3», med stjernen som merker bortekamp.'
+    resolved: true
+    chosen: kfk
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+note: "Sunnmørsposten 1955-10-10 s. 2: Kampreferat for AaFK mot KFK (2–3) spilt 1955-10-09."

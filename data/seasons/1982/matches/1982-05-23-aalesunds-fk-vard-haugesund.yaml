@@ -10,14 +10,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1500
+referee: Arild Ødegård
+events:
+  - minute: 62
+    type: goal
+    team: home
+    player: Bjørn Andersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9dd371bd58a91575a5bd3a3a833721ee?page=8
+    date: 1982-05-24
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -32,6 +42,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99035.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9dd371bd58a91575a5bd3a3a833721ee?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-05-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

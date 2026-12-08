@@ -18,8 +18,18 @@ away:
 extraTime:
   home: 0
   away: 0
+venueId: atlanten
 neutralVenue: false
-events: []
+attendance: 300
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Åge Sivertsen
+  - minute: 30
+    type: goal
+    team: away
+    player: Tore Brogstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3751cdafe11f728a5e15bade1f531f96?page=8
@@ -46,17 +56,20 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1984-cup-1984-06-14-clausenengen-aalesunds-fk
-manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3751cdafe11f728a5e15bade1f531f96?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1984-06-15, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1984
     page: "16"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
     note: Senior-NM-resultat i eksplisitt årsrapporttabell.
   - sourceId: sunnmorsposten-19840615-3751cdafe11f728a5e15bade1f531f96
     page: "9"
@@ -66,4 +79,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 300
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1984-cup-1984-06-14-clausenengen-aalesunds-fk
+manual: []
+note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.

@@ -10,14 +10,62 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: oslo-ost
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1492
+referee: Kjetil Sælen
+events:
+  - minute: 51
+    type: goal
+    team: home
+    player: Pål Stadsnes
+  - minute: 52
+    type: goal
+    team: away
+    player: Espen Grina
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Øyvind Gjerde
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Marius Aam
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Nils Ottar Sandø
+  away:
+    formation: 4-4-2
+    starters:
+      - Espen Isaksen
+      - Jo Andreas Gundersen
+      - Tom Reidar Haraldsen
+      - André Henriksen
+      - Finn Georg Tomulevski
+      - Espen Grina
+      - Mohammed Abdrahim
+      - Ståle Andersen
+      - Daniel Kanstad
+      - Kenneth Kvalheim
+      - Michael Vadseth
+    subs:
+      - Christian Petersen
+      - Christopher Michelsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4051fc6cad3b97e229b361c4203f97c6?page=16
+    date: 2002-04-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +79,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f2a6ceb760721652ee870683c1b1464?page=36
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-04-15, side 37. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4051fc6cad3b97e229b361c4203f97c6?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-04-15, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

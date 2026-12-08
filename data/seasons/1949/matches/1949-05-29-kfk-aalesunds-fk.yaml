@@ -1,0 +1,52 @@
+id: 1949-05-29-kfk-aalesunds-fk
+date: 1949-05-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1949
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Caspar Smidt
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/1d02fffa348946b6484488adc7fafb2c?page=3
+    date: 1949-05-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1d02fffa348946b6484488adc7fafb2c?page=3
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 30.5.1949 s. 4 av en assistent 8. desember 2026. Referatet sier at KFK og Ålesund spilte 1–1 på Idrettsplassen i Kristiansund «igår middag», søndag 29. mai. Begge målene kom i andre omgang. Dommer var Caspar Smidt fra Molde. Overskriften setter Ålesund først, men det var KFKs hjemmekamp. Tabellen på s. 1 viser at alle lag nå har spilt sine ti kamper, og Ålesund-raden (4–3–3, 22–17, 11 poeng) er den samme som i sluttabellen i arkivet. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1949 (s. 12) fører ÅFK–KFK 1–1 som bortekamp under «1. divisjon».

@@ -1,0 +1,23 @@
+id: aafk-rollon-resultat-1920-09-12
+status: open
+category: match
+claim: AaFK vant 2–0 over Rollon 12. september 1920.
+question: Endte kampen mellom AaFK og Rollon 12. september 1920 med 2–0?
+context: Arkivet fører 2–1 etter NFF-årboka, og 50-årsoversikten i medlemsbladet for 1965 sier det samme. Søndmørsposten dagen etter sier 2–0 etter 0–0 ved pause, med mål av Ringdal og Johannesen.
+whyItMatters: Avisen fra dagen etter står mot to senere oversikter. Kampen viser hvilken kildetype arkivet bør stole på når de er uenige.
+yesMeaning: Avisen er lest riktig og gjelder denne kampen. Resultatet rettes til 2–0.
+noMeaning: Avisen omtaler en annen kamp, eller en annen samtidig kilde dokumenterer 2–1.
+inconclusiveMeaning: Det finnes ingen annen samtidig kilde, og kampen blir stående med konflikten synlig.
+instructions:
+  - Les referatet i Søndmørsposten 13. september 1920, side 4.
+  - Kontroller at det gjelder kampen søndag 12. september, og ikke en annen kamp mot Rollon samme høst.
+  - Se etter resultatet i en annen Ålesund-avis fra samme dag.
+target: { type: match, id: 1920-09-12-aalesunds-fk-rollon, field: score }
+sources:
+  - { sourceId: sunnmorsposten-19200913-603ada2555691303c68cf925c1b27d58, page: "4", role: supports, note: "Lest i faksimile av en assistent, ikke av et menneske: 2–0 (0–0)." }
+  - { sourceId: nff-arbok-1920, page: "100", role: contradicts, note: Årboka oppgir 2–1. }
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "8", role: contradicts, note: 50-årsoversikten oppgir 2–1. }
+searchHint: Aalesunds Avis og Sunnmøre Arbeideravis fra 13. september 1920.
+estimatedMinutes: 8
+priority: 60
+publishedAt: 2026-12-07

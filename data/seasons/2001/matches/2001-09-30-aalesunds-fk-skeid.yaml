@@ -10,14 +10,45 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: skeid
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 754
+referee: Kristoffer Helgerud
+events:
+  - minute: 70
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 90
+    type: goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Johnny Vattøy
+      - Ole Johnny Ødegaard
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erling Ytterland
+      - Hans Jørgen Andersen
+      - Nils Ottar Sandø
+    subs:
+      - Fredrik Klock
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b78ca378d0335720e89b959ba702a5ff?page=16
+    date: 2001-10-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +62,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6629a36567e1ae8f2db3822cb751ca6c?page=29
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-10-01, side 30. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b78ca378d0335720e89b959ba702a5ff?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-10-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

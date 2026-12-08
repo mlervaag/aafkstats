@@ -10,14 +10,90 @@ competition:
 home:
   clubId: start
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 8792
+referee: Svein Oddvar Moen
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Alex Valencia
+  - minute: 33
+    type: goal
+    team: away
+    player: Erlend Holm
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Bechara Oliveira
+  - minute: 47
+    type: penalty_goal
+    team: away
+    player: Bechara Oliveira
+  - minute: 59
+    type: goal
+    team: home
+    player: Bård Borgersen
+  - minute: 74
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 79
+    type: goal
+    team: home
+    player: Fredrik Strømstad
+  - minute: 88
+    type: goal
+    team: home
+    player: Alex Valencia
+  - minute: 90
+    type: goal
+    team: away
+    player: Trond Fredriksen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Rune Nilssen
+      - Steinar Pedersen
+      - Atle Roar Håland
+      - Bård Borgersen
+      - Marius Johnsen
+      - Fredrik Strømstad
+      - Bjarte Lunde Aarsheim
+      - Johannes Hardarson
+      - Alex Valencia
+      - Todi Jönsson
+      - Stefan Bärlin
+    subs:
+      - Lars Martin Engedal
+      - Bala Garba
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Christian Steen
+      - Peter Werni
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Bechara Oliveira
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Karl Oskar Fjørtoft
+      - Morten Moldskred
+      - Haraldur Gudmundsson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6fd1cc6ccf1a82bfff0cfb778c94d4c5?page=16
+    date: 2005-10-17
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +107,57 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/24s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6fd1cc6ccf1a82bfff0cfb778c94d4c5?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-10-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81ff894b3f7e26d2c5fae6918c524632?page=32
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Dagsavisen 2005-10-16, side 33, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Erlend Holms mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 33
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 32
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 17. oktober 2005, side 17.
+      - value: 33
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 16. oktober 2005, side 33.
+    resolved: true
+    chosen: 33
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: RSSSF og Dagsavisen har 33. minutt, Sunnmørsposten 32. Arkivet beholder 33.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-10-15-start-aalesunds-fk

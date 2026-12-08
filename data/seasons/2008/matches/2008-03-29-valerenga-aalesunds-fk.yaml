@@ -10,14 +10,59 @@ competition:
 home:
   clubId: valerenga
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 14260
+referee: Roy Helge Olsen
+events:
+  - minute: 73
+    type: goal
+    team: home
+    player: Morten Berre
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Troy Perkins
+      - Freddy dos Santos
+      - Dan Thomassen
+      - Kjetil Wæhler
+      - Allan Jepsen
+      - Lars Iver Strand
+      - Martin Andresen
+      - Kristofer Hæstad
+      - Daniel Fredheim Holm
+      - Bengt Sæternes
+      - Morten Berre
+    subs:
+      - Ronny Johnsen
+      - Bojan Zajic
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Alexander Mathisen
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+      - Diego Silva
+      - Razak Pimpong
+    subs:
+      - Øyvind Gram
+      - Lasse Olsen
+      - Peter Orry Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/83db61dd4dc69ec41ab237bf23d2bc86?page=20
+    date: 2008-03-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,8 +76,54 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/1s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2008&oldid=152149855
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/83db61dd4dc69ec41ab237bf23d2bc86?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-03-31, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/94a538025c6ff3d89e729fcdf091f6f9?page=21
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om tilskuertall; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 14260
+        providerId: rsssf
+      - value: 14261
+        providerId: wikipedia
+      - value: 14260
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2008-03-31, side 22, resultatboks lest med OCR: https://www.nb.no/items/94a538025c6ff3d89e729fcdf091f6f9?page=21"
+    resolved: true
+    chosen: 14260
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2008-03-31, side 22, oppgir 14260, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2008-premier-2008-03-29-valerenga-aalesunds-fk

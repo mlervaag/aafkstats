@@ -10,14 +10,54 @@ competition:
 home:
   clubId: kongsvinger
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: gjemselund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1263
+referee: Stig Rune Krokdal
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 28
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
+  - minute: 45
+    type: goal
+    team: home
+    player: Harald Stormoen
+  - minute: 59
+    type: goal
+    team: home
+    player: Jørn Karlsrud
+lineups:
+  away:
+    starters:
+      - Bjørnar Hoel
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Erling Ytterland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Hans Jørgen Andersen
+      - Erlend Holm
+      - Nils Ottar Sandø
+    subs:
+      - Fredrik Klock
+      - Tor Hogne Aarøy
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e4bbb5a2cb798145a0b4ea07fe394ff4?page=17
+    date: 2001-06-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +71,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2aad6e6ca9ad817f247e6cfabbf40626?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-06-05, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e4bbb5a2cb798145a0b4ea07fe394ff4?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-06-05, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

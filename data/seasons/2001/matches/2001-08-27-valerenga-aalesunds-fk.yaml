@@ -10,14 +10,49 @@ competition:
 home:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3917
+referee: Stig Are Sørensen
+events:
+  - minute: 28
+    type: goal
+    team: home
+    player: Knut Hovel Heiaas
+  - minute: 61
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 86
+    type: goal
+    team: home
+    player: Aasmund Bjørkan
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Erling Ytterland
+      - Erlend Holm
+      - Eirik Hoseth
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Nils Ottar Sandø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a415438b45a0b21cf55128177ff22262?page=19
+    date: 2001-08-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +66,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1a787a6d9707a329bcfb5899e9ee5f99?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-28, side 25. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a415438b45a0b21cf55128177ff22262?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-08-28, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

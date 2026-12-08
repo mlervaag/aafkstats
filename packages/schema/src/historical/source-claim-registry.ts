@@ -1,5 +1,5 @@
-import type { SourceResult, SourceResultCollection } from "../source-result.js";
-import { flattenSourceResults } from "../source-result.js";
+import type { SourceResult, SourceResultCollection, WithdrawnSourceResult } from "../source-result.js";
+import { flattenSourceResults, flattenWithdrawnSourceResults } from "../source-result.js";
 import type { SourceClaimLineageItem, SourceClaimLineageManifest } from "./source-claim-lineage.js";
 
 export interface SourceClaimIndex {
@@ -8,6 +8,9 @@ export interface SourceClaimIndex {
   currentHypothesisToClaimId: Map<string, string>; // `${sourceId}#${season}-${String(no).padStart(3, "0")}`
   historicalHypothesisToClaimIds: Map<string, Set<string>>; // hypothesisId -> Set of claimIds that historically held this coordinate
   lineageByClaimId: Map<string, SourceClaimLineageItem>;
+  /** Påstander som er trukket fra kilden. Nummeret deres brukes ikke igjen. */
+  withdrawnByClaimId: Map<string, WithdrawnSourceResult>;
+  withdrawnByHypothesis: Map<string, WithdrawnSourceResult>; // `${sourceId}#${season}-${String(no).padStart(3, "0")}`
 }
 
 export function buildSourceClaimIndex(
@@ -19,8 +22,14 @@ export function buildSourceClaimIndex(
   const currentHypothesisToClaimId = new Map<string, string>();
   const historicalHypothesisToClaimIds = new Map<string, Set<string>>();
   const lineageByClaimId = new Map<string, SourceClaimLineageItem>();
+  const withdrawnByClaimId = new Map<string, WithdrawnSourceResult>();
+  const withdrawnByHypothesis = new Map<string, WithdrawnSourceResult>();
 
   for (const collection of collections) {
+    for (const entry of flattenWithdrawnSourceResults(collection)) {
+      withdrawnByClaimId.set(entry.claimId, entry);
+      withdrawnByHypothesis.set(`${entry.sourceId}#${entry.id}`, entry);
+    }
     const flat = flattenSourceResults(collection);
     for (const r of flat) {
       if (r.claimId) {
@@ -72,6 +81,8 @@ export function buildSourceClaimIndex(
     currentHypothesisToClaimId,
     historicalHypothesisToClaimIds,
     lineageByClaimId,
+    withdrawnByClaimId,
+    withdrawnByHypothesis,
   };
 }
 
@@ -113,6 +124,7 @@ export type HypothesisResolutionResult =
       historicalClaims: SourceResult[];
       message: string;
     }
+  | { status: "withdrawn"; claimId: string; withdrawn: WithdrawnSourceResult }
   | { status: "not_found" };
 
 /**
@@ -121,6 +133,9 @@ export type HypothesisResolutionResult =
  * Dersom samme koordinatstreng både er nåværende koordinat for én claim og
  * historisk koordinat for en annen claim (som f.eks. Medlemsblad 1965 #1955-001),
  * returneres eksplisitt status «ambiguous_reused_coordinate». Den skal aldri gjette.
+ *
+ * En koordinat som tilhørte en trukket påstand, gir «withdrawn». Nummeret er
+ * ikke gitt til noen annen, så svaret er entydig.
  */
 export function resolveLegacyHypothesisId(
   hypothesisId: string,
@@ -130,6 +145,8 @@ export function resolveLegacyHypothesisId(
   const historicalClaimIds = index.historicalHypothesisToClaimIds.get(hypothesisId);
 
   const currentClaim = currentClaimId ? index.claimById.get(currentClaimId) : undefined;
+  const withdrawn = index.withdrawnByHypothesis.get(hypothesisId);
+  if (withdrawn && !currentClaim) return { status: "withdrawn", claimId: withdrawn.claimId, withdrawn };
   const historicalClaims: SourceResult[] = [];
   if (historicalClaimIds) {
     for (const cid of historicalClaimIds) {

@@ -293,3 +293,21 @@ describe("newcomers", () => {
     expect(newcomers([ny, senere], [], squadKeys([gammel])).map((p) => p.debut.matchId)).toEqual([ny.id]);
   });
 });
+
+describe("navnebrødre", () => {
+  it("fører debuten på personen hvis periode dekker sesongen", () => {
+    // To Sigurd Tafjord, 1957 og 2016. Debuten i 1957 er ikke dagens spillers.
+    const old = makePerson({ id: "sigurd-tafjord-1957", name: "Sigurd Tafjord", matchSeasons: { to: 1962 } });
+    const today = makePerson({ id: "sigurd-tafjord", name: "Sigurd Tafjord", matchSeasons: { from: 2016 } });
+    const archive = makeArchive([
+      makeMatch({
+        id: "1957-06-01-aalesunds-fk-molde-fk",
+        date: "1957-06-01",
+        competition: { id: "eliteserien", season: 1957 },
+        lineups: { home: { starters: ["Sigurd Tafjord"], subs: [] } },
+      }),
+    ], [today, old]);
+
+    expect(debuts(archive).map((entry) => entry.personId)).toEqual(["sigurd-tafjord-1957"]);
+  });
+});

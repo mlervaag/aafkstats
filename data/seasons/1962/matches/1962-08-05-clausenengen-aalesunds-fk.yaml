@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: clausenengen
-  score: 0
+  score: 2
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 1
+  score: 4
   halfTimeScore: null
 events: []
 externalReports:
@@ -34,7 +34,43 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 6.8.1962 s. 5, lest i faksimile: Aalesund vant 4–2.'
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59, lest i faksimile.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
+    locked: false
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 6.8.1962 s. 5.
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59.
+    resolved: true
+    chosen: 4
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
+    locked: false
 tags: []
 aliases: {}
 manual: []
@@ -53,7 +89,7 @@ sources:
       - status
       - home.score
       - away.score
-    note: Høstoppsummeringen (s. 59) dokumenterer Clausenengen mot AaFK 0–1.
+    note: Høstoppsummeringen (s. 59) fører 4–2 til AaFK borte mot Clausenengen.
   - sourceId: sunnmorsposten-19620806-7b09f7ba71f1a3d0a05aa408320917b0
     page: "2"
     fields:

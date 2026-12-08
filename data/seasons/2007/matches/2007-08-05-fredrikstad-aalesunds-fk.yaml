@@ -10,14 +10,67 @@ competition:
 home:
   clubId: fredrikstad
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: nye-fredrikstad-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 12227
+referee: Terje Hauge
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Diego Silva
+  - minute: 26
+    type: goal
+    team: home
+    player: Ardian Gashi
+  - minute: 58
+    type: goal
+    team: home
+    player: John Anders Bjørkøy
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Rami Shaaban
+      - Johan Sjöberg
+      - Patrik Gerrbrand
+      - Raio Piiroja
+      - Miika Multaharju
+      - John Anders Bjørkøy
+      - Ardian Gashi
+      - Kasey Wehrman
+      - Raymond Kvisvik
+      - Tarik Elyounoussi
+      - Gardar Johansson
+    subs:
+      - Christian Berg
+      - Ismael Beko Fofana
+  away:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Mattias Nylund
+      - Joakim Austnes
+      - Magnus Kihlberg
+      - Trond Fredriksen
+      - Jeffrey Aubynn
+      - Diego Silva
+      - Lasse Olsen
+    subs:
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jonathan Parr
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/434d78fa05c901f8494e3cff643b0ec1?page=15
+    date: 2007-08-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +84,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/434d78fa05c901f8494e3cff643b0ec1?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-08-06, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

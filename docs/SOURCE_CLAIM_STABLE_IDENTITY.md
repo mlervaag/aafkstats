@@ -62,6 +62,8 @@ claims:
 2. **Bijeksjon**: Én claimId har nøyaktig én nåværende koordinat, og hver koordinathistorikk er entydig knyttet til sin claimId.
 3. **Sykkelfrihet og tvetydighetsdeteksjon**: En claim kan ikke ha samme koordinat både som sin egen nåværende og historiske koordinat. En historisk koordinat kan senere gjenbrukes av en annen claim; dette fanges opp og markeres som tvetydighet ved legacy-oppslag (`ambiguous_reused_coordinate`), uten at systemet gjetter.
 4. **Bevaringsvern (`archive-preservation.ts`)**: Bevaringsvernet pares på `claimId` (første prioritet i `LIST_ITEM_KEYS`). Koordinatmigrering og renummerering godkjennes så lenge historiske fakta (`opponent`, `score`, osv.) ikke muteres.
+5. **Trukne påstander beholder nummeret**: En påstand som ikke står i kilden, flyttes til `withdrawn` i sesongen den sto i. Verken `claimId` eller nummeret kan gis til en ny påstand, så en gammel koordinat peker aldri på nytt innhold. `resolveLegacyHypothesisId` svarer `withdrawn` for en slik koordinat. Se «Trukne påstander» i [`DATAMODELL.md`](DATAMODELL.md).
+6. **Rettede påstander husker hva de sa**: En rad som var ført med feil resultat, rettes på stedet og fører det gamle resultatet under `corrections`. En gammel hypotese om det gamle resultatet avsluttes da som `rejected_source_mismatch` i stedet for å bli lest som en hypotese om det nye. Se «Rettede påstander» i [`DATAMODELL.md`](DATAMODELL.md).
 
 ---
 

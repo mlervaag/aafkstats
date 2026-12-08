@@ -1,0 +1,61 @@
+id: 1959-07-03-aalesunds-fk-spjelkavik
+date: 1959-07-03
+dateConfidence: exact
+kickoff: "19:00"
+status: played
+competition:
+  id: sommercupen
+  season: 1959
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/65d6d2e761dad4e19be5f63efa2d91b8?page=4
+    date: 1959-07-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/103d4ea0ca29e800c8d704ae3d0e82b1?page=2
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 3.7.1959 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen gjelder Sommercupens 1. runde, «Spjelkavik–Å. F. K. på Aksla stadion i dag, fredag 3. juli kl. 19». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/65d6d2e761dad4e19be5f63efa2d91b8?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten lørdag 4.7.1959 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at «ÅFK vant 2–0 over Spjelkavik i Sommercupen på Aksla stadion i går». Begge målene kom i løpet av de første ti minuttene, så det sto 2–0 ved pause. Annonsen nevner Spjelkavik først, men referatet og medlemsbladet fører ÅFK først, og kampen gikk på ÅFKs hjemmebane. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Spjelkavik 2–0 i Sommercupen.

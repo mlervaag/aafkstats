@@ -10,14 +10,65 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: fk-haugesund
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10200
+referee: Morten Høgberg
+events:
+  - minute: 42
+    type: goal
+    team: away
+    player: Jørn Rikard Hansen
+  - minute: 82
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 86
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Thomas Gjørtz
+      - Haraldur Gudmundsson
+      - Peter Werni
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+      - Stian Johnsen
+    subs:
+      - Kristoffer Tollås
+      - Joakim Austnes
+  away:
+    starters:
+      - Per Morten Kristiansen
+      - Chris Polniak
+      - Eirik Horneland
+      - Ivar Sandvik
+      - Arild Andersen
+      - Sten Ove Eike
+      - Morten Hæstad
+      - Jørn Rikard Hansen
+      - Paulo dos Santos
+      - Rune Wiken
+      - Michael Antoine
+    subs:
+      - Simon Koch
+      - Espen Skogland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5c8b6701fb1f6242d7411ba780a4fd37?page=18
+    date: 2006-04-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +82,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b09a6a546b9358335bb9d0caebd51ab?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-04-18, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c8b6701fb1f6242d7411ba780a4fd37?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-04-18, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

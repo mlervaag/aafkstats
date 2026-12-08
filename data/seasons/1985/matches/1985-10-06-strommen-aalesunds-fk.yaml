@@ -10,13 +10,41 @@ competition:
 home:
   clubId: strommen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: strommen-stadion
 neutralVenue: false
-events: []
+attendance: 418
+referee: Svein G. Hermansen
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Jan Ove Johansen
+  - minute: 75
+    type: substitution
+    team: away
+    player: John Helge Aam
+    playerOff: Tore Brogstad
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Olav Aarø
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Steinar Krøvel
+      - Jan Erik Sørnes
+      - Hallgeir Austnes
+      - Tore Brogstad
+      - Harald Thorsen
+      - Frode Furseth
+      - Erik Fosse
+    subs:
+      - John Helge Aam
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/84840b006a46b85567bba45b332a6571?page=8
@@ -40,6 +68,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/84840b006a46b85567bba45b332a6571?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1985-10-07, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19851007-84840b006a46b85567bba45b332a6571
+    page: "9"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +93,3 @@ aliases:
   fotball-no: "99132"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19851007-84840b006a46b85567bba45b332a6571
-    page: "9"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

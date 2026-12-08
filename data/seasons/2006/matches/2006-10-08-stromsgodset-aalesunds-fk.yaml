@@ -10,14 +10,105 @@ competition:
 home:
   clubId: stromsgodset
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 8025
+referee: Per Ivar Staberg
+events:
+  - minute: 22
+    type: goal
+    team: home
+    player: Mattias Andersson
+  - minute: 46
+    type: substitution
+    team: away
+    player: Andreas Lie
+    playerOff: Adin Brown
+  - minute: 55
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Dedé Anderson
+  - minute: 62
+    type: goal
+    team: home
+    player: Keijo Huusko
+  - minute: 67
+    type: goal
+    team: home
+    player: Mattias Andersson
+  - minute: 73
+    type: goal
+    team: away
+    player: Karl Oskar Fjørtoft
+  - minute: 74
+    type: substitution
+    team: away
+    player: Kabba Samura
+    playerOff: Joakim Austnes
+  - minute: 79
+    type: substitution
+    team: home
+    player: Christer George
+    playerOff: Ousman Nyan
+  - minute: 82
+    type: substitution
+    team: home
+    player: Thomas Finstad
+    playerOff: Einar Kalsæg
+  - minute: 85
+    type: goal
+    team: away
+    player: Kabba Samura
+  - minute: 88
+    type: substitution
+    team: home
+    player: Jan Frode Nornes
+    playerOff: Øyvind Leonhardsen
+lineups:
+  home:
+    starters:
+      - Thomas André Ødegaard
+      - Kristian Sørli
+      - Glenn Andersen
+      - Ronny Deila
+      - Samir Fazlagic
+      - Ousman Nyan
+      - Keijo Huusko
+      - Øyvind Leonhardsen
+      - Einar Kalsæg
+      - Peter Kovacs
+      - Mattias Andersson
+    subs:
+      - Christer George
+      - Thomas Finstad
+      - Jan Frode Nornes
+  away:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Andreas Lie
+      - Lasse Olsen
+      - Kabba Samura
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/be6e710e3f59dcb6a173bd24d4bb82f3?page=17
+    date: 2006-10-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +122,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/787cc899c5a64c8f5cb88a21352906af?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-10-09, side 24. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/be6e710e3f59dcb6a173bd24d4bb82f3?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-10-09, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

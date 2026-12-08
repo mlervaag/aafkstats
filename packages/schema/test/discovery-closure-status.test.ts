@@ -30,6 +30,35 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(queued).toHaveLength(report.entries.length);
   }, 120_000);
 
+  it("avslutter hypoteser som bygde på påstander trukket fra kilden", async () => {
+    const report = await buildDiscoveryClosureStatus();
+    const withdrawn = report.entries.filter((entry) => entry.withdrawn);
+
+    // Medlemsbladet 1960, nr. 1–2 og 4–19: sto ikke i bladet.
+    expect(withdrawn).toHaveLength(18);
+    expect(withdrawn.every((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1960-146a")).toBe(true);
+    expect(withdrawn.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([1, 2, ...Array.from({ length: 16 }, (_, index) => index + 4)]);
+    expect(withdrawn.every((entry) => entry.terminalStatus === "rejected_source_mismatch" && entry.canonical.matchId === null && entry.community.status === "none")).toBe(true);
+    expect(report.totals.terminal_rejected_source_mismatch).toBe(31);
+    const waiting = new Set([...report.closureQueue.needsVisualReview, ...report.closureQueue.readyForCanonicalization, ...report.closureQueue.communityResearch]);
+    expect(withdrawn.some((entry) => waiting.has(entry.sourceClaimId))).toBe(false);
+    // De tre fellesskapskandidatene som var laget for dem, henger fortsatt på riktig oppføring.
+    expect(withdrawn.filter((entry) => entry.discoveryOrigins.includes("legacy_community_queue")).map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([4, 5, 10]);
+  }, 120_000);
+
+  it("avslutter hypoteser som gjaldt det en rad sa før den ble rettet", async () => {
+    const report = await buildDiscoveryClosureStatus();
+    const corrected = report.entries.filter((entry) => entry.corrected);
+
+    // Medlemsbladet 1959: tretten rader fra side 60 var ført med feil resultat.
+    expect(corrected).toHaveLength(13);
+    expect(corrected.every((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1959-515a")).toBe(true);
+    expect(corrected.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 25, 26, 28]);
+    expect(corrected.every((entry) => entry.terminalStatus === "rejected_source_mismatch" && !entry.withdrawn)).toBe(true);
+    // En hypotese om det gamle resultatet er ikke en integritetsfeil.
+    expect(report.integrity.ambiguousInternalState).toEqual([]);
+  }, 120_000);
+
   it("regner PR205-invalidering fra claim og review-koordinat", async () => {
     const report = await buildDiscoveryClosureStatus();
     const stale = report.entries.filter((entry) => entry.review.status === "stale_review");
@@ -37,7 +66,9 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(stale).toHaveLength(17);
     expect(stale.every((entry) => entry.review.validity === "requires_revalidation")).toBe(true);
     expect(stale.every((entry) => entry.review.sourceCoordinateAtReview?.season !== entry.currentCoordinate.season)).toBe(true);
-    expect(report.closureQueue.bySelection.pilot.requiresRevalidation).toHaveLength(17);
+    // Åtte av de sytten gjelder 1965-bladets linjer for 1954, som nå er koblet
+    // til kamper datert fra Tidens Krav. Da står de ikke lenger i køen.
+    expect(report.closureQueue.bySelection.pilot.requiresRevalidation).toHaveLength(9);
 
     const wave2 = report.entries.filter((entry) => entry.selection === "wave2");
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1945 && entry.currentCoordinate.season <= 1954)).toHaveLength(67);
@@ -45,6 +76,6 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1965 && entry.currentCoordinate.season <= 1974)).toHaveLength(16);
     // Tidligere ukoblede Wave 2-påstander som nå er koblet til kanoniske kamper
     // skal ikke bli liggende i review-køen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(110);
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(83);
   }, 120_000);
 });

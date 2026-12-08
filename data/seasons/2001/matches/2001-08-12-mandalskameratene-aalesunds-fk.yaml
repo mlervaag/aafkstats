@@ -10,14 +10,73 @@ competition:
 home:
   clubId: mandalskameratene
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1379
+referee: Erik R. Sannerholt
+events:
+  - minute: 27
+    type: goal
+    team: home
+    player: Erlend Falkgjerdet
+  - minute: 44
+    type: goal
+    team: home
+    player: Tor Olve Fagnastøl
+  - minute: 55
+    type: goal
+    team: away
+    player: Øyvind Gjerde
+  - minute: 72
+    type: goal
+    team: home
+    player: Tom Sagebakken
+  - minute: 75
+    type: goal
+    team: home
+    player: Tor Henning Hamre
+  - minute: 76
+    type: penalty_goal
+    team: home
+    player: Atle Roar Håland
+  - minute: 85
+    type: goal
+    team: home
+    player: Tor Olve Fagnastøl
+  - minute: 87
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 90
+    type: goal
+    team: away
+    player: Eirik Hoseth
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    date: 2001-08-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,8 +90,43 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba6d749a5262cca5aca0f5ed599704ae?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-13, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-08-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 27 Erlend Falkgjerdet (h), 44 Tor Olve Fagnastøl (h), 55 Øyvind Gjerde (b), 72 Tom Sagebakken (h), 75 Tor Henning Hamre (h), 76 str. Atle Roar Håland (h), 85 Tor Olve Fagnastøl (h), 87 Eirik Hoseth (b), 90 Eirik Hoseth (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/ba6d749a5262cca5aca0f5ed599704ae?page=26
+      - value: 28 Erlend Falkgjerdet (h), 45 Tor Olve Fagnastøl (h), 55 Øyvind Gjerde (b), 70 Tom Sagebakken (h), 73 Tom Henning Hamre (h), 75 Atle Roar Håland (h), 85 Tor Olve Fagnastøl (h), 86 Eirik Hoseth (b), 90 Eirik Hoseth (b)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-08-12-mandalskameratene-aalesunds-fk

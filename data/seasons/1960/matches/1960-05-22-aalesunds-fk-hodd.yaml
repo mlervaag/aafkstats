@@ -12,7 +12,7 @@ home:
   halfTimeScore: null
 away:
   clubId: hodd
-  score: 1
+  score: 5
   halfTimeScore: null
 neutralVenue: false
 events: []
@@ -27,7 +27,28 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 23.5.1960 s. 5, lest i faksimile: «Hødd trillet ball i hatt med Aalesund F.K.». Resultatspaltene har 0–5.'
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1960 s. 60: «ÅFK—Hødd 0—5».'
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 15.
+    resolved: true
+    chosen: 5
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Tre kilder er enige, Tidens Krav dagen etter og medlemsbladene for 1960 og 1965.
+    locked: false
 tags: []
 aliases: {}
 manual: []
@@ -48,12 +69,12 @@ sources:
       - away.clubId
     note: Landsdelsseriens samlede vårterminliste (s. 16) oppgir samme kamp og samme hjemmelag.
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
-    page: "69"
+    page: "60"
     fields:
       - status
       - home.score
       - away.score
-    note: Sesongoversikten dokumenterer landsdelsseriekampen mot Hødd hjemme med 0–1 sett fra AaFK.
+    note: "Resultatlisten (s. 60) fører «ÅFK—Hødd 0—5»."
   - sourceId: sunnmorsposten-19600523-548315c78608312cb783a126dca6a565
     page: "6"
     fields:

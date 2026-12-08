@@ -9,14 +9,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: sogndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 8646
+referee: Terje Hauge
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 31
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 43
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 67
+    type: goal
+    team: away
+    player: Håvard Flo
+lineups:
+  home:
+    starters:
+      - Nenad Novakovic
+      - Enar Jääger
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Jonathan Parr
+      - Lasse Olsen
+      - Johan Arneng
+      - Amund Skiri
+      - Trond Fredriksen
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Diego Silva
+      - Alexander Mathisen
+      - Khari Stephenson
+  away:
+    formation: 4-4-2
+    starters:
+      - Piotr Leciejewski
+      - Lukasz Nadolski
+      - Lars Grorud
+      - Morten Christensen
+      - Per Egil Flo
+      - Henrik Furebotn
+      - Daniel Marcin Lubieniecki
+      - Rune Bolseth
+      - Mats Solheim
+      - Tarjei Dale
+      - Håvard Flo
+    subs:
+      - Kai Risholt
+      - Harald Stormoen
+      - Anders Stadheim
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2113d051e7f37cb618de68dcc8c3a1e6?page=24
+    date: 2008-11-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -30,12 +88,30 @@ providers:
       - home.score
       - away.score
       - competition.round
-note: >-
-  Kvalifiseringskamp etter serien, ikke en serierunde. RSSSF lister den under
-  samme sesongtabell, og parseren arvet rundenummeret fra kampen over.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2008&oldid=152149855
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2113d051e7f37cb618de68dcc8c3a1e6?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-11-13, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 2008-premier-2008-11-12-aalesunds-fk-sogndal
 manual: []
+note: Kvalifiseringskamp etter serien, ikke en serierunde. RSSSF lister den under samme sesongtabell, og parseren arvet rundenummeret fra kampen over.

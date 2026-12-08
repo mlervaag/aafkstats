@@ -1,0 +1,50 @@
+id: 1958-06-01-aalesunds-fk-clausenengen
+date: 1958-06-01
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: clausenengen
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/83d38048e6991c8dcc74d712c4dc5271?page=1
+    date: 1958-06-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/83d38048e6991c8dcc74d712c4dc5271?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 2.6.1958 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 4–2 over Clausenengen i 2. divisjonskampen «på Aksla stadion i går», søndag 1. juni. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører ÅFK–Clausenengen 4–2 i rekken med vårkampene. Avlesningen plasserer rekken under «Sommer-cupen», som for Braatt-kampen 11.5.1958, men Tidens Krav kaller kampen en 2. divisjonskamp.

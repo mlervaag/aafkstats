@@ -1,13 +1,23 @@
-import { describe, it, expect } from "vitest";
+import { afterAll, beforeAll, describe, it, expect } from "vitest";
 import {
   diffStructuralAdditivity,
   runArchivePreservationAudit,
 } from "../src/historical/archive-preservation.js";
+import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { readFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { loadHarvestExceptions } from "../src/cli/historical-harvest-check.js";
 import {
+  appendToExceptionArchive,
+  parsePreservationExceptions,
   resolveAuthorizedExceptions,
   preservationExceptionKey,
+  takeExceptionBlocks,
   type PreservationException,
 } from "../src/preservation-exceptions.js";
+import { repoRoot } from "../src/load.js";
 import { auditSourceInventory } from "../src/historical/source-inventory.js";
 import { markdownV1Parser } from "../src/historical/review-parser.js";
 import {
@@ -277,6 +287,128 @@ describe("Strukturell additivitet i arkivet", () => {
     });
   });
 
+  describe("planen for en kamp som ikke er spilt", () => {
+    /**
+     * Lillestrøm–AaFK 8. november 2026. FotMob oppga «Aaraasen Stadion» da
+     * terminlista ble hentet i august, og «Åråsen Stadion» da kampen var spilt.
+     * Rutinen etter kamp førte inn resultatet, og vernet stanset PR #275 på
+     * arenaen alene. Det arkivet har om en kamp som ikke er spilt er kildens
+     * plan, og den retter kilden til kampen går.
+     */
+    const terminfestet = {
+      id: "2026-11-08-lillestrom-aalesunds-fk",
+      date: "2026-11-08",
+      kickoff: "17:00",
+      status: "scheduled",
+      competition: { id: "eliteserien", season: 2026, stage: "regular_season", round: 26 },
+      home: { clubId: "lillestrom", score: null },
+      away: { clubId: "aalesunds-fk", score: null },
+      venueId: "aaraasen-stadion",
+      neutralVenue: false,
+      referee: "Oppsatt Dommer",
+      aliases: { fotmob: "5105044" },
+    };
+    const spilt = {
+      ...terminfestet,
+      status: "played",
+      home: { clubId: "lillestrom", score: 3 },
+      away: { clubId: "aalesunds-fk", score: 2 },
+      venueId: "arasen-stadion",
+      attendance: 6646,
+      referee: "Stian Røvig Sletner",
+    };
+    const audit = (base: Record<string, unknown>, head: Record<string, unknown>) => runArchivePreservationAudit([
+      {
+        domain: "match",
+        base: new Map([[String(base.id), base]]),
+        head: new Map([[String(head.id), head]]),
+      },
+    ]);
+
+    it("godtar at arenaen og dommeren er rettet når kampen føres inn som spilt", () => {
+      const result = audit(terminfestet, spilt);
+      expect(result.destructiveChanges).toBe(0);
+      expect(result.changes).toHaveLength(0);
+    });
+
+    it("godtar et flyttet avspark på en kamp som fortsatt står på terminlista", () => {
+      // Fredrikstad–AaFK 29. november 2026: TV-oppsettet flyttet avsparket fra
+      // 17:00 til 14:30. PR #258 og #261 ble stanset, og #262 måtte gi en
+      // dispensasjon for én kamp og ett felt.
+      const result = audit(terminfestet, { ...terminfestet, kickoff: "14:30" });
+      expect(result.destructiveChanges).toBe(0);
+    });
+
+    it("godtar ny runde og nøytral bane i den samme planen", () => {
+      const result = audit(terminfestet, {
+        ...terminfestet,
+        competition: { ...terminfestet.competition, round: 27 },
+        neutralVenue: true,
+      });
+      expect(result.destructiveChanges).toBe(0);
+    });
+
+    it("stanser de samme feltene når arkivet allerede har utfallet", () => {
+      // Arenaen og avsparket for en spilt kamp er historikk, ikke en plan.
+      for (const endring of [{ venueId: "aaraasen-stadion" }, { kickoff: "14:30" }, { referee: "En Annen" }]) {
+        const result = audit(spilt, { ...spilt, ...endring });
+        expect(result.destructiveChanges, JSON.stringify(endring)).toBe(1);
+      }
+    });
+
+    it("stanser et planfelt som forsvinner", () => {
+      const { venueId: _venueId, ...utenArena } = spilt;
+      const result = audit(terminfestet, utenArena);
+      expect(result.destructiveChanges).toBe(1);
+      expect(result.changes[0]).toMatchObject({ path: "venueId", changeType: "remove" });
+    });
+
+    it("lar lagene, konkurransen og datoen stå fast også før kampen er spilt", () => {
+      const endringer: Record<string, unknown>[] = [
+        { home: { clubId: "molde-fk", score: null } },
+        { competition: { ...terminfestet.competition, id: "nm" } },
+        { competition: { ...terminfestet.competition, season: 2027 } },
+        { date: "2026-11-09" },
+      ];
+      for (const endring of endringer) {
+        const result = audit(terminfestet, { ...terminfestet, ...endring });
+        expect(result.destructiveChanges, JSON.stringify(endring)).toBe(1);
+      }
+    });
+
+    it("regner en utsatt kamp som åpen: den kan terminfestes på nytt, spilles eller avlyses", () => {
+      const utsatt = { ...terminfestet, status: "postponed" };
+      for (const status of ["scheduled", "played", "abandoned", "awarded", "cancelled"]) {
+        const result = audit(utsatt, { ...utsatt, status, kickoff: "19:00" });
+        expect(result.destructiveChanges, status).toBe(0);
+      }
+    });
+
+    it("kjenner igjen en utsatt kamp på kildens ID når den spilles på ny dato", () => {
+      const utsatt = { ...terminfestet, status: "postponed" };
+      const result = audit(utsatt, {
+        ...spilt,
+        id: "2026-11-11-lillestrom-aalesunds-fk",
+        date: "2026-11-11",
+        kickoff: "19:00",
+      });
+      expect(result.destructiveChanges).toBe(0);
+      expect(result.filesDeleted).toBe(0);
+      expect(result.approvedMatchMoves).toBe(1);
+    });
+
+    it("gir ikke planfeltene fri i et annet domene", () => {
+      const result = runArchivePreservationAudit([
+        {
+          domain: "observation",
+          base: new Map([["o-1", { id: "o-1", status: "scheduled", kickoff: "17:00", venueId: "aaraasen-stadion" }]]),
+          head: new Map([["o-1", { id: "o-1", status: "scheduled", kickoff: "14:30", venueId: "arasen-stadion" }]]),
+        },
+      ]);
+      expect(result.destructiveChanges).toBe(2);
+    });
+  });
+
   it("bruker samme fritak kun for kamper, ikke for et likelydende statusfelt i et annet domene", () => {
     const result = runArchivePreservationAudit([
       {
@@ -391,10 +523,117 @@ describe("Unntak kan ikke godkjennes av endringen som bruker dem", () => {
     expect(result.selfApproved).toHaveLength(0);
   });
 
+  it("lar endringen som bruker et godkjent unntak, ta det ut av fila", () => {
+    const result = resolveAuthorizedExceptions([exception], []);
+    expect(result.authorized).toEqual([exception]);
+    expect(result.consumed).toEqual([exception]);
+    expect(result.selfApproved).toHaveLength(0);
+  });
+
+  it("flytter bare blokkene som er brukt, og lar resten stå som skrevet", () => {
+    const text = [
+      "# Topptekst som skal stå.",
+      "exceptions:",
+      "  - entity: person",
+      "    id: lauritz-giske",
+      "    path: roles/formann-1924",
+      "    change: remove",
+      "    reason: >",
+      "      Rollen tilhørte feil person,",
+      "      bekreftet mot faksimile side 12.",
+      "    sources: []",
+      "  - entity: match",
+      "    id: 2013-10-06-lillestrom-aalesunds-fk",
+      "    path: conflicts[0]",
+      "    change: remove",
+      "    reason: Konflikten avgjøres med en tredje kilde.",
+      "    sources: []",
+      "",
+    ].join("\n");
+    const { kept, taken } = takeExceptionBlocks(text, new Set(["match|2013-10-06-lillestrom-aalesunds-fk|conflicts/0|remove"]));
+    expect(taken).toHaveLength(1);
+    expect(taken[0]).toContain("id: 2013-10-06-lillestrom-aalesunds-fk");
+    expect(kept).toContain("# Topptekst som skal stå.");
+    expect(kept).toContain("      bekreftet mot faksimile side 12.");
+    expect(parsePreservationExceptions(kept).map((ex) => ex.id)).toEqual(["lauritz-giske"]);
+
+    const archive = appendToExceptionArchive(null, taken);
+    expect(parsePreservationExceptions(archive).map((ex) => ex.id)).toEqual(["2013-10-06-lillestrom-aalesunds-fk"]);
+    const twice = appendToExceptionArchive(archive, takeExceptionBlocks(kept, new Set(["person|lauritz-giske|roles/formann-1924|remove"])).taken);
+    expect(parsePreservationExceptions(twice)).toHaveLength(2);
+  });
+
+  it("skriver en tom liste når alle unntak er brukt", () => {
+    const text = "# Topp\nexceptions:\n  - entity: person\n    id: lauritz-giske\n    path: name\n    change: mutate\n    reason: Navnet var feil skrevet i kilden.\n";
+    const { kept } = takeExceptionBlocks(text, new Set(["person|lauritz-giske|name|mutate"]));
+    expect(kept).toBe("# Topp\nexceptions: []\n");
+    expect(parsePreservationExceptions(kept)).toEqual([]);
+  });
+
+  it("leser arkivfila med samme skjema som unntaksfila", async () => {
+    // Samme sti kan trenge et nytt unntak senere, så de to filene kan ha like
+    // nøkler. Det arkivfila skal være, er lesbar og fullstendig.
+    const dir = join(repoRoot(), "data");
+    const live = parsePreservationExceptions(await readFile(join(dir, "preservation-exceptions.yaml"), "utf8"));
+    const archived = parsePreservationExceptions(await readFile(join(dir, "preservation-exceptions-archive.yaml"), "utf8"));
+    expect(archived.length).toBeGreaterThanOrEqual(318);
+    expect(Array.isArray(live)).toBe(true);
+  });
+
   it("skiller unntak som gjelder ulik sti eller endringstype", () => {
     const otherPath = { ...exception, path: "roles/kasserer-1930" };
     expect(preservationExceptionKey(exception)).not.toBe(preservationExceptionKey(otherPath));
     expect(resolveAuthorizedExceptions([exception], [otherPath]).selfApproved).toHaveLength(1);
+  });
+});
+
+describe("Batch-sjekken leser unntakene slik bevaringskontrollen gjør", () => {
+  // Et eget git-repo med to commits: BASE har unntaket, HEAD har brukt det og flyttet det
+  // til arkivfila, og har lagt inn et nytt. Konfigurasjonen holdes utenfor brukerens egen.
+  const unntak = (id: string) =>
+    `  - entity: person\n    id: ${id}\n    path: name\n    change: mutate\n    reason: Navnet var feil skrevet i kilden.\n`;
+  let dir: string;
+  let base: string;
+  let head: string;
+
+  beforeAll(() => {
+    dir = mkdtempSync(join(tmpdir(), "aafk-harvest-unntak-"));
+    const tomConfig = join(dir, "tom.gitconfig");
+    writeFileSync(tomConfig, "");
+    const git = (...args: string[]) =>
+      execFileSync("git", ["-c", "user.name=Test", "-c", "user.email=test@example.invalid", ...args], {
+        cwd: dir,
+        env: { ...process.env, GIT_CONFIG_GLOBAL: tomConfig, GIT_CONFIG_NOSYSTEM: "1" },
+        encoding: "utf8",
+      }).trim();
+    git("init", "-q");
+    mkdirSync(join(dir, "data"));
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), `exceptions:\n${unntak("lauritz-giske")}`);
+    git("add", "data");
+    git("commit", "-q", "-m", "base");
+    base = git("rev-parse", "HEAD");
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), `exceptions:\n${unntak("ny-person")}`);
+    writeFileSync(join(dir, "data", "preservation-exceptions-archive.yaml"), `exceptions:\n${unntak("lauritz-giske")}`);
+    git("add", "data");
+    git("commit", "-q", "-m", "head");
+    head = git("rev-parse", "HEAD");
+  });
+
+  afterAll(() => rmSync(dir, { recursive: true, force: true }));
+
+  it("godtar et unntak som endringen har brukt og flyttet til arkivfila", async () => {
+    const exceptions = await loadHarvestExceptions(base, head, dir);
+    expect(exceptions.map((ex) => ex.id)).toContain("lauritz-giske");
+  });
+
+  it("godtar ikke et unntak som er lagt inn i samme endring", async () => {
+    const exceptions = await loadHarvestExceptions(base, head, dir);
+    expect(exceptions.map((ex) => ex.id)).not.toContain("ny-person");
+  });
+
+  it("leser HEAD fra arbeidstreet når sjekken kjøres lokalt", async () => {
+    const exceptions = await loadHarvestExceptions(base, "working-tree", dir);
+    expect(exceptions.map((ex) => ex.id)).toEqual(["lauritz-giske"]);
   });
 });
 

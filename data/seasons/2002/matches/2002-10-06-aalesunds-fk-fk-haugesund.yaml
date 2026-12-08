@@ -10,14 +10,66 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: fk-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3613
+referee: Bjarne Hansen
+events:
+  - minute: 13
+    type: penalty_goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 51
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 52
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 60
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 86
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: home
+    player: Hans Jørgen Andersen
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Jan Kjell Larsen
+      - Dag Martin Tverborgvik
+      - Mustapha Sama
+      - Odd H. Bygnes
+      - Arild Andersen
+      - Steinar Lein
+      - Per Anderson
+      - Asle Andersen
+      - Christian Grindheim
+      - Bala Garba
+      - Kjetil Rødal
+    subs:
+      - Jone Samuelsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/907bb4f1b6fcc2d48b80223a54e45b4b?page=16
+    date: 2002-10-07
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +83,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aaba6fde4073efe2840f697e0aa45c8a?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-10-07, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/907bb4f1b6fcc2d48b80223a54e45b4b?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-10-07, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

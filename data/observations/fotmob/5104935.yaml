@@ -1,18 +1,20 @@
 providerId: fotmob
 externalId: "5104935"
 matchId: 2026-10-25-sarpsborg-08-aalesunds-fk
-retrievedAt: 2026-09-05
+retrievedAt: 2026-11-29
 adapter: fotmob@5
-payloadHash: sha256:0943daade799881f6a4220d0d6685e457886d9d11d4fb2962ab494f282a4c819
+payloadHash: sha256:6f988ca54ef334536d91b184b77e7ec28ccf0892d479e1a6412d22826fbc26cb
 raw:
   externalId: "5104935"
   date: 2026-10-25
   kickoff: 17:00
-  status: scheduled
+  status: FT
   home: Sarpsborg 08
   homeId: "8509"
   away: Aalesund
   awayId: "8404"
+  homeScore: 2
+  awayScore: 1
   competition: Eliteserien
   competitionId: "59"
   season: 2026
@@ -21,9 +23,11 @@ raw:
 normalized:
   date: 2026-10-25
   kickoff: 17:00
-  status: scheduled
+  status: played
   home.clubId: sarpsborg-08
   away.clubId: aalesunds-fk
+  home.score: 2
+  away.score: 1
   competition.id: eliteserien
   competition.season: 2026
   competition.round: 12
@@ -35,5 +39,7 @@ fields:
   - competition
   - home.clubId
   - away.clubId
+  - home.score
+  - away.score
   - competition.round
 warnings: []

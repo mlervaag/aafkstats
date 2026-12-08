@@ -10,14 +10,77 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10775
+referee: Brage Sandmoen
+events:
+  - minute: 37
+    type: goal
+    team: away
+    player: Tommy Eide Møster
+  - minute: 49
+    type: goal
+    team: away
+    player: Trond Strande
+  - minute: 69
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 76
+    type: goal
+    team: away
+    player: Stian Ohr
+  - minute: 90
+    stoppage: 3
+    type: goal
+    team: away
+    player: Madio Konate
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Stian Johnsen
+      - Eirik Hoseth
+      - Lasse Olsen
+    subs:
+      - Bechara Oliveira
+      - Tor Hogne Aarøy
+      - Eamon Zayed
+  away:
+    formation: 4-4-2
+    starters:
+      - Knut Dørum Lillebakk
+      - Trond Strande
+      - Marcus Andreasson
+      - Petter Christian Singsaas
+      - Øyvind Gjerde
+      - John Andreas Husøy
+      - Petter Rudi
+      - Daniel Berg Hestad
+      - Tommy Eide Møster
+      - Stian Ohr
+      - Rob Friend
+    subs:
+      - Matej Mavric
+      - Toni Kallio
+      - Madio Konate
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6f252bc5af389a3cd518a0e5b08faa2c?page=19
+    date: 2005-09-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,6 +94,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f252bc5af389a3cd518a0e5b08faa2c?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-09-14, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

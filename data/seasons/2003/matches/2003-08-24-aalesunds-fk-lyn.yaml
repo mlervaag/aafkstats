@@ -10,14 +10,64 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lyn
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4787
+referee: Tommy Skjerven
+events:
+  - minute: 51
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 69
+    type: goal
+    team: home
+    player: Adam Skumawitz
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Morten Moldskred
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Adam Skumawitz
+    subs:
+      - Jonny Hansen
+      - Øyvind Gjerde
+      - Fredrik Klock
+  away:
+    formation: 4-5-1
+    starters:
+      - Ali Al-Habsi
+      - Frode Hansen
+      - Kristian Onstad
+      - Tommy Berntsen
+      - Yngvar Håkonsen
+      - Jan Derek Sørensen
+      - Thomas Lagerlöf
+      - Jonny Hanssen
+      - Per Egil Swift
+      - Johann Gudmundsson
+      - Helgi Sigurdsson
+    subs:
+      - Tomasz Sokolowski
+      - Ole Bjørn Sundgot
+      - Jakob Augustsson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8cffc43973fc8efb82fe2d34db269955?page=16
+    date: 2003-08-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +81,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/18s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8cffc43973fc8efb82fe2d34db269955?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-08-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

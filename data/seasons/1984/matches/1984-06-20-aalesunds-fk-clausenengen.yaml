@@ -15,11 +15,63 @@ away:
   clubId: clausenengen
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 500
+referee: Kåre Erlandsen
+events:
+  - minute: 10
+    type: own_goal
+    team: home
+  - minute: 21
+    type: goal
+    team: home
+    player: John Helge Aam
+  - minute: 34
+    type: substitution
+    team: away
+    player: Tom Røsand
+    playerOff: Per Ole Egstad
+  - minute: 38
+    type: goal
+    team: home
+    player: Jens Skarbø
+  - minute: 49
+    type: penalty_goal
+    team: home
+    player: Harald Thorsen
+  - minute: 58
+    type: substitution
+    team: away
+    player: Håkon Løvik
+    playerOff: Per Sjøtrø
+  - minute: 77
+    type: goal
+    team: home
+    player: Harald Thorsen
+lineups:
+  away:
+    starters:
+      - Terje Bergsnev
+      - Per Ole Egstad
+      - Johan M. Teiseth
+      - Ole Erik Stavrum
+      - Roy Blakstad
+      - Per Sjøtrø
+      - Knut Utheim
+      - Åge Sivertsen
+      - Pat Schanzenbecker
+      - Ola Lyngvær
+      - Jan Arild Nasvik
+    subs:
+      - Tom Røsand
+      - Håkon Løvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/482f1beb789a1fca2d835a3f8b6c83b3?page=9
+    date: 1984-06-21
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/f1c8a45acc4c18fb85246de91512cc41?page=7
     date: 1984-06-21
 providers:
   - providerId: rsssf
@@ -42,16 +94,28 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1984-cup-1984-06-20-aalesunds-fk-clausenengen
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1c8a45acc4c18fb85246de91512cc41?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1984-06-21, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1c8a45acc4c18fb85246de91512cc41?page=7
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1984
     page: "16"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
     note: Senior-NM-resultat i eksplisitt årsrapporttabell.
   - sourceId: sunnmorsposten-19840621-482f1beb789a1fca2d835a3f8b6c83b3
     page: "10"
@@ -61,4 +125,21 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
+confidence: probable
+conflicts:
+  - field: attendance
+    values:
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/482f1beb789a1fca2d835a3f8b6c83b3?page=9
+      - value: 800
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/f1c8a45acc4c18fb85246de91512cc41?page=7"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases:
+  rsssf: 1984-cup-1984-06-20-aalesunds-fk-clausenengen
+manual: []

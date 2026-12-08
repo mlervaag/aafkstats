@@ -1,0 +1,50 @@
+id: 1961-08-27-aalesunds-fk-langevag
+date: 1961-08-27
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: langevag
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/896aeed9fa2bf9d43483a2946faf8276?page=7
+    date: 1961-08-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/896aeed9fa2bf9d43483a2946faf8276?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 28.8.1961 s. 8 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 1–0 over Langevåg på Aksla stadion «i går», søndag 27. august. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Langevåg 1–0 under «Høst».

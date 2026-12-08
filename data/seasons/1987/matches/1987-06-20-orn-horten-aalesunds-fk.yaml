@@ -10,14 +10,65 @@ competition:
 home:
   clubId: orn-horten
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 400
+referee: Torodd Presberg
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Morten Kihle
+  - minute: 11
+    type: own_goal
+    team: away
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Rune Ulvestad
+  - minute: 60
+    type: goal
+    team: home
+    player: Terje Børstad
+  - minute: 75
+    type: goal
+    team: home
+    player: Terje Børstad
+  - minute: 82
+    type: substitution
+    team: away
+    player: Tore Kristoffersen
+    playerOff: Frank Austdal
+  - minute: 82
+    type: substitution
+    team: away
+    player: Steinar Henden
+    playerOff: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Olav Aarø
+      - Tore Brogstad
+      - Frank Austdal
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Rune Ulvestad
+    subs:
+      - Tore Kristoffersen
+      - Steinar Henden
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7dc49be71c3eb9325e0915e16d33ad6d?page=8
+    date: 1987-06-22
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83042&underside=kamper
@@ -32,6 +83,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99047.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7dc49be71c3eb9325e0915e16d33ad6d?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-06-22, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

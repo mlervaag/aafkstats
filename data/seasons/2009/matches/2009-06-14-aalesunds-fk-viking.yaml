@@ -10,14 +10,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: viking
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10001
+referee: Brage Sandmoen
+events:
+  - minute: 17
+    type: goal
+    team: away
+    player: Martin Fillo
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Alexander Mathisen
+      - Johan Arneng
+      - Khari Stephenson
+      - Peter Orry Larsen
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Jonatan Tollås Nation
+      - Peter Kopteff
+      - Demar Phillips
+  away:
+    formation: 4-5-1
+    starters:
+      - Thomas Myhre
+      - Trond Erik Bertelsen
+      - Børre Steenslid
+      - Ragnvald Soma
+      - Håkon Skogseid
+      - Jone Samuelsen
+      - Tomasz Sokolowski
+      - André Danielsen
+      - Martin Fillo
+      - Birkir Bjarnason
+      - Peter Ijeh
+    subs:
+      - Vidar Nisja
+      - Tommy Høiland
+      - Mame Niang
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6e53ad574caa584fb302b157e8536631?page=20
+    date: 2009-06-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +77,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/13s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6e53ad574caa584fb302b157e8536631?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-06-15, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

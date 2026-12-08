@@ -15,8 +15,84 @@ away:
   clubId: molde-fk
   score: 4
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 4000
+referee: Egil Nervik
+events:
+  - minute: 4
+    type: goal
+    team: away
+    player: Per Arne Aase
+  - minute: 13
+    type: goal
+    team: home
+    player: Roger Holand
+  - minute: 43
+    type: goal
+    team: away
+    player: Steinar Henden
+  - minute: 46
+    type: substitution
+    team: home
+    player: Gunnar Hagen
+    playerOff: Steinar Krøvel
+  - minute: 46
+    type: substitution
+    team: away
+    player: Rune Ulvestad
+    playerOff: Knut Hallvard Eikrem
+  - minute: 51
+    type: goal
+    team: away
+    player: Jan Berg
+  - minute: 64
+    type: substitution
+    team: away
+    player: Einar Sekkeseter
+    playerOff: Ivar Helge Mittet
+  - minute: 68
+    type: goal
+    team: away
+    player: Stein Olav Hestad
+  - minute: 81
+    type: substitution
+    team: home
+    player: Geir Sandal
+    playerOff: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Reidar Roald
+      - Terje Dahl
+      - Bjørn Andersen
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Stig Kavli
+      - Jarle Myking
+      - Tore Brogstad
+      - Stan Williams
+      - Erik Fosse
+      - Roger Holand
+    subs:
+      - Gunnar Hagen
+      - Geir Sandal
+  away:
+    starters:
+      - Inge Bratteteig
+      - Ivar Helge Mittet
+      - Bertil Stranden
+      - Ulrich Møller
+      - Tor G. Hagbø
+      - Geir Malmedal
+      - Per Arne Aase
+      - Knut Hallvard Eikrem
+      - Stein Olav Hestad
+      - Jan Berg
+      - Steinar Henden
+    subs:
+      - Einar Sekkeseter
+      - Rune Ulvestad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d2d7ffda948568c7556373c9a846a6a3?page=8
@@ -43,13 +119,16 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99009"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d2d7ffda948568c7556373c9a846a6a3?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-05-02, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830502-d2d7ffda948568c7556373c9a846a6a3
     page: "9"
@@ -59,4 +138,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 4000
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99009"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

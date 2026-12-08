@@ -1,0 +1,52 @@
+id: 1964-09-06-aalesunds-fk-kfk
+date: 1964-09-06
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 3
+away:
+  clubId: kfk
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/60345927af9d2f41cbc5cffe7f1ec6c3?page=6
+    date: 1964-09-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/60345927af9d2f41cbc5cffe7f1ec6c3?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 7.9.1964 s. 7 av en assistent 8. desember 2026. Overskriften sier at ÅFK vant 3–2 over KFK, og referatet sier at Ålesund ledet 3–0 ved pause i 3. divisjonskampen «på Aksla i går», søndag 6. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører ÅFK–KFK 3–2 under «Seriekamper».

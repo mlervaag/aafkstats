@@ -1,0 +1,50 @@
+id: 1964-08-09-aalesunds-fk-andalsnes
+date: 1964-08-09
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: andalsnes
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/1c703de4d529a792be7683c20f2cad69?page=7
+    date: 1964-08-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1c703de4d529a792be7683c20f2cad69?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 10.8.1964 s. 8 av en assistent 8. desember 2026. Referatet under Ålesund–Åndalsnes 1–0 sier at kampen ble spilt «i Ålesund søndag», altså 9. august, at første omgang ble målløs og at Ålesund scoret i andre omgang. Resultatspalten på samme side fører Ålesund–Åndalsnes 1–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører ÅFK–Åndalsnes 1–0 under «Seriekamper».

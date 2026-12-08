@@ -1,0 +1,42 @@
+providerId: rsssf
+externalId: 1994-second5-1994-04-24-floro-aalesunds-fk
+matchId: 1994-04-24-floro-aalesunds-fk
+retrievedAt: 2026-12-06
+adapter: rsssf@1
+payloadHash: sha256:6fe5843dae348b20b3803d0c1bcc408ede32dee4bf43f6a954db57b7cafba25e
+raw:
+  externalId: 1994-second5-1994-04-24-floro-aalesunds-fk
+  date: 1994-04-24
+  status: played
+  home: Florø
+  homeId: floro
+  away: Aalesunds FK
+  awayId: aalesunds
+  homeScore: 1
+  awayScore: 1
+  competition: Second5
+  competitionId: Second5
+  season: 1994
+  round: 1
+  url: http://www.rsssf.no/1994/Second5.html
+normalized:
+  date: 1994-04-24
+  status: played
+  home.clubId: floro
+  away.clubId: aalesunds-fk
+  home.score: 1
+  away.score: 1
+  competition.id: andredivisjon
+  competition.season: 1994
+  competition.round: 1
+  competition.stage: regular_season
+fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+warnings: []

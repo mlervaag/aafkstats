@@ -47,7 +47,7 @@ table:
     outcome: none
   - position: 5
     name: Aurskog
-    clubId: null
+    clubId: aurskog
     played: 14
     wins: 6
     draws: 1
@@ -85,15 +85,40 @@ table:
     wins: 1
     draws: 3
     losses: 10
-    goalsFor: 12
-    goalsAgainst: 32
+    goalsFor: 13
+    goalsAgainst: 33
     points: 5
     outcome: relegated
 progression: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef13fa7a60b72576e0bdef98dcfd1947?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen i Tidens Krav 13.10.1969 s. 10, lest i faksimile av en assistent
+      8. desember 2026. Avisen gir kamper, mål og poeng for alle åtte lagene, ikke
+      seire, uavgjorte og tap. Falken står med 13–33. Poengtallet til Falken er
+      utydelig trykt, men summen av poengene gir 5. Siste runde står over tabellen:
+      Raufoss–Ørn 5–1 og Aurskog–Ham.kam. 4–0.
+  - providerId: rsssf
+    url: https://www.rsssf.no/1969/Second.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Kamper, mål og poeng er de samme som i Tidens Krav
+      for alle åtte lagene. Seire, uavgjorte og tap er de samme som i kretsens
+      årsrapport.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1969
     page: "14"
-    fields:
-      - table
+    fields: []
+    note: >
+      Tabellen som ble lagret fra denne siden i august 2026, hadde Falken med
+      12–32. Tidens Krav og RSSSF har 13–33, og raden er rettet i desember 2026.
+      De andre sju radene stemmer.
 note: >
-  2. divisjon avdeling B 1969. Sunnmøre Fotballkrets er primærkilde.
+  2. divisjon avdeling B 1969. Tidens Krav og RSSSF er enige om alle åtte radene.
+  Kretsens årsrapport var kilden til tabellen fram til desember 2026.

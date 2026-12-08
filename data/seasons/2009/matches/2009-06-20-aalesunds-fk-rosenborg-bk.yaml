@@ -10,14 +10,68 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: rosenborg-bk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10778
+referee: Terje Hauge
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Didier Ya Konan
+  - minute: 20
+    type: goal
+    team: away
+    player: Trond Olsen
+  - minute: 76
+    type: goal
+    team: away
+    player: Rade Prica
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Alexander Mathisen
+      - Amund Skiri
+      - Khari Stephenson
+      - Peter Orry Larsen
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Diego Silva
+      - Jonathan Parr
+      - Sverre Økland
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Rune Almenning Jarstein
+      - Roar Strand
+      - Kris Stadsgaard
+      - Alejandro Lago
+      - Andreas Nordvik
+      - Alexander Tettey
+      - Vadim Demidov
+      - Didier Ya Konan
+      - Per Ciljan Skjelbred
+      - Trond Olsen
+      - Rade Prica
+    subs:
+      - Pål André Helland
+      - Steffen Iversen
+      - Kjell Rune Sellin
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ddd2cdd01b199f6d5d9f2d7561692811?page=19
+    date: 2009-06-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +85,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/14s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ddd2cdd01b199f6d5d9f2d7561692811?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-06-22, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

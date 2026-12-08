@@ -10,14 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: stromsgodset
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10246
+referee: Espen Berntsen
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Benjamin Kibebe
+  - minute: 64
+    type: goal
+    team: away
+    player: Fredrik Nordkvelle
+  - minute: 75
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 90
+    type: goal
+    team: home
+    player: Peter Orry Larsen
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Jonathan Parr
+      - Alexander Mathisen
+      - Karl Oskar Fjørtoft
+      - Johan Arneng
+      - Denis Selimovic
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Peter Orry Larsen
+      - Lasse Olsen
+      - Jonatan Tollås
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Alexander Aas
+      - Inge André Olsen
+      - Glenn Andersen
+      - Joel Riddez
+      - Ousman Nyan
+      - Fredrik Winsnes
+      - Fredrik Nordkvelle
+      - Stian Ohr
+      - David Nielsen
+      - Mattias Andersson
+    subs:
+      - Thomas Sørum
+      - Steffen Nystrøm
+      - Kristian Sørli
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2b411a8bea357301a9fa435b7bd7a6cb?page=20
+    date: 2008-06-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,6 +89,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/9s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2b411a8bea357301a9fa435b7bd7a6cb?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-06-02, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

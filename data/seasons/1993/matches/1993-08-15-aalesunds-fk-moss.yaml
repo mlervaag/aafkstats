@@ -15,11 +15,62 @@ away:
   clubId: moss
   score: 5
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1196
+referee: Geir Tore Mathisen
+events:
+  - minute: 36
+    type: goal
+    team: away
+    player: Terje Pedersen
+  - minute: 51
+    type: goal
+    team: away
+    player: Terje Pedersen
+  - minute: 63
+    type: goal
+    team: away
+    player: Ronny Andersen
+  - minute: 75
+    type: goal
+    team: home
+    player: Bjarte Skuseth
+  - minute: 78
+    type: goal
+    team: away
+    player: Kjell Olofsson
+  - minute: 81
+    type: goal
+    team: home
+    player: Bjarte Skuseth
+  - minute: 86
+    type: goal
+    team: away
+    player: Kjell Olofsson
+lineups:
+  away:
+    starters:
+      - Ronny Hvambsal
+      - Thomas Meyer Hansen
+      - Roar Jensen
+      - Johnny Melbye
+      - Pål Lystad
+      - Ronny Andersen
+      - Lars Jensen
+      - Rune Buer Johansen
+      - Kjell Olofsson
+      - Kjell Ove Henriksen
+      - Terje Pedersen
+    subs:
+      - Andreas Nyhaug
+      - Bård Erik Olsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/069793f74a922ad0768a96a8462528d1?page=14
+    date: 1993-08-16
+  - publisher: Moss Avis
+    url: https://www.nb.no/items/38b0442e8adc7c880dff1346eba12f8f?page=15
     date: 1993-08-16
 providers:
   - providerId: fotball-no
@@ -44,13 +95,15 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99089"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38b0442e8adc7c880dff1346eba12f8f?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Moss Avis 1993-08-16, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19930816-069793f74a922ad0768a96a8462528d1
     page: "15"
@@ -61,5 +114,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1196
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99089"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

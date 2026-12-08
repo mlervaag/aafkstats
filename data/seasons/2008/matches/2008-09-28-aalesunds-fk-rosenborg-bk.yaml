@@ -10,14 +10,68 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: rosenborg-bk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10528
+referee: Kristoffer Helgerud
+events:
+  - minute: 45
+    type: penalty_goal
+    team: home
+    player: Johan Arneng
+  - minute: 53
+    type: goal
+    team: away
+    player: Didier Ya Konan
+  - minute: 70
+    type: goal
+    team: away
+    player: Didier Ya Konan
+lineups:
+  home:
+    starters:
+      - Nenad Novakovic
+      - Daniel Arnefjord
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Jonathan Parr
+      - Lasse Olsen
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Khari Stephenson
+      - Peter Kopteff
+      - Tor Hogne Aarøy
+    subs:
+      - Trond Fredriksen
+      - Amund Skiri
+      - Glenn Roberts
+  away:
+    formation: 4-3-3
+    starters:
+      - Rune Almenning Jarstein
+      - Andreas Nordvik
+      - Kris Stadsgaard
+      - Vadim Demidov
+      - Mikael Dorsin
+      - Per Ciljan Skjelbred
+      - Anthony Annan
+      - Marek Sapara
+      - Abdou Razack Traore
+      - Steffen Iversen
+      - Didier Ya Konan
+    subs:
+      - Alejandro Lago
+      - Besart Berisha
+      - Øyvind Storflor
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/78f54f99e35480972d5de97dda4b98c6?page=20
+    date: 2008-09-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,6 +85,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/22s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/78f54f99e35480972d5de97dda4b98c6?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-09-29, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

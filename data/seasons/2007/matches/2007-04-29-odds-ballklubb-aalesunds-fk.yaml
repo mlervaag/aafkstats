@@ -10,14 +10,68 @@ competition:
 home:
   clubId: odds-ballklubb
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: skagerak-arena
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5125
+referee: Kjetil Sælen
+events:
+  - minute: 78
+    type: penalty_goal
+    team: home
+    player: Espen Ruud
+  - minute: 80
+    type: goal
+    team: home
+    player: Fredrik Gulsvik
+  - minute: 88
+    type: goal
+    team: home
+    player: Zbynek Pospech
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Rune Almenning Jarstein
+      - Espen Ruud
+      - Per Nilsson
+      - Steffen Hagen
+      - Tuomo Könönen
+      - Olof Hvidèn Watson
+      - Tommy Svindal Larsen
+      - Jan Tore Amundsen
+      - Jacob Sørensen
+      - Fernando de Ornelas
+      - Zbynek Pospech
+    subs:
+      - Fredrik Gulsvik
+      - Trond Viggo Toresen
+      - Chris Joyce
+  away:
+    starters:
+      - Adin Brown
+      - Benjamin Kibebe
+      - Amund Skiri
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Karl Oskar Fjørtoft
+      - Magnus Kihlberg
+      - Dag Roar Ørsal
+      - Jonathan Parr
+      - Lasse Olsen
+      - Joakim Austnes
+    subs:
+      - Thomas Pedersen
+      - Trond Fredriksen
+      - Joakim Alexandersson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1462dab261db52f11f2bbe75b871fc2b?page=18
+    date: 2007-04-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,8 +85,54 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/4s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2007&oldid=152149853
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1462dab261db52f11f2bbe75b871fc2b?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-04-30, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ac2d9a0cf7da85169bff63d0a84e196?page=26
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Kjetil Sælen
+        providerId: rsssf
+      - value: Terje Hauge
+        providerId: wikipedia
+      - value: Kjetil Sælen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2007-04-30, side 27, resultatboks lest med OCR: https://www.nb.no/items/6ac2d9a0cf7da85169bff63d0a84e196?page=26"
+    resolved: true
+    chosen: Kjetil Sælen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2007-04-30, side 27, oppgir Kjetil Sælen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2007-premier-2007-04-29-odds-ballklubb-aalesunds-fk

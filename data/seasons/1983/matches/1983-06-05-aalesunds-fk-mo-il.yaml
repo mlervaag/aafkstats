@@ -1,5 +1,5 @@
 id: 1983-06-05-aalesunds-fk-mo-il
-date: '1983-06-05'
+date: 1983-06-05
 dateConfidence: exact
 status: played
 competition:
@@ -15,28 +15,70 @@ away:
   clubId: mo-il
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Per Berge
+events:
+  - minute: 77
+    type: substitution
+    team: home
+    player: Tore Brogstad
+    playerOff: Jens Skarbø
+  - minute: 86
+    type: substitution
+    team: home
+    player: Erik Fosse
+    playerOff: Stig Kavli
+lineups:
+  home:
+    starters:
+      - Reidar Roald
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Gunnar Hagen
+      - Jarle Myking
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Stig Kavli
+      - Elling Kjerstad
+    subs:
+      - Tore Brogstad
+      - Erik Fosse
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4cc32db21051cbab408e7eaf91598eb3?page=10
+    date: 1983-06-06
 providers:
-- providerId: fotball-no
-  url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
-  retrievedAt: '2026-08-05'
-  fields:
-  - date
-  - status
-  - competition
-  - competition.round
-  - home.clubId
-  - away.clubId
-  - home.score
-  - away.score
-  note: NFF kampnummer 99044.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
+    retrievedAt: 2026-08-05
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: NFF kampnummer 99044.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4cc32db21051cbab408e7eaf91598eb3?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-06-06, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases:
-  fotball-no: '99044'
+  fotball-no: "99044"
 manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som
-  åpenbart tilhører andre kamper.
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

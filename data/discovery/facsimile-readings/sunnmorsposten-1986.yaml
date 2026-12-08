@@ -1,0 +1,509 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1986.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen i 1986 er som i 1985. Den står ved referatet og gir resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb, gule kort uten minutt og AaFKs
+# lag med innbytterne i parentes («Tore Brogstad (Erik Fosse 76. min.)»). Stjernene etter
+# laget er en vurdering og føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1986.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Kallenavnet, som i 1983–1985. Laget har bare én Aam, John Helge Aam.
+  «Bobbo» Aam: John Helge Aam
+  Bobbo Aam: John Helge Aam
+  # Boksen fra Steinkjer 3. august skriver Per Arild Aase. De andre boksene i 1986 skriver
+  # Per Arne Aase, og laget har bare én Aase.
+  Per Arild Aase: Per Arne Aase
+  # Hødds lag fra Høddvoll 17. august skriver Otta. Målrekka og stjernelista i samme boks
+  # skriver Otto.
+  Otta Sundgot: Otto Sundgot
+  # Boksen fra Sande 8. juni skriver Øyvind, boksene fra september Øivind.
+  Øivind Stensøe: Øyvind Stensøe
+readings:
+  - matchId: 1986-04-27-aalesunds-fk-steinkjer
+    issueId: "0b73e7abceed64ac5c7ae8f060a33303"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860428_104_96_1
+    issued: 1986-04-28
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1800
+    referee: Hans Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 2, type: goal, team: away, player: Bjørn Egil Wibe }
+      - { minute: 63, type: goal, team: home, player: Per Arne Aase }
+      - { type: yellow_card, team: home, player: John Helge Aam }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Per Arne Aase, Geir Eidskrem, Eivind Syversen, John Helge Aam, Arild Holm, Sture Fladmark, Stan Williams, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Erik Fosse, minute: 76, replaced: Tore Brogstad }
+    note: Gult kort uten minutt i boksen.
+  - matchId: 1986-05-03-mjolner-aalesunds-fk
+    issueId: "b0182679e0c1b08fd490a19838eba196"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860505_104_101_1
+    issued: 1986-05-05
+    page: 11
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Narvik stadion
+    attendance: 646
+    referee: Eirik Heim
+    refereeClub: Silsand
+    events:
+      - { minute: 21, type: goal, team: away, player: Arild Holm }
+      - { minute: 33, type: goal, team: away, player: Stan Williams }
+      - { minute: 75, type: goal, team: away, player: Stan Williams }
+      - { type: yellow_card, team: home, player: Bengt Jensen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bobbo Aam, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Arild Holm, Stan Williams, Sture Fladmark, Tore Brogstad, Steinar Henden, Einar Arne Roth]
+        substitutes:
+          - { player: Hallgeir Austnes, minute: 89, replaced: Arild Holm }
+          - { player: Erling Ytterland, minute: 88, replaced: Tore Brogstad }
+    note: Det tredje målet står bare som «Williams». Gult kort uten minutt i boksen.
+  - matchId: 1986-05-08-aalesunds-fk-hodd
+    issueId: "2fa197bfc42ca00bf7407f0b0c2e6bba"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860509_104_104_1
+    issued: 1986-05-09
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 3200
+    referee: Terje Singsaas
+    refereeClub: Steinkjer
+    events:
+      - { minute: 37, type: penalty_goal, team: home, player: Arild Holm }
+      - { minute: 53, type: goal, team: home, player: Steinar Henden }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: away, player: Audun Wingsternes }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, John Helge Aam, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Arild Holm, Sture Fladmark, Stan Williams, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+    note: Begge lag står bare med etternavn. AaFKs fornavn er tatt fra boksene mot Steinkjer og Mjølner, med de samme elleve. Hødds lag er ikke ført, fordi fem av spillerne bare har etternavn. Gule kort uten minutt.
+  - matchId: 1986-06-01-aalesunds-fk-sk-brann
+    issueId: "132711b6eb0ac72503edeb2813865d82"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860602_104_122_1
+    issued: 1986-06-02
+    page: 11
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 3500
+    referee: Sven Kjellbrott
+    refereeClub: Haugerud
+    events:
+      - { minute: 42, type: goal, team: away, player: Ingvar Dahlhaug }
+      - { type: yellow_card, team: away, player: Sævar Jønsson }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bobbo Aam, Eivind Syversen, Geir Eidskrem, Per Arne Aase, Arild Holm, Stan Williams, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Olav Aarø, minute: 73, replaced: Geir Eidskrem }
+          - { player: Tore Kristoffersen, minute: 81, replaced: Sture Fladmark }
+    note: Innbytterne står i parentes etter et komma, «Eidskrem, (Olav Aarø 73. min.)», og er ført som innbytter for spilleren foran. Gult kort uten minutt.
+  - matchId: 1986-06-08-sunndal-aalesunds-fk
+    issueId: "3fc656179f4083aece19d83a215d7c02"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860609_104_128_1
+    issued: 1986-06-09
+    page: 11
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Sande stadion
+    attendance: 500
+    referee: Steinar Aass
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 42, type: own_goal, team: away }
+      - { minute: 43, type: goal, team: away, player: Steinar Henden }
+      - { minute: 56, type: goal, team: home, player: Egil Ruud }
+      - { minute: 69, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 74, type: goal, team: away, player: Steinar Henden }
+      - { type: yellow_card, team: home, player: Willy Nicolaysen }
+      - { type: yellow_card, team: home, player: Lars Sæter }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bobbo Aam, Eivind Syversen, Øyvind Stensøe, Per Arne Aase, Arild Holm, Stan Williams, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Tore Kristoffersen, minute: 84, replaced: Stan Williams }
+          - { player: Erling Ytterland, minute: 77, replaced: Einar Arne Roth }
+    note: Selvmålet har ikke navn. Dommeren er trykt «Steinar Aass». Boksene fra 1985 skriver Aas. Gule kort uten minutt.
+  - matchId: 1986-06-15-aalesunds-fk-djerv-1919
+    issueId: "f1ed6c318a66d3cd9d7a492668ab7093"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860616_104_134_1
+    issued: 1986-06-16
+    page: 15
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1200
+    referee: Tor Sunde
+    refereeClub: KFK
+    events:
+      - { type: yellow_card, team: away, player: Kåre Langesæter }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, John Helge Aam, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Arild Holm, Stan Williams, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Erling Ytterland, minute: 71, replaced: Sture Fladmark }
+          - { player: Hallgeir Austnes, minute: 87, replaced: Einar Arne Roth }
+    note: Boksen gir ikke pauseresultat. Gult kort uten minutt.
+  - matchId: 1986-05-11-vard-haugesund-aalesunds-fk
+    issueId: "9851b6cfae8562747e2fb80bc09faf8d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860512_104_106_1
+    issued: 1986-05-12
+    page: 11
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 897
+    referee: Dag Tallaksen
+    refereeClub: Torridal
+    events:
+      - { minute: 80, type: goal, team: away, player: Arild Holm }
+      - { type: yellow_card, team: home, player: Mike McCabe }
+      - { type: yellow_card, team: home, player: Harald Nesheim }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, John Helge Aam, Olav Aarø, Eivind Syversen, Per Arne Aase, Arild Holm, Sture Fladmark, Stan Williams, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Hallgeir Austnes, minute: 89, replaced: Einar Arne Roth }
+          - { player: Erik Fosse, minute: 90, replaced: Steinar Henden }
+    note: Boksen gir ikke bane. Laget står bare med etternavn. Fornavnene er tatt fra stjernelista og de andre boksene i 1986, der hvert etternavn hører til én spiller i AaFK. Gule kort uten minutt.
+  - matchId: 1986-05-16-aalesunds-fk-vidar
+    issueId: "ebd9ee63ae0a97ea867e06bf2bb23bf8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860520_104_111_1
+    issued: 1986-05-20
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1500
+    referee: Rolf Madsen
+    refereeClub: Eidsvoll IF
+    events:
+      - { minute: 56, type: goal, team: away, player: Jan Fjetland }
+      - { minute: 85, type: goal, team: away, player: Egil Fjetland }
+      - { type: yellow_card, team: away, player: Ove Jåsund }
+      - { type: yellow_card, team: away, player: Egil Fjetland }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, John Helge Aam, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Arild Holm, Sture Fladmark, Stan Williams, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Olav Aarø, minute: 67, replaced: Geir Eidskrem }
+          - { player: Erik Fosse, minute: 70, replaced: Sture Fladmark }
+    note: Laget står bare med etternavn. Fornavnene er tatt fra stjernelista og de andre boksene i 1986. Gule kort uten minutt.
+  - matchId: 1986-06-22-mo-il-aalesunds-fk
+    issueId: "a9ad2cd3d829afea951faa16bd23c9cd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860623_104_140_1
+    issued: 1986-06-23
+    page: 11
+    printed: { home: 0, away: 0 }
+    venue: Sagbakken stadion
+    attendance: 100
+    referee: Terje Wisth
+    refereeClub: Nessegutten
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, John Helge Aam, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Arild Holm, Sture Fladmark, Stan Williams, Tore Brogstad, Steinar Henden, Einar Arne Roth]
+        substitutes:
+          - { player: Tore Kristoffersen, minute: 85, replaced: Arild Holm }
+          - { player: Hallgeir Austnes, minute: 73, replaced: Tore Brogstad }
+    note: Boksen gir ikke pauseresultat, og ingen kort.
+  - matchId: 1986-06-29-aalesunds-fk-grand-bodo
+    issueId: "cb0f58f4e780633aae58f8b7791733b2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860630_104_146_1
+    issued: 1986-06-30
+    page: 13
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendanceApprox: 550
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 17, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 22, type: goal, team: away, player: Tommy Hansen }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Arild Holm }
+      - { type: yellow_card, team: away, player: Børre Lekang }
+      - { type: red_card, team: home, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, John Helge Aam, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Arild Holm, Sture Fladmark, Stan Williams, Tore Brogstad, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Erling Ytterland, minute: 46, replaced: Arild Holm }
+          - { player: Tore Kristoffersen, minute: 84, replaced: Sture Fladmark }
+    note: Boksen sier «Ca. 550 tilskuere». Arkivet har 500. Tore Brogstad står med både gult og rødt kort uten minutt, og boksen sier ikke om det røde kom etter to gule.
+  - matchId: 1986-08-03-steinkjer-aalesunds-fk
+    issueId: "6919035404a3896a52fd40d6bd003bd8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860804_104_176_1
+    issued: 1986-08-04
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Guldbergaunet
+    attendance: 725
+    referee: Jens Johansen
+    refereeClub: Stålkameratene
+    events:
+      - { minute: 45, type: penalty_goal, team: away, player: Geir Eidskrem }
+      - { minute: 67, type: goal, team: home, player: Per Ketil Berg }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Tor Knutsen, Per Arild Aase, Sture Fladmark, Stan Williams, Geir Eidskrem, Einar Arne Roth, Steinar Henden, Arild Holm]
+        substitutes:
+          - { player: Hallgeir Austnes, minute: 72, replaced: Stan Williams }
+          - { player: Frode Furseth, minute: 85, replaced: Arild Holm }
+    note: Boksen har 725 tilskuere. Arkivet har 925. Ingen kort i boksen.
+  - matchId: 1986-08-10-aalesunds-fk-mjolner
+    issueId: "92a8f8918b474177651ed7072ff9b636"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860811_104_182_1
+    issued: 1986-08-11
+    page: 11
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 950
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 2, type: goal, team: home, player: Eivind Syversen }
+      - { minute: 17, type: goal, team: home, player: Steinar Henden }
+      - { minute: 77, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 80, type: goal, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Espen Olavsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Tor Knutsen, Geir Eidskrem, Per Arne Aase, Sture Fladmark, Stan Williams, Eivind Syversen, Einar Arne Roth, Arild Holm, Steinar Henden]
+        substitutes:
+          - { player: Hallgeir Austnes, minute: 79, replaced: Sture Fladmark }
+          - { player: Erling Ytterland, minute: 81, replaced: Einar Arne Roth }
+    note: Laget står bare med etternavn. Fornavnene er tatt fra stjernelista og de andre boksene i 1986. Gult kort uten minutt.
+  - matchId: 1986-08-17-hodd-aalesunds-fk
+    issueId: "5109adf4ae165fca1656c1273fd11cf9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860818_104_188_1
+    issued: 1986-08-18
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Høddvoll
+    attendance: 2500
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 12, type: goal, team: away, player: Arild Holm }
+      - { minute: 21, type: goal, team: home, player: Børre Meinseth }
+      - { minute: 22, type: goal, team: home, player: Otto Sundgot }
+      - { minute: 78, type: goal, team: home, player: Einar Magne Skeide }
+      - { minute: 89, type: goal, team: away, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Arve Løseth, Einar Warholm, Geir Sundal, Audun Wingsternes, John Åge Sundal, Åge Maridal, Otta Sundgot, Børre Meinseth, Vidar Egseth, Einar Magne Skeide, Oddvin Kragseth]
+        substitutes:
+          - { player: Arnleif Gjerde, minute: 46, replaced: Børre Meinseth }
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Tor Knutsen, Per Arne Aase, Stan Williams, Eivind Syversen, Tore Brogstad, Einar Arne Roth, Steinar Henden, Arild Holm]
+        substitutes:
+          - { player: Erik Fosse, minute: 74, replaced: Einar Arne Roth }
+          - { player: Erling Ytterland, minute: 80, replaced: Steinar Henden }
+    note: Ingen kort i boksen.
+  - matchId: 1986-08-24-aalesunds-fk-vard-haugesund
+    issueId: "a0fd00963a7c2b4b1ba2c8abdbd7a756"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860825_104_194_1
+    issued: 1986-08-25
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1100
+    referee: Rolf Madsen
+    refereeClub: Eidsvoll
+    events:
+      - { minute: 24, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 76, type: goal, team: home, player: Arild Holm }
+      - { minute: 87, type: goal, team: away, player: Geir Austvik }
+      - { type: yellow_card, team: away, player: Agust Hauksson }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Erling Ytterland, Sture Fladmark, Frode Furseth, Tore Brogstad, Arild Holm, Einar Arne Roth]
+        substitutes:
+          - { player: Stan Williams, minute: 74, replaced: Per Arne Aase }
+          - { player: Steinar Henden, minute: 90, replaced: Erling Ytterland }
+    note: Gule kort uten minutt.
+  - matchId: 1986-08-30-vidar-aalesunds-fk
+    issueId: "65c8e40377fb73a1a8e75fb836bedf05"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860901_104_200_1
+    issued: 1986-09-01
+    page: 11
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Stavanger stadion
+    attendance: 450
+    referee: Kjell Førland
+    refereeClub: Kvinesdal
+    events:
+      - { minute: 38, type: goal, team: home, player: Frode Brandeggen }
+      - { minute: 41, type: goal, team: away, player: Geir Eidskrem }
+      - { minute: 57, type: goal, team: home, player: Egil Fjetland }
+      - { type: yellow_card, team: home, player: Egil Fjetland }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Tore Brogstad, Frode Furseth, Sture Fladmark, Erling Ytterland, Arild Holm, Einar Arne Roth]
+        substitutes:
+          - { player: Stan Williams, minute: 70, replaced: Tore Brogstad }
+          - { player: Steinar Henden, minute: 78, replaced: Sture Fladmark }
+    note: Gule kort uten minutt. Arkivet lenket til forhåndsomtalen i utgaven 30. august. Referatet står i utgaven 1. september.
+  - matchId: 1986-09-07-aalesunds-fk-namsos
+    issueId: "8f7ce734d324a9c3d07b859dbbefff5c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860908_104_206_1
+    issued: 1986-09-08
+    page: 10
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 700
+    referee: Knut Skoglund
+    refereeClub: Rosenborg
+    events:
+      - { type: yellow_card, team: home, player: Tore Kristoffersen }
+      - { type: yellow_card, team: away, player: Pål Furre }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Erling Ytterland, Frode Furseth, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Arild Holm]
+        substitutes:
+          - { player: Steinar Henden, minute: 80, replaced: Erling Ytterland }
+          - { player: Stan Williams, minute: 75, replaced: Frode Furseth }
+    note: Boksen gir ikke pauseresultat. Innbytteren for Furseth står etter et komma og er ført for spilleren foran. Gule kort uten minutt. Arkivet lenker til side 11. Referatet står på side 10.
+  - matchId: 1986-09-15-sk-brann-aalesunds-fk
+    issueId: "0e898191723725b6f8bc2eab719d2d4a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860916_104_213_1
+    issued: 1986-09-16
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Brann stadion
+    attendance: 4412
+    referee: Svein G. Hermansen
+    refereeClub: Viking
+    events:
+      - { minute: 28, type: goal, team: home, player: Halvor Storskogen }
+      - { minute: 73, type: penalty_goal, team: home, player: Halvor Storskogen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Erling Ytterland, Stan Williams, «Bobbo» Aam, Tore Brogstad, Steinar Henden, Arild Holm]
+        substitutes:
+          - { player: Sture Fladmark, minute: 74, replaced: Stan Williams }
+    note: Det andre målet står bare som «Storskogen». Ingen kort i boksen.
+  - matchId: 1986-09-21-aalesunds-fk-sunndal
+    issueId: "0a29361fb64760822f8730e0a53dcb2f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860922_104_218_1
+    issued: 1986-09-22
+    page: 11
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 400
+    referee: Åge Aadland
+    refereeClub: Stord
+    events:
+      - { minute: 21, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 23, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 35, type: goal, team: away, player: Ole Sveen }
+      - { minute: 40, type: goal, team: away, player: Tor Oddvar Torve }
+      - { minute: 58, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Gunnar Lien }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Øivind Stensøe, Per Arne Aase, Erling Ytterland, Stan Williams, Eivind Syversen, Tore Brogstad, Arild Holm, Einar Arne Roth]
+        substitutes:
+          - { player: Sture Fladmark, minute: 70, replaced: Stan Williams }
+          - { player: Steinar Henden, minute: 82, replaced: Tore Brogstad }
+    note: En brett i faksimilen dekker enkelte bokstaver, men alle navn og tall kan leses. Gult kort uten minutt.
+  - matchId: 1986-09-28-djerv-1919-aalesunds-fk
+    issueId: "4cd6adfcf99355d580e3e0982a7913f6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860929_104_224_1
+    issued: 1986-09-29
+    page: 11
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 310
+    referee: Carl Helge Hana
+    refereeClub: KFUM Stavanger
+    events:
+      - { minute: 52, type: goal, team: away, player: Arild Holm }
+      - { minute: 65, type: goal, team: home, player: Kenneth Eriksen }
+      - { minute: 66, type: goal, team: away, player: Arild Holm }
+      - { minute: 89, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Øivind Stensøe, Per Arne Aase, Sture Fladmark, Arild Holm, Stan Williams, Erling Ytterland, Einar Arne Roth, Steinar Henden]
+        substitutes:
+          - { player: Tore Brogstad, minute: 75, replaced: Sture Fladmark }
+          - { player: Frode Furseth, minute: 89, replaced: Steinar Henden }
+    note: Det andre målet til Holm står bare som «Holm». Gult kort uten minutt. Arkivet lenker til side 1. Referatet står på side 11.
+  - matchId: 1986-10-05-aalesunds-fk-mo-il
+    issueId: "873ef91a8dbddf80cc091e49b8e60fc5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19861006_104_230_1
+    issued: 1986-10-06
+    page: 9
+    printed: { home: 11, away: 3 }
+    halfTime: { home: 4, away: 3 }
+    venue: Kråmyra stadion
+    attendance: 650
+    referee: Terje Wisth
+    refereeClub: Nessegutten
+    events:
+      - { minute: 3, type: goal, team: away, player: Gøran Antonsen }
+      - { minute: 14, type: goal, team: home, player: Steinar Henden }
+      - { minute: 30, type: penalty_goal, team: away, player: Jarle Råum }
+      - { minute: 34, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 35, type: goal, team: home, player: Steinar Henden }
+      - { minute: 36, type: goal, team: home, player: Arild Holm }
+      - { minute: 41, type: goal, team: away, player: Jarle Råum }
+      - { minute: 50, type: goal, team: home, player: Arild Holm }
+      - { minute: 55, type: goal, team: home, player: Sture Fladmark }
+      - { minute: 60, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 67, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 68, type: goal, team: home, player: Steinar Henden }
+      - { minute: 74, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 85, type: goal, team: home, player: Geir Eidskrem }
+      - { type: yellow_card, team: home, player: Geir Eidskrem }
+      - { type: yellow_card, team: away, player: Tor André Olsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Geir Eidskrem, Eivind Syversen, Per Arne Aase, Sture Fladmark, Stan Williams, Arild Holm, Erling Ytterland, Steinar Henden, Einar Arne Roth]
+        substitutes:
+          - { player: Bobbo Aam, minute: 68, replaced: Tore Kristoffersen }
+          - { player: Frode Furseth, minute: 72, replaced: Sture Fladmark }
+    note: Målrekka gir gjentatte scorere bare med etternavn. Gule kort uten minutt.
+  - matchId: 1986-10-12-grand-bodo-aalesunds-fk
+    issueId: "445627107ddd6006d2e2865e1a58dc6a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19861013_104_236_1
+    issued: 1986-10-13
+    page: 9
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aspmyra
+    attendance: 115
+    events:
+      - { minute: 13, type: goal, team: home, player: Kjell Torbergsen }
+      - { minute: 17, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 28, type: goal, team: away, player: Arild Holm }
+      - { minute: 70, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 75, type: goal, team: away, player: Erling Ytterland }
+    note: Boksen er kort og har bare resultat, pause, bane, tilskuere og målrekka. Ingen dommer, kort eller laguttak.

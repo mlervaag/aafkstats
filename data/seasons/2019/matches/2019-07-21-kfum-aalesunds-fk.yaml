@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: kfum-arena
 neutralVenue: false
+attendance: 871
+referee: Svein Tore Sinnes
 events:
   - minute: 25
     type: goal
@@ -163,6 +165,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2019&oldid=152002554
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

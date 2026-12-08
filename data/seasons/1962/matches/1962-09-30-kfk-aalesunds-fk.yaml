@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: kfk
-  score: 4
+  score: 1
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 5
+  score: 1
   halfTimeScore: null
 events: []
 externalReports: []
@@ -22,7 +22,43 @@ providers:
     retrievedAt: 2026-08-23
     fields: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 1.10.1962 s. 5, lest i faksimile: 1–1, også ved pause.'
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59, lest i faksimile.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
+    locked: false
+  - field: away.score
+    values:
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 1.10.1962 s. 5.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
+    locked: false
 tags: []
 aliases: {}
 manual: []
@@ -41,7 +77,7 @@ sources:
       - status
       - home.score
       - away.score
-    note: Høstoppsummeringen (s. 59) dokumenterer KFK mot AaFK 4–5.
+    note: Høstoppsummeringen (s. 59) fører KFK mot AaFK 1–1.
   - sourceId: sunnmorsposten-19620928-18586f12ec0a927ed4a3c0305d7b0f30
     page: "9"
     fields: []

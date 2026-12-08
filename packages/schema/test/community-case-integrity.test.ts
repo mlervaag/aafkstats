@@ -67,6 +67,17 @@ describe("integritet i community-køen", () => {
     expect(empty).toHaveLength(cases.length);
   });
 
+  it("sier at påstanden er trukket når det er derfor den er borte", () => {
+    const cases = asCases(generateNewspaperVerificationCases(publishAll()));
+    const sourceResults = collectionFor(cases);
+    const season = sourceResults[0]!.seasons[0]!;
+    const [gone] = season.results.splice(0, 1);
+    season.withdrawn = [{ claimId: gone!.claimId, no: gone!.no, opponent: gone!.opponent, score: gone!.score, withdrawnAt: "2026-12-07", reason: "Står ikke i kilden." }];
+    const findings = auditCommunityCases({ verificationCases: cases, sourceResults }).filter((finding) => finding.kind === "missing_claim");
+    expect(findings).toHaveLength(1);
+    expect(findings[0]!.message).toContain("er trukket fra");
+  });
+
   it("fanger kilderesultat som allerede er koblet til en kamp", () => {
     const cases = asCases(generateNewspaperVerificationCases(publishAll()));
     const sourceResults = collectionFor(cases, { matchId: "1955-05-01-aalesunds-fk-herd" });

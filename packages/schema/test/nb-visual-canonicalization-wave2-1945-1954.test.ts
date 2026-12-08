@@ -1,5 +1,8 @@
 import { describe, expect, it, beforeAll } from "vitest";
 import { readFile, writeFile, unlink } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { stringify as stringifyYaml } from "yaml";
 import { parseArchiveYaml as parseYaml } from "../src/yaml.js";
 import {
@@ -92,7 +95,9 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
 
   // Helper to run production canonicalization pipeline on crafted review cases
   async function runGateWithCustomCases(customCases: any[]) {
-    const tmpManifestPath = `${repoRoot()}/data/discovery/tmp-test-manifest-${Date.now()}-${Math.random().toString(36).slice(2)}.yaml`;
+    // Utenfor data/: andre tester leser hele arkivet parallelt, og en fil som
+    // dukker opp og forsvinner der midt i en lesing fikk dem til å feile.
+    const tmpManifestPath = join(tmpdir(), `tmp-test-manifest-${Date.now()}-${Math.random().toString(36).slice(2)}.yaml`);
     const tmpManifestContent = {
       contract: "nb-source-result-visual-review@1",
       generatedAt: new Date().toISOString(),
@@ -265,8 +270,9 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
       maxYear: 1984,
     });
     expect(pilotRes.plan.summary.pr199ReadyInput).toBe(25);
-    expect(pilotRes.plan.summary.skippedInvalid).toBe(12); // 11 shifted 1955 cases + 1 1976 conflict
-    expect(pilotRes.plan.summary.alreadyPresent).toBe(13);
+    // 11 shifted 1955 cases + 1 1976 conflict + Herd 1965, som Tidens Krav flyttet til 2. mai
+    expect(pilotRes.plan.summary.skippedInvalid).toBe(13);
+    expect(pilotRes.plan.summary.alreadyPresent).toBe(12);
   }, 30000);
 
   // TEST P: Ingen nye clubs eller competitions opprettes utilsiktet
@@ -328,7 +334,12 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
 
     for (const item of canonicalItems) {
       // 1. Match file exists
-      const matchPath = `${root}/data/seasons/${item.season}/matches/${item.proposedMatchId}.yaml`;
+      // Planen fører høstkampene 1947 under 1947. De hører til Norgesserien
+      // 1947–48 og ligger nå under sluttåret, så fila letes opp der også.
+      const candidates = [item.season, Number(item.season) + 1].map(
+        (season) => `${root}/data/seasons/${season}/matches/${item.proposedMatchId}.yaml`,
+      );
+      const matchPath = candidates.find((path) => existsSync(path)) ?? candidates[0]!;
       const matchRaw = await readFile(matchPath, "utf8");
       const matchData = parseYaml(matchRaw);
 

@@ -984,7 +984,8 @@ findings:
     page: '60'
   type: match_result
   claim:
-    text: 29 kilderesultater for sesongen 1959
+    text: 29 kilderesultater for sesongen 1959. Tretten av radene var ført med feil resultat og er rettet
+      2026-12-07 etter faksimilen av side 60; det gamle resultatet står under corrections på hver rad.
   disposition: source_result_created
   targets:
   - entity: source_result
@@ -996,7 +997,9 @@ findings:
     page: '69'
   type: match_result
   claim:
-    text: 19 kilderesultater for sesongen 1960
+    text: 19 kilderesultater for sesongen 1960. Side 69 er en prosaoppsummering uten enkeltresultater; de
+      seksten påstandene som viste dit, er trukket 2026-12-07 og står under withdrawn i kildefila. De to
+      som viste til side 19, er trukket samme dag. Av de nitten står bare finalen mot Hødd på side 43 igjen.
   disposition: source_result_created
   targets:
   - entity: source_result
@@ -1005,7 +1008,7 @@ findings:
 - id: kamp-075
   source:
     sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
-    page: '38'
+    page: '44'
   type: match_result
   claim:
     text: Kampbelegg for 1957-07-28-aalesunds-fk-westbahn-linz
@@ -1017,14 +1020,14 @@ findings:
 - id: kamp-076
   source:
     sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
-    page: '26'
+    page: '39'
   type: match_result
   claim:
-    text: Kampbelegg for 1959-07-16-aalesunds-fk-tatran-presov
-  disposition: canonical_enriched
+    text: Kampbelegg for 1959-07-12-aalesunds-fk-tatran-presov
+  disposition: canonical_created
   targets:
   - entity: match
-    id: 1959-07-16-aalesunds-fk-tatran-presov
+    id: 1959-07-12-aalesunds-fk-tatran-presov
   status: normalized
 - id: obs-077
   source:
@@ -1098,6 +1101,19 @@ findings:
   - entity: organization_snapshot
     id: 1960-aafk
   status: normalized
+- id: sres-083
+  source:
+    sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+  type: match_result
+  claim:
+    text: A-lagets resultater 1960, 33 kamper med målforskjell 93–52, ført inn rad for rad fra faksimilen
+      som nr. 20–52
+  disposition: source_result_created
+  targets:
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+  status: normalized
 unresolved: []
 notes:
 - Rekonstruert manifest. Funnene er utledet maskinelt fra kildereferansene som allerede står i arkivet,
@@ -1106,3 +1122,6 @@ notes:
   Manifestet attesterer ikke arbeidet på nytt; det peker på loggen der det ble gjort.
 - 'Status er audited, ikke complete: funnlisten er utledet fra arkivet og kan derfor ikke attestere at
   den er uttømmende for kilden.'
+- 'Funn sres-083 er ikke utledet maskinelt. Resultatlisten på side 60 i 1960-bladet ble lest i faksimilen
+  2026-12-07. Seriekampene i listen gir de samme tallene som oppsummeringen på side 69, altså 1 seier,
+  2 uavgjort og 2 tap om våren og 5 seire, 1 uavgjort og 3 tap om høsten.'

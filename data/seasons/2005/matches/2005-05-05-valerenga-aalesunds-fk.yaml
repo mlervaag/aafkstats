@@ -10,14 +10,72 @@ competition:
 home:
   clubId: valerenga
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 15615
+referee: Jonny Ditlefsen
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Haraldur Gudmundsson
+  - minute: 9
+    type: penalty_goal
+    team: home
+    player: Steffen Iversen
+  - minute: 49
+    type: goal
+    team: home
+    player: Morten Berre
+  - minute: 70
+    type: goal
+    team: home
+    player: Stefan Ishizaki
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Árni Gautur Arason
+      - David Brocken
+      - Ronny Johnsen
+      - Kjetil Wæhler
+      - Tom Henning Hovi
+      - Stefan Ishizaki
+      - Thomas Holm
+      - Christian Grindheim
+      - Daniel Fredheim Holm
+      - Steffen Iversen
+      - Bernt Hulsker
+    subs:
+      - Morten Berre
+      - Freddy dos Santos
+      - Amund Skiri
+  away:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Rune Johansen
+      - Erlend Holm
+      - Stian Johnsen
+      - Lasse Olsen
+    subs:
+      - Morten Moldskred
+      - Eirik Hoseth
+      - Thomas Pedersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/df8ba7993a7a058e95c7bbea608b6b37?page=20
+    date: 2005-05-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,6 +89,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/5s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df8ba7993a7a058e95c7bbea608b6b37?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-06, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -1,0 +1,56 @@
+id: 1959-04-26-aalesunds-fk-hodd
+date: 1959-04-26
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1959
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: hodd
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannesen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7252fb15c1d6652ef98d9f2175b7f7d0?page=5
+    date: 1959-04-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7252fb15c1d6652ef98d9f2175b7f7d0?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 27.4.1959 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «sesongåpningen på Aksla stadion i går mellom ÅFK og Hødd», søndag 26. april. ÅFK vant 1–0 på et mål åtte minutter før full tid, og det var kampens eneste mål, så det sto 0–0 ved pause. Dommer var Arthur Johannesen fra Rollon. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Hødd 1–0 blant privatkampene.

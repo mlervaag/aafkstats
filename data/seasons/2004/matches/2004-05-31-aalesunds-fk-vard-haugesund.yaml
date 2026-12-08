@@ -10,14 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5147
+referee: Harald Sjetne
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 28
+    type: goal
+    team: home
+    player: Morten Moldskred
+  - minute: 71
+    type: goal
+    team: home
+    player: Herman Ekeberg
+  - minute: 90
+    type: goal
+    team: home
+    player: Amund Skiri
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Erlend Holm
+      - Herman Ekeberg
+      - Morten Moldskred
+      - Amund Skiri
+      - Tor Hogne Aarøy
+      - Christian Steen
+      - Rune Johansen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+    subs:
+      - Paulo dos Santos
+      - Eirik Hoseth
+      - Nils Ottar Sandø
+  away:
+    formation: 4-5-1
+    starters:
+      - Espen Skistad
+      - Espen Bull-Tornøe
+      - Odd Helge Bygnes
+      - Eirik Horneland
+      - Per Morten Sønstabø
+      - Dag Martin Tverborgvik
+      - Rune Røksund
+      - Jarle Steinsland
+      - Rune Thuestad
+      - Jarle Wee
+      - Kjell Sture Jensen
+    subs:
+      - Rolf Håkon Nesheim
+      - Roger Jakobsen
+      - Kenneth Torstveit
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/257d06d75ec82aaa4db5aa2e612ce548?page=16
+    date: 2004-06-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +89,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a8c67b7e0548ace7a81aabbd83b9a03?page=35
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-06-01, side 36. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/257d06d75ec82aaa4db5aa2e612ce548?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b5617292a5f115299f711b1f5f83853?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Haugesunds Avis 2004-06-01, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -39,7 +122,26 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 27
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 1. juni 2004, side 36.
+      - value: 28
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 1. juni 2004, side 17.
+      - value: 28
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Haugesunds Avis 1. juni 2004, side 29.
+    resolved: true
+    chosen: 28
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Haugesunds Avis har 28. minutt, Dagsavisen 27.
+    locked: false
+    note: Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-05-31-aalesunds-fk-vard-haugesund

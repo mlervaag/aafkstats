@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { cache } from "react";
+import { TYPE_LABELS } from "@/components/Coverage";
 import { MatchList } from "@/components/MatchList";
 import { contributionIssueUrl } from "@/lib/contribution-links";
-import { loadOpponent, loadOpponents } from "@/lib/archive";
+import { loadOpponent, loadOpponents, type OpponentRecordByType } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { opponentDescription, opponentTitle, pageMetadata } from "@/lib/metadata";
@@ -17,7 +18,8 @@ const getOpponent = cache(loadOpponent);
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const data = getOpponent(id);
-  if (!data) return { title: "Motstander" };
+  // Samme tittel som 404-siden, som er den som vises.
+  if (!data) return { title: "Fant ikke siden" };
   return pageMetadata(
     opponentTitle(data.summary),
     opponentDescription(data.summary),
@@ -67,13 +69,15 @@ export default async function OpponentPage({ params }: Props) {
           );
         })()}
       </header>
-      <div className="stat-strip" aria-label="Innbyrdes statistikk">
+      <div className="stat-strip" role="group" aria-label="Innbyrdes statistikk">
         <Stat value={summary.played} label="Kamper" />
         <Stat value={summary.wins} label="Seire" />
         <Stat value={summary.draws} label="Uavgjort" />
         <Stat value={summary.losses} label="Tap" />
         <Stat value={`${summary.goalsFor}–${summary.goalsAgainst}`} label="Mål" />
       </div>
+
+      <RecordByType rows={data.byType} />
 
       {upcoming.length > 0 && (
         <section className="content-section">
@@ -103,6 +107,56 @@ export default async function OpponentPage({ params }: Props) {
   );
 }
 
+
+/** Samme rekkefølge som sesongsidene: det som teller mest, først. */
+const TYPE_ORDER = ["league", "national_cup", "european", "playoff", "friendly"];
+
+/**
+ * Totalen over blander serie, cup og treningskamper. Mot en klubb AaFK har møtt
+ * mange ganger på oppkjøring, sier den lite om hvordan det går når det gjelder.
+ * Tabellen vises bare når det finnes mer enn én type å skille.
+ */
+function RecordByType({ rows }: { rows: OpponentRecordByType[] }) {
+  if (rows.length < 2) return null;
+  const sorted = [...rows].sort((a, b) =>
+    rank(a.competitionType) - rank(b.competitionType));
+  return (
+    <section className="content-section" aria-labelledby="per-konkurranse">
+      <h2 id="per-konkurranse">Per konkurranse</h2>
+      <div className="table-scroll">
+        <table className="standings-table">
+          <thead>
+            <tr>
+              <th scope="col">Konkurranse</th>
+              <th scope="col" className="num">K</th>
+              <th scope="col" className="num">S</th>
+              <th scope="col" className="num">U</th>
+              <th scope="col" className="num">T</th>
+              <th scope="col" className="num">Mål</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sorted.map((row) => (
+              <tr key={row.competitionType}>
+                <th scope="row">{TYPE_LABELS[row.competitionType] ?? row.competitionType}</th>
+                <td className="num">{row.played}</td>
+                <td className="num">{row.wins}</td>
+                <td className="num">{row.draws}</td>
+                <td className="num">{row.losses}</td>
+                <td className="num">{row.goalsFor}–{row.goalsAgainst}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function rank(type: string): number {
+  const index = TYPE_ORDER.indexOf(type);
+  return index === -1 ? TYPE_ORDER.length : index;
+}
 
 function Stat({ value, label }: { value: number | string; label: string }) {
   return <div><strong className="num">{value}</strong><span>{label}</span></div>;
