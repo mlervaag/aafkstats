@@ -6,7 +6,7 @@ import { repoRoot } from "../src/load.js";
 import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enrichment-status.js";
 
 // Kampene som Tidens Krav daterte sesong for sesong i desember 2026
-// (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md) kom etter batchene for 1915–1978.
+// (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md) kom etter batchene for 1915–1999.
 // De står i kø og hører ikke til låsene.
 const tidensKravSesongForSesong = new Set([
   // Sesongene 1948–49, 1949–50 og 1950–51, lest etter de første 108.
@@ -21,6 +21,9 @@ const tidensKravSesongForSesong = new Set([
   "1978-05-20-aalesunds-fk-kfk", "1978-05-27-valder-aalesunds-fk", "1978-06-04-clausenengen-aalesunds-fk",
   "1978-06-25-aalesunds-fk-sunndal", "1978-08-05-aalesunds-fk-orsta", "1978-08-19-kfk-aalesunds-fk",
   "1978-09-02-aalesunds-fk-clausenengen", "1978-10-01-sunndal-aalesunds-fk",
+  // 3. divisjon 1980 og 1981.
+  "1980-06-08-clausenengen-aalesunds-fk", "1981-05-10-aalesunds-fk-clausenengen", "1981-05-23-andalsnes-aalesunds-fk",
+  "1981-08-19-clausenengen-aalesunds-fk", "1981-08-29-aalesunds-fk-andalsnes",
   "1952-06-08-aalesunds-fk-kfk", "1952-08-10-clausenengen-aalesunds-fk", "1952-09-14-aalesunds-fk-kfk",
   "1952-10-12-kfk-aalesunds-fk", "1953-05-03-aalesunds-fk-molde-fk", "1953-05-10-aalesunds-fk-clausenengen",
   "1953-05-14-orsta-aalesunds-fk", "1953-05-31-traeff-aalesunds-fk", "1953-08-02-aalesunds-fk-halsa",
@@ -282,7 +285,12 @@ describe("newspaper enrichment status", () => {
   it("låser produksjonsbatchen 1980–1999 og bevarer konfliktsemantikken", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
-    const inRange = status.entries.filter((entry) => entry.season >= 1980 && entry.season <= 1999);
+    const alle = status.entries.filter((entry) => entry.season >= 1980 && entry.season <= 1999);
+    // De fem seriekampene fra 1980 og 1981 som Tidens Krav daterte, står i kø og hører
+    // ikke til låsen.
+    expect(alle.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(Array(5).fill("pending"));
+    const inRange = alle.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId));
     // Batchen er de 378 kampene som fantes da den ble kjørt. De 22 seriekampene
     // fra 1994 kom inn fra RSSSF etterpå og står i kø; de hører ikke til låsen.
     // Tallene under har flyttet seg der faksimilen er lest etterpå: 20 kamper fra

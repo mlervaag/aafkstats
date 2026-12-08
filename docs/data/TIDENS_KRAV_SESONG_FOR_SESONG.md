@@ -8,8 +8,8 @@ gjennom avisen én sesong om gangen og førte inn bare kampene der avisen selv
 sier hvilken dag de ble spilt.
 
 En andre runde med samme metode tar 1. divisjon i distriktet 1948–1951 og
-seriesesongene 1977–1981. Sesongene 1948–49, 1949–50 og 1950–51 er lest,
-og 3. divisjon Møre 1977 og 1978.
+seriesesongene 1977–1981. Alle de åtte sesongene er lest: 1948–49, 1949–50,
+1950–51 og 1977–1981.
 
 Sidene er lest i faksimile hos Nasjonalbiblioteket av en assistent. Et
 menneske har ikke kontrollert lesingen.
@@ -33,6 +33,11 @@ menneske har ikke kontrollert lesingen.
   av de fem seriekampene arkivet hadde fra 1977, har resultatet fra vårkampen
   på datoen for høstkampen. De er ikke endret, men samlet under «1977» som
   forslag til en unntaks-PR.
+- **Andre runde: 5 kamper fra 1979–1981 er ført inn.** 1979 ga ingen, 1980
+  ga 1 og 1981 ga 4. Førtien kamper er holdt tilbake. Tidens Krav dekket 3.
+  divisjon avdeling E i 1980 og 1981 nesten bare med resultatspalte og tabell;
+  bare kampene mot CFK og Åndalsnes har referat med dag. De to kampene som
+  manglet fra 1979, står bare i resultatspalter.
 - **De andre manglende kampene er holdt tilbake.** Tidens Krav har som regel
   resultatet, men ofte bare i resultatspalter, tabeller og tipperader uten
   dag. Kampene står under «Holdt tilbake» med utgave og side, så de kan
@@ -74,7 +79,7 @@ menneske har ikke kontrollert lesingen.
 | «mandag» eller «i går» i en tirsdagsavis etter 2. pinsedag | tipperader («kampdager 25. og 26.») |
 | «søndag» i en tirsdagsavis når mandagsavisen falt bort (1. mai, 17. mai, 2. pinsedag) | forhåndsomtaler og terminlister |
 | «St. Hansaften» sammen med «lørdag» | NTB-notiser uten dag |
-| | dagsord som motsier hverandre eller tabellene |
+| «i går» i en torsdagsavis når kampen ble spilt onsdag | dagsord som motsier hverandre eller tabellene |
 
 Et NTB-referat med dag («på Guldbergaunet lørdag») teller som et referat.
 Privatkamper og tippekamper er holdt utenfor selv når dagen står, fordi de
@@ -127,10 +132,30 @@ dag. Kampene mot Sunnmøre-lagene står ofte bare i resultatspalten.
   bane.
 - **Byoppgjørene er holdt tilbake** også her: Rollon og Herd i 1977 og 1978.
 
+## 1979–1981
+
+- **1979** spilte Aalesund i 2. divisjon avdeling B. Arkivet manglet bare
+  AaFK–Steinkjer og Mjølner–AaFK. Begge står bare i resultatspaltene (TK
+  14.8.1979 s. 7 og 17.9.1979 s. 9), og ingen av dem er ført.
+- **1980 og 1981** spilte Aalesund i 3. divisjon avdeling E. Tidens Krav hadde
+  referat fra kampene til CFK og noen fra Romsdal, men kampene mot lagene fra
+  Sunnmøre og Trøndelag står nesten bare i resultatspalten og tabellen hver
+  mandag.
+- **Klubbfiler.** Røros, Fram (Skatval), Brekken og Bryn har ingen klubbfil og
+  står uten `clubId` i sluttabellen for 1981. Ingen kamp mot dem er ført, så
+  det er ikke laget klubbfiler.
+- **Banene.** Arkivet har ingen banefil for Øran i Åndalsnes eller
+  Idrettsplassen i Kristiansund, så de kampene er ført uten bane. CFK–AaFK i
+  1981 ble flyttet til Idrettsplassen etter at kampen på Atlanten helgen før
+  ble utsatt på grunn av regn.
+- **Kampen midt i uken.** CFK–AaFK 19.8.1981 er datert fra «i går» i
+  torsdagsavisa 20.8. Det er samme regel som for mandagsavisa: utgaven er
+  datert, og «i går» er dagen før.
+
 ## Ført inn
 
-137 kamper, med hjemmelaget først. Kilden er Tidens Krav (TK), utgave og side.
-De 15 første og de 14 siste er fra den andre runden.
+142 kamper, med hjemmelaget først. Kilden er Tidens Krav (TK), utgave og side.
+De 15 første og de 19 siste er fra den andre runden.
 
 | Dato | Kamp | Resultat | Kilde | Dagen og merknader |
 |---|---|---|---|---|
@@ -271,6 +296,11 @@ De 15 første og de 14 siste er fra den andre runden.
 | 1978-08-19 | KFK–AaFK | 0–1 | TK 21.8.1978 s. 6 | «lørdag», Gressbanen, selvmål ti minutter før slutt, 0–0 ved pause, dommer Einar Jahn Torvik |
 | 1978-09-02 | AaFK–CFK | 0–0 | TK 4.9.1978 s. 7 | «i Ålesund lørdag», dommer Robert Iversen |
 | 1978-10-01 | Sunndal–AaFK | 2–0 | TK 2.10.1978 s. 7 | serieavslutningen «i går» på Sande stadion, 0–0 ved pause |
+| 1980-06-08 | CFK–AaFK | 0–4 | TK 9.6.1980 s. 8 | «Atlanten søndag», 0–3 ved pause, dommer Werner Strand |
+| 1981-05-10 | AaFK–CFK | 2–0 | TK 11.5.1981 s. 7 | «i går», 1–0 ved pause, 800 tilskuere, dommer Terje Nakken |
+| 1981-05-23 | Åndalsnes–AaFK | 1–1 | TK 25.5.1981 s. 7 | «gjestet Øran lørdag», 0–1 ved pause, dommer Edvin Høglien |
+| 1981-08-19 | CFK–AaFK | 2–1 | TK 20.8.1981 s. 1 og 20 | «i går» i torsdagsavisa, Idrettsplassen etter utsettelse fra helgen, 1–0 ved pause, dommer Kåre Erlandsen |
+| 1981-08-29 | AaFK–Åndalsnes | 2–1 | TK 31.8.1981 s. 7 | «på Kråmyra lørdag», 2–0 ved pause, dommer Harald Fahle |
 
 ## Holdt tilbake
 
@@ -385,6 +415,47 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1978-08-26/27 | AaFK–Valder | 2–2 | TK 28.8.1978 s. 9 | bare resultatspalten |
 | 1978-09-09/10 | Bergsøy–AaFK | 0–2 | TK 11.9.1978 s. 9 | bare resultatspalten |
 | 1978-09-23/24 | AaFK–Herd | 5–0 | TK 25.9.1978 s. 9 | «i helga»; byoppgjør |
+| 1979-08 (mellom 6.8 og 13.8) | AaFK–Steinkjer | 3–0 | TK 14.8.1979 s. 7 | bare resultatspalten i tirsdagsavisa; runden står ikke i mandagsavisa 13.8 |
+| 1979-09-15/16 | Mjølner–AaFK | 0–0 | TK 17.9.1979 s. 9 | bare resultatspalten |
+| 1980-04-26/27 | Skarbøvik–AaFK | 1–0 | TK 28.4.1980 s. 10 | bare resultatspalten |
+| 1980-05-03/04 | AaFK–Stjørdals/Blink | 0–0 | TK 5.5.1980 s. 7 | bare resultatspalten |
+| 1980-05-10/11 | Ranheim–AaFK | 0–2 | TK 12.5.1980 s. 14 | bare resultatspalten |
+| 1980-05-15 (trolig, Kristi himmelfartsdag) | AaFK–Sandane | 3–2 | TK 16.5.1980 s. 10 | bare resultatspalten i fredagsavisa |
+| 1980-05-17/18 | Neset–AaFK | 1–2 | TK 19.5.1980 s. 10 | bare resultatspalten |
+| 1980-05-24/26 (pinse) | AaFK–Henning | 3–0 | TK 27.5.1980 s. 9 | bare resultatspalten i tirsdagsavisa etter 2. pinsedag |
+| 1980-05-31/06-01 | AaFK–Bergsøy | 1–0 | TK 2.6.1980 s. 12 | bare resultatspalten |
+| 1980-06-14/15 | AaFK–Tornado | 1–1 | TK 16.6.1980 s. 9 | bare resultatspalten |
+| 1980-06 (mellom 16.6 og 29.6) | Sverre–AaFK (trolig) | 2–3 | ikke funnet i TK | resultatet følger av tabellene 16.6 og 30.6; Sverre er den eneste motstanderen som mangler en kamp |
+| 1980-06-28/29 | AaFK–Ørsta | 3–3 | TK 30.6.1980 s. 12 | bare resultatspalten |
+| 1980-08-02/03 | AaFK–Skarbøvik | 0–4 | TK 4.8.1980 s. 12 | bare resultatspalten og tipperaden |
+| 1980-08-09/10 | Stjørdals/Blink–AaFK | 3–2 | TK 11.8.1980 s. 12 | bare resultatspalten |
+| 1980-08-16/17 | AaFK–Ranheim | 5–1 | TK 18.8.1980 s. 9 | bare resultatspalten |
+| 1980-08-23/24 | Sandane–AaFK | 0–0 | TK 25.8.1980 s. 9 | bare resultatspalten |
+| 1980-08-30/31 | AaFK–Neset | 1–1 | TK 1.9.1980 s. 9 | bare resultatspalten |
+| 1980-09-06/07 | Henning–AaFK | 0–2 | TK 8.9.1980 s. 9 | bare resultatspalten |
+| 1980-09-13/14 | Bergsøy–AaFK | 3–1 | TK 15.9.1980 s. 9 | bare resultatspalten |
+| 1980-09-20/21 | AaFK–CFK | 3–2 | TK 22.9.1980 s. 6 | faktaboks med 1–2 ved pause og dommer Robert Iversen, men referatet har ingen dag |
+| 1980-09-27/28 | Tornado–AaFK | 1–0 | TK 29.9.1980 s. 9 | bare resultatspalten |
+| 1980-10-04/05 | AaFK–Sverre | 6–1 | TK 6.10.1980 s. 9 | bare resultatspalten |
+| 1980-10-11/12 | Ørsta–AaFK | 2–2 | TK 13.10.1980 s. 9 | bare resultatspalten |
+| 1981-05-02/03 | Bryn–AaFK | 0–1 | TK 4.5.1981 s. 9 | bare resultatspalten; Bryn har ingen klubbfil |
+| 1981-05-06 | AaFK–Fram (Skatval) | 1–1 | TK 11.5.1981 s. 7 | DAG SIKKER («onsdagens kamp mot Fram/Skatval» i referatet fra CFK-kampen), men resultatet følger bare av tabellene 4.5 og 11.5, og hjemmelaget bare av at bortekampen kom i august; Fram har ingen klubbfil |
+| 1981-05-16/17 | Røros–AaFK | 0–2 | TK 18.5.1981 s. 9 | bare resultatspalten og tipperaden; Røros har ingen klubbfil |
+| 1981-05-30/31 | AaFK–Stjørdals/Blink | 2–1 | TK 1.6.1981 s. 9 | bare resultatspalten |
+| 1981-06-06/08 (pinse) | Brekken–AaFK | 0–5 | TK 9.6.1981 s. 9 | bare resultatspalten i tirsdagsavisa etter 2. pinsedag; Brekken har ingen klubbfil |
+| 1981-06-13/14 | AaFK–Namsos | 2–1 | TK 15.6.1981 s. 9 | bare resultatspalten |
+| 1981-06 (mellom 15.6 og 28.6) | Strindheim–AaFK (trolig) | 2–0 | ikke funnet i TK | resultatet følger av tabellene 15.6 og 29.6 |
+| 1981-06-27/28 | AaFK–Skarbøvik | 1–1 | TK 29.6.1981 s. 12 | bare resultatspalten |
+| 1981-07-04/05 (trolig) | Sverre–AaFK | 1–2 | TK 6.7.1981 s. 7 | bare tabellen; Sverre gikk fra 10 til 11 kamper med tap 1–2 |
+| 1981-08-01/02 | Fram (Skatval)–AaFK | 0–2 | TK 3.8.1981 s. 12 | bare resultatspalten |
+| 1981-08-08/09 | AaFK–Bryn | 3–0 | TK 10.8.1981 s. 12 | bare resultatspalten |
+| 1981-08-22/23 | AaFK–Røros | 0–0 | TK 24.8.1981 s. 11 | bare resultatspalten |
+| 1981-09-05/06 | Stjørdals/Blink–AaFK | 0–1 | TK 7.9.1981 s. 9 | bare resultatspalten |
+| 1981-09-12/13 | AaFK–Brekken | 1–0 | TK 14.9.1981 s. 9 | bare resultatspalten |
+| 1981-09-19/20 | Namsos–AaFK | 0–2 | TK 21.9.1981 s. 9 | bare resultatspalten |
+| 1981-09-26/27 | AaFK–Strindheim | 0–1 | TK 28.9.1981 s. 9 | bare resultatspalten |
+| 1981-10-03/04 | Skarbøvik–AaFK | 0–1 | TK 5.10.1981 s. 9 | bare resultatspalten |
+| 1981-10-10/11 | AaFK–Sverre | 4–0 | TK 12.10.1981 s. 9 | bare resultatspalten |
 
 ## Der Tidens Krav sier noe annet enn arkivet
 
@@ -571,9 +642,23 @@ har 33–15 og 17–23, og tabellen følger dem nå. Funnene står under «Kilde
 - **Andre runde, 1977–1978.** Ingen kildepåstander er koblet til de nye
   kampene. Medlemsbladet for 1977 har bare de fire vårresultatene, og de er
   alt koblet til høstkampene (se «1977»). Ingen tabeller er endret.
+- **Andre runde, 1979–1981.** Ingen kildepåstander er koblet; arkivet har
+  ingen påstander om seriekampene disse årene, bare om NM-kampene. Ingen
+  tabeller eller klubbfiler er endret. Sesongnotatene for 1980 og 1981 sa at
+  bare NM-kampene var ført; den siste setningen er rettet.
 - **Kvalifiseringen 1976.** Nessegutten–Aalesund 2–2 lørdag 23.10.1976 er
   ført med `stage: relegation_playoff`. Den første kampen, Aalesund–Nessegutten
   0–1 på Aksla, står bare i en NTB-notis uten dag og er holdt tilbake.
+
+## Hvorfor 1979 og 1980 ga lite
+
+1979 manglet bare to kamper, og begge står bare i resultatspalter. Av de 22
+seriekampene i 1980 har bare CFK–AaFK på Atlanten et referat med dag. Tidens
+Krav dekket avdeling E det året med resultatspalte og tabell hver mandag og et
+referat fra CFKs kamper. Hjemmekampen mot CFK (3–2, TK 22.9.1980 s. 6) har
+faktaboks, men referatet sier ikke dagen. Tabellene går opp med alle
+resultatene. Én kamp, Sverre–AaFK 2–3, står ikke i noen spalte; resultatet
+følger av tabellene.
 
 ## Hvorfor 1968 ikke ga noe
 
@@ -606,6 +691,9 @@ Skarbøvik–AaFK og KFK–AaFK, og begge står under 1961 i «Holdt tilbake».
 - 1973-08-19: TK 20.8.1973 s. 12 har ÅFK–MFK 3–2 «på Aksla stadion i går» under overskriften «Træff videre i cup». Overskriften gjelder juniorcupen, og tipperaden på samme side fører Molde–Raufoss 1–0 for 18. og 19. august. Det var altså ikke seriekampen. Ikke ført.
 - 1977: Sluttabellen i arkivet (27–23, 18 poeng, nr. 5) stemmer med TK-tabellen 19.9.1977 s. 9 og 1–1 mot CFK i siste runde. Fem kamper er ført inn og tolv holdt tilbake, fire av dem fordi arkivet har dem med feil resultat (se «1977»). AaFK–Bergsøy 3–2 i juni har bare tipperad og spalte. Kampene mot Rollon og Herd er byoppgjør.
 - 1978: TK-tabellen 2.10.1978 s. 9 gir Ålesund 11–4–3, 36–14 og 26 poeng, som sluttabellen i arkivet. Ni kamper er ført inn og ni holdt tilbake. Kretsens årsrapport 1978 har NM 1. runde Aalesund–Kristiansund 0–1 uten dato og uten kampkobling; ikke lest i TK.
+- 1979: Arkivet manglet AaFK–Steinkjer og Mjølner–AaFK, og begge er holdt tilbake. Arkivet fører AaFK–Mo 1–2 mandag 6.8.1979 etter medlemsbladet 1980, men resultatspalten i TK 6.8.1979 s. 8 har alt kampen uten dag, så den ble trolig spilt i helgen 4.–5.8. Ikke endret; oppfølging.
+- 1980: TK-tabellen 13.10.1980 s. 9 gir Aalesund 11–6–5, 44–28 og 28 poeng, som sesongfila. Én kamp er ført inn og 21 holdt tilbake. TK 8.7.1980 s. 12 har tipperaden Skarbøvik–Aalesund 2–2, men begge seriekampene mot Skarbøvik står alt i spaltene i april og august. Det var trolig en privatkamp. Ikke kontrollert, ikke ført.
+- 1981: TK-tabellen 12.10.1981 s. 9 gir Aalesund 15–4–3, 36–12 og 34 poeng, som sluttabellen i arkivet. Fire kamper er ført inn og 18 holdt tilbake. CFK–AaFK skulle vært spilt på Atlanten 15.–16.8, men ble utsatt (TK 17.8.1981 s. 8). Kretsens årsrapport 1981 har bare NM-kampene.
 - Vard: arkivet har to klubbfiler, vard og vard-haugesund. Kampfilene bruker nesten alle vard-haugesund, og de nye fra 1973 gjør det samme; tabellene for 1973 og 1975 og en kamp fra 1977 bruker vard. Ikke endret; oppfølging.
 
 ## Per sesong
@@ -638,7 +726,9 @@ Skarbøvik–AaFK og KFK–AaFK, og begge står under 1961 i «Holdt tilbake».
 | 1976 | 1 |
 | 1977 | 5 |
 | 1978 | 9 |
-| **Sum** | **137** |
+| 1980 | 1 |
+| 1981 | 4 |
+| **Sum** | **142** |
 
 ## Til Sunnmørsposten-agenten
 
@@ -682,6 +772,47 @@ Datoen i parentes er den Tidens Krav peker mot.
 | AaFK–Valder (26.–27.8.1978) | 2–2 | dag | TK 28.8.1978 s. 9 |
 | Bergsøy–AaFK (9.–10.9.1978) | 0–2 | dag | TK 11.9.1978 s. 9 |
 | AaFK–Herd (23.–24.9.1978) | 5–0 | dag og hjemmelag | TK 25.9.1978 s. 9 |
+| AaFK–Steinkjer (6.–13.8.1979) | 3–0 | dag | TK 14.8.1979 s. 7 |
+| Mjølner–AaFK (15.–16.9.1979) | 0–0 | dag | TK 17.9.1979 s. 9 |
+| Skarbøvik–AaFK (26.–27.4.1980) | 1–0 | dag | TK 28.4.1980 s. 10 |
+| AaFK–Stjørdals/Blink (3.–4.5.1980) | 0–0 | dag | TK 5.5.1980 s. 7 |
+| Ranheim–AaFK (10.–11.5.1980) | 0–2 | dag | TK 12.5.1980 s. 14 |
+| AaFK–Sandane (trolig tor 15.5.1980) | 3–2 | dag | TK 16.5.1980 s. 10 |
+| Neset–AaFK (17.–18.5.1980) | 1–2 | dag | TK 19.5.1980 s. 10 |
+| AaFK–Henning (pinsen 1980) | 3–0 | dag | TK 27.5.1980 s. 9 |
+| AaFK–Bergsøy (31.5.–1.6.1980) | 1–0 | dag | TK 2.6.1980 s. 12 |
+| AaFK–Tornado (14.–15.6.1980) | 1–1 | dag | TK 16.6.1980 s. 9 |
+| Sverre–AaFK (16.–29.6.1980) | 2–3 | dag; motstanderen er utledet | tabellene TK 16.6 og 30.6.1980 |
+| AaFK–Ørsta (28.–29.6.1980) | 3–3 | dag | TK 30.6.1980 s. 12 |
+| AaFK–Skarbøvik (2.–3.8.1980) | 0–4 | dag | TK 4.8.1980 s. 12 |
+| Stjørdals/Blink–AaFK (9.–10.8.1980) | 3–2 | dag | TK 11.8.1980 s. 12 |
+| AaFK–Ranheim (16.–17.8.1980) | 5–1 | dag | TK 18.8.1980 s. 9 |
+| Sandane–AaFK (23.–24.8.1980) | 0–0 | dag | TK 25.8.1980 s. 9 |
+| AaFK–Neset (30.–31.8.1980) | 1–1 | dag | TK 1.9.1980 s. 9 |
+| Henning–AaFK (6.–7.9.1980) | 0–2 | dag | TK 8.9.1980 s. 9 |
+| Bergsøy–AaFK (13.–14.9.1980) | 3–1 | dag | TK 15.9.1980 s. 9 |
+| AaFK–CFK (20.–21.9.1980) | 3–2 | dag | TK 22.9.1980 s. 6 |
+| Tornado–AaFK (27.–28.9.1980) | 1–0 | dag | TK 29.9.1980 s. 9 |
+| AaFK–Sverre (4.–5.10.1980) | 6–1 | dag | TK 6.10.1980 s. 9 |
+| Ørsta–AaFK (11.–12.10.1980) | 2–2 | dag | TK 13.10.1980 s. 9 |
+| Bryn–AaFK (2.–3.5.1981) | 0–1 | dag | TK 4.5.1981 s. 9 |
+| AaFK–Fram (Skatval) (onsdag 6.5.1981) | 1–1 | resultat og hjemmelag; begge er utledet | TK 11.5.1981 s. 7 |
+| Røros–AaFK (16.–17.5.1981) | 0–2 | dag | TK 18.5.1981 s. 9 |
+| AaFK–Stjørdals/Blink (30.–31.5.1981) | 2–1 | dag | TK 1.6.1981 s. 9 |
+| Brekken–AaFK (pinsen 1981) | 0–5 | dag | TK 9.6.1981 s. 9 |
+| AaFK–Namsos (13.–14.6.1981) | 2–1 | dag | TK 15.6.1981 s. 9 |
+| Strindheim–AaFK (15.–28.6.1981) | 2–0 | dag; motstanderen er utledet | tabellene TK 15.6 og 29.6.1981 |
+| AaFK–Skarbøvik (27.–28.6.1981) | 1–1 | dag | TK 29.6.1981 s. 12 |
+| Sverre–AaFK (trolig 4.–5.7.1981) | 1–2 | dag | tabellen TK 6.7.1981 s. 7 |
+| Fram (Skatval)–AaFK (1.–2.8.1981) | 0–2 | dag | TK 3.8.1981 s. 12 |
+| AaFK–Bryn (8.–9.8.1981) | 3–0 | dag | TK 10.8.1981 s. 12 |
+| AaFK–Røros (22.–23.8.1981) | 0–0 | dag | TK 24.8.1981 s. 11 |
+| Stjørdals/Blink–AaFK (5.–6.9.1981) | 0–1 | dag | TK 7.9.1981 s. 9 |
+| AaFK–Brekken (12.–13.9.1981) | 1–0 | dag | TK 14.9.1981 s. 9 |
+| Namsos–AaFK (19.–20.9.1981) | 0–2 | dag | TK 21.9.1981 s. 9 |
+| AaFK–Strindheim (26.–27.9.1981) | 0–1 | dag | TK 28.9.1981 s. 9 |
+| Skarbøvik–AaFK (3.–4.10.1981) | 0–1 | dag | TK 5.10.1981 s. 9 |
+| AaFK–Sverre (10.–11.10.1981) | 4–0 | dag | TK 12.10.1981 s. 9 |
 
 De fire kampene under «Høsten 1948» bør også leses på nytt i Sunnmørsposten
 i faksimile, særlig AaFK–Rollon 1–0 12.9.1948 (Sunnmørsposten 13.9.1948 s. 2).
