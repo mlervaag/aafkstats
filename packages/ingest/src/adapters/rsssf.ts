@@ -53,6 +53,9 @@ export const RSSSF_CLUB_ALIASES: Record<string, string> = {
   // og bare «Odd» på 1998-sida. Uten begge blir samme klubb til to.
   "Odd Grenland": "Odds Ballklubb",
   Odd: "Odds Ballklubb",
+  // Samme mønster: sidene fra 1970-tallet skriver «Vard», og fra 1982 står det
+  // «Vard Haugesund». Uten denne fikk klubben fra Haugesund to identiteter.
+  Vard: "Vard Haugesund",
   Vålerengen: "Vålerenga",
 };
 

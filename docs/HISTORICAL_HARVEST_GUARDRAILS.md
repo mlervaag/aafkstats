@@ -299,6 +299,11 @@ Konsekvens for rekonstruerte manifester: en batch som dokumenterer arbeid som
 alt står i arkivet, skal bruke `person_enriched` og `role_enriched`. Den
 oppretter ingenting nå, og skal ikke påstå at den gjør det.
 
+Får en kamp ny ID, for eksempel når en klubb slås sammen med en annen, peker
+funnet på et nytt mål og måles på nytt. Den nye ID-en finnes ikke i BASE, så
+funnet bytter fra `canonical_enriched` til `canonical_created`, slik PR #298
+gjorde da kampen mot Tatran Prešov i 1959 fikk ny dato.
+
 ### 8.10 Samme identitet kan forekomme flere ganger i én liste
 
 Det strukturelle additivitetsvernet parer listeelementer på identitet
