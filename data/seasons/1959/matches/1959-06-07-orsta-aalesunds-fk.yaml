@@ -1,0 +1,52 @@
+id: 1959-06-07-orsta-aalesunds-fk
+date: 1959-06-07
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1959
+  stage: friendly
+home:
+  clubId: orsta
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+neutralVenue: false
+referee: Jørgen Jørgensen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fb2c375bf2e0daf90245e9c9ebe6b46b?page=5
+    date: 1959-06-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fb2c375bf2e0daf90245e9c9ebe6b46b?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 8.6.1959 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «privatkampen mellom Ørsta og ÅFK på Ørsta stadion i går», søndag 7. juni, og ÅFK vant 4–0. Dommer var Jørgen Jørgensen fra Ørsta. Arkivet har ikke Ørsta stadion som bane, så banen står bare her. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Ørsta 4–0 som bortekamp blant privatkampene.

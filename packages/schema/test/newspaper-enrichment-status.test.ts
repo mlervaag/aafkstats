@@ -137,8 +137,9 @@ describe("newspaper enrichment status", () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
-    // og 1960 som Tidens Krav daterte etterpå, og de åtte som Sunnmørsposten daterte etter dem,
-    // står i kø; de hører ikke til låsen.
+    // og 1960 som Tidens Krav daterte etterpå, de åtte som Sunnmørsposten daterte etter dem, og de ti
+    // privat- og turneringskampene fra 1959 som Sunnmørsposten daterte deretter, står i kø; de hører
+    // ikke til låsen.
     const datertSenere = new Set([
       "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
       "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
@@ -148,10 +149,14 @@ describe("newspaper enrichment status", () => {
       "1959-06-14-kvik-trondheim-aalesunds-fk", "1959-09-06-hodd-aalesunds-fk", "1959-09-20-skarbovik-aalesunds-fk",
       "1960-06-03-herd-aalesunds-fk", "1960-08-12-herd-aalesunds-fk", "1960-08-21-aalesunds-fk-kfk",
       "1960-09-04-langevag-aalesunds-fk", "1960-10-02-aalesunds-fk-framtid",
+      "1959-04-05-spjelkavik-aalesunds-fk", "1959-04-09-skarbovik-aalesunds-fk", "1959-04-13-aalesunds-fk-aksla",
+      "1959-04-16-aalesunds-fk-langevag", "1959-04-26-aalesunds-fk-hodd", "1959-05-18-aalesunds-fk-skarbovik",
+      "1959-06-07-orsta-aalesunds-fk", "1959-07-03-aalesunds-fk-spjelkavik", "1959-07-15-aalesunds-fk-skarbovik",
+      "1959-07-21-aalesunds-fk-herd",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(22).fill("pending"));
+      .toEqual(Array(32).fill("pending"));
     const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{

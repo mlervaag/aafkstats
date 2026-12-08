@@ -1,0 +1,62 @@
+id: 1959-05-18-aalesunds-fk-skarbovik
+date: 1959-05-18
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1959
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: skarbovik
+  score: 0
+  halfTimeScore: 0
+extraTime:
+  home: 1
+  away: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1000
+referee: Sverre Myklebust
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dda0fa790740de751d662b9f664ff430?page=5
+    date: 1959-05-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dda0fa790740de751d662b9f664ff430?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - venueId
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten tirsdag 19.5.1959 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at «1. rundekampen mellom ÅFK og Skarbøvik på Aksla stadion i går» ble spilt foran «de 1 000 tilskuerne», altså annen pinsedag, mandag 18. mai. ÅFK vant 1–0 etter ekstraomganger, og målet kom fire minutter ut i første ekstraomgang. Det var kampens eneste mål, så det sto 0–0 ved pause og etter ordinær tid. Dommer var Sverre Myklebust fra Rollon. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - extraTime
+    note: Resultatlisten (s. 60) fører ÅFK–Skarbøvik 1–0 etter ekstraomganger i cupens 1. runde 1959.

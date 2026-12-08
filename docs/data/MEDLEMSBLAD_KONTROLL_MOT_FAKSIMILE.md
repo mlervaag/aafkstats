@@ -30,6 +30,9 @@ menneske har ikke kontrollert lesingen.
   [De åtte kampene datert fra Sunnmørsposten](#de-åtte-kampene-datert-fra-sunnmørsposten).
 - **Seksten påstander fra 1955–1962 er koblet til kamper som fantes.** Se
   [Seksten påstander koblet til kamper som fantes](#seksten-påstander-koblet-til-kamper-som-fantes).
+- **Ti privat- og cupkamper fra 1959 er nye,** datert fra Sunnmørsposten.
+  Fem hører til to nye kretsturneringer, Sunnmørscupen og Sommercupen. Se
+  [Ti privat- og cupkamper fra 1959 datert fra Sunnmørsposten](#ti-privat--og-cupkamper-fra-1959-datert-fra-sunnmørsposten).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -491,11 +494,67 @@ holde motstander, resultat og hjemme/borte opp mot kampene i samme sesong.
 - I statusrapporten venter nå 534 påstander på visuell kontroll, mot 541 før.
   For 1955–1964 er tallet 240, mot 247.
 
+## Ti privat- og cupkamper fra 1959 datert fra Sunnmørsposten
+
+Tidens Krav skriver ikke om privatkampene og kretsturneringene. Disse ti
+kampene er funnet i Sunnmørsposten for april–juli 1959, lest i faksimile
+8. desember 2026 på samme måte som de åtte kampene over. Rekkefølgen i
+resultatlisten i 1959-bladet er kronologisk innenfor hver gruppe, og den
+avgrenset hvilke utgaver som måtte leses.
+
+| Dato | Kamp | Konkurranse | Resultat | Dagen fra | Mer fra avisa |
+|---|---|---|---|---|---|
+| 1959-04-05 | Spjelkavik–AaFK | Privatkamp | 0–2 | Referatet 6.4, «i går» | Spjelkavikbanen, 0–1 ved pause, 2 × 35 minutter, dommer Jakob Foss |
+| 1959-04-09 | Skarbøvik–AaFK | Privatkamp | 1–3 | Notisen 9.4, «i kveld», og referatet 10.4, «i går» | Skarbøvik stadion på Nørve, 2 × 35 minutter, dommer Rolf Bjerknes |
+| 1959-04-13 | AaFK–Aksla | Sunnmørscupen, 1. runde | 3–0 | Referatet 14.4, «i går» | Nørve, 2–0 ved pause, 2 × 20 minutter, dommer Arthur Johannesen |
+| 1959-04-16 | AaFK–Langevåg | Sunnmørscupen, 2. runde | 0–1 | Omtalen 15.4 og forhåndsomtalen 16.4, «i kveld» | Nørvebanen, semifinale i avdelingen, 0–1 ved pause, dommer Arne Grimstad |
+| 1959-04-26 | AaFK–Hødd | Privatkamp | 1–0 | Referatet 27.4, «i går» | Sesongåpningen på Aksla stadion, 0–0 ved pause, dommer Arthur Johannesen |
+| 1959-05-18 | AaFK–Skarbøvik | NM, 1. runde | 1–0 e.e. | Referatet 19.5, «i går» | Aksla stadion, annen pinsedag, 1 000 tilskuere, 0–0 etter ordinær tid, dommer Sverre Myklebust |
+| 1959-06-07 | Ørsta–AaFK | Privatkamp | 0–4 | Referatet 8.6, «i går» | Ørsta stadion, dommer Jørgen Jørgensen |
+| 1959-07-03 | AaFK–Spjelkavik | Sommercupen, 1. runde | 2–0 | Annonsen 3.7, «i dag, fredag 3. juli kl. 19» | Aksla stadion, 2–0 ved pause |
+| 1959-07-15 | AaFK–Skarbøvik | Sommercupen, 2. runde | 6–1 | Referatet 16.7, «gårsdagens 2. rundekamp» | Aksla stadion, 2–1 ved pause, dommer Rolf Larssen |
+| 1959-07-21 | AaFK–Herd | Sommercupen, finale | 3–1 | Referatet 22.7, «i går» | Aksla stadion, 2–0 ved pause, dommer Borch Walderhaug |
+
+- **Avisa og medlemsbladene er enige om alle ti resultatene.** Kretsens
+  årsrapport for 1959 er også enig om de to kampene i Sunnmørscupen og
+  NM-kampen.
+- **To nye konkurranser.** `sunnmorscupen` er kretsens vårturnering, spilt i
+  avdelinger. Medlemsbladet kaller den Vårcupen. `sommercupen` er
+  sommerturneringen på Aksla, som Sportsklubben Herd arrangerte i 1959. Begge
+  er ført som `friendly`, utenfor den nasjonale cupkategorien. Finalen i
+  Sommercupen har `stage: final`, de andre kampene har runde.
+  Sesongsiden viser dem foran privatkampene, slik den allerede gjorde med
+  Paivas pokal. Møre Distriktslag for Idræts vandrepokal har fått samme plass.
+- **Kampene på Nørve står med nøytral bane.** AaFK står først, slik
+  medlemsbladet og årsrapporten fører dem. Forhåndsomtalen 16.4 nevner
+  Langevåg først. Kampene i Sommercupen gikk på Aksla og står som
+  hjemmekamper for AaFK, selv om Herd arrangerte.
+- **Spjelkavikbanen, Skarbøvik stadion, Nørvebanen og Ørsta stadion finnes
+  ikke som baner i arkivet.** Banen står i notatet. Spjelkaviks
+  kunstgressbane i arkivet er en annen bane.
+- **Dommeren i kampen mot Aksla er stavet Johannessen** i referatet. Han er
+  ført med samme stavemåte som i Hødd-kampen to uker senere.
+- **Spilletiden er ført i notatet.** Arkivet har ikke noe felt for den.
+  Privatkampene i april gikk over 2 × 35 minutter og cupkampene på Nørve over
+  2 × 20.
+- **Tjuetre kildepåstander er koblet:** ti fra 1959-bladet, ti fra
+  1965-bladet og tre fra kretsens årsrapport for 1959. I årsrapporten erstattet
+  kamp-ID-en `matchId: null`. I statusrapporten for avisløypa venter nå 522
+  påstander på visuell kontroll, mot 534 før. For 1955–1964 er tallet 228, mot
+  240.
+- **Søkeloggen `nb-dateless-discovery-1955-1959.yaml` er tom.** Begge
+  kandidatlistene i den, for Spjelkavik og Skarbøvik, er løst. Gjennomgangen
+  fra august 2026 avviste notisen 9.4 som kilde fordi den bare varslet kampen.
+  Referatet dagen etter bekrefter den.
+
 ## Det som ikke er gjort
 
-- **Privatkampene og cupkampene fra 1959 og 1960 er ikke søkt opp.** Tidens
-  Krav skriver ikke om dem. Det gjelder ti av de tretten rettede radene fra
-  1959. Avisløypa har bare hypoteser om det som sto før.
+- **To privatkamper fra 1959 er ikke funnet:** Rollon 2–2 og Aksla 3–0.
+  Rekkefølgen i bladet plasserer Rollon-kampen mellom 9. og 26. april og
+  Aksla-kampen mellom 7. juni og 12. juli. Utgavene der Rollon og AaFK står på
+  samme side i april, er lest uten treff.
+- **Privatkampene og cupkampene fra 1960 er ikke søkt opp.** Tidens Krav
+  skriver ikke om dem.
 - Radene for Spjelkavik 3–2 og Framtid 5–0 i 1965-bladet er feil og ikke
   rettet. De trenger godkjente unntak.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
@@ -522,9 +581,9 @@ holde motstander, resultat og hjemme/borte opp mot kampene i samme sesong.
 - Klubben `kvik` kommer fra RSSSF og brukes om kvalifiseringskampene i 1962
   og 2. divisjon 1963. 1965-bladet kaller motstanderen i 1962 «Kvik, Tr.heim».
   Det er ikke avklart hvilken Kvik det er.
-- Sunnmørsposten etter 1935 er bare lest for de åtte kampene fra 1959 og 1960.
-- Referatene i Sunnmørsposten nevner målscorere for de åtte kampene. De er
-  ikke ført.
+- Sunnmørsposten etter 1935 er bare lest for de atten kampene fra 1959 og 1960
+  som er nevnt her.
+- Referatene i Sunnmørsposten nevner målscorere for kampene. De er ikke ført.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
   avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har
   vært forskjøvet før, se

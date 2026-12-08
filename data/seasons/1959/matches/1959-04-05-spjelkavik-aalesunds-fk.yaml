@@ -1,0 +1,54 @@
+id: 1959-04-05-spjelkavik-aalesunds-fk
+date: 1959-04-05
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1959
+  stage: friendly
+home:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+referee: Jakob Foss
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8b7e3d0cea0cf6883859aa9e861af5ef?page=6
+    date: 1959-04-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b7e3d0cea0cf6883859aa9e861af5ef?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 6.4.1959 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «treningskampen mellom Spjelkavik og ÅFK på Spjelkavikbanen i går», søndag 5. april, og ÅFK vant 2–0. ÅFK tok ledelsen i første omgang og økte etter pause, så det sto 0–1 ved pause. Kampen ble spilt med 2 × 35 minutter. Dommer var Jakob Foss fra Spjelkavik. Arkivet har ikke den gamle Spjelkavikbanen som bane, så banen står bare her. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører Spjelkavik–ÅFK 2–0 til ÅFK som bortekamp blant privatkampene.
