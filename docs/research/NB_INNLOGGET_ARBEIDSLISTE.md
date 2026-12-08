@@ -15,6 +15,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1985 | Sunnmørsposten | 22 av 22 | |
 | 1986 | Sunnmørsposten | 21 av 22 | Namsos–AaFK 24. mai (bare resultatlista) |
 | 1987 | Sunnmørsposten | 22 av 22 | |
+| 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -288,6 +289,15 @@ er tatt fra de andre boksene samme år.
   fra Lyn 12. juli skriver. «Morten Kristaiansen» fra samme boks er en trykkfeil og ført som
   Morten Kristiansen, og «Jan E. Halkjelsvik» fra Namsos som Jan Erik Halkjelsvik.
 
+### 1988
+
+Arkivet har bare de to NM-kampene fra 1988. Boksen er som i 1987.
+
+- `1988-05-18-aalesunds-fk-hareid`: boksen har ikke laget.
+- `1988-06-11-aalesunds-fk-clausenengen`: boksen sier «Ca. 300 tilskuere», mens arkivet har
+  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn, og ingen annen
+  boks fra 1988 gir fornavnene, så laget er ikke ført.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -470,7 +480,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1987 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1988 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
