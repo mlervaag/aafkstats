@@ -1,0 +1,50 @@
+id: 1976-10-23-nessegutten-aalesunds-fk
+date: 1976-10-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: relegation_playoff
+home:
+  clubId: nessegutten
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/9ea94886d128854e822c771328e35398?page=5
+    date: 1976-10-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ea94886d128854e822c771328e35398?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: 'Lest i faksimile av Tidens Krav 25.10.1976 s. 6 av en assistent 8. desember 2026. Referatet sier at Nessegutten berget plassen i 2. divisjon «i kvalifiseringskampen mot Aalesund lørdag», 23. oktober, med 2–2, etter 1–0 i den første kampen i Ålesund. Målene: Steinar Nedregaard 21. min. og Bjørn Hatlø 49. min. for Aalesund, Atle Sundal 33. og 53. min. for Nessegutten. Tidens Krav 22.10.1976 s. 12 la kampen til Levanger. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.'
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1976
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten (s. 12) fører Nessegutten–Aalesund 2–2 under «Kamper om å bli stående i 2. divisjon», uten dato.

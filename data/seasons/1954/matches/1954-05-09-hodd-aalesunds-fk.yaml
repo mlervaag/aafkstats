@@ -1,0 +1,48 @@
+id: 1954-05-09-hodd-aalesunds-fk
+date: 1954-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/dce1b373022c4d9723f8c04bd2d95972?page=5
+    date: 1954-05-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dce1b373022c4d9723f8c04bd2d95972?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 10.5.1954 s. 6 av en assistent 8. desember 2026. Referatet sier at Ålesund og Hødd møttes i Ulsteinvik «i går», søndag 9. mai, og at Ålesund vant 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1954 (s. 14) fører ÅFK–Hødd 2–1 som bortekamp under «1. divisjon».

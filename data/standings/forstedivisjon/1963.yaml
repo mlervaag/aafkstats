@@ -8,7 +8,7 @@ table:
     wins: 10
     draws: 1
     losses: 3
-    goalsFor: 35
+    goalsFor: 30
     goalsAgainst: 19
     points: 21
     outcome: promoted
@@ -90,10 +90,37 @@ table:
     points: 6
     outcome: relegated
 progression: []
+providers:
+  - providerId: rsssf
+    url: https://www.rsssf.no/1963/Second.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Raufoss står med 30–19, og da går tabellen opp
+      (207 mål for og 207 mot). De andre sju radene er de samme som i
+      kretsens årsrapport.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d49f8fb1a9d0102b67f14862e8c48b96?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen i Hamar Arbeiderblad 21.10.1963 s. 7, lest i faksimile av en
+      assistent 8. desember 2026, rett under den utsatte kampen Raufoss–Østsiden
+      4–1. Raufoss står med 30–19 som hos RSSSF. Avisen har to egne feil:
+      Greåker 17–24 og Lisleby 17–36, der RSSSF og årsrapporten har 19–26 og
+      17–37, og avisens tabell går ikke opp. Tidens Krav 14.10.1963 s. 10 melder
+      at Raufoss–Østsiden var utsatt, og har ingen sluttabell senere.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1963
     page: "8"
-    fields:
-      - table
+    fields: []
+    note: >
+      Tabellen som ble lagret fra denne siden i august 2026, hadde Raufoss med
+      35–19, og da hadde tabellen fem flere mål for enn mot. RSSSF og Hamar
+      Arbeiderblad har 30–19, og raden er rettet i desember 2026. De andre sju
+      radene stemmer med RSSSF.
 note: >
-  2. divisjon avdeling B 1963. Sunnmøre Fotballkrets er primærkilde.
+  2. divisjon avdeling B 1963. RSSSF og Hamar Arbeiderblad er enige om
+  Raufoss-raden, og RSSSF og kretsens årsrapport er enige om de andre sju.

@@ -16,7 +16,36 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+attendance: 700
+referee: Frank Aase
+events:
+  - minute: 64
+    type: substitution
+    team: away
+    player: Tore Brogstad
+    playerOff: Stig Kavli
+  - minute: 81
+    type: substitution
+    team: away
+    player: Roger Holand
+    playerOff: Tore Kristoffersen
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Geir Eidskrem
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Harald Thorsen
+      - Stig Kavli
+      - Tore Kristoffersen
+    subs:
+      - Tore Brogstad
+      - Roger Holand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ed37158cbe052f7e18462de02c18823a?page=8
@@ -42,13 +71,13 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99032"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed37158cbe052f7e18462de02c18823a?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1985-05-28, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850528-ed37158cbe052f7e18462de02c18823a
     page: "9"
@@ -57,5 +86,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 700
-referee: Frank Aase
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99032"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

@@ -1,0 +1,58 @@
+id: 1961-05-27-aalesunds-fk-braatt
+date: 1961-05-27
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: braatt
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+referee: Sverre Myklebust
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/e011d3fa89576337add9781b662e6e51?page=4
+    date: 1961-05-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e011d3fa89576337add9781b662e6e51?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 29.5.1961 s. 5 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 4–0 over Braatt, og at kampen var en «svart dag lørdag» for gjestene, altså lørdag 27. mai. Dommer var Sverre Myklebust. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "36"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1961 (s. 36) fører ÅFK–Braatt 4–0 i landsdelsserien våren 1961.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Braatt 4–0 i landsdelsserien.

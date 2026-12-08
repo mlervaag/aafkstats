@@ -1,0 +1,95 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1984.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Arkivet har bare AaFKs fire NM-kamper fra 1984. Boksen gir resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb og gule kort, men ikke laguttak.
+# Boksen fra Atlanten 15. juni har innbytterne i stedet for dommeren. Den har ikke
+# startelleveren, så innbytterne står i lesingens note. «Omkring 400» føres som omtrentlig
+# tall.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1984.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Kallenavnet, som i 1983. Laget har bare én Aam, John Helge Aam.
+  «Bobbo» Aam: John Helge Aam
+readings:
+  - matchId: 1984-05-31-aalesunds-fk-bergsoy
+    issueId: "f4fc0c47441c1f79db051c0d32aca33c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840601_102_124_1
+    issued: 1984-06-01
+    page: 9
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendanceApprox: 400
+    referee: Fred Øie
+    refereeClub: Hessa
+    events:
+      - { minute: 5, type: goal, team: away, player: Henning Solem }
+      - { minute: 34, type: goal, team: home, player: Olav Aarø }
+      - { minute: 44, type: penalty_goal, team: home, player: Jan Erik Sørnes }
+      - { minute: 75, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 81, type: goal, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: away, player: Trond Paulsen }
+      - { type: yellow_card, team: away, player: Fred Frantzen }
+    note: Boksen sier «Omkring 400 tilskuere». Arkivet har 400 som eksakt tall fra en tidligere lesing.
+  - matchId: 1984-06-14-clausenengen-aalesunds-fk
+    issueId: "3751cdafe11f728a5e15bade1f531f96"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840615_102_135_1
+    issued: 1984-06-15
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Atlanten stadion
+    attendance: 300
+    events:
+      - { minute: 3, type: goal, team: home, player: Åge Sivertsen }
+      - { minute: 30, type: goal, team: away, player: Tore Brogstad }
+      - { type: yellow_card, team: away, player: Frode Furseth }
+    note: «1–1 (1–1) etter ekstraomganger», altså 1–1 også etter ordinær tid. Ingen dommer i boksen. Innbyttere i CFK Per Ole Egstad for David Rasmussen (80) og Jan A. Nasvik for Per Sjøtrø (105), i AaFK Bjørn Hatlø for John H. Aam (75) og Jens Skarbø for Jan Erik Sørnes (90).
+  - matchId: 1984-06-20-aalesunds-fk-clausenengen
+    issueId: "482f1beb789a1fca2d835a3f8b6c83b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840621_102_140_1
+    issued: 1984-06-21
+    page: 10
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra
+    attendance: 500
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 10, type: own_goal, team: home }
+      - { minute: 22, type: goal, team: home, player: «Bobbo» Aam }
+      - { minute: 38, type: goal, team: home, player: Jens Skarbø }
+      - { minute: 49, type: penalty_goal, team: home, player: Harald Thorsen }
+      - { minute: 76, type: goal, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Terje Bergsnev }
+      - { type: yellow_card, team: away, player: Håkon Løvik }
+    note: Omkamp. Boksen skriver bare «Thorsen» ved 5–0. Arkivet har 21. og 77. minutt for Aams mål og Thorsens andre mål, fra Tidens Krav.
+  - matchId: 1984-06-28-aalesunds-fk-lillestrom
+    issueId: "5f88ae23eb65c1b51acf8926a2404399"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840629_102_147_1
+    issued: 1984-06-29
+    page: 9
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 2000
+    referee: Einar Halle
+    refereeClub: Molde
+    events:
+      - { minute: 3, type: goal, team: away, player: André Krogsæther }
+      - { minute: 7, type: goal, team: away, player: André Krogsæther }
+      - { minute: 65, type: goal, team: away, player: André Krogsæther }
+      - { minute: 90, type: goal, team: away, player: Joar Vaadal }
+    note: Ingen kort i boksen.

@@ -1,0 +1,62 @@
+id: 1961-05-14-aalesunds-fk-langevag
+date: 1961-05-14
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 7
+  halfTimeScore: 5
+neutralVenue: false
+venueId: aksla-stadion
+referee: Jacob Foss
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/430e1b3e06c1ac4714fad484550e7367?page=4
+    date: 1961-05-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/430e1b3e06c1ac4714fad484550e7367?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 15.5.1961 s. 5 av en assistent 8. desember 2026. Referatet sier at Langevåg vant 7–1 over Ålesund i landsdelsseriekampen «i går», søndag 14. mai, og at stillingen ved pause var 5–1 til Langevåg. Avisa oppgir «to tusen tilskuere» og Jacob Foss fra Spjelkavik som dommer. Medlemsbladet 1961 legger kampen til Aksla stadion. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "36"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1961 (s. 36) fører ÅFK–Langevåg 1–7 på Aksla stadion i landsdelsserien våren 1961.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Langevåg 1–7 i landsdelsserien.

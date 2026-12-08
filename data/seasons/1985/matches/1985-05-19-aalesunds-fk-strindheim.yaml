@@ -15,8 +15,38 @@ away:
   clubId: strindheim
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Svein G. Hermansen
+events:
+  - minute: 32
+    type: substitution
+    team: home
+    player: Tore Brogstad
+    playerOff: Stig Kavli
+  - minute: 74
+    type: substitution
+    team: home
+    player: Odd-Egil Nøstdahl
+    playerOff: Roger Holand
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Geir Eidskrem
+      - Steinar Krøvel
+      - Tore Kristoffersen
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Harald Thorsen
+      - Roger Holand
+      - Stig Kavli
+    subs:
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b3edc027d1b1a0e42817f92ae9256004?page=7
@@ -41,13 +71,15 @@ providers:
     fields:
       - externalReports
       - attendance
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99030"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b3edc027d1b1a0e42817f92ae9256004?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1985-05-20, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850520-b3edc027d1b1a0e42817f92ae9256004
     page: "8"
@@ -55,4 +87,10 @@ sources:
       - externalReports
       - attendance
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1000
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99030"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

@@ -31,6 +31,23 @@ events:
     type: goal
     team: home
     player: Ola Øyen
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Olav Aarø
+      - Steinar Krøvel
+      - Tore Kristoffersen
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Harald Thorsen
+      - Tore Brogstad
+      - Stig Kavli
+    subs:
+      - John Helge Aam
+      - Hallgeir Austnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1559effe2d4a1cf0a520ad6a4b1acc89?page=8
@@ -73,6 +90,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1559effe2d4a1cf0a520ad6a4b1acc89?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1985-08-12, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850812-1559effe2d4a1cf0a520ad6a4b1acc89
     page: "9"
