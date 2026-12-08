@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1881
-  withSmpMention: 918
-  matchReports: 831
-  postMatchEvidence: 844
-  canonicalLinked: 874
-  ocrCorrelated: 837
-  facsimileReviewed: 412
-  noOcrCandidate: 134
+  withSmpMention: 922
+  matchReports: 836
+  postMatchEvidence: 849
+  canonicalLinked: 878
+  ocrCorrelated: 842
+  facsimileReviewed: 434
+  noOcrCandidate: 130
   notFound: 0
   pending: 871
-  residualQueue: 1087
-  enrichmentComplete: 794
-  residualNoOcrCandidate: 134
-  residualConflictCandidate: 37
-  residualPreviewOnly: 25
+  residualQueue: 1081
+  enrichmentComplete: 800
+  residualNoOcrCandidate: 130
+  residualConflictCandidate: 36
+  residualPreviewOnly: 24
   residualFixtureOnly: 0
   residualWeakCandidate: 18
-  lineups: 892
-  goalscorers: 1064
-  arenas: 1057
-  attendances: 1029
-  referees: 987
-  halfTimeScores: 1278
-  conflictCandidates: 37
+  lineups: 914
+  goalscorers: 1082
+  arenas: 1067
+  attendances: 1037
+  referees: 1002
+  halfTimeScores: 1286
+  conflictCandidates: 36
   newLineups: 0
-  newPlayers: 8001
+  newPlayers: 8292
   newGoalscorers: 0
-  newEvents: 826
-  newArenas: 180
-  newAttendances: 254
-  newReferees: 227
-  newHalfTimeScores: 268
+  newEvents: 938
+  newArenas: 190
+  newAttendances: 262
+  newReferees: 242
+  newHalfTimeScores: 276
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2635
-  ocrCandidates: 2566
-  visuallyReviewedPages: 412
-  averageCandidatesPerReviewedMatch: 2.54
+  searchedIssues: 2588
+  ocrCandidates: 2520
+  visuallyReviewedPages: 434
+  averageCandidatesPerReviewedMatch: 2.5
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2661,44 +2661,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.14
   "1987":
     canonicalMatchesInScope: 22
-    withSmpMention: 18
-    matchReports: 17
-    postMatchEvidence: 17
-    canonicalLinked: 18
-    ocrCorrelated: 17
-    facsimileReviewed: 0
-    noOcrCandidate: 4
+    withSmpMention: 22
+    matchReports: 22
+    postMatchEvidence: 22
+    canonicalLinked: 22
+    ocrCorrelated: 22
+    facsimileReviewed: 22
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 6
-    enrichmentComplete: 16
-    residualNoOcrCandidate: 4
-    residualConflictCandidate: 1
-    residualPreviewOnly: 1
+    residualQueue: 0
+    enrichmentComplete: 22
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
+    residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 1
-    arenas: 6
-    attendances: 14
-    referees: 7
-    halfTimeScores: 11
-    conflictCandidates: 1
+    lineups: 22
+    goalscorers: 19
+    arenas: 16
+    attendances: 22
+    referees: 22
+    halfTimeScores: 19
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 291
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 6
-    newAttendances: 14
-    newReferees: 5
-    newHalfTimeScores: 11
+    newEvents: 112
+    newArenas: 16
+    newAttendances: 22
+    newReferees: 20
+    newHalfTimeScores: 19
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 69
-    ocrCandidates: 68
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3.09
+    searchedIssues: 22
+    ocrCandidates: 22
+    visuallyReviewedPages: 22
+    averageCandidatesPerReviewedMatch: 1
   "1988":
     canonicalMatchesInScope: 2
     withSmpMention: 2
@@ -4587,12 +4587,6 @@ queue:
   - 1982-08-01-aalesunds-fk-hodd
   - 1982-09-12-aalesunds-fk-kfk
   - 1986-05-24-namsos-aalesunds-fk
-  - 1987-05-02-aalesunds-fk-strindheim
-  - 1987-05-09-eik-tonsberg-aalesunds-fk
-  - 1987-06-20-orn-horten-aalesunds-fk
-  - 1987-08-08-aalesunds-fk-eik-tonsberg
-  - 1987-09-19-aalesunds-fk-orn-horten
-  - 1987-10-04-skeid-aalesunds-fk
   - 1989-04-30-stord-aalesunds-fk
   - 1989-06-04-bryne-aalesunds-fk
   - 1989-06-11-aalesunds-fk-vidar
@@ -28928,46 +28922,52 @@ entries:
     homeAway: home
     score: 1-2
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 333b5349a97b8402253642d76547123a
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870502_105_99_1
-      url: https://www.nb.no/items/333b5349a97b8402253642d76547123a?page=7
-      issued: 1987-05-02
-      page: "8"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      issueId: 2bd7b33e0ee8a791f6a536774826483d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870507_105_103_1
+      url: https://www.nb.no/items/2bd7b33e0ee8a791f6a536774826483d?page=9
+      issued: 1987-05-07
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - preview
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-05-07, side 10, bekrefter Aalesunds FK–Strindheim 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-05-09-eik-tonsberg-aalesunds-fk
     date: 1987-05-09
     season: 1987
@@ -28976,39 +28976,52 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 2-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a0c83678edbfb6de6a206fef450d6d1a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870511_105_106_1
+      url: https://www.nb.no/items/a0c83678edbfb6de6a206fef450d6d1a?page=10
+      issued: 1987-05-11
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1987-05-11, side 11, bekrefter Eik-Tønsberg–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-05-16-aalesunds-fk-hodd
     date: 1987-05-16
     season: 1987
@@ -29021,43 +29034,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 267d5d740d0b59e6ba80556534129752
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870516_105_111_1
-      url: https://www.nb.no/items/267d5d740d0b59e6ba80556534129752?page=0
-      issued: 1987-05-16
-      page: "1"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: 59db49dfb521c0992e909089ecc89dda
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870518_105_112_1
+      url: https://www.nb.no/items/59db49dfb521c0992e909089ecc89dda?page=8
+      issued: 1987-05-18
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - fixture_list
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-05-18, side 9, bekrefter Aalesunds FK–Hødd 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-05-20-sunndal-aalesunds-fk
     date: 1987-05-20
     season: 1987
@@ -29070,11 +29089,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: false
     attendance: true
@@ -29084,33 +29103,30 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c2836732303d97e4b6bd176637b190df
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870521_105_115_1
       url: https://www.nb.no/items/c2836732303d97e4b6bd176637b190df?page=8
       issued: 1987-05-21
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - standings
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
+        - lineups.away
+      newPlayers: 11
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-05-21, side 9, bekrefter Sunndal–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-05-23-aalesunds-fk-namsos
     date: 1987-05-23
     season: 1987
@@ -29123,13 +29139,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: false
@@ -29137,31 +29153,32 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: d293888256c42af8ec8b06ba3c92a3c8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870525_105_118_1
       url: https://www.nb.no/items/d293888256c42af8ec8b06ba3c92a3c8?page=8
       issued: 1987-05-25
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-05-25, side 9, bekrefter Aalesunds FK–Namsos 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-06-08-strommen-aalesunds-fk
     date: 1987-06-08
     season: 1987
@@ -29174,48 +29191,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: d9c1436f9cb53c7a6f04c62d0a1e3267
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870609_105_129_1
       url: https://www.nb.no/items/d9c1436f9cb53c7a6f04c62d0a1e3267?page=8
       issued: 1987-06-09
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-06-09, side 9, bekrefter Strømmen–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-06-13-aalesunds-fk-bodo-glimt
     date: 1987-06-13
     season: 1987
@@ -29228,12 +29245,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -29242,33 +29259,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 1de2180cf1f22253bd3861c56affb691
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870615_105_134_1
       url: https://www.nb.no/items/1de2180cf1f22253bd3861c56affb691?page=10
       issued: 1987-06-15
       page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-06-15, side 11, bekrefter Aalesunds FK–Bodø/Glimt 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-06-20-orn-horten-aalesunds-fk
     date: 1987-06-20
     season: 1987
@@ -29277,39 +29294,52 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 3-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7dc49be71c3eb9325e0915e16d33ad6d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870622_105_140_1
+      url: https://www.nb.no/items/7dc49be71c3eb9325e0915e16d33ad6d?page=8
+      issued: 1987-06-22
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1987-06-22, side 9, bekrefter Ørn-Horten–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-06-27-mjolner-aalesunds-fk
     date: 1987-06-27
     season: 1987
@@ -29322,11 +29352,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: false
     attendance: true
@@ -29336,32 +29366,31 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 173b3fc2bd1ecb12063748741fc40339
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870629_105_146_1
       url: https://www.nb.no/items/173b3fc2bd1ecb12063748741fc40339?page=8
       issued: 1987-06-29
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - unknown
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 1
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-06-29, side 9, bekrefter Mjølner–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-07-04-aalesunds-fk-skeid
     date: 1987-07-04
     season: 1987
@@ -29374,48 +29403,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 91e3e0997c6aedf1050ac04276e2f43b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870706_105_152_1
       url: https://www.nb.no/items/91e3e0997c6aedf1050ac04276e2f43b?page=8
       issued: 1987-07-06
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - unknown
-        - fixture_list
         - match_report
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-07-06, side 9, bekrefter Aalesunds FK–Skeid 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-07-12-lyn-aalesunds-fk
     date: 1987-07-12
     season: 1987
@@ -29428,44 +29457,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 6101e19b41c49dad455d6c5022ab0452
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870713_105_158_1
-      url: https://www.nb.no/items/6101e19b41c49dad455d6c5022ab0452?page=9
+      url: https://www.nb.no/items/6101e19b41c49dad455d6c5022ab0452?page=10
       issued: 1987-07-13
-      page: "10"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - standings
-        - results_board
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-07-13, side 11, bekrefter Lyn–Aalesunds FK 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-07-18-strindheim-aalesunds-fk
     date: 1987-07-18
     season: 1987
@@ -29478,13 +29512,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -29492,36 +29526,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 28683d60555f9d1b7e0ea536476f00f4
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870720_105_164_1
       url: https://www.nb.no/items/28683d60555f9d1b7e0ea536476f00f4?page=8
       issued: 1987-07-20
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
         - match_report
-        - standings
-        - result_note
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-07-20, side 9, bekrefter Strindheim–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-08-08-aalesunds-fk-eik-tonsberg
     date: 1987-08-08
     season: 1987
@@ -29530,39 +29562,53 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 0
-      ocrCandidates: 0
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 28686ff67049c609536e7302d0c0b6a6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870810_105_182_1
+      url: https://www.nb.no/items/28686ff67049c609536e7302d0c0b6a6?page=8
+      issued: 1987-08-10
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1987-08-10, side 9, bekrefter Aalesunds FK–Eik-Tønsberg 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-08-15-hodd-aalesunds-fk
     date: 1987-08-15
     season: 1987
@@ -29575,47 +29621,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 0601a4c14af124bcea1aa1a3f2d7c71f
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870817_105_188_1
       url: https://www.nb.no/items/0601a4c14af124bcea1aa1a3f2d7c71f?page=10
       issued: 1987-08-17
       page: "11"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 26
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-08-17, side 11, bekrefter Hødd–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-08-22-aalesunds-fk-sunndal
     date: 1987-08-22
     season: 1987
@@ -29628,48 +29676,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: ee3891e11e34c5558e2a6b6d0db69889
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870824_105_194_1
       url: https://www.nb.no/items/ee3891e11e34c5558e2a6b6d0db69889?page=8
       issued: 1987-08-24
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - unknown
-        - fixture_list
-        - standings
         - match_report
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-08-24, side 9, bekrefter Aalesunds FK–Sunndal 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-08-29-namsos-aalesunds-fk
     date: 1987-08-29
     season: 1987
@@ -29682,22 +29730,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: d5a8e3c957aa9acb366340f54ef2d205
@@ -29705,24 +29753,24 @@ entries:
       url: https://www.nb.no/items/d5a8e3c957aa9acb366340f54ef2d205?page=10
       issued: 1987-08-31
       page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - advertisement
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-08-31, side 11, bekrefter Namsos–Aalesunds FK 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-09-05-aalesunds-fk-strommen
     date: 1987-09-05
     season: 1987
@@ -29735,47 +29783,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 1fc0a936768a42b7a1ce64dbe491b54a
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870907_105_206_1
       url: https://www.nb.no/items/1fc0a936768a42b7a1ce64dbe491b54a?page=10
       issued: 1987-09-07
       page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-09-07, side 11, bekrefter Aalesunds FK–Strømmen 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-09-12-bodo-glimt-aalesunds-fk
     date: 1987-09-12
     season: 1987
@@ -29788,11 +29837,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -29802,34 +29851,32 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 2b6e3387d771ecdf373f25e3b03b16eb
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870914_105_212_1
       url: https://www.nb.no/items/2b6e3387d771ecdf373f25e3b03b16eb?page=8
       issued: 1987-09-14
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - unknown
         - match_report
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
+        - lineups.away
+      newPlayers: 13
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-09-14, side 9, bekrefter Bodø/Glimt–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-09-19-aalesunds-fk-orn-horten
     date: 1987-09-19
     season: 1987
@@ -29838,39 +29885,53 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 4-3
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8e3ef7ac1e0ea02dc903cf914782a0c2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870921_105_218_1
+      url: https://www.nb.no/items/8e3ef7ac1e0ea02dc903cf914782a0c2?page=8
+      issued: 1987-09-21
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1987-09-21, side 9, bekrefter Aalesunds FK–Ørn-Horten 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-09-26-aalesunds-fk-mjolner
     date: 1987-09-26
     season: 1987
@@ -29883,12 +29944,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -29897,34 +29958,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 9e6eb5fecf60c5d0920c1a96f8429066
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870928_105_224_1
       url: https://www.nb.no/items/9e6eb5fecf60c5d0920c1a96f8429066?page=8
       issued: 1987-09-28
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-09-28, side 9, bekrefter Aalesunds FK–Mjølner 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-10-04-skeid-aalesunds-fk
     date: 1987-10-04
     season: 1987
@@ -29937,47 +29998,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 2d44e64fabd53d0e3737bbf952c39bef
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19871005_105_230_1
       url: https://www.nb.no/items/2d44e64fabd53d0e3737bbf952c39bef?page=9
       issued: 1987-10-05
       page: "10"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 2-2
-        newspaper: 2-1
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1987-10-05, side 10, bekrefter Skeid–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-10-10-aalesunds-fk-lyn
     date: 1987-10-10
     season: 1987
@@ -29990,47 +30051,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: fe9547763260e3823e43f5b564fce04c
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19871012_105_236_1
       url: https://www.nb.no/items/fe9547763260e3823e43f5b564fce04c?page=9
       issued: 1987-10-12
       page: "10"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1987-10-12, side 10, bekrefter Aalesunds FK–Lyn 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1988-05-18-aalesunds-fk-hareid
     date: 1988-05-18
     season: 1988

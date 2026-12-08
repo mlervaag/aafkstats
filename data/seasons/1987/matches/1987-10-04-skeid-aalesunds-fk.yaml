@@ -10,13 +10,58 @@ competition:
 home:
   clubId: skeid
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 194
+referee: Bjørn Krohnborg
+events:
+  - minute: 45
+    type: goal
+    team: home
+    player: Kai Jørgensen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Arild Holm
+    playerOff: Sture Fladmark
+  - minute: 64
+    type: goal
+    team: home
+    player: Reidar Brusgård
+  - minute: 75
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Olav Aarø
+  - minute: 82
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 83
+    type: goal
+    team: away
+    player: Flemming Dyrkorn
+lineups:
+  away:
+    starters:
+      - Finn Saltskår
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Frank Austdal
+      - Lars Johan Bjerknes
+      - Olav Aarø
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Einar Arne Roth
+      - Tore Brogstad
+    subs:
+      - Flemming Dyrkorn
+      - Arild Holm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2d44e64fabd53d0e3737bbf952c39bef?page=9
@@ -40,6 +85,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d44e64fabd53d0e3737bbf952c39bef?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-10-05, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19871005-2d44e64fabd53d0e3737bbf952c39bef
+    page: "10"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +109,3 @@ aliases:
   fotball-no: "99122"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19871005-2d44e64fabd53d0e3737bbf952c39bef
-    page: "10"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

@@ -10,16 +10,72 @@ competition:
 home:
   clubId: lyn
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 421
+referee: Tor Møien
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Stein Gran
+  - minute: 27
+    type: goal
+    team: home
+    player: Tor Vikenes
+  - minute: 36
+    type: own_goal
+    team: home
+  - minute: 46
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: Jan Erik Halkjelsvik
+  - minute: 50
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Lars Johan Bjerknes
+  - minute: 57
+    type: goal
+    team: away
+    player: Morten Kristiansen
+  - minute: 62
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 84
+    type: goal
+    team: home
+    player: Atle Ulrichsen
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Frank Austdal
+      - Morten Kristiansen
+      - Olav Aarø
+      - Lars Johan Bjerknes
+      - Einar Arne Roth
+      - Rune Ulvestad
+    subs:
+      - Erling Ytterland
+      - Flemming Dyrkorn
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6101e19b41c49dad455d6c5022ab0452?page=9
+    date: 1987-07-13
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6101e19b41c49dad455d6c5022ab0452?page=10
     date: 1987-07-13
 providers:
   - providerId: fotball-no
@@ -40,6 +96,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6101e19b41c49dad455d6c5022ab0452?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-07-13, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19870713-6101e19b41c49dad455d6c5022ab0452
+    page: "10"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +122,3 @@ aliases:
   fotball-no: "99065"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19870713-6101e19b41c49dad455d6c5022ab0452
-    page: "10"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

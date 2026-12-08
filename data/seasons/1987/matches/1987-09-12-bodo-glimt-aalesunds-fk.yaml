@@ -36,6 +36,23 @@ events:
     type: goal
     team: away
     player: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Finn Saltskår
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Frank Austdal
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs:
+      - Olav Aarø
+      - Arild Holm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2b6e3387d771ecdf373f25e3b03b16eb?page=8
@@ -74,6 +91,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Nordlandsposten 1987-09-14, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2b6e3387d771ecdf373f25e3b03b16eb?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-09-14, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870914-2b6e3387d771ecdf373f25e3b03b16eb
     page: "9"
