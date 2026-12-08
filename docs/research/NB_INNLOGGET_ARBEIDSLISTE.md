@@ -10,6 +10,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter). KFK-kampene står fra Tidens Krav og er ikke lest |
+| 1983 | Sunnmørsposten | 24 av 24 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -168,6 +169,28 @@ som «ca. 2000» er ikke ført som tilskuertall, bare i lesingen.
   referatet, som skriver «Jan G. Kvam». Fornavnet følger boksen fra Steinkjer–AaFK.
 - Dommer Per Berge står med Goma som klubb i mai og Kristiansund FK i august.
 
+### 1983
+
+Sunnmørsposten i 1983 har en faktaboks ved referatet med AaFKs lag og innbytterne i
+parentes. Stjernene etter laget er en vurdering og føres ikke.
+
+- `1983-09-25-aalesunds-fk-stjordals-blink`: kampen ble utsatt fra lørdag 24. september fordi
+  Kråmyra var stengt. Referatet 29. september sier at den ble spilt dagen før, onsdag
+  28. september. Arkivet har 25. september. Datoen er ikke endret.
+- `1983-08-14-steinkjer-aalesunds-fk`: boksen gir 3–2-målet til John Helge Aam i 58. minutt,
+  men han kom inn i 70., og målet kom etter 3–1 i 75. Målrekka er holdt tilbake.
+- `1983-09-04-aalesunds-fk-mjolner`: boksen trykker stillingen etter Høgmos mål i 33. minutt
+  som «2–2». Rekkefølgen og pausen gir 1–1. Målrekka er ført.
+- `1983-05-23-aalesunds-fk-hodd`: Tore Brogstad står med både gult og rødt kort, uten at
+  boksen sier om det røde kom etter to gule.
+- `1983-10-09-aalesunds-fk-bodo-glimt`: boksen sier «ca. 250 tilskuere». Arkivet har 250 som
+  eksakt tall fra en tidligere lesing. Tallet er ikke endret.
+- `1983-06-26-bodo-glimt-aalesunds-fk` var lest av Nordlandsposten før. Sunnmørsposten ga
+  AaFKs lag.
+- Dommer Terje Klungerbo står med Strindheim IL i mai og Steinkjer i september. Arild
+  Ødegårds klubb er trykt «Malmfjorden» i august og Malmefjorden i oktober. Oddmund
+  Kaldhussæther er trykt «Kaldhussæter».
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -293,7 +316,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   tvetydig så lenge arkivet hadde banen under flere ID-er. Etter sammenslåingen fikk
   `2008-06-08-lillestrom-aalesunds-fk` bane fra avisa. Fra 2009 kom «Telenor Arena» og
   «Brattvåg stadion». Telenor Arena er trolig `fornebu-arena`. Fra 1982 kom «Sagbakken stadion» (Mo),
-  «Guldbergaunet stadion» (Steinkjer), «Krohnsminde» og «Åsebøen» (Kopervik) til.
+  «Guldbergaunet stadion» (Steinkjer), «Krohnsminde» og «Åsebøen» (Kopervik) til, og fra 1983
+  «Narvik stadion», «Valhalla stadion» (Tromsø), «Øverlands Minde» (Stjørdal), «Molde
+  stadion» og «Ullevål stadion».
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -344,7 +369,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982, 1983 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

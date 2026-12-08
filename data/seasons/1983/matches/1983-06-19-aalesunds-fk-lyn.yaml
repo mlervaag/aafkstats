@@ -10,14 +10,66 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lyn
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Kåre Erlandsen
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Halvor Storskogen
+  - minute: 46
+    type: substitution
+    team: home
+    player: Frode Furseth
+    playerOff: Bjørn Hatlø
+  - minute: 50
+    type: penalty_goal
+    team: away
+    player: Harald Eibakk
+  - minute: 59
+    type: substitution
+    team: home
+    player: Roger Holand
+    playerOff: Stig Kavli
+  - minute: 75
+    type: goal
+    team: away
+    player: Rino Wilhelmsen
+  - minute: 77
+    type: goal
+    team: home
+    player: Roger Holand
+  - minute: 90
+    type: goal
+    team: away
+    player: Harald Eibakk
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Jarle Myking
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Stig Kavli
+      - Elling Kjerstad
+    subs:
+      - Frode Furseth
+      - Roger Holand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/93c3cd10c45798c4631f6f07dd9e1683?page=8
+    date: 1983-06-20
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
@@ -36,6 +88,23 @@ providers:
     url: https://www.nb.no/items/93c3cd10c45798c4631f6f07dd9e1683?page=7
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/93c3cd10c45798c4631f6f07dd9e1683?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-06-20, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19830620-93c3cd10c45798c4631f6f07dd9e1683
+    page: "8"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +112,3 @@ aliases:
   fotball-no: "99059"
 manual: []
 note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
-sources:
-  - sourceId: sunnmorsposten-19830620-93c3cd10c45798c4631f6f07dd9e1683
-    page: "8"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -16,7 +16,34 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 890
+referee: Eirik Heim
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Ivar Bøgeberg
+  - minute: 72
+    type: substitution
+    team: away
+    player: Erik Fosse
+    playerOff: Roger Holand
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Tore Brogstad
+      - Stig Kavli
+      - Frode Furseth
+      - Jarle Myking
+      - Stan Williams
+      - Roger Holand
+      - Tore Kristoffersen
+    subs:
+      - Erik Fosse
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/acdf1fc6f971fe1e386be9a67327d91e?page=6
@@ -44,13 +71,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99027"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acdf1fc6f971fe1e386be9a67327d91e?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-05-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830516-acdf1fc6f971fe1e386be9a67327d91e
     page: "7"
@@ -61,5 +88,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 890
-referee: Eirik Heim
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99027"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

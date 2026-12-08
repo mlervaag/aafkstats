@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1755
-  withSmpMention: 891
-  matchReports: 819
-  postMatchEvidence: 832
-  canonicalLinked: 865
-  ocrCorrelated: 825
-  facsimileReviewed: 341
-  noOcrCandidate: 144
+  withSmpMention: 893
+  matchReports: 822
+  postMatchEvidence: 835
+  canonicalLinked: 867
+  ocrCorrelated: 828
+  facsimileReviewed: 365
+  noOcrCandidate: 142
   notFound: 0
   pending: 744
-  residualQueue: 976
-  enrichmentComplete: 779
-  residualNoOcrCandidate: 144
-  residualConflictCandidate: 40
-  residualPreviewOnly: 28
+  residualQueue: 972
+  enrichmentComplete: 783
+  residualNoOcrCandidate: 142
+  residualConflictCandidate: 39
+  residualPreviewOnly: 27
   residualFixtureOnly: 0
   residualWeakCandidate: 18
-  lineups: 829
-  goalscorers: 1008
-  arenas: 964
-  attendances: 1000
-  referees: 916
-  halfTimeScores: 1182
-  conflictCandidates: 40
+  lineups: 851
+  goalscorers: 1029
+  arenas: 976
+  attendances: 1007
+  referees: 934
+  halfTimeScores: 1192
+  conflictCandidates: 39
   newLineups: 0
-  newPlayers: 7109
+  newPlayers: 7437
   newGoalscorers: 0
-  newEvents: 525
-  newArenas: 146
-  newAttendances: 233
-  newReferees: 179
-  newHalfTimeScores: 244
+  newEvents: 634
+  newArenas: 158
+  newAttendances: 240
+  newReferees: 197
+  newHalfTimeScores: 254
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2860
-  ocrCandidates: 2780
-  visuallyReviewedPages: 341
-  averageCandidatesPerReviewedMatch: 2.75
+  searchedIssues: 2782
+  ocrCandidates: 2707
+  visuallyReviewedPages: 365
+  averageCandidatesPerReviewedMatch: 2.68
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2421,44 +2421,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.38
   "1983":
     canonicalMatchesInScope: 24
-    withSmpMention: 22
-    matchReports: 21
-    postMatchEvidence: 21
-    canonicalLinked: 22
-    ocrCorrelated: 21
-    facsimileReviewed: 0
-    noOcrCandidate: 2
+    withSmpMention: 24
+    matchReports: 24
+    postMatchEvidence: 24
+    canonicalLinked: 24
+    ocrCorrelated: 24
+    facsimileReviewed: 24
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 4
-    enrichmentComplete: 20
-    residualNoOcrCandidate: 2
-    residualConflictCandidate: 1
-    residualPreviewOnly: 1
+    residualQueue: 0
+    enrichmentComplete: 24
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
+    residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 0
-    arenas: 4
-    attendances: 9
-    referees: 6
-    halfTimeScores: 11
-    conflictCandidates: 1
+    lineups: 22
+    goalscorers: 21
+    arenas: 16
+    attendances: 16
+    referees: 24
+    halfTimeScores: 21
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 328
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 3
-    newAttendances: 9
-    newReferees: 4
-    newHalfTimeScores: 11
+    newEvents: 109
+    newArenas: 15
+    newAttendances: 16
+    newReferees: 22
+    newHalfTimeScores: 21
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 102
-    ocrCandidates: 97
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4.04
+    searchedIssues: 24
+    ocrCandidates: 24
+    visuallyReviewedPages: 24
+    averageCandidatesPerReviewedMatch: 1
   "1984":
     canonicalMatchesInScope: 4
     withSmpMention: 4
@@ -4379,10 +4379,6 @@ queue:
   - 1982-05-31-kfk-aalesunds-fk
   - 1982-08-01-aalesunds-fk-hodd
   - 1982-09-12-aalesunds-fk-kfk
-  - 1983-06-05-aalesunds-fk-mo-il
-  - 1983-08-07-molde-fk-aalesunds-fk
-  - 1983-08-14-steinkjer-aalesunds-fk
-  - 1983-09-18-mo-il-aalesunds-fk
   - 1985-04-28-grand-bodo-aalesunds-fk
   - 1985-08-04-aalesunds-fk-grand-bodo
   - 1985-08-29-strindheim-aalesunds-fk
@@ -21919,46 +21915,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 93d25378c683513a1f1c68d7b27e2090
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830425_101_93_1
       url: https://www.nb.no/items/93d25378c683513a1f1c68d7b27e2090?page=8
       issued: 1983-04-25
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
         - match_report
-        - fixture_list
       fieldsAdded:
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-04-25, side 9, bekrefter Strindheim–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-01-aalesunds-fk-molde-fk
     date: 1983-05-01
     season: 1983
@@ -21971,22 +21968,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: d2d7ffda948568c7556373c9a846a6a3
@@ -21994,21 +21991,26 @@ entries:
       url: https://www.nb.no/items/d2d7ffda948568c7556373c9a846a6a3?page=8
       issued: 1983-05-02
       page: "9"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 26
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-02, side 9, bekrefter Aalesunds FK–Molde FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-08-stromsgodset-aalesunds-fk
     date: 1983-05-08
     season: 1983
@@ -22021,44 +22023,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 69e65441d424909045e4168e61011992
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830509_101_105_1
-      url: https://www.nb.no/items/69e65441d424909045e4168e61011992?page=0
+      url: https://www.nb.no/items/69e65441d424909045e4168e61011992?page=10
       issued: 1983-05-09
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - fixture_list
         - match_report
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-09, side 11, bekrefter Strømsgodset–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-12-aalesunds-fk-steinkjer
     date: 1983-05-12
     season: 1983
@@ -22071,47 +22078,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 063149e170d64f91c82ce46e5339b974
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830513_101_108_1
       url: https://www.nb.no/items/063149e170d64f91c82ce46e5339b974?page=6
       issued: 1983-05-13
       page: "7"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
         - match_report
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-13, side 7, bekrefter Aalesunds FK–Steinkjer 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-15-mjolner-aalesunds-fk
     date: 1983-05-15
     season: 1983
@@ -22124,12 +22132,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
@@ -22138,34 +22146,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: acdf1fc6f971fe1e386be9a67327d91e
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830516_101_110_1
       url: https://www.nb.no/items/acdf1fc6f971fe1e386be9a67327d91e?page=6
       issued: 1983-05-16
       page: "7"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-16, side 7, bekrefter Mjølner–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-23-aalesunds-fk-hodd
     date: 1983-05-23
     season: 1983
@@ -22178,46 +22185,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 41ed5933d357ff65598faf1d02990eed
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830524_101_115_1
-      url: https://www.nb.no/items/41ed5933d357ff65598faf1d02990eed?page=7
+      url: https://www.nb.no/items/41ed5933d357ff65598faf1d02990eed?page=8
       issued: 1983-05-24
-      page: "8"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - unknown
-        - results_board
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 24
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-24, side 9, bekrefter Aalesunds FK–Hødd 2–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-25-stranda-aalesunds-fk
     date: 1983-05-25
     season: 1983
@@ -22230,22 +22240,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 5a775581de694183b26ca91cd96ea684
@@ -22253,21 +22263,23 @@ entries:
       url: https://www.nb.no/items/5a775581de694183b26ca91cd96ea684?page=8
       issued: 1983-05-26
       page: "9"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - unknown
-        - results_board
         - match_report
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-26, side 9, bekrefter Stranda–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-05-29-tromso-aalesunds-fk
     date: 1983-05-29
     season: 1983
@@ -22280,12 +22292,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
@@ -22294,34 +22306,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 608b2d028cd93494f5b8e29c115808d4
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830530_101_120_1
       url: https://www.nb.no/items/608b2d028cd93494f5b8e29c115808d4?page=8
       issued: 1983-05-30
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-05-30, side 9, bekrefter Tromsø–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-06-02-aalesunds-fk-stranda
     date: 1983-06-02
     season: 1983
@@ -22334,42 +22345,45 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: false
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
-      issueId: d026793109055baf7d72a75a1b9cb06f
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830604_101_125_1
-      url: https://www.nb.no/items/d026793109055baf7d72a75a1b9cb06f?page=7
-      issued: 1983-06-04
-      page: "8"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: dc2b67f7042f2f614753d2bad08d58c5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830603_101_124_1
+      url: https://www.nb.no/items/dc2b67f7042f2f614753d2bad08d58c5?page=8
+      issued: 1983-06-03
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - venueId
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-06-03, side 9, bekrefter Aalesunds FK–Stranda 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-06-05-aalesunds-fk-mo-il
     date: 1983-06-05
     season: 1983
@@ -22378,39 +22392,50 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4cc32db21051cbab408e7eaf91598eb3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830606_101_126_1
+      url: https://www.nb.no/items/4cc32db21051cbab408e7eaf91598eb3?page=10
+      issued: 1983-06-06
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1983-06-06, side 11, bekrefter Aalesunds FK–Mo IL 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-06-12-stjordals-blink-aalesunds-fk
     date: 1983-06-12
     season: 1983
@@ -22423,45 +22448,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: a0bc7adf63ac54539eb2eb14baa40cfe
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830613_101_132_1
       url: https://www.nb.no/items/a0bc7adf63ac54539eb2eb14baa40cfe?page=8
       issued: 1983-06-13
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - unknown
         - match_report
-        - fixture_list
-        - advertisement
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-06-13, side 9, bekrefter Stjørdals Blink–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-06-19-aalesunds-fk-lyn
     date: 1983-06-19
     season: 1983
@@ -22474,45 +22501,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 93c3cd10c45798c4631f6f07dd9e1683
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830620_101_138_1
-      url: https://www.nb.no/items/93c3cd10c45798c4631f6f07dd9e1683?page=7
+      url: https://www.nb.no/items/93c3cd10c45798c4631f6f07dd9e1683?page=8
       issued: 1983-06-20
-      page: "8"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - unknown
-        - fixture_list
-        - standings
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-06-20, side 9, bekrefter Aalesunds FK–Lyn 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-06-26-bodo-glimt-aalesunds-fk
     date: 1983-06-26
     season: 1983
@@ -22525,11 +22555,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: true
     attendance: true
@@ -22539,32 +22569,30 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 80c9dc0ffdec3c319e06b8cd69740a73
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830627_101_144_1
       url: https://www.nb.no/items/80c9dc0ffdec3c319e06b8cd69740a73?page=9
       issued: 1983-06-27
       page: "10"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - venueId
-      newPlayers: 0
+        - lineups.away
+      newPlayers: 11
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-06-27, side 10, bekrefter Bodø/Glimt–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-07-31-aalesunds-fk-strindheim
     date: 1983-07-31
     season: 1983
@@ -22577,13 +22605,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -22591,34 +22619,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: cd21dffcf03b36b57221b9e968d05eed
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830801_101_174_1
       url: https://www.nb.no/items/cd21dffcf03b36b57221b9e968d05eed?page=7
       issued: 1983-08-01
       page: "8"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-08-01, side 8, bekrefter Aalesunds FK–Strindheim 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-08-07-molde-fk-aalesunds-fk
     date: 1983-08-07
     season: 1983
@@ -22628,46 +22656,52 @@ entries:
     homeAway: away
     score: 5-1
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 6a38c79a97f9b57a9c92cb2be85d753f
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830806_101_179_1
-      url: https://www.nb.no/items/6a38c79a97f9b57a9c92cb2be85d753f?page=6
-      issued: 1983-08-06
-      page: "7"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: 9762e781cf5daee08a72b61357dcce84
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830808_101_180_1
+      url: https://www.nb.no/items/9762e781cf5daee08a72b61357dcce84?page=7
+      issued: 1983-08-08
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - preview
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-08-08, side 8, bekrefter Molde FK–Aalesunds FK 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-08-14-steinkjer-aalesunds-fk
     date: 1983-08-14
     season: 1983
@@ -22680,47 +22714,46 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
+    conflictCandidate: false
+    lineup: true
     goalscorers: false
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 5c6cf07c684130e7a7c6a509e5e1ddfc
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830815_101_186_1
       url: https://www.nb.no/items/5c6cf07c684130e7a7c6a509e5e1ddfc?page=9
       issued: 1983-08-15
       page: "10"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - lineups.away
+      newPlayers: 13
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 3-2
-        newspaper: 1-1
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1983-08-15, side 10, bekrefter Steinkjer–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-08-21-aalesunds-fk-stromsgodset
     date: 1983-08-21
     season: 1983
@@ -22733,22 +22766,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 04e855f364502eb72ecb07c1eb274fdc
@@ -22756,19 +22789,24 @@ entries:
       url: https://www.nb.no/items/04e855f364502eb72ecb07c1eb274fdc?page=7
       issued: 1983-08-22
       page: "8"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-08-22, side 8, bekrefter Aalesunds FK–Strømsgodset 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-08-28-hodd-aalesunds-fk
     date: 1983-08-28
     season: 1983
@@ -22781,22 +22819,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: ef64711bee4ca7ddac3e2c5c11e11455
@@ -22804,23 +22842,26 @@ entries:
       url: https://www.nb.no/items/ef64711bee4ca7ddac3e2c5c11e11455?page=7
       issued: 1983-08-29
       page: "8"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - results_board
         - match_report
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 25
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-08-29, side 8, bekrefter Hødd–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-09-04-aalesunds-fk-mjolner
     date: 1983-09-04
     season: 1983
@@ -22833,47 +22874,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: a986ba8dc3870d9e5a2b99e88e77cc79
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830905_101_204_1
       url: https://www.nb.no/items/a986ba8dc3870d9e5a2b99e88e77cc79?page=8
       issued: 1983-09-05
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-09-05, side 9, bekrefter Aalesunds FK–Mjølner 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-09-10-aalesunds-fk-tromso
     date: 1983-09-10
     season: 1983
@@ -22886,45 +22928,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 3c9e1cb20b89b7bc288bd2f4bcd514c8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830912_101_210_1
       url: https://www.nb.no/items/3c9e1cb20b89b7bc288bd2f4bcd514c8?page=8
       issued: 1983-09-12
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - unknown
         - match_report
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-09-12, side 9, bekrefter Aalesunds FK–Tromsø 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-09-18-mo-il-aalesunds-fk
     date: 1983-09-18
     season: 1983
@@ -22933,39 +22979,52 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 1-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 34a42c51283423abf061332255bb542b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830919_101_216_1
+      url: https://www.nb.no/items/34a42c51283423abf061332255bb542b?page=8
+      issued: 1983-09-19
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1983-09-19, side 9, bekrefter Mo IL–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-09-25-aalesunds-fk-stjordals-blink
     date: 1983-09-25
     season: 1983
@@ -22978,43 +23037,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: cf1db10c2032997970ef4274240c4f91
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830927_101_223_1
-      url: https://www.nb.no/items/cf1db10c2032997970ef4274240c4f91?page=7
-      issued: 1983-09-27
-      page: "8"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: 47ca92e919b71064b6173cd605d844d8
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830929_101_225_1
+      url: https://www.nb.no/items/47ca92e919b71064b6173cd605d844d8?page=8
+      issued: 1983-09-29
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-09-29, side 9, bekrefter Aalesunds FK–Stjørdals Blink 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-10-02-lyn-aalesunds-fk
     date: 1983-10-02
     season: 1983
@@ -23027,47 +23092,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
+    attendance: true
     referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 8e71c172b2392d84ea74de03f1419011
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19831003_101_228_1
       url: https://www.nb.no/items/8e71c172b2392d84ea74de03f1419011?page=8
       issued: 1983-10-03
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - attendance
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-10-03, side 9, bekrefter Lyn–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1983-10-09-aalesunds-fk-bodo-glimt
     date: 1983-10-09
     season: 1983
@@ -23080,12 +23145,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -23094,8 +23159,8 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 346272997b750e7ea4d22d113f2f9dc8
@@ -23103,24 +23168,23 @@ entries:
       url: https://www.nb.no/items/346272997b750e7ea4d22d113f2f9dc8?page=9
       issued: 1983-10-10
       page: "10"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - standings
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1983-10-10, side 10, bekrefter Aalesunds FK–Bodø/Glimt 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-05-31-aalesunds-fk-bergsoy
     date: 1984-05-31
     season: 1984
