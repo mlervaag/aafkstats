@@ -269,7 +269,8 @@ describe("newspaper enrichment status", () => {
     // Batchen er de 378 kampene som fantes da den ble kjørt. De 22 seriekampene
     // fra 1994 kom inn fra RSSSF etterpå og står i kø; de hører ikke til låsen.
     // Tallene under har flyttet seg der faksimilen er lest etterpå: 20 kamper fra
-    // 1982 og 24 fra 1983 fikk referat og gjennomgang fra Sunnmørsposten.
+    // 1982 og 24 fra 1983 fikk referat og gjennomgang fra Sunnmørsposten, og fire
+    // NM-kamper fra 1984 fikk gjennomgang.
     const scaled = inRange.filter((entry) => entry.reviewStatus !== "pending");
     expect(inRange.filter((entry) => entry.reviewStatus === "pending").map((entry) => entry.season)).toEqual(Array(22).fill(1994));
 
@@ -282,6 +283,6 @@ describe("newspaper enrichment status", () => {
     expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(287);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(91);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
-    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(44);
+    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(48);
   });
 });

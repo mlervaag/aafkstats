@@ -11,6 +11,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | --- | --- | --- | --- |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter). KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
+| 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -191,6 +192,18 @@ parentes. Stjernene etter laget er en vurdering og føres ikke.
   Ødegårds klubb er trykt «Malmfjorden» i august og Malmefjorden i oktober. Oddmund
   Kaldhussæther er trykt «Kaldhussæter».
 
+### 1984
+
+Arkivet har bare AaFKs fire NM-kamper fra 1984. Boksen har ikke laguttak.
+
+- `1984-06-20-aalesunds-fk-clausenengen`: Sunnmørsposten har 22. og 76. minutt for John Helge
+  Aams mål og Harald Thorsens andre mål. Arkivet har 21. og 77. fra Tidens Krav. Minuttene er
+  ikke endret.
+- `1984-06-14-clausenengen-aalesunds-fk`: boksen trykker «1–1 (1–1) etter ekstraomganger», så
+  det sto også 1–1 etter ordinær tid. Boksen har ingen dommer, men innbytterne står i lesingen.
+- `1984-05-31-aalesunds-fk-bergsoy`: boksen sier «omkring 400 tilskuere». Arkivet har 400 som
+  eksakt tall fra en tidligere lesing. Tallet er ikke endret.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -369,7 +382,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982, 1983 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1984 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
