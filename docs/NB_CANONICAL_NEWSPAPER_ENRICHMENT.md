@@ -122,6 +122,9 @@ spillerbørsen og motstanderens i boksen:
 - 1985: boksen er som i 1983, med AaFKs lag og innbytterne i parentes. Gule kort står uten
   minutt. En boks som lister flere spillere enn elleve uten å si hvem som gikk ut, gir ikke
   laguttak.
+- 1986: boksen er som i 1985. Noen bokser gir laget bare med etternavn. Fornavnene tas da
+  fra de andre boksene samme år, og det står i lesingens `note`. Står en spiller hos
+  motstanderen bare med etternavn, føres ikke det laget.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -150,7 +153,7 @@ fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 ka
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
 med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
 32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
-og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. Fra 1984 har arkivet bare de fire NM-kampene, og alle er lest. 1985 er lest med alle 22 kampene i 2. divisjon. For Velledalen/Ringen–AaFK
+og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. Fra 1984 har arkivet bare de fire NM-kampene, og alle er lest. 1985 er lest med alle 22 kampene i 2. divisjon, og 1986 med 21 av 22. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

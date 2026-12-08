@@ -10,16 +10,65 @@ competition:
 home:
   clubId: djerv-1919
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 310
+referee: Carl Helge Hana
+events:
+  - minute: 52
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 65
+    type: goal
+    team: home
+    player: Kenneth Eriksen
+  - minute: 66
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 75
+    type: substitution
+    team: away
+    player: Tore Brogstad
+    playerOff: Sture Fladmark
+  - minute: 89
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 89
+    type: substitution
+    team: away
+    player: Frode Furseth
+    playerOff: Steinar Henden
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Øyvind Stensøe
+      - Per Arne Aase
+      - Sture Fladmark
+      - Arild Holm
+      - Stan Williams
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Steinar Henden
+    subs:
+      - Tore Brogstad
+      - Frode Furseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4cd6adfcf99355d580e3e0982a7913f6?page=0
+    date: 1986-09-29
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4cd6adfcf99355d580e3e0982a7913f6?page=10
     date: 1986-09-29
 providers:
   - providerId: fotball-no
@@ -40,6 +89,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4cd6adfcf99355d580e3e0982a7913f6?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-09-29, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19860929-4cd6adfcf99355d580e3e0982a7913f6
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +115,3 @@ aliases:
   fotball-no: "99120"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19860929-4cd6adfcf99355d580e3e0982a7913f6
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

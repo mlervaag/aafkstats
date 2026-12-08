@@ -15,8 +15,34 @@ away:
   clubId: hodd
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 3200
+referee: Terje Singsaas
+events:
+  - minute: 37
+    type: penalty_goal
+    team: home
+    player: Arild Holm
+  - minute: 53
+    type: goal
+    team: home
+    player: Steinar Henden
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - John Helge Aam
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Arild Holm
+      - Sture Fladmark
+      - Stan Williams
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Steinar Henden
+    subs: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2fa197bfc42ca00bf7407f0b0c2e6bba?page=8
@@ -44,13 +70,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99018"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2fa197bfc42ca00bf7407f0b0c2e6bba?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1986-05-09, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860509-2fa197bfc42ca00bf7407f0b0c2e6bba
     page: "9"
@@ -61,5 +88,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 3200
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99018"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1881
-  withSmpMention: 912
-  matchReports: 823
-  postMatchEvidence: 836
-  canonicalLinked: 868
-  ocrCorrelated: 830
-  facsimileReviewed: 391
-  noOcrCandidate: 140
+  withSmpMention: 918
+  matchReports: 831
+  postMatchEvidence: 844
+  canonicalLinked: 874
+  ocrCorrelated: 837
+  facsimileReviewed: 412
+  noOcrCandidate: 134
   notFound: 0
   pending: 871
-  residualQueue: 1096
-  enrichmentComplete: 785
-  residualNoOcrCandidate: 140
-  residualConflictCandidate: 38
-  residualPreviewOnly: 27
+  residualQueue: 1087
+  enrichmentComplete: 794
+  residualNoOcrCandidate: 134
+  residualConflictCandidate: 37
+  residualPreviewOnly: 25
   residualFixtureOnly: 0
   residualWeakCandidate: 18
-  lineups: 872
-  goalscorers: 1048
-  arenas: 1046
-  attendances: 1019
-  referees: 973
-  halfTimeScores: 1268
-  conflictCandidates: 38
+  lineups: 892
+  goalscorers: 1064
+  arenas: 1057
+  attendances: 1029
+  referees: 987
+  halfTimeScores: 1278
+  conflictCandidates: 37
   newLineups: 0
-  newPlayers: 7733
+  newPlayers: 8001
   newGoalscorers: 0
-  newEvents: 733
-  newArenas: 169
-  newAttendances: 244
-  newReferees: 213
-  newHalfTimeScores: 258
+  newEvents: 826
+  newArenas: 180
+  newAttendances: 254
+  newReferees: 227
+  newHalfTimeScores: 268
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2703
-  ocrCandidates: 2629
-  visuallyReviewedPages: 391
-  averageCandidatesPerReviewedMatch: 2.6
+  searchedIssues: 2635
+  ocrCandidates: 2566
+  visuallyReviewedPages: 412
+  averageCandidatesPerReviewedMatch: 2.54
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2621,44 +2621,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1
   "1986":
     canonicalMatchesInScope: 22
-    withSmpMention: 16
-    matchReports: 13
-    postMatchEvidence: 13
-    canonicalLinked: 16
-    ocrCorrelated: 15
-    facsimileReviewed: 0
-    noOcrCandidate: 6
+    withSmpMention: 22
+    matchReports: 21
+    postMatchEvidence: 21
+    canonicalLinked: 22
+    ocrCorrelated: 22
+    facsimileReviewed: 21
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 10
-    enrichmentComplete: 12
-    residualNoOcrCandidate: 6
-    residualConflictCandidate: 1
-    residualPreviewOnly: 3
+    residualQueue: 1
+    enrichmentComplete: 21
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
+    residualPreviewOnly: 1
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 2
-    arenas: 4
-    attendances: 11
-    referees: 7
-    halfTimeScores: 8
-    conflictCandidates: 1
+    lineups: 20
+    goalscorers: 18
+    arenas: 15
+    attendances: 21
+    referees: 21
+    halfTimeScores: 18
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 268
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 3
-    newAttendances: 8
-    newReferees: 4
-    newHalfTimeScores: 5
+    newEvents: 93
+    newArenas: 14
+    newAttendances: 18
+    newReferees: 18
+    newHalfTimeScores: 15
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 93
-    ocrCandidates: 88
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4
+    searchedIssues: 25
+    ocrCandidates: 25
+    visuallyReviewedPages: 21
+    averageCandidatesPerReviewedMatch: 1.14
   "1987":
     canonicalMatchesInScope: 22
     withSmpMention: 18
@@ -4586,16 +4586,7 @@ queue:
   - 1982-05-31-kfk-aalesunds-fk
   - 1982-08-01-aalesunds-fk-hodd
   - 1982-09-12-aalesunds-fk-kfk
-  - 1986-05-11-vard-haugesund-aalesunds-fk
-  - 1986-05-16-aalesunds-fk-vidar
   - 1986-05-24-namsos-aalesunds-fk
-  - 1986-06-22-mo-il-aalesunds-fk
-  - 1986-06-29-aalesunds-fk-grand-bodo
-  - 1986-08-17-hodd-aalesunds-fk
-  - 1986-08-24-aalesunds-fk-vard-haugesund
-  - 1986-09-15-sk-brann-aalesunds-fk
-  - 1986-10-05-aalesunds-fk-mo-il
-  - 1986-10-12-grand-bodo-aalesunds-fk
   - 1987-05-02-aalesunds-fk-strindheim
   - 1987-05-09-eik-tonsberg-aalesunds-fk
   - 1987-06-20-orn-horten-aalesunds-fk
@@ -27774,12 +27765,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -27788,36 +27779,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 0b73e7abceed64ac5c7ae8f060a33303
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860428_104_96_1
       url: https://www.nb.no/items/0b73e7abceed64ac5c7ae8f060a33303?page=8
       issued: 1986-04-28
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
         - match_report
-        - result_note
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-04-28, side 9, bekrefter Aalesunds FK–Steinkjer 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-05-03-mjolner-aalesunds-fk
     date: 1986-05-03
     season: 1986
@@ -27830,12 +27819,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
@@ -27844,33 +27833,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: b0182679e0c1b08fd490a19838eba196
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860505_104_101_1
       url: https://www.nb.no/items/b0182679e0c1b08fd490a19838eba196?page=10
       issued: 1986-05-05
       page: "11"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-05-05, side 11, bekrefter Mjølner–Aalesunds FK 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-05-08-aalesunds-fk-hodd
     date: 1986-05-08
     season: 1986
@@ -27883,47 +27872,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 2fa197bfc42ca00bf7407f0b0c2e6bba
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860509_104_104_1
       url: https://www.nb.no/items/2fa197bfc42ca00bf7407f0b0c2e6bba?page=8
       issued: 1986-05-09
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 11
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-05-09, side 9, bekrefter Aalesunds FK–Hødd 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-05-11-vard-haugesund-aalesunds-fk
     date: 1986-05-11
     season: 1986
@@ -27932,39 +27922,52 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 0-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 9851b6cfae8562747e2fb80bc09faf8d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860512_104_106_1
+      url: https://www.nb.no/items/9851b6cfae8562747e2fb80bc09faf8d?page=10
+      issued: 1986-05-12
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1986-05-12, side 11, bekrefter Vard Haugesund–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-05-16-aalesunds-fk-vidar
     date: 1986-05-16
     season: 1986
@@ -27974,46 +27977,52 @@ entries:
     homeAway: home
     score: 0-2
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 933eea532233403d987ba41b5fa85254
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860516_104_110_1
-      url: https://www.nb.no/items/933eea532233403d987ba41b5fa85254?page=8
-      issued: 1986-05-16
+      issueId: ebd9ee63ae0a97ea867e06bf2bb23bf8
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860520_104_111_1
+      url: https://www.nb.no/items/ebd9ee63ae0a97ea867e06bf2bb23bf8?page=8
+      issued: 1986-05-20
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - preview
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-05-20, side 9, bekrefter Aalesunds FK–Vidar 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-05-24-namsos-aalesunds-fk
     date: 1986-05-24
     season: 1986
@@ -28074,43 +28083,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 132711b6eb0ac72503edeb2813865d82
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860602_104_122_1
       url: https://www.nb.no/items/132711b6eb0ac72503edeb2813865d82?page=10
       issued: 1986-06-02
       page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
-      newPlayers: 0
-      newEvents: 0
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-06-02, side 11, bekrefter Aalesunds FK–SK Brann 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-06-08-sunndal-aalesunds-fk
     date: 1986-06-08
     season: 1986
@@ -28123,12 +28137,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
@@ -28137,29 +28151,29 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 3fc656179f4083aece19d83a215d7c02
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860609_104_128_1
       url: https://www.nb.no/items/3fc656179f4083aece19d83a215d7c02?page=10
       issued: 1986-06-09
       page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-06-09, side 11, bekrefter Sunndal–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-06-15-aalesunds-fk-djerv-1919
     date: 1986-06-15
     season: 1986
@@ -28172,11 +28186,63 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
+    goalscorers: false
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f1ed6c318a66d3cd9d7a492668ab7093
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860616_104_134_1
+      url: https://www.nb.no/items/f1ed6c318a66d3cd9d7a492668ab7093?page=14
+      issued: 1986-06-16
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - referee
+        - venueId
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1986-06-16, side 15, bekrefter Aalesunds FK–Djerv 1919 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1986-06-22-mo-il-aalesunds-fk
+    date: 1986-06-22
+    season: 1986
+    opponent: Mo IL
+    opponentClubId: mo-il
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
     goalscorers: false
     arena: false
     attendance: true
@@ -28186,71 +28252,32 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
-      issueId: f1ed6c318a66d3cd9d7a492668ab7093
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860616_104_134_1
-      url: https://www.nb.no/items/f1ed6c318a66d3cd9d7a492668ab7093?page=14
-      issued: 1986-06-16
-      page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: a9ad2cd3d829afea951faa16bd23c9cd
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860623_104_140_1
+      url: https://www.nb.no/items/a9ad2cd3d829afea951faa16bd23c9cd?page=10
+      issued: 1986-06-23
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1986-06-22-mo-il-aalesunds-fk
-    date: 1986-06-22
-    season: 1986
-    opponent: Mo IL
-    opponentClubId: mo-il
-    competition: forstedivisjon
-    homeAway: away
-    score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1986-06-23, side 11, bekrefter Mo IL–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-06-29-aalesunds-fk-grand-bodo
     date: 1986-06-29
     season: 1986
@@ -28259,39 +28286,47 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 1-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: cb0f58f4e780633aae58f8b7791733b2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860630_104_146_1
+      url: https://www.nb.no/items/cb0f58f4e780633aae58f8b7791733b2?page=12
+      issued: 1986-06-30
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - lineups.home
+        - externalReports
+      newPlayers: 13
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1986-06-30, side 13, bekrefter Aalesunds FK–Grand Bodø 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-03-steinkjer-aalesunds-fk
     date: 1986-08-03
     season: 1986
@@ -28304,46 +28339,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 6919035404a3896a52fd40d6bd003bd8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860804_104_176_1
       url: https://www.nb.no/items/6919035404a3896a52fd40d6bd003bd8?page=8
       issued: 1986-08-04
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-08-04, side 9, bekrefter Steinkjer–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-10-aalesunds-fk-mjolner
     date: 1986-08-10
     season: 1986
@@ -28356,48 +28392,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 92a8f8918b474177651ed7072ff9b636
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860811_104_182_1
       url: https://www.nb.no/items/92a8f8918b474177651ed7072ff9b636?page=10
       issued: 1986-08-11
       page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-08-11, side 11, bekrefter Aalesunds FK–Mjølner 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-17-hodd-aalesunds-fk
     date: 1986-08-17
     season: 1986
@@ -28410,47 +28446,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 5109adf4ae165fca1656c1273fd11cf9
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860818_104_188_1
       url: https://www.nb.no/items/5109adf4ae165fca1656c1273fd11cf9?page=8
       issued: 1986-08-18
       page: "9"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 25
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 3-2
-        newspaper: 1-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1986-08-18, side 9, bekrefter Hødd–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-24-aalesunds-fk-vard-haugesund
     date: 1986-08-24
     season: 1986
@@ -28459,39 +28497,53 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 2-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a0fd00963a7c2b4b1ba2c8abdbd7a756
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860825_104_194_1
+      url: https://www.nb.no/items/a0fd00963a7c2b4b1ba2c8abdbd7a756?page=6
+      issued: 1986-08-25
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1986-08-25, side 7, bekrefter Aalesunds FK–Vard Haugesund 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-30-vidar-aalesunds-fk
     date: 1986-08-30
     season: 1986
@@ -28504,45 +28556,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 8bc4c129bbcc3d3c854bd228ad9960b7
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860830_104_199_1
-      url: https://www.nb.no/items/8bc4c129bbcc3d3c854bd228ad9960b7?page=9
-      issued: 1986-08-30
-      page: "10"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: 65c8e40377fb73a1a8e75fb836bedf05
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860901_104_200_1
+      url: https://www.nb.no/items/65c8e40377fb73a1a8e75fb836bedf05?page=10
+      issued: 1986-09-01
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - unknown
         - match_report
-        - preview
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-09-01, side 11, bekrefter Vidar–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-09-07-aalesunds-fk-namsos
     date: 1986-09-07
     season: 1986
@@ -28555,45 +28610,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
+    arena: true
+    attendance: true
+    referee: true
     halfTimeScore: false
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 8f7ce734d324a9c3d07b859dbbefff5c
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860908_104_206_1
-      url: https://www.nb.no/items/8f7ce734d324a9c3d07b859dbbefff5c?page=10
+      url: https://www.nb.no/items/8f7ce734d324a9c3d07b859dbbefff5c?page=9
       issued: 1986-09-08
-      page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-09-08, side 10, bekrefter Aalesunds FK–Namsos 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-09-15-sk-brann-aalesunds-fk
     date: 1986-09-15
     season: 1986
@@ -28603,47 +28660,52 @@ entries:
     homeAway: away
     score: 2-0
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 41214bc545320ecba8ec209a747d7c2c
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860913_104_211_1
-      url: https://www.nb.no/items/41214bc545320ecba8ec209a747d7c2c?page=8
-      issued: 1986-09-13
+      issueId: 0e898191723725b6f8bc2eab719d2d4a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860916_104_213_1
+      url: https://www.nb.no/items/0e898191723725b6f8bc2eab719d2d4a?page=8
+      issued: 1986-09-16
       page: "9"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - preview
         - match_report
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-09-16, side 9, bekrefter SK Brann–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-09-21-aalesunds-fk-sunndal
     date: 1986-09-21
     season: 1986
@@ -28656,46 +28718,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 0a29361fb64760822f8730e0a53dcb2f
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860922_104_218_1
       url: https://www.nb.no/items/0a29361fb64760822f8730e0a53dcb2f?page=10
       issued: 1986-09-22
       page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-09-22, side 11, bekrefter Aalesunds FK–Sunndal 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-09-28-djerv-1919-aalesunds-fk
     date: 1986-09-28
     season: 1986
@@ -28708,44 +28772,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 4cd6adfcf99355d580e3e0982a7913f6
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860929_104_224_1
-      url: https://www.nb.no/items/4cd6adfcf99355d580e3e0982a7913f6?page=0
+      url: https://www.nb.no/items/4cd6adfcf99355d580e3e0982a7913f6?page=10
       issued: 1986-09-29
-      page: "1"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-09-29, side 11, bekrefter Djerv 1919–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-10-05-aalesunds-fk-mo-il
     date: 1986-10-05
     season: 1986
@@ -28754,39 +28823,53 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 11-3
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 873ef91a8dbddf80cc091e49b8e60fc5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19861006_104_230_1
+      url: https://www.nb.no/items/873ef91a8dbddf80cc091e49b8e60fc5?page=8
+      issued: 1986-10-06
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 16
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1986-10-06, side 9, bekrefter Aalesunds FK–Mo IL 11–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-10-12-grand-bodo-aalesunds-fk
     date: 1986-10-12
     season: 1986
@@ -28795,39 +28878,47 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 1-4
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 445627107ddd6006d2e2865e1a58dc6a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19861013_104_236_1
+      url: https://www.nb.no/items/445627107ddd6006d2e2865e1a58dc6a?page=8
+      issued: 1986-10-13
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1986-10-13, side 9, bekrefter Grand Bodø–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-05-02-aalesunds-fk-strindheim
     date: 1987-05-02
     season: 1987

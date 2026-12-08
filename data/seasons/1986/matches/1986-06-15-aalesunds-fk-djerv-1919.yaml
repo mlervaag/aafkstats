@@ -15,8 +15,38 @@ away:
   clubId: djerv-1919
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1200
+referee: Tor Sunde
+events:
+  - minute: 71
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Sture Fladmark
+  - minute: 87
+    type: substitution
+    team: home
+    player: Hallgeir Austnes
+    playerOff: Einar Arne Roth
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - John Helge Aam
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Arild Holm
+      - Stan Williams
+      - Sture Fladmark
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Steinar Henden
+    subs:
+      - Erling Ytterland
+      - Hallgeir Austnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f1ed6c318a66d3cd9d7a492668ab7093?page=14
@@ -42,13 +72,14 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99054"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1ed6c318a66d3cd9d7a492668ab7093?page=14
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1986-06-16, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860616-f1ed6c318a66d3cd9d7a492668ab7093
     page: "15"
@@ -57,5 +88,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1200
-referee: Tor Sunde
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99054"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

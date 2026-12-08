@@ -10,14 +10,49 @@ competition:
 home:
   clubId: sk-brann
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: brann-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4412
+referee: Svein G. Hermansen
+events:
+  - minute: 28
+    type: goal
+    team: home
+    player: Halvor Storskogen
+  - minute: 73
+    type: penalty_goal
+    team: home
+    player: Halvor Storskogen
+  - minute: 74
+    type: substitution
+    team: away
+    player: Sture Fladmark
+    playerOff: Stan Williams
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Erling Ytterland
+      - Stan Williams
+      - John Helge Aam
+      - Tore Brogstad
+      - Steinar Henden
+      - Arild Holm
+    subs:
+      - Sture Fladmark
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0e898191723725b6f8bc2eab719d2d4a?page=8
+    date: 1986-09-16
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -36,6 +71,24 @@ providers:
     url: https://www.nb.no/items/41214bc545320ecba8ec209a747d7c2c?page=8
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e898191723725b6f8bc2eab719d2d4a?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-09-16, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19860913-41214bc545320ecba8ec209a747d7c2c
+    page: "9"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +96,3 @@ aliases:
   fotball-no: "99108"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19860913-41214bc545320ecba8ec209a747d7c2c
-    page: "9"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

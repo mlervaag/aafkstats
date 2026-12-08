@@ -10,13 +10,83 @@ competition:
 home:
   clubId: hodd
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 2500
+referee: Kåre Lindboe
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 21
+    type: goal
+    team: home
+    player: Børre Meinseth
+  - minute: 22
+    type: goal
+    team: home
+    player: Otto Sundgot
+  - minute: 46
+    type: substitution
+    team: home
+    player: Arnleif Gjerde
+    playerOff: Børre Meinseth
+  - minute: 74
+    type: substitution
+    team: away
+    player: Erik Fosse
+    playerOff: Einar Arne Roth
+  - minute: 78
+    type: goal
+    team: home
+    player: Einar Magne Skeide
+  - minute: 80
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: Steinar Henden
+  - minute: 89
+    type: goal
+    team: away
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Arve Løseth
+      - Einar Warholm
+      - Geir Sundal
+      - Audun Wingsternes
+      - John Åge Sundal
+      - Åge Maridal
+      - Otto Sundgot
+      - Børre Meinseth
+      - Vidar Egseth
+      - Einar Magne Skeide
+      - Oddvin Kragseth
+    subs:
+      - Arnleif Gjerde
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Geir Eidskrem
+      - Tor Knutsen
+      - Per Arne Aase
+      - Stan Williams
+      - Eivind Syversen
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Steinar Henden
+      - Arild Holm
+    subs:
+      - Erik Fosse
+      - Erling Ytterland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5109adf4ae165fca1656c1273fd11cf9?page=8
@@ -40,6 +110,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5109adf4ae165fca1656c1273fd11cf9?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1986-08-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19860818-5109adf4ae165fca1656c1273fd11cf9
+    page: "9"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +136,3 @@ aliases:
   fotball-no: "99084"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19860818-5109adf4ae165fca1656c1273fd11cf9
-    page: "9"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

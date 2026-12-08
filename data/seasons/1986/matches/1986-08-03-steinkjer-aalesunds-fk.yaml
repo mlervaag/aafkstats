@@ -10,13 +10,50 @@ competition:
 home:
   clubId: steinkjer
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 925
+referee: Jens Johansen
+events:
+  - minute: 45
+    type: penalty_goal
+    team: away
+    player: Geir Eidskrem
+  - minute: 67
+    type: goal
+    team: home
+    player: Per Ketil Berg
+  - minute: 72
+    type: substitution
+    team: away
+    player: Hallgeir Austnes
+    playerOff: Stan Williams
+  - minute: 85
+    type: substitution
+    team: away
+    player: Frode Furseth
+    playerOff: Arild Holm
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Tor Knutsen
+      - Per Arne Aase
+      - Sture Fladmark
+      - Stan Williams
+      - Geir Eidskrem
+      - Einar Arne Roth
+      - Steinar Henden
+      - Arild Holm
+    subs:
+      - Hallgeir Austnes
+      - Frode Furseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6919035404a3896a52fd40d6bd003bd8?page=8
@@ -42,13 +79,15 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99072"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6919035404a3896a52fd40d6bd003bd8?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1986-08-04, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860804-6919035404a3896a52fd40d6bd003bd8
     page: "9"
@@ -57,5 +96,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 925
-referee: Jens Johansen
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99072"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

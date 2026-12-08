@@ -10,14 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: vard-haugesund
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1100
+referee: Rolf Madsen
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 74
+    type: substitution
+    team: home
+    player: Stan Williams
+    playerOff: Per Arne Aase
+  - minute: 76
+    type: goal
+    team: home
+    player: Arild Holm
+  - minute: 87
+    type: goal
+    team: away
+    player: Geir Austvik
+  - minute: 90
+    type: substitution
+    team: home
+    player: Steinar Henden
+    playerOff: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Erling Ytterland
+      - Sture Fladmark
+      - Frode Furseth
+      - Tore Brogstad
+      - Arild Holm
+      - Einar Arne Roth
+    subs:
+      - Stan Williams
+      - Steinar Henden
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a0fd00963a7c2b4b1ba2c8abdbd7a756?page=6
+    date: 1986-08-25
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -32,6 +77,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99090.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a0fd00963a7c2b4b1ba2c8abdbd7a756?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-08-25, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
