@@ -1,0 +1,50 @@
+id: 1964-06-20-molde-fk-aalesunds-fk
+date: 1964-06-20
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+referee: Per Weiseth
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/4d9e5d0c81ff806d604168c5acf7e3db?page=5
+    date: 1964-06-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4d9e5d0c81ff806d604168c5acf7e3db?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 22.6.1964 s. 6 av en assistent 8. desember 2026. Referatet sier at seriekampen mellom Molde fk. og Ålesund ble spilt «på Molde Stadion lørdag», altså lørdag 20. juni, og at Moldes eneste mål ble annullert. Dommer var Per Weiseth fra Nordlandet. Resultatspalten på samme side fører Molde–Ålesund 0–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører ÅFK–Molde 0–0 som bortekamp under «Seriekamper».
