@@ -10,14 +10,48 @@ competition:
 home:
   clubId: vidar
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 250
+referee: Jonny Thaule
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Gunnar Øvestad
+  - minute: 72
+    type: substitution
+    team: away
+    player: Frank Dyb-Sandnes
+    playerOff: Åge Maridal
+  - minute: 86
+    type: goal
+    team: away
+    player: Petter Hagen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Ingolf Røren
+      - Tor Vikenes
+      - Frank Austdal
+      - Petter Hagen
+      - Åge Maridal
+      - Rune Sunde
+    subs:
+      - Frank Dyb-Sandnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fee8ec593fa54763620e03b22839af86?page=12
+    date: 1989-09-04
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83052&underside=kamper
@@ -36,6 +70,23 @@ providers:
     url: https://www.nb.no/items/3fba0febfc1261248cecc906e8156099?page=17
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fee8ec593fa54763620e03b22839af86?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-09-04, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19890902-3fba0febfc1261248cecc906e8156099
+    page: "18"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +94,3 @@ aliases:
   fotball-no: "99104"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19890902-3fba0febfc1261248cecc906e8156099
-    page: "18"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

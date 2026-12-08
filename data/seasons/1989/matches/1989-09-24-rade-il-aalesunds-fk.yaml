@@ -10,14 +10,50 @@ competition:
 home:
   clubId: rade-il
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 500
+referee: Christian Raabe
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Tor Vikenes
+  - minute: 68
+    type: substitution
+    team: away
+    player: Åge Maridal
+    playerOff: Frank Austdal
+  - minute: 81
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Petter Hagen
+lineups:
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Ingolf Røren
+      - Tor Vikenes
+      - Sture Fladmark
+      - Petter Hagen
+      - Frank Austdal
+      - Rune Sunde
+    subs:
+      - Ernie Rekdal
+      - Åge Maridal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1126fa8fd77793293e83df536261d501?page=12
+    date: 1989-09-25
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83052&underside=kamper
@@ -32,6 +68,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99116.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1126fa8fd77793293e83df536261d501?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-09-25, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
