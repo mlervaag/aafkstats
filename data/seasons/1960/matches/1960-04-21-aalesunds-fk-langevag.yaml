@@ -1,0 +1,72 @@
+id: 1960-04-21-aalesunds-fk-langevag
+date: 1960-04-21
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1960
+  stage: regular_season
+  round: 3
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4ba71d284dc1e617a2a6d0b2a5b17761?page=6
+    date: 1960-04-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5efe9d24ea5d323db442c21db5366820?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten fredag 8.4.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Etter andre runde skrev avisen at ÅFK og Langevåg var klar for finale «på Nørve den 21. april». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e5555abe92a13eb021bac0262658e52f?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten torsdag 21.4.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen setter opp ÅFK-laget «i kveldens finalekamp i bypulja». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4ba71d284dc1e617a2a6d0b2a5b17761?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten fredag 22.4.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «ÅFK sa takk for sist: 4—1» sier at Langevåg vant første omgang 1–0 og at ÅFK gikk av banen som vinner av avdeling VI. Dommeren er bare nevnt med etternavn og er ikke ført. Kampen gikk på Nørve, ikke på ÅFKs hjemmebane, og arkivet har ikke Nørvebanen som bane. Ingen avistekst er lagret utover ordene i anførselstegn."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Langevåg 4–1 under Sunnmørscupen som «finale, bypuljen».
+  - sourceId: sunnmore-fotballkrets-arsrapport-1960
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører AAFK–Langevåg 4–1 i Sunnmørscupen 1960, avdeling VI.

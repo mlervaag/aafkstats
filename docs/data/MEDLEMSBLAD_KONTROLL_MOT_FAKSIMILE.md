@@ -33,6 +33,9 @@ menneske har ikke kontrollert lesingen.
 - **Ti privat- og cupkamper fra 1959 er nye,** datert fra Sunnmørsposten.
   Fem hører til to nye kretsturneringer, Sunnmørscupen og Sommercupen. Se
   [Ti privat- og cupkamper fra 1959 datert fra Sunnmørsposten](#ti-privat--og-cupkamper-fra-1959-datert-fra-sunnmørsposten).
+- **Elleve cupkamper fra 1960 er nye,** datert fra Sunnmørsposten: seks i
+  Sunnmørscupen, tre i Sommercupen og to i Langevågs jubileumsturnering. Se
+  [Elleve cupkamper fra 1960 datert fra Sunnmørsposten](#elleve-cupkamper-fra-1960-datert-fra-sunnmørsposten).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -547,14 +550,76 @@ avgrenset hvilke utgaver som måtte leses.
   fra august 2026 avviste notisen 9.4 som kilde fordi den bare varslet kampen.
   Referatet dagen etter bekrefter den.
 
+## Elleve cupkamper fra 1960 datert fra Sunnmørsposten
+
+Tidens Krav skriver heller ikke om kretsturneringene i 1960. Disse elleve
+kampene er funnet i Sunnmørsposten for april–juli 1960, lest i faksimile
+8. desember 2026 på samme måte som kampene fra 1959. Resultatlisten i
+1960-bladet fører kampene i grupper etter turnering. Kretsens årsrapport for
+1960 fører kampene i Sunnmørscupen én for én.
+
+| Dato | Kamp | Konkurranse | Resultat | Dagen fra | Mer fra avisa |
+|---|---|---|---|---|---|
+| 1960-04-05 | AaFK–Herd | Sunnmørscupen, 1. runde | 1–0 | Annonsen 2.4, «tirsdag 5. april», og omtalen 5.4, «i kveld» | Nørve, 1–0 ved pause |
+| 1960-04-07 | AaFK–Valder | Sunnmørscupen, 2. runde | 3–0 | Referatet 6.4, «Torsdag», og referatet 8.4, «I går» | Nørve |
+| 1960-04-21 | AaFK–Langevåg | Sunnmørscupen, 3. runde | 4–1 | Omtalen 8.4, «den 21. april», og forhåndsomtalen 21.4, «i kveldens finalekamp» | Nørve, finale i bypuljen, 0–1 ved pause |
+| 1960-04-27 | AaFK–Spjelkavik | Sunnmørscupen, 4. runde | 3–0 | Omtalen 8.4, «27. april», og forhåndsomtalen 27.4, «i kveld» | Nørve, mot vinneren av avdeling V, 0–0 ved pause |
+| 1960-06-12 | VRF–AaFK | Sunnmørscupen, semifinale | 3–8 | Referatet 13.6, «i går» | Straumgjerde, 0–5 ved pause |
+| 1960-06-25 | AaFK–Hødd | Sunnmørscupen, finale | 1–0 | Forhåndsomtalen 25.6, «I dag» | 0–0 ved pause; Aksla stadion etter 1960-bladet |
+| 1960-07-06 | AaFK–Langevåg | Sommercupen, 1. runde | 5–4 | Annonsen 5.7, onsdag 6. juli kl. 19.30, og forhåndsomtalen 6.7, «i kveld» | Aksla stadion, 1–2 ved pause |
+| 1960-07-09 | AaFK–Spjelkavik | Langevågs jubileumsturnering, semifinale | 1–1 | Notisen 8.7, «Disse kampene går lørdag» | Grusbanen i Langevåg, 0–0 ved pause, 2 × 30 minutter, Spjelkavik videre på straffespark |
+| 1960-07-10 | AaFK–Hødd | Langevågs jubileumsturnering, jumbofinale | 2–4 | Notisen 8.7, finalene søndag, og referatet 11.7 | Den nye gressbanen i Langevåg, 1–0 ved pause, 2 × 35 minutter |
+| 1960-07-15 | AaFK–Rollon | Sommercupen, 2. runde | 3–0 | Annonsen 14.7, fredag 15. juli kl. 19, og forhåndsomtalen 15.7, «i kveld» | Aksla stadion, 2–0 ved pause |
+| 1960-07-20 | AaFK–Herd | Sommercupen, finale | 3–1 | Annonsen 19.7, onsdag 20. juli kl. 19, og annonsen 20.7, «i kveld kl. 19» | Aksla stadion, 1–0 ved pause, dommer Arne Henningsen |
+
+- **Avisa og medlemsbladene er enige om alle elleve resultatene.** Kretsens
+  årsrapport for 1960 er også enig om de seks kampene i Sunnmørscupen.
+- **Én ny konkurranse.** `langevag-jubileumsturnering` er firelagsturneringen
+  da Langevåg IL åpnet sin nye gressbane i juli 1960. Hødd, Spjelkavik og AaFK
+  var invitert. Den er ført som `friendly`, på samme måte som Sunnmørscupen og
+  Sommercupen, og sesongsiden viser den foran privatkampene. Jumbofinalen mot
+  Hødd står som `third_place`.
+- **Straffesparkkonkurransen mot Spjelkavik står bare i notatet.** Referatet
+  sier at Spjelkavik gikk videre etter flere omganger med straffespark, men
+  gir ingen samlet sum.
+- **Kampene på Nørve og i Langevåg står med nøytral bane.** AaFK står først,
+  slik medlemsbladene fører dem. Årsrapporten fører Valder og Spjelkavik
+  først, og referatet fra Langevåg fører Hødd først. Semifinalen mot VRF gikk
+  på Straumgjerde og står som bortekamp, slik 1960-bladet merker den.
+  Annonsene for finalen i Sommercupen fører Herd først, men kampen gikk på
+  Aksla, og den står som hjemmekamp slik finalen i 1959 gjør.
+- **Nørvebanen, Straumgjerde og banene i Langevåg finnes ikke som baner i
+  arkivet.** Banen står i notatet.
+- **Bare én dommer er ført:** Arne Henningsen fra Guard i finalen i
+  Sommercupen. De andre referatene nevner dommeren bare med etternavn eller
+  kallenavn, eller nevner to dommere uten å si hvem som dømte hvilken kamp.
+- **Pausestillingen mangler for kampen mot Valder.** Referatet sier ikke når
+  målene kom.
+- **Avspark er ført for de tre kampene i Sommercupen,** der annonsene gir
+  klokkeslettet.
+- **Tjueni kildepåstander er koblet:** tolv fra 1960-bladet, elleve fra
+  1965-bladet og seks fra kretsens årsrapport for 1960. To av radene i
+  1960-bladet gjelder finalen mot Hødd: omtalen på side 43 og resultatlisten
+  på side 60. I statusrapporten for avisløypa venter nå 461 påstander på
+  visuell kontroll, mot 471 før. For 1955–1964 er tallet 185, mot 195.
+- **Tre saker er tatt ut av community-køen.** Årsrapportens rader for Valder
+  og VRF og 1965-bladets rad for VRF var lagt ut med utgaver fra juli og
+  september som kandidater. Én av dem var åpen. Alle tre er trukket som
+  `already_canonicalized`.
+- **Den første 1960-raden i 1965-bladet, Langevåg 4–1, er ikke koblet.** Den
+  står der 1960-bladet har privatkampen Langevåg 1–4 borte, og hører trolig
+  til den, ikke til cupkampen 21. april.
+
 ## Det som ikke er gjort
 
 - **To privatkamper fra 1959 er ikke funnet:** Rollon 2–2 og Aksla 3–0.
   Rekkefølgen i bladet plasserer Rollon-kampen mellom 9. og 26. april og
   Aksla-kampen mellom 7. juni og 12. juli. Utgavene der Rollon og AaFK står på
   samme side i april, er lest uten treff.
-- **Privatkampene og cupkampene fra 1960 er ikke søkt opp.** Tidens Krav
-  skriver ikke om dem.
+- **Seks privatkamper fra 1960 er ikke søkt opp:** Langevåg 1–4 borte,
+  Aksla 1–1, Langevåg 3–3, Aksla 3–1, Juniorkretslaget 5–1 og Ørsta 7–2
+  borte. Tidens Krav skriver ikke om dem. Arkivet har ingen klubb for
+  juniorkretslaget.
 - Radene for Spjelkavik 3–2 og Framtid 5–0 i 1965-bladet er feil og ikke
   rettet. De trenger godkjente unntak.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
@@ -581,8 +646,8 @@ avgrenset hvilke utgaver som måtte leses.
 - Klubben `kvik` kommer fra RSSSF og brukes om kvalifiseringskampene i 1962
   og 2. divisjon 1963. 1965-bladet kaller motstanderen i 1962 «Kvik, Tr.heim».
   Det er ikke avklart hvilken Kvik det er.
-- Sunnmørsposten etter 1935 er bare lest for de atten kampene fra 1959 og 1960
-  som er nevnt her.
+- Sunnmørsposten etter 1935 er bare lest for de tjueni kampene fra 1959 og
+  1960 som er nevnt her.
 - Referatene i Sunnmørsposten nevner målscorere for kampene. De er ikke ført.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
   avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har

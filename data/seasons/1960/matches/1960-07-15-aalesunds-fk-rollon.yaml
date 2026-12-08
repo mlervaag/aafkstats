@@ -1,0 +1,69 @@
+id: 1960-07-15-aalesunds-fk-rollon
+date: 1960-07-15
+dateConfidence: exact
+kickoff: "19:00"
+status: played
+competition:
+  id: sommercupen
+  season: 1960
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6e8cc7f342d65fab93a3836776a81d84?page=4
+    date: 1960-07-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0989b5d7feba5f390d7f248a93e6d5e2?page=2
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten torsdag 14.7.1960 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Sommercupens 2. runde setter opp «Aa. F. K.—Rollon» på Aksla stadion fredag 15. juli kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c9bd781093877ce6bc4b0ce738353cdb?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten fredag 15.7.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen «ÅFK–Rollon i kveld» sier at lagene møtes på Aksla i kveld om finaleretten i sommercupen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6e8cc7f342d65fab93a3836776a81d84?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten lørdag 16.7.1960 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «Finaleplass og 3—0 for ÅFK» gjelder «gårsdagens Sommercupkamp». To mål kom i siste kvarter av første omgang og det tredje rett før slutt, så det sto 2–0 ved pause. Dommeren er bare nevnt med etternavn og er ikke ført. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Rollon 3–0 under Sommercupen.

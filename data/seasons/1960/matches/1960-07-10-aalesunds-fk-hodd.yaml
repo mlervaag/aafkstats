@@ -1,0 +1,58 @@
+id: 1960-07-10-aalesunds-fk-hodd
+date: 1960-07-10
+dateConfidence: exact
+status: played
+competition:
+  id: langevag-jubileumsturnering
+  season: 1960
+  stage: third_place
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: hodd
+  score: 4
+  halfTimeScore: 0
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/48a724d5c8c20632d521f25925aa54fa?page=5
+    date: 1960-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4e25c617fd7003ab3fe201f2af13433?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten fredag 8.7.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisen om trekningen i jubileumsturneringen sier at finale og jumbofinale spilles søndag, 10. juli, etter de innledende kampene lørdag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/48a724d5c8c20632d521f25925aa54fa?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 11.7.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om helgens jubileumsturnering sier at «Hødd slo ÅFK 4—2», og ÅFK endte sist. ÅFK tok ledelsen tidlig og ledet 1–0 ved pause, før Hødd scoret fire mål og ÅFK reduserte til 4–2. Finalene gikk over 2 × 35 minutter. Kampen var jumbofinalen mellom taperne fra lørdag og er ført som bronsefinale. Referatet fører Hødd først; ÅFK står først som i medlemsbladene. Dommer er ikke ført fordi referatet ikke sier hvem som dømte hvilken kamp. Kampen gikk på Langevågs nye gressbane, som arkivet ikke har. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Hødd 2–4 under Langevågs jubileumsturnering.

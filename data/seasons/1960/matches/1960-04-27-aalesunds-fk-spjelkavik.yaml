@@ -1,0 +1,72 @@
+id: 1960-04-27-aalesunds-fk-spjelkavik
+date: 1960-04-27
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1960
+  stage: regular_season
+  round: 4
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e794fc89d01f09a767898dea4253a34f?page=6
+    date: 1960-04-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5efe9d24ea5d323db442c21db5366820?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten fredag 8.4.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omtalen sier at vinneren av ÅFK–Langevåg skal møte Spjelkavik «27. april». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d7db8ea8b745d625429f655684e9e371?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten onsdag 27.4.1960 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen sier at ÅFK stiller lag «på Nørve i kveld i kampen mot Spjelkavik som vant avd. V». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e794fc89d01f09a767898dea4253a34f?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten torsdag 28.4.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «Spjelkavik holdt 1. omgang: 0—3 mot friskt ÅFK-lag» sier at første omgang ble målløs, så det sto 0–0 ved pause. Dommeren er bare omtalt med kallenavn. Kampen gikk på Nørve, ikke på ÅFKs hjemmebane, og arkivet har ikke Nørvebanen som bane. Årsrapporten fører Spjelkavik først; ÅFK står først som i medlemsbladene. Ingen avistekst er lagret utover ordene i anførselstegn."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Spjelkavik 3–0 under Sunnmørscupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1960
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører Spjelkavik–AAFK 0–3 i Sunnmørscupen 1960, avdeling V/VI.
