@@ -12,6 +12,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter). KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
 | 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
+| 1985 | Sunnmørsposten | 22 av 22 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -204,6 +205,31 @@ Arkivet har bare AaFKs fire NM-kamper fra 1984. Boksen har ikke laguttak.
 - `1984-05-31-aalesunds-fk-bergsoy`: boksen sier «omkring 400 tilskuere». Arkivet har 400 som
   eksakt tall fra en tidligere lesing. Tallet er ikke endret.
 
+### 1985
+
+Boksen i 1985 er som i 1983, med AaFKs lag og innbytterne i parentes. Begge Hødd-kampene
+har begge lag.
+
+- `1985-08-04-aalesunds-fk-grand-bodo`: boksen gir ikke minutt for Grands to mål. Arkivet har
+  46. og 53. minutt og skriver Erling Ole Karlsen. Hendelsene er ikke ført fra boksen.
+- `1985-08-11-sunndal-aalesunds-fk`: arkivet har 4., 76. og 89. minutt, Roald Nergård, Ola
+  Torvaldsen og Ola Øyen, og dommer Terje Wist. Boksen har 5., 76. og 90. minutt, Roald Negård,
+  Olav Thorvaldsen og Ola Einar Øyen, og Terje Wisth. Ingenting er endret.
+- `1985-05-05-aalesunds-fk-sunndal`: arkivet har 1–0 i 9. minutt av Johnny Sørvik. Boksen har
+  10. minutt og skriver Jonny.
+- `1985-04-28-grand-bodo-aalesunds-fk`: arkivet skriver dommeren «Knut Skoglung». Boksen
+  skriver Skoglund, som de andre boksene.
+- `1985-05-16-alvdal-aalesunds-fk`: boksen lister 13 AaFK-spillere uten å si hvem som gikk ut
+  i 42. minutt. Laget er ikke ført.
+- `1985-06-02-aalesunds-fk-baerum`: laget står bare med etternavn. Fornavnene er tatt fra de
+  andre boksene samme år, der hvert etternavn hører til én spiller.
+- Sunndal–AaFK 11. august og AaFK–Alvdal 25. august har «omkring 500» og «ca. 500» tilskuere.
+  Arkivet har 500 som eksakt tall fra en tidligere lesing. Tallene er ikke endret.
+- Trykkfeil: Hødd–AaFK 9. juni trykker det siste målet som «4–9», AaFK–Mjølner 29. september
+  trykker 2–4 som «2–3», og Strindheim–AaFK 29. august har dommerklubben «Størdals/Blink».
+- Keeper Vebjørn Saur er trykt «Webjørn» i to bokser og «Vebjørn» i én. Arkivet kjente ham ikke
+  fra før. Lesingen fører ham som Vebjørn.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -331,7 +357,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   «Brattvåg stadion». Telenor Arena er trolig `fornebu-arena`. Fra 1982 kom «Sagbakken stadion» (Mo),
   «Guldbergaunet stadion» (Steinkjer), «Krohnsminde» og «Åsebøen» (Kopervik) til, og fra 1983
   «Narvik stadion», «Valhalla stadion» (Tromsø), «Øverlands Minde» (Stjørdal), «Molde
-  stadion» og «Ullevål stadion».
+  stadion» og «Ullevål stadion». Fra 1985 kom «Aspmyra kunstgras» (Bodø), «Steinmoegga
+  stadion» (Alvdal), «Kunstgressbanen» (Harstad), «Sande stadion» (Sunndal), «Gulbergaunet»
+  (Steinkjer) og «Alvheim stadion» (Tromsø) til.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -382,7 +410,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1984 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1985 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

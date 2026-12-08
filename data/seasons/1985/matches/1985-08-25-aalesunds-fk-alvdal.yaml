@@ -15,8 +15,40 @@ away:
   clubId: alvdal
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 500
+referee: Åge Aadland
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Hallgeir Austnes
+  - minute: 43
+    type: goal
+    team: away
+    player: Ottar Sørli
+  - minute: 70
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Olav Aarø
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Geir Eidskrem
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Hallgeir Austnes
+      - Harald Thorsen
+      - Tore Brogstad
+    subs:
+      - Erling Ytterland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/dd64799a90a4fe9f5f365cbb5db7d25f?page=8
@@ -43,13 +75,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99086"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd64799a90a4fe9f5f365cbb5db7d25f?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1985-08-26, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850826-dd64799a90a4fe9f5f365cbb5db7d25f
     page: "9"
@@ -59,4 +93,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99086"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

@@ -10,16 +10,53 @@ competition:
 home:
   clubId: strindheim
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
+attendance: 82
+referee: Steinar Aas
+events:
+  - minute: 75
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 76
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: John Helge Aam
+  - minute: 85
+    type: substitution
+    team: away
+    player: Erik Fosse
+    playerOff: Tore Brogstad
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Geir Eidskrem
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Harald Thorsen
+      - Tore Brogstad
+      - Hallgeir Austnes
+    subs:
+      - Erling Ytterland
+      - Erik Fosse
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=0
+    date: 1985-08-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=8
     date: 1985-08-30
 providers:
   - providerId: fotball-no
@@ -40,6 +77,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/759275b8d5e96b5b3c9c364bb87f4361?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-08-30, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19850830-759275b8d5e96b5b3c9c364bb87f4361
+    page: "1"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +103,3 @@ aliases:
   fotball-no: "99096"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19850830-759275b8d5e96b5b3c9c364bb87f4361
-    page: "1"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

@@ -15,8 +15,80 @@ away:
   clubId: hodd
   score: 4
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1200
+referee: Lars Kåre Rogne
+events:
+  - minute: 13
+    type: goal
+    team: away
+    player: Jan Arild Roppen
+  - minute: 25
+    type: substitution
+    team: away
+    player: Helge Gjerde
+    playerOff: Børre Meinseth
+  - minute: 48
+    type: goal
+    team: away
+    player: Jan Åge Fjørtoft
+  - minute: 75
+    type: substitution
+    team: home
+    player: Roger Holand
+    playerOff: Hallgeir Austnes
+  - minute: 75
+    type: substitution
+    team: home
+    player: Stig Kavli
+    playerOff: Erling Ytterland
+  - minute: 80
+    type: substitution
+    team: away
+    player: Einar Warholm
+    playerOff: Thor Hasund
+  - minute: 86
+    type: goal
+    team: away
+    player: André Gjerde
+  - minute: 89
+    type: penalty_goal
+    team: away
+    player: Jan Arild Roppen
+lineups:
+  home:
+    starters:
+      - Vebjørn Saur
+      - Terje Dahl
+      - Olav Aarø
+      - Eivind Syversen
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Hallgeir Austnes
+      - Harald Thorsen
+      - Tore Brogstad
+      - Erling Ytterland
+    subs:
+      - Roger Holand
+      - Stig Kavli
+  away:
+    starters:
+      - Ola Eliassen
+      - Audun Wingsternes
+      - Knut Ertesvåg
+      - Geir Sundal
+      - John Åge Sundal
+      - Thor Hasund
+      - Otto Sundgot
+      - Børre Meinseth
+      - André Gjerde
+      - Jan Arild Roppen
+      - Jan Åge Fjørtoft
+    subs:
+      - Einar Warholm
+      - Helge Gjerde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7a0f8f5abaea6fb91661095f92266aa8?page=8
@@ -43,13 +115,16 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99112"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a0f8f5abaea6fb91661095f92266aa8?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1985-09-16, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850916-7a0f8f5abaea6fb91661095f92266aa8
     page: "9"
@@ -59,4 +134,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1200
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99112"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

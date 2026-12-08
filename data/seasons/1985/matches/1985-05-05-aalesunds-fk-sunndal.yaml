@@ -34,6 +34,22 @@ events:
     player: Tor Oddvar Torve
     playerOff: Roald Negård
 lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Olav Aarø
+      - Jens Skarbø
+      - John Helge Aam
+      - Harald Thorsen
+      - Geir Eidskrem
+      - Tore Brogstad
+      - Stig Kavli
+      - Odd-Egil Nøstdahl
+    subs:
+      - Jan Erik Sørnes
+      - Roger Holand
   away:
     starters:
       - Andreas Juliussen
@@ -88,6 +104,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Tidens Krav 1985-05-06, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0231d5572426e0e6016b94a07311f660?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1985-05-06, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850506-0231d5572426e0e6016b94a07311f660
     page: "9"
