@@ -19,8 +19,8 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1871
-  withSmpMention: 902
+  canonicalMatchesInScope: 1881
+  withSmpMention: 912
   matchReports: 823
   postMatchEvidence: 836
   canonicalLinked: 868
@@ -28,8 +28,8 @@ totals:
   facsimileReviewed: 391
   noOcrCandidate: 140
   notFound: 0
-  pending: 861
-  residualQueue: 1086
+  pending: 871
+  residualQueue: 1096
   enrichmentComplete: 785
   residualNoOcrCandidate: 140
   residualConflictCandidate: 38
@@ -38,10 +38,10 @@ totals:
   residualWeakCandidate: 18
   lineups: 872
   goalscorers: 1048
-  arenas: 1041
-  attendances: 1018
-  referees: 964
-  halfTimeScores: 1260
+  arenas: 1046
+  attendances: 1019
+  referees: 973
+  halfTimeScores: 1268
   conflictCandidates: 38
   newLineups: 0
   newPlayers: 7733
@@ -1540,8 +1540,8 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3
   "1959":
-    canonicalMatchesInScope: 17
-    withSmpMention: 8
+    canonicalMatchesInScope: 27
+    withSmpMention: 18
     matchReports: 4
     postMatchEvidence: 4
     canonicalLinked: 4
@@ -1549,8 +1549,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 2
     notFound: 0
-    pending: 11
-    residualQueue: 13
+    pending: 21
+    residualQueue: 23
     enrichmentComplete: 4
     residualNoOcrCandidate: 2
     residualConflictCandidate: 0
@@ -1559,10 +1559,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 1
     goalscorers: 0
-    arenas: 6
-    attendances: 3
-    referees: 0
-    halfTimeScores: 6
+    arenas: 11
+    attendances: 4
+    referees: 9
+    halfTimeScores: 14
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -4402,10 +4402,20 @@ queue:
   - 1958-09-21-aalesunds-fk-molde-fk
   - 1958-10-05-hodd-aalesunds-fk
   - 1958-10-12-aalesunds-fk-kfk
+  - 1959-04-05-spjelkavik-aalesunds-fk
   - 1959-04-07-aalesunds-fk-guard
+  - 1959-04-09-skarbovik-aalesunds-fk
+  - 1959-04-13-aalesunds-fk-aksla
+  - 1959-04-16-aalesunds-fk-langevag
+  - 1959-04-26-aalesunds-fk-hodd
+  - 1959-05-18-aalesunds-fk-skarbovik
   - 1959-05-24-molde-fk-aalesunds-fk
+  - 1959-06-07-orsta-aalesunds-fk
   - 1959-06-14-kvik-trondheim-aalesunds-fk
+  - 1959-07-03-aalesunds-fk-spjelkavik
   - 1959-07-12-aalesunds-fk-tatran-presov
+  - 1959-07-15-aalesunds-fk-skarbovik
+  - 1959-07-21-aalesunds-fk-herd
   - 1959-08-02-kfk-aalesunds-fk
   - 1959-08-11-aalesunds-fk-langevag
   - 1959-08-16-clausenengen-aalesunds-fk
@@ -13602,6 +13612,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1959-04-05-spjelkavik-aalesunds-fk
+    date: 1959-04-05
+    season: 1959
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: treningskamp
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1959-04-07-aalesunds-fk-guard
     date: 1959-04-07
     season: 1959
@@ -13623,6 +13657,102 @@ entries:
     attendance: false
     referee: false
     halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-04-09-skarbovik-aalesunds-fk
+    date: 1959-04-09
+    season: 1959
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: treningskamp
+    homeAway: away
+    score: 1-3
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-04-13-aalesunds-fk-aksla
+    date: 1959-04-13
+    season: 1959
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: sunnmorscupen
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-04-16-aalesunds-fk-langevag
+    date: 1959-04-16
+    season: 1959
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: sunnmorscupen
+    homeAway: home
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-04-26-aalesunds-fk-hodd
+    date: 1959-04-26
+    season: 1959
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: treningskamp
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -13773,6 +13903,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1959-05-18-aalesunds-fk-skarbovik
+    date: 1959-05-18
+    season: 1959
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: nm
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1959-05-24-molde-fk-aalesunds-fk
     date: 1959-05-24
     season: 1959
@@ -13862,6 +14016,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1959-06-07-orsta-aalesunds-fk
+    date: 1959-06-07
+    season: 1959
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: treningskamp
+    homeAway: away
+    score: 0-4
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1959-06-14-kvik-trondheim-aalesunds-fk
     date: 1959-06-14
     season: 1959
@@ -13881,6 +14059,30 @@ entries:
     goalscorers: false
     arena: true
     attendance: true
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-07-03-aalesunds-fk-spjelkavik
+    date: 1959-07-03
+    season: 1959
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: sommercupen
+    homeAway: home
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
     referee: false
     halfTimeScore: true
     reviewStatus: pending
@@ -13927,6 +14129,54 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1959-07-15-aalesunds-fk-skarbovik
+    date: 1959-07-15
+    season: 1959
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: sommercupen
+    homeAway: home
+    score: 6-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1959-07-21-aalesunds-fk-herd
+    date: 1959-07-21
+    season: 1959
+    opponent: Herd
+    opponentClubId: herd
+    competition: sommercupen
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1959-08-02-kfk-aalesunds-fk
     date: 1959-08-02
     season: 1959

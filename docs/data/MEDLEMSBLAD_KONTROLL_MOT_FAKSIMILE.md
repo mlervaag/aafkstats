@@ -539,9 +539,9 @@ avgrenset hvilke utgaver som måtte leses.
   2 × 20.
 - **Tjuetre kildepåstander er koblet:** ti fra 1959-bladet, ti fra
   1965-bladet og tre fra kretsens årsrapport for 1959. I årsrapporten erstattet
-  kamp-ID-en `matchId: null`. I statusrapporten for avisløypa venter nå 522
-  påstander på visuell kontroll, mot 534 før. For 1955–1964 er tallet 228, mot
-  240.
+  kamp-ID-en `matchId: null`. I statusrapporten for avisløypa venter nå 471
+  påstander på visuell kontroll, mot 483 før. For 1955–1964 er tallet 195, mot
+  207.
 - **Søkeloggen `nb-dateless-discovery-1955-1959.yaml` er tom.** Begge
   kandidatlistene i den, for Spjelkavik og Skarbøvik, er løst. Gjennomgangen
   fra august 2026 avviste notisen 9.4 som kilde fordi den bare varslet kampen.
