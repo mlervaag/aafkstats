@@ -36,23 +36,23 @@ totals:
   legacyAiReviewed: 247
   supersededReview: 109
   canonicalized: 50
-  matchedExisting: 77
+  matchedExisting: 85
   community: 17
   rejected: 50
-  pendingVisualReview: 541
+  pendingVisualReview: 534
   requiresRevalidation: 17
   pendingCanonicalization: 0
   candidateExhausted: 0
-  noCandidate: 10
+  noCandidate: 9
   terminal_canonicalized: 50
-  terminal_matched_existing_canonical: 77
+  terminal_matched_existing_canonical: 85
   terminal_visually_reviewed_unresolved: 17
   terminal_community_research: 17
   terminal_rejected_different_event: 16
   terminal_rejected_non_senior: 3
   terminal_rejected_source_mismatch: 31
   terminal_candidate_exhausted: 0
-  terminal_no_candidate: 10
+  terminal_no_candidate: 9
   terminal_superseded_by_newer_pipeline: 0
 periods:
   1915-1924:
@@ -111,10 +111,10 @@ periods:
     candidateCovered: 339
     validReview: 8
     staleReview: 0
-    needsVisualReview: 247
+    needsVisualReview: 240
     requiresRevalidation: 0
     readyForCanonicalization: 0
-    terminal: 97
+    terminal: 104
   1965-1974:
     total: 55
     pilot: 11
@@ -397,7 +397,6 @@ closureQueue:
     - srcclaim-dd1ea55ba0040dc0b056d5d9b7211a7d
     - srcclaim-f4a2763a9046ea46fc077304fabf543c
     - srcclaim-f7ae3f1fc44ebf1242424c31c9aceeea
-    - srcclaim-0a83ae2a79d5ebf3c46faa3b05c6a1fe
     - srcclaim-128f5d87721b74248602a2b124f5c0a2
     - srcclaim-1d07e6f7988a57b12b34f96e68b5347a
     - srcclaim-24df60b58f129e588dacddba7c11fe31
@@ -407,7 +406,6 @@ closureQueue:
     - srcclaim-5fd064318b6615886e388b2a3e2414cb
     - srcclaim-62185843d54cc99e8c47ddb19d30ddaf
     - srcclaim-67fb320fdff0171a39a1b647bbf5bac2
-    - srcclaim-6dcad171ead5d6775ac965c7788f8689
     - srcclaim-7614daf5655c99d1af75dc443a3783be
     - srcclaim-7f447e06fc9514545826432e40acd889
     - srcclaim-8e80bced1fbdf38d5d586c522fca46d4
@@ -562,7 +560,6 @@ closureQueue:
     - srcclaim-c88cff8aca85662be6f0951e52d1fd3f
     - srcclaim-c929aeeeb2a551ac1b5a886c79dd26d2
     - srcclaim-cbea8d87660c5532d844d234e1487f7f
-    - srcclaim-d2af7e515d40f19c990017e71ae700cd
     - srcclaim-d31221e7f6bb9612e57ae75983d06c17
     - srcclaim-de9667c214378565192396f1f6384992
     - srcclaim-e0dc1f812c86afc49095a2b18a3eaf07
@@ -570,10 +567,8 @@ closureQueue:
     - srcclaim-fb3db4e21119323311e410c9ab1c8b45
     - srcclaim-aadec2495670ea11e58cbf79837088a9
     - srcclaim-01a358ec4044d08068e8f7c1adf53839
-    - srcclaim-032c1381452f6e13d6e2d2c1314cd3ec
     - srcclaim-2cbef5d029e01d810f87a5d026a1a497
     - srcclaim-4142b4d347422aa3d604bf5d0c6bf52f
-    - srcclaim-45e0e4d1308743ab39560b36e4dbedc7
     - srcclaim-512d1deee9bbb9e830ceb55c99632fd2
     - srcclaim-58c68a3cdfbe62759f8e2a2404b32890
     - srcclaim-90499c1e71d3293ca96da3ef50ed32e8
@@ -581,13 +576,11 @@ closureQueue:
     - srcclaim-9cb1cf90fd2a405fdc72631253fdfe30
     - srcclaim-b8a098613ee1a9f37d28eef6d0ecb880
     - srcclaim-b90f5dc9f15047372fc8950e25dbca45
-    - srcclaim-bcaa9d0fca6ccee1fabd9a899bfe94b7
     - srcclaim-c557e22f903b3faa74251f2521c4e7cf
     - srcclaim-c8e3292165b80ca3b90d0f4d24649639
     - srcclaim-c8eded0d909666638b6c9eefe956d85a
     - srcclaim-ddb3de5fdb2b4d5cc897d1458cb6bba8
     - srcclaim-e7d9556c1fe0c3332b220e6fd0a21d05
-    - srcclaim-ea5d4e8728a244e63432756f553c4d88
     - srcclaim-f5cbc6994bbed139d432428bda8f5d4f
     - srcclaim-0a2ec65b070633e27ee21ac603c86f80
     - srcclaim-26eabc12692f87b6e48f8dd68b08c6fd
@@ -829,9 +822,11 @@ closureQueue:
     - srcclaim-2abc366fd331e2dd49c9ae533f6c3b40
     - srcclaim-35acc11c998eec8bf7925bc620d7320a
     - srcclaim-009be4bcaf163e66abb07bc0fabf56d3
+    - srcclaim-0a83ae2a79d5ebf3c46faa3b05c6a1fe
     - srcclaim-347022b05d3f166e383d3ed35fd1ee96
     - srcclaim-3c8a00ea9611c94cf4629d83ab059861
     - srcclaim-4ec8c18557c9e71659c2b673916fb298
+    - srcclaim-6dcad171ead5d6775ac965c7788f8689
     - srcclaim-6e82be09b5f897512ad1616678eee549
     - srcclaim-873b3710fb53ecebb6822d95b27c4648
     - srcclaim-91344d75735abca8eae12cce4b24fcd9
@@ -911,7 +906,12 @@ closureQueue:
     - srcclaim-fb3893433c3aa1bae0ba8b3e37adab4d
     - srcclaim-fee5b9d122537f2b8f0542d56ad6d0da
     - srcclaim-463c0c37efd3d70131eea4283c25aa95
+    - srcclaim-d2af7e515d40f19c990017e71ae700cd
+    - srcclaim-032c1381452f6e13d6e2d2c1314cd3ec
     - srcclaim-1c5ef08ed94a8af0fa16a1c9afe38b33
+    - srcclaim-45e0e4d1308743ab39560b36e4dbedc7
+    - srcclaim-bcaa9d0fca6ccee1fabd9a899bfe94b7
+    - srcclaim-ea5d4e8728a244e63432756f553c4d88
     - srcclaim-1fcc0a65889e806bcb91b41a6211eb6b
     - srcclaim-4f4a2ae7975c11748fb4416df073f5be
     - srcclaim-51d9d34e789abff1d7843c3ae9539a7d
@@ -975,7 +975,6 @@ closureQueue:
         - srcclaim-d97ba35bdbe14d7eda5557fac4c1a4a5
         - srcclaim-f4a2763a9046ea46fc077304fabf543c
         - srcclaim-f7ae3f1fc44ebf1242424c31c9aceeea
-        - srcclaim-0a83ae2a79d5ebf3c46faa3b05c6a1fe
         - srcclaim-128f5d87721b74248602a2b124f5c0a2
         - srcclaim-1d07e6f7988a57b12b34f96e68b5347a
         - srcclaim-24df60b58f129e588dacddba7c11fe31
@@ -985,7 +984,6 @@ closureQueue:
         - srcclaim-5fd064318b6615886e388b2a3e2414cb
         - srcclaim-62185843d54cc99e8c47ddb19d30ddaf
         - srcclaim-67fb320fdff0171a39a1b647bbf5bac2
-        - srcclaim-6dcad171ead5d6775ac965c7788f8689
         - srcclaim-7614daf5655c99d1af75dc443a3783be
         - srcclaim-7f447e06fc9514545826432e40acd889
         - srcclaim-8e80bced1fbdf38d5d586c522fca46d4
@@ -1285,7 +1283,6 @@ closureQueue:
         - srcclaim-c88cff8aca85662be6f0951e52d1fd3f
         - srcclaim-c929aeeeb2a551ac1b5a886c79dd26d2
         - srcclaim-cbea8d87660c5532d844d234e1487f7f
-        - srcclaim-d2af7e515d40f19c990017e71ae700cd
         - srcclaim-d31221e7f6bb9612e57ae75983d06c17
         - srcclaim-de9667c214378565192396f1f6384992
         - srcclaim-e0dc1f812c86afc49095a2b18a3eaf07
@@ -1293,10 +1290,8 @@ closureQueue:
         - srcclaim-fb3db4e21119323311e410c9ab1c8b45
         - srcclaim-aadec2495670ea11e58cbf79837088a9
         - srcclaim-01a358ec4044d08068e8f7c1adf53839
-        - srcclaim-032c1381452f6e13d6e2d2c1314cd3ec
         - srcclaim-2cbef5d029e01d810f87a5d026a1a497
         - srcclaim-4142b4d347422aa3d604bf5d0c6bf52f
-        - srcclaim-45e0e4d1308743ab39560b36e4dbedc7
         - srcclaim-512d1deee9bbb9e830ceb55c99632fd2
         - srcclaim-58c68a3cdfbe62759f8e2a2404b32890
         - srcclaim-90499c1e71d3293ca96da3ef50ed32e8
@@ -1304,13 +1299,11 @@ closureQueue:
         - srcclaim-9cb1cf90fd2a405fdc72631253fdfe30
         - srcclaim-b8a098613ee1a9f37d28eef6d0ecb880
         - srcclaim-b90f5dc9f15047372fc8950e25dbca45
-        - srcclaim-bcaa9d0fca6ccee1fabd9a899bfe94b7
         - srcclaim-c557e22f903b3faa74251f2521c4e7cf
         - srcclaim-c8e3292165b80ca3b90d0f4d24649639
         - srcclaim-c8eded0d909666638b6c9eefe956d85a
         - srcclaim-ddb3de5fdb2b4d5cc897d1458cb6bba8
         - srcclaim-e7d9556c1fe0c3332b220e6fd0a21d05
-        - srcclaim-ea5d4e8728a244e63432756f553c4d88
         - srcclaim-f5cbc6994bbed139d432428bda8f5d4f
         - srcclaim-0a2ec65b070633e27ee21ac603c86f80
         - srcclaim-26eabc12692f87b6e48f8dd68b08c6fd
@@ -15817,13 +15810,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1955-09-25-aalesunds-fk-molde-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-128f5d87721b74248602a2b124f5c0a2
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -16322,13 +16315,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1955-08-14-aalesunds-fk-kfk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-6e82be09b5f897512ad1616678eee549
     relatedSourceClaimIds:
       - srcclaim-dbe3e268a2da04a990232ee73e8471a8
@@ -20904,13 +20897,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1959-07-12-aalesunds-fk-tatran-presov
     community:
       status: none
       caseIds: []
-    workflowStatus: no_candidate
-    terminalStatus: no_candidate
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-2cb55e6ecb6086b182511c758db1cb0c
     relatedSourceClaimIds:
       - srcclaim-c719c3114f2439f88e3867c5a1bc256a
@@ -25307,13 +25300,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1961-04-30-velledalen-ringen-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-d31221e7f6bb9612e57ae75983d06c17
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -25606,13 +25599,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1962-08-05-clausenengen-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-1c5ef08ed94a8af0fa16a1c9afe38b33
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -25756,13 +25749,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1962-09-30-kfk-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-512d1deee9bbb9e830ceb55c99632fd2
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -26066,13 +26059,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1962-09-09-molde-fk-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-c557e22f903b3faa74251f2521c4e7cf
     relatedSourceClaimIds:
       - srcclaim-56096e4b5011c368194c2aee130bec9c
@@ -26297,13 +26290,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1962-09-23-aalesunds-fk-braatt
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-f5cbc6994bbed139d432428bda8f5d4f
     relatedSourceClaimIds:
       - srcclaim-e198ffd6094bc6b90aa44debfe4bb085

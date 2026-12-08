@@ -74,6 +74,6 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1965 && entry.currentCoordinate.season <= 1974)).toHaveLength(16);
     // Tidligere ukoblede Wave 2-påstander som nå er koblet til kanoniske kamper
     // skal ikke bli liggende i review-køen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(110);
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(108);
   }, 120_000);
 });
