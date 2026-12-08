@@ -16,7 +16,19 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Kåre Erlandsen
+events:
+  - minute: 25
+    type: goal
+    team: home
+    player: Roald Nygård
+  - minute: 40
+    type: goal
+    team: home
+    player: Olav Thorvaldsen
+  - minute: 45
+    type: own_goal
+    team: away
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/587f9485217a8c6628993b6edc6d2bab?page=8
@@ -43,13 +55,12 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99113"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/587f9485217a8c6628993b6edc6d2bab?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1982-09-20, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820920-587f9485217a8c6628993b6edc6d2bab
     page: "9"
@@ -59,4 +70,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-referee: Kåre Erlandsen
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99113"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

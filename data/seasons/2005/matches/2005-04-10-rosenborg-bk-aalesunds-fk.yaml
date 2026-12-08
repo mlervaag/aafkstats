@@ -24,7 +24,7 @@ events:
     type: goal
     team: away
     player: Eirik Hoseth
-  - minute: 57
+  - minute: 58
     type: goal
     team: home
     player: Roar Strand
@@ -32,7 +32,8 @@ events:
     type: penalty_goal
     team: away
     player: Rune Johansen
-  - minute: 92
+  - minute: 90
+    stoppage: 2
     type: goal
     team: home
     player: Thorstein Helstad
@@ -113,9 +114,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-04-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a224e9480358b9b6080cfa500e838025?page=28
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Dagsavisen 2005-04-11, side 29, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Strands mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 57
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 58
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 11. april 2005, side 19.
+      - value: 58
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 11. april 2005, side 29.
+    resolved: true
+    chosen: 58
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Dagsavisen har 58. minutt, RSSSF 57.
+    locked: false
+    note: Sunnmørsposten og Dagsavisen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-04-10-rosenborg-aalesunds-fk

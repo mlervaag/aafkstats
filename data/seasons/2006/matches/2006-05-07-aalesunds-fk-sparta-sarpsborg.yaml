@@ -124,9 +124,34 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-05-08, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b70e9ebfb146cb6a4ca4943031b42aa6?page=23
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Sarpsborg Arbeiderblad 2006-05-08, side 24, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttet for Johannessens mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 25
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 8. mai 2006, side 26.
+      - value: 24
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 8. mai 2006, side 17.
+      - value: 25
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sarpsborg Arbeiderblad 8. mai 2006, side 24.
+    resolved: true
+    chosen: 25
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Sarpsborg Arbeiderblad har 25. minutt, Sunnmørsposten 24. Arkivet beholder 25.
+    locked: false
+    note: Sunnmørsposten og Sarpsborg Arbeiderblad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-05-07-aalesunds-fk-sparta-sarpsborg

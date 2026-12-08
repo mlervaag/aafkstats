@@ -3,6 +3,7 @@ name: Jonathan Parr
 names: []
 nationality: Norge
 position: forsvar
+wikidata: Q2626984
 squadNumbers: []
 coachSpells: []
 roles: []
@@ -15,6 +16,12 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q2626984
+    retrievedAt: 2026-12-08
+    fields:
+      - wikidata
+    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

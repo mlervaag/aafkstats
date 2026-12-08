@@ -10,16 +10,54 @@ competition:
 home:
   clubId: stromsgodset
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
+attendance: 2962
+referee: Bjørn Johansen
+events:
+  - minute: 7
+    type: goal
+    team: away
+    player: Roger Holand
+  - minute: 46
+    type: substitution
+    team: away
+    player: Geir Sandal
+    playerOff: Jens Skarbø
+  - minute: 68
+    type: goal
+    team: home
+    player: Jan Madsen
+  - minute: 85
+    type: own_goal
+    team: home
+lineups:
+  away:
+    starters:
+      - Reidar Roald
+      - Terje Dahl
+      - Bjørn Andersen
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Tore Brogstad
+      - Frode Furseth
+      - Jarle Myking
+      - Stig Kavli
+      - Stan Williams
+      - Roger Holand
+    subs:
+      - Geir Sandal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/69e65441d424909045e4168e61011992?page=0
+    date: 1983-05-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/69e65441d424909045e4168e61011992?page=10
     date: 1983-05-09
 providers:
   - providerId: fotball-no
@@ -40,6 +78,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69e65441d424909045e4168e61011992?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-05-09, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19830509-69e65441d424909045e4168e61011992
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +104,3 @@ aliases:
   fotball-no: "99016"
 manual: []
 note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
-sources:
-  - sourceId: sunnmorsposten-19830509-69e65441d424909045e4168e61011992
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -25,7 +25,7 @@ events:
     team: away
     player: Espen Olsen
   - minute: 78
-    type: goal
+    type: penalty_goal
     team: home
     player: Lasse Olsen
 lineups:
@@ -103,6 +103,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40e7e1ddbd05dd3f9cbc4c47dce24310?page=25
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Hamar Arbeiderblad 2005-08-04, side 26, som tredje kilde der RSSSF og Sunnmørsposten er uenige om utligningen kom på straffe. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:
@@ -116,10 +122,17 @@ conflicts:
         providerId: rsssf
       - value: 67 Espen Olsen (b), 78 str. Lasse Olsen (h)
         providerId: nasjonalbiblioteket
-    resolved: false
-    decision: unresolved
+      - value: 67 Espen Olsen (b), 77 str. Lasse Olsen (h)
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Hamar Arbeiderblad 4. august 2005, side 26.
+    resolved: true
+    chosen: 67 Espen Olsen (b), 78 str. Lasse Olsen (h)
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Hamar Arbeiderblad fører utligningen som straffe, RSSSF som vanlig mål. Hamar Arbeiderblad har 77. minutt og RSSSF og Sunnmørsposten 78, så målet står i 78. minutt.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+    note: Sunnmørsposten og Hamar Arbeiderblad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-08-03-aalesunds-fk-hamarkameratene

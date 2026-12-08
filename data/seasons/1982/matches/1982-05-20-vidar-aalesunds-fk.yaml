@@ -10,13 +10,26 @@ competition:
 home:
   clubId: vidar
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Hans Olav Instefjord
+events:
+  - minute: 65
+    type: penalty_goal
+    team: home
+    player: Geir Lunde
+  - minute: 72
+    type: goal
+    team: away
+    player: Stig Kavli
+  - minute: 75
+    type: goal
+    team: away
+    player: Stig Kavli
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/52aebfc1462238ea836ffdd7e523ac5e?page=6
@@ -40,6 +53,21 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52aebfc1462238ea836ffdd7e523ac5e?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1982-05-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19820521-52aebfc1462238ea836ffdd7e523ac5e
+    page: "7"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +75,3 @@ aliases:
   fotball-no: "99025"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19820521-52aebfc1462238ea836ffdd7e523ac5e
-    page: "7"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

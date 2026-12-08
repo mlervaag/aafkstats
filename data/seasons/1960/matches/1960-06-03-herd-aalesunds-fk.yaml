@@ -1,0 +1,61 @@
+id: 1960-06-03-herd-aalesunds-fk
+date: 1960-06-03
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1960
+  stage: regular_season
+  round: 1
+home:
+  clubId: herd
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+extraTime:
+  home: 1
+  away: 0
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c09280d5a67ceb768621cd65aa9eccbf?page=4
+    date: 1960-06-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b60989111f79d3c12254f26d9d3e9a1e?page=3
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten fredag 3.6.1960 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen gir ÅFKs lag «til kveldens kamp mot Herd», altså fredag 3. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c09280d5a67ceb768621cd65aa9eccbf?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - extraTime
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten lørdag 4.6.1960 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd gikk videre til 2. runde med 3–2 over ÅFK etter ekstraomganger på Aksla. Det sto 2–2 etter ordinær tid, og Herd scoret 3–2 midt i første ekstraomgang. Resultatlisten i Sunnmørsposten 7.6.1960 s. 6 fører også Herd–ÅFK 3–2 etter ekstraomganger. Tidens Krav 7.6.1960 s. 4 fører 3–2 uten ekstraomganger, og det er feil. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - extraTime
+    note: Resultatlisten (s. 60) fører ÅFK–Herd 2–3 etter ekstraomganger i cupens første runde.

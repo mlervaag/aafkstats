@@ -106,6 +106,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b10a2f02111f3fa1fcba77c5ddcde764?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - attendance
+    note: Lest i faksimile av Ringerikes Blad 2006-05-22, side 13, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -117,10 +123,17 @@ conflicts:
       - value: 1510
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/ab6416d6dcaf004cd8916503c3bb32d0?page=18"
-    resolved: false
-    decision: unresolved
+      - value: 1509
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 22. mai 2006, side 13.
+    resolved: true
+    chosen: 1509
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Ringerikes Blad har 1509 tilskuere, Sunnmørsposten 1510. Arkivet beholder 1509.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-05-21-honefoss-aalesunds-fk

@@ -10,13 +10,32 @@ competition:
 home:
   clubId: steinkjer
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+attendance: 750
+referee: Egil Nervik
 events: []
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Geir Sandal
+      - Frode Furseth
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Harald Thorsen
+      - Elling Kjerstad
+    subs:
+      - Olav Aarø
+      - John Helge Aam
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5c6cf07c684130e7a7c6a509e5e1ddfc?page=9
@@ -40,6 +59,22 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c6cf07c684130e7a7c6a509e5e1ddfc?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-08-15, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19830815-5c6cf07c684130e7a7c6a509e5e1ddfc
+    page: "10"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +82,3 @@ aliases:
   fotball-no: "99080"
 manual: []
 note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
-sources:
-  - sourceId: sunnmorsposten-19830815-5c6cf07c684130e7a7c6a509e5e1ddfc
-    page: "10"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

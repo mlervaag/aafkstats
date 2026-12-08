@@ -28,6 +28,10 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
+  - minute: 90
+    type: goal
+    team: home
+    player: Eirik Hoseth
 lineups:
   home:
     starters:
@@ -101,6 +105,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-04-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5451cbd3d5936f90905071774d1f8d77?page=54
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2005-04-18, side 55, som tredje kilde fordi Sunnmørsposten har et mål av Eirik Hoseth i 90. minutt som manglet i arkivet. Varden har også målet, og det gir resultatet 2–1. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:

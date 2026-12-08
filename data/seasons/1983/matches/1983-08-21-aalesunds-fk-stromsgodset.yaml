@@ -10,13 +10,46 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: stromsgodset
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Arild Haugstad
+events:
+  - minute: 24
+    type: substitution
+    team: home
+    player: Olav Aarø
+    playerOff: Jens Skarbø
+  - minute: 54
+    type: substitution
+    team: home
+    player: Stan Williams
+    playerOff: Harald Thorsen
+  - minute: 75
+    type: penalty_goal
+    team: away
+    player: Jan Madsen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Geir Sandal
+      - Frode Furseth
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Roger Holand
+      - Harald Thorsen
+    subs:
+      - Olav Aarø
+      - Stan Williams
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/04e855f364502eb72ecb07c1eb274fdc?page=7
@@ -40,6 +73,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/04e855f364502eb72ecb07c1eb274fdc?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1983-08-22, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19830822-04e855f364502eb72ecb07c1eb274fdc
+    page: "8"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +97,3 @@ aliases:
   fotball-no: "99088"
 manual: []
 note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
-sources:
-  - sourceId: sunnmorsposten-19830822-04e855f364502eb72ecb07c1eb274fdc
-    page: "8"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
