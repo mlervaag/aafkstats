@@ -28,6 +28,8 @@ menneske har ikke kontrollert lesingen.
   Tidens Krav bare hadde resultatet. To er NM-kamper som gikk til
   ekstraomganger. Se
   [De åtte kampene datert fra Sunnmørsposten](#de-åtte-kampene-datert-fra-sunnmørsposten).
+- **Seksten påstander fra 1955–1962 er koblet til kamper som fantes.** Se
+  [Seksten påstander koblet til kamper som fantes](#seksten-påstander-koblet-til-kamper-som-fantes).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -464,6 +466,31 @@ spilt fredag kveld på Aksla, og Tidens Krav førte dem i mandagsspalten.
   for Kvik 1959 og Herd 1960 er koblet, men merknaden kan bare endres med et
   godkjent unntak.
 
+## Seksten påstander koblet til kamper som fantes
+
+Seksten påstander fra 1955–1962 hadde ingen kamp, selv om kampen fantes i
+arkivet. Det gjaldt femten rader i 1965-bladet og NM-kampen mot VRF i
+1961-bladet. Ni av dem hadde en søsterpåstand i samme resultatgruppe som var
+koblet, oftest raden i årets eget medlemsblad. De sju andre er funnet ved å
+holde motstander, resultat og hjemme/borte opp mot kampene i samme sesong.
+
+| Sesong | Rader | Kamper |
+|---|---|---|
+| 1955 | 1965-bladet nr. 20 og 25 | AaFK–KFK 2–0 og AaFK–Molde 0–1 |
+| 1957 | 1965-bladet nr. 15 og 16 | AaFK–Hødd 2–0 og Framtid–AaFK 0–0 |
+| 1959 | 1965-bladet nr. 2, 8 og 14–18 | Guard, Tatran Presov og de fem vårkampene i serien |
+| 1961 | 1961-bladet nr. 6 | VRF–AaFK 1–2, NM 1. runde |
+| 1962 | 1965-bladet nr. 18 og 20–22 | De fire siste seriekampene høsten 1962 |
+
+- **Bare `matchId` er lagt til.** Ingen kamp er endret, og ingen ny kamp er
+  laget.
+- **For hver rad finnes nøyaktig én kamp** med samme motstander, resultat og
+  hjemme/borte i sesongen. Rader med to like kandidater er ikke koblet.
+- **To community-saker er tatt ut av køen.** De gjaldt Dahle 1–0 og Volda 5–2
+  i 1965-bladet, og et «ja» ville ikke gitt noen redaksjonell handling.
+- I statusrapporten venter nå 534 påstander på visuell kontroll, mot 541 før.
+  For 1955–1964 er tallet 240, mot 247.
+
 ## Det som ikke er gjort
 
 - **Privatkampene og cupkampene fra 1959 og 1960 er ikke søkt opp.** Tidens
@@ -489,6 +516,12 @@ spilt fredag kveld på Aksla, og Tidens Krav førte dem i mandagsspalten.
   resultatet stemmer.
 - Cupkampen mot Kvik Halden i 1929 fører 0–0 i ekstraomgangene, mens bladet
   for 1950 sier 2–2 etter ordinær tid. Det er ikke rettet.
+- 1965-bladet fører Kvik 1–1 borte og Lillestrøm 0–1 hjemme to ganger hver i
+  2. divisjon 1963. Arkivet har én Kvik-kamp den våren, så radene er ikke
+  koblet.
+- Klubben `kvik` kommer fra RSSSF og brukes om kvalifiseringskampene i 1962
+  og 2. divisjon 1963. 1965-bladet kaller motstanderen i 1962 «Kvik, Tr.heim».
+  Det er ikke avklart hvilken Kvik det er.
 - Sunnmørsposten etter 1935 er bare lest for de åtte kampene fra 1959 og 1960.
 - Referatene i Sunnmørsposten nevner målscorere for de åtte kampene. De er
   ikke ført.
