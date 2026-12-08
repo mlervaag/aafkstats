@@ -4152,3 +4152,160 @@ exceptions:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
         page: "16"
+  - entity: match
+    id: 1964-05-10-aalesunds-fk-hodd
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt lørdag 9. mai, ikke 10. mai. Tidens Krav 11.5.1964 s. 6, lest i
+      faksimile, sier at Hødd og Aalesund spilte 1–1 «i Ålesund lørdag». Datoen 10. mai kom
+      fra terminlisten i medlemsbladet 1964 s. 20, som sier når kampen var satt opp. Datoen er
+      en del av ID-en, så kampen føres på nytt som 1964-05-09-aalesunds-fk-hodd, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+        page: "20"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1964-9418
+    path: seasons/year=1964/results/claimId=srcclaim-b3922b61bf07ca0a3bd8d66491ba0cd6/matchId
+    change: mutate
+    reason: >
+      Påstanden «Hødd 1–1» følger kampen til den nye ID-en 1964-05-09-aalesunds-fk-hodd.
+      Påstanden selv er uendret, også terminlistedatoen 10. mai, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1964/results/claimId=srcclaim-4466175c5139b163df90401fd8a592cc/matchId
+    change: mutate
+    reason: >
+      Linjen «ÅFK—Hødd 1—1» i oversikten over 1964 følger kampen til den nye ID-en
+      1964-05-09-aalesunds-fk-hodd.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1965-05-23-aalesunds-fk-herd
+    path: file
+    change: delete_file
+    reason: >
+      Serieåpningen mot Herd ble spilt søndag 2. mai, ikke 23. mai. Tidens Krav 3.5.1965 s. 12,
+      lest i faksimile, omtaler Ålesund–Herd 1–1 «på Aksla stadion i går» og kaller kampen
+      serieåpningen. 23. mai spilte ÅFK 5–4 mot KFK i Kristiansund, og Herd spilte 1–1 mot CFK
+      på Aksla (Tidens Krav 24.5.1965 s. 6). Datoen 23. mai kom fra en OCR-kobling mot
+      Sunnmørsposten 24.5.1965 s. 2 som trolig gjelder Herd–CFK, så den koblingen tas ikke med
+      videre. Kampen føres på nytt som 1965-05-02-aalesunds-fk-herd med lag og resultat
+      uendret, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "45"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1965/results/claimId=srcclaim-6bda887d43b4e9f504e280edfa75d652/matchId
+    change: mutate
+    reason: >
+      Linjen «ÅFK–Herd 1–1», den første i serien i oversikten over 1965, følger kampen til den
+      nye ID-en 1965-05-02-aalesunds-fk-herd.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "45"
+  - entity: match
+    id: 1972-04-30-aalesunds-fk-frigg
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt lørdag 29. april, ikke søndag 30. april. Tidens Krav 2.5.1972 s. 6, lest
+      i faksimile, sier at Frigg vant 2–0 over Aalesund i 2. divisjonspremieren «på Aksla stadion
+      lørdag». Datoen 30. april kom fra vårterminlisten i medlemsbladet 1972 s. 2. Kampen føres
+      på nytt som 1972-04-29-aalesunds-fk-frigg, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
+        page: "2"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+        page: "2"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1972-10d9
+    path: seasons/year=1972/results/claimId=srcclaim-ac4d591e9a990c55ff5e6d30b024e64b/matchId
+    change: mutate
+    reason: >
+      Påstanden «Frigg 0–2» følger kampen til den nye ID-en 1972-04-29-aalesunds-fk-frigg.
+      Påstanden selv er uendret, også terminlistedatoen 30. april, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+        page: "2"
+  - entity: match
+    id: 1973-06-24-molde-fk-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt St. Hansaften, lørdag 23. juni, ikke 24. juni. Tidens Krav 25.6.1973
+      s. 6, lest i faksimile, nevner seieren over Aalesund 1–0 «St. Hansaften på Molde stadion»
+      og «Kampen mot Aalesund lørdag». Datoen 24. juni kom fra vårterminlisten i medlemsbladet
+      1973 s. 4. Kampen føres på nytt som 1973-06-23-molde-fk-aalesunds-fk, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
+        page: "4"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-d4e1
+        page: "2"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1973-d4e1
+    path: seasons/year=1973/results/claimId=srcclaim-6583e11ca0a65656860ff883541d3c97/matchId
+    change: mutate
+    reason: >
+      Påstanden «Molde 0–1» følger kampen til den nye ID-en 1973-06-23-molde-fk-aalesunds-fk.
+      Påstanden selv er uendret, også terminlistedatoen 24. juni, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-d4e1
+        page: "2"
+  - entity: match
+    id: 1974-05-11-aalesunds-fk-moss
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt søndag 12. mai, ikke lørdag 11. mai. Tidens Krav 13.5.1974 s. 8, lest i
+      faksimile, sier at Aalesund slo Moss 2–1 «søndag» i 2. divisjonskampen på Aksla. Datoen
+      11. mai kom fra vårterminlisten i medlemsbladet 1974 s. 9. Kampen føres på nytt som
+      1974-05-12-aalesunds-fk-moss, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat
+      og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
+        page: "9"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-db4e
+        page: "7"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1974-db4e
+    path: seasons/year=1974/results/claimId=srcclaim-16550f42048b4bd7f08a8f576a876d43/matchId
+    change: mutate
+    reason: >
+      Påstanden «Moss 2–1» følger kampen til den nye ID-en 1974-05-12-aalesunds-fk-moss.
+      Påstanden selv er uendret, også terminlistedatoen 11. mai, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-db4e
+        page: "7"
+  - entity: match
+    id: 1975-06-03-varegg-fotball-men-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt søndag 25. mai, ikke tirsdag 3. juni. Tidens Krav 26.5.1975 s. 6, lest i
+      faksimile, har en NTB-melding fra Bergen om 1–1 mellom Varegg og Aalesund «på Krohnsminde
+      i 2. divisjonsoppgjøret søndag». Datoen 3. juni kom fra terminlisten i medlemsbladet 1975
+      s. 4. Kampen føres på nytt som 1975-05-25-varegg-fotball-men-aalesunds-fk, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
+        page: "4"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1975-5323
+        page: "7"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1975-5323
+    path: seasons/year=1975/results/claimId=srcclaim-4bfb0ce24117df96adf933aa97d19cbe/matchId
+    change: mutate
+    reason: >
+      Påstanden «Varegg 1–1» følger kampen til den nye ID-en
+      1975-05-25-varegg-fotball-men-aalesunds-fk. Påstanden selv er uendret, også
+      terminlistedatoen 3. juni, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1975-5323
+        page: "7"
