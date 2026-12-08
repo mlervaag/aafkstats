@@ -1,0 +1,48 @@
+id: 1965-09-26-aalesunds-fk-nord-gossen
+date: 1965-09-26
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: null
+away:
+  clubId: nord-gossen
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/0181109ad6db0fb481054a11bcf01de1?page=5
+    date: 1965-09-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0181109ad6db0fb481054a11bcf01de1?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 27.9.1965 s. 6 av en assistent 8. desember 2026. Notisen sier at Ålesund vant 6–1 over Nord-Gossen i en utsatt 3. divisjonskamp «i Ålesund søndag», altså 26. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–Nord-Gossen 6–1 som hjemmekamp i 3. divisjon avd. Møre.
