@@ -26,6 +26,9 @@ menneske har ikke kontrollert lesingen.
   oppfølging.
 - **Én kamp er rettet:** Rosenborg–AaFK 13.10.1963 var ført som 0–2, men endte
   5–1.
+- **Sluttabellene for 2. divisjon avdeling B 1970 og 1971 er rettet** i en
+  oppfølging. De var ført fra kretsens årsrapporter og hadde feil lag og feil
+  tall. Tidens Krav og RSSSF er enige om alle radene.
 - **Ingen avistekst er lagret.** Kampfilene viser til utgave og side, og
   merknadene gjengir bare dagsordet i anførselstegn.
 
@@ -292,18 +295,39 @@ sier når kampen var satt opp, ikke når den ble spilt.
 
 ### Sluttabellene for 1970 og 1971
 
-Tabellene i arkivet for 2. divisjon avdeling B 1970 og 1971 kommer fra
-kretsens årsrapporter og stemmer ikke med Tidens Krav.
+Tabellene for 2. divisjon avdeling B 1970 og 1971 ble ført fra kretsens
+årsrapporter i august 2026 (1970 s. 13 og 1971 s. 15). De stemte ikke med
+Tidens Krav, og de er rettet i en oppfølging til denne runden.
 
-- **1970.** TKs sluttabell (TK 12.10.1970 s. 3) har Lyn 24 poeng (33–7),
-  Steinkjer 16, Ålesund 16 (17–11), Raufoss 14, Aurskog 12, Drafn 11, Eik 10
-  og Vålerengen 9. Arkivet har Stabæk i stedet for Drafn og andre tall for
-  Lyn og Steinkjer.
-- **1971.** TKs tabeller har Steinkjer i avdelingen, og tipperaden 21.6.1971
-  fører Ålesund–Steinkjer 4–0. Arkivet har Mjølner, som spilte i en
-  nordnorsk avdeling.
+| Sesong | Tidens Krav | RSSSF | Hva arkivet hadde |
+|---|---|---|---|
+| 1970 | sluttabell, TK 12.10.1970 s. 3 | [1970/Second.html](https://www.rsssf.no/1970/Second.html) | Stabæk i stedet for Drafn, andre tall for sju av åtte lag |
+| 1971 | sluttabell, TK 4.10.1971 s. 6 | [1971/Second.html](https://www.rsssf.no/1971/Second.html) | Mjølner i stedet for Steinkjer, andre tall for seks av åtte lag |
 
-Ålesund-raden stemmer begge år.
+- **Kildene er enige.** Tidens Krav og RSSSF har samme kamper, mål og poeng
+  for alle åtte lagene begge år. Tidens Krav gir ikke seire, uavgjorte og tap;
+  de er hentet fra RSSSF og går opp i poengene.
+- **1970.** Lyn vant med 24 poeng (33–7) foran Steinkjer og Ålesund med 16.
+  Drafn var nr. 6 med 11 poeng. Eik og Vålerengen rykket ned.
+- **1971.** Skeid vant med 22 poeng foran Steinkjer med 16 og Ålesund med 15.
+  Steinkjer–Ålesund 1–0 var siste runde, og resultatspalten i TK 21.6.1971
+  s. 11 fører Aalesund–Steinkjer 4–0 med Steinkjer i tabellen etter sju
+  runder. Aurskog tapte kvalifiseringen mot Odd (0–0 og 0–2,
+  etter RSSSF) og rykket ned sammen med Eidsvold Turn.
+- **Det som stemte.** Ålesund-raden var riktig begge år, og Molde-raden i 1971.
+  AaFKs plassering, nr. 3 av 8, er den samme, så sesongfilene er ikke endret.
+
+Hvorfor tabellene ble feil, er ikke avgjort. Årsrapportene er ikke lest på nytt
+i denne runden. To ting tyder på at feilen oppsto da tabellene ble normalisert,
+ikke i rapportene:
+
+- Stabæk-raden i 1970-tabellen (5–4–5, 17–13, 14 poeng) er identisk med
+  Stabæks rad i avdeling A det året.
+- Reviewen fra august 2026 sier at 1970-tabellen gikk opp i 173 mål for og
+  173 mot. Tabellen som ble lagret, summerer til 150 mot 150.
+
+Kildehenvisningen til årsrapportene er beholdt i tabellfilene, med tomme
+`fields` og en merknad om hva som var feil.
 
 ## Andre endringer
 
