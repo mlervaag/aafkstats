@@ -1,0 +1,57 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1988.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Arkivet har bare de to NM-kampene fra 1988. Boksen er som i 1987: resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb og gule kort uten minutt.
+# Boksen fra Hareid har ikke laget. Boksen fra Clausenengen gir AaFKs lag bare med etternavn,
+# og ingen annen boks fra 1988 gir fornavnene, så laget er ikke ført.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1988.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1988-05-18-aalesunds-fk-hareid
+    issueId: "2a0e1650e2c38e1e64e772c5b8a13642"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880519_106_113_1
+    issued: 1988-05-19
+    page: 9
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 200
+    referee: Ernst Trulssen
+    refereeClub: Spjelkavik
+    events:
+      - { minute: 21, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 37, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 52, type: penalty_goal, team: home, player: Einar Arne Roth }
+  - matchId: 1988-06-11-aalesunds-fk-clausenengen
+    issueId: "f9e6d728321508b6a6770ed7094401c1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880613_106_133_1
+    issued: 1988-06-13
+    page: 14
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra
+    attendanceApprox: 300
+    referee: Carl Petter Carlsen
+    refereeClub: Herd
+    events:
+      - { minute: 18, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { minute: 35, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { minute: 68, type: goal, team: away, player: Ola Lyngvær }
+      - { minute: 84, type: goal, team: away, player: Øyvind Leonhardsen }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+    note: >-
+      Boksen sier «Ca. 300 tilskuere». AaFKs lag står bare med etternavn: Mathiesen, Austdal,
+      Ødegård, Syversen, Fladmark, Hagen (Dyrkorn 65.), Kristiansen, Ytterland, Bjerknes
+      (Martinussen 46.), Roth og Holm. Ingen annen boks fra 1988 gir fornavnene, så laget er
+      ikke ført.
