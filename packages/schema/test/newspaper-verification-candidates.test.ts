@@ -78,7 +78,7 @@ describe("generator for avisverifisering", () => {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
     expect(generation.skipped).toHaveLength(74);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(23);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(27);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });
