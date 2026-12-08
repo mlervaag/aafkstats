@@ -11903,9 +11903,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1983-10-10, side 10, bekrefter Aalesunds FK–Bodø/Glimt 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-05-31-aalesunds-fk-bergsoy
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: f4fc0c47441c1f79db051c0d32aca33c
@@ -11913,38 +11913,40 @@ entries:
         url: https://www.nb.no/items/f4fc0c47441c1f79db051c0d32aca33c?page=8
         issued: 1984-06-01
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a264
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: f4fc0c47441c1f79db051c0d32aca33c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840601_102_124_1
     url: https://www.nb.no/items/f4fc0c47441c1f79db051c0d32aca33c?page=8
     issued: 1984-06-01
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a264
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
+      - venueId
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1984-06-01, side 9, bekrefter Aalesunds FK–Bergsøy 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-06-14-clausenengen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 3751cdafe11f728a5e15bade1f531f96
@@ -11952,39 +11954,39 @@ entries:
         url: https://www.nb.no/items/3751cdafe11f728a5e15bade1f531f96?page=8
         issued: 1984-06-15
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a265
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
     issueId: 3751cdafe11f728a5e15bade1f531f96
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840615_102_135_1
     url: https://www.nb.no/items/3751cdafe11f728a5e15bade1f531f96?page=8
     issued: 1984-06-15
     page: "9"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a265
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
+      - venueId
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1984-06-15, side 9, bekrefter Clausenengen–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-06-20-aalesunds-fk-clausenengen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 482f1beb789a1fca2d835a3f8b6c83b3
@@ -11992,24 +11994,22 @@ entries:
         url: https://www.nb.no/items/482f1beb789a1fca2d835a3f8b6c83b3?page=9
         issued: 1984-06-21
         page: "10"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a266
-          - unknown
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: 482f1beb789a1fca2d835a3f8b6c83b3
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840621_102_140_1
     url: https://www.nb.no/items/482f1beb789a1fca2d835a3f8b6c83b3?page=9
     issued: 1984-06-21
     page: "10"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a266
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
@@ -12019,12 +12019,12 @@ entries:
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1984-06-21, side 10, bekrefter Aalesunds FK–Clausenengen 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-06-28-aalesunds-fk-lillestrom
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 5f88ae23eb65c1b51acf8926a2404399
@@ -12032,36 +12032,35 @@ entries:
         url: https://www.nb.no/items/5f88ae23eb65c1b51acf8926a2404399?page=8
         issued: 1984-06-29
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a267
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 5f88ae23eb65c1b51acf8926a2404399
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840629_102_147_1
     url: https://www.nb.no/items/5f88ae23eb65c1b51acf8926a2404399?page=8
     issued: 1984-06-29
     page: "9"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a267
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1984-06-29, side 9, bekrefter Aalesunds FK–Lillestrøm 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-04-28-grand-bodo-aalesunds-fk
     status: no_ocr_candidate
     reviewMethod: ocr_api

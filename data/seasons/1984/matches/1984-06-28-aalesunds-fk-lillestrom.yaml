@@ -15,8 +15,27 @@ away:
   clubId: lillestrom
   score: 4
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2000
+referee: Einar Halle
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: André Krogsæther
+  - minute: 7
+    type: goal
+    team: away
+    player: André Krogsæther
+  - minute: 65
+    type: goal
+    team: away
+    player: André Krogsæther
+  - minute: 90
+    type: goal
+    team: away
+    player: Joar Vaadal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5f88ae23eb65c1b51acf8926a2404399?page=8
@@ -44,16 +63,19 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1984-cup-1984-06-28-aalesunds-fk-lillestrom
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f88ae23eb65c1b51acf8926a2404399?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1984-06-29, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1984
     page: "16"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
     note: Senior-NM-resultat i eksplisitt årsrapporttabell.
   - sourceId: sunnmorsposten-19840629-5f88ae23eb65c1b51acf8926a2404399
     page: "9"
@@ -65,6 +87,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2000
-referee: Einar Halle
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1984-cup-1984-06-28-aalesunds-fk-lillestrom
+manual: []
