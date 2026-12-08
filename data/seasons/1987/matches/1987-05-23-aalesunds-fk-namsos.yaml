@@ -15,8 +15,38 @@ away:
   clubId: namsos
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1500
+referee: Kåre Erlandsen
+events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: Lars Johan Bjerknes
+    playerOff: Tore Kristoffersen
+  - minute: 75
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Steinar Henden
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Olav Aarø
+      - Tore Brogstad
+      - Sture Fladmark
+      - Morten Kristiansen
+      - Rune Ulvestad
+      - Frank Austdal
+      - Steinar Henden
+      - Arild Holm
+    subs:
+      - Lars Johan Bjerknes
+      - Flemming Dyrkorn
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d293888256c42af8ec8b06ba3c92a3c8?page=8
@@ -42,13 +72,14 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99029"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d293888256c42af8ec8b06ba3c92a3c8?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1987-05-25, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870525-d293888256c42af8ec8b06ba3c92a3c8
     page: "9"
@@ -57,5 +88,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1500
-referee: Kåre Erlandsen
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99029"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

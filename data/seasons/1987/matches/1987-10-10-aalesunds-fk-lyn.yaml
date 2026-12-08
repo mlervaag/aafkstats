@@ -15,8 +15,66 @@ away:
   clubId: lyn
   score: 3
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 600
+referee: Carl Helge Hana
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 32
+    type: goal
+    team: away
+    player: Stein Gran
+  - minute: 43
+    type: goal
+    team: away
+    player: Stein Gran
+  - minute: 46
+    type: substitution
+    team: home
+    player: Frank Austdal
+    playerOff: Tore Kristoffersen
+  - minute: 60
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 60
+    type: substitution
+    team: home
+    player: Sture Fladmark
+    playerOff: Tore Brogstad
+  - minute: 72
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 75
+    type: goal
+    team: away
+    player: Simen Agdestein
+  - minute: 84
+    type: goal
+    team: home
+    player: Olav Aarø
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Tore Kristoffersen
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Tore Brogstad
+      - Lars Johan Bjerknes
+      - Olav Aarø
+      - Morten Kristiansen
+      - Petter Hagen
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs:
+      - Frank Austdal
+      - Sture Fladmark
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/fe9547763260e3823e43f5b564fce04c?page=9
@@ -44,13 +102,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99131"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fe9547763260e3823e43f5b564fce04c?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1987-10-12, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19871012-fe9547763260e3823e43f5b564fce04c
     page: "10"
@@ -61,5 +120,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 600
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99131"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

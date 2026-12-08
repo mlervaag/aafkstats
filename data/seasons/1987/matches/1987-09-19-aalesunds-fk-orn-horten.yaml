@@ -10,14 +10,75 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: orn-horten
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1300
+referee: Frode Kvam
+events:
+  - minute: 13
+    type: penalty_goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 14
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 18
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 28
+    type: goal
+    team: home
+    player: Morten Kristiansen
+  - minute: 52
+    type: goal
+    team: away
+    player: Robert Pedersen
+  - minute: 63
+    type: goal
+    team: away
+    player: Ronny Madsen
+  - minute: 70
+    type: substitution
+    team: home
+    player: Arild Holm
+    playerOff: Lars Johan Bjerknes
+  - minute: 85
+    type: goal
+    team: away
+    player: Terje Børstad
+  - minute: 85
+    type: substitution
+    team: home
+    player: Steinar Henden
+    playerOff: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Sture Fladmark
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Frank Austdal
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Olav Aarø
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs:
+      - Arild Holm
+      - Steinar Henden
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8e3ef7ac1e0ea02dc903cf914782a0c2?page=8
+    date: 1987-09-21
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83042&underside=kamper
@@ -32,6 +93,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99113.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8e3ef7ac1e0ea02dc903cf914782a0c2?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-09-21, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

@@ -28,9 +28,29 @@ events:
     type: goal
     team: away
     player: Tommy Hansen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - John Helge Aam
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Arild Holm
+      - Sture Fladmark
+      - Stan Williams
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Steinar Henden
+    subs:
+      - Erling Ytterland
+      - Tore Kristoffersen
 externalReports:
   - publisher: Nordlandsposten
     url: https://www.nb.no/items/347e503e15b247872112c768d9f63808?page=7
+    date: 1986-06-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cb0f58f4e780633aae58f8b7791733b2?page=12
     date: 1986-06-30
 providers:
   - providerId: fotball-no
@@ -58,6 +78,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Nordlandsposten 1986-06-30, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb0f58f4e780633aae58f8b7791733b2?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-06-30, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

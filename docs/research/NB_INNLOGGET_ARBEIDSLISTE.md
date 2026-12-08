@@ -13,6 +13,8 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1983 | Sunnmørsposten | 24 av 24 | |
 | 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
 | 1985 | Sunnmørsposten | 22 av 22 | |
+| 1986 | Sunnmørsposten | 21 av 22 | Namsos–AaFK 24. mai (bare resultatlista) |
+| 1987 | Sunnmørsposten | 22 av 22 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -230,6 +232,62 @@ har begge lag.
 - Keeper Vebjørn Saur er trykt «Webjørn» i to bokser og «Vebjørn» i én. Arkivet kjente ham ikke
   fra før. Lesingen fører ham som Vebjørn.
 
+### 1986
+
+Boksen i 1986 er som i 1985. Fire bokser gir laget bare med etternavn: AaFK–Hødd 8. mai,
+Vard–AaFK 11. mai, AaFK–Vidar 16. mai og AaFK–Mjølner 10. august. Fornavnene er tatt fra de
+andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
+
+- `1986-08-03-steinkjer-aalesunds-fk`: boksen har 725 tilskuere. Arkivet har 925. Tallet er
+  ikke endret.
+- `1986-06-29-aalesunds-fk-grand-bodo`: boksen sier «Ca. 550 tilskuere». Arkivet har 500.
+  Tore Brogstad står med både gult og rødt kort, uten at boksen sier om det røde kom etter
+  to gule.
+- `1986-06-08-sunndal-aalesunds-fk`: dommeren er trykt «Steinar Aass». Arkivet og boksene fra
+  1985 skriver Aas.
+- `1986-08-30-vidar-aalesunds-fk`: arkivet lenker til forhåndsomtalen i utgaven 30. august.
+  Referatet står i utgaven 1. september, side 11.
+- `1986-09-07-aalesunds-fk-namsos` og `1986-09-28-djerv-1919-aalesunds-fk`: arkivet lenker
+  til side 11 og side 1. Referatene står på side 10 og side 11.
+- `1986-05-24-namsos-aalesunds-fk`: utgavene 26. og 27. mai har bare resultatlista, uten
+  faktaboks eller referat.
+- `1986-05-08-aalesunds-fk-hodd`: Hødds lag er ikke ført. Flø og Haugland står ikke med
+  fornavn i noen boks fra 1986.
+- AaFK–Vidar 16. mai står i utgaven 20. mai. Det kom ingen avis 17. mai eller 2. pinsedag.
+- Navn: «Per Arild Aase» fra Steinkjer er ført som Per Arne Aase, Hødds «Otta Sundgot» som
+  Otto Sundgot, og «Øivind Stensøe» fra september som Øyvind Stensøe, slik boksen fra juni
+  skriver.
+- Dommer Egil Nervik står med Freidig som klubb i 1986 og Falken i 1985.
+
+### 1987
+
+Boksen i 1987 er som i 1986. Nytt er straffesparkkonkurransen etter uavgjort, som boksen gir
+etter resultatet. Kampfila har ikke noe felt for den, så den står i lesingens `note`: Eik–AaFK
+4–3, Sunndal–AaFK 3–4, AaFK–Namsos 3–1, Mjølner–AaFK 3–0, Strindheim–AaFK 5–4 og Skeid–AaFK 9–8.
+To bokser gir laget bare med etternavn: AaFK–Hødd 16. mai og Sunndal–AaFK 20. mai. Fornavnene
+er tatt fra de andre boksene samme år.
+
+- `1987-05-02-aalesunds-fk-strindheim`: kampen ble utsatt fra lørdag 2. mai. Resultatlista
+  4. mai har «Aalesund–Strindheim … ons», og referatet står torsdag 7. mai, side 10. Arkivet
+  dater kampen 2. mai og lenker til forhåndsomtalen samme dag. Datoen er ikke endret.
+- `1987-05-16-aalesunds-fk-hodd`: arkivet lenker til side 1 i utgaven på kampdagen.
+  Referatet står i utgaven 18. mai, side 9. Hødds lag står bare med etternavn og er ikke ført.
+- `1987-09-12-bodo-glimt-aalesunds-fk`: arkivet har målene i 2., 67., 78. og 81. minutt.
+  Boksen har 1., 68., 77. og 82. Ingenting er endret.
+- `1987-07-12-lyn-aalesunds-fk`: arkivet lenker til side 10. Faktaboksen står på side 11.
+  Pausestillingen er trykt «(3–09», en trykkfeil for 3–0.
+- Selvmål uten navn: Ørn–AaFK 20. juni (1–1) og Lyn–AaFK 12. juli (3–0). I AaFK–Eik 8. august
+  skriver boksen bare «selvmål», men referatet under sier at det var Eivind Syversens. Lesingen
+  fører ham.
+- Dommeren fra Faaberg er trykt «Bjørn Kronborg» i Strømmen–AaFK 8. juni og «Bjørn
+  Krohnborg» i Skeid–AaFK 4. oktober. Arkivet hadde ingen av dem. Lesingene fører navnet slik
+  hver boks skriver det.
+- Dommerklubben til Oddbjørn Aam i AaFK–Hødd 16. mai er trykt «Åmdal». Carl Helge Hana står
+  med «KFUM Stavanger» i juli og «KFUM-kam. Stavanger» i oktober.
+- Navn: «Lasse Bjerknes» og «Lars J. Bjerknes» er ført som Lars Johan Bjerknes, slik boksen
+  fra Lyn 12. juli skriver. «Morten Kristaiansen» fra samme boks er en trykkfeil og ført som
+  Morten Kristiansen, og «Jan E. Halkjelsvik» fra Namsos som Jan Erik Halkjelsvik.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -359,7 +417,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   «Narvik stadion», «Valhalla stadion» (Tromsø), «Øverlands Minde» (Stjørdal), «Molde
   stadion» og «Ullevål stadion». Fra 1985 kom «Aspmyra kunstgras» (Bodø), «Steinmoegga
   stadion» (Alvdal), «Kunstgressbanen» (Harstad), «Sande stadion» (Sunndal), «Gulbergaunet»
-  (Steinkjer) og «Alvheim stadion» (Tromsø) til.
+  (Steinkjer) og «Alvheim stadion» (Tromsø) til, og fra 1986 «Stavanger stadion» (Vidar). Fra
+  1987 kom «Tønsberg grasbane» (Eik), «Lystlunden» (Ørn), «Kleppen stadion» (Namsos) og
+  «Voldsløkka matchbane» (Skeid) til.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -410,7 +470,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1985 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1987 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

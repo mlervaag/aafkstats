@@ -1,0 +1,568 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1987.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen i 1987 er som i 1985 og 1986: resultat og pause, bane, tilskuere, mål med stilling
+# og minutt, dommer med klubb, gule kort uten minutt og AaFKs lag med innbytterne i parentes.
+# Nytt i 1987 er straffesparkkonkurransen etter uavgjort, som boksen gir etter resultatet
+# («0–0/3–1 på straffekonkurranse»). Kampfila har ikke noe felt for den, så den står i `note`.
+# Stjernene etter laget er en vurdering og føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1987.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Boksen fra Lyn 12. juli gir det fulle navnet, Lars Johan Bjerknes. Andre bokser skriver
+  # Lasse Bjerknes eller Lars J. Bjerknes. Laget har bare én Bjerknes.
+  Lasse Bjerknes: Lars Johan Bjerknes
+  Lars J. Bjerknes: Lars Johan Bjerknes
+  # Trykkfeil i boksen fra Lyn 12. juli. Stjernelista i samme boks skriver Kristiansen.
+  Morten Kristaiansen: Morten Kristiansen
+  # Boksen fra Namsos 29. august forkorter mellomnavnet. De andre boksene skriver Jan Erik.
+  Jan E. Halkjelsvik: Jan Erik Halkjelsvik
+readings:
+  - matchId: 1987-05-02-aalesunds-fk-strindheim
+    issueId: "2bd7b33e0ee8a791f6a536774826483d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870507_105_103_1
+    issued: 1987-05-07
+    page: 10
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1100
+    referee: Kjell Spanne
+    refereeClub: Vard
+    events:
+      - { minute: 26, type: goal, team: home, player: Rune Ulvestad }
+      - { minute: 67, type: goal, team: away, player: Kjell Engesvik }
+      - { minute: 81, type: goal, team: away, player: Per Jørgensen }
+      - { type: yellow_card, team: home, player: Olav Aarø }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Tore Kristoffersen, Eivind Syversen, Olav Aarø, Tore Brogstad, Frank Austdal, Morten Kristiansen, Rune Ulvestad, Erling Ytterland, Arild Holm, Steinar Henden]
+        substitutes:
+          - { player: Lasse Bjerknes, minute: 73, replaced: Erling Ytterland }
+          - { player: Einar Arne Roth, minute: 67, replaced: Steinar Henden }
+    note: >-
+      Kampen ble utsatt fra lørdag 2. mai. Resultatlista 4. mai har «Aalesund–Strindheim … ons»,
+      og referatet står torsdag 7. mai. Arkivet dater kampen 2. mai.
+  - matchId: 1987-05-09-eik-tonsberg-aalesunds-fk
+    issueId: "a0c83678edbfb6de6a206fef450d6d1a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870511_105_106_1
+    issued: 1987-05-11
+    page: 11
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Tønsberg grasbane
+    attendance: 1000
+    referee: Jan Erik Olsen
+    refereeClub: Drammen
+    events:
+      - { minute: 9, type: goal, team: home, player: Tommy Kristiansen }
+      - { minute: 29, type: goal, team: away, player: Arild Holm }
+      - { minute: 56, type: goal, team: away, player: Steinar Henden }
+      - { minute: 63, type: goal, team: home, player: Geir Johansen }
+      - { type: yellow_card, team: away, player: Sture Fladmark }
+    lineups:
+      - team: away
+        starters: [Finn Saltskår, Tore Kristoffersen, Eivind Syversen, Olav Aarø, Tore Brogstad, Erling Ytterland, Morten Kristiansen, Frank Austdal, Arild Holm, Steinar Henden, Rune Ulvestad]
+        substitutes:
+          - { player: Sture Fladmark, minute: 65, replaced: Tore Brogstad }
+          - { player: Lars J. Bjerknes, minute: 74, replaced: Steinar Henden }
+    note: >-
+      Boksen gir «4–3 på straffespark» etter 2–2, altså til Eik.
+  - matchId: 1987-05-16-aalesunds-fk-hodd
+    issueId: "59db49dfb521c0992e909089ecc89dda"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870518_105_112_1
+    issued: 1987-05-18
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2500
+    referee: Oddbjørn Aam
+    refereeClub: Åmdal
+    events:
+      - { minute: 48, type: goal, team: home, player: Steinar Henden }
+      - { minute: 53, type: goal, team: home, player: Arild Holm }
+      - { type: yellow_card, team: away, player: Per Rune Tødenes }
+      - { type: yellow_card, team: home, player: Steinar Henden }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Olav Aarø, Tore Brogstad, Frank Austdal, Morten Kristiansen, Rune Ulvestad, Erling Ytterland, Arild Holm, Steinar Henden]
+        substitutes:
+          - { player: Einar Arne Roth, minute: 82, replaced: Erling Ytterland }
+    note: >-
+      Laget står bare med etternavn. Fornavnene er tatt fra de andre boksene i 1987. Hødds lag
+      står også bare med etternavn og føres ikke.
+  - matchId: 1987-05-20-sunndal-aalesunds-fk
+    issueId: "c2836732303d97e4b6bd176637b190df"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870521_105_115_1
+    issued: 1987-05-21
+    page: 9
+    printed: { home: 0, away: 0 }
+    venue: Sande stadion
+    attendance: 700
+    referee: Stig Eriksen
+    refereeClub: Steinkjer
+    events:
+      - { type: yellow_card, team: home, player: Edmund Kammen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Olav Aarø, Tore Brogstad, Einar Arne Roth, Morten Kristiansen, Frank Austdal, Arild Holm, Steinar Henden, Rune Ulvestad]
+    note: >-
+      Boksen gir «Straffekonk. 3–4» etter 0–0, altså til AaFK. Laget står bare med etternavn.
+      Fornavnene er tatt fra de andre boksene i 1987.
+  - matchId: 1987-05-23-aalesunds-fk-namsos
+    issueId: "d293888256c42af8ec8b06ba3c92a3c8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870525_105_118_1
+    issued: 1987-05-25
+    page: 9
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1500
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { type: yellow_card, team: away, player: Leif Nordli }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Olav Aarø, Tore Brogstad, Sture Fladmark, Morten Kristiansen, Rune Ulvestad, Frank Austdal, Steinar Henden, Arild Holm]
+        substitutes:
+          - { player: Lasse Bjerknes, minute: 46, replaced: Tore Kristoffersen }
+          - { player: Flemming Dyrkorn, minute: 75, replaced: Steinar Henden }
+    note: >-
+      Boksen gir «0–0/3–1 på straffekonkurranse», altså til AaFK. Innbytteren står i parentes
+      etter komma, «Tore Kristoffersen, (Lasse Bjerknes 46. min.)», og er ført inn for ham.
+  - matchId: 1987-06-08-strommen-aalesunds-fk
+    issueId: "d9c1436f9cb53c7a6f04c62d0a1e3267"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870609_105_129_1
+    issued: 1987-06-09
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Strømmen stadion
+    attendance: 586
+    referee: Bjørn Kronborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 17, type: goal, team: away, player: Rune Ulvestad }
+      - { minute: 47, type: goal, team: home, player: Ole Martin Rundtom }
+      - { minute: 69, type: goal, team: home, player: Tore Kallstad }
+      - { minute: 71, type: goal, team: home, player: Ole Martin Rundtom }
+      - { minute: 76, type: goal, team: away, player: Einar Arne Roth }
+      - { type: yellow_card, team: home, player: Bjørnar Erlandsen }
+      - { type: yellow_card, team: away, player: Olav Aarø }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Frank Austdal, Eivind Syversen, Olav Aarø, Jarle Ødegård, Tore Brogstad, Sture Fladmark, Morten Kristiansen, Arild Holm, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Tore Kristoffersen, minute: 71, replaced: Jarle Ødegård }
+          - { player: Steinar Henden, minute: 80, replaced: Arild Holm }
+  - matchId: 1987-06-13-aalesunds-fk-bodo-glimt
+    issueId: "1de2180cf1f22253bd3861c56affb691"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870615_105_134_1
+    issued: 1987-06-15
+    page: 11
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1275
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 43, type: goal, team: home, player: Rune Ulvestad }
+      - { minute: 48, type: goal, team: away, player: Lars Helbostad }
+      - { minute: 62, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 78, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 89, type: penalty_goal, team: away, player: Jahn Ivar Jakobsen }
+      - { type: yellow_card, team: away, player: Ivar Pedersen }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Jarle Ødegård, Eivind Syversen, Olav Aarø, Tore Brogstad, Frank Austdal, Morten Kristiansen, Sture Fladmark, Erling Ytterland, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Steinar Henden, minute: 84, replaced: Einar Arne Roth }
+  - matchId: 1987-06-20-orn-horten-aalesunds-fk
+    issueId: "7dc49be71c3eb9325e0915e16d33ad6d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870622_105_140_1
+    issued: 1987-06-22
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Lystlunden
+    attendance: 400
+    referee: Torodd Presberg
+    refereeClub: Strømsgodset
+    events:
+      - { minute: 1, type: goal, team: home, player: Morten Kihle }
+      - { minute: 11, type: own_goal, team: away }
+      - { minute: 45, type: penalty_goal, team: away, player: Rune Ulvestad }
+      - { minute: 60, type: goal, team: home, player: Terje Børstad }
+      - { minute: 75, type: goal, team: home, player: Terje Børstad }
+      - { type: yellow_card, team: home, player: Morten Kihle }
+      - { type: yellow_card, team: away, player: Morten Kristiansen }
+      - { type: yellow_card, team: away, player: Olav Aarø }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Jarle Ødegård, Eivind Syversen, Olav Aarø, Tore Brogstad, Frank Austdal, Morten Kristiansen, Sture Fladmark, Erling Ytterland, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Tore Kristoffersen, minute: 82, replaced: Frank Austdal }
+          - { player: Steinar Henden, minute: 82, replaced: Erling Ytterland }
+    note: >-
+      Målet til 1–1 står som «selvmål» uten navn på spilleren.
+  - matchId: 1987-06-27-mjolner-aalesunds-fk
+    issueId: "173b3fc2bd1ecb12063748741fc40339"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870629_105_146_1
+    issued: 1987-06-29
+    page: 9
+    printed: { home: 0, away: 0 }
+    venue: Narvik stadion
+    attendance: 811
+    referee: Frank Aase
+    refereeClub: Høken
+    events:
+      - { type: yellow_card, team: home, player: Nils Olav Markussen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Frank Austdal, Morten Kristiansen, Olav Aarø, Erling Ytterland, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 82, replaced: Erling Ytterland }
+    note: >-
+      Boksen gir «Mjølner vant 3–0 på straffespark» etter 0–0.
+  - matchId: 1987-07-04-aalesunds-fk-skeid
+    issueId: "91e3e0997c6aedf1050ac04276e2f43b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870706_105_152_1
+    issued: 1987-07-06
+    page: 9
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1010
+    referee: Carl Helge Hana
+    refereeClub: KFUM Stavanger
+    events:
+      - { minute: 12, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 38, type: goal, team: away, player: Terje Martinsen }
+      - { minute: 89, type: goal, team: home, player: Morten Kristiansen }
+      - { type: yellow_card, team: home, player: Rune Ulvestad }
+      - { type: yellow_card, team: away, player: Terje Olsen }
+      - { type: yellow_card, team: away, player: Arild Eriksen }
+      - { type: yellow_card, team: away, player: Erik Skrettingland }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Erling Ytterland, Morten Kristiansen, Olav Aarø, Frank Austdal, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Lasse Bjerknes, minute: 66, replaced: Erling Ytterland }
+          - { player: Flemming Dyrkorn, minute: 83, replaced: Einar Arne Roth }
+  - matchId: 1987-07-12-lyn-aalesunds-fk
+    issueId: "6101e19b41c49dad455d6c5022ab0452"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870713_105_158_1
+    issued: 1987-07-13
+    page: 11
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 3, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 421
+    referee: Tor Møien
+    refereeClub: Lillestrøm
+    events:
+      - { minute: 17, type: goal, team: home, player: Stein Gran }
+      - { minute: 27, type: goal, team: home, player: Tor Vikenes }
+      - { minute: 36, type: own_goal, team: home }
+      - { minute: 57, type: goal, team: away, player: Morten Kristiansen }
+      - { minute: 62, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 84, type: goal, team: home, player: Atle Ulrichsen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Frank Austdal, Morten Kristaiansen, Olav Aarø, Lars Johan Bjerknes, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Erling Ytterland, minute: 46, replaced: Jan Erik Halkjelsvik }
+          - { player: Flemming Dyrkorn, minute: 50, replaced: Lars Johan Bjerknes }
+    note: >-
+      Pausestillingen er trykt «(3–09», en trykkfeil for 3–0: tre mål før pause står i målrekka.
+      Målet til 3–0 står som «selvmål» uten navn på spilleren.
+  - matchId: 1987-07-18-strindheim-aalesunds-fk
+    issueId: "28683d60555f9d1b7e0ea536476f00f4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870720_105_164_1
+    issued: 1987-07-20
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal stadion
+    attendance: 179
+    referee: Ragnar Wist
+    refereeClub: Nessegutten
+    events:
+      - { minute: 36, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 74, type: goal, team: home, player: Håkon Jørgensen }
+      - { type: yellow_card, team: away, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Tor Leinseth }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Tore Brogstad, Frank Austdal, Morten Kristiansen, Olav Aarø, Erling Ytterland, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Lasse Bjerknes, minute: 83, replaced: Erling Ytterland }
+    note: >-
+      Boksen gir «Straffekonk.: 5–4» etter 1–1, altså til Strindheim.
+  - matchId: 1987-08-08-aalesunds-fk-eik-tonsberg
+    issueId: "28686ff67049c609536e7302d0c0b6a6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870810_105_182_1
+    issued: 1987-08-10
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1400
+    referee: Geir Grindheim
+    refereeClub: Djerv 1919
+    events:
+      - { minute: 34, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 53, type: goal, team: away, player: Geir Johansen }
+      - { minute: 65, type: own_goal, team: away, player: Eivind Syversen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Olav Aarø, Frank Austdal, Erling Ytterland, Sture Fladmark, Morten Kristiansen, Tore Brogstad, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Lasse Bjerknes, minute: 77, replaced: Tore Brogstad }
+          - { player: Arild Holm, minute: 73, replaced: Einar Arne Roth }
+    note: >-
+      Boksen skriver bare «selvmål» ved 1–2. Referatet under boksen sier at det var Eivind Syversens.
+  - matchId: 1987-08-15-hodd-aalesunds-fk
+    issueId: "0601a4c14af124bcea1aa1a3f2d7c71f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870817_105_188_1
+    issued: 1987-08-17
+    page: 11
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 1500
+    referee: Rolf Madsen
+    refereeClub: Clausenengen
+    events:
+      - { minute: 1, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 52, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 80, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 84, type: goal, team: away, player: Morten Kristiansen }
+      - { minute: 87, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: John Åge Sundal }
+    lineups:
+      - team: home
+        starters: [Bård Ringstad, Oddvin Kragseth, Audun Wingsternes, Geir Sundal, John Åge Sundal, Einar Warholm, Otto Sundgot, Geir Holstad, Per Ivar Roald, Jan Arild Roppen, Einar Magne Skeide]
+        substitutes:
+          - { player: Ronny Myklebust, minute: 62, replaced: Geir Sundal }
+          - { player: Trond Moldskred, minute: 72, replaced: John Åge Sundal }
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Frank Austdal, Tore Brogstad, Morten Kristiansen, Olav Aarø, Lasse Bjerknes, Einar Arne Roth, Arild Holm]
+        substitutes:
+          - { player: Erling Ytterland, minute: 82, replaced: Tore Brogstad }
+          - { player: Flemming Dyrkorn, minute: 85, replaced: Morten Kristiansen }
+  - matchId: 1987-08-22-aalesunds-fk-sunndal
+    issueId: "ee3891e11e34c5558e2a6b6d0db69889"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870824_105_194_1
+    issued: 1987-08-24
+    page: 9
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 800
+    referee: Hans Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 37, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 64, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 74, type: goal, team: home, player: Lasse Bjerknes }
+      - { type: yellow_card, team: away, player: Gunnar Furu }
+      - { type: yellow_card, team: away, player: Willy Nikolaisen }
+      - { type: yellow_card, team: away, player: Jostein Sæter }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Sture Fladmark, Lasse Bjerknes, Morten Kristiansen, Olav Aarø, Tore Brogstad, Arild Holm, Einar Arne Roth]
+        substitutes:
+          - { player: Erling Ytterland, minute: 79, replaced: Arild Holm }
+          - { player: Petter Hagen, minute: 83, replaced: Einar Arne Roth }
+  - matchId: 1987-08-29-namsos-aalesunds-fk
+    issueId: "d5a8e3c957aa9acb366340f54ef2d205"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870831_105_200_1
+    issued: 1987-08-31
+    page: 11
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kleppen stadion
+    attendance: 848
+    referee: Terje Wist
+    refereeClub: Nessegutten
+    events:
+      - { minute: 26, type: goal, team: home, player: Bjørn Berg }
+      - { minute: 45, type: goal, team: home, player: Håvard Moen }
+      - { minute: 49, type: goal, team: home, player: Per Ivar Fornes }
+      - { minute: 55, type: goal, team: home, player: Håvard Moen }
+      - { minute: 64, type: goal, team: away, player: Lars J. Bjerknes }
+      - { minute: 85, type: goal, team: home, player: Bjørn Berg }
+      - { minute: 87, type: goal, team: home, player: Kevan Bird }
+      - { type: yellow_card, team: home, player: Bjørn Berg }
+      - { type: yellow_card, team: home, player: Håvard Moen }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Lars J. Bjerknes }
+    lineups:
+      - team: away
+        starters: [Finn Saltskår, Tore Kristoffersen, Jan E. Halkjelsvik, Eivind Syversen, Sture Fladmark, Lars J. Bjerknes, Olav Aarø, Morten Kristiansen, Arild Holm, Erling Ytterland, Einar Arne Roth]
+        substitutes:
+          - { player: Frank Austdal, minute: 46, replaced: Jan E. Halkjelsvik }
+          - { player: Flemming Dyrkorn, minute: 75, replaced: Arild Holm }
+  - matchId: 1987-09-05-aalesunds-fk-strommen
+    issueId: "1fc0a936768a42b7a1ce64dbe491b54a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870907_105_206_1
+    issued: 1987-09-07
+    page: 11
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 1100
+    referee: Rolf Madsen
+    refereeClub: Clausenengen
+    events:
+      - { minute: 12, type: penalty_goal, team: home, player: Einar Arne Roth }
+      - { minute: 50, type: goal, team: home, player: Morten Kristiansen }
+      - { minute: 52, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 85, type: goal, team: home, player: Tore Kristoffersen }
+      - { type: yellow_card, team: away, player: Arne Henrik Vestreng }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Tore Kristoffersen, Eivind Syversen, Jarle Ødegård, Frank Austdal, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 87, replaced: Erling Ytterland }
+  - matchId: 1987-09-12-bodo-glimt-aalesunds-fk
+    issueId: "2b6e3387d771ecdf373f25e3b03b16eb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870914_105_212_1
+    issued: 1987-09-14
+    page: 9
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 2537
+    referee: Terje Singsås
+    refereeClub: Steinkjer
+    events:
+      - { minute: 1, type: goal, team: home, player: Lars Helbostad }
+      - { minute: 68, type: penalty_goal, team: away, player: Einar Arne Roth }
+      - { minute: 77, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 82, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Ole Magnus Hagen }
+      - { type: yellow_card, team: home, player: Ivar Pedersen }
+      - { type: yellow_card, team: away, player: Jarle Ødegård }
+    lineups:
+      - team: away
+        starters: [Finn Saltskår, Tore Kristoffersen, Eivind Syversen, Jarle Ødegård, Frank Austdal, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Olav Aarø, minute: 86, replaced: Tore Brogstad }
+          - { player: Arild Holm, minute: 86, replaced: Einar Arne Roth }
+  - matchId: 1987-09-19-aalesunds-fk-orn-horten
+    issueId: "8e3ef7ac1e0ea02dc903cf914782a0c2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870921_105_218_1
+    issued: 1987-09-21
+    page: 9
+    printed: { home: 4, away: 3 }
+    halfTime: { home: 4, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1300
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 13, type: penalty_goal, team: home, player: Einar Arne Roth }
+      - { minute: 14, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 18, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 28, type: goal, team: home, player: Morten Kristiansen }
+      - { minute: 52, type: goal, team: away, player: Robert Pedersen }
+      - { minute: 63, type: goal, team: away, player: Ronny Madsen }
+      - { minute: 85, type: goal, team: away, player: Terje Børstad }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Morten Kristiansen }
+      - { type: yellow_card, team: home, player: Olav Aarø }
+      - { type: yellow_card, team: away, player: Morten Kihle }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Sture Fladmark, Eivind Syversen, Jarle Ødegård, Frank Austdal, Lasse Bjerknes, Morten Kristiansen, Olav Aarø, Tore Brogstad, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Arild Holm, minute: 70, replaced: Lasse Bjerknes }
+          - { player: Steinar Henden, minute: 85, replaced: Erling Ytterland }
+  - matchId: 1987-09-26-aalesunds-fk-mjolner
+    issueId: "9e6eb5fecf60c5d0920c1a96f8429066"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870928_105_224_1
+    issued: 1987-09-28
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 74, type: goal, team: home, player: Einar Arne Roth }
+      - { type: yellow_card, team: away, player: Ivar Morten Normark }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Tore Kristoffersen, Eivind Syversen, Jarle Ødegård, Frank Austdal, Lasse Bjerknes, Sture Fladmark, Olav Aarø, Tore Brogstad, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Arild Holm, minute: 50, replaced: Tore Brogstad }
+  - matchId: 1987-10-04-skeid-aalesunds-fk
+    issueId: "2d44e64fabd53d0e3737bbf952c39bef"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19871005_105_230_1
+    issued: 1987-10-05
+    page: 10
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Voldsløkka matchbane
+    attendance: 194
+    referee: Bjørn Krohnborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 45, type: goal, team: home, player: Kai Jørgensen }
+      - { minute: 64, type: goal, team: home, player: Reidar Brusgård }
+      - { minute: 82, type: goal, team: away, player: Arild Holm }
+      - { minute: 83, type: goal, team: away, player: Flemming Dyrkorn }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+      - { type: red_card, team: home, player: Rolf Larsen }
+    lineups:
+      - team: away
+        starters: [Finn Saltskår, Tore Kristoffersen, Eivind Syversen, Jarle Ødegård, Frank Austdal, Lasse Bjerknes, Olav Aarø, Morten Kristiansen, Sture Fladmark, Einar Arne Roth, Tore Brogstad]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 75, replaced: Olav Aarø }
+          - { player: Arild Holm, minute: 46, replaced: Sture Fladmark }
+    note: >-
+      Boksen gir «9–8 på straffekonkurranse» etter 2–2, altså til Skeid. Dommeren står som
+      Bjørn Krohnborg. Boksen fra Strømmen 8. juni skriver Kronborg.
+  - matchId: 1987-10-10-aalesunds-fk-lyn
+    issueId: "fe9547763260e3823e43f5b564fce04c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19871012_105_236_1
+    issued: 1987-10-12
+    page: 10
+    printed: { home: 4, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 600
+    referee: Carl Helge Hana
+    refereeClub: KFUM-kam. Stavanger
+    events:
+      - { minute: 7, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 32, type: goal, team: away, player: Stein Gran }
+      - { minute: 43, type: goal, team: away, player: Stein Gran }
+      - { minute: 60, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 72, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 75, type: goal, team: away, player: Simen Agdestein }
+      - { minute: 84, type: goal, team: home, player: Olav Aarø }
+      - { type: yellow_card, team: away, player: Stein Gran }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Tore Kristoffersen, Jarle Ødegård, Eivind Syversen, Tore Brogstad, Lasse Bjerknes, Olav Aarø, Morten Kristiansen, Petter Hagen, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Frank Austdal, minute: 46, replaced: Tore Kristoffersen }
+          - { player: Sture Fladmark, minute: 60, replaced: Tore Brogstad }
