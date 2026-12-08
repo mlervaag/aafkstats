@@ -1,0 +1,50 @@
+id: 1965-05-09-nord-gossen-aalesunds-fk
+date: 1965-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: nord-gossen
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 8
+  halfTimeScore: 5
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/472a9e4a4d5747dc716acf740255bd44?page=5
+    date: 1965-05-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/472a9e4a4d5747dc716acf740255bd44?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 10.5.1965 s. 6 av en assistent 8. desember 2026. Referatet omtaler «3. divisjonskampen på Aukra søndag», altså 9. mai, på Sør-Gossen-banen, og overskriften sier at Ålesund vant 8–0 etter 5–0 ved pause. Avisa oppgir «et par hundre tilskuere». Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–Nord-Gossen 8–0 som bortekamp i 3. divisjon avd. Møre, som andre kamp i rekken.

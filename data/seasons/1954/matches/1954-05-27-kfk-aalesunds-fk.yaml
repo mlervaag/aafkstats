@@ -1,0 +1,48 @@
+id: 1954-05-27-kfk-aalesunds-fk
+date: 1954-05-27
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/4b1e15bdb03aefe4169db1ec6c0c0267?page=1
+    date: 1954-05-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b1e15bdb03aefe4169db1ec6c0c0267?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 28.5.1954 s. 2 av en assistent 8. desember 2026. Referatet, i fredagsavisa, omtaler det Ålesund presterte «i går» mot KFK, altså torsdag 27. mai (Kristi himmelfartsdag), og sier at KFK vant 2–0. Dommer var Guldal fra CFK. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1954 (s. 14) fører ÅFK–KFK 0–2 som bortekamp under «1. divisjon».

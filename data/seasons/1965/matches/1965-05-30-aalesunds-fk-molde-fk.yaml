@@ -1,0 +1,52 @@
+id: 1965-05-30-aalesunds-fk-molde-fk
+date: 1965-05-30
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: molde-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+referee: Per Weiseth
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/b9bee550e90649e358191d6b7bb3b981?page=6
+    date: 1965-05-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b9bee550e90649e358191d6b7bb3b981?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 31.5.1965 s. 7 av en assistent 8. desember 2026. Referatet sier at publikum forlot Aksla stadion skuffet etter seriekampen mellom Molde FK og Ålesund FK, og omtaler «gårdagens spilletaktikk for hjemmelaget», altså søndag 30. mai. Overskriften sier at Molde vant 2–0. Avisa oppgir «nær på 1000» tilskuere og Per Weiseth fra Nordlandet som dommer. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–Molde 0–2 som hjemmekamp i 3. divisjon avd. Møre.

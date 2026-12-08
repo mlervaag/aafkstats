@@ -66,7 +66,9 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(stale).toHaveLength(17);
     expect(stale.every((entry) => entry.review.validity === "requires_revalidation")).toBe(true);
     expect(stale.every((entry) => entry.review.sourceCoordinateAtReview?.season !== entry.currentCoordinate.season)).toBe(true);
-    expect(report.closureQueue.bySelection.pilot.requiresRevalidation).toHaveLength(17);
+    // Åtte av de sytten gjelder 1965-bladets linjer for 1954, som nå er koblet
+    // til kamper datert fra Tidens Krav. Da står de ikke lenger i køen.
+    expect(report.closureQueue.bySelection.pilot.requiresRevalidation).toHaveLength(9);
 
     const wave2 = report.entries.filter((entry) => entry.selection === "wave2");
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1945 && entry.currentCoordinate.season <= 1954)).toHaveLength(67);
@@ -74,6 +76,6 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1965 && entry.currentCoordinate.season <= 1974)).toHaveLength(16);
     // Tidligere ukoblede Wave 2-påstander som nå er koblet til kanoniske kamper
     // skal ikke bli liggende i review-køen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(108);
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(83);
   }, 120_000);
 });

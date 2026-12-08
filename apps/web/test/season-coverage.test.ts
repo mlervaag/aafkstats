@@ -111,8 +111,9 @@ describe("hele sesongen, ikke bare serien", () => {
     expect(coverage.status).toBe("complete");
   });
 
+  // 1954 fikk seriekamper fra Tidens Krav i 2026; 1951 har fortsatt ingen seriekamper i arkivet.
   it("svarer unknown, ikke partial, for et år uten seriesesong i arkivet", () => {
-    const coverage = loadSeasonCoverage(1954)!;
+    const coverage = loadSeasonCoverage(1951)!;
     expect(coverage.status).toBe("unknown");
     expect(coverage.blocker).toBe("no_league_season");
   });
