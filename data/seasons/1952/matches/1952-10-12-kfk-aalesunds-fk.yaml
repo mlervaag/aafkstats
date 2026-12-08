@@ -1,0 +1,48 @@
+id: 1952-10-12-kfk-aalesunds-fk
+date: 1952-10-12
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/133338b6e203f4cfcf137e1c75310fb8?page=1
+    date: 1952-10-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/133338b6e203f4cfcf137e1c75310fb8?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 13.10.1952 s. 2 av en assistent 8. desember 2026. Referatet sier at KFK og Ålesund delte poengene i landsdelsseriekampen «i går», søndag 12. oktober, og resultatspalten på samme side fører KFK–Ålesund 1–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1952 (s. 13) fører ÅFK–KFK 1–1 som bortekamp under «1. divisjon».

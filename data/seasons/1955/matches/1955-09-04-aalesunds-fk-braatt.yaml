@@ -1,0 +1,48 @@
+id: 1955-09-04-aalesunds-fk-braatt
+date: 1955-09-04
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1955
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: braatt
+  score: 3
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/42e04717e0b2d6f1c0b8777270877a6c?page=1
+    date: 1955-09-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/42e04717e0b2d6f1c0b8777270877a6c?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 5.9.1955 s. 2 av en assistent 8. desember 2026. Overskriften sier at Braatt vant 3–2 over Ålesund «i går», søndag 4. september, og referatet er skrevet av avisas korrespondent. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører ÅFK–Braatt 2–3 under «1. division».
