@@ -10,13 +10,67 @@ competition:
 home:
   clubId: djerv-1919
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 1093
+referee: Arild Thorp
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Joe Blochel
+  - minute: 42
+    type: goal
+    team: home
+    player: Georg Undheim
+  - minute: 48
+    type: goal
+    team: away
+    player: Åge Maridal
+  - minute: 70
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Petter Hagen
+  - minute: 72
+    type: goal
+    team: home
+    player: Asbjørn Helgeland
+  - minute: 72
+    type: substitution
+    team: away
+    player: Per Arne Aase
+    playerOff: Tore Brogstad
+  - minute: 85
+    type: goal
+    team: home
+    player: Asbjørn Helgeland
+  - minute: 88
+    type: goal
+    team: away
+    player: Frank Austdal
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Ingolf Røren
+      - Roger Hauknes
+      - Sture Fladmark
+      - Petter Hagen
+      - Åge Maridal
+      - Frank Austdal
+    subs:
+      - Per Arne Aase
+      - Ernie Rekdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9c0f26d600cf102e2a3d3e33d25b716b?page=13
@@ -40,6 +94,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c0f26d600cf102e2a3d3e33d25b716b?page=13
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1989-08-21, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19890821-9c0f26d600cf102e2a3d3e33d25b716b
+    page: "14"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +119,3 @@ aliases:
   fotball-no: "99092"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19890821-9c0f26d600cf102e2a3d3e33d25b716b
-    page: "14"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

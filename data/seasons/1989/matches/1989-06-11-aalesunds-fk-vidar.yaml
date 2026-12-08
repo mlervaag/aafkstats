@@ -10,14 +10,55 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: vidar
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1000
+referee: Frode Kvam
+events:
+  - minute: 12
+    type: penalty_goal
+    team: home
+    player: Rune Sunde
+  - minute: 14
+    type: goal
+    team: away
+    player: Svein Trædal
+  - minute: 63
+    type: substitution
+    team: home
+    player: Ingolf Røren
+    playerOff: Petter Hagen
+  - minute: 77
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Robert Vestre
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Tore Brogstad
+      - Roger Hauknes
+      - Sture Fladmark
+      - Petter Hagen
+      - Frank Austdal
+      - Rune Sunde
+    subs:
+      - Flemming Dyrkorn
+      - Ingolf Røren
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/982d028a4c3fcf46b27c1fcd4475612b?page=14
+    date: 1989-06-12
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83052&underside=kamper
@@ -32,6 +73,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99038.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/982d028a4c3fcf46b27c1fcd4475612b?page=14
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-06-12, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
