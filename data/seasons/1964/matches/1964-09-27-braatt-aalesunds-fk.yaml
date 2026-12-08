@@ -1,0 +1,48 @@
+id: 1964-09-27-braatt-aalesunds-fk
+date: 1964-09-27
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: braatt
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/8b2057d8da098e04b68fae9041f402e3?page=7
+    date: 1964-09-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b2057d8da098e04b68fae9041f402e3?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 28.9.1964 s. 8 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 5–0 over Braatt «på Gressbanen i går ettermiddag», søndag 27. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører ÅFK–Braatt 5–0 som bortekamp under «Seriekamper».

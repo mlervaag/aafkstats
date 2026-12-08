@@ -1,0 +1,50 @@
+id: 1955-05-07-aalesunds-fk-langevag
+date: 1955-05-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1955
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 2
+  halfTimeScore: 2
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/886094421be836d0208adac26833d095?page=1
+    date: 1955-05-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/886094421be836d0208adac26833d095?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 9.5.1955 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund og Langevåg hadde sitt oppgjør «lørdag», altså 7. mai, at Langevåg ledet 2–0 etter første omgang, og at Ålesund utliknet i andre omgang. Resultatspalten og tippelista på s. 1 fører kampen som Ålesund–Langevåg 2–2. Høstkampen 15.8.1954 gikk på Langevåg, så vårkampen var Ålesunds hjemmekamp. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører ÅFK–Langevåg 2–2 under «1. division», med stjerne for bortekamp. Tidens Krav fører Ålesund som hjemmelag.

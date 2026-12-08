@@ -1,0 +1,48 @@
+id: 1965-05-23-kfk-aalesunds-fk
+date: 1965-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/30be618467a96b7a810e0bbddd3b138f?page=5
+    date: 1965-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/30be618467a96b7a810e0bbddd3b138f?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 24.5.1965 s. 6 av en assistent 8. desember 2026. Referatet omtaler seriekampen mellom K.F.K. og Å.F.K. «på gressbanen i går», søndag 23. mai, og sier at sluttresultatet ble 4–5. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–KFK 5–4 som bortekamp i 3. divisjon avd. Møre, som fjerde kamp i rekken.

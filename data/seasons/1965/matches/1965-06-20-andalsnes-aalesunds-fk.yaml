@@ -1,0 +1,50 @@
+id: 1965-06-20-andalsnes-aalesunds-fk
+date: 1965-06-20
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: andalsnes
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/56c0208a3b65d66866eca5b42c37c8af?page=5
+    date: 1965-06-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/56c0208a3b65d66866eca5b42c37c8af?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 21.6.1965 s. 6 av en assistent 8. desember 2026. Referatet sier at Åndalsnes I.F. møtte Ålesund FK til 3. divisjonskamp «på Åndalsnes i går», søndag 20. juni, og at Ålesund avgjorde etter 1–1 ved pause. Overskriften sier at Ålesund vant 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–Åndalsnes 2–1 som bortekamp i 3. divisjon avd. Møre.

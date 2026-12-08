@@ -1,0 +1,50 @@
+id: 1954-10-17-kfk-aalesunds-fk
+date: 1954-10-17
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+referee: Nils Henriksen
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/2d218ef3374d5a771a0f06c63c94f23a?page=1
+    date: 1954-10-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d218ef3374d5a771a0f06c63c94f23a?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 18.10.1954 s. 2 av en assistent 8. desember 2026. Referatet har undertittelen «Fortjent 2–0 seier over Ålesund i går», altså søndag 17. oktober, og dommer var Nils Henriksen fra Idrettslaget Goma. Resultatspalten på samme side fører KFK–Ålesund 2–0 med KFK som hjemmelag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1954 (s. 14) fører ÅFK–KFK 0–2 under «1. divisjon», uten stjerne for bortekamp. Tidens Krav fører KFK som hjemmelag.
