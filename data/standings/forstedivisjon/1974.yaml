@@ -30,7 +30,7 @@ table:
     wins: 7
     draws: 8
     losses: 3
-    goalsFor: 31
+    goalsFor: 33
     goalsAgainst: 15
     points: 22
     outcome: none
@@ -64,7 +64,7 @@ table:
     draws: 5
     losses: 8
     goalsFor: 17
-    goalsAgainst: 21
+    goalsAgainst: 23
     points: 15
     outcome: none
   - position: 7
@@ -112,10 +112,38 @@ table:
     points: 10
     outcome: relegated
 progression: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cb41ef30b4f688e1164104edab11184?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen i Tidens Krav 7.10.1974 s. 8, lest i faksimile av en assistent
+      8. desember 2026. Avisen gir kamper, mål og poeng for alle ti lagene, ikke
+      seire, uavgjorte og tap. Lyn står med 33–15 og Aalesund med 17–23. Siste runde
+      står over tabellen: Eidsvoll T–Clausenengen 1–1, Frigg–Henning 3–2,
+      Moss–Lillestrøm 0–4, Steinkjer–Hødd 3–0 og Aalesund–Lyn 1–1.
+  - providerId: rsssf
+    url: https://www.rsssf.no/1974/Second.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Kamper, mål og poeng er de samme som i Tidens Krav
+      for alle ti lagene. RSSSF skriver at NFFs tabell har Lyn med 31–15 og
+      Aalesund med 17–21. Seire, uavgjorte og tap er de samme som i kretsens
+      årsrapport.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1974
     page: "14"
-    fields:
-      - table
+    fields: []
+    note: >
+      Årsrapporten har Lyn med 31–15 og Aalesund med 17–21, samme tall som RSSSF
+      oppgir for NFFs tabell. Tidens Krav og RSSSF har 33–15 og 17–23, og radene er
+      rettet til dem i desember 2026. Hvilken kamp de to målene skiller på, er ikke
+      funnet. De andre åtte radene stemmer.
 note: >
-  2. divisjon avdeling B 1974. Sunnmøre Fotballkrets (side 14 i rapporten) er primærkilde.
+  2. divisjon avdeling B 1974. Tidens Krav og RSSSF er enige om alle ti radene.
+  Kretsens årsrapport følger NFFs tabell, som har to mål mindre for Lyn og mot
+  Aalesund.
