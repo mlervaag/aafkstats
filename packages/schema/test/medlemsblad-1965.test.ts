@@ -28,8 +28,10 @@ describe("Medlemsblad 1965 (Vol. 16 nr. 1–6)", () => {
 
     // Manglende dato betyr «ikke oppfinn dato», ikke «ikke koble til kjent kamp».
     // Seriekampene med Nord-Gossen, KFK, Molde, CFK og Åndalsnes fikk dato fra Tidens Krav i 2026.
+    // Serieåpningen mot Herd sto på 23. mai etter en OCR-kobling, men den dagen var ÅFK i
+    // Kristiansund; Tidens Krav plasserer den på Aksla 2. mai.
     expect(koblet.map((r) => [r.round, r.matchId])).toEqual([
-      [null, "1965-05-23-aalesunds-fk-herd"],
+      [null, "1965-05-02-aalesunds-fk-herd"],
       [null, "1965-05-09-nord-gossen-aalesunds-fk"],
       [null, "1965-05-17-aalesunds-fk-langevag"],
       [null, "1965-05-23-kfk-aalesunds-fk"],

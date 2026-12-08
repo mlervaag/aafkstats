@@ -120,6 +120,13 @@ describe("klubbnavn", () => {
     expect(alias("Lyn Oslo")).toBe("Lyn");
   });
 
+  // Sidene fra 1970-tallet skriver «Vard». Uten koblingen fikk klubben en egen
+  // fil ved siden av vard-haugesund, og tabellene 1973 og 1975 pekte dit.
+  it("fører den korte og den lange skrivemåten til samme klubb", () => {
+    expect(alias("Vard")).toBe(alias("Vard Haugesund"));
+    expect(alias("Odd")).toBe(alias("Odd Grenland"));
+  });
+
   it("lar ukjente navn stå urørt, så nye motstandere blir nye klubber", () => {
     expect(alias("Brattvåg")).toBe("Brattvåg");
   });

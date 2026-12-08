@@ -1,0 +1,57 @@
+id: 1965-05-02-aalesunds-fk-herd
+date: 1965-05-02
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: herd
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/9f6a99d642d437eef8edc25185f27730?page=11
+    date: 1965-05-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f6a99d642d437eef8edc25185f27730?page=11
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 3.5.1965 s. 12 av en assistent 8. desember 2026. Referatet omtaler kampen mellom Ålesund og Herd «på Aksla stadion i går», søndag 2. mai, og kaller den serieåpningen. Resultatlisten for 3. divisjon på samme side fører «Ålesund — Herd 1—1». Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: "1965-05-23"
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, fra en OCR-kobling mot Sunnmørsposten 24.5.1965 s. 2 i august 2026. Faksimilen ble ikke lest av et menneske, og avisen er stengt uten innlogging.
+      - value: "1965-05-02"
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 3.5.1965 s. 12, lest i faksimile: Ålesund–Herd 1–1 «på Aksla stadion i går» i serieåpningen."
+    resolved: true
+    chosen: "1965-05-02"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: 23. mai spilte ÅFK 5–4 mot KFK i Kristiansund, og Herd spilte 1–1 mot CFK på Aksla (Tidens Krav 24.5.1965 s. 6). Treffet i Sunnmørsposten gjelder trolig den kampen. Medlemsbladet 1965 s. 45 fører Herd-kampen først i serien, og Tidens Krav 3.5.1965 kaller den serieåpningen.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+note: "Tidens Krav 3.5.1965 s. 12: serieåpningen i 3. divisjon på Aksla stadion søndag 2. mai 1965, 1–1 mot Herd."

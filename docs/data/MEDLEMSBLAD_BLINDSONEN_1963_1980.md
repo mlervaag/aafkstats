@@ -199,8 +199,9 @@ oversikten.
 
 Klubben Eidsvold Turn er opprettet. Ligatabellen identifiserer «Vard» som
 klubben fra Haugesund; den nye kampen bruker derfor `vard-haugesund`. Den eldre
-`vard`-identiteten beholdes urørt av preservation-hensyn, men skal ikke brukes
-på nye funn fra disse sesongene.
+`vard`-identiteten er senere slått sammen med `vard-haugesund`, så tabellene for
+1973 og 1975 og NM-kampen i 1977 peker også dit. «Vard» står som skrivemåte i
+klubbfila.
 
 ## 8. Sesongene 1964 og 1976
 
