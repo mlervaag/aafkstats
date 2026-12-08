@@ -16,7 +16,48 @@ away:
   score: 3
   halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 646
+referee: Eirik Heim
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 33
+    type: goal
+    team: away
+    player: Stan Williams
+  - minute: 75
+    type: goal
+    team: away
+    player: Stan Williams
+  - minute: 88
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: Tore Brogstad
+  - minute: 89
+    type: substitution
+    team: away
+    player: Hallgeir Austnes
+    playerOff: Arild Holm
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - John Helge Aam
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Arild Holm
+      - Stan Williams
+      - Sture Fladmark
+      - Tore Brogstad
+      - Steinar Henden
+      - Einar Arne Roth
+    subs:
+      - Hallgeir Austnes
+      - Erling Ytterland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b0182679e0c1b08fd490a19838eba196?page=10
@@ -44,13 +85,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99007"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0182679e0c1b08fd490a19838eba196?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1986-05-05, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860505-b0182679e0c1b08fd490a19838eba196
     page: "11"
@@ -61,5 +102,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 646
-referee: Eirik Heim
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99007"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

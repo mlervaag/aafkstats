@@ -15,8 +15,58 @@ away:
   clubId: sunndal
   score: 2
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 400
+referee: Åge Aadland
+events:
+  - minute: 21
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 23
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 35
+    type: goal
+    team: away
+    player: Ole Sveen
+  - minute: 40
+    type: goal
+    team: away
+    player: Tor Oddvar Torve
+  - minute: 58
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 70
+    type: substitution
+    team: home
+    player: Sture Fladmark
+    playerOff: Stan Williams
+  - minute: 82
+    type: substitution
+    team: home
+    player: Steinar Henden
+    playerOff: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Geir Eidskrem
+      - Øyvind Stensøe
+      - Per Arne Aase
+      - Erling Ytterland
+      - Stan Williams
+      - Eivind Syversen
+      - Tore Brogstad
+      - Arild Holm
+      - Einar Arne Roth
+    subs:
+      - Sture Fladmark
+      - Steinar Henden
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0a29361fb64760822f8730e0a53dcb2f?page=10
@@ -43,13 +93,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99113"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a29361fb64760822f8730e0a53dcb2f?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1986-09-22, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860922-0a29361fb64760822f8730e0a53dcb2f
     page: "11"
@@ -59,4 +111,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 400
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99113"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
