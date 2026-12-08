@@ -16,7 +16,38 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1120
+referee: Egil Nervik
+events:
+  - minute: 67
+    type: goal
+    team: away
+    player: Jarle Myking
+  - minute: 72
+    type: goal
+    team: away
+    player: Elling Kjerstad
+  - minute: 84
+    type: substitution
+    team: away
+    player: Frode Furseth
+    playerOff: Jan Erik Sørnes
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Gunnar Hagen
+      - Jarle Myking
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Stig Kavli
+      - Elling Kjerstad
+    subs:
+      - Frode Furseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/608b2d028cd93494f5b8e29c115808d4?page=8
@@ -44,13 +75,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99038"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/608b2d028cd93494f5b8e29c115808d4?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-05-30, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830530-608b2d028cd93494f5b8e29c115808d4
     page: "9"
@@ -61,5 +92,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1120
-referee: Egil Nervik
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99038"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

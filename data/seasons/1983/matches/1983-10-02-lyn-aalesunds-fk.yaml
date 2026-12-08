@@ -16,7 +16,44 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 41
+referee: Kjell Nordby
+events:
+  - minute: 55
+    type: substitution
+    team: away
+    player: Roger Holand
+    playerOff: Olav Aarø
+  - minute: 73
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 80
+    type: substitution
+    team: away
+    player: Terje Dahl
+    playerOff: Harald Thorsen
+  - minute: 84
+    type: goal
+    team: away
+    player: Roger Holand
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Stig Kavli
+      - Bjørn Andersen
+      - Geir Sandal
+      - Jens Skarbø
+      - Tore Brogstad
+      - Olav Aarø
+      - John Helge Aam
+      - Frode Furseth
+      - Harald Thorsen
+      - Erik Fosse
+    subs:
+      - Roger Holand
+      - Terje Dahl
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8e71c172b2392d84ea74de03f1419011?page=8
@@ -43,13 +80,14 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99125"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8e71c172b2392d84ea74de03f1419011?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - attendance
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-10-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19831003-8e71c172b2392d84ea74de03f1419011
     page: "9"
@@ -59,4 +97,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-referee: Kjell Nordby
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99125"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

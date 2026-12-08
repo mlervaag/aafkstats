@@ -1,5 +1,5 @@
 id: 1983-09-18-mo-il-aalesunds-fk
-date: '1983-09-18'
+date: 1983-09-18
 dateConfidence: exact
 status: played
 competition:
@@ -10,33 +10,81 @@ competition:
 home:
   clubId: mo-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 700
+referee: Terje Klungerbo
+events:
+  - minute: 22
+    type: goal
+    team: home
+    player: Kurt Fjelldal
+  - minute: 46
+    type: substitution
+    team: away
+    player: Geir Sandal
+    playerOff: Olav Aarø
+  - minute: 59
+    type: substitution
+    team: away
+    player: Jens Skarbø
+    playerOff: Tore Brogstad
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Steinar Krøvel
+      - Frode Furseth
+      - Stan Williams
+      - Olav Aarø
+      - Harald Thorsen
+      - Tore Brogstad
+      - Erik Fosse
+      - Roger Holand
+    subs:
+      - Geir Sandal
+      - Jens Skarbø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/34a42c51283423abf061332255bb542b?page=8
+    date: 1983-09-19
 providers:
-- providerId: fotball-no
-  url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
-  retrievedAt: '2026-08-05'
-  fields:
-  - date
-  - status
-  - competition
-  - competition.round
-  - home.clubId
-  - away.clubId
-  - home.score
-  - away.score
-  note: NFF kampnummer 99110.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
+    retrievedAt: 2026-08-05
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: NFF kampnummer 99110.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/34a42c51283423abf061332255bb542b?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-09-19, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases:
-  fotball-no: '99110'
+  fotball-no: "99110"
 manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som
-  åpenbart tilhører andre kamper.
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

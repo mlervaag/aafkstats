@@ -15,8 +15,42 @@ away:
   clubId: strindheim
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 500
+referee: Øyvind Ramberg
+events:
+  - minute: 62
+    type: goal
+    team: away
+    player: Roar Melkvik
+  - minute: 66
+    type: substitution
+    team: home
+    player: Jarle Myking
+    playerOff: Jan Erik Sørnes
+  - minute: 78
+    type: substitution
+    team: home
+    player: Terje Dahl
+    playerOff: Bjørn Andersen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Frode Furseth
+      - Jens Skarbø
+      - Geir Sandal
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Stan Williams
+      - Harald Thorsen
+      - Elling Kjerstad
+    subs:
+      - Terje Dahl
+      - Jarle Myking
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/cd21dffcf03b36b57221b9e968d05eed?page=7
@@ -44,13 +78,14 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99069"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd21dffcf03b36b57221b9e968d05eed?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1983-08-01, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830801-cd21dffcf03b36b57221b9e968d05eed
     page: "8"
@@ -61,5 +96,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
-referee: Øyvind Ramberg
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99069"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

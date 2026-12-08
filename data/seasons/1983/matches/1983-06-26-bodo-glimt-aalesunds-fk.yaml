@@ -20,6 +20,21 @@ neutralVenue: false
 attendance: 686
 referee: Audun Damås
 events: []
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Frode Furseth
+      - Olav Aarø
+      - Jarle Myking
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Roger Holand
+      - Elling Kjerstad
+    subs: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/80c9dc0ffdec3c319e06b8cd69740a73?page=9
@@ -55,6 +70,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Nordlandsposten 1983-06-27, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/80c9dc0ffdec3c319e06b8cd69740a73?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-06-27, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830627-80c9dc0ffdec3c319e06b8cd69740a73
     page: "10"

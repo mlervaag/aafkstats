@@ -10,14 +10,90 @@ competition:
 home:
   clubId: molde-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2100
+referee: Knut Sydtskow
+events:
+  - minute: 28
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 41
+    type: goal
+    team: home
+    player: Jan Berg
+  - minute: 56
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 65
+    type: substitution
+    team: away
+    player: John Helge Aam
+    playerOff: Frode Furseth
+  - minute: 70
+    type: goal
+    team: home
+    player: Jan Berg
+  - minute: 75
+    type: substitution
+    team: away
+    player: Jarle Myking
+    playerOff: Jan Erik Sørnes
+  - minute: 76
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 80
+    type: substitution
+    team: home
+    player: Stig Monsen
+    playerOff: Jan Berg
+  - minute: 88
+    type: goal
+    team: home
+    player: Steinar Henden
+lineups:
+  home:
+    starters:
+      - Inge Bratteteig
+      - Tor G. Hagbø
+      - Ulrich Møller
+      - Bertil Stranden
+      - Per Arne Aase
+      - Einar Sekkeseter
+      - Stein Olav Hestad
+      - Rune Ulvestad
+      - Knut Hallvard Eikrem
+      - Steinar Henden
+      - Jan Berg
+    subs:
+      - Stig Monsen
+  away:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Bjørn Hatlø
+      - Geir Sandal
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Frode Furseth
+      - Jan Erik Sørnes
+      - Stan Williams
+      - Harald Thorsen
+      - Elling Kjerstad
+    subs:
+      - John Helge Aam
+      - Jarle Myking
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9762e781cf5daee08a72b61357dcce84?page=7
+    date: 1983-08-08
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83034&underside=kamper
@@ -36,6 +112,24 @@ providers:
     url: https://www.nb.no/items/6a38c79a97f9b57a9c92cb2be85d753f?page=6
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9762e781cf5daee08a72b61357dcce84?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-08-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19830806-6a38c79a97f9b57a9c92cb2be85d753f
+    page: "7"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +137,3 @@ aliases:
   fotball-no: "99075"
 manual: []
 note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
-sources:
-  - sourceId: sunnmorsposten-19830806-6a38c79a97f9b57a9c92cb2be85d753f
-    page: "7"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

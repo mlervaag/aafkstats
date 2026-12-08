@@ -113,6 +113,10 @@ spillerbørsen og motstanderens i boksen:
   dommer med klubb og gule kort. Den har ikke laguttak. «Ca. 2000 tilskuere» føres som
   `attendanceApprox`. Bortekampene står ofte uten bane, og banen tas da fra referatet.
   Noen kamper har bare et referat uten minutter og er ikke ført.
+- 1983: boksen står ved referatet og gir det samme som i 1982, og i tillegg AaFKs lag med
+  innbytterne i parentes («Jarle Myking (75 min. Erik Fosse)»). Noen bokser gir begge lag.
+  Stjernene etter laget er en vurdering og føres ikke. Kallenavnet «Bobbo» Aam føres som
+  John Helge Aam.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -141,7 +145,7 @@ fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 ka
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
 med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
 32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
-og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 1. divisjon og NM. For Velledalen/Ringen–AaFK
+og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 1. divisjon og NM, og 1983 med alle 24 i 1. divisjon og NM. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

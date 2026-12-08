@@ -15,8 +15,62 @@ away:
   clubId: steinkjer
   score: 5
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Kåre Erlandsen
+events:
+  - minute: 7
+    type: goal
+    team: away
+    player: Jan Ola Ertsås
+  - minute: 26
+    type: substitution
+    team: home
+    player: Jan Erik Sørnes
+    playerOff: Jarle Myking
+  - minute: 46
+    type: goal
+    team: away
+    player: Bjørn Egil Wibe
+  - minute: 51
+    type: goal
+    team: away
+    player: Stein Egil Furuli
+  - minute: 71
+    type: substitution
+    team: home
+    player: Erik Fosse
+    playerOff: Stig Kavli
+  - minute: 77
+    type: goal
+    team: away
+    player: Stein Egil Furuli
+  - minute: 81
+    type: goal
+    team: home
+    player: Stan Williams
+  - minute: 85
+    type: goal
+    team: away
+    player: Joar Vaadal
+lineups:
+  home:
+    starters:
+      - Reidar Roald
+      - Terje Dahl
+      - Bjørn Andersen
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Frode Furseth
+      - Jarle Myking
+      - Tore Brogstad
+      - Stig Kavli
+      - Stan Williams
+      - Roger Holand
+    subs:
+      - Jan Erik Sørnes
+      - Erik Fosse
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/063149e170d64f91c82ce46e5339b974?page=6
@@ -43,13 +97,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99020"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/063149e170d64f91c82ce46e5339b974?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1983-05-13, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830513-063149e170d64f91c82ce46e5339b974
     page: "7"
@@ -59,4 +115,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1000
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99020"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
