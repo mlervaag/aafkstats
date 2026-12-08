@@ -1,0 +1,69 @@
+id: 1964-05-09-aalesunds-fk-hodd
+date: 1964-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: hodd
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/2464994240db852f822fb390c1c98ee1?page=5
+    date: 1964-05-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2464994240db852f822fb390c1c98ee1?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 11.5.1964 s. 6 av en assistent 8. desember 2026. Notisen sier at Hødd og Aalesund spilte 1–1 «i Ålesund lørdag», altså 9. mai. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: "1964-05-10"
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, fra terminlisten i medlemsbladet 1964 s. 20 («10. mai»). Terminlisten sier når kampen var satt opp, ikke når den ble spilt.
+      - value: "1964-05-09"
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 11.5.1964 s. 6, lest i faksimile: Hødd og Aalesund spilte 1–1 «i Ålesund lørdag»."
+    resolved: true
+    chosen: "1964-05-09"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Referatet dagen etter sier hvilken dag kampen ble spilt. Terminlisten sier bare hva som var planlagt.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+    page: "20"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+    note: "Terminlisten (s. 20) satte kampen opp til «10. mai: AFK—Hødd». Den ble spilt dagen før, se konflikten om dato."
+  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+    page: "48"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: "Sesongoversiktens seriekamper (s. 48) fører kampen mot Hødd hjemme med 1–1 sett fra AaFK."
