@@ -47,6 +47,11 @@ const tidensKravSesongForSesong = new Set([
   "1975-09-07-aalesunds-fk-varegg-fotball-men", "1975-09-28-florvag-aalesunds-fk", "1976-10-23-nessegutten-aalesunds-fk",
 ]);
 
+// Herd-kampen i 1965 sto på 23. mai da batchen for 1963–1971 ble kjørt, med et OCR-treff i
+// Sunnmørsposten 24.5. Tidens Krav flyttet den til 2. mai, og treffet gjaldt en annen kamp.
+// Sunnmørsposten er ikke sjekket for den nye datoen, så kampen står i kø utenfor låsen.
+const flyttetEtterTidensKrav = new Set(["1965-05-02-aalesunds-fk-herd"]);
+
 describe("newspaper enrichment status", () => {
   it("partisjonerer alle 39 daterte 1979-kampene deterministisk etter piloten", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
@@ -156,19 +161,22 @@ describe("newspaper enrichment status", () => {
     const inRange = status.entries.filter((entry) => entry.season >= 1963 && entry.season <= 1971);
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(29).fill("pending"));
-    const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId));
+    expect(inRange.filter((entry) => flyttetEtterTidensKrav.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(["pending"]);
+    const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
+      && !flyttetEtterTidensKrav.has(entry.matchId));
 
     expect([1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971].map((year) => scaled.filter((entry) => entry.season === year).length))
-      .toEqual([10, 7, 8, 1, 13, 1, 0, 0, 2]);
-    expect(scaled).toHaveLength(42);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(30);
-    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(27);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(25);
+      .toEqual([10, 7, 7, 1, 13, 1, 0, 0, 2]);
+    expect(scaled).toHaveLength(41);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(29);
+    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(26);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(24);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(2);
     expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(15);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(22);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(23);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(20);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(21);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(22);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(19);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(22);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
 
