@@ -227,6 +227,8 @@ pnpm data:historical-preservation -- --base origin/main --consume
 
 Kommandoen kjører kontrollen, og går den gjennom, flytter den unntakene endringen brukte, til `data/preservation-exceptions-archive.yaml`. Vernet leser ikke arkivfila. Den finnes fordi begrunnelsene sier hvorfor en verdi ble endret.
 
+`historical-harvest:check` følger samme regel: et unntak gjelder fordi det sto i BASE, også når endringen har flyttet det ut av fila. Før desember 2026 leste kontrollen bare unntaksfila i arbeidstreet, og en PR som både brukte opp et unntak og endret et manifest, ble felt av sitt eget unntak.
+
 Før desember 2026 ble unntakene stående etter bruk. Da lå det 318 unntak i fila, alle brukt, og hvert av dem ville godkjent en ny endring på samme sti uten at noen hadde sett på den. `data/preservation-exceptions.yaml` skal være tom når ingen endring venter.
 
 ### Ubrukte unntak
@@ -296,6 +298,11 @@ et nytt funn til i en eksisterende batch, måles det som før.
 Konsekvens for rekonstruerte manifester: en batch som dokumenterer arbeid som
 alt står i arkivet, skal bruke `person_enriched` og `role_enriched`. Den
 oppretter ingenting nå, og skal ikke påstå at den gjør det.
+
+Får en kamp ny ID, for eksempel når en klubb slås sammen med en annen, peker
+funnet på et nytt mål og måles på nytt. Den nye ID-en finnes ikke i BASE, så
+funnet bytter fra `canonical_enriched` til `canonical_created`, slik PR #298
+gjorde da kampen mot Tatran Prešov i 1959 fikk ny dato.
 
 ### 8.10 Samme identitet kan forekomme flere ganger i én liste
 

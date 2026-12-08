@@ -4064,3 +4064,34 @@ exceptions:
       formen. Proffkontrakten 15. juni 2025 sto på den korte fila, og samme dag står han i
       laguttaket mot Stabæk. De to overgangene på fila (inn-academy-2025 og ut-levanger-2026)
       flyttes uendret til tellef-brattberg-ytterland, og «Tellef Ytterland» føres i names der.
+  - entity: match
+    id: 1977-07-27-aalesunds-fk-vard
+    path: file
+    change: delete_file
+    reason: >
+      Klubbfilene «vard» og «vard-haugesund» er samme klubb, SK Vard Haugesund. Ligatabellene i
+      2. divisjon 1973 og 1975 fører laget som «vard», mens AaFKs kamper mot det i de samme
+      seriene (27. mai 1973 og 29. juni 1975) står på vard-haugesund. Lagene er kampens
+      identitet, så NM-kampen 27. juli 1977 (Aalesund–Vard 1–2, 3. runde) føres på nytt som
+      1977-07-27-aalesunds-fk-vard-haugesund og ellers uendret. RSSSF-aliaset står som kilden
+      laget det.
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1977
+    path: seasons/year=1977/results/claimId=srcclaim-6b3a33750eca074cdd77ef4de2c7bcbc/opponentClubId
+    change: mutate
+    reason: >
+      Påstanden «Aalesund - Vard 1-2» på s. 13 er knyttet til klubbfila vard, som slås sammen
+      med vard-haugesund. Kildens egen skrivemåte «Vard» står uendret i opponent.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1977
+        page: "13"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1977
+    path: seasons/year=1977/results/claimId=srcclaim-6b3a33750eca074cdd77ef4de2c7bcbc/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på NM-kampen 27. juli 1977, som får ny ID når klubbene slås sammen:
+      1977-07-27-aalesunds-fk-vard-haugesund.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1977
+        page: "13"
