@@ -127,3 +127,32 @@ egne, senere løp.
 - **1977 (3. divisjon avd. Møre):** Kristiansund vant avdelingen (24 poeng) og gikk til opprykkskvalifisering mot Stjørdals/Blink (`outcome: promotion_playoff`).
 - **1978 (3. divisjon avd. Møre):** AaFK vant avdelingen (26 poeng, 36–14 i målforskjell) og gikk til opprykkskvalifisering (`outcome: promotion_playoff`). AaFK rykket opp til 2. divisjon etter kvalifisering mot Neset (0–1 borte, 2–0 hjemme, dokumentert på SFK side 20). Valder rykket ikke ned (`outcome: none`); Herd rykket ned.
 - **1979 (Senior-NM):** SFK-årsrapporten for 1979 inneholder ingen egen senior-NM-resultatliste (kun 2. divisjon sluttabell og lavere kretsklasser).
+
+### Kontroll mot RSSSF og Tidens Krav, desember 2026
+
+Etter at 1970- og 1971-tabellene viste seg å ha feil lag og feil tall, er de andre
+sluttabellene fra denne normaliseringen sammenlignet med RSSSF lag for lag: lagnavn,
+kamper, seire, uavgjorte, tap, mål og poeng. «Går opp» betyr at summen av seire er lik
+summen av tap og at mål for er lik mål mot. Der arkivet og RSSSF var uenige, er
+sluttabellen i Tidens Krav lest i faksimile før noe ble endret. Den samme kontrollen for
+1960–1969 står i `docs/data/SFK_ARSRAPPORTER_REVIEW_1960_1969.md`.
+
+| År | Tabell | RSSSF | Arkivet går opp | Avvik mot RSSSF | Tidens Krav | Utfall |
+|---:|---|---|---|---|---|---|
+| 1970 | 2. divisjon avd. B | [1970/Second](https://www.rsssf.no/1970/Second.html) | – | – | TK 12.10.1970 s. 3 | Rettet i #351 |
+| 1971 | 2. divisjon avd. B | [1971/Second](https://www.rsssf.no/1971/Second.html) | – | – | TK 4.10.1971 s. 6 | Rettet i #351 |
+| 1972 | 2. divisjon avd. B | [1972/Second](https://www.rsssf.no/1972/Second.html) | ja, 236–236 | ingen | ikke lest | Uendret |
+| 1973 | 2. divisjon avd. B | [1973/Second](https://www.rsssf.no/1973/Second.html) | ja, 264–264 | ingen | ikke lest | Uendret |
+| 1974 | 2. divisjon avd. B | [1974/Second](https://www.rsssf.no/1974/Second.html) | ja, 237–237 | Lyn 31–15 og Aalesund 17–21, RSSSF 33–15 og 17–23. RSSSF oppgir arkivets tall som NFFs. | TK 7.10.1974 s. 8: Lyn 33–15 og Aalesund 17–23, som RSSSF | Uendret, se punktet om 1974 over |
+| 1975 | 2. divisjon avd. A | [1975/Second](https://www.rsssf.no/1975/Second.html) | ja, 261–261 | ingen | ikke lest | Uendret |
+| 1976 | 2. divisjon avd. A | [1976/Second](https://www.rsssf.no/1976/Second.html) | ja, 260–260 | ingen | ikke lest | Uendret |
+| 1977 | 3. divisjon Møre | [1977/Third](https://www.rsssf.no/1977/Third.html) | ja, 213–213 | ingen | ikke lest | Uendret |
+| 1978 | 3. divisjon Møre | [1978/Third](https://www.rsssf.no/1978/Third.html) | ja, 251–251 | ingen | ikke lest | Uendret |
+| 1979 | 2. divisjon avd. B | [1979/Second](https://www.rsssf.no/1979/Second.html) | ja, 365–365 | ingen | ikke lest | Uendret |
+
+- **Feilen i 1970 og 1971 var ikke et mønster.** De åtte andre tabellene har samme lag i
+  samme rekkefølge som RSSSF, og sju av dem er like på hvert tall. Opprykk og nedrykk
+  stemmer med RSSSF alle år.
+- **1974** er den eneste uenigheten. Arkivet følger årsrapporten, som har NFFs tall, mens
+  Tidens Krav og RSSSF har tallene som ble spilt. Hvilken kamp avviket kommer fra, er ikke
+  funnet. Tabellen er ikke endret her.

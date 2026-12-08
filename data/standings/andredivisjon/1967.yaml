@@ -19,7 +19,7 @@ table:
     wins: 9
     draws: 1
     losses: 4
-    goalsFor: 38
+    goalsFor: 40
     goalsAgainst: 16
     points: 19
     outcome: none
@@ -64,7 +64,7 @@ table:
     draws: 1
     losses: 9
     goalsFor: 17
-    goalsAgainst: 34
+    goalsAgainst: 36
     points: 9
     outcome: none
   - position: 7
@@ -77,7 +77,7 @@ table:
     goalsFor: 13
     goalsAgainst: 39
     points: 8
-    outcome: relegated
+    outcome: none
   - position: 8
     name: Spjelkavik
     clubId: spjelkavik
@@ -90,11 +90,50 @@ table:
     points: 7
     outcome: relegated
 progression: []
+providers:
+  - providerId: rsssf
+    url: https://www.rsssf.no/1967/Third.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Molde står med 40–16 og Velled./Ringen med 17–36,
+      og Kristiansund er merket «Not relegated». De andre radene er de samme som i
+      kretsens årsrapport.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a411e07a18d62490a2d4142e2f30f948?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen i Tidens Krav 2.10.1967 s. 8, lest i faksimile av en assistent
+      8. desember 2026. Avisen gir kamper, mål og poeng. Molde står med 40–16 som
+      hos RSSSF. VRF står med 18–37 og Spjelkavik med 13–32, fordi avisen fører
+      siste runde som VRF–Spjelkavik 3–2. Fjerner man ett mål på hver side, står
+      VRF med 17–36 og Spjelkavik med 12–31, som hos RSSSF. Avisen skriver
+      på samme side at KFK beholder plassen hvis Ålesund kvalifiserer seg for
+      2. divisjon.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5f859b7c3bcee0b7ef12a08f1a58996?page=1
+    retrievedAt: 2026-12-08
+    fields: []
+    note: >
+      Sunnmørsposten 2.10.1967 s. 2, lest i faksimile av en assistent 8. desember
+      2026 med brukerens innlogging hos Nasjonalbiblioteket. Referatet fra
+      sluttkampen på Straumgjerde gir VRF–Spjelkavik 2–1, ikke 3–2 som i Tidens
+      Krav.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1967
     page: "10"
-    fields:
-      - table
+    fields: []
+    note: >
+      Tabellen som ble lagret fra denne siden i august 2026, hadde Molde med
+      38–16 og VRF med 17–34, og KFK som nedrykket. RSSSF og Tidens Krav har
+      Molde 40–16, og RSSSF har VRF 17–36. KFK rykket ikke ned, fordi Ålesund
+      rykket opp. Radene er rettet i desember 2026. De andre radene stemmer med
+      RSSSF.
 note: >
-  3. divisjon Møre 1967. Sunnmøre Fotballkrets er primærkilde. AaFK vant avdelingen
-  og rykket opp til 2. divisjon etter kvalifisering mot Falken.
+  3. divisjon Møre 1967. AaFK vant avdelingen og rykket opp til 2. divisjon etter
+  kvalifisering mot Falken. RSSSF og Tidens Krav er enige om Molde-raden, og
+  Sunnmørsposten forklarer hvorfor Tidens Krav har ett mål mer for VRF og
+  Spjelkavik enn RSSSF og kretsens årsrapport.
