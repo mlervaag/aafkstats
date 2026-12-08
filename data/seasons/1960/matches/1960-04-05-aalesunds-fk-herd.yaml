@@ -1,0 +1,74 @@
+id: 1960-04-05-aalesunds-fk-herd
+date: 1960-04-05
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1960
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/92bc6d58b9a3010d709166e0d7245347?page=6
+    date: 1960-04-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ac353c3596cd8754eadb558412d642c?page=2
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten lørdag 2.4.1960 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Sunnmørscupen 1960 setter opp «AA. F. K.—Herd» sammen med Langevåg–Aksla tirsdag 5. april og sier at kampene spilles på Nørvebana. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f7e9518e82013d7c4b4ea7d468aa2f71?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten tirsdag 5.4.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omtalen av Rollon–Guard kvelden før sier at vinneren «i kveld av ÅFK—Herd» møter Valder i neste runde. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/92bc6d58b9a3010d709166e0d7245347?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten onsdag 6.4.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Sunnmørscupen på Nørve har overskriften «ga 1—0 til både Langevåg og ÅFK». ÅFK vant 1–0 over Herd; målet kom i første omgang, og andre omgang ble målløs, så det sto 1–0 ved pause. Referatet nevner to dommere bare med etternavn og uten å si hvem som dømte hvilken kamp, så dommer er ikke ført. Kampen gikk på Nørve, ikke på ÅFKs hjemmebane, og arkivet har ikke Nørvebanen som bane. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Herd 1–0 under Sunnmørscupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1960
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører AAFK–Herd 1–0 i Sunnmørscupen 1960, avdeling VI.

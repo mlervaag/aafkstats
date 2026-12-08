@@ -1,0 +1,69 @@
+id: 1960-07-06-aalesunds-fk-langevag
+date: 1960-07-06
+dateConfidence: exact
+kickoff: "19:30"
+status: played
+competition:
+  id: sommercupen
+  season: 1960
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 4
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/77827ee2cdf6d71a502719348c11b041?page=6
+    date: 1960-07-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d8597249201dfebbe28e3b9ab32fe30e?page=2
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 5.7.1960 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Sommercupens 1. runde setter opp «Aa. F. K.—Langevåg» på Aksla stadion onsdag 6. juli kl. 19.30. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a8e74ef6b6e130875e9e2087a9a75df?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten onsdag 6.7.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen «Langevåg eller ÅFK i kveld?» gjelder sommercupkampen samme kveld. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/77827ee2cdf6d71a502719348c11b041?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten torsdag 7.7.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «ÅFK klarte Langevåg 5—4» sier at Langevåg ledet 2–1 ved pause. Dommeren er bare nevnt med etternavn og er ikke ført. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Langevåg 5–4 under Sommercupen.

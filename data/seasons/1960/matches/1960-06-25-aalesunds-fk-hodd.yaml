@@ -1,0 +1,67 @@
+id: 1960-06-25-aalesunds-fk-hodd
+date: 1960-06-25
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1960
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: hodd
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f4e762fe7a1edb25c3f7bbf57523d809?page=5
+    date: 1960-06-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f663ae4b5552c782f0d0583754ed68f?page=11
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten lørdag 25.6.1960 s. 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen «ÅFK eller Hødd?» sier at «I dag går finalekampen i Sunnmørscupen». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4e762fe7a1edb25c3f7bbf57523d809?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 27.6.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «ÅFK kjempet og vant» under vignetten for Sunnmørscupen sier at det sto 0–0 ved pause og at ÅFK vant 1–0 med et mål en stund ut i andre omgang. Referatet kaller ÅFK heimelaget. Det er ikke funnet noe dommernavn. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "43"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - venueId
+    note: Medlemsbladet (s. 43) fører finalen ÅFK–Hødd 1–0 på Aksla stadion; resultatlisten (s. 60) fører den også under Sunnmørscupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1960
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører AAFK–Hødd 1–0 som finale i Sunnmørscupen 1960.

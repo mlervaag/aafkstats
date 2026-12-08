@@ -524,7 +524,13 @@ export interface SeasonYear {
 
 // Turneringene er ført som friendly fordi de ikke er nasjonale, men de har egne runder og
 // finaler og skal ikke drukne blant de løse privatkampene samme år.
-const regionalTournaments = new Set(["paivas-pokal", "more-distriktslagspokal", "sunnmorscupen", "sommercupen"]);
+const regionalTournaments = new Set([
+  "paivas-pokal",
+  "more-distriktslagspokal",
+  "sunnmorscupen",
+  "sommercupen",
+  "langevag-jubileumsturnering",
+]);
 
 function competitionPriority(s: SeasonSummary): number {
   if (s.competitionType === "league") return 0;

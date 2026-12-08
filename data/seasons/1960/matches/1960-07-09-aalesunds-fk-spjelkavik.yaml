@@ -1,0 +1,63 @@
+id: 1960-07-09-aalesunds-fk-spjelkavik
+date: 1960-07-09
+dateConfidence: exact
+status: played
+competition:
+  id: langevag-jubileumsturnering
+  season: 1960
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: spjelkavik
+  score: 1
+  halfTimeScore: 0
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/48a724d5c8c20632d521f25925aa54fa?page=5
+    date: 1960-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/77827ee2cdf6d71a502719348c11b041?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - competition
+    note: Lest i faksimile av Sunnmørsposten torsdag 7.7.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omtalen «Langevågingenes ønskedrøm oppfylles søndag» sier at Hødd, Spjelkavik og ÅFK var invitert til en åpningsturnering med Langevåg da klubbens nye gressbane skulle tas i bruk, med innledende kamper på grusbanen lørdag og finalene søndag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4e25c617fd7003ab3fe201f2af13433?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten fredag 8.7.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisen om trekningen i jubileumsturneringen sier at ÅFK møter Spjelkavik og at «Disse kampene går lørdag», 9. juli, mens finale og jumbofinale spilles søndag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/48a724d5c8c20632d521f25925aa54fa?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - status
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 11.7.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om helgens jubileumsturnering og gressbaneåpning i Langevåg sier at Spjelkavik hadde fått «blod på tann fra lørdag». ÅFK–Spjelkavik endte 1–1 etter ordinær tid. ÅFK tok ledelsen sju minutter før slutt, og Spjelkavik utlignet etterpå, så det sto 0–0 ved pause. De innledende kampene gikk over 2 × 30 minutter. Spjelkavik gikk til finalen etter en straffesparkkonkurranse over flere omganger med ni skyttere fra hver klubb. Referatet oppgir ingen samlet sum, så straffesparkkonkurransen står bare her. Referatet nevner to dommere uten å si hvem som dømte hvilken kamp, så dommer er ikke ført. Kampen gikk på Langevågs grusbane, som arkivet ikke har. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Spjelkavik 1–1 under Langevågs jubileumsturnering og noterer at Spjelkavik vant straffesparkkonkurransen.

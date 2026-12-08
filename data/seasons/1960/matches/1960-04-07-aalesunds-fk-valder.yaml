@@ -1,0 +1,65 @@
+id: 1960-04-07-aalesunds-fk-valder
+date: 1960-04-07
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1960
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: valder
+  score: 0
+  halfTimeScore: null
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5efe9d24ea5d323db442c21db5366820?page=5
+    date: 1960-04-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/92bc6d58b9a3010d709166e0d7245347?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten onsdag 6.4.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra første runde sier at Valder «Torsdag» skal stille opp mot ÅFK, altså torsdag 7. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5efe9d24ea5d323db442c21db5366820?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten fredag 8.4.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Sunnmørscupen på Nørve omtaler «0—3-kampen mot ÅFK», der Valder åpnet friskt, og sier at det «I går» ble holdt ryddig rundt banen. ÅFK vant 3–0. Referatet sier ikke når målene kom, så pausestillingen er ikke ført. Dommeren er bare omtalt med kallenavn. Kampen gikk på Nørve, ikke på ÅFKs hjemmebane, og arkivet har ikke Nørvebanen som bane. Årsrapporten fører Valder først; ÅFK står først som i medlemsbladene. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Valder 3–0 under Sunnmørscupen (2 × 20 minutter).
+  - sourceId: sunnmore-fotballkrets-arsrapport-1960
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører Valder–AAFK 0–3 i Sunnmørscupen 1960, avdeling VI.

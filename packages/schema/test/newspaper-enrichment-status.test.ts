@@ -211,8 +211,8 @@ describe("newspaper enrichment status", () => {
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
     // og 1960 som Tidens Krav daterte etterpå, de åtte som Sunnmørsposten daterte etter dem, og de ti
-    // privat- og turneringskampene fra 1959 som Sunnmørsposten daterte deretter, står i kø; de hører
-    // ikke til låsen.
+    // privat- og turneringskampene fra 1959 og de elleve cupkampene fra 1960 som Sunnmørsposten
+    // daterte deretter, står i kø; de hører ikke til låsen.
     const datertSenere = new Set([
       "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
       "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
@@ -226,10 +226,14 @@ describe("newspaper enrichment status", () => {
       "1959-04-16-aalesunds-fk-langevag", "1959-04-26-aalesunds-fk-hodd", "1959-05-18-aalesunds-fk-skarbovik",
       "1959-06-07-orsta-aalesunds-fk", "1959-07-03-aalesunds-fk-spjelkavik", "1959-07-15-aalesunds-fk-skarbovik",
       "1959-07-21-aalesunds-fk-herd",
+      "1960-04-05-aalesunds-fk-herd", "1960-04-07-aalesunds-fk-valder", "1960-04-21-aalesunds-fk-langevag",
+      "1960-04-27-aalesunds-fk-spjelkavik", "1960-06-12-velledalen-ringen-aalesunds-fk", "1960-06-25-aalesunds-fk-hodd",
+      "1960-07-06-aalesunds-fk-langevag", "1960-07-09-aalesunds-fk-spjelkavik", "1960-07-10-aalesunds-fk-hodd",
+      "1960-07-15-aalesunds-fk-rollon", "1960-07-20-aalesunds-fk-herd",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(32).fill("pending"));
+      .toEqual(Array(43).fill("pending"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
     const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));

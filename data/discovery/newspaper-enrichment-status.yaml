@@ -19,8 +19,8 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1915
-  withSmpMention: 927
+  canonicalMatchesInScope: 1926
+  withSmpMention: 938
   matchReports: 843
   postMatchEvidence: 856
   canonicalLinked: 883
@@ -28,8 +28,8 @@ totals:
   facsimileReviewed: 458
   noOcrCandidate: 125
   notFound: 0
-  pending: 905
-  residualQueue: 1105
+  pending: 916
+  residualQueue: 1116
   enrichmentComplete: 810
   residualNoOcrCandidate: 125
   residualConflictCandidate: 33
@@ -38,10 +38,10 @@ totals:
   residualWeakCandidate: 17
   lineups: 934
   goalscorers: 1103
-  arenas: 1096
+  arenas: 1100
   attendances: 1057
-  referees: 1042
-  halfTimeScores: 1334
+  referees: 1043
+  halfTimeScores: 1344
   conflictCandidates: 33
   newLineups: 0
   newPlayers: 8544
@@ -1580,8 +1580,8 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 4
   "1960":
-    canonicalMatchesInScope: 16
-    withSmpMention: 9
+    canonicalMatchesInScope: 27
+    withSmpMention: 20
     matchReports: 4
     postMatchEvidence: 4
     canonicalLinked: 4
@@ -1589,8 +1589,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 0
     notFound: 0
-    pending: 12
-    residualQueue: 14
+    pending: 23
+    residualQueue: 25
     enrichmentComplete: 2
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
@@ -1599,10 +1599,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 0
-    arenas: 8
+    arenas: 12
     attendances: 0
-    referees: 0
-    halfTimeScores: 3
+    referees: 1
+    halfTimeScores: 13
     conflictCandidates: 2
     newLineups: 0
     newPlayers: 0
@@ -4440,11 +4440,22 @@ queue:
   - 1959-09-20-skarbovik-aalesunds-fk
   - 1959-09-27-aalesunds-fk-kfk
   - 1959-10-04-langevag-aalesunds-fk
+  - 1960-04-05-aalesunds-fk-herd
+  - 1960-04-07-aalesunds-fk-valder
+  - 1960-04-21-aalesunds-fk-langevag
+  - 1960-04-27-aalesunds-fk-spjelkavik
   - 1960-05-15-braatt-aalesunds-fk
   - 1960-05-19-aalesunds-fk-skarbovik
   - 1960-05-22-aalesunds-fk-hodd
   - 1960-05-29-aalesunds-fk-clausenengen
   - 1960-06-03-herd-aalesunds-fk
+  - 1960-06-12-velledalen-ringen-aalesunds-fk
+  - 1960-06-25-aalesunds-fk-hodd
+  - 1960-07-06-aalesunds-fk-langevag
+  - 1960-07-09-aalesunds-fk-spjelkavik
+  - 1960-07-10-aalesunds-fk-hodd
+  - 1960-07-15-aalesunds-fk-rollon
+  - 1960-07-20-aalesunds-fk-herd
   - 1960-07-31-framtid-aalesunds-fk
   - 1960-08-06-aalesunds-fk-molde-fk
   - 1960-08-12-herd-aalesunds-fk
@@ -14762,6 +14773,102 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1960-04-05-aalesunds-fk-herd
+    date: 1960-04-05
+    season: 1960
+    opponent: Herd
+    opponentClubId: herd
+    competition: sunnmorscupen
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-04-07-aalesunds-fk-valder
+    date: 1960-04-07
+    season: 1960
+    opponent: Valder
+    opponentClubId: valder
+    competition: sunnmorscupen
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-04-21-aalesunds-fk-langevag
+    date: 1960-04-21
+    season: 1960
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: sunnmorscupen
+    homeAway: home
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-04-27-aalesunds-fk-spjelkavik
+    date: 1960-04-27
+    season: 1960
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: sunnmorscupen
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1960-05-08-molde-fk-aalesunds-fk
     date: 1960-05-08
     season: 1960
@@ -14989,6 +15096,174 @@ entries:
     attendance: false
     referee: false
     halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-06-12-velledalen-ringen-aalesunds-fk
+    date: 1960-06-12
+    season: 1960
+    opponent: Velledalen/Ringen
+    opponentClubId: velledalen-ringen
+    competition: sunnmorscupen
+    homeAway: away
+    score: 3-8
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-06-25-aalesunds-fk-hodd
+    date: 1960-06-25
+    season: 1960
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: sunnmorscupen
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-07-06-aalesunds-fk-langevag
+    date: 1960-07-06
+    season: 1960
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: sommercupen
+    homeAway: home
+    score: 5-4
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-07-09-aalesunds-fk-spjelkavik
+    date: 1960-07-09
+    season: 1960
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: langevag-jubileumsturnering
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-07-10-aalesunds-fk-hodd
+    date: 1960-07-10
+    season: 1960
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: langevag-jubileumsturnering
+    homeAway: home
+    score: 2-4
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-07-15-aalesunds-fk-rollon
+    date: 1960-07-15
+    season: 1960
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: sommercupen
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-07-20-aalesunds-fk-herd
+    date: 1960-07-20
+    season: 1960
+    opponent: Herd
+    opponentClubId: herd
+    competition: sommercupen
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
