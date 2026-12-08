@@ -10,14 +10,65 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: vard-haugesund
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 700
+referee: Tor Sunde
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 25
+    type: goal
+    team: away
+    player: Hagbarth Jakobsen
+  - minute: 45
+    type: goal
+    team: home
+    player: Sture Fladmark
+  - minute: 48
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 54
+    type: penalty_goal
+    team: home
+    player: Tore Brogstad
+  - minute: 68
+    type: substitution
+    team: home
+    player: Ernie Rekdal
+    playerOff: Åge Maridal
+  - minute: 75
+    type: goal
+    team: away
+    player: Arve Sæther
+lineups:
+  home:
+    starters:
+      - Stein Arve Skoge
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Ingolf Røren
+      - Sture Fladmark
+      - Petter Hagen
+      - Rune Sunde
+      - Tor Vikenes
+      - Åge Maridal
+    subs:
+      - Ernie Rekdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/388d6304149e744483e51e7d95a57502?page=12
+    date: 1989-10-02
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83052&underside=kamper
@@ -32,6 +83,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99122.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/388d6304149e744483e51e7d95a57502?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-10-02, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

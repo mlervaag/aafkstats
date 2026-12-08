@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1915
-  withSmpMention: 922
-  matchReports: 836
-  postMatchEvidence: 849
-  canonicalLinked: 878
-  ocrCorrelated: 842
-  facsimileReviewed: 436
-  noOcrCandidate: 130
+  withSmpMention: 927
+  matchReports: 843
+  postMatchEvidence: 856
+  canonicalLinked: 883
+  ocrCorrelated: 850
+  facsimileReviewed: 458
+  noOcrCandidate: 125
   notFound: 0
   pending: 905
-  residualQueue: 1115
-  enrichmentComplete: 800
-  residualNoOcrCandidate: 130
-  residualConflictCandidate: 36
-  residualPreviewOnly: 24
+  residualQueue: 1105
+  enrichmentComplete: 810
+  residualNoOcrCandidate: 125
+  residualConflictCandidate: 33
+  residualPreviewOnly: 23
   residualFixtureOnly: 0
-  residualWeakCandidate: 18
-  lineups: 914
-  goalscorers: 1083
-  arenas: 1084
-  attendances: 1042
-  referees: 1022
-  halfTimeScores: 1319
-  conflictCandidates: 36
+  residualWeakCandidate: 17
+  lineups: 934
+  goalscorers: 1103
+  arenas: 1096
+  attendances: 1057
+  referees: 1042
+  halfTimeScores: 1334
+  conflictCandidates: 33
   newLineups: 0
-  newPlayers: 8292
+  newPlayers: 8544
   newGoalscorers: 0
-  newEvents: 941
-  newArenas: 191
-  newAttendances: 263
-  newReferees: 243
-  newHalfTimeScores: 277
+  newEvents: 1052
+  newArenas: 203
+  newAttendances: 278
+  newReferees: 263
+  newHalfTimeScores: 292
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2582
-  ocrCandidates: 2514
-  visuallyReviewedPages: 436
-  averageCandidatesPerReviewedMatch: 2.49
+  searchedIssues: 2521
+  ocrCandidates: 2456
+  visuallyReviewedPages: 458
+  averageCandidatesPerReviewedMatch: 2.43
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2741,44 +2741,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1
   "1989":
     canonicalMatchesInScope: 22
-    withSmpMention: 17
-    matchReports: 15
-    postMatchEvidence: 15
-    canonicalLinked: 17
-    ocrCorrelated: 14
-    facsimileReviewed: 0
-    noOcrCandidate: 5
+    withSmpMention: 22
+    matchReports: 22
+    postMatchEvidence: 22
+    canonicalLinked: 22
+    ocrCorrelated: 22
+    facsimileReviewed: 22
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 10
-    enrichmentComplete: 12
-    residualNoOcrCandidate: 5
-    residualConflictCandidate: 3
-    residualPreviewOnly: 1
+    residualQueue: 0
+    enrichmentComplete: 22
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
+    residualPreviewOnly: 0
     residualFixtureOnly: 0
-    residualWeakCandidate: 1
-    lineups: 2
-    goalscorers: 2
-    arenas: 4
-    attendances: 6
-    referees: 2
-    halfTimeScores: 7
-    conflictCandidates: 3
+    residualWeakCandidate: 0
+    lineups: 22
+    goalscorers: 22
+    arenas: 16
+    attendances: 21
+    referees: 22
+    halfTimeScores: 22
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 252
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 3
-    newAttendances: 5
-    newReferees: 1
-    newHalfTimeScores: 6
+    newEvents: 111
+    newArenas: 15
+    newAttendances: 20
+    newReferees: 21
+    newHalfTimeScores: 21
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 83
-    ocrCandidates: 80
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3.64
+    searchedIssues: 22
+    ocrCandidates: 22
+    visuallyReviewedPages: 22
+    averageCandidatesPerReviewedMatch: 1
   "1990":
     canonicalMatchesInScope: 26
     withSmpMention: 25
@@ -4343,8 +4343,8 @@ queue:
   - 1948-06-13-traeff-aalesunds-fk
   - 1948-07-04-aalesunds-fk-bodo-glimt
   - 1948-08-22-kfk-aalesunds-fk
-  - 1948-09-12-clausenengen-aalesunds-fk
   - 1948-09-12-aalesunds-fk-rollon
+  - 1948-09-12-clausenengen-aalesunds-fk
   - 1948-10-17-orsta-aalesunds-fk
   - 1949-05-15-aalesunds-fk-molde-fk
   - 1949-05-22-aalesunds-fk-clausenengen
@@ -4621,16 +4621,6 @@ queue:
   - 1982-08-01-aalesunds-fk-hodd
   - 1982-09-12-aalesunds-fk-kfk
   - 1986-05-24-namsos-aalesunds-fk
-  - 1989-04-30-stord-aalesunds-fk
-  - 1989-06-04-bryne-aalesunds-fk
-  - 1989-06-11-aalesunds-fk-vidar
-  - 1989-06-18-fyllingen-aalesunds-fk
-  - 1989-06-25-aalesunds-fk-rade-il
-  - 1989-07-02-vard-haugesund-aalesunds-fk
-  - 1989-07-09-aalesunds-fk-fredrikstad
-  - 1989-09-03-vidar-aalesunds-fk
-  - 1989-09-24-rade-il-aalesunds-fk
-  - 1989-10-01-aalesunds-fk-vard-haugesund
   - 1990-05-20-stord-aalesunds-fk
   - 1990-06-10-aalesunds-fk-hamarkameratene
   - 1990-07-08-aalesunds-fk-kfk
@@ -10123,30 +10113,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1948-09-12-clausenengen-aalesunds-fk
-    date: 1948-09-12
-    season: 1949
-    opponent: Clausenengen
-    opponentClubId: clausenengen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1948-09-12-aalesunds-fk-rollon
     date: 1948-09-12
     season: 1948
@@ -10188,6 +10154,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1948-09-12-clausenengen-aalesunds-fk
+    date: 1948-09-12
+    season: 1949
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: true
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1948-10-03-molde-fk-aalesunds-fk
     date: 1948-10-03
     season: 1948
@@ -17743,30 +17733,6 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
-  - matchId: 1965-06-20-andalsnes-aalesunds-fk
-    date: 1965-06-20
-    season: 1965
-    opponent: Åndalsnes
-    opponentClubId: andalsnes
-    competition: andredivisjon
-    homeAway: away
-    score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1965-06-20-aalesunds-fk-herd
     date: 1965-06-20
     season: 1965
@@ -17818,6 +17784,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1965-06-20-andalsnes-aalesunds-fk
+    date: 1965-06-20
+    season: 1965
+    opponent: Åndalsnes
+    opponentClubId: andalsnes
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1965-06-27-aalesunds-fk-herd
     date: 1965-06-27
     season: 1965
@@ -31058,47 +31048,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: dd11be5c6b595c958426e09310b4683e
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890502_107_99_1
       url: https://www.nb.no/items/dd11be5c6b595c958426e09310b4683e?page=8
       issued: 1989-05-02
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 2-0
-        newspaper: 9-14
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1989-05-02, side 9, bekrefter Stord–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-05-07-aalesunds-fk-clausenengen
     date: 1989-05-07
     season: 1989
@@ -31111,45 +31101,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 509333a483bca2e147329a343f83752a
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890508_107_103_1
       url: https://www.nb.no/items/509333a483bca2e147329a343f83752a?page=8
       issued: 1989-05-08
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - standings
         - match_report
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-05-08, side 9, bekrefter Aalesunds FK–Clausenengen 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-05-15-aalesunds-fk-strindheim
     date: 1989-05-15
     season: 1989
@@ -31162,47 +31156,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: df2f60f05e06de63454c31f991176609
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890516_107_109_1
       url: https://www.nb.no/items/df2f60f05e06de63454c31f991176609?page=8
       issued: 1989-05-16
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-05-16, side 9, bekrefter Aalesunds FK–Strindheim 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-05-21-namsos-aalesunds-fk
     date: 1989-05-21
     season: 1989
@@ -31215,44 +31210,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 11d6e87c3d39c01ae9c968dad49a3382
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890522_107_113_1
       url: https://www.nb.no/items/11d6e87c3d39c01ae9c968dad49a3382?page=8
       issued: 1989-05-22
       page: "9"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-05-22, side 9, bekrefter Namsos–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-05-28-aalesunds-fk-djerv-1919
     date: 1989-05-28
     season: 1989
@@ -31265,44 +31264,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: f994f469c9f3f14d4a9fa7a08b8bb831
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890529_107_119_1
-      url: https://www.nb.no/items/f994f469c9f3f14d4a9fa7a08b8bb831?page=0
+      url: https://www.nb.no/items/f994f469c9f3f14d4a9fa7a08b8bb831?page=8
       issued: 1989-05-29
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-05-29, side 9, bekrefter Aalesunds FK–Djerv 1919 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-06-04-bryne-aalesunds-fk
     date: 1989-06-04
     season: 1989
@@ -31315,48 +31319,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c8d05c45299facb55714d443bf4c0983
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890605_107_125_1
       url: https://www.nb.no/items/c8d05c45299facb55714d443bf4c0983?page=13
       issued: 1989-06-05
       page: "14"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 2-1
-        newspaper: 2-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1989-06-05, side 14, bekrefter Bryne–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-06-11-aalesunds-fk-vidar
     date: 1989-06-11
     season: 1989
@@ -31365,39 +31369,53 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 1-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 982d028a4c3fcf46b27c1fcd4475612b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890612_107_131_1
+      url: https://www.nb.no/items/982d028a4c3fcf46b27c1fcd4475612b?page=14
+      issued: 1989-06-12
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1989-06-12, side 15, bekrefter Aalesunds FK–Vidar 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-06-18-fyllingen-aalesunds-fk
     date: 1989-06-18
     season: 1989
@@ -31410,48 +31428,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 21a2cd305b230f8f28a7790de04cba95
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890619_107_137_1
       url: https://www.nb.no/items/21a2cd305b230f8f28a7790de04cba95?page=14
       issued: 1989-06-19
       page: "15"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - fixture_list
         - match_report
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 4-2
-        newspaper: 2-2
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1989-06-19, side 15, bekrefter Fyllingen–Aalesunds FK 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-06-25-aalesunds-fk-rade-il
     date: 1989-06-25
     season: 1989
@@ -31460,94 +31477,12 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 3-3
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1989-07-02-vard-haugesund-aalesunds-fk
-    date: 1989-07-02
-    season: 1989
-    opponent: Vard Haugesund
-    opponentClubId: vard-haugesund
-    competition: forstedivisjon
-    homeAway: away
-    score: 0-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1989-07-09-aalesunds-fk-fredrikstad
-    date: 1989-07-09
-    season: 1989
-    opponent: Fredrikstad FK
-    opponentClubId: fredrikstad
-    competition: forstedivisjon
-    homeAway: home
-    score: 1-0
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: true
@@ -31557,31 +31492,141 @@ entries:
     referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: weak_candidate
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: ec3886cddcbf61521fe6647c1eaf2c88
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890708_107_154_1
-      url: https://www.nb.no/items/ec3886cddcbf61521fe6647c1eaf2c88?page=17
-      issued: 1989-07-08
-      page: "18"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: 8a922ce3176c3367fd9dc254256414e5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890626_107_143_1
+      url: https://www.nb.no/items/8a922ce3176c3367fd9dc254256414e5?page=12
+      issued: 1989-06-26
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-06-26, side 13, bekrefter Aalesunds FK–Råde IL 3–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-07-02-vard-haugesund-aalesunds-fk
+    date: 1989-07-02
+    season: 1989
+    opponent: Vard Haugesund
+    opponentClubId: vard-haugesund
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0ecb32f0869c02c4f9e1626f67d76ef0
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890703_107_149_1
+      url: https://www.nb.no/items/0ecb32f0869c02c4f9e1626f67d76ef0?page=12
+      issued: 1989-07-03
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-07-03, side 13, bekrefter Vard Haugesund–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-07-09-aalesunds-fk-fredrikstad
+    date: 1989-07-09
+    season: 1989
+    opponent: Fredrikstad FK
+    opponentClubId: fredrikstad
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 354d118cd2bfd087385e0c49a651fe3b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890710_107_155_1
+      url: https://www.nb.no/items/354d118cd2bfd087385e0c49a651fe3b?page=10
+      issued: 1989-07-10
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-07-10, side 11, bekrefter Aalesunds FK–Fredrikstad FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-07-16-aalesunds-fk-stord
     date: 1989-07-16
     season: 1989
@@ -31594,22 +31639,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: cb1e0c4bec956b621b5339f43712fc84
@@ -31617,23 +31662,24 @@ entries:
       url: https://www.nb.no/items/cb1e0c4bec956b621b5339f43712fc84?page=10
       issued: 1989-07-17
       page: "11"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-        - results_board
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-07-17, side 11, bekrefter Aalesunds FK–Stord 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-07-30-clausenengen-aalesunds-fk
     date: 1989-07-30
     season: 1989
@@ -31646,448 +31692,8 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 57684d9b32520066438ba5da3cce5cd0
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890731_107_172_1
-      url: https://www.nb.no/items/57684d9b32520066438ba5da3cce5cd0?page=10
-      issued: 1989-07-31
-      page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - unknown
-        - match_report
-        - standings
-        - fixture_list
-      fieldsAdded:
-        - attendance
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-08-06-strindheim-aalesunds-fk
-    date: 1989-08-06
-    season: 1989
-    opponent: Strindheim
-    opponentClubId: strindheim
-    competition: forstedivisjon
-    homeAway: away
-    score: 5-0
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 7172587b8963e692326c245276fc2795
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890807_107_178_1
-      url: https://www.nb.no/items/7172587b8963e692326c245276fc2795?page=10
-      issued: 1989-08-07
-      page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - match_report
-        - fixture_list
-      fieldsAdded:
-        - attendance
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-08-13-aalesunds-fk-namsos
-    date: 1989-08-13
-    season: 1989
-    opponent: Namsos
-    opponentClubId: namsos
-    competition: forstedivisjon
-    homeAway: home
-    score: 2-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: a2523428d113990a0ed4324ae2919c2c
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890814_107_185_1
-      url: https://www.nb.no/items/a2523428d113990a0ed4324ae2919c2c?page=12
-      issued: 1989-08-14
-      page: "13"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - fixture_list
-        - unknown
-        - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-08-20-djerv-1919-aalesunds-fk
-    date: 1989-08-20
-    season: 1989
-    opponent: Djerv 1919
-    opponentClubId: djerv-1919
-    competition: forstedivisjon
-    homeAway: away
-    score: 4-2
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 9c0f26d600cf102e2a3d3e33d25b716b
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890821_107_191_1
-      url: https://www.nb.no/items/9c0f26d600cf102e2a3d3e33d25b716b?page=13
-      issued: 1989-08-21
-      page: "14"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres:
-        - match_report
-        - results_board
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-08-27-aalesunds-fk-bryne
-    date: 1989-08-27
-    season: 1989
-    opponent: Bryne
-    opponentClubId: bryne
-    competition: forstedivisjon
-    homeAway: home
-    score: 1-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 6c33274523a622274359f65302ed81ea
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890828_107_197_1
-      url: https://www.nb.no/items/6c33274523a622274359f65302ed81ea?page=12
-      issued: 1989-08-28
-      page: "13"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - fixture_list
-        - match_report
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-09-03-vidar-aalesunds-fk
-    date: 1989-09-03
-    season: 1989
-    opponent: Vidar
-    opponentClubId: vidar
-    competition: forstedivisjon
-    homeAway: away
-    score: 1-1
-    hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: medium
-      canonicalLinked: true
-      issueId: 3fba0febfc1261248cecc906e8156099
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890902_107_202_1
-      url: https://www.nb.no/items/3fba0febfc1261248cecc906e8156099?page=17
-      issued: 1989-09-02
-      page: "18"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres:
-        - fixture_list
-        - preview
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-09-10-aalesunds-fk-fyllingen
-    date: 1989-09-10
-    season: 1989
-    opponent: Fyllingen
-    opponentClubId: fyllingen
-    competition: forstedivisjon
-    homeAway: home
-    score: 6-3
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: true
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 7d18c6a6d8cc73586db0b88238fdb04a
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890911_107_209_1
-      url: https://www.nb.no/items/7d18c6a6d8cc73586db0b88238fdb04a?page=16
-      issued: 1989-09-11
-      page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - unknown
-        - match_report
-        - fixture_list
-        - results_board
-      fieldsAdded:
-        - attendance
-        - venueId
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1989-09-24-rade-il-aalesunds-fk
-    date: 1989-09-24
-    season: 1989
-    opponent: Råde IL
-    opponentClubId: rade-il
-    competition: forstedivisjon
-    homeAway: away
-    score: 0-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1989-10-01-aalesunds-fk-vard-haugesund
-    date: 1989-10-01
-    season: 1989
-    opponent: Vard Haugesund
-    opponentClubId: vard-haugesund
-    competition: forstedivisjon
-    homeAway: home
-    score: 4-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1989-10-08-fredrikstad-aalesunds-fk
-    date: 1989-10-08
-    season: 1989
-    opponent: Fredrikstad FK
-    opponentClubId: fredrikstad
-    competition: forstedivisjon
-    homeAway: away
-    score: 2-0
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: true
@@ -32100,21 +31706,508 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 57684d9b32520066438ba5da3cce5cd0
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890731_107_172_1
+      url: https://www.nb.no/items/57684d9b32520066438ba5da3cce5cd0?page=10
+      issued: 1989-07-31
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-07-31, side 11, bekrefter Clausenengen–Aalesunds FK 1–6. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-08-06-strindheim-aalesunds-fk
+    date: 1989-08-06
+    season: 1989
+    opponent: Strindheim
+    opponentClubId: strindheim
+    competition: forstedivisjon
+    homeAway: away
+    score: 5-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7172587b8963e692326c245276fc2795
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890807_107_178_1
+      url: https://www.nb.no/items/7172587b8963e692326c245276fc2795?page=10
+      issued: 1989-08-07
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-08-07, side 11, bekrefter Strindheim–Aalesunds FK 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-08-13-aalesunds-fk-namsos
+    date: 1989-08-13
+    season: 1989
+    opponent: Namsos
+    opponentClubId: namsos
+    competition: forstedivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a2523428d113990a0ed4324ae2919c2c
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890814_107_185_1
+      url: https://www.nb.no/items/a2523428d113990a0ed4324ae2919c2c?page=12
+      issued: 1989-08-14
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-08-14, side 13, bekrefter Aalesunds FK–Namsos 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-08-20-djerv-1919-aalesunds-fk
+    date: 1989-08-20
+    season: 1989
+    opponent: Djerv 1919
+    opponentClubId: djerv-1919
+    competition: forstedivisjon
+    homeAway: away
+    score: 4-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 9c0f26d600cf102e2a3d3e33d25b716b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890821_107_191_1
+      url: https://www.nb.no/items/9c0f26d600cf102e2a3d3e33d25b716b?page=13
+      issued: 1989-08-21
+      page: "14"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 8
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-08-21, side 14, bekrefter Djerv 1919–Aalesunds FK 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-08-27-aalesunds-fk-bryne
+    date: 1989-08-27
+    season: 1989
+    opponent: Bryne
+    opponentClubId: bryne
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 6c33274523a622274359f65302ed81ea
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890828_107_197_1
+      url: https://www.nb.no/items/6c33274523a622274359f65302ed81ea?page=12
+      issued: 1989-08-28
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-08-28, side 13, bekrefter Aalesunds FK–Bryne 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-09-03-vidar-aalesunds-fk
+    date: 1989-09-03
+    season: 1989
+    opponent: Vidar
+    opponentClubId: vidar
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: fee8ec593fa54763620e03b22839af86
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890904_107_202_1
+      url: https://www.nb.no/items/fee8ec593fa54763620e03b22839af86?page=12
+      issued: 1989-09-04
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-09-04, side 13, bekrefter Vidar–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-09-10-aalesunds-fk-fyllingen
+    date: 1989-09-10
+    season: 1989
+    opponent: Fyllingen
+    opponentClubId: fyllingen
+    competition: forstedivisjon
+    homeAway: home
+    score: 6-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7d18c6a6d8cc73586db0b88238fdb04a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890911_107_209_1
+      url: https://www.nb.no/items/7d18c6a6d8cc73586db0b88238fdb04a?page=16
+      issued: 1989-09-11
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - venueId
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 10
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-09-11, side 17, bekrefter Aalesunds FK–Fyllingen 6–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-09-24-rade-il-aalesunds-fk
+    date: 1989-09-24
+    season: 1989
+    opponent: Råde IL
+    opponentClubId: rade-il
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 1126fa8fd77793293e83df536261d501
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890925_107_221_1
+      url: https://www.nb.no/items/1126fa8fd77793293e83df536261d501?page=12
+      issued: 1989-09-25
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-09-25, side 13, bekrefter Råde IL–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-10-01-aalesunds-fk-vard-haugesund
+    date: 1989-10-01
+    season: 1989
+    opponent: Vard Haugesund
+    opponentClubId: vard-haugesund
+    competition: forstedivisjon
+    homeAway: home
+    score: 4-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 388d6304149e744483e51e7d95a57502
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19891002_107_227_1
+      url: https://www.nb.no/items/388d6304149e744483e51e7d95a57502?page=12
+      issued: 1989-10-02
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1989-10-02, side 13, bekrefter Aalesunds FK–Vard Haugesund 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-10-08-fredrikstad-aalesunds-fk
+    date: 1989-10-08
+    season: 1989
+    opponent: Fredrikstad FK
+    opponentClubId: fredrikstad
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 420cf51e14000236508f06283d1ea612
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19891009_107_233_1
       url: https://www.nb.no/items/420cf51e14000236508f06283d1ea612?page=13
       issued: 1989-10-09
       page: "14"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
@@ -32126,7 +32219,7 @@ entries:
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1989-10-09, side 14, bekrefter Fredrikstad FK–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-04-29-os-aalesunds-fk
     date: 1990-04-29
     season: 1990
