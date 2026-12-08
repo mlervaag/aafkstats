@@ -19,7 +19,7 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1896
+  canonicalMatchesInScope: 1910
   withSmpMention: 922
   matchReports: 836
   postMatchEvidence: 849
@@ -28,8 +28,8 @@ totals:
   facsimileReviewed: 436
   noOcrCandidate: 130
   notFound: 0
-  pending: 886
-  residualQueue: 1096
+  pending: 900
+  residualQueue: 1110
   enrichmentComplete: 800
   residualNoOcrCandidate: 130
   residualConflictCandidate: 36
@@ -38,10 +38,10 @@ totals:
   residualWeakCandidate: 18
   lineups: 914
   goalscorers: 1083
-  arenas: 1074
-  attendances: 1040
-  referees: 1006
-  halfTimeScores: 1301
+  arenas: 1082
+  attendances: 1041
+  referees: 1017
+  halfTimeScores: 1314
   conflictCandidates: 36
   newLineups: 0
   newPlayers: 8292
@@ -2260,7 +2260,7 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3.17
   "1977":
-    canonicalMatchesInScope: 7
+    canonicalMatchesInScope: 12
     withSmpMention: 6
     matchReports: 6
     postMatchEvidence: 6
@@ -2269,8 +2269,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 1
     notFound: 0
-    pending: 0
-    residualQueue: 3
+    pending: 5
+    residualQueue: 8
     enrichmentComplete: 4
     residualNoOcrCandidate: 1
     residualConflictCandidate: 2
@@ -2279,10 +2279,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 0
-    arenas: 0
-    attendances: 0
-    referees: 0
-    halfTimeScores: 1
+    arenas: 3
+    attendances: 1
+    referees: 5
+    halfTimeScores: 6
     conflictCandidates: 2
     newLineups: 0
     newPlayers: 0
@@ -2300,7 +2300,7 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 4.14
   "1978":
-    canonicalMatchesInScope: 2
+    canonicalMatchesInScope: 11
     withSmpMention: 2
     matchReports: 2
     postMatchEvidence: 2
@@ -2309,8 +2309,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 0
     notFound: 0
-    pending: 0
-    residualQueue: 0
+    pending: 9
+    residualQueue: 9
     enrichmentComplete: 2
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
@@ -2319,10 +2319,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 0
-    arenas: 0
+    arenas: 5
     attendances: 0
-    referees: 0
-    halfTimeScores: 1
+    referees: 6
+    halfTimeScores: 9
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -4575,9 +4575,23 @@ queue:
   - 1976-08-29-aalesunds-fk-fram-larvik
   - 1976-09-26-aalesunds-fk-os
   - 1976-10-23-nessegutten-aalesunds-fk
+  - 1977-05-28-aalesunds-fk-kfk
+  - 1977-06-11-traeff-aalesunds-fk
+  - 1977-06-26-clausenengen-aalesunds-fk
   - 1977-07-29-aalesunds-fk-skarbovik
   - 1977-08-06-bud-aalesunds-fk
   - 1977-08-20-aalesunds-fk-orsta
+  - 1977-08-27-kfk-aalesunds-fk
+  - 1977-09-10-aalesunds-fk-traeff
+  - 1978-05-15-aalesunds-fk-skarbovik
+  - 1978-05-20-aalesunds-fk-kfk
+  - 1978-05-27-valder-aalesunds-fk
+  - 1978-06-04-clausenengen-aalesunds-fk
+  - 1978-06-25-aalesunds-fk-sunndal
+  - 1978-08-05-aalesunds-fk-orsta
+  - 1978-08-19-kfk-aalesunds-fk
+  - 1978-09-02-aalesunds-fk-clausenengen
+  - 1978-10-01-sunndal-aalesunds-fk
   - 1979-02-24-molde-fk-aalesunds-fk
   - 1979-03-03-aalesunds-fk-velledalen-ringen
   - 1979-03-10-aalesunds-fk-hareid
@@ -21671,6 +21685,54 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1977-05-28-aalesunds-fk-kfk
+    date: 1977-05-28
+    season: 1977
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: andredivisjon
+    homeAway: home
+    score: 3-3
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1977-06-11-traeff-aalesunds-fk
+    date: 1977-06-11
+    season: 1977
+    opponent: Træff
+    opponentClubId: traeff
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1977-06-21-aalesunds-fk-rollon
     date: 1977-06-21
     season: 1977
@@ -21719,6 +21781,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1977-06-26-clausenengen-aalesunds-fk
+    date: 1977-06-26
+    season: 1977
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: andredivisjon
+    homeAway: away
+    score: 1-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1977-07-27-aalesunds-fk-vard-haugesund
     date: 1977-07-27
     season: 1977
@@ -21967,6 +22053,54 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1977-08-27-kfk-aalesunds-fk
+    date: 1977-08-27
+    season: 1977
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: andredivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1977-09-10-aalesunds-fk-traeff
+    date: 1977-09-10
+    season: 1977
+    opponent: Træff
+    opponentClubId: traeff
+    competition: andredivisjon
+    homeAway: home
+    score: 2-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1977-09-17-bergsoy-aalesunds-fk
     date: 1977-09-17
     season: 1977
@@ -22018,6 +22152,222 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1978-05-15-aalesunds-fk-skarbovik
+    date: 1978-05-15
+    season: 1978
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: home
+    score: 7-1
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-05-20-aalesunds-fk-kfk
+    date: 1978-05-20
+    season: 1978
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: andredivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-05-27-valder-aalesunds-fk
+    date: 1978-05-27
+    season: 1978
+    opponent: Valder
+    opponentClubId: valder
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-06-04-clausenengen-aalesunds-fk
+    date: 1978-06-04
+    season: 1978
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: andredivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-06-25-aalesunds-fk-sunndal
+    date: 1978-06-25
+    season: 1978
+    opponent: Sunndal
+    opponentClubId: sunndal
+    competition: andredivisjon
+    homeAway: home
+    score: 0-1
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-08-05-aalesunds-fk-orsta
+    date: 1978-08-05
+    season: 1978
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: andredivisjon
+    homeAway: home
+    score: 5-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-08-19-kfk-aalesunds-fk
+    date: 1978-08-19
+    season: 1978
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: andredivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-09-02-aalesunds-fk-clausenengen
+    date: 1978-09-02
+    season: 1978
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: andredivisjon
+    homeAway: home
+    score: 0-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1978-10-01-sunndal-aalesunds-fk
+    date: 1978-10-01
+    season: 1978
+    opponent: Sunndal
+    opponentClubId: sunndal
+    competition: andredivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1978-10-08-neset-aalesunds-fk
     date: 1978-10-08
     season: 1978

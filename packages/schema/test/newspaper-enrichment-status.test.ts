@@ -15,6 +15,12 @@ const tidensKravSesongForSesong = new Set([
   "1949-09-18-aalesunds-fk-clausenengen", "1949-09-25-molde-fk-aalesunds-fk", "1950-05-07-clausenengen-aalesunds-fk",
   "1950-05-21-aalesunds-fk-kfk", "1950-05-28-braatt-aalesunds-fk", "1950-08-06-clausenengen-aalesunds-fk",
   "1950-09-17-braatt-aalesunds-fk", "1951-04-29-aalesunds-fk-clausenengen", "1951-05-13-aalesunds-fk-braatt",
+  // 3. divisjon 1977 og 1978.
+  "1977-05-28-aalesunds-fk-kfk", "1977-06-11-traeff-aalesunds-fk", "1977-06-26-clausenengen-aalesunds-fk",
+  "1977-08-27-kfk-aalesunds-fk", "1977-09-10-aalesunds-fk-traeff", "1978-05-15-aalesunds-fk-skarbovik",
+  "1978-05-20-aalesunds-fk-kfk", "1978-05-27-valder-aalesunds-fk", "1978-06-04-clausenengen-aalesunds-fk",
+  "1978-06-25-aalesunds-fk-sunndal", "1978-08-05-aalesunds-fk-orsta", "1978-08-19-kfk-aalesunds-fk",
+  "1978-09-02-aalesunds-fk-clausenengen", "1978-10-01-sunndal-aalesunds-fk",
   "1952-06-08-aalesunds-fk-kfk", "1952-08-10-clausenengen-aalesunds-fk", "1952-09-14-aalesunds-fk-kfk",
   "1952-10-12-kfk-aalesunds-fk", "1953-05-03-aalesunds-fk-molde-fk", "1953-05-10-aalesunds-fk-clausenengen",
   "1953-05-14-orsta-aalesunds-fk", "1953-05-31-traeff-aalesunds-fk", "1953-08-02-aalesunds-fk-halsa",
@@ -122,7 +128,7 @@ describe("newspaper enrichment status", () => {
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     const inRange = status.entries.filter((entry) => entry.season >= 1972 && entry.season <= 1978);
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(25).fill("pending"));
+      .toEqual(Array(39).fill("pending"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId));
 
     expect([1972, 1973, 1974, 1975, 1976, 1977, 1978].map((year) => scaled.filter((entry) => entry.season === year).length))
