@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { parseArchiveYaml as parseYaml } from "../yaml.js";
-import { repoRoot, dataDir } from "../load.js";
+import { repoRoot } from "../load.js";
 import { source } from "../source.js";
 import { provider } from "../entities.js";
 import { publicationExtraction } from "../extraction.js";
@@ -11,7 +11,7 @@ import { person } from "../person.js";
 import { organizationSnapshot } from "../organization.js";
 import { historicalObservation } from "../historical-observation.js";
 import { match } from "../match.js";
-import { loadPreservationExceptions } from "../preservation-exceptions.js";
+import { loadAuthorizedExceptions } from "../historical/archive-load.js";
 import { getDefaultBaseRevision, loadYamlMap, resolveGitSha } from "../historical/git.js";
 import { harvestBatchManifest } from "../historical/harvest-manifest.js";
 import { auditHarvestBatch, type HarvestAuditReport } from "../historical/harvest-audit-engine.js";
@@ -130,8 +130,6 @@ export function formatHarvestConsoleReport(report: HarvestAuditReport): string {
 }
 
 export async function runHarvestCheck(options: HarvestCheckCliOptions, root = repoRoot()): Promise<HarvestAuditReport> {
-  const rootDataDir = dataDir();
-
   let manifestFilePath: string;
   if (options.file) {
     manifestFilePath = resolve(root, options.file);
@@ -216,7 +214,14 @@ export async function runHarvestCheck(options: HarvestCheckCliOptions, root = re
     );
   }
 
-  const { exceptions } = await loadPreservationExceptions(rootDataDir);
+  // Samme regel som bevaringsvernet: et unntak gjelder fordi det sto i BASE.
+  // Endringen som bruker det, flytter det ut av fila med --consume, så HEAD-fila
+  // alene er tom nettopp i den PR-en som trenger unntaket.
+  const { authorized: exceptions } = await loadAuthorizedExceptions(
+    baseSha,
+    headRef === "working-tree" ? "working-tree" : headSha,
+    root,
+  );
 
   const report = auditHarvestBatch({
     manifest,
