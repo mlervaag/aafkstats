@@ -11,6 +11,7 @@ import { person } from "../person.js";
 import { organizationSnapshot } from "../organization.js";
 import { historicalObservation } from "../historical-observation.js";
 import { match } from "../match.js";
+import type { PreservationException } from "../preservation-exceptions.js";
 import { loadAuthorizedExceptions } from "../historical/archive-load.js";
 import { getDefaultBaseRevision, loadYamlMap, resolveGitSha } from "../historical/git.js";
 import { harvestBatchManifest } from "../historical/harvest-manifest.js";
@@ -129,6 +130,21 @@ export function formatHarvestConsoleReport(report: HarvestAuditReport): string {
   return lines.join("\n");
 }
 
+/**
+ * Unntakene batch-sjekken godtar, lest slik bevaringskontrollen leser dem: bare det som
+ * sto i BASE, er godkjent. Leste sjekken bare HEAD, ville et unntak som endringen har
+ * brukt og flyttet til arkivfila, ikke lenger gjelde, mens et unntak lagt inn i samme
+ * endring ville godkjent sin egen sletting.
+ */
+export async function loadHarvestExceptions(
+  baseSha: string,
+  headSha: string | "working-tree",
+  root: string,
+): Promise<PreservationException[]> {
+  const { authorized } = await loadAuthorizedExceptions(baseSha, headSha, root);
+  return authorized;
+}
+
 export async function runHarvestCheck(options: HarvestCheckCliOptions, root = repoRoot()): Promise<HarvestAuditReport> {
   let manifestFilePath: string;
   if (options.file) {
@@ -214,14 +230,7 @@ export async function runHarvestCheck(options: HarvestCheckCliOptions, root = re
     );
   }
 
-  // Samme regel som bevaringsvernet: et unntak gjelder fordi det sto i BASE.
-  // Endringen som bruker det, flytter det ut av fila med --consume, så HEAD-fila
-  // alene er tom nettopp i den PR-en som trenger unntaket.
-  const { authorized: exceptions } = await loadAuthorizedExceptions(
-    baseSha,
-    headRef === "working-tree" ? "working-tree" : headSha,
-    root,
-  );
+  const exceptions = await loadHarvestExceptions(baseSha, headSha, root);
 
   const report = auditHarvestBatch({
     manifest,

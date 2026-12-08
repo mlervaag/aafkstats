@@ -227,7 +227,7 @@ pnpm data:historical-preservation -- --base origin/main --consume
 
 Kommandoen kjører kontrollen, og går den gjennom, flytter den unntakene endringen brukte, til `data/preservation-exceptions-archive.yaml`. Vernet leser ikke arkivfila. Den finnes fordi begrunnelsene sier hvorfor en verdi ble endret.
 
-`historical-harvest:check` følger samme regel: et unntak gjelder fordi det sto i BASE, også når endringen har flyttet det ut av fila. Før desember 2026 leste kontrollen bare unntaksfila i arbeidstreet, og en PR som både brukte opp et unntak og endret et manifest, ble felt av sitt eget unntak.
+Batch-sjekken (`pnpm data:historical-harvest:check`) leser unntakene på samme måte: bare det som sto i BASE, gjelder. Den kjører når en PR endrer en fil i `data/harvests/`, for eksempel når en kamp-id i en batch byttes ut. Fram til desember 2026 leste den bare HEAD. Da godtok den ikke unntak som endringen hadde brukt og flyttet, og den godtok unntak som ble lagt inn i samme endring.
 
 Før desember 2026 ble unntakene stående etter bruk. Da lå det 318 unntak i fila, alle brukt, og hvert av dem ville godkjent en ny endring på samme sti uten at noen hadde sett på den. `data/preservation-exceptions.yaml` skal være tom når ingen endring venter.
 
