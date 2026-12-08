@@ -122,6 +122,7 @@ egne, senere løp.
   - *Rettet desember 2026:* Tabellen som ble lagret, summerte til 150–150, ikke 173–173, og hadde Stabæk (raden fra avdeling A) i stedet for Drafn. Tidens Krav 12.10.1970 s. 3 og RSSSF er enige om alle åtte radene, og tabellen er erstattet med dem. Se `docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md`.
 - **1971 (2. divisjon avd. B):** *Rettet desember 2026:* Tabellen fra side 15 hadde Mjølner i stedet for Steinkjer og andre tall for seks av åtte lag. Tidens Krav 4.10.1971 s. 6 og RSSSF er enige om alle åtte radene, og tabellen er erstattet med dem. NM-kampene mot Bodø/Glimt og Mjølner er ikke berørt.
 - **1974 (2. divisjon avd. B):** SFK side 14 trykker Lyn med 31–15 og Aalesund med 17–21. RSSSF bemerker at disse er NFFs offisielle tall (RSSSF oppgir 33–15 og 17–23). SFK følger de offisielle tallene, og tabellen balanserer perfekt (237 scorede mot 237 innslupne mål).
+  - *Rettet desember 2026:* Tidens Krav 7.10.1974 s. 8 har 33–15 og 17–23, som RSSSF. Tabellen følger nå Tidens Krav og RSSSF; NFFs tall står i merknaden. Se kontrollen nedenfor.
 - **1976 (NM 3. runde Folldal–AaFK):** SFK side 12 dokumenterer resultatet som «2–2 e e.omg. 3–3» (2–2 etter ordinær tid og 3–3 etter ekstraomganger). Den eksisterende kanoniske kampen beholder sin struktur, og kildereferansen er lagret med `extraTime: true`.
 - **1976 (Kvalifisering om å bli stående i 2. divisjon):** SFK side 12 dokumenterer oppgjørene mot Nessegutten (0–1 hjemme, 2–2 borte, tap 2–3 sammenlagt), som førte til at AaFK spilte i 3. divisjon i 1977. Kampene er lagret i `data/source-results/` uten oppdiktet dato da kilden ikke oppgir eksakt dato.
 - **1977 (3. divisjon avd. Møre):** Kristiansund vant avdelingen (24 poeng) og gikk til opprykkskvalifisering mot Stjørdals/Blink (`outcome: promotion_playoff`).
@@ -143,7 +144,7 @@ sluttabellen i Tidens Krav lest i faksimile før noe ble endret. Den samme kontr
 | 1971 | 2. divisjon avd. B | [1971/Second](https://www.rsssf.no/1971/Second.html) | – | – | TK 4.10.1971 s. 6 | Rettet i #351 |
 | 1972 | 2. divisjon avd. B | [1972/Second](https://www.rsssf.no/1972/Second.html) | ja, 236–236 | ingen | ikke lest | Uendret |
 | 1973 | 2. divisjon avd. B | [1973/Second](https://www.rsssf.no/1973/Second.html) | ja, 264–264 | ingen | ikke lest | Uendret |
-| 1974 | 2. divisjon avd. B | [1974/Second](https://www.rsssf.no/1974/Second.html) | ja, 237–237 | Lyn 31–15 og Aalesund 17–21, RSSSF 33–15 og 17–23. RSSSF oppgir arkivets tall som NFFs. | TK 7.10.1974 s. 8: Lyn 33–15 og Aalesund 17–23, som RSSSF | Uendret, se punktet om 1974 over |
+| 1974 | 2. divisjon avd. B | [1974/Second](https://www.rsssf.no/1974/Second.html) | ja, 237–237 | Lyn 31–15 og Aalesund 17–21, RSSSF 33–15 og 17–23. RSSSF oppgir arkivets tall som NFFs. | TK 7.10.1974 s. 8: Lyn 33–15 og Aalesund 17–23, som RSSSF | Rettet til 33–15 og 17–23 |
 | 1975 | 2. divisjon avd. A | [1975/Second](https://www.rsssf.no/1975/Second.html) | ja, 261–261 | ingen | ikke lest | Uendret |
 | 1976 | 2. divisjon avd. A | [1976/Second](https://www.rsssf.no/1976/Second.html) | ja, 260–260 | ingen | ikke lest | Uendret |
 | 1977 | 3. divisjon Møre | [1977/Third](https://www.rsssf.no/1977/Third.html) | ja, 213–213 | ingen | ikke lest | Uendret |
@@ -153,6 +154,7 @@ sluttabellen i Tidens Krav lest i faksimile før noe ble endret. Den samme kontr
 - **Feilen i 1970 og 1971 var ikke et mønster.** De åtte andre tabellene har samme lag i
   samme rekkefølge som RSSSF, og sju av dem er like på hvert tall. Opprykk og nedrykk
   stemmer med RSSSF alle år.
-- **1974** er den eneste uenigheten. Arkivet følger årsrapporten, som har NFFs tall, mens
-  Tidens Krav og RSSSF har tallene som ble spilt. Hvilken kamp avviket kommer fra, er ikke
-  funnet. Tabellen er ikke endret her.
+- **1974** er den eneste uenigheten. Årsrapporten har NFFs tall, mens Tidens Krav og RSSSF
+  har to mål mer for Lyn og mot Aalesund. Tidens Krav og RSSSF er enige om alle ti radene,
+  og tabellen følger dem fra desember 2026. Hvilken kamp de to målene skiller på, er ikke
+  funnet. NFFs tall står i merknaden til årsrapporten i tabellfila.

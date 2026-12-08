@@ -30,7 +30,7 @@ menneske har ikke kontrollert lesingen.
   oppfølging. De var ført fra kretsens årsrapporter og hadde feil lag og feil
   tall. Tidens Krav og RSSSF er enige om alle radene. En senere kontroll av de
   andre tabellene fra årsrapportene 1960–1979 fant ingen flere feil lag, men
-  rettet enkeltrader i fem tabeller (1960, 1963, 1965, 1967 og 1969).
+  rettet enkeltrader i seks tabeller (1960, 1963, 1965, 1967, 1969 og 1974).
 - **Ingen avistekst er lagret.** Kampfilene viser til utgave og side, og
   merknadene gjengir bare dagsordet i anførselstegn.
 
@@ -336,7 +336,9 @@ Kildehenvisningen til årsrapportene er beholdt i tabellfilene, med tomme
 uenige. Ingen av dem hadde feil lag. Fem tabeller hadde feil tall i én eller
 to rader og er rettet: Molde 1960, Raufoss 1963, Åndalsnes og Nord-Gossen
 1965, Molde og VRF 1967 og Falken 1969. KFK var også ført som nedrykket i
-1967, men beholdt plassen fordi Ålesund rykket opp. Funnene står under «Kildeavvik» i
+1967, men beholdt plassen fordi Ålesund rykket opp. I 1974 fulgte arkivet
+NFFs tabell (Lyn 31–15, Aalesund 17–21); Tidens Krav 7.10.1974 s. 8 og RSSSF
+har 33–15 og 17–23, og tabellen følger dem nå. Funnene står under «Kildeavvik» i
 `docs/data/SFK_ARSRAPPORTER_REVIEW_1960_1969.md` og
 `docs/data/SFK_ARSRAPPORTER_REVIEW_1970_1979.md`.
 
