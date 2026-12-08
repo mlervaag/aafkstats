@@ -25,7 +25,7 @@ totals:
   postMatchEvidence: 849
   canonicalLinked: 878
   ocrCorrelated: 842
-  facsimileReviewed: 434
+  facsimileReviewed: 436
   noOcrCandidate: 130
   notFound: 0
   pending: 871
@@ -37,27 +37,27 @@ totals:
   residualFixtureOnly: 0
   residualWeakCandidate: 18
   lineups: 914
-  goalscorers: 1082
-  arenas: 1067
-  attendances: 1037
-  referees: 1002
-  halfTimeScores: 1286
+  goalscorers: 1083
+  arenas: 1068
+  attendances: 1038
+  referees: 1003
+  halfTimeScores: 1287
   conflictCandidates: 36
   newLineups: 0
   newPlayers: 8292
   newGoalscorers: 0
-  newEvents: 938
-  newArenas: 190
-  newAttendances: 262
-  newReferees: 242
-  newHalfTimeScores: 276
+  newEvents: 941
+  newArenas: 191
+  newAttendances: 263
+  newReferees: 243
+  newHalfTimeScores: 277
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2588
-  ocrCandidates: 2520
-  visuallyReviewedPages: 434
-  averageCandidatesPerReviewedMatch: 2.5
+  searchedIssues: 2582
+  ocrCandidates: 2514
+  visuallyReviewedPages: 436
+  averageCandidatesPerReviewedMatch: 2.49
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2706,7 +2706,7 @@ seasons:
     postMatchEvidence: 2
     canonicalLinked: 2
     ocrCorrelated: 2
-    facsimileReviewed: 0
+    facsimileReviewed: 2
     noOcrCandidate: 0
     notFound: 0
     pending: 0
@@ -2718,27 +2718,27 @@ seasons:
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 1
-    arenas: 1
-    attendances: 1
-    referees: 1
-    halfTimeScores: 1
+    goalscorers: 2
+    arenas: 2
+    attendances: 2
+    referees: 2
+    halfTimeScores: 2
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 0
-    newAttendances: 1
-    newReferees: 0
-    newHalfTimeScores: 1
+    newEvents: 3
+    newArenas: 1
+    newAttendances: 2
+    newReferees: 1
+    newHalfTimeScores: 2
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 8
-    ocrCandidates: 8
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4
+    searchedIssues: 2
+    ocrCandidates: 2
+    visuallyReviewedPages: 2
+    averageCandidatesPerReviewedMatch: 1
   "1989":
     canonicalMatchesInScope: 22
     withSmpMention: 17
@@ -30105,58 +30105,8 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 2a0e1650e2c38e1e64e772c5b8a13642
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880519_106_113_1
-      url: https://www.nb.no/items/2a0e1650e2c38e1e64e772c5b8a13642?page=8
-      issued: 1988-05-19
-      page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - fixture_list
-        - match_report
-        - results_board
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1988-06-11-aalesunds-fk-clausenengen
-    date: 1988-06-11
-    season: 1988
-    opponent: Clausenengen
-    opponentClubId: clausenengen
-    competition: nm
-    homeAway: home
-    score: 0-4
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
@@ -30169,23 +30119,73 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 2a0e1650e2c38e1e64e772c5b8a13642
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880519_106_113_1
+      url: https://www.nb.no/items/2a0e1650e2c38e1e64e772c5b8a13642?page=8
+      issued: 1988-05-19
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-19, side 9, bekrefter Aalesunds FK–Hareid 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-06-11-aalesunds-fk-clausenengen
+    date: 1988-06-11
+    season: 1988
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: nm
+    homeAway: home
+    score: 0-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: f9e6d728321508b6a6770ed7094401c1
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880613_106_133_1
       url: https://www.nb.no/items/f9e6d728321508b6a6770ed7094401c1?page=13
       issued: 1988-06-13
       page: "14"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - home.halfTimeScore
@@ -30195,7 +30195,7 @@ entries:
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1988-06-13, side 14, bekrefter Aalesunds FK–Clausenengen 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-04-30-stord-aalesunds-fk
     date: 1989-04-30
     season: 1989

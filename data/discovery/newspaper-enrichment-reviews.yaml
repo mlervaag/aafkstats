@@ -14783,9 +14783,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1987-10-12, side 10, bekrefter Aalesunds FK–Lyn 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1988-05-18-aalesunds-fk-hareid
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 2a0e1650e2c38e1e64e772c5b8a13642
@@ -14793,36 +14793,40 @@ entries:
         url: https://www.nb.no/items/2a0e1650e2c38e1e64e772c5b8a13642?page=8
         issued: 1988-05-19
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a322
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - unknown
     issueId: 2a0e1650e2c38e1e64e772c5b8a13642
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880519_106_113_1
     url: https://www.nb.no/items/2a0e1650e2c38e1e64e772c5b8a13642?page=8
     issued: 1988-05-19
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a322
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1988-05-19, side 9, bekrefter Aalesunds FK–Hareid 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1988-06-11-aalesunds-fk-clausenengen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: f9e6d728321508b6a6770ed7094401c1
@@ -14830,24 +14834,22 @@ entries:
         url: https://www.nb.no/items/f9e6d728321508b6a6770ed7094401c1?page=13
         issued: 1988-06-13
         page: "14"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a323
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: f9e6d728321508b6a6770ed7094401c1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880613_106_133_1
     url: https://www.nb.no/items/f9e6d728321508b6a6770ed7094401c1?page=13
     issued: 1988-06-13
     page: "14"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a323
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
@@ -14857,7 +14859,7 @@ entries:
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1988-06-13, side 14, bekrefter Aalesunds FK–Clausenengen 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-04-30-stord-aalesunds-fk
     status: conflict_candidate
     reviewMethod: ocr_api

@@ -10,13 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: hareid
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 200
+referee: Ernst Trulssen
+events:
+  - minute: 21
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 37
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 52
+    type: penalty_goal
+    team: home
+    player: Einar Arne Roth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2a0e1650e2c38e1e64e772c5b8a13642?page=8
@@ -39,19 +54,34 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1988-cup-1988-05-18-aalesunds-fk-hareid
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2a0e1650e2c38e1e64e772c5b8a13642?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1988-05-19, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1988
     page: "16"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19880519-2a0e1650e2c38e1e64e772c5b8a13642
     page: "9"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1988-cup-1988-05-18-aalesunds-fk-hareid
+manual: []
