@@ -10,14 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: strindheim
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1100
+referee: Kjell Spanne
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Rune Ulvestad
+  - minute: 67
+    type: goal
+    team: away
+    player: Kjell Engesvik
+  - minute: 67
+    type: substitution
+    team: home
+    player: Einar Arne Roth
+    playerOff: Steinar Henden
+  - minute: 73
+    type: substitution
+    team: home
+    player: Lars Johan Bjerknes
+    playerOff: Erling Ytterland
+  - minute: 81
+    type: goal
+    team: away
+    player: Per Jørgensen
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Olav Aarø
+      - Tore Brogstad
+      - Frank Austdal
+      - Morten Kristiansen
+      - Rune Ulvestad
+      - Erling Ytterland
+      - Arild Holm
+      - Steinar Henden
+    subs:
+      - Lars Johan Bjerknes
+      - Einar Arne Roth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2bd7b33e0ee8a791f6a536774826483d?page=9
+    date: 1987-05-07
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83042&underside=kamper
@@ -36,6 +81,24 @@ providers:
     url: https://www.nb.no/items/333b5349a97b8402253642d76547123a?page=7
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2bd7b33e0ee8a791f6a536774826483d?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-05-07, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19870502-333b5349a97b8402253642d76547123a
+    page: "8"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +106,3 @@ aliases:
   fotball-no: "99005"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19870502-333b5349a97b8402253642d76547123a
-    page: "8"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
