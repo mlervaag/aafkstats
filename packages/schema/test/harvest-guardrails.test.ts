@@ -1,10 +1,14 @@
-import { describe, it, expect } from "vitest";
+import { afterAll, beforeAll, describe, it, expect } from "vitest";
 import {
   diffStructuralAdditivity,
   runArchivePreservationAudit,
 } from "../src/historical/archive-preservation.js";
+import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { readFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { loadHarvestExceptions } from "../src/cli/historical-harvest-check.js";
 import {
   appendToExceptionArchive,
   parsePreservationExceptions,
@@ -580,6 +584,56 @@ describe("Unntak kan ikke godkjennes av endringen som bruker dem", () => {
     const otherPath = { ...exception, path: "roles/kasserer-1930" };
     expect(preservationExceptionKey(exception)).not.toBe(preservationExceptionKey(otherPath));
     expect(resolveAuthorizedExceptions([exception], [otherPath]).selfApproved).toHaveLength(1);
+  });
+});
+
+describe("Batch-sjekken leser unntakene slik bevaringskontrollen gjør", () => {
+  // Et eget git-repo med to commits: BASE har unntaket, HEAD har brukt det og flyttet det
+  // til arkivfila, og har lagt inn et nytt. Konfigurasjonen holdes utenfor brukerens egen.
+  const unntak = (id: string) =>
+    `  - entity: person\n    id: ${id}\n    path: name\n    change: mutate\n    reason: Navnet var feil skrevet i kilden.\n`;
+  let dir: string;
+  let base: string;
+  let head: string;
+
+  beforeAll(() => {
+    dir = mkdtempSync(join(tmpdir(), "aafk-harvest-unntak-"));
+    const tomConfig = join(dir, "tom.gitconfig");
+    writeFileSync(tomConfig, "");
+    const git = (...args: string[]) =>
+      execFileSync("git", ["-c", "user.name=Test", "-c", "user.email=test@example.invalid", ...args], {
+        cwd: dir,
+        env: { ...process.env, GIT_CONFIG_GLOBAL: tomConfig, GIT_CONFIG_NOSYSTEM: "1" },
+        encoding: "utf8",
+      }).trim();
+    git("init", "-q");
+    mkdirSync(join(dir, "data"));
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), `exceptions:\n${unntak("lauritz-giske")}`);
+    git("add", "data");
+    git("commit", "-q", "-m", "base");
+    base = git("rev-parse", "HEAD");
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), `exceptions:\n${unntak("ny-person")}`);
+    writeFileSync(join(dir, "data", "preservation-exceptions-archive.yaml"), `exceptions:\n${unntak("lauritz-giske")}`);
+    git("add", "data");
+    git("commit", "-q", "-m", "head");
+    head = git("rev-parse", "HEAD");
+  });
+
+  afterAll(() => rmSync(dir, { recursive: true, force: true }));
+
+  it("godtar et unntak som endringen har brukt og flyttet til arkivfila", async () => {
+    const exceptions = await loadHarvestExceptions(base, head, dir);
+    expect(exceptions.map((ex) => ex.id)).toContain("lauritz-giske");
+  });
+
+  it("godtar ikke et unntak som er lagt inn i samme endring", async () => {
+    const exceptions = await loadHarvestExceptions(base, head, dir);
+    expect(exceptions.map((ex) => ex.id)).not.toContain("ny-person");
+  });
+
+  it("leser HEAD fra arbeidstreet når sjekken kjøres lokalt", async () => {
+    const exceptions = await loadHarvestExceptions(base, "working-tree", dir);
+    expect(exceptions.map((ex) => ex.id)).toEqual(["lauritz-giske"]);
   });
 });
 
