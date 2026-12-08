@@ -15,8 +15,84 @@ away:
   clubId: aalesunds-fk
   score: 5
   halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1500
+referee: Rolf Madsen
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 52
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 62
+    type: substitution
+    team: home
+    player: Ronny Myklebust
+    playerOff: Geir Sundal
+  - minute: 72
+    type: substitution
+    team: home
+    player: Trond Moldskred
+    playerOff: John Åge Sundal
+  - minute: 80
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 82
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: Tore Brogstad
+  - minute: 84
+    type: goal
+    team: away
+    player: Morten Kristiansen
+  - minute: 85
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Morten Kristiansen
+  - minute: 87
+    type: goal
+    team: away
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Bård Ringstad
+      - Oddvin Kragseth
+      - Audun Wingsternes
+      - Geir Sundal
+      - John Åge Sundal
+      - Einar Warholm
+      - Otto Sundgot
+      - Geir Holstad
+      - Per Ivar Roald
+      - Jan Arild Roppen
+      - Einar Magne Skeide
+    subs:
+      - Ronny Myklebust
+      - Trond Moldskred
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Frank Austdal
+      - Tore Brogstad
+      - Morten Kristiansen
+      - Olav Aarø
+      - Lars Johan Bjerknes
+      - Einar Arne Roth
+      - Arild Holm
+    subs:
+      - Erling Ytterland
+      - Flemming Dyrkorn
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0601a4c14af124bcea1aa1a3f2d7c71f?page=10
@@ -43,13 +119,16 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99083"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0601a4c14af124bcea1aa1a3f2d7c71f?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-08-17, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870817-0601a4c14af124bcea1aa1a3f2d7c71f
     page: "11"
@@ -59,4 +138,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1500
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99083"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

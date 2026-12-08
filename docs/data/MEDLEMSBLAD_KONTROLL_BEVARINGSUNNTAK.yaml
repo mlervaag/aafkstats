@@ -1,0 +1,655 @@
+# Forslag til unntak fra bevaringsvernet. Fila er ikke i bruk.
+#
+# Unntakene åpner for rettingene som er beskrevet i
+# MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md. De gjelder først når de er flyttet til
+# data/preservation-exceptions.yaml i en egen endring og ligger på main.
+# Stiene er slik `pnpm data:historical-preservation` melder dem.
+exceptions:
+- entity: match
+  id: 1960-05-08-molde-fk-aalesunds-fk
+  path: home/score
+  change: mutate
+  reason: Resultatet rettes fra 2–2 til 1–1. Tidens Krav 9.5.1960 s. 4 og medlemsbladet 1965 s. 15 har 1–1. Arkivets 2–2 står ikke i noen kilde.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-08-molde-fk-aalesunds-fk
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 2–2 til 1–1. Tidens Krav 9.5.1960 s. 4 og medlemsbladet 1965 s. 15 har 1–1. Arkivets 2–2 står ikke i noen kilde.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-08-molde-fk-aalesunds-fk
+  path: sources/medlemsblad-for-aalesunds-fotb-1960-146a:69
+  change: remove
+  reason: Kildehenvisningen til side 69 erstattes med side 60. Side 69 er en prosaoppsummering uten resultater; resultatlisten står på side 60.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-08-molde-fk-aalesunds-fk
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-08-molde-fk-aalesunds-fk
+  path: conflicts[1]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-15-braatt-aalesunds-fk
+  path: home/score
+  change: mutate
+  reason: Resultatet rettes fra 1–4 til 2–1. Tidens Krav 16.5.1960 s. 4 og medlemsbladet 1965 s. 15 har 2–1 til Braatt. Arkivets 1–4 står ikke i noen kilde.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-15-braatt-aalesunds-fk
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 1–4 til 2–1. Tidens Krav 16.5.1960 s. 4 og medlemsbladet 1965 s. 15 har 2–1 til Braatt. Arkivets 1–4 står ikke i noen kilde.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-15-braatt-aalesunds-fk
+  path: sources/medlemsblad-for-aalesunds-fotb-1960-146a:69
+  change: remove
+  reason: Kildehenvisningen til side 69 erstattes med side 60. Side 69 er en prosaoppsummering uten resultater; resultatlisten står på side 60.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-15-braatt-aalesunds-fk
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-15-braatt-aalesunds-fk
+  path: conflicts[1]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-22-aalesunds-fk-hodd
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 0–1 til 0–5. Tidens Krav 23.5.1960 s. 5 og medlemsbladene for 1960 (s. 60) og 1965 (s. 15) har 0–5.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+- entity: match
+  id: 1960-05-22-aalesunds-fk-hodd
+  path: sources/medlemsblad-for-aalesunds-fotb-1960-146a:69
+  change: remove
+  reason: Kildehenvisningen til side 69 erstattes med side 60. Side 69 er en prosaoppsummering uten resultater; resultatlisten står på side 60.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1960-05-22-aalesunds-fk-hodd
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+- entity: match
+  id: 1962-08-05-clausenengen-aalesunds-fk
+  path: home/score
+  change: mutate
+  reason: Resultatet rettes fra 0–1 til 2–4. Tidens Krav 6.8.1962 s. 5 og medlemsbladet 1962 s. 59 har 4–2 til Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-08-05-clausenengen-aalesunds-fk
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 0–1 til 2–4. Tidens Krav 6.8.1962 s. 5 og medlemsbladet 1962 s. 59 har 4–2 til Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-08-05-clausenengen-aalesunds-fk
+  path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+  change: mutate
+  reason: Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk fører.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: match
+  id: 1962-08-05-clausenengen-aalesunds-fk
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-08-05-clausenengen-aalesunds-fk
+  path: conflicts[1]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-09-molde-fk-aalesunds-fk
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 1–1 til 1–5. Tidens Krav 10.9.1962 s. 5 og medlemsbladet 1962 s. 59 har 5–1 til Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-09-molde-fk-aalesunds-fk
+  path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+  change: mutate
+  reason: Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk fører.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: match
+  id: 1962-09-09-molde-fk-aalesunds-fk
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-23-aalesunds-fk-braatt
+  path: home/score
+  change: mutate
+  reason: Resultatet rettes fra 8–0 til 5–1. Tidens Krav 24.9.1962 s. 5 og medlemsbladet 1962 s. 59 har 5–1.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-23-aalesunds-fk-braatt
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 8–0 til 5–1. Tidens Krav 24.9.1962 s. 5 og medlemsbladet 1962 s. 59 har 5–1.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-23-aalesunds-fk-braatt
+  path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+  change: mutate
+  reason: Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk fører.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: match
+  id: 1962-09-23-aalesunds-fk-braatt
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-23-aalesunds-fk-braatt
+  path: conflicts[1]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-30-kfk-aalesunds-fk
+  path: home/score
+  change: mutate
+  reason: Resultatet rettes fra 4–5 til 1–1. Tidens Krav 1.10.1962 s. 5 og medlemsbladet 1962 s. 59 har 1–1.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-30-kfk-aalesunds-fk
+  path: away/score
+  change: mutate
+  reason: Resultatet rettes fra 4–5 til 1–1. Tidens Krav 1.10.1962 s. 5 og medlemsbladet 1962 s. 59 har 1–1.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-30-kfk-aalesunds-fk
+  path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+  change: mutate
+  reason: Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk fører.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: match
+  id: 1962-09-30-kfk-aalesunds-fk
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1962-09-30-kfk-aalesunds-fk
+  path: conflicts[1]
+  change: remove
+  reason: Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme konflikt som løst når resultatet rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '16'
+- entity: match
+  id: 1955-08-14-kfk-aalesunds-fk
+  path: file
+  change: delete_file
+  reason: Hjemmelaget er feil. Tidens Krav 15.8.1955 s. 2 og medlemsbladet 1965 s. 14 sier at kampen gikk på Aksla og at Aalesund vant 2–0. Lagene er kampens identitet, så kampen føres på nytt som 1955-08-14-aalesunds-fk-kfk.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '14'
+- entity: match
+  id: 1955-10-09-aalesunds-fk-kfk
+  path: file
+  change: delete_file
+  reason: Hjemmelaget er feil. Tidens Krav 10.10.1955 s. 2 og medlemsbladet 1965 s. 14 sier at kampen gikk i Kristiansund og at KFK vant 3–2. Kampen føres på nytt som 1955-10-09-kfk-aalesunds-fk.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '14'
+- entity: match
+  id: 1955-09-25-langevag-aalesunds-fk
+  path: file
+  change: delete_file
+  reason: Kampen ble ikke spilt. Tidens Krav 26.9.1955 s. 2 sier at Aalesund tapte 0–1 for Molde på Aksla denne dagen, og at Langevåg vant 2–0 over Træff i Molde. Den riktige kampen er ført som 1955-09-25-aalesunds-fk-molde-fk.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '14'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  path: seasons/year=1955/results/claimId=srcclaim-fc95d2f504a58eac579db85560242600/matchId
+  change: mutate
+  reason: Påstanden «ÅFK—KFK* 2—3» peker på kampen 9. oktober 1955, som får ny ID når hjemmelaget rettes.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '14'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-c5adc21b12bc1ffa1f01c652e751b1cb/score[0]
+  change: remove
+  reason: Påstanden sier at side 59 fører 1–0 mot Clausenengen. Siden er lest i faksimile og fører 4–2, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-c5adc21b12bc1ffa1f01c652e751b1cb/score[1]
+  change: remove
+  reason: Påstanden sier at side 59 fører 1–0 mot Clausenengen. Siden er lest i faksimile og fører 4–2, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-c5adc21b12bc1ffa1f01c652e751b1cb/note
+  change: mutate
+  reason: Påstanden sier at side 59 fører 1–0 mot Clausenengen. Siden er lest i faksimile og fører 4–2, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-b9a80b4aafb304c7dd5006325ae6e06d/score[1]
+  change: remove
+  reason: Påstanden sier at side 59 fører 1–1 mot Molde. Siden er lest i faksimile og fører 5–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-b9a80b4aafb304c7dd5006325ae6e06d/note
+  change: mutate
+  reason: Påstanden sier at side 59 fører 1–1 mot Molde. Siden er lest i faksimile og fører 5–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-4fe4d1f1034f7d6ffef98e94910561c2/score[0]
+  change: remove
+  reason: Påstanden sier at side 59 fører 8–0 mot Braatt. Siden er lest i faksimile og fører 5–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-4fe4d1f1034f7d6ffef98e94910561c2/score[1]
+  change: remove
+  reason: Påstanden sier at side 59 fører 8–0 mot Braatt. Siden er lest i faksimile og fører 5–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-4fe4d1f1034f7d6ffef98e94910561c2/note
+  change: mutate
+  reason: Påstanden sier at side 59 fører 8–0 mot Braatt. Siden er lest i faksimile og fører 5–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-a6c1019b7605924d3f0462f57903a88d/score[0]
+  change: remove
+  reason: Påstanden sier at side 59 fører 5–4 mot KFK. Siden er lest i faksimile og fører 1–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-a6c1019b7605924d3f0462f57903a88d/score[1]
+  change: remove
+  reason: Påstanden sier at side 59 fører 5–4 mot KFK. Siden er lest i faksimile og fører 1–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1962-5664
+  path: seasons/year=1962/results/claimId=srcclaim-a6c1019b7605924d3f0462f57903a88d/note
+  change: mutate
+  reason: Påstanden sier at side 59 fører 5–4 mot KFK. Siden er lest i faksimile og fører 1–1, sett fra Aalesund.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+    page: '59'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-312c7527139eec7cbfae420b002c6e3f
+  change: remove
+  reason: Påstanden «Træff 1–0» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-59c751073412d9eb9e43d42670bddedf
+  change: remove
+  reason: Påstanden «Sverre 1–3» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-dcffce19ece0120df1e12e54594e60e0
+  change: remove
+  reason: Påstanden «Clausenengen 0–1» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-0b57cd6ac3e326856316f1a65c43ec64
+  change: remove
+  reason: Påstanden «Molde 2–2» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-7f1a21efab2a3139c488c268835160e4
+  change: remove
+  reason: Påstanden «Braatt 4–1» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-ebacd8c0cb8b76fc7c0b14977a1d4e9b
+  change: remove
+  reason: Påstanden «Hødd 0–1» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-8f07e6b9864a906732c5712bfc277b84
+  change: remove
+  reason: Påstanden «Skarbøvik 3–1» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-cbcb742438714027b2910e8101e18c38
+  change: remove
+  reason: Påstanden «Herd 1–2» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-5990ef73f178726f7eb888bb020a1f58
+  change: remove
+  reason: Påstanden «KFK 1–1» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-883a73cce28f0745c73ae4bea386dd83
+  change: remove
+  reason: Påstanden «Langevåg 1–2» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-e8f1fcc88cef39ccf0f371c4d5159ac6
+  change: remove
+  reason: Påstanden «Braatt 3–0» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-80ccc7db2b7e66bab15527ca213a430a
+  change: remove
+  reason: Påstanden «Hødd 2–0» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-fb3893433c3aa1bae0ba8b3e37adab4d
+  change: remove
+  reason: Påstanden «Molde 1–2» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-641e65109f107a791482f7b8664fb569
+  change: remove
+  reason: Påstanden «Rollon 2–1» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-53fab64156848ac93c907d0be519260e
+  change: remove
+  reason: Påstanden «Herd 3–2» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1960-146a
+  path: seasons/year=1960/results/srcclaim-c4f6e7d17713128bfaa3d671263e199e
+  change: remove
+  reason: Påstanden «KFK 4–3» viser til side 69, som er en prosaoppsummering uten resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: '60'
+- entity: match
+  id: 1959-07-16-aalesunds-fk-tatran-presov
+  path: file
+  change: delete_file
+  reason: Kampen ble spilt 12. juli og endte 0–3, ikke 1–4 den 16. juli. Tidens Krav 13.7.1959 s. 2 og medlemsbladet 1959 s. 39 og 60 er enige. Arkivets dato, resultat, pausestilling, tilskuertall og lag står ikke på side 26, som kampen viser til. Datoen er en del av ID-en, så kampen føres på nytt som 1959-07-12-aalesunds-fk-tatran-presov.
+  sources:
+  - &id001
+    sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: '39'
+  - &id002
+    sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: '60'
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: '15'
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/score[0]
+  change: remove
+  reason: Resultatlisten på side 60 fører «Presov 0—3», lest i faksimile. Påstanden sa 1–4.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/score[1]
+  change: remove
+  reason: Resultatlisten på side 60 fører «Presov 0—3», lest i faksimile. Påstanden sa 1–4.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/date
+  change: mutate
+  reason: Kampen ble spilt 12. juli, ikke 16. juli. Medlemsbladet 1959 s. 39 og Tidens Krav 13.7.1959 s. 2.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/matchId
+  change: mutate
+  reason: Kampen får ny ID når datoen rettes.
+  sources:
+  - *id001
+  - *id002
+- entity: source_result
+  id: medlemsblad-for-aalesunds-fotb-1959-515a
+  path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/note
+  change: mutate
+  reason: Merknaden gjentar resultatet 1–4, som ikke står i bladet.
+  sources:
+  - *id001
+  - *id002
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[0]
+  change: remove
+  reason: 'Einar Aas står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: &id003
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: '44'
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[3]
+  change: remove
+  reason: 'Asbjørn Korsnes står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[4]
+  change: remove
+  reason: 'Asbjørn Rutgerson står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[7]
+  change: remove
+  reason: 'Torid Fladmark står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[8]
+  change: remove
+  reason: 'Kjell Iversen står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: lineups/home/starters[10]
+  change: remove
+  reason: 'Arne Finsnes står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen, Tollås, Molværsmyr, Kristoffersen.'
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: sources/medlemsblad-for-aalesunds-fotb-1957-7672:38
+  change: remove
+  reason: Referatet står på side 44, ikke side 38. Kildehenvisningen føres på nytt med riktig side.
+  sources: *id003
+- entity: match
+  id: 1957-07-28-aalesunds-fk-westbahn-linz
+  path: conflicts[0]
+  change: remove
+  reason: Konflikten om laget ble ført inn uløst da avviket ble funnet. Den løses når laget rettes etter medlemsbladet 1957 s. 44.
+  sources: *id003

@@ -10,14 +10,52 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: dahle
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 439
+referee: Terje Holvik
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 39
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 44
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 45
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 47
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 53
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 58
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 67
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f13b1f96f9175b01c29db068e04bc4fc?page=14
+    date: 2000-07-31
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +70,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206081.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f13b1f96f9175b01c29db068e04bc4fc?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-07-31, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

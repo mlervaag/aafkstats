@@ -10,14 +10,68 @@ competition:
 home:
   clubId: moss
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: mellos-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2208
+referee: Ole Kamben
+events:
+  - minute: 62
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 74
+    type: penalty_goal
+    team: home
+    player: Christian Michelsen
+  - minute: 86
+    type: goal
+    team: home
+    player: Jon André Fredriksen
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Per Morten Kristiansen
+      - Anders Østli
+      - Rune Tangen
+      - Vidar Martinsen
+      - Tom Reidar Haraldsen
+      - Tor Erik Moen
+      - Joachim Walltin
+      - Alexander Forsberg
+      - Anders Juliussen
+      - Christian Michelsen
+      - Håvard Sakariassen
+    subs:
+      - Andreas Johansen
+      - Lars Herbert Nordgård
+      - Jon André Fredriksen
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Simonsen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Frode Fagermo
+      - Rune Johansen
+      - Erlend Holm
+      - Jonny Hansen
+      - Joakim Austnes
+      - Morten Moldskred
+    subs:
+      - Lasse Olsen
+      - Oddbjørn Lie
+      - Marius Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d54ce8047c1eb41b2d8b19ec66f4ac97?page=18
+    date: 2004-11-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,8 +85,54 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b7ea956a576a71615dd4a53fc20a08ba?page=33
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-11-01, side 34. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d54ce8047c1eb41b2d8b19ec66f4ac97?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-11-01, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed6d18706ddba6a4a0757417bb44f93a?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Moss Avis 2004-11-01, side 16, som tredje kilde for skrivemåten av Fredriksens fornavn. Målminuttene der stemmer med arkivet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[2].player
+    values:
+      - value: Jon André Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 1. november 2004, side 34.
+      - value: John André Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 1. november 2004, side 19.
+      - value: Jon-André Fredriksen
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Moss Avis 1. november 2004, side 16.
+    resolved: true
+    chosen: Jon André Fredriksen
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Dagsavisen og Moss Avis skriver fornavnet Jon André, Moss Avis med bindestrek. Sunnmørsposten er alene om John André.
+    locked: false
+    note: Sunnmørsposten og Moss Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-31-moss-aalesunds-fk

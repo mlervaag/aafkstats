@@ -10,14 +10,57 @@ competition:
 home:
   clubId: hodd
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3249
+referee: Svein Oddvar Moen
+events:
+  - minute: 53
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
+lineups:
+  home:
+    starters:
+      - Lars Ivar Moldskred
+      - Cato Eiksund Rogne
+      - Sindre Eid
+      - Øyvind Halkjelsvik
+      - Glenn Hartmann
+      - Stig Haugland
+      - Georg Aursnes
+      - Tommy Sylte
+      - Erling Ytterland
+      - Geir Televik
+      - Magnus Myklebust
+    subs:
+      - Mads André Værnes
+      - Dag Roar Ørsal
+      - André Skotheim
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0a42e71b528ce798e0a9ef9b1c2800ed?page=18
+    date: 2002-08-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +74,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b69e9c831bb50b22ae0969530c168a7?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-08-26, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a42e71b528ce798e0a9ef9b1c2800ed?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-08-26, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

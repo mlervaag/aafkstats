@@ -10,14 +10,59 @@ competition:
 home:
   clubId: raufoss-il
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1142
+referee: Kristoffer Helgerud
+events:
+  - minute: 77
+    type: own_goal
+    team: away
+    player: Mattias Andersson
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Olav Dalen
+      - Kai Erik Moen
+      - Fredrik Bryngelsson
+      - Mikael Öhrman
+      - Tom Larsen
+      - Mattias Andersson
+      - Albert Cole
+      - Espen Haug
+      - Harald Lødemel
+      - Espen Minde
+      - Neil Tarrant
+    subs:
+      - Peder Svartbæk
+      - Helge Jøndal
+      - Petter Senstad
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Rune Johansen
+      - Tor Hogne Aarøy
+    subs:
+      - Marius Aam
+      - Eirik Hoseth
+      - Adam Skumawitz
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9616fb097b88c509d474af25617a8dee?page=17
+    date: 2004-05-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +76,24 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7fbf59de2fa0ed721127d526f8f30e70?page=33
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-05-24, side 34. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9616fb097b88c509d474af25617a8dee?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-05-24, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

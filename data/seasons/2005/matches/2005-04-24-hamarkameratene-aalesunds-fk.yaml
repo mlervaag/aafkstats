@@ -10,14 +10,68 @@ competition:
 home:
   clubId: hamarkameratene
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: briskeby-arena
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 6735
+referee: Svein Oddvar Moen
+events:
+  - minute: 4
+    type: penalty_goal
+    team: home
+    player: Jan Michaelsen
+  - minute: 81
+    type: goal
+    team: home
+    player: Oluwasegun Abiodun
+  - minute: 83
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Axel Smeets
+      - Peter Sørensen
+      - Joachim Sørum
+      - Jarl André Storbæk
+      - Espen Olsen
+      - Jan Michaelsen
+      - Espen Haug
+      - Petter Vaagan Moen
+      - Oluwasegun Abiodun
+      - Geir Frigård
+    subs:
+      - Vegar Bjerke
+      - Kenneth Dokken
+      - Felix Ademola
+  away:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Stian Johnsen
+      - Joakim Austnes
+      - Rune Johansen
+      - Trond Fredriksen
+      - Lasse Olsen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Morten Moldskred
+      - Abdoulaye M'Baye
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8b754514c50e3d03731eb727045de8cd?page=16
+    date: 2005-04-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,6 +85,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/3s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b754514c50e3d03731eb727045de8cd?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-04-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

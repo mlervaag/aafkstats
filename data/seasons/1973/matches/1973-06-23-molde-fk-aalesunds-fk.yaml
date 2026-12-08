@@ -1,0 +1,69 @@
+id: 1973-06-23-molde-fk-aalesunds-fk
+date: 1973-06-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1973
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/bc242a4a9cbab43307d1a679fe38c551?page=5
+    date: 1973-06-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc242a4a9cbab43307d1a679fe38c551?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 25.6.1973 s. 6 av en assistent 8. desember 2026. Referatet nevner seieren over Aalesund 1–0 «St. Hansaften på Molde stadion» og «Kampen mot Aalesund lørdag», altså 23. juni. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: "1973-06-24"
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, fra vårterminlisten i medlemsbladet 1973 s. 4 («24. juni»). Terminlisten sier når kampen var satt opp, ikke når den ble spilt.
+      - value: "1973-06-23"
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 25.6.1973 s. 6, lest i faksimile: Molde vant 1–0 over Aalesund «St. Hansaften på Molde stadion», og «Kampen mot Aalesund lørdag»."
+    resolved: true
+    chosen: "1973-06-23"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Referatet dagen etter sier hvilken dag kampen ble spilt, og St. Hansaften og lørdag peker på samme dag. Terminlisten sier bare hva som var planlagt.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
+    page: "4"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+    note: "Vårterminlisten (s. 4) satte kampen opp til «24. juni: Molde—AAFK». Den ble spilt dagen før, se konflikten om dato."
+  - sourceId: medlemsblad-for-aalesunds-fotb-1973-d4e1
+    page: "2"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: "Sesongoversiktens seriekamper (s. 2) fører kampen mot Molde borte med 0–1 sett fra AaFK."

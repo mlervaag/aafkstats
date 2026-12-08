@@ -15,11 +15,60 @@ away:
   clubId: clausenengen
   score: 4
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 300
+referee: Carl Petter Carlsen
+events:
+  - minute: 18
+    type: goal
+    team: away
+    player: Øyvind Leonhardsen
+  - minute: 35
+    type: goal
+    team: away
+    player: Øyvind Leonhardsen
+  - minute: 68
+    type: goal
+    team: away
+    player: Ola Lyngvær
+  - minute: 82
+    type: substitution
+    team: away
+    player: Jan K. Malin
+    playerOff: Martin Gustad
+  - minute: 84
+    type: goal
+    team: away
+    player: Øyvind Leonhardsen
+  - minute: 85
+    type: substitution
+    team: away
+    player: Nils Jørgensen
+    playerOff: Hallstein Kvisvik
+lineups:
+  away:
+    starters:
+      - Terje Sjøasæter
+      - Meier Brevik
+      - Andre Flem
+      - Johan M. Teiseth
+      - Kjell Arne Rød
+      - Jan Erik Mikalsen
+      - Øyvind Leonhardsen
+      - Hallstein Kvisvik
+      - Martin Gustad
+      - Ola Lyngvær
+      - Åsmund Brevik
+    subs:
+      - Nils Jørgensen
+      - Jan K. Malin
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f9e6d728321508b6a6770ed7094401c1?page=13
+    date: 1988-06-13
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/e31a79a121a0ecc7cf66daf13b1c0479?page=10
     date: 1988-06-13
 providers:
   - providerId: rsssf
@@ -42,16 +91,24 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1988-cup-1988-06-11-aalesunds-fk-clausenengen
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e31a79a121a0ecc7cf66daf13b1c0479?page=10
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1988-06-13, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1988
     page: "16"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19880613-f9e6d728321508b6a6770ed7094401c1
     page: "14"
@@ -61,4 +118,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 300
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1988-cup-1988-06-11-aalesunds-fk-clausenengen
+manual: []

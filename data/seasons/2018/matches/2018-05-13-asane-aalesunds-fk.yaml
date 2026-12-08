@@ -18,6 +18,8 @@ away:
   halfTimeScore: 2
 venueId: myrdal-gress
 neutralVenue: false
+attendance: 736
+referee: Bjørn Hansen
 events:
   - minute: 31
     type: yellow_card
@@ -152,6 +154,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2018&oldid=152002552
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

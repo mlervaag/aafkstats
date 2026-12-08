@@ -10,14 +10,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: valerenga
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10778
+referee: Tommy Skjerven
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Erlend Holm
+      - Amund Skiri
+      - Magnus Kihlberg
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Mattias Nylund
+      - Denis Selimovic
+      - Jonathan Parr
+  away:
+    formation: 4-4-2
+    starters:
+      - Arni Gautur Arason
+      - Jarl André Storbæk
+      - André Muri
+      - Kjetil Wæhler
+      - Allan Jepsen
+      - Freddy dos Santos
+      - Jørgen Jalland
+      - Christian Grindheim
+      - Kristian Brix
+      - Morten Berre
+      - Rune Lange
+    subs:
+      - Sebastian Mila
+      - Jan Derek Sørensen
+      - Glenn Roberts
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6c065f991d12125b09ac85d5f0c7f28d?page=19
+    date: 2007-06-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +77,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/12s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c065f991d12125b09ac85d5f0c7f28d?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-25, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

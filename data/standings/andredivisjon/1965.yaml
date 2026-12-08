@@ -63,8 +63,8 @@ table:
     wins: 4
     draws: 0
     losses: 10
-    goalsFor: 14
-    goalsAgainst: 34
+    goalsFor: 15
+    goalsAgainst: 35
     points: 8
     outcome: none
   - position: 7
@@ -74,8 +74,8 @@ table:
     wins: 2
     draws: 2
     losses: 10
-    goalsFor: 16
-    goalsAgainst: 50
+    goalsFor: 17
+    goalsAgainst: 51
     points: 6
     outcome: relegated
   - position: 8
@@ -90,10 +90,34 @@ table:
     points: 5
     outcome: relegated
 progression: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c919c4a7192315151aa3c342ab48fa5?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen «3. divisjon Møre (ferdigspilt)» i Tidens Krav 4.10.1965 s. 7,
+      lest i faksimile av en assistent 8. desember 2026. Avisen gir kamper, mål og
+      poeng for alle åtte lagene, ikke seire, uavgjorte og tap. Åndalsnes står med
+      15–35 og Nord-Gossen med 17–51.
+  - providerId: rsssf
+    url: https://www.rsssf.no/1965/Third.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Kamper, mål og poeng er de samme som i Tidens Krav
+      for alle åtte lagene. Seire, uavgjorte og tap er de samme som i kretsens
+      årsrapport.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1965
     page: "4"
-    fields:
-      - table
+    fields: []
+    note: >
+      Tabellen som ble lagret fra denne siden i august 2026, hadde Åndalsnes med
+      14–34 og N.Gossen med 16–50. Tidens Krav og RSSSF har 15–35 og 17–51, og
+      radene er rettet i desember 2026. De andre seks radene stemmer.
 note: >
-  3. divisjon Møre 1965. Sunnmøre Fotballkrets er primærkilde.
+  3. divisjon Møre 1965. Tidens Krav og RSSSF er enige om alle åtte radene.
+  Kretsens årsrapport var kilden til tabellen fram til desember 2026.

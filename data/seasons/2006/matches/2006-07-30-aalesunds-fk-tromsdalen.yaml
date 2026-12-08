@@ -10,14 +10,96 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: tromsdalen
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 9770
+referee: Frank Vik
+events:
+  - minute: 19
+    type: goal
+    team: away
+    player: Morten Giæver
+  - minute: 46
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Dag Roar Ørsal
+  - minute: 52
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 55
+    type: goal
+    team: away
+    player: Bård Karlsen
+  - minute: 70
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Herman Ekeberg
+  - minute: 82
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 85
+    type: substitution
+    team: away
+    player: Are Johannessen
+    playerOff: Espen Minde
+  - minute: 90
+    type: substitution
+    team: away
+    player: Eirik Yndestad
+    playerOff: Bjørn Strøm
+  - minute: 90
+    type: substitution
+    team: away
+    player: Aleksander Samuelsen
+    playerOff: Bård Karlsen
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Erlend Holm
+  away:
+    formation: 4-4-2
+    starters:
+      - Eirik Sørensen
+      - Leo Olsen
+      - Lars Nymo Trulsen
+      - Georg Jensen
+      - Daniel Reinoso
+      - Bjørn Strøm
+      - Morten Giæver
+      - Thomas Heide
+      - Espen Minde
+      - Bård Karlsen
+      - Ole Talberg
+    subs:
+      - Are Johannessen
+      - Eirik Yndestad
+      - Aleksander Samuelsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b0bde9d5eef596ac212c36769f00d7eb?page=17
+    date: 2006-07-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +113,21 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0bde9d5eef596ac212c36769f00d7eb?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-07-31, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

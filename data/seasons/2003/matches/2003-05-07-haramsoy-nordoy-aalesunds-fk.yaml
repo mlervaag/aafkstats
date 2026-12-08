@@ -10,14 +10,67 @@ competition:
 home:
   clubId: haramsoy-nordoy
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 556
+referee: Helge Roar Åndal
+events:
+  - minute: 46
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Herman Ekeberg
+  - minute: 46
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Morten Moldskred
+  - minute: 77
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Jonny Hansen
+  - minute: 81
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 89
+    type: goal
+    team: away
+    player: Frode Fagermo
+  - minute: 90
+    type: substitution
+    team: away
+    player: Vidar Nogva
+    playerOff: Kim Deinoff
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Fredrik Klock
+      - Øyvind Gjerde
+      - Rune Johansen
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Jonny Hansen
+      - Eirik Hoseth
+      - Morten Moldskred
+    subs:
+      - Johnny Vattøy
+      - Joakim Austnes
+      - Nils Ottar Sandø
+      - Vidar Nogva
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ac4d4d7a1e53070ad90c86cc7501b71b?page=21
+    date: 2003-05-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Cup.html
@@ -31,10 +84,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac4d4d7a1e53070ad90c86cc7501b71b?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-05-08, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2003
     page: "12"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

@@ -10,14 +10,75 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: asane
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2240
+referee: Kim Rune Borgersen
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 40
+    type: goal
+    team: away
+    player: Thomas Lund
+  - minute: 56
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 64
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 83
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Nils Ottar Sandø
+      - Jonny Hansen
+      - Jan Arild Austnes
+  away:
+    starters:
+      - Lasse Selvik
+      - Erik Thoresen
+      - Kent Karlsen
+      - Andre Herfindal
+      - Erik Johannessen
+      - Gunnar Norebø
+      - Jan Eivind Brudvik
+      - Petter Bakke
+      - Eivind Karlsbakk
+      - Trond Heggestad
+      - Thomas Lund
+    subs:
+      - Roar Fredriksen
+      - Ørjan Låstad
+      - Jon Gjesdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f3f44e3671ec1b3f43b583fe3b2e342e?page=16
+    date: 2002-09-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +92,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b389b6042597c8175b044a423171bd29?page=29
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-09-16, side 30. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f3f44e3671ec1b3f43b583fe3b2e342e?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-09-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "94"

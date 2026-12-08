@@ -52,6 +52,7 @@ export async function runSourceClaimBackfill(options: {
   let lineageFileWritten = false;
 
   const allAssignedIds = new Set<string>();
+  const withdrawnIds = new Set<string>();
   const duplicates: string[] = [];
 
   // Kart for å finne gjeldende koordinater for hver claimId
@@ -78,6 +79,13 @@ export async function runSourceClaimBackfill(options: {
     const sourceId = data.sourceId || fileName.replace(/\.ya?ml$/, "");
     let fileChanged = false;
 
+    // ID-en til en trukket påstand er opptatt, selv om påstanden ikke lenger teller.
+    for (const season of data.seasons) {
+      for (const gone of Array.isArray(season.withdrawn) ? season.withdrawn : []) {
+        if (typeof gone?.claimId === "string") withdrawnIds.add(gone.claimId);
+      }
+    }
+
     for (const season of data.seasons) {
       if (!Array.isArray(season.results)) continue;
       for (const result of season.results) {
@@ -90,7 +98,7 @@ export async function runSourceClaimBackfill(options: {
           fileChanged = true;
           claimIdsCreated += 1;
           cid = generateOpaqueClaimId();
-          while (allAssignedIds.has(cid)) {
+          while (allAssignedIds.has(cid) || withdrawnIds.has(cid)) {
             cid = generateOpaqueClaimId();
           }
           result.claimId = cid;

@@ -1,0 +1,52 @@
+id: 1951-05-13-aalesunds-fk-braatt
+date: 1951-05-13
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1951
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+away:
+  clubId: braatt
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Sverre Myklebust
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/c1e956b651c69290665dadce73b72550?page=2
+    date: 1951-05-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c1e956b651c69290665dadce73b72550?page=2
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 15.5.1951 s. 3 av en assistent 8. desember 2026. Overskriften sier at hjemmelaget vant 5–0 over Braatt i Ålesund, og referatet sier at kampen ble spilt «søndag». Avisen kom ikke ut mandag 14. mai, 2. pinsedag, så søndagen er 13. mai. Ålesund ledet 2–0 ved pause. Dommer var Sverre Myklebust, Rollon. Referatet nevner Braatt først når det omtaler kampen, men overskriften kaller Ålesund hjemmelaget. Tilskuertallet er oppgitt omtrentlig og er ikke ført. Tabellen i Tidens Krav 16.5.1951 s. 2 viser Ålesund med 25–6 i mål etter ni kamper. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1951 (s. 13) fører ÅFK–Braatt 5–0 under «1. divisjon».

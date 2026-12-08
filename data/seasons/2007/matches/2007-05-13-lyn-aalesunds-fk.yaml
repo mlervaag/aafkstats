@@ -15,9 +15,75 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4805
+referee: Per Ivar Staberg
+events:
+  - minute: 46
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Lasse Olsen
+  - minute: 64
+    type: substitution
+    team: home
+    player: Matias Almeyda
+    playerOff: Erling Knudtzon
+  - minute: 66
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Jonathan Parr
+  - minute: 76
+    type: substitution
+    team: home
+    player: Kim Holmen
+    playerOff: Magnus Powell
+  - minute: 78
+    type: substitution
+    team: home
+    player: Kim André Madsen
+    playerOff: Indridi Sigurdsson
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Rasmus Daugaard
+      - Christian Brink
+      - Indridi Sigurdsson
+      - Ståle Stensaas
+      - Erling Knudtzon
+      - Tomasz Sokolowski
+      - Stefan Gislason
+      - Espen Hoff
+      - Chinedu Obasi Ogbuke
+      - Magnus Powell
+    subs:
+      - Kim André Madsen
+      - Matias Almeyda
+      - Kim Holmen
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Amund Skiri
+      - Magnus Kihlberg
+      - Jonathan Parr
+      - Joakim Austnes
+      - Lasse Olsen
+    subs:
+      - Erlend Holm
+      - Karl Oskar Fjørtoft
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e20bf34519ee70bab7361d885def4917?page=17
+    date: 2007-05-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,8 +97,41 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/6s
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2007&oldid=152149853
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e20bf34519ee70bab7361d885def4917?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-05-14, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 4805
+        providerId: rsssf
+      - value: 5571
+        providerId: wikipedia
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2007-premier-2007-05-13-lyn-aalesunds-fk

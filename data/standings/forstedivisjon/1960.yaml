@@ -63,8 +63,8 @@ table:
     wins: 4
     draws: 2
     losses: 8
-    goalsFor: 36
-    goalsAgainst: 38
+    goalsFor: 26
+    goalsAgainst: 28
     points: 10
     outcome: none
   - position: 7
@@ -90,10 +90,36 @@ table:
     points: 5
     outcome: relegated
 progression: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8fa5f82945718c02d464f5f158fb3c32?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Sluttabellen i Tidens Krav 30.5.1960 s. 5, lest i faksimile av en assistent
+      8. desember 2026. Avisen gir kamper, mål og poeng for alle åtte lagene, ikke
+      seire, uavgjorte og tap. Molde står med 26–28. Raden for C.F.K. er en
+      trykkfeil i avisen: den gjentar Skarbøviks 29–38, og da går tabellen ikke opp.
+      Siste runde står over tabellen: Hødd–Braatt 4–1, K.F.K.–Skarbøvik 6–1,
+      Langevåg–Molde 3–2 og Ålesund–C.F.K. 1–1.
+  - providerId: rsssf
+    url: https://www.rsssf.no/1960/Landsdel.html
+    retrievedAt: 2026-12-08
+    fields:
+      - table
+    note: >
+      Uavhengig kontrollkilde. Alle åtte radene er de samme som i arkivet, med
+      Molde 26–28 som i Tidens Krav og Clausenengen 12–42 som i årsrapporten.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1960
     page: "5"
-    fields:
-      - table
+    fields: []
+    note: >
+      Tabellen som ble lagret fra denne siden i august 2026, hadde Molde med
+      36–38. Tidens Krav og RSSSF har 26–28, og raden er rettet i desember 2026.
+      De andre sju radene stemmer med RSSSF. Se
+      docs/data/SFK_ARSRAPPORTER_REVIEW_1960_1969.md.
 note: >
-  Landsdelsserien Møre 1959/60 (2. divisjon). Sunnmøre Fotballkrets er primærkilde.
+  Landsdelsserien Møre 1959/60 (2. divisjon). Tidens Krav og RSSSF er enige om
+  Molde-raden, og RSSSF og kretsens årsrapport er enige om de andre sju.

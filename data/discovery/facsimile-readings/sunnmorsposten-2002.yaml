@@ -1,0 +1,1043 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2002.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2002.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Amund R. Skiri: Amund Skiri
+  Bjørn E. Melland: Bjørn Erik Melland
+  Hermann Ekeberg: Herman Ekeberg
+  Johnny Hansen: Jonny Hansen
+  Nils Ottar Sandøy: Nils Ottar Sandø
+  Paulo Dos Santos: Paulo dos Santos
+  Knut D. Lillebakk: Knut Dørum Lillebakk
+  Frank Maathiesen: Frank Mathiesen
+  Erik Hoseth: Eirik Hoseth
+readings:
+  - matchId: 2002-04-28-aalesunds-fk-lorenskog
+    issueId: "f2ee93ac6f4648df91602bf0226b0222"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020429_120_98_1
+    issued: 2002-04-29
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 1190
+    referee: Bjørn Gunnar Sælen
+    refereeClub: IL Bjørnar
+    events:
+      - { minute: 26, type: goal, team: home, player: Øystein Esjeholm }
+      - { minute: 37, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 49, type: goal, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Joakim Austnes, Tor Hogne Aarøy, Øystein Esjeholm, Amund Skiri, Bjørn Erik Melland, Trond Fredriksen, Paulo dos Santos, Pål Stadsnes]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 64 }
+          - { player: Jonny Hansen, minute: 71 }
+          - { player: Frode Fagermo, minute: 79 }
+          - { player: Bjørnar Hoel, minute: 83 }
+      - team: away
+        formation: 4-4-2
+        starters: [Leif Harboe-Ree, Christian Gulbrandsen, Erik Korslund, Ola Bagge Skar, Torje Sulland, Stefan Amundsen, Rune Skasberg, Lorenzo Caroprese, Amir Sharif, Morten Haakenstad, Per Ivar Steinbakk]
+        substitutes:
+          - { player: Thomas Melby, minute: 57, replaced: Stefan Amundsen }
+          - { player: Robert Alfsen, minute: 73, replaced: Torje Sulland }
+    note: Spillerbørsen for AaFK viser innbytterne med minutt, men ikke hvem de erstattet.
+  - matchId: 2002-05-05-honefoss-aalesunds-fk
+    issueId: "ebf66afa6e5da7ea48362fa250879e8d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020506_120_103_1
+    issued: 2002-05-06
+    page: 18
+    printed: { home: 0, away: 0 }
+    venue: Hønefoss idrettspark
+    attendance: 710
+    referee: Bjørn Hansen
+    refereeClub: Kolbotn
+    events:
+      - { type: yellow_card, team: home, player: Olav Zanetti }
+      - { type: yellow_card, team: home, player: Gudbrand Ensrud }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Steinar Medalen, Olav Zanetti, Frode Lafton, Gudbrand Ensrud, Christer Ellefsen, Bjørn Viljugrein, Tom Gulbrandsen, Kenneth Dokken, Mikael Edvardson, Eivind Eriksen, Rickard Axberg]
+        substitutes:
+          - { player: Kamal Saaliti, minute: 77, replaced: Kenneth Dokken }
+      - team: away
+        starters: [Frank Mathiesen, Hans Jørgen Andersen, Pål Stadsnes, Trond Fredriksen, Øystein Esjeholm, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Joakim Austnes, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 77 }
+          - { player: Frode Fagermo, minute: 85 }
+          - { player: Marius Aam, minute: 89 }
+  - matchId: 2002-05-09-aalesunds-fk-orn-horten
+    issueId: "4df79c35a9ac06bbf0116259080c6054"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020510_120_106_1
+    issued: 2002-05-10
+    page: 22
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1200
+    referee: Kjetil Sælen
+    refereeClub: Arna/Bjørnar
+    events:
+      - { minute: 7, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 11, type: goal, team: away, player: Mohammed Idris }
+      - { minute: 22, type: red_card, team: away, player: Ardian Gashi }
+      - { minute: 25, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 33, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 44, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 70, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 88, type: goal, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Ardian Gashi }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Joakim Austnes, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Erlend Holm, minute: 66, replaced: Frode Fagermo }
+          - { player: Nils Ottar Sandø, minute: 71, replaced: Tor Hogne Aarøy }
+          - { player: Johnny Hansen, minute: 75, replaced: Paulo dos Santos }
+      - team: away
+        starters: [Helge Fjeld, Even Eriksen, Morten Tollefsen, Joakim Hermansen, Kjell Andre Thu, Eivind Evensen, Ardian Gashi, Glenn Andersen, Bjørn Eirik Teigen, Morten Føske, Mohammed Idris]
+        substitutes:
+          - { player: Atle Kittelsen, minute: 35, replaced: Eivind Evensen }
+          - { player: Rikard Lorentsen, minute: 35, replaced: Morten Føske }
+          - { player: Ole Martin Johansen, minute: 66, replaced: Kjell Andre Thu }
+    note: Målrekka trykker første mål som «1-9». I spillerbørsen står innbytteren i parentes under spilleren han erstattet.
+  - matchId: 2002-05-12-tromsdalen-aalesunds-fk
+    issueId: "65e4a3fe9e0c4d536b9f1119da0ea6a2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020513_120_108_1
+    issued: 2002-05-13
+    page: 19
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Tromsdalen kunstgressbane
+    attendance: 586
+    referee: Jonny Ditlefsen
+    refereeClub: Mo
+    events:
+      - { minute: 2, type: own_goal, team: home }
+      - { minute: 21, type: goal, team: away, player: Pål Stadsnes }
+      - { minute: 38, type: own_goal, team: away }
+      - { type: yellow_card, team: away, player: Pål Stadsnes }
+      - { type: yellow_card, team: away, player: Øystein Esjeholm }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Marius Aam }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Tommy Bertheussen, Thomas Heide, Sebastien Goldstein, Georg Jensen, Henrik Hannu, Håvard Karlsen, Gaute U. Helstrup, Ståle Johansen, Tobias Appelbom, Aslak Sokki, Håvard Ottesen]
+        substitutes:
+          - { player: Marius Lingrasmo, minute: 53, replaced: Tobias Appelbom }
+          - { player: Tom Erik Richardsen, minute: 71, replaced: Håvard Ottesen }
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Marius Aam, Trond Fredriksen, Paulo dos Santos, Pål Stadsnes, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Øystein Esjeholm, minute: 46, replaced: Eirik Hoseth }
+          - { player: Erlend Holm, minute: 68, replaced: Pål Stadsnes }
+          - { player: Frode Fagermo, minute: 76, replaced: Marius Aam }
+    note: Selvmålet til 1–0 står på Hans Jørgen Andersen, selvmålet til 1–2 på Thomas Heide.
+  - matchId: 2002-05-26-aalesunds-fk-hamarkameratene
+    issueId: "9eac2ec19c94e2fe785b452b3fac3f15"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020527_120_118_1
+    issued: 2002-05-27
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 1640
+    referee: Rune Nordby
+    refereeClub: Tveita
+    events:
+      - { minute: 5, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 46, type: goal, team: away, player: Espen Haug }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        starters: [Bjørnar Hoel, Herman Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erlend Holm, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Joakim Austnes, minute: 46 }
+          - { player: Nils Ottar Sandø, minute: 64, replaced: Eirik Hoseth }
+          - { player: Jonny Hansen, minute: 80, replaced: Paulo dos Santos }
+      - team: away
+        starters: [Svein Inge Haagenrud, Joachim Sørum, Glenn Ståhl, Stian Thomassen, Stig Krohn Haaland, Marius Gullerud, Per Johansson, Vegar Bjerke, Espen Haug, Felix Ademola, Sveinung Fjeldstad]
+        substitutes:
+          - { player: Espen Olsen, minute: 69, replaced: Sveinung Fjeldstad }
+          - { player: Per Arne Gjerdalen, minute: 75, replaced: Stian Thomassen }
+          - { player: Mads Brannstorph, minute: 80, replaced: Per Johansson }
+    note: Spillerbørsen sier ikke hvem Joakim Austnes erstattet ved pause.
+  - matchId: 2002-06-09-aalesunds-fk-skeid
+    issueId: "93d44cf1430aa86c51ede96a5f0171c3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020610_120_130_1
+    issued: 2002-06-10
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 976
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 5, type: goal, team: home, player: Erlend Holm }
+      - { minute: 20, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 53, type: goal, team: home, player: Øystein Esjeholm }
+      - { type: yellow_card, team: away, player: Erik Rudi }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erlend Holm, Tor Hogne Aarøy, Øystein Esjeholm]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 58, replaced: Øystein Esjeholm }
+          - { player: Johnny Hansen, minute: 62, replaced: Erlend Holm }
+          - { player: Johnny Vattøy, minute: 82, replaced: Hans Jørgen Andersen }
+          - { player: Bjørnar Hoel, minute: 88, replaced: Frank Mathiesen }
+      - team: away
+        starters: [Morten Hovland, Patrick Holtet, Anders Jacobsen, Erik Noppi, Erik Rudi, Thomas Øverby, Bjørnar Sund, Thomas Mehlum, Petter Halvorsen, Jørgen Tengesdal, Marius Lifvergren]
+        substitutes:
+          - { player: Lars Søby Andresen, minute: 30, replaced: Morten Hovland }
+          - { player: Yngvar Ånensen, minute: 75, replaced: Petter Halvorsen }
+          - { player: Marius Bjerke, minute: 79, replaced: Jørgen Tengesdal }
+  - matchId: 2002-06-12-nest-sotra-aalesunds-fk
+    issueId: "90cea847433438aedfbc5fc6b7f18489"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020613_120_133_1
+    issued: 2002-06-13
+    page: 22
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ågotnes
+    attendance: 200
+    referee: Ole P. Sognve
+    refereeClub: Årstad
+    events:
+      - { minute: 62, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 73, type: goal, team: away, player: Paulo Dos Santos }
+      - { type: yellow_card, team: home, player: Anders Liadal }
+      - { type: yellow_card, team: away, player: Paulo Dos Santos }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Amund R. Skiri, Hans Jørgen Andersen, Bjørn E. Melland, Johnny Hansen, Paulo Dos Santos, Trond Fredriksen, Erlend Holm, Tor Hogne Aarøy, Øystein Esjeholm]
+        substitutes:
+          - { player: Frode Fagermo, minute: 54, replaced: Johnny Hansen }
+          - { player: Nils Ottar Sandø, minute: 54, replaced: Øystein Esjeholm }
+          - { player: Eirik Hoseth, minute: 78, replaced: Tor Hogne Aarøy }
+  - matchId: 2002-06-26-aalesunds-fk-sogndal
+    issueId: "ab7ba0370c00c6a233606dd08e2a8d12"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020627_120_145_1
+    issued: 2002-06-27
+    page: 20
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 670
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 48, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 53, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 63, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 67, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 82, type: goal, team: home, player: Øystein Esjeholm }
+      - { type: yellow_card, team: away, player: Håvard Flo }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Marius Aam, Trond Fredriksen, Frode Fagermo, Jonny Hansen, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Øystein Esjeholm, minute: 74, replaced: Nils Ottar Sandø }
+          - { player: Johnny Vattøy, minute: 87, replaced: Hans Jørgen Andersen }
+          - { player: Eirik Hoseth, minute: 87, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-3-3
+        starters: [Terje Skjeldestad, Robbie Russel, Eirik Hillestad, Kjetil Holvik, Terje Flugheim, Rune Bolseth, Dag Christian Sørum, Anders Stadheim, Alexander Ødegaard, Håvard Flo, Tommy Øren]
+        substitutes:
+          - { player: Rune Buer Johansen, minute: 62, replaced: Terje Flugheim }
+          - { player: Kristian Ystaas, minute: 72, replaced: Rune Bolseth }
+          - { player: Kurt Heggestad, minute: 80, replaced: Tommy Øren }
+  - matchId: 2002-06-30-sandefjord-aalesunds-fk
+    issueId: "e5cba5237a7f980e3d9a094467fdb2aa"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020701_120_148_1
+    issued: 2002-07-01
+    page: 19
+    printed: { home: 0, away: 0 }
+    venue: Bugårdsparken
+    attendance: 974
+    referee: Øyvind Alapnes
+    refereeClub: Finnsnes
+    events:
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        starters: [Espen Bugge Pedersen, Thomas Eftedal, Hjalmar Johansen, Jan Bjørntvedt, Martin Bratvold, Geir Ludvig Fevang, Frode Fredriksen, Stian Rørby, Jon Middtun Lie, Fredrik Thorsen, Tom Helge Jakobsen]
+        substitutes:
+          - { player: Tom Roger Ellefsen, minute: 46, replaced: Stian Rørby }
+          - { player: Magne Sturød, minute: 76, replaced: Jon Middtun Lie }
+          - { player: Samuel Isaksen, minute: 89, replaced: Frode Fredriksen }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Marius Aam, Frode Fagermo, Jonny Hansen, Tor Hogne Aarøy, Nils Ottar Sandøy, Trond Fredriksen]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 58 }
+          - { player: Øystein Esjeholm, minute: 64 }
+          - { player: Joakim Austnes, minute: 78 }
+    note: Spillerbørsen gir innbytterne minutt, men ikke hvem de erstattet; «Sum 11 spillere» skiller dos Santos ut som innbytter. «Jon Middtun Lie» som trykt.
+  - matchId: 2002-07-14-aalesunds-fk-raufoss-il
+    issueId: "29a6cf905b8d400447f5d622d1642196"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020715_120_160_1
+    issued: 2002-07-15
+    page: 15
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Kråmyra
+    attendance: 2238
+    referee: Bjørn Helge Sælen
+    refereeClub: Bjørnar IL
+    events:
+      - { minute: 3, type: goal, team: away, player: Harald Lødemel }
+      - { minute: 5, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 26, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 45, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Jarl André Storbæk }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Johnny Hansen, Trond Fredriksen, Paulo dos Santos, Frode Fagermo, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 45, replaced: Johnny Hansen }
+          - { player: Marius Aam, minute: 71, replaced: Paulo dos Santos }
+          - { player: Øystein Esjeholm, minute: 76, replaced: Eirik Hoseth }
+      - team: away
+        formation: 4-4-2
+        starters: [Cato Nilsen, Tom Larsen, Kai Erik Moen, Arild Rebne, Jarl André Storbæk, Haraldur Ingolfsson, Albert Cole, Harald Lødemel, Peter Eriksson, Atle Maurud, Jon Anders Bjørkøy]
+        substitutes:
+          - { player: Espen Haug, minute: 33, replaced: Harald Lødemel }
+          - { player: Michael Øhrman, minute: 65, replaced: Kai Erik Moen }
+          - { player: Terje Olebakken, minute: 65, replaced: Albert Cole }
+    note: Kortlinja staver Raufoss-spillerens etternavn annerledes enn laguttaket; laguttakets form er brukt.
+  - matchId: 2002-08-04-lorenskog-aalesunds-fk
+    issueId: "c57e76bf4f0a91305d27bff0359adf92"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020805_120_178_1
+    issued: 2002-08-05
+    page: 15
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 3 }
+    venue: Rolvsrud Idrettsplass
+    attendance: 396
+    referee: Ole Kamben
+    refereeClub: Bamle
+    events:
+      - { minute: 8, type: goal, team: home, player: Lars Løkstad }
+      - { minute: 13, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 21, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 40, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 47, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Marius Aam, Trond Fredriksen, Frode Fagermo, Jonny Hansen, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Erlend Holm, minute: 69, replaced: Trond Fredriksen }
+          - { player: Joakim Austnes, minute: 74 }
+          - { player: Johnny Vattøy, minute: 83, replaced: Hans Jørgen Andersen }
+          - { player: Bjørnar Hoel, minute: 89, replaced: Frank Mathiesen }
+    note: Lørenskogs laguttak (4-3-3) har bare ti navn i boksen og er ikke ført. Austnes står øverst i andre spalte i spillerbørsen, så hvem han erstattet, er uklart.
+  - matchId: 2002-08-08-sk-brann-aalesunds-fk
+    issueId: "ec075264b3d4fd0b2468e119bef9d02f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020809_120_182_1
+    issued: 2002-08-09
+    page: 18
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Brann stadion
+    attendance: 2661
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 14, type: goal, team: home, player: Petter Furuseth Olsen }
+      - { minute: 68, type: goal, team: away, player: Jonny Hansen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Jonny Hansen, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 46, replaced: Eirik Hoseth }
+          - { player: Marius Aam, minute: 85, replaced: Herman Ekeberg }
+          - { player: Joakim Austnes, minute: 99, replaced: Paulo dos Santos }
+    note: Boksen gir 1–1 etter ekstraomganger og 5–6 på straffer, uten kort. Begge målene falt i ordinær tid.
+  - matchId: 2002-08-14-orn-horten-aalesunds-fk
+    issueId: "961a2cb06b7df1e10acef334c9d34006"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020815_120_187_1
+    issued: 2002-08-15
+    page: 28
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lystlunden
+    attendance: 654
+    referee: Øyvind Alapnes
+    refereeClub: Finnsnes
+    events:
+      - { minute: 66, type: goal, team: away, player: Amund Skiri }
+      - { minute: 83, type: goal, team: home, player: Ardian Gashi }
+      - { type: yellow_card, team: home, player: Ardian Gashi }
+    lineups:
+      - team: home
+        starters: [Helge Fjeld, Even Eriksen, Morten Toilefsen, Atle Kettilsen, Joakim Hermansen, Mohammed Idris, Eivind Evensen, Ole Martin Johansen, Bjørn Teigen, Glenn Andersen, Ardian Gashi]
+        substitutes:
+          - { player: Kjetil Kristiansen, minute: 70, replaced: Eivind Evensen }
+          - { player: Kjell Thu, minute: 70, replaced: Ole Martin Johansen }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Paulo Dos Santos, Trond Fredriksen, Frode Fagermo, Joakim Austnes, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 61, replaced: Eirik Hoseth }
+          - { player: Erlend Holm, minute: 70, replaced: Joakim Austnes }
+          - { player: Johnny Vattøy, minute: 88, replaced: Paulo Dos Santos }
+    note: Dommeren står som «Øyvind Alapsnes» i boksen; arkivets form er brukt.
+  - matchId: 2002-08-18-aalesunds-fk-tromsdalen
+    issueId: "d256a3a305d8a76c6a7c2a551574e650"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020819_120_190_1
+    issued: 2002-08-19
+    page: 19
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 2029
+    referee: Ole Kamben
+    refereeClub: Bamle
+    events:
+      - { minute: 19, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 35, type: goal, team: home, player: Amund Skiri }
+      - { minute: 80, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 82, type: goal, team: home, player: Joakim Austnes }
+      - { type: yellow_card, team: away, player: Bård Karlsen }
+      - { type: yellow_card, team: away, player: Tobias Appelbom }
+      - { type: yellow_card, team: away, player: Sigbjørn Kollnes }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Joakim Austnes, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Jonny Hansen, minute: 64 }
+          - { player: Eirik Hoseth, minute: 78, replaced: Nils Ottar Sandø }
+          - { player: Pål Stadsnes, minute: 84, replaced: Bjørn Erik Melland }
+          - { player: Knut D. Lillebakk, minute: 86, replaced: Frank Mathiesen }
+      - team: away
+        formation: 4-4-2
+        starters: [Tommy Bertheussen, Sebastien Goldstein, Ståle Johansen, Georg Jensen, Erik Bertheussen, Tobias Appelbom, Thomas Heide, Gaute Helstrup, Sigbjørn Kollnes, Bård Karlsen, Aslak Sokki]
+        substitutes:
+          - { player: Håvard Karlsen, minute: 71, replaced: Aslak Sokki }
+          - { player: Tom Erik Richardsen, minute: 75, replaced: Sigbjørn Kollnes }
+    note: Jonny Hansen står øverst i andre spalte i spillerbørsen, så hvem han erstattet, er uklart. Lillebakk erstattet keeper Mathiesen.
+  - matchId: 2002-08-28-aalesunds-fk-tromso
+    issueId: "f3a89af5a99938cfe326e6adb16853f5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020829_120_199_1
+    issued: 2002-08-29
+    page: 20
+    printed: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 6000
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand IF
+    events:
+      - { minute: 98, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 108, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 115, type: red_card, team: away, player: Svein Morten Johansen }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Peter Kovacs }
+      - { type: yellow_card, team: away, player: Roger Lange }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Johnny Hansen, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 45, replaced: Johnny Hansen }
+          - { player: Eirik Hoseth, minute: 65, replaced: Nils Ottar Sandø }
+          - { player: Johnny Vattøy, minute: 82, replaced: Hans Jørgen Andersen }
+      - team: away
+        formation: 4-4-2
+        starters: [Thomas Tøllefsen, Svein Morten Johansen, Roger Lange, Arne Vidar Moen, Hans Åge Yndestad, Ole Andreas Nilsen, Bjørn Johansen, Roar Christensen, Morten Gamst Pedersen, Orri Oskarsson, Peter Kovacs]
+        substitutes:
+          - { player: Lars Iver Strand, minute: 29, replaced: Morten Gamst Pedersen }
+          - { player: Leo Olsen, minute: 51, replaced: Arne Vidar Moen }
+          - { player: Vegard Berg Johansen, minute: 105, replaced: Orri Oskarsson }
+    note: Boksen sier 2–0 etter ekstraomganger og 0–0 etter ordinær tid, så begge målene falt i ekstraomgangene. Arkivet har ekstraomgangene 0–0 og første mål i 97. minutt.
+  - matchId: 2002-09-01-aalesunds-fk-tollnes
+    issueId: "5363253b14fae5bead106c74f68cb1e7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020902_120_202_1
+    issued: 2002-09-02
+    page: 17
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 1894
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 26, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 31, type: penalty_goal, team: home, player: Trond Fredriksen }
+      - { minute: 55, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 80, type: goal, team: home, player: Joakim Austnes }
+      - { minute: 85, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 87, type: goal, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Geir A. Fredriksen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Johnny Vattøy, Bjørn Erik Melland, Jonny Hansen, Frode Fagermo, Trond Fredriksen, Joakim Austnes, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 46, replaced: Nils Ottar Sandø }
+          - { player: Knut Dørum Lillebakk, minute: 65, replaced: Frank Mathiesen }
+          - { player: Erlend Holm, minute: 74, replaced: Tor Hogne Aarøy }
+          - { player: Pål Stadsnes, minute: 81, replaced: Trond Fredriksen }
+      - team: away
+        starters: [Erik Kasnes, Per M. Weber, Knut Hagen, Kurt Semb, Geir A. Fredriksen, Adrijan Dervisevic, Glenn Hamnebukt, Lasse Fredriksen, Adel Tveråen, Rune Eriksen, Morten Romsdalen]
+        substitutes:
+          - { player: Arve Bjerkan, minute: 36, replaced: Kurt Semb }
+          - { player: Kai Risholt, minute: 51, replaced: Rune Eriksen }
+          - { player: Fahed Sobieh, minute: 58, replaced: Morten Romsdalen }
+  - matchId: 2002-09-21-valerenga-aalesunds-fk
+    issueId: "bf6d2c7f1d11eebd3bbd59805990f950"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020923_120_220_1
+    issued: 2002-09-23
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 11301
+    referee: Roy Helge Olsen
+    refereeClub: Våg
+    events:
+      - { minute: 67, type: goal, team: home, player: Tobias Grahn }
+      - { minute: 84, type: goal, team: home, player: Pa-Modou Kah }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Øyvind Bolthof, Ronny Døhli, Knut Henry Haraldsen, Erik Hagen, Tom Henning Hovi, Stian Ohr, Pa-Modou Kah, David Hanssen, Freddy dos Santos, Tobias Grahn, Petter Belsvik]
+        substitutes:
+          - { player: Kjetil Rekdal, minute: 46, replaced: Stian Ohr }
+          - { player: Jonas Krogstad, minute: 46, replaced: Petter Belsvik }
+          - { player: Knut Hovel Heiaas, minute: 88, replaced: Tobias Grahn }
+          - { player: Morten Bakke, minute: 90, replaced: Øyvind Bolthof }
+      - team: away
+        formation: 4-4-2
+        starters: [Frank Mathiesen, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Bjørn Erik Melland, Jonny Hansen, Trond Fredriksen, Frode Fagermo, Erlend Holm, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 46, replaced: Jonny Hansen }
+          - { player: Eirik Hoseth, minute: 51, replaced: Nils Ottar Sandø }
+          - { player: Pål Stadsnes, minute: 77, replaced: Erlend Holm }
+    note: NM-semifinale. «Knut Hovel Heiaas» som trykt.
+  - matchId: 2002-09-29-aalesunds-fk-stromsgodset
+    issueId: "a0fa23e070d4fbeb8cc71372e5a08d8f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020930_120_226_1
+    issued: 2002-09-30
+    page: 17
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2722
+    referee: Frank Vik
+    refereeClub: Begby IL
+    events:
+      - { minute: 5, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 24, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 52, type: goal, team: home, player: Amund Skiri }
+      - { minute: 83, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Jostein Flo }
+      - { type: yellow_card, team: away, player: Vegard Strøm }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Bjørn Erik Melland, Jonny Hansen, Trond Fredriksen, Frode Fagermo, Pål Stadsnes, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Øystein Esjeholm, minute: 76 }
+          - { player: Øyvind Gjerde, minute: 87, replaced: Pål Stadsnes }
+          - { player: Fredrik Klock, minute: 90, replaced: Johnny Vattøy }
+      - team: away
+        formation: 4-5-1
+        starters: [Thomas Solvoll, Bjørn Stephansen, Vidar Evensen, Thomas Wæhler, Robert Holmen, Anders Michelsen, Paal Alsaker, Kenneth Karlsen, Lars Granaas, Rune Hagen, Jostein Flo]
+        substitutes:
+          - { player: Peter Lindau, minute: 58, replaced: Anders Michelsen }
+          - { player: Vegard Strøm, minute: 58, replaced: Rune Hagen }
+    note: Esjeholm står øverst i andre spalte i spillerbørsen, så hvem han erstattet, er uklart.
+  - matchId: 2002-10-06-aalesunds-fk-fk-haugesund
+    issueId: "907bb4f1b6fcc2d48b80223a54e45b4b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20021007_120_232_1
+    issued: 2002-10-07
+    page: 17
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 3613
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 13, type: penalty_goal, team: home, player: Trond Fredriksen }
+      - { minute: 51, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 52, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 60, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 86, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 90, type: penalty_goal, team: home, player: Trond Fredriksen }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: home, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: away, player: Christian Grindheim }
+      - { type: yellow_card, team: away, player: Kjetil Rødal }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Jan Kjell Larsen, Dag Martin Tverborgvik, Mustapha Sama, Odd H. Bygnes, Arild Andersen, Steinar Lein, Per Anderson, Asle Andersen, Christian Grindheim, Bala Garba, Kjetil Rødal]
+        substitutes:
+          - { player: Jone Samuelsen, minute: 58, replaced: Christian Grindheim }
+    note: AaFKs spillerbørs mangler målscorer Hans Jørgen Andersen, som ifølge referatet kom inn for Jonny Hansen et kvarter før slutt, og har en «Jan Arild Austnes». AaFKs laguttak er derfor ikke ført.
+  - matchId: 2002-04-14-aalesunds-fk-oslo-ost
+    issueId: "4051fc6cad3b97e229b361c4203f97c6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020415_120_86_1
+    issued: 2002-04-15
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 1492
+    referee: Kjetil Sælen
+    refereeClub: Bjørnar
+    events:
+      - { minute: 51, type: goal, team: home, player: Pål Stadsnes }
+      - { minute: 52, type: goal, team: away, player: Espen Grina }
+      - { type: yellow_card, team: home, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Øyvind Gjerde, Johnny Vattøy, Bjørn Erik Melland, Marius Aam, Trond Fredriksen, Frode Fagermo, Pål Stadsnes, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Joakim Austnes, minute: 66 }
+          - { player: Nils Ottar Sandø, minute: 75, replaced: Øyvind Gjerde }
+      - team: away
+        formation: 4-4-2
+        starters: [Espen Isaksen, Jo Andreas Gundersen, Tom Reidar Haraldsen, André Henriksen, Finn Georg Tomulevski, Espen Grina, Mohammed Abdrahim, Ståle Andersen, Daniel Kanstad, Kenneth Kvalheim, Michael Vadseth]
+        substitutes:
+          - { player: Christian Petersen, minute: 59, replaced: Michael Vadseth }
+          - { player: Christopher Michelsen, minute: 77, replaced: Daniel Kanstad }
+    note: Austnes står øverst i andre spalte i spillerbørsen, så hvem han erstattet, er uklart.
+  - matchId: 2002-04-21-raufoss-il-aalesunds-fk
+    issueId: "bc34e2d9fd23b89bf70f25a71782144c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020422_120_92_1
+    issued: 2002-04-22
+    page: 18
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 2 }
+    venue: Hydrohallen
+    attendance: 718
+    referee: Knut Ole Myrberg
+    refereeClub: Tjøme
+    events:
+      - { minute: 4, type: goal, team: home, player: Kristian Johnsen }
+      - { minute: 27, type: goal, team: away, player: Øystein Esjeholm }
+      - { minute: 32, type: goal, team: home, player: Arild Rebne }
+      - { minute: 44, type: penalty_goal, team: away, player: Trond Fredriksen }
+      - { minute: 88, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Kristian Johnsen }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Kim Deinoff, Espen Haug, Jarl A. Storbæk, Tomas Nygård, Tom Larsen, Jon A. Bjørkøy, Arild Rebne, Harald Lødemel, Haraldur Ingolfsson, Kristian Johnsen, Marino Rahmberg]
+        substitutes:
+          - { player: Albert Cole, minute: 46, replaced: Marino Rahmberg }
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Johnny Vattøy, Amund Skiri, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Paulo dos Santos, Pål Stadsnes, Tor Hogne Aarøy, Øystein Esjeholm]
+        substitutes:
+          - { player: Marius Aam, minute: 32 }
+          - { player: Frode Fagermo, minute: 62 }
+          - { player: Hans Jørgen Andersen, minute: 85 }
+    note: Målrekka skriver «Christian Johnsen», laguttaket «Kristian Johnsen»; laguttakets form er brukt. Spillerbørsen sier «inn» uten hvem som gikk ut.
+  - matchId: 2002-05-16-aalesunds-fk-hodd
+    issueId: "b65442172c574e06141feab778d0a2c0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020518_120_112_1
+    issued: 2002-05-18
+    page: 9
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2839
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 72, type: goal, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Lars Ivar Moldskred }
+    note: Lørdagsutgaven etter 17. mai. Boksen har ikke laguttak, og utgaven har ingen spillerbørs.
+  - matchId: 2002-05-20-tollnes-aalesunds-fk
+    issueId: "2d61496c53a1ef979004fd5bfcae6b40"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020521_120_113_1
+    issued: 2002-05-21
+    page: 19
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Tollnes stadion
+    attendance: 336
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 60, type: goal, team: away, player: Frode Fagermo }
+      - { minute: 84, type: goal, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        starters: [Kim Engen, Arve Bjerkan, Stian Numme, Kurt Semb, Geir A. Fredriksen, Lasse Jørn Fredriksen, Knut H. Hagen, Andreas Nyhaug, Øyvind Watle, Morten Romsdalen, Rune Eriksen]
+        substitutes:
+          - { player: Fahed Sobieh, minute: 71, replaced: Lasse Jørn Fredriksen }
+          - { player: Jan E. Blomquist, minute: 80, replaced: Rune Eriksen }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erlend Holm, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Øystein Esjeholm, minute: 65, replaced: Nils Ottar Sandø }
+          - { player: Marius Aam, minute: 75, replaced: Tor Hogne Aarøy }
+          - { player: Eirik Hoseth, minute: 89, replaced: Paulo dos Santos }
+    note: Ingen kort.
+  - matchId: 2002-06-16-stromsgodset-aalesunds-fk
+    issueId: "ce1e8cb075c349e0507626a46293a6e2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020617_120_136_1
+    issued: 2002-06-17
+    page: 20
+    printed: { home: 2, away: 0 }
+    venue: Marienlyst stadion
+    attendance: 1804
+    referee: Tor Arne Fiskum
+    refereeClub: Bossmo & Yttern
+    events:
+      - { minute: 44, type: yellow_card, team: away, player: Hermann Ekeberg }
+      - { minute: 47, type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { minute: 52, type: goal, team: home, player: Lasse Olsen }
+      - { minute: 79, type: yellow_card, team: away, player: Hans Jørgen Andersen }
+      - { minute: 88, type: goal, team: home, player: Lasse Olsen }
+    lineups:
+      - team: home
+        starters: [Thomas Solvoll, Bjørn Fr. Stephansen, Robert Holmen, Kenneth Karlsen, Thomas Wæhler, Lars Granaas, Peter Lindau, Paal Chr. Alsaker, Hans Erik Ødegaard, Jostein Flo, Lasse Olsen]
+        substitutes:
+          - { player: Thomas Sørum, minute: 72 }
+          - { player: Vegard Strøm, minute: 73, replaced: Kenneth Karlsen }
+          - { player: Anders Michelsen, minute: 86, replaced: Thomas Wæhler }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Amund R. Skiri, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erlend Holm, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Marius Aam, minute: 62 }
+          - { player: Øystein Esjeholm, minute: 62 }
+          - { player: Jonny Hansen, minute: 79 }
+    note: Boksen gir ikke pauseresultat. Strømsgodset står som 4-5-1, men strekene deler laget 5-4-1, og Sørum står uten hvem han erstattet; formasjonen er ikke ført.
+  - matchId: 2002-06-19-fk-haugesund-aalesunds-fk
+    issueId: "a520defb27b4311ababf12a72dbdb08b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020620_120_139_1
+    issued: 2002-06-20
+    page: 20
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Haugesund stadion
+    attendance: 1593
+    referee: Tor Haaversen
+    refereeClub: Våg FK
+    events:
+      - { minute: 35, type: goal, team: home, player: Jostein Grindhaug }
+      - { minute: 45, stoppage: 2, printedMinute: "45+2", type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 48, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 49, type: goal, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Dag Martin Tverborgvik }
+      - { type: yellow_card, team: home, player: Ronny Espedal }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Kenneth Høie, Dag Martin Tverborgvik, Ronny Espedal, Odd Helge Bygnes, Arild Andersen, Asle Andersen, Christian Grindheim, Asbjørn Helgeland, Jone Samuelsen, Egil Andre Vedøy, Jostein Grindhaug]
+        substitutes:
+          - { player: Trond Erik Bertelsen, minute: 46, replaced: Egil Andre Vedøy }
+          - { player: Kent Michael Bøe, minute: 82, replaced: Asbjørn Helgeland }
+          - { player: Ørjan Birkeland, minute: 85, replaced: Jone Samuelsen }
+    note: AaFKs spillerbørs har tretten navn, tre av dem med minutt, og summene går ikke opp; AaFKs laguttak er derfor ikke ført.
+  - matchId: 2002-07-07-oslo-ost-aalesunds-fk
+    issueId: "9c3a79761601b1f6039a2bd048b45b99"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020708_120_154_1
+    issued: 2002-07-08
+    page: 16
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lambertseter stadion
+    attendance: 450
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 65, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 69, type: goal, team: home, player: Christian Seeberg }
+      - { minute: 78, type: goal, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: home, player: Ratib Lekhal }
+    lineups:
+      - team: home
+        starters: [Espen Isaksen, Jo Andreas Gundersen, Ratib Lekhal, Tom Reidar Haraldsen, Finn Georg Tomulevski, Christian Seeberg, Ståle Andersen, Christian Petersen, Michael Vadseth, Kenneth Kvalheim, Espen Grina]
+        substitutes:
+          - { player: Daniel Kanstad, minute: 80, replaced: Christian Petersen }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Joakim Austnes, Trond Fredriksen, Frode Fagermo, Jonny Hansen, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 62, replaced: Jonny Hansen }
+          - { player: Øystein Esjeholm, minute: 87 }
+    note: At dos Santos erstattet Jonny Hansen, står i referatet ved siden av boksen.
+  - matchId: 2002-07-10-aalesunds-fk-tromso
+    issueId: "5b4d79803e14f086bde6da4e887012d8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020711_120_157_1
+    issued: 2002-07-11
+    page: 20
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Kråmyra
+    attendance: 2356
+    referee: Rune Nordby
+    refereeClub: Tveita
+    events:
+      - { minute: 14, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 17, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 27, type: goal, team: away, player: Roar Christensen }
+      - { minute: 41, type: goal, team: away, player: Vegard Berg Johansen }
+      - { minute: 66, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 86, type: red_card, team: away, player: Morten Gamst Pedersen }
+      - { minute: 89, type: goal, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Ole Andreas Nilsen }
+      - { type: yellow_card, team: away, player: Vegard Berg Johansen }
+    lineups:
+      - team: home
+        starters: [Frank Maathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Jonny Hansen, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 58 }
+          - { player: Joakim Austnes, minute: 75 }
+          - { player: Marius Aam, minute: 80 }
+      - team: away
+        formation: 4-4-2
+        starters: [Thomas Tøllefsen, Svein Morten Johansen, Roger Lange, Arne Vidar Moen, Miika Koppinen, Thomas Hafstad, Roar Christensen, Bjørn Johansen, Ole Andreas Nilsen, Vegard Berg Johansen, Morten Gamst Pedersen]
+        substitutes:
+          - { player: Leo Olsen, minute: 57, replaced: Thomas Hafstad }
+          - { player: Lars Iver Strand, minute: 77, replaced: Ole Andreas Nilsen }
+          - { player: Rune Johansen, minute: 80, replaced: Vegard Berg Johansen }
+    note: Spillerbørsen har bare minuttet i parentes, uten hvem innbytterne erstattet.
+  - matchId: 2002-08-11-aalesunds-fk-honefoss
+    issueId: "900c80a65bb28b3c6e9b53768316c613"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020812_120_184_1
+    issued: 2002-08-12
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 2333
+    referee: Harald Sjetne
+    refereeClub: Lørenskog
+    events:
+      - { minute: 22, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 70, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 87, type: goal, team: away, player: Kenneth Dokken }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+      - { type: yellow_card, team: away, player: Christer Ellefsen }
+      - { type: yellow_card, team: away, player: Mikael Edvardson }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Marius Aam, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Jonny Hansen, Tor Hogne Aarøy, Øystein Esjeholm]
+        substitutes:
+          - { player: Erlend Holm, minute: 46, replaced: Jonny Hansen }
+          - { player: Eirik Hoseth, minute: 66, replaced: Øystein Esjeholm }
+          - { player: Joakim Austnes, minute: 84, replaced: Paulo dos Santos }
+      - team: away
+        formation: 4-4-2
+        starters: [Frode Grodås, Thor A. Løvland, Frode Lafton, Gudbrand Ensrud, Christer Ellefsen, Bjørn Viljugrein, Tom Gulbrandsen, Kenneth Dokken, Thomas Øverby, John K. Svendsen, Mikael Edvardson]
+        substitutes:
+          - { player: Kamal Saliti, minute: 69, replaced: Thomas Øverby }
+          - { player: Steffen Simonsen, minute: 80, replaced: John K. Svendsen }
+          - { player: Richard Axberg, minute: 80, replaced: Mikael Edvardson }
+  - matchId: 2002-08-25-hodd-aalesunds-fk
+    issueId: "0a42e71b528ce798e0a9ef9b1c2800ed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020826_120_196_1
+    issued: 2002-08-26
+    page: 19
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    attendance: 3249
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 53, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: home, player: Sindre Eid }
+      - { type: yellow_card, team: home, player: Georg Aursnes }
+      - { type: yellow_card, team: home, player: Geir Televik }
+      - { type: yellow_card, team: home, player: Tommy Sylte }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+    lineups:
+      - team: home
+        starters: [Lars Ivar Moldskred, Cato Eiksund Rogne, Sindre Eid, Øyvind Halkjelsvik, Glenn Hartmann, Stig Haugland, Georg Aursnes, Tommy Sylte, Erling Ytterland, Geir Televik, Magnus Myklebust]
+        substitutes:
+          - { player: Mads André Værnes, minute: 62, replaced: Glenn Hartmann }
+          - { player: Dag Roar Ørsal, minute: 62, replaced: Erling Ytterland }
+          - { player: André Skotheim, minute: 78, replaced: Magnus Myklebust }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Hans Jørgen Andersen, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Joakim Austnes, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Eirik Hoseth, minute: 65, replaced: Nils Ottar Sandø }
+    note: Begge lagene står i hver sin spillerbørs ved referatet.
+  - matchId: 2002-09-08-hamarkameratene-aalesunds-fk
+    issueId: "4bc580a7b40b42f620e924299e11eeed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020909_120_208_1
+    issued: 2002-09-09
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Briskby stadion
+    attendance: 956
+    referee: Kjetil Sælen
+    refereeClub: Arna-Bjørnar
+    events:
+      - { minute: 49, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 59, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 64, type: goal, team: home, player: Espen Haug }
+      - { type: yellow_card, team: home, player: Felix Ademola }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Svein Inge Haagenrud, Joachim Sørum, Magne Brun, Per Arne Gjerdalen, Frederik Garshol, Vegard Bjerke, Petter Vaagan Moen, Espen Haug, Marius Gullerud, Espen Olsen, Felix Ademola]
+        substitutes:
+          - { player: Stian Thomassen, minute: 44, replaced: Per Arne Gjerdalen }
+          - { player: Stig Løkken, minute: 60, replaced: Espen Olsen }
+          - { player: Mads Brannstorph, minute: 68, replaced: Petter Vaagan Moen }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Bjørn Erik Melland, Johnny Hansen, Trond Fredriksen, Frode Fagermo, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 26, replaced: Erlend Holm }
+          - { player: Pål Stadsnes, minute: 60, replaced: Johnny Hansen }
+          - { player: Nils Ottar Sandø, minute: 88, replaced: Eirik Hoseth }
+  - matchId: 2002-09-15-aalesunds-fk-asane
+    issueId: "f3f44e3671ec1b3f43b583fe3b2e342e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020916_120_214_1
+    issued: 2002-09-16
+    page: 17
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 2240
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 14, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 40, type: goal, team: away, player: Thomas Lund }
+      - { minute: 54, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 64, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 83, type: goal, team: home, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Erik Johannessen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Pål Stadsnes, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 59, replaced: Eirik Hoseth }
+          - { player: Johnny Hansen, minute: 77, replaced: Pål Stadsnes }
+          - { player: Jan Arild Austnes, minute: 90, replaced: Tor Hogne Aarøy }
+      - team: away
+        starters: [Lasse Selvik, Erik Thoresen, Kent Karlsen, Andre Herfindal, Erik Johannessen, Gunnar Norebø, Jan Eivind Brudvik, Petter Bakke, Eivind Karlsbakk, Trond Heggestad, Thomas Lund]
+        substitutes:
+          - { player: Roar Fredriksen, minute: 72, replaced: Eivind Karlsbakk }
+          - { player: Ørjan Låstad, minute: 72, replaced: Trond Heggestad }
+          - { player: Jon Gjesdal, minute: 87, replaced: Thomas Lund }
+    note: Spillerbørsen har innbytteren «Jan Arild Austnes». Arkivet kjenner bare Joakim Austnes, men navnet er ført slik avisa trykte det.
+  - matchId: 2002-09-24-skeid-aalesunds-fk
+    issueId: "98bb2d4b6c0001c324aeb0c570b925f6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20020925_120_222_1
+    issued: 2002-09-25
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Bislett
+    attendance: 1047
+    referee: Hans Christian Stormoen
+    refereeClub: Årstad
+    events:
+      - { minute: 28, type: goal, team: away, player: Amund Skiri }
+      - { minute: 43, type: goal, team: home, player: Odd Karl Stangnes }
+      - { type: yellow_card, team: home, player: Jørgen Isnes }
+      - { type: yellow_card, team: home, player: Odd Karl Stangnes }
+      - { type: yellow_card, team: home, player: Per Johansson }
+      - { type: red_card, team: home, player: Chris Twiddy }
+      - { type: red_card, team: away, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Andre Ulla, Patrick Holtet, Anders Jacobsen, Odd Karl Stangnes, Birger Madsen, Jørgen Isnes, Per Johansson, Stian Theting, Gisle Grimstad, Daniel Braaten, Chris Twiddy]
+        substitutes:
+          - { player: Petter Halvorsen, minute: 90, replaced: Per Johansson }
+          - { player: Daniel Fredheim Holm, replaced: Gisle Grimstad }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Johnny Vattøy, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Pål Stadsnes, Tor Hogne Aarøy, Erik Hoseth]
+        substitutes:
+          - { player: Joakim Austnes, minute: 70 }
+          - { player: Øystein Esjeholm, minute: 70, replaced: Erik Hoseth }
+          - { player: Erlend Holm, minute: 84, replaced: Pål Stadsnes }
+    note: Boksen fører 1–0 til Amund Skiri, som scoret for bortelaget AaFK. Daniel Fredheim Holm kom inn i 92. minutt og er ført uten minutt. Joakim Austnes står øverst i en ny spalte, så bare minuttet er ført.
+  - matchId: 2002-10-19-tromso-aalesunds-fk
+    issueId: "4e94da3f711d2f172dbf264faa28d88a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20021021_120_244_1
+    issued: 2002-10-21
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Alfheim stadion
+    attendance: 4626
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 27, type: goal, team: home, player: Bjørn Johansen }
+      - { minute: 81, type: goal, team: home, player: Ole Andreas Nilsen }
+      - { minute: 84, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: home, player: Peter Kovacs }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Knut Borch, Svein Morten Johansen, Arne Vidar Moen, Mika Koppinen, Hans Åge Yndestad, Ole Talberg, Roar Christensen, Bjørn Johansen, Ole Andreas Nilsen, Peter Kovacs, Morten Gamst Pedersen]
+        substitutes:
+          - { player: Thomas Hafstad, minute: 64, replaced: Ole Talberg }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Johnny Vattøy, Bjørn Erik Melland, Jonny Hansen, Frode Fagermo, Trond Fredriksen, Pål Stadsnes, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Erlend Holm, minute: 54, replaced: Jonny Hansen }
+          - { player: Hans Jørgen Andersen, minute: 66, replaced: Eirik Hoseth }
+          - { player: Øyvind Gjerde, minute: 74, replaced: Pål Stadsnes }
+  - matchId: 2002-10-27-aalesunds-fk-sandefjord
+    issueId: "d41b9fcf7868a2a7818a5f9113d16d1a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20021028_120_250_1
+    issued: 2002-10-28
+    page: 19
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 8700
+    referee: Jon E. Skjervold
+    refereeClub: Fet
+    events:
+      - { minute: 32, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 42, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 66, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 71, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 75, type: goal, team: away, player: Frode Fredriksen }
+      - { minute: 79, type: goal, team: home, player: Herman Ekeberg }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Johnny Vattøy, Bjørn Erik Melland, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Pål Stadsnes, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Joakim Austnes, minute: 79, replaced: Pål Stadsnes }
+          - { player: Øyvind Gjerde, minute: 83, replaced: Bjørn Erik Melland }
+          - { player: Erlend Holm, minute: 90, replaced: Tor Hogne Aarøy }
+      - team: away
+        formation: 4-3-3
+        starters: [Espen Bugge Pettersen, Thomas Eftedal, Hjalmar Johansen, Jan Fredrik Bjørntvedt, Martin Bratvold, Jørgen Jalland, Frode Fredriksen, Geir Ludvig Fevang, Fredrik Thorsen, Tom Helge Jacobsen, Jon Midttun Lie]
+        substitutes:
+          - { player: Terje Leonardsen, minute: 68, replaced: Geir Ludvig Fevang }
+          - { player: Samuel Isaksen, minute: 68, replaced: Jon Midttun Lie }
+          - { player: Mads Lehmann, minute: 78, replaced: Fredrik Thorsen }
+    note: Avisa oppgir 8.700 betalende tilskuere. Ingen kort.

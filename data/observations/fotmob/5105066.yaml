@@ -1,33 +1,47 @@
 providerId: fotmob
 externalId: "5105066"
 matchId: 2026-12-05-aalesunds-fk-bodo-glimt
-retrievedAt: 2026-10-18
+retrievedAt: 2026-12-05
 adapter: fotmob@5
-payloadHash: sha256:e178431a0832733a4a93b10da84be48a41a471c985ccffaae271dd53d5fa4ef9
+payloadHash: sha256:77a0af170f1252134a9776f554b7236d820678a81f39e248a24e271b5b010788
 raw:
   externalId: "5105066"
   date: 2026-12-05
   kickoff: 16:00
-  status: scheduled
+  status: FT
   home: Aalesund
   homeId: "8404"
   away: Bodø/Glimt
   awayId: "8402"
+  homeScore: 1
+  awayScore: 4
+  homeHalfTime: 1
+  awayHalfTime: 1
   competition: Eliteserien
   competitionId: "59"
   season: 2026
   round: 29
+  venue: Color Line Stadion
+  attendance: 6323
+  referee: Ola Hobber Nilsen
   url: https://www.fotmob.com/matches/bodoglimt-vs-aalesund/2c37nd#5105066
 normalized:
   date: 2026-12-05
   kickoff: 16:00
-  status: scheduled
+  status: played
   home.clubId: aalesunds-fk
   away.clubId: bodo-glimt
+  home.score: 1
+  away.score: 4
+  home.halfTimeScore: 1
+  away.halfTimeScore: 1
   competition.id: eliteserien
   competition.season: 2026
   competition.round: 29
   competition.stage: regular_season
+  venueId: color-line-stadion
+  attendance: 6323
+  referee.name: Ola Hobber Nilsen
 fields:
   - date
   - kickoff
@@ -35,5 +49,15 @@ fields:
   - competition
   - home.clubId
   - away.clubId
+  - home.score
+  - away.score
   - competition.round
+  - attendance
+  - venueId
+  - referee
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  - stats
+  - lineups
 warnings: []

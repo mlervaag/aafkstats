@@ -10,14 +10,44 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: forde
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Tor Ove Myrseth
+events:
+  - minute: 52
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 66
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Paulo dos Santos
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Hans Jørgen Andersen
+      - Nils Ottar Sandø
+    subs:
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2caeab31f560833595bb4b691eae9098?page=25
+    date: 2001-06-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/Cup.html
@@ -31,13 +61,30 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2caeab31f560833595bb4b691eae9098?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-06-21, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2001
+    page: "15"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 2001-cup-2001-06-20-aalesunds-fk-forde
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2001
-    page: "15"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]

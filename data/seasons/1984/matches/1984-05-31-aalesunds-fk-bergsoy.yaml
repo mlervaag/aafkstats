@@ -15,8 +15,31 @@ away:
   clubId: bergsoy
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 400
+referee: Fred Øie
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Henning Solem
+  - minute: 34
+    type: goal
+    team: home
+    player: Olav Aarø
+  - minute: 44
+    type: penalty_goal
+    team: home
+    player: Jan Erik Sørnes
+  - minute: 75
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 81
+    type: goal
+    team: home
+    player: Tore Brogstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f4fc0c47441c1f79db051c0d32aca33c?page=8
@@ -42,16 +65,21 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1984-cup-1984-05-31-aalesunds-fk-bergsoy
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4fc0c47441c1f79db051c0d32aca33c?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1984-06-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1984
     page: "16"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
     note: Senior-NM-resultat i eksplisitt årsrapporttabell.
   - sourceId: sunnmorsposten-19840601-f4fc0c47441c1f79db051c0d32aca33c
     page: "9"
@@ -61,4 +89,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 400
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1984-cup-1984-05-31-aalesunds-fk-bergsoy
+manual: []

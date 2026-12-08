@@ -10,14 +10,115 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: tollnes
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1894
+referee: Stig Rune Krokdal
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 31
+    type: penalty_goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 36
+    type: substitution
+    team: away
+    player: Arve Bjerkan
+    playerOff: Kurt Semb
+  - minute: 46
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Nils Ottar Sandø
+  - minute: 51
+    type: substitution
+    team: away
+    player: Kai Risholt
+    playerOff: Rune Eriksen
+  - minute: 55
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 58
+    type: substitution
+    team: away
+    player: Fahed Sobieh
+    playerOff: Morten Romsdalen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Knut Dørum Lillebakk
+    playerOff: Frank Mathiesen
+  - minute: 74
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Tor Hogne Aarøy
+  - minute: 80
+    type: goal
+    team: home
+    player: Joakim Austnes
+  - minute: 81
+    type: substitution
+    team: home
+    player: Pål Stadsnes
+    playerOff: Trond Fredriksen
+  - minute: 85
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 87
+    type: goal
+    team: home
+    player: Eirik Hoseth
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Eirik Hoseth
+      - Knut Dørum Lillebakk
+      - Erlend Holm
+      - Pål Stadsnes
+  away:
+    starters:
+      - Erik Kasnes
+      - Per M. Weber
+      - Knut Hagen
+      - Kurt Semb
+      - Geir A. Fredriksen
+      - Adrijan Dervisevic
+      - Glenn Hamnebukt
+      - Lasse Fredriksen
+      - Adel Tveråen
+      - Rune Eriksen
+      - Morten Romsdalen
+    subs:
+      - Arve Bjerkan
+      - Kai Risholt
+      - Fahed Sobieh
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5363253b14fae5bead106c74f68cb1e7?page=16
+    date: 2002-09-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +132,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5363253b14fae5bead106c74f68cb1e7?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-09-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

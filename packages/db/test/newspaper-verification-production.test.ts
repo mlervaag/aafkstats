@@ -25,17 +25,17 @@ describe("produksjonskøen for avisverifisering", () => {
   it("laster manifestet sammen med manuelle saker uten duplikater", () => {
     expect([...archive.issues, ...crossValidate(archive)]).toEqual([]);
     const newspaperCases = archive.verificationCases.filter((item) => item.newspaper);
-    expect(newspaperCases).toHaveLength(229);
-    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(29);
-    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(200);
+    expect(newspaperCases).toHaveLength(222);
+    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(24);
+    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(198);
     expect(new Set(archive.verificationCases.map((item) => item.id)).size).toBe(archive.verificationCases.length);
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
       .toBe(archive.verificationCases.length);
     expect(newspaperCases.every((item) => item.revision.match(/^sha256:[a-f0-9]{64}$/))).toBe(true);
     const researchCases = archive.verificationCases.filter((item) => item.researchTask);
-    expect(researchCases).toHaveLength(11);
-    expect(researchCases.filter((item) => item.status === "open")).toHaveLength(11);
-    expect(archive.verificationCases.filter((item) => !item.newspaper && !item.researchTask)).toHaveLength(26);
+    expect(researchCases).toHaveLength(9);
+    expect(researchCases.filter((item) => item.status === "open")).toHaveLength(9);
+    expect(archive.verificationCases.filter((item) => !item.newspaper && !item.researchTask)).toHaveLength(31);
     const casesById = new Map(archive.verificationCases.map((item) => [item.id, item]));
     expect([
       "nb-avis-1946-23-e5805ff7ec",
@@ -51,10 +51,10 @@ describe("produksjonskøen for avisverifisering", () => {
       const newspaperRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL");
       const publicRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL AND status = 'open'");
       const researchRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE research_task IS NOT NULL");
-      expect(newspaperRows).toHaveLength(229);
-      expect(publicRows).toHaveLength(29);
-      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(200);
-      expect(researchRows).toHaveLength(11);
+      expect(newspaperRows).toHaveLength(222);
+      expect(publicRows).toHaveLength(24);
+      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(198);
+      expect(researchRows).toHaveLength(9);
     } finally {
       db.close();
     }

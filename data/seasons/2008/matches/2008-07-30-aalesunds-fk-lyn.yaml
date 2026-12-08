@@ -10,14 +10,76 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lyn
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2841
+referee: Kjetil Sælen
+events:
+  - minute: 29
+    type: goal
+    team: away
+    player: Kim Holmen
+  - minute: 49
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 64
+    type: goal
+    team: away
+    player: Magne Simonsen
+  - minute: 88
+    type: goal
+    team: away
+    player: Kim Holmen
+  - minute: 90
+    type: goal
+    team: away
+    player: Guastavino
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Thomas Gjørtz
+      - Pat Noonan
+      - Trond Fredriksen
+      - Johan Arneng
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Peter Orry Larsen
+      - Karl Oskar Fjørtoft
+      - Thomas Pedersen
+  away:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Lars Kristian Eriksen
+      - Tommy Berntsen
+      - Indridi Sigurdsson
+      - Shane Stefanutto
+      - Magne Simonsen
+      - Tomasz Sokolowski
+      - Paul Obiefule
+      - Theodor Elmar Bjarnason
+      - Kim Holmen
+      - Espen Hoff
+    subs:
+      - Erling Knudtzon
+      - Diego Guastavino
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9c9da475dc85af2e07b2acd6abee7edc?page=21
+    date: 2008-07-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Cup.html
@@ -31,14 +93,37 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/4cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c9da475dc85af2e07b2acd6abee7edc?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-07-31, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2008
+    page: "19"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 2008-cup-2008-07-30-aalesunds-fk-lyn
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2008
-    page: "19"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.

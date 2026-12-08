@@ -9,14 +9,70 @@ competition:
 home:
   clubId: bodo-glimt
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aspmyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4853
+referee: Terje Hauge
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: André Hanssen
+  - minute: 42
+    type: goal
+    team: home
+    player: Christian Berg
+  - minute: 85
+    type: penalty_goal
+    team: home
+    player: Runar Berg
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Tor Egil Horn
+      - Kristoffer Paulsen
+      - Cato Hansen
+      - Fredrik Kjølner
+      - Håvard Halvorsen
+      - Runar Berg
+      - Olav Råstad
+      - André Hanssen
+      - Aasmund Bjørkan
+      - Trond Fredrik Ludvigsen
+      - Christian Berg
+    subs:
+      - Vegard Sannes
+      - Per Ivar Steinbakk
+      - Trond Olsen
+      - Jonas Kolstad
+  away:
+    formation: 4-5-1
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Morten Moldskred
+    subs:
+      - Adam Skumawitz
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/97d75f0b112479bc257c6e4f7e6aee35?page=22
+    date: 2003-08-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Cup.html
@@ -30,6 +86,25 @@ providers:
       - home.score
       - away.score
       - competition.stage
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/qcup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97d75f0b112479bc257c6e4f7e6aee35?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-08-28, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "15"
@@ -39,7 +114,10 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
   - sourceId: sunnmore-fotballkrets-arsrapport-2003
     page: "12"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

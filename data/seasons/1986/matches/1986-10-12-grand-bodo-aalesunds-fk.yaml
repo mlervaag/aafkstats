@@ -10,14 +10,43 @@ competition:
 home:
   clubId: grand-bodo
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: aspmyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 115
+referee: Trond Strand
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Kjell Torbergsen
+  - minute: 17
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 28
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 70
+    type: goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 75
+    type: goal
+    team: away
+    player: Erling Ytterland
+externalReports:
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/9d2bd612ff157ac2e1317813c4709f1a?page=7
+    date: 1986-10-13
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/445627107ddd6006d2e2865e1a58dc6a?page=8
+    date: 1986-10-13
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -32,6 +61,25 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99132.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d2bd612ff157ac2e1317813c4709f1a?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1986-10-13, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/445627107ddd6006d2e2865e1a58dc6a?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-10-13, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

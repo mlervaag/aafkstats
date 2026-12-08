@@ -10,14 +10,70 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lillestrom
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10308
+referee: Kjell Alseth
+events:
+  - minute: 24
+    type: goal
+    team: away
+    player: Arild Sundgot
+  - minute: 28
+    type: own_goal
+    team: away
+    player: Benjamin Kibebe
+  - minute: 32
+    type: goal
+    team: away
+    player: Magnus Myklebust
+  - minute: 54
+    type: goal
+    team: home
+    player: Magnus Kihlberg
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Benjamin Kibebe
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Magnus Kihlberg
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Joakim Austnes
+      - Lasse Olsen
+    subs:
+      - Amund Skiri
+      - Jonathan Parr
+      - Thomas Pedersen
+  away:
+    formation: 4-3-3
+    starters:
+      - Heinz Müller
+      - Anders Rambekk
+      - Pål Steffen Andresen
+      - Frode Kippe
+      - Shane Stefanutto
+      - Bjørn Helge Riise
+      - Kasey Wehrman
+      - Espen Søgård
+      - Magnus Myklebust
+      - Arild Sundgot
+      - Olivier Occean
+    subs:
+      - Simen Brenne
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ca6732e6925eaa7005a84e58d1ceaccd?page=18
+    date: 2007-05-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +87,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/5s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ca6732e6925eaa7005a84e58d1ceaccd?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-05-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

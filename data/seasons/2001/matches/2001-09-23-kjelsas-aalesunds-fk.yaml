@@ -10,14 +10,53 @@ competition:
 home:
   clubId: kjelsas
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 341
+referee: Børre Kristensen
+events:
+  - minute: 31
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 66
+    type: goal
+    team: away
+    player: Hans Jørgen Andersen
+  - minute: 85
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Stian Theting
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Ole Johnny Ødegaard
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erling Ytterland
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Nils Ottar Sandø
+      - Johnny Vattøy
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    date: 2001-09-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,8 +70,43 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/21bf9274afe851dd0e36d92edf182a24?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-09-24, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-09-24, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 31 str. Erling Ytterland (b), 66 Hans Jørgen Andersen (b), 85 Nils Ottar Sandø (b), 90 str. Stian Theting (h)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/21bf9274afe851dd0e36d92edf182a24?page=25
+      - value: 31 str. Erling Ytterland (b), 68 Hans Jørgen Andersen (b), 85 Nils Ottar Sandø (b), 90 Stian Theting (h)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-09-23-kjelsas-aalesunds-fk

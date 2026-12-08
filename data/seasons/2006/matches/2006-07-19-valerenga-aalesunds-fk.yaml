@@ -10,14 +10,70 @@ competition:
 home:
   clubId: valerenga
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5046
+referee: Kjetil Sælen
+events:
+  - minute: 58
+    type: goal
+    team: away
+    player: Peter Werni
+  - minute: 81
+    type: goal
+    team: home
+    player: Freddy dos Santos
+  - minute: 90
+    stoppage: 4
+    type: goal
+    team: home
+    player: Jarl André Storbæk
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Øyvind Bolthof
+      - Freddy dos Santos
+      - Kjetil Wæhler
+      - Tom Henning Hovi
+      - Allan Jepsen
+      - Thomas Holm
+      - Amund Skiri
+      - Ardian Gashi
+      - Christian Grindheim
+      - Jan Derek Sørensen
+      - Tore André Flo
+    subs:
+      - Daniel Fredheim Holm
+      - Morten Berre
+      - Jarl André Storbæk
+  away:
+    formation: 4-3-3
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Dag Roar Ørsal
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Herman Ekeberg
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b854d4170d7d43c338cb9a9a3fa58465?page=23
+    date: 2006-07-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/Cup.html
@@ -31,10 +87,32 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2006/4cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b854d4170d7d43c338cb9a9a3fa58465?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-07-20, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2006
     page: "19"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

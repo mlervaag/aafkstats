@@ -10,14 +10,15 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: odds-ballklubb
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 1
 venueId: color-line-stadion
+neutralVenue: false
 attendance: 10615
+referee: Terje Hauge
 events:
   - minute: 40
     type: goal
@@ -27,7 +28,49 @@ events:
     type: goal
     team: home
     player: Lasse Olsen
-externalReports: []
+  - minute: 90
+    type: goal
+    team: home
+    player: Eirik Hoseth
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Rune Johansen
+      - Stian Johnsen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Morten Moldskred
+      - Lasse Olsen
+      - Abdoulaye M'Baye
+  away:
+    formation: 4-3-3
+    starters:
+      - Erik Holtan
+      - Bent Inge Johnsen
+      - Pelle Nilsson
+      - Jan Frode Nornes
+      - Torjus Hansén
+      - Jan Tore Amundsen
+      - Somen A. Tchoyi
+      - Christian Flindt Bjerg
+      - Trond Viggo Toresen
+      - Olivier Occean
+      - Espen Hoff
+    subs:
+      - Sebastian Henriksson
+      - Fernando De Ornelas
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5f7fa8300fec9987758c37d8e3248632?page=16
+    date: 2005-04-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -41,9 +84,42 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f7fa8300fec9987758c37d8e3248632?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-04-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5451cbd3d5936f90905071774d1f8d77?page=54
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2005-04-18, side 55, som tredje kilde fordi Sunnmørsposten har et mål av Eirik Hoseth i 90. minutt som manglet i arkivet. Varden har også målet, og det gir resultatet 2–1. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-color-line-stadion
-    fields: [date, venueId, attendance, home.score, away.score, events]
+    fields:
+      - date
+      - venueId
+      - attendance
+      - home.score
+      - away.score
+      - events
 confidence: probable
 conflicts: []
 tags: []

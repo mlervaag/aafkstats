@@ -10,17 +10,52 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: hodd
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2500
+referee: Oddbjørn Aam
+events:
+  - minute: 48
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 53
+    type: goal
+    team: home
+    player: Arild Holm
+  - minute: 82
+    type: substitution
+    team: home
+    player: Einar Arne Roth
+    playerOff: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Olav Aarø
+      - Tore Brogstad
+      - Frank Austdal
+      - Morten Kristiansen
+      - Rune Ulvestad
+      - Erling Ytterland
+      - Arild Holm
+      - Steinar Henden
+    subs:
+      - Einar Arne Roth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/267d5d740d0b59e6ba80556534129752?page=0
     date: 1987-05-16
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/59db49dfb521c0992e909089ecc89dda?page=8
+    date: 1987-05-18
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83042&underside=kamper
@@ -40,6 +75,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/59db49dfb521c0992e909089ecc89dda?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-05-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19870516-267d5d740d0b59e6ba80556534129752
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +101,3 @@ aliases:
   fotball-no: "99017"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19870516-267d5d740d0b59e6ba80556534129752
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

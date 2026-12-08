@@ -16,7 +16,30 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+attendance: 811
+referee: Frank Aase
+events:
+  - minute: 82
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Frank Austdal
+      - Morten Kristiansen
+      - Olav Aarø
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Rune Ulvestad
+    subs:
+      - Flemming Dyrkorn
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/173b3fc2bd1ecb12063748741fc40339?page=8
@@ -42,13 +65,13 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99054"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/173b3fc2bd1ecb12063748741fc40339?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-06-29, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870629-173b3fc2bd1ecb12063748741fc40339
     page: "9"
@@ -57,5 +80,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 811
-referee: Frank Aase
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99054"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

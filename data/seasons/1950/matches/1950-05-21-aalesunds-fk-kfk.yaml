@@ -1,0 +1,60 @@
+id: 1950-05-21-aalesunds-fk-kfk
+date: 1950-05-21
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1950
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: kfk
+  score: 3
+  halfTimeScore: 0
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/85b83835901d39259f30a6bbdf4d41ee?page=3
+    date: 1950-05-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85b83835901d39259f30a6bbdf4d41ee?page=3
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 22.5.1950 s. 4 av en assistent 8. desember 2026. Referatet sier at ÅFK og KFK kjempet om seriemesterskapet på Aksla «i går», søndag 21. mai, og at kampen endte 3–3. ÅFK ledet 2–0 ved pause. Overskriften setter KFK først, men referatet kaller KFK gjestene. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1950-62fa
+    page: "4"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over våren 1950 (s. 4) fører AaFK–KFK 3–3 på Aksla stadion.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1950 (s. 13) fører ÅFK–KFK 3–3.

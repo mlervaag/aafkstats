@@ -10,14 +10,49 @@ competition:
 home:
   clubId: l-f-honefoss
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1130
+referee: Frank Vik
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Jon Kenneth Svendsen
+  - minute: 87
+    type: goal
+    team: home
+    player: Espen Horsrud
+  - minute: 90
+    type: goal
+    team: away
+    player: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Joakim Austnes
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Hans Jørgen Andersen
+      - Nils Ottar Sandø
+    subs:
+      - Tor Hogne Aarøy
+      - Erling Ytterland
+      - Ole Johnny Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20
+    date: 2001-08-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,8 +66,43 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b2ca1953a85cc87135796347e063eb23?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-08-02, side 25. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-08-02, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 9 Jon Kenneth Svendsen (h), 87 Espen Horsrud (h), 90 Erling Ytterland (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/b2ca1953a85cc87135796347e063eb23?page=24
+      - value: 10 Garret Kusch (h), 89 Espen Horsrud (h), 90+4 Erling Ytterland (b)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-08-01-l-f-honefoss-aalesunds-fk

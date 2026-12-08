@@ -10,14 +10,58 @@ competition:
 home:
   clubId: stromsgodset
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5125
+referee: Tom Henning Øvrebø
+events:
+  - minute: 61
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Adam Larsen
+      - Alexander Aas
+      - Inge André Olsen
+      - Glenn Andersen
+      - Joel Riddez
+      - Fredrik Winsnes
+      - Komlan Amewou
+      - Fredrik Nordkvelle
+      - Stian Ohr
+      - David Nielsen
+      - Steffen Nystrøm
+    subs:
+      - André Bergdølmo
+      - Thomas Sørum
+      - Muhamed Keita
+  away:
+    starters:
+      - Nenad Novakovic
+      - Daniel Arnefjord
+      - Jonatan Tollås
+      - Haraldur Gudmundsson
+      - Enar Jääger
+      - Amund Skiri
+      - Lasse Olsen
+      - Trond Fredriksen
+      - Khari Stephenson
+      - Jonathan Parr
+      - Tor Hogne Aarøy
+    subs:
+      - Glenn Roberts
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f678a75a0d808980a3edf08a26ca6bc6?page=20
+    date: 2008-10-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,6 +75,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/23s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f678a75a0d808980a3edf08a26ca6bc6?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-10-06, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -120,6 +120,54 @@ egne, senere løp.
   tap og poeng for «Maratonserien», men har ingen målkolonne for denne tabellen.
 - **1963 (2. divisjon avd. B):** SFKs trykte målsummer har en samlet differanse på 5 mål
   (212 scorede mot 207 innslupne mål fordelt over 8 lag). SFKs eksplisitt trykte tall er beholdt.
+  - *Rettet desember 2026:* Differansen satt i Raufoss-raden. RSSSF og Hamar Arbeiderblad
+    21.10.1963 s. 7 har Raufoss med 30–19, ikke 35–19, og da går tabellen opp. Se kontrollen
+    nedenfor.
 - **1965 (3. divisjon Møre):** SFK trykker på side 4 Åndalsnes 14–34 og N.Gossen 16–50, mens
   RSSSF oppgir henholdsvis 15–35 og 17–51. SFKs tall er beholdt som primærkilde da SFK-tabellen
   balanserer internt (234 scorede mot 234 innslupne mål).
+  - *Rettet desember 2026:* Tidens Krav 4.10.1965 s. 7 har samme tall som RSSSF for alle åtte
+    lagene, og radene er rettet. At en tabell går opp, skiller ikke mellom kildene her: begge
+    variantene går opp, fordi avviket er ett mål for og ett mål mot hos begge lagene.
+
+### Kontroll mot RSSSF og Tidens Krav, desember 2026
+
+I desember 2026 viste det seg at sluttabellene for 1970 og 1971 hadde feil lag og feil tall
+(se `docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md`). Derfor er alle sluttabellene fra denne
+normaliseringen sammenlignet med RSSSF lag for lag: lagnavn, kamper, seire, uavgjorte, tap,
+mål og poeng. «Går opp» betyr at summen av seire er lik summen av tap og at mål for er lik mål
+mot. Der arkivet og RSSSF var uenige, er sluttabellen i Tidens Krav lest i faksimile, og en
+rad er rettet bare når Tidens Krav (eller en annen avis) og RSSSF er enige. Årsrapportene er
+ikke lest på nytt, så det er ikke avgjort om feilene står i rapportene eller oppsto da de ble
+normalisert.
+
+| År | Tabell | RSSSF | Arkivet går opp | Avvik mot RSSSF | Tidens Krav og andre aviser | Utfall |
+|---:|---|---|---|---|---|---|
+| 1960 | Landsdelsserien Møre 1959/60 | [1960/Landsdel](https://www.rsssf.no/1960/Landsdel.html) | ja, 234–234 | Molde 36–38, RSSSF 26–28 | TK 30.5.1960 s. 5: Molde 26–28. TKs rad for C.F.K. gjentar Skarbøviks 29–38 og er en trykkfeil. | Rettet til 26–28 |
+| 1961 | Landsdelsserien Møre 1960/61 | [1961/Landsdel](https://www.rsssf.no/1961/Landsdel.html) | ja, 251–251 | ingen | ikke lest | Uendret |
+| 1962 | Landsdelsserien Møre 1961/62 | [1962/Landsdel](https://www.rsssf.no/1962/Landsdel.html) | ja, 363–363 | ingen | ikke lest | Uendret |
+| 1963 | 2. divisjon avd. B | [1963/Second](https://www.rsssf.no/1963/Second.html) | nei, 212–207 | Raufoss 35–19, RSSSF 30–19 | TK 14.10.1963 s. 10: Raufoss–Østsiden utsatt, ingen sluttabell senere. Hamar Arbeiderblad 21.10.1963 s. 7: Raufoss 30–19. | Rettet til 30–19 |
+| 1964 | 3. divisjon Møre | [1964/Third](https://www.rsssf.no/1964/Third.html) | ja, 217–217 | ingen | ikke lest | Uendret |
+| 1965 | 3. divisjon Møre | [1965/Third](https://www.rsssf.no/1965/Third.html) | ja, 234–234 | Åndalsnes 14–34 og N.Gossen 16–50, RSSSF 15–35 og 17–51 | TK 4.10.1965 s. 7 («ferdigspilt»): som RSSSF for alle åtte lagene | Rettet |
+| 1966 | 3. divisjon Møre | [1966/Third](https://www.rsssf.no/1966/Third.html) | ja, 216–216 | ingen | ikke lest | Uendret |
+| 1967 | 3. divisjon Møre | [1967/Third](https://www.rsssf.no/1967/Third.html) | ja, 202–202 | Molde 38–16 og VRF 17–34, RSSSF 40–16 og 17–36. KFK var ført som nedrykket; RSSSF har «Not relegated». | TK 2.10.1967 s. 8: Molde 40–16, VRF 18–37, Spjelkavik 13–32, med VRF–Spjelkavik 3–2 i siste runde. Sunnmørsposten 2.10.1967 s. 2: VRF–Spjelkavik 2–1. | Rettet etter RSSSF; KFK `none` |
+| 1968 | 2. divisjon avd. B | [1968/Second](https://www.rsssf.no/1968/Second.html) | ja, 179–179 | ingen | ikke lest | Uendret |
+| 1969 | 2. divisjon avd. B | [1969/Second](https://www.rsssf.no/1969/Second.html) | ja, 170–170 | Falken 12–32, RSSSF 13–33 | TK 13.10.1969 s. 10: Falken 13–33 | Rettet til 13–33 |
+
+- **1967 i detalj.** Tidens Krav og RSSSF er enige om Molde, men ikke om VRF og Spjelkavik.
+  Forskjellen er ett mål for og ett mål mot hos begge, og den forklares av at Tidens Krav
+  fører siste runde som VRF–Spjelkavik 3–2. Sunnmørsposten (lest med brukerens innlogging hos
+  Nasjonalbiblioteket) har referatet fra kampen på Straumgjerde og gir 2–1. Trekker man ett
+  mål fra hver side i Tidens Krav, står VRF med 17–36 og Spjelkavik med 12–31, som hos RSSSF.
+  Avvikene i arkivet (Molde to mål for lite, VRF to mål for lite mot) er derfor rettet etter
+  RSSSF, og Spjelkavik er uendret. Tidens Krav skriver samme dag at KFK beholder plassen hvis
+  Ålesund kvalifiserer seg for 2. divisjon, og Ålesund rykket opp etter kampene mot Falken.
+- **Å gå opp er ikke bevis.** Bare 1963-tabellen gikk ikke opp. I 1960, 1965, 1967 og 1969
+  gikk både arkivets og RSSSFs tabell opp, fordi avviket rammet mål for og mål mot like mye
+  (Molde 1960 hadde ti for mye på begge sider). Augustreviewen brukte balansen som grunn til å
+  beholde årsrapportens tall i 1965; det holder ikke når begge variantene balanserer.
+- **Det som stemte.** 1961, 1962, 1964, 1966 og 1968 er like RSSSF på alle tall og lag, og
+  ingen tabell hadde feil lag. AaFKs rad var riktig alle år, så sesongfilene er ikke endret.
+- **Kildehenvisningen** til årsrapportene er beholdt i de rettede tabellfilene, med tomme
+  `fields` og en merknad om hva som var feil. Tidens Krav, Hamar Arbeiderblad og RSSSF står
+  som `providers`.

@@ -19,6 +19,7 @@ away:
 venueId: lerkendal-stadion
 neutralVenue: false
 attendance: 14193
+referee: Svein-Erik Edvartsen
 events:
   - minute: 27
     type: goal
@@ -136,6 +137,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2013/22s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

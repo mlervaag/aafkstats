@@ -10,14 +10,54 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: spjelkavik
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
+attendance: 300
+referee: Svein Inge Wiken
 events: []
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Hans Jørgen Andersen
+      - Fredrik Klock
+      - Bjørnar Hoel
+  away:
+    starters:
+      - Helge Kolseth
+      - Børge Larsen
+      - Geir Anders Kirkholm
+      - Trond Skaug Pettersen
+      - Rolf Marius Stuen Wiik
+      - Frank Abelseth
+      - Jan-Ove Lange
+      - Bjørnar Dalseth
+      - Lennart Sjøholt
+      - Yngve Steffensen
+      - Alexander Håskjold
+    subs:
+      - Erik Drabløs Pettersen
+      - Bjørn Erik Jørgensen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0276844e711bd81fec3958bb597e1632?page=22
+    date: 2001-05-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/Cup.html
@@ -31,13 +71,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0276844e711bd81fec3958bb597e1632?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-05-10, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2001
+    page: "15"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 2001-cup-2001-05-09-aalesunds-fk-spjelkavik
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2001
-    page: "15"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]

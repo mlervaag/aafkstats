@@ -164,15 +164,17 @@ for (const match of archive.matches) {
 // Kristensen» og «Mathias Christensen» sto her til Wikipedia viste at de har
 // hvert sitt draktnummer og hver sin nasjonalitet; nå er de to poster, og da er
 // det ingenting igjen å vurdere.
+//
+// Det samme gjelder motsatt vei: står begge formene på samme fil, har noen
+// alt avgjort at de er én mann. «Alexander Mathiesen» ble stående her etter at
+// den var ført i names hos Alexander Mathisen, fordi bare to ulike filer
+// regnet som avgjort.
 const declaredPerson = new Map<string, string>();
 for (const entry of archive.people) {
   for (const written of [entry.name, ...entry.names]) declaredPerson.set(personKey(written), entry.id);
 }
-const settled = (a: string, b: string) => {
-  const first = declaredPerson.get(a);
-  const second = declaredPerson.get(b);
-  return first !== undefined && second !== undefined && first !== second;
-};
+const settled = (a: string, b: string) =>
+  declaredPerson.get(a) !== undefined && declaredPerson.get(b) !== undefined;
 
 const personKeys = [...new Set([...nameCounts.keys()].map(personKey))].sort();
 const nearPeople: [string, string][] = [];

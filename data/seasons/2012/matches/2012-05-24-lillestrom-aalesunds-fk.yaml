@@ -16,8 +16,10 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
-venueId: arasen
+venueId: arasen-stadion
 neutralVenue: false
+attendance: 5171
+referee: Svein Oddvar Moen
 events:
   - minute: 46
     type: substitution
@@ -125,6 +127,14 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2012/11s
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

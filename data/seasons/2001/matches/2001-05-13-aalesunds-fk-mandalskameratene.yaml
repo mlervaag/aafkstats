@@ -10,14 +10,42 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: mandalskameratene
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 991
+referee: Bjørn Gunnar Sælen
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Pål Kristian Økland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Joakim Austnes
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Paulo dos Santos
+      - Hans Jørgen Andersen
+    subs:
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/140dff057ecbbca50b5609bbaf978d51?page=18
+    date: 2001-05-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +59,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/67c6de0ce1e7fb664801b92087334494?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2001-05-14, side 26. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/140dff057ecbbca50b5609bbaf978d51?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-05-14, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

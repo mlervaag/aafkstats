@@ -15,11 +15,81 @@ away:
   clubId: hodd
   score: 4
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Terje Klungerbo
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Per Rune Tødenes
+  - minute: 18
+    type: penalty_goal
+    team: home
+    player: Frode Furseth
+  - minute: 21
+    type: goal
+    team: home
+    player: Stig Kavli
+  - minute: 61
+    type: penalty_goal
+    team: away
+    player: Audun Wingsternes
+  - minute: 62
+    type: substitution
+    team: away
+    player: Andre Gjerde
+    playerOff: Per Rune Tødenes
+  - minute: 82
+    type: substitution
+    team: away
+    player: Eldor Skeide
+    playerOff: Stig Ulstein
+  - minute: 84
+    type: goal
+    team: away
+    player: Jan Arild Roppen
+  - minute: 90
+    type: goal
+    team: away
+    player: Jan Arild Roppen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Bjørn Andersen
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Tore Brogstad
+      - Frode Furseth
+      - Jarle Myking
+      - Tore Kristoffersen
+      - Stig Kavli
+      - Stan Williams
+      - Elling Kjerstad
+    subs: []
+  away:
+    starters:
+      - Vidar Ulstein
+      - Tor Hasund
+      - Audun Wingsternes
+      - Otto Sundgot
+      - Håvard Haanes
+      - Per Dimmen
+      - Stig Ulstein
+      - Arnleif Gjerde
+      - Einar Magne Skeide
+      - Jan Arild Roppen
+      - Per Rune Tødenes
+    subs:
+      - Eldor Skeide
+      - Andre Gjerde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/41ed5933d357ff65598faf1d02990eed?page=7
+    date: 1983-05-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/41ed5933d357ff65598faf1d02990eed?page=8
     date: 1983-05-24
 providers:
   - providerId: fotball-no
@@ -42,13 +112,17 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99034"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/41ed5933d357ff65598faf1d02990eed?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-05-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830524-41ed5933d357ff65598faf1d02990eed
     page: "8"
@@ -57,3 +131,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99034"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

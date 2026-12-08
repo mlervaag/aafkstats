@@ -16,10 +16,15 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
+attendance: 500
+referee: Frode Kvam
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c13435da4440b05c643921463bc2588e?page=14
+    date: 1991-09-23
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/cfff78e64009e7f28f7583421faabb25?page=10
     date: 1991-09-23
 providers:
   - providerId: fotball-no
@@ -44,13 +49,12 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99120"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cfff78e64009e7f28f7583421faabb25?page=10
+    retrievedAt: 2026-12-07
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1991-09-23, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910923-c13435da4440b05c643921463bc2588e
     page: "15"
@@ -61,5 +65,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
-referee: Frode Kvam
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99120"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

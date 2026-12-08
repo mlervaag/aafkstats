@@ -1,0 +1,48 @@
+id: 1964-05-03-andalsnes-aalesunds-fk
+date: 1964-05-03
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: andalsnes
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/980fc7b9eda339c3b0b480c511e0b5c4?page=9
+    date: 1964-05-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/980fc7b9eda339c3b0b480c511e0b5c4?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 4.5.1964 s. 10 av en assistent 8. desember 2026. Referatet sier at Ålesund tok de to første poengene i 3. divisjonskampen mot ÅIF «på Åndalsnes i går», søndag 3. mai, med 4–0 over hjemmelaget i ÅIFs debut i 3. divisjon. Avisa anslår «ca. 1000 til 1500» tilskuere. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører ÅFK–Åndalsnes 4–0 som bortekamp under «Seriekamper».

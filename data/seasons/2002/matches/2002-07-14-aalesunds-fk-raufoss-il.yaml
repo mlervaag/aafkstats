@@ -10,14 +10,77 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: raufoss-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2238
+referee: Bjørn Gunnar Sælen
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Harald Lødemel
+  - minute: 5
+    type: goal
+    team: home
+    player: Frode Fagermo
+  - minute: 26
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 45
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 90
+    stoppage: 3
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Marius Aam
+      - Øystein Esjeholm
+  away:
+    formation: 4-4-2
+    starters:
+      - Cato Nilsen
+      - Tom Larsen
+      - Kai Erik Moen
+      - Arild Rebne
+      - Jarl André Storbæk
+      - Haraldur Ingolfsson
+      - Albert Cole
+      - Harald Lødemel
+      - Peter Eriksson
+      - Atle Maurud
+      - Jon Anders Bjørkøy
+    subs:
+      - Espen Haug
+      - Michael Øhrman
+      - Terje Olebakken
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14
+    date: 2002-07-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +94,30 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62944e8c39aea2a1a486754a8c1d90c2?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-07-15, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-07-15, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"
@@ -39,7 +126,34 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[4].minute
+    values:
+      - value: "45"
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 15. juli 2002, side 29, lest med OCR.
+      - value: 90+3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 15. juli 2002, side 15, lest i faksimile.
+    resolved: true
+    chosen: 90+3
+    chosenProviderId: nasjonalbiblioteket
+    decision: manual
+    decidedAt: 2026-12-07
+    reason: Aarøys andre mål kan ikke ha falt før pause. Det sto 3–1 til pause, og med målet i 45. minutt hadde det stått 4–1.
+    locked: false
+  - field: referee
+    values:
+      - value: Bjørn Gunnar Sælen
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/62944e8c39aea2a1a486754a8c1d90c2?page=28
+      - value: Bjørn Helge Sælen
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-first-2002-07-14-aalesunds-fk-raufoss

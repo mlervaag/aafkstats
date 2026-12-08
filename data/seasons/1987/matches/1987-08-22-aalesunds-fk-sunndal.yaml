@@ -15,8 +15,50 @@ away:
   clubId: sunndal
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 800
+referee: Hans Olav Instefjord
+events:
+  - minute: 37
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 64
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 74
+    type: goal
+    team: home
+    player: Lars Johan Bjerknes
+  - minute: 79
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Arild Holm
+  - minute: 83
+    type: substitution
+    team: home
+    player: Petter Hagen
+    playerOff: Einar Arne Roth
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Sture Fladmark
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Olav Aarø
+      - Tore Brogstad
+      - Arild Holm
+      - Einar Arne Roth
+    subs:
+      - Erling Ytterland
+      - Petter Hagen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ee3891e11e34c5558e2a6b6d0db69889?page=8
@@ -43,13 +85,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99087"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee3891e11e34c5558e2a6b6d0db69889?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1987-08-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870824-ee3891e11e34c5558e2a6b6d0db69889
     page: "9"
@@ -59,4 +103,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 800
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99087"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

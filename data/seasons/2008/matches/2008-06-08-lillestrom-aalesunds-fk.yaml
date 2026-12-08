@@ -10,14 +10,67 @@ competition:
 home:
   clubId: lillestrom
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: arasen-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 7590
+referee: Tom Harald Hagen
+events:
+  - minute: 75
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 80
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 83
+    type: goal
+    team: home
+    player: Arild Sundgot
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Otto Fredriksson
+      - Steinar Pedersen
+      - Vidar Riseth
+      - Frode Kippe
+      - Jon Midttun Lie
+      - Karim Essediri
+      - Espen Søgård
+      - Khaled Mouelhi
+      - John Anders Bjørkøy
+      - Olivier Occean
+      - Arild Sundgot
+    subs:
+      - Marius Johnsen
+      - Tore Andreas Gundersen
+  away:
+    starters:
+      - Andreas Lie
+      - Alexander Mathisen
+      - Enar Jääger
+      - Amund Skiri
+      - Erlend Holm
+      - Peter Orry Larsen
+      - Trond Fredriksen
+      - Johan Arneng
+      - Jonathan Parr
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Karl Oskar Fjørtoft
+      - Lasse Olsen
+      - Jonatan Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/941d45c077bc9ca8fd098744730dec52?page=18
+    date: 2008-06-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,6 +84,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/10s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/941d45c077bc9ca8fd098744730dec52?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-06-09, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/941d45c077bc9ca8fd098744730dec52?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2008-06-09, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

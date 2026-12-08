@@ -10,13 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: lillestrom
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
+attendance: 9656
+referee: Svein Oddvar Moen
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Daniel Arnefjord
+  - minute: 47
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 89
+    type: goal
+    team: home
+    player: Diego Silva
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +46,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/1s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

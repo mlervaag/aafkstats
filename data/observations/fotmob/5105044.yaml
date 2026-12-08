@@ -1,18 +1,20 @@
 providerId: fotmob
 externalId: "5105044"
 matchId: 2026-11-08-lillestrom-aalesunds-fk
-retrievedAt: 2026-10-18
+retrievedAt: 2026-11-29
 adapter: fotmob@5
-payloadHash: sha256:621a63e123208d9f6313bf2a750df4ac443654016350eb80623233638ae25608
+payloadHash: sha256:4aef2c16abb66564865efb4ea8d7abda4a786c995ae4992c77b9254e85a3a2fb
 raw:
   externalId: "5105044"
   date: 2026-11-08
   kickoff: 17:00
-  status: scheduled
+  status: FT
   home: Lillestrøm
   homeId: "8476"
   away: Aalesund
   awayId: "8404"
+  homeScore: 3
+  awayScore: 2
   competition: Eliteserien
   competitionId: "59"
   season: 2026
@@ -21,9 +23,11 @@ raw:
 normalized:
   date: 2026-11-08
   kickoff: 17:00
-  status: scheduled
+  status: played
   home.clubId: lillestrom
   away.clubId: aalesunds-fk
+  home.score: 3
+  away.score: 2
   competition.id: eliteserien
   competition.season: 2026
   competition.round: 26
@@ -35,5 +39,7 @@ fields:
   - competition
   - home.clubId
   - away.clubId
+  - home.score
+  - away.score
   - competition.round
 warnings: []

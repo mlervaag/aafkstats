@@ -10,14 +10,89 @@ competition:
 home:
   clubId: tromsdalen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 586
+referee: Johnny Dittefsen
+events:
+  - minute: 2
+    type: own_goal
+    team: home
+  - minute: 21
+    type: goal
+    team: away
+    player: Pål Stadsnes
+  - minute: 38
+    type: own_goal
+    team: away
+  - minute: 46
+    type: substitution
+    team: away
+    player: Øystein Esjeholm
+    playerOff: Eirik Hoseth
+  - minute: 53
+    type: substitution
+    team: home
+    player: Marius Lingrasmo
+    playerOff: Tobias Appelbom
+  - minute: 68
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Pål Stadsnes
+  - minute: 71
+    type: substitution
+    team: home
+    player: Tom Erik Richardsen
+    playerOff: Håvard Ottesen
+  - minute: 76
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Marius Aam
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Tommy Bertheussen
+      - Thomas Heide
+      - Sebastien Goldstein
+      - Georg Jensen
+      - Henrik Hannu
+      - Håvard Karlsen
+      - Gaute U. Helstrup
+      - Ståle Johansen
+      - Tobias Appelbom
+      - Aslak Sokki
+      - Håvard Ottesen
+    subs:
+      - Marius Lingrasmo
+      - Tom Erik Richardsen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Marius Aam
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Pål Stadsnes
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Øystein Esjeholm
+      - Erlend Holm
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/65e4a3fe9e0c4d536b9f1119da0ea6a2?page=18
+    date: 2002-05-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +106,24 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6977015182d5191be66e955d8f13292?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-13, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/65e4a3fe9e0c4d536b9f1119da0ea6a2?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-05-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

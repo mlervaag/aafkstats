@@ -10,13 +10,66 @@ competition:
 home:
   clubId: fyllingen
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 1200
+referee: Geir Charles Grindheim
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Elling Kjerstad
+  - minute: 19
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 25
+    type: penalty_goal
+    team: home
+    player: Trond Totland
+  - minute: 32
+    type: goal
+    team: away
+    player: Petter Hagen
+  - minute: 53
+    type: goal
+    team: home
+    player: Johnny Sivertsen
+  - minute: 65
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Frank Austdal
+  - minute: 67
+    type: goal
+    team: home
+    player: Trond Totland
+  - minute: 80
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Tore Brogstad
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Robert Vestre
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Tore Brogstad
+      - Roger Hauknes
+      - Sture Fladmark
+      - Petter Hagen
+      - Frank Austdal
+      - Rune Sunde
+    subs:
+      - Ernie Rekdal
+      - Flemming Dyrkorn
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/21a2cd305b230f8f28a7790de04cba95?page=14
@@ -40,6 +93,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/21a2cd305b230f8f28a7790de04cba95?page=14
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1989-06-19, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19890619-21a2cd305b230f8f28a7790de04cba95
+    page: "15"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +117,3 @@ aliases:
   fotball-no: "99045"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19890619-21a2cd305b230f8f28a7790de04cba95
-    page: "15"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

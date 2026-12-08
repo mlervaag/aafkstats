@@ -10,14 +10,58 @@ competition:
 home:
   clubId: moss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: mellos-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2483
+referee: Svein-Erik Edvartsen
+events:
+  - minute: 45
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 49
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 79
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 83
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 89
+    type: goal
+    team: away
+    player: Joakim Austnes
+lineups:
+  away:
+    starters:
+      - Andreas Lie
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Kristoffer Tollås
+      - Stian Johnsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/277278de1674f1b4817bd3880d179113?page=18
+    date: 2006-05-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,8 +75,109 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4711269682642812d091689fca8d01b?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-02, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/277278de1674f1b4817bd3880d179113?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-02, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1c591d470c3bbba66e295f1fb526d9d1?page=19
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Moss Avis 2006-05-02, side 20, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om fire av målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 49
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 2. mai 2006, side 28.
+      - value: 50
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 2. mai 2006, side 19.
+      - value: 49
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Moss Avis 2. mai 2006, side 20.
+    resolved: true
+    chosen: 49
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Dagsavisen og Moss Avis har 49. minutt, Sunnmørsposten 50. Arkivet beholder 49.
+    locked: false
+    note: Sunnmørsposten og Moss Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[2].minute
+    values:
+      - value: 78
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 2. mai 2006, side 28.
+      - value: 79
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 2. mai 2006, side 19.
+      - value: 79
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Moss Avis 2. mai 2006, side 20.
+    resolved: true
+    chosen: 79
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Moss Avis har 79. minutt, Dagsavisen 78.
+    locked: false
+    note: Sunnmørsposten og Moss Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[3].minute
+    values:
+      - value: 82
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 2. mai 2006, side 28.
+      - value: 83
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 2. mai 2006, side 19.
+      - value: 83
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Moss Avis 2. mai 2006, side 20.
+    resolved: true
+    chosen: 83
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Moss Avis har 83. minutt, Dagsavisen 82.
+    locked: false
+    note: Sunnmørsposten og Moss Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[4].minute
+    values:
+      - value: 90
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 2. mai 2006, side 28.
+      - value: 89
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 2. mai 2006, side 19.
+      - value: 89
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Moss Avis 2. mai 2006, side 20.
+    resolved: true
+    chosen: 89
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Moss Avis har 89. minutt, Dagsavisen 90.
+    locked: false
+    note: Sunnmørsposten og Moss Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-04-30-moss-aalesunds-fk

@@ -10,14 +10,63 @@ competition:
 home:
   clubId: skeid
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: bislett-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1047
+referee: Hans Christian Stormoen
+events:
+  - minute: 28
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 42
+    type: goal
+    team: home
+    player: Odd Karl Stangnes
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Andre Ulla
+      - Patrick Holtet
+      - Anders Jacobsen
+      - Odd Karl Stangnes
+      - Birger Madsen
+      - Jørgen Isnes
+      - Per Johansson
+      - Stian Theting
+      - Gisle Grimstad
+      - Daniel Braaten
+      - Chris Twiddy
+    subs:
+      - Petter Halvorsen
+      - Daniel Fredheim Holm
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Joakim Austnes
+      - Øystein Esjeholm
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/98bb2d4b6c0001c324aeb0c570b925f6?page=19
+    date: 2002-09-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +80,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3bf4eb40554320710839bae6a928a16?page=34
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-09-25, side 35. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/98bb2d4b6c0001c324aeb0c570b925f6?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-09-25, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "94"

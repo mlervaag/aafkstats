@@ -10,14 +10,90 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: stromsgodset
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10415
+referee: Espen Berntsen
+events:
+  - minute: 7
+    type: penalty_goal
+    team: away
+    player: Kenneth Dokken
+  - minute: 10
+    type: goal
+    team: home
+    player: Dedé Anderson
+  - minute: 27
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 32
+    type: substitution
+    team: away
+    player: Svein Tore Brandshaug
+    playerOff: Ousman Nyan
+  - minute: 68
+    type: substitution
+    team: away
+    player: Einar Kalsæg
+    playerOff: Thomas Finstad
+  - minute: 80
+    type: substitution
+    team: away
+    player: Petar Rnkovic
+    playerOff: Keijo Huusko
+  - minute: 83
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Lasse Olsen
+  - minute: 90
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Joakim Alexandersson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+  away:
+    formation: 4-3-3
+    starters:
+      - Thomas André Ødegaard
+      - Kristian Sørli
+      - Ronny Deila
+      - Glenn Andersen
+      - Samir Fazlagic
+      - Ousman Nyan
+      - Kenneth Dokken
+      - Øyvind Leonhardsen
+      - Thomas Finstad
+      - Keijo Huusko
+      - Mattias Andersson
+    subs:
+      - Svein Tore Brandshaug
+      - Einar Kalsæg
+      - Petar Rnkovic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0531d83c1daff0e61a45cf401dd3fa27?page=24
+    date: 2006-06-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +107,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5894ae6671efcef67e1fc289a40352e4?page=26
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-06-06, side 27. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0531d83c1daff0e61a45cf401dd3fa27?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-06-06, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -10,14 +10,63 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: hamarkameratene
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1640
+referee: Rune Nordby
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 46
+    type: goal
+    team: away
+    player: Espen Haug
+lineups:
+  home:
+    starters:
+      - Bjørnar Hoel
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Joakim Austnes
+      - Nils Ottar Sandø
+      - Jonny Hansen
+  away:
+    starters:
+      - Svein Inge Haagenrud
+      - Joachim Sørum
+      - Glenn Ståhl
+      - Stian Thomassen
+      - Stig Krohn Haaland
+      - Marius Gullerud
+      - Per Johansson
+      - Vegar Bjerke
+      - Espen Haug
+      - Felix Ademola
+      - Sveinung Fjeldstad
+    subs:
+      - Espen Olsen
+      - Per Arne Gjerdalen
+      - Mads Brannstorph
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9eac2ec19c94e2fe785b452b3fac3f15?page=16
+    date: 2002-05-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +80,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c5520df5ebdd9a9f44a71f9a488f5e1?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-05-27, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9eac2ec19c94e2fe785b452b3fac3f15?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-05-27, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

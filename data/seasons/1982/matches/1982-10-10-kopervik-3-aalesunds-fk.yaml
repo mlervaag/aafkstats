@@ -10,14 +10,30 @@ competition:
 home:
   clubId: kopervik-3
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Birger Olsen
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Rune Kristiansen
+  - minute: 51
+    type: goal
+    team: away
+    player: Stan Williams
+  - minute: 81
+    type: goal
+    team: away
+    player: Harald Thorsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d32894d87691af4a52fc71bae209631f?page=6
+    date: 1982-10-11
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -32,6 +48,17 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99129.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d32894d87691af4a52fc71bae209631f?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-10-11, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

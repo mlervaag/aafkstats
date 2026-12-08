@@ -10,13 +10,24 @@ competition:
 home:
   clubId: honefoss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: aka-arena
 neutralVenue: false
-events: []
+attendance: 2775
+referee: Ken H. Johnsen
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Demar Phillips
+  - minute: 45
+    type: goal
+    team: away
+    player: Demar Phillips
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +42,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2010/2s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -16,10 +16,53 @@ away:
   score: 5
   halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 300
+referee: Svein Olav Aarskog
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Roy Magne Sunde
+  - minute: 15
+    type: goal
+    team: away
+    player: Ole Johnny Ødegaard
+  - minute: 51
+    type: goal
+    team: away
+    player: Roy Magne Sunde
+  - minute: 60
+    type: goal
+    team: away
+    player: Ole Johnny Ødegaard
+  - minute: 86
+    type: goal
+    team: away
+    player: Trond Fredriksen
+lineups:
+  home:
+    starters:
+      - Harald Johnsen
+      - Odd Håkon Bach
+      - Tor Oddvar Torve
+      - Roger Ellevseth
+      - John Solbakk
+      - Knut Megård
+      - Sigbjørn Utne
+      - Geir Ove Birkestøl
+      - Ola Furu
+      - Espen Bolstad
+      - Asbjørn Bonde Bakken
+    subs:
+      - Ronny Andreassen
+      - Stian Tangen
+      - Sigbjørn Svisdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
+    date: 1999-07-12
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15
     date: 1999-07-12
 providers:
   - providerId: fotball-no
@@ -43,13 +86,20 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "15120206078"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1999-07-12, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: sunnmorsposten-19990712-18904b4981867d1d1cb84f437d1a69d3
     page: "19"
@@ -59,4 +109,22 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 300
+confidence: confirmed
+conflicts:
+  - field: attendance
+    values:
+      - value: 300
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
+      - value: 303
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases:
+  fotball-no: "15120206078"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

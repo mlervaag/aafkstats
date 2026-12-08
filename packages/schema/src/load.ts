@@ -4,11 +4,11 @@ import { basename, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { parseArchiveYaml } from "./yaml.js";
-import { club, competition, season, provider, venue } from "./entities.js";
+import { AAFK_CLUB_ID, club, competition, season, provider, venue } from "./entities.js";
 import { match } from "./match.js";
 import { canonicalClubKey, personKey } from "./identity.js";
 import { observation, observationPath } from "./observation.js";
-import { person } from "./person.js";
+import { coversSeason, disjointSeasons, person } from "./person.js";
 import { organization, organizationSnapshot, organizationSnapshotPath } from "./organization.js";
 import { standings, standingsPath } from "./standings.js";
 import type { Club, Competition, Season, Provider, Venue } from "./entities.js";
@@ -25,7 +25,7 @@ import { source as historicalSource } from "./source.js";
 import type { Source as HistoricalSource } from "./source.js";
 import { publicationExtraction } from "./extraction.js";
 import type { PublicationExtraction } from "./extraction.js";
-import { flattenSourceResults, sourceResultCollection } from "./source-result.js";
+import { flattenSourceResults, flattenWithdrawnSourceResults, sourceResultCollection } from "./source-result.js";
 import type { SourceResult, SourceResultCollection } from "./source-result.js";
 import { auditCommunityCases } from "./community-case-integrity.js";
 import { verificationCaseInput, verificationRevision } from "./verification-case.js";
@@ -657,6 +657,13 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         sourceResultsByGroup.set(result.resultGroupId, group);
       }
     }
+    // En trukket påstand beholder ID-en sin, så den kan ikke gis til en ny.
+    for (const [index, entry] of flattenWithdrawnSourceResults(collection).entries()) {
+      if (seenClaimIds.has(entry.claimId)) {
+        at(`withdrawn.${index}.claimId`, `duplikat global claimId «${entry.claimId}» (først sett i ${seenClaimIds.get(entry.claimId)})`);
+      }
+      seenClaimIds.set(entry.claimId, collection.file);
+    }
   }
 
   for (const [groupId, group] of sourceResultsByGroup) {
@@ -860,7 +867,9 @@ export function crossValidate(archive: Archive): LoadIssue[] {
   // Det som må stemme, er at ingen to filer beskriver samme person: to filer for
   // samme mann gir to rader i stallen uten at noe feiler.
   const seenPeople = new Set<string>();
-  const seenPersonNames = new Map<string, string>();
+  // Flere eiere per navn er lov bare for navnebrødre med perioder som ikke
+  // overlapper. Da er det sesongen som avgjør hvem en kamp hører til.
+  const seenPersonNames = new Map<string, Person[]>();
   // Wikidata-ID-en er den eneste identiteten her som ikke er en gjetning. Deler
   // to filer den, er de samme person, og det er ingenting å vurdere.
   const seenWikidata = new Map<string, string>();
@@ -872,11 +881,16 @@ export function crossValidate(archive: Archive): LoadIssue[] {
 
     for (const written of [p.name, ...p.names]) {
       const key = personKey(written);
-      const owner = seenPersonNames.get(key);
-      if (owner !== undefined && owner !== p.id) {
-        at("names", `skrivemåten «${written}» er også ført på «${owner}»`);
+      const owners = seenPersonNames.get(key) ?? [];
+      for (const owner of owners) {
+        if (owner.id === p.id || disjointSeasons(owner, p)) continue;
+        at(
+          "names",
+          `skrivemåten «${written}» er også ført på «${owner.id}». Er de to personer, trenger begge `
+            + "matchSeasons med perioder som ikke overlapper",
+        );
       }
-      seenPersonNames.set(key, p.id);
+      if (!owners.some((owner) => owner.id === p.id)) seenPersonNames.set(key, [...owners, p]);
     }
 
     if (p.wikidata !== undefined) {
@@ -921,6 +935,30 @@ export function crossValidate(archive: Archive): LoadIssue[] {
       if (t.clubId !== undefined && !clubIds.has(t.clubId)) {
         at(`transfers.${t.id}.clubId`, `ukjent klubb «${t.clubId}» — la feltet stå tomt når klubben ikke finnes i data/clubs/`);
       }
+    }
+  }
+
+  // En periode på en personfil sier at navnet utenfor perioden er en annen
+  // person. Står navnet i et AaFK-laguttak som ingen fil dekker, havner kampen
+  // hos ingen av dem, og den utledede spillersiden ville fått samme adresse som
+  // personfila. Det som mangler da, er personfila for navnebroren.
+  const uncovered = new Set<string>();
+  for (const m of archive.matches) {
+    const ours = m.home.clubId === AAFK_CLUB_ID ? m.lineups?.home : m.lineups?.away;
+    if (!ours) continue;
+    const season = m.competition.season;
+    for (const name of [...ours.starters, ...ours.subs]) {
+      const key = personKey(name);
+      const owners = seenPersonNames.get(key);
+      if (owners === undefined || owners.every((owner) => owner.matchSeasons === undefined)) continue;
+      if (owners.some((owner) => coversSeason(owner, season)) || uncovered.has(`${key}|${season}`)) continue;
+      uncovered.add(`${key}|${season}`);
+      issues.push({
+        file: m.file,
+        path: "lineups",
+        message: `«${name}» står i laguttaket ${season}, men ${owners.map((owner) => `«${owner.id}»`).join(" og ")} `
+          + "dekker ikke den sesongen. Er det en navnebror, trenger han en egen personfil med matchSeasons",
+      });
     }
   }
 

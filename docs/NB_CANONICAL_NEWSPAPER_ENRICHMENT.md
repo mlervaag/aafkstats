@@ -4,6 +4,166 @@ Denne løypa starter med en kanonisk kamp som har eksakt dato, motstander og res
 
 Den skalerte, kostnadsstyrte løypa for udaterte source-result-claims er dokumentert i [`NB_DATELESS_DISCOVERY_SCALE_PLAN.md`](NB_DATELESS_DISCOVERY_SCALE_PLAN.md).
 
+## Status desember 2026: API-et gir ikke lenger tekst rundt treffet
+
+Løypa under hviler på at NBs søke- og fragment-API returnerer tekst rundt søketreffet
+(`fragSize`). Kontrollert 6.–7. desember 2026 gjør det ikke det lenger: både
+`/items?snippets=aviser` og `/items/{id}/contentfragments` svarer med selve treffordet og
+ingenting mer («... <em>Skeid</em> ...»), uansett `fragSize`. Det gjelder lukkede årganger
+(Sunnmørsposten 1996 og 2004) og åpne (Tidens Krav 1984).
+
+Følgen er at discovery fortsatt finner utgaven og siden, men at review ikke kan binde
+klubbene lokalt, klassifisere sjanger eller lese kampboksfakta. En kjøring for 2000–2009
+(309 kamper) fant en kandidatutgave for 307, og review ga `no_ocr_candidate` for alle.
+Ingenting ble skrevet.
+
+Det som fortsatt virker, er åpne utgaver: der kan sideteksten leses fra ALTO gjennom
+IIIF-manifestet. Det er grunnlaget for `pnpm ingest:nb-result-box`, som leser
+resultatboksene i Dagsavisen (åpen fra 1998). For Sunnmørsposten etter 1935 finnes det
+ingen tilsvarende vei uten tilgang hos NB.
+
+Før løypa under kjøres igjen, bør det avklares om endringen er varig, eller om den
+skyldes hvor kallet kommer fra.
+
+## Faksimilelesing med innlogget tilgang (fra 7. desember 2026)
+
+Arkivet har fått innvilget tilgang hos NB til lukkede aviser for forsknings- og
+dokumentasjonsformål. Sunnmørsposten etter 1935 leses nå i faksimile, i NBs egen viser,
+etter at formålet er bekreftet for hver utgave. Det skjer for hånd, én kamp om gangen.
+Ingen side hentes automatisk, og ingen avistekst eller bilder lagres.
+
+API-et brukes fortsatt til å finne fram: IIIF-innholdssøket
+(`/catalog/v1/contentsearch/{id}/search?q=`) er åpent og gir side og koordinater for
+hvert treff. Med treff på motstanderen, «AaFK» og «tilskuere» på samme side kan
+faktaboksen ved referatet pekes ut, og bare den leses i viseren. Søket gir ingen tekst,
+så det kan ikke erstatte lesingen. Det gjør bare at en kamp koster én målrettet titt.
+
+Det som leses, føres i `data/discovery/facsimile-readings/<avis>-<sesong>.yaml`
+(kontrakt `nb-facsimile-readings@1`, skjema i
+`packages/schema/src/historical/facsimile-readings.ts`): utgave, URN, side,
+resultat og pause slik avisa trykte dem, bane, tilskuere, dommer med klubb, mål, kort og
+laguttak med formasjon og innbyttere. Kort uten minutt og omtrentlige tilskuertall
+(«ca. 500») står bare der, fordi kampfila krever minutt og eksakte tall. Navn som avisa
+skriver ulikt for samme spiller, føres i `names` med formen arkivet bruker. Det er
+leserens avgjørelse, og den står synlig i fila.
+
+Tre felt gjelder motstanderens avis, som Tidens Krav. `openAccess: true` øverst i fila
+sier at avisa er åpen for alle hos NB, og styrer bare hvordan kilden omtales i kampfila.
+`reviewLog: false` lar gjennomgangsloggen stå urørt: den har én oppføring per kamp og
+følger Sunnmørsposten, og en lesing fra en annen avis ville byttet den ut.
+`eventsWithheld` på en lesing holder mål og kort ute av kampfila og sier hvorfor. Det brukes når boksen er lest, men en annen lesing av samme side ikke
+bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel. Et mål uten
+navn stanser ellers hele lesingen, men ikke når målene er holdt tilbake. Lesingene av
+Tidens Krav, Nordlandsposten, Fredriksstad Blad, Moss Dagblad og Moss Avis er beskrevet i
+[JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md).
+
+Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
+kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i
+«Spillerbørsen» er en vurdering og føres aldri. Fra 2001 gir Sunnmørsposten AaFKs lag i
+spillerbørsen og motstanderens i boksen:
+
+- 2001: innbytteren står som «(Sub NN. minutt)» under spilleren han erstattet.
+- 2002: innbytteren står i parentes rett under spilleren han erstattet. «Sum 11
+  spillere» skiller de elleve som startet fra innbytterne. Står innbytteren øverst i
+  en ny spalte, eller uten parentes, er det uklart hvem han erstattet, og bare minuttet
+  føres.
+- 2003: innbytteren har egen rad i spillerbørsen, med minuttet han kom inn og hvem han
+  erstattet («Inn 69. min. for Skumawitz»). Står det hvor lenge han spilte («Spilte 28
+  minutter for Sandø»), regnes minuttet fra 90, her 62. «Etter pause» eller 45 minutter
+  gir 46. Motstanderens innbyttere står i boksen som «(Navn fra NN.)» etter spilleren de
+  erstattet.
+- 2004: spillerbørsen er et rutenett med to bilder i bredden. Den står øverst i venstre
+  spalte eller ytterst til høyre på siden, og «Sum 11 spillere» markerer bunnen.
+  Innbytteren har egen rute med «Inn 54. min. for J. Hansen» under navnet. Står bare
+  minuttet, føres bare minuttet. Mot Hødd står begge lagenes spillerbørser side om side,
+  og begge laguttakene er hentet derfra. Boksen kan stå på en annen side enn referatet,
+  og et treff på «Dommer» kan høre til en annen kamp. Les derfor kamptittelen i boksen
+  før noe føres.
+- 2005: boksen gir resultat og pause, bane, tilskuere, målrekka med minutt, målsjanser,
+  dommer med klubb, gule og røde kort, og motstanderens lag med formasjon («LILLESTRØM
+  (4-2-1-3)»). Tilleggstid står i målrekka som «90+1». AaFKs lag står i spillerbørsen
+  som før, med innbytterne på egne rader («Inn 87. minutt for Ekeberg»). Står det «inn
+  for dos Santos etter 85 minutter», føres 85, fordi avisa bruker uttrykket slik hele
+  sesongen. Cupkampene har ingen spillerbørs. Der gir boksen begge lagene, eller bare
+  det ene.
+- 2006: spillerbørsen er et bildegalleri med to bilder i bredden, øverst i venstre spalte,
+  og står ofte på siden før faktaboksen. Innbytterne har egne ruter, som regel med minutt
+  og hvem de erstattet («Inn for Olsen i 72. min.»). Mangler minuttet, føres innbyttet
+  uten. Boksen gir motstanderens lag med formasjon og innbyttere i parentes. Mot Hødd har
+  begge lagene egen spillerbørs, og Hødds laguttak er hentet derfra. NB stenger en utgave
+  i to timer etter at den er vist. Les derfor boksen og spillerbørsen i samme besøk.
+- 2007: AaFKs lag står i spillerbørsen, oftest på nabosiden til referatet, og
+  motstanderens i boksen med formasjon og innbyttere. Børsen sier med egne ord når
+  innbytterne kom inn og for hvem. «Til 2. omgang» eller «fikk bare en omgang» gir 46. Kom to
+  inn samtidig uten at det står hvem som erstattet hvem, føres de uten `replaced`, og
+  kampfila får ingen innbyttehendelse for dem. Målsjansene og tallet etter dommerens navn,
+  som er en karakter, føres ikke. NM-boksene fra kampene mot lag i distriktet er på nynorsk
+  og gir ofte bare AaFKs lag.
+- 2008: som 2007, men boksen gir som regel bare motstanderens lag, også i seriekampene.
+  Børsen fører innbytteren med «Inn NN. min. for» og navnet, noen ganger bare «Inn 32.
+  minutt» uten hvem han erstattet. Da føres bare minuttet. I NM mot Hødd står innbytterne i
+  parentes under spilleren de erstattet, som i 2002.
+- 2009: boksen gir motstanderens lag med formasjon og innbyttere i parentes i seriekampene,
+  og AaFKs lag eller begge i cupkampene. AaFKs lag står i spillerbørsen, med innbytterne på
+  egne rader med minutt og hvem de erstattet. Cupfinalen står som 2–2 etter ekstraomganger i
+  toppen av boksen. Hvordan målene fordelte seg på ordinær tid og ekstraomganger, står i
+  lesingens `note`.
+- 1982: boksen står under kamptittelen («ÅFK–Steinkjer 1–1 (0–0)») og gir bane,
+  tilskuere, målrekka med minutt («Mål: 1–0 Harald Thorsen (60)» eller «65 min. 1–0»),
+  dommer med klubb og gule kort. Den har ikke laguttak. «Ca. 2000 tilskuere» føres som
+  `attendanceApprox`. Bortekampene står ofte uten bane, og banen tas da fra referatet.
+  Noen kamper har bare et referat uten minutter og er ikke ført.
+- 1983: boksen står ved referatet og gir det samme som i 1982, og i tillegg AaFKs lag med
+  innbytterne i parentes («Jarle Myking (75 min. Erik Fosse)»). Noen bokser gir begge lag.
+  Stjernene etter laget er en vurdering og føres ikke. Kallenavnet «Bobbo» Aam føres som
+  John Helge Aam.
+- 1984: boksen er som i 1982, uten laguttak. Boksen fra Atlanten gir innbytterne i
+  stedet for dommeren. Uten startelleveren føres de ikke, men står i lesingens `note`.
+- 1985: boksen er som i 1983, med AaFKs lag og innbytterne i parentes. Gule kort står uten
+  minutt. En boks som lister flere spillere enn elleve uten å si hvem som gikk ut, gir ikke
+  laguttak.
+- 1986: boksen er som i 1985. Noen bokser gir laget bare med etternavn. Fornavnene tas da
+  fra de andre boksene samme år, og det står i lesingens `note`. Står en spiller hos
+  motstanderen bare med etternavn, føres ikke det laget.
+- 1987: boksen er som i 1986. Etter uavgjort gir boksen straffesparkkonkurransen. Kampfila
+  har ikke noe felt for den, så den står i lesingens `note`.
+- 1988: boksen er som i 1987. Står laget bare med etternavn, og ingen annen boks samme år
+  gir fornavnene, føres ikke laget.
+- 1989: boksen heter «kampfakta» fra juni, men innholdet er som i 1988.
+- En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
+  gir ikke laguttak. Det står i lesingens `note`.
+- Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
+  tilleggstid for innbyttere og kampfila skriver 90+2, ikke 92. Det samme gjelder «på
+  overtid».
+- En pausestilling som ikke går opp med målrekka, føres ikke. Et straffespark som ble
+  reddet eller gikk utenfor, føres bare i `note` når minuttet mangler.
+
+```bash
+pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2000.yaml
+pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2000.yaml --write
+```
+
+Kommandoen henter ingenting. Den kontrollerer at hver lesing går opp i seg selv
+(målrekka mot resultatet og målene før pause mot pausen) og mot arkivets resultat, og
+fører så tomme felt inn etter regelen i `packages/ingest/src/enrich.ts`. Den lenker
+referatet fra `externalReports` og fører gjennomgangen i
+`newspaper-enrichment-reviews.yaml` som `reviewMethod: facsimile`,
+`facsimileReviewed: true`. Baner som ikke finnes i arkivet, blir stående tomme og
+listet. En berikelse oppretter ikke baner. Kjøres samme utgave inn igjen med `--write`,
+beholder gjennomgangen `fieldsAdded` fra første kjøring. Er avisa uenig med kampfila om hvem
+som scoret, føres uenigheten som konflikt på kampen. Rene minuttavvik meldes som `MINUTT`.
+
+Sesongen 2000 er lest først: 23 kamper i 2. divisjon og NM, alle med faktaboks. Så
+fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 kamper)
+i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
+med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
+32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
+og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. Fra 1984 har arkivet bare de fire NM-kampene, og alle er lest. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. Fra 1988 har arkivet bare de to NM-kampene, og begge er lest. 1989 er lest med alle 22 kampene i 2. divisjon. For Velledalen/Ringen–AaFK
+i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
+straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
+som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i
+[`research/NB_INNLOGGET_ARBEIDSLISTE.md`](research/NB_INNLOGGET_ARBEIDSLISTE.md).
+
 ## Produksjonsflyt
 
 1. Regenerer køen med `pnpm data:newspaper-enrichment-status`.

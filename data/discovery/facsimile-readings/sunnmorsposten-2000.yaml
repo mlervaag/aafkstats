@@ -1,0 +1,447 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2000.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # SMP skriver «Paolo» i fire bokser og «Paulo» i én. Arkivet bruker «Paulo» for 2001–2005.
+  Paolo dos Santos: Paulo dos Santos
+  Ole Johny Ødegaard: Ole Johnny Ødegaard
+  Ole Johnny Ødegård: Ole Johnny Ødegaard
+  Hermann Ekeberg: Herman Ekeberg
+  Leo Totev: Leonard Totev
+readings:
+  - matchId: 2000-04-24-stranda-aalesunds-fk
+    issueId: "d904ab161045dffd1ec9af9df8727cb0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000425_118_95_1
+    issued: 2000-04-25
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Stranda stadion
+    attendance: 694
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal IL
+    events:
+      - { minute: 68, type: goal, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Leidulf Årvik }
+      - { type: yellow_card, team: away, player: Marius Aam }
+  - matchId: 2000-04-30-aalesunds-fk-traeff
+    issueId: "ae9cd11d8c7f7dab86aa92a4d7d43869"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000502_118_100_1
+    issued: 2000-05-02
+    page: 19
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 676
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 27, type: goal, team: home, player: Tom Gøran Jønsson }
+      - { type: yellow_card, team: home, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Kai Røberg }
+      - { type: yellow_card, team: away, player: Leif Arne Ness }
+  - matchId: 2000-05-06-dahle-aalesunds-fk
+    issueId: "8d0cc19f9d8caa5e576166aee1bfeecf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000510_118_102_1
+    issued: 2000-05-10
+    page: 34
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Atlanten stadion
+    attendance: 121
+    referee: Sindre Eikrem
+    refereeClub: Mauseidvåg og Solevåg
+    events:
+      - { minute: 7, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 28, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 59, type: own_goal, team: away }
+      - { minute: 90, stoppage: 1, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Asgeir Sivertsen }
+    note: Utgavene 5.–9. mai 2000 er ikke digitalisert hos NB. Referatet står i utgaven 10. mai.
+  - matchId: 2000-05-16-aalesunds-fk-skarbovik
+    issueId: "9f478cdbb5888942ebc52aec18317cf4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000518_118_108_1
+    issued: 2000-05-18
+    page: 25
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1521
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { type: yellow_card, team: home, player: Tom Gøran Jønsson }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Knut Olav Aarsnes }
+    note: Faktaboksen oppgir ikke pauseresultat.
+  - matchId: 2000-05-20-tiller-il-aalesunds-fk
+    issueId: "010e8878048d85bc68ad3a6ed0379fd1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000522_118_111_1
+    issued: 2000-05-22
+    page: 20
+    printed: { home: 0, away: 1 }
+    venue: Heimdal gressbane
+    attendance: 62
+    referee: Svein Inge Viken
+    refereeClub: Kolstad IL
+    events:
+      - { minute: 24, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+    note: Faktaboksen oppgir ikke pauseresultat.
+  - matchId: 2000-05-24-tornado-aalesunds-fk
+    issueId: "b2d0265a64d91931b1b4d6d53cfb50ed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000525_118_114_1
+    issued: 2000-05-25
+    page: 22
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Refvik stadion
+    attendanceApprox: 120
+    referee: Terje Holvik
+    refereeClub: Sandane
+    events:
+      - { minute: 61, type: goal, team: home, player: Eivind Iversen }
+      - { type: yellow_card, team: home, player: Kent Rune Bugjerde }
+      - { type: yellow_card, team: home, player: Ole Petter Espe }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Ola Engvik }
+  - matchId: 2000-05-28-aalesunds-fk-orkla-fk
+    issueId: "5b04ea0ac8e3f6e7608e029a6fb7cc5b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000529_118_117_1
+    issued: 2000-05-29
+    page: 19
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 447
+    referee: Sindre Eikrem
+    refereeClub: MSI
+    events:
+      - { minute: 45, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 50, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 54, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 65, type: goal, team: home, player: Tom Gøran Jønsson }
+      - { minute: 69, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 73, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 84, type: goal, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+  - matchId: 2000-06-01-molde-2-aalesunds-fk
+    issueId: "a7ea35f2520a35acb9c314d52e17a914"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000602_118_120_1
+    issued: 2000-06-02
+    page: 26
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Molde Stadion
+    attendance: 150
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 1, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 53, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 85, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 89, type: goal, team: away, player: Ole Johny Ødegaard }
+      - { type: yellow_card, team: home, player: Jonny Hansen }
+      - { type: yellow_card, team: home, player: Bernt Hulsker }
+  - matchId: 2000-06-04-aalesunds-fk-clausenengen
+    issueId: "b0c4560b1cea941d776b7c393f53c00d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000605_118_122_1
+    issued: 2000-06-05
+    page: 20
+    printed: { home: 2, away: 5 }
+    halfTime: { home: 1, away: 3 }
+    venue: Kråmyra Stadion
+    attendance: 778
+    referee: Erik Ræstad
+    refereeClub: Molde FK
+    events:
+      - { minute: 3, type: goal, team: away, player: Jan Trygve Pedersen }
+      - { minute: 12, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 14, type: goal, team: away, player: Stig Arild Råket }
+      - { minute: 31, type: goal, team: away, player: Christoffer Michelsen }
+      - { minute: 55, type: goal, team: away, player: Leonard Totev }
+      - { minute: 65, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 90, stoppage: 2, type: goal, team: away, player: Stig Arild Råket }
+      - { type: yellow_card, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: away, player: Jan Trygve Pedersen }
+  - matchId: 2000-06-10-sunndal-aalesunds-fk
+    issueId: "9a2e02f39a18b655c1cde1a64327d7d4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000613_118_128_1
+    issued: 2000-06-13
+    page: 23
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 4 }
+    venue: Sande stadion
+    attendance: 87
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 10, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 36, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 37, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 42, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 54, type: goal, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Sigbjørn Svisdal }
+      - { type: yellow_card, team: home, player: Knut Nergård }
+  - matchId: 2000-06-18-rosenborg-2-aalesunds-fk
+    issueId: "a069de8ee6cb253e963b840a0880176f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000619_118_133_1
+    issued: 2000-06-19
+    page: 23
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal Idrettspark
+    attendance: 85
+    referee: Stein Egil Furuli
+    refereeClub: Sørlia
+    events:
+      - { minute: 10, type: goal, team: away, player: Amund Skiri }
+      - { minute: 67, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 90, stoppage: 1, printedMinute: "91", type: goal, team: away, player: Tom Gøran Jønsson }
+      - { type: yellow_card, team: home, player: Børge Hernes }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+  - matchId: 2000-06-25-aalesunds-fk-spjelkavik
+    issueId: "68a396494bc822261da2a94f52df79c0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000626_118_139_1
+    issued: 2000-06-26
+    page: 21
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 703
+    referee: Roe Vidar Lien
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 12, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 72, type: goal, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Geir Anders Kirkholm }
+      - { type: yellow_card, team: away, player: Bjørnar Dalseth }
+  - matchId: 2000-07-16-aalesunds-fk-stranda
+    issueId: "0155dee42ea6a41f3de46db02c57e3d9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000717_118_157_1
+    issued: 2000-07-17
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra Stadion
+    attendance: 547
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden IL
+    events:
+      - { minute: 71, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 85, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 90, stoppage: 2, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Hermann Ekeberg }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+  - matchId: 2000-07-23-traeff-aalesunds-fk
+    issueId: "de5069322a92de6bad9b6779ec6384f7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000724_118_163_1
+    issued: 2000-07-24
+    page: 16
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Molde Idrettspark
+    attendance: 200
+    referee: Tor Sannes
+    refereeClub: Isfjorden
+    events:
+      - { minute: 6, type: goal, team: home, player: Svend Jarle Svendsen }
+      - { minute: 9, type: goal, team: home, player: Øystein Sletvold }
+      - { minute: 11, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 31, type: goal, team: away, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Joachim Torp }
+      - { type: yellow_card, team: away, player: Ola Engvik }
+      - { type: yellow_card, team: home, player: Svend Jarle Svendsen }
+  - matchId: 2000-07-30-aalesunds-fk-dahle
+    issueId: "f13b1f96f9175b01c29db068e04bc4fc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000731_118_169_1
+    issued: 2000-07-31
+    page: 15
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 4, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 439
+    referee: Terje Holvik
+    refereeClub: Sandane-kam.
+    events:
+      - { minute: 9, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 39, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 44, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 45, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 47, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 53, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 58, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 67, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: away, player: Ola Bø Nyland }
+  - matchId: 2000-08-06-skarbovik-aalesunds-fk
+    issueId: "088da6fe4a08bf402de05b1c9d3bf803"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000807_118_175_1
+    issued: 2000-08-07
+    page: 17
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: SIF stadion
+    attendanceApprox: 500
+    referee: Tor Sannes
+    refereeClub: Isfjorden
+    events:
+      - { minute: 3, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 9, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 50, type: goal, team: home, player: Christian Simonsen }
+      - { minute: 55, type: goal, team: home, player: Svein Arve Alnes }
+      - { minute: 73, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 76, type: goal, team: home, player: Svein Arve Alnes }
+      - { minute: 87, type: goal, team: home, player: Svein Arve Alnes }
+      - { minute: 19, type: red_card, team: away, player: Ola Engvik }
+      - { type: yellow_card, team: home, player: Vebjørn Løviknes }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+  - matchId: 2000-08-13-aalesunds-fk-tiller-il
+    issueId: "495ff2ecd525f0da061de79ed55ff849"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000814_118_181_1
+    issued: 2000-08-14
+    page: 19
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 530
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 18, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 32, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 39, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 48, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 58, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 64, type: goal, team: home, player: Paolo dos Santos }
+      - { minute: 81, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 83, type: goal, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: home, player: Paolo dos Santos }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+  - matchId: 2000-08-19-orkla-fk-aalesunds-fk
+    issueId: "37bdb6ef183f0b87b51499f41f104bb3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000821_118_187_1
+    issued: 2000-08-21
+    page: 19
+    printed: { home: 1, away: 12 }
+    halfTime: { home: 1, away: 4 }
+    venue: Orkanger Idrettspark
+    attendance: 93
+    referee: Jan Arvid Kleven
+    refereeClub: "Stjørdals-/Blink"
+    events:
+      - { minute: 7, type: goal, team: away, player: Paolo dos Santos }
+      - { minute: 12, type: goal, team: away, player: Øyvind Gjerde }
+      - { minute: 19, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 33, type: goal, team: home, player: Ståle Thoresen }
+      - { minute: 43, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 50, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 53, type: goal, team: away, player: Amund Skiri }
+      - { minute: 55, type: goal, team: away, player: Paolo dos Santos }
+      - { minute: 57, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 67, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 81, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 83, type: goal, team: away, player: Ole Johnny Ødegård }
+      - { minute: 90, type: goal, team: away, player: Nils Ottar Sandø }
+  - matchId: 2000-08-26-aalesunds-fk-molde-2
+    issueId: "b34b338051fc870467ac5f7eb0dc4bb3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000828_118_193_1
+    issued: 2000-08-28
+    page: 21
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 465
+    referee: Tor Sannes
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 18, type: own_goal, team: home }
+      - { minute: 23, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 38, type: goal, team: away, player: Thomas Melgårdsbakken }
+      - { minute: 62, type: goal, team: home, player: Paolo dos Santos }
+      - { minute: 90, type: goal, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Halvor Viken }
+  - matchId: 2000-09-03-clausenengen-aalesunds-fk
+    issueId: "35105aee753cfd6caf6a0d493fe2b16c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000904_118_199_1
+    issued: 2000-09-04
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Atlanten stadion
+    attendance: 500
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 9, type: own_goal, team: away }
+      - { minute: 46, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 75, type: goal, team: home, player: Leo Totev }
+      - { type: yellow_card, team: home, player: Sindre Bunes }
+      - { type: yellow_card, team: home, player: Jan Erik Hoseth }
+      - { type: yellow_card, team: home, player: Roger Kvarsvik }
+      - { type: yellow_card, team: away, player: Paolo dos Santos }
+  - matchId: 2000-09-10-aalesunds-fk-sunndal
+    issueId: "febce2bf00fd02b968e26c3291246421"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000911_118_205_1
+    issued: 2000-09-11
+    page: 19
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 6, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 395
+    referee: Tor Ove Myrseth
+    refereeClub: Hundeidvik
+    events:
+      - { minute: 19, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 30, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 31, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 33, type: goal, team: home, player: Øyvind Gjerde }
+      - { minute: 37, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 40, type: goal, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+  - matchId: 2000-09-17-aalesunds-fk-rosenborg-2
+    issueId: "ca6b1317c6e58e540b3f8b8d5e757f57"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000918_118_211_1
+    issued: 2000-09-18
+    page: 23
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 550
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 15, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 48, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 88, type: goal, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Mads Kristian Skjærvold }
+    note: Faktaboksen sier 550 tilskuere, brødteksten i samme referat 500. Faktaboksen er ført.
+  - matchId: 2000-09-24-spjelkavik-aalesunds-fk
+    issueId: "6f2319f7c376fbbfc846fde09fff43e8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20000925_118_217_1
+    issued: 2000-09-25
+    page: 21
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Spjelkavik stadion
+    attendance: 1198
+    referee: Tor Sannes
+    refereeClub: Isfjorden
+    events:
+      - { minute: 26, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 30, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Alexander Håskjold }
+      - { type: yellow_card, team: home, player: Jan Ove Lange }

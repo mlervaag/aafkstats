@@ -31,7 +31,9 @@ describe("hva dekningsmerket kan si", () => {
     const season = loadSeason(1955)!;
     const league = season.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
     expect(league.coverage).toBe("isolated");
-    expect(league.played).toBe(5);
+    // Antallet kjente kamper endrer seg når kamper rettes. Poenget er nevneren.
+    expect(league.played).toBeGreaterThan(0);
+    expect(league.played).toBeLessThan(14);
     expect(league.expectedMatches).toBe(14);
   });
 
@@ -73,19 +75,29 @@ describe("hva dekningsmerket kan si", () => {
 describe("hele sesongen, ikke bare serien", () => {
   /**
    * Saken som gjorde at viewet finnes. 2019 hadde hele serien inne og sto som
-   * «Komplett», mens cupkvartfinalen mot Viking ligger i arkivet som 1–1 uten
-   * straffesparkkonkurranse. Enten mangler neste kamp, eller så mangler
-   * resultatet av den siste — uansett er ikke året ferdig kanonisert.
+   * «Komplett», mens cupkvartfinalen mot Viking lå i arkivet som 1–1 uten
+   * straffesparkkonkurranse. Viewet meldte året som uferdig til straffene ble
+   * ført inn (3–5), og det er tapet på straffer som lukker rekka nå.
    */
-  it("kaller ikke et år komplett når cuprekka ikke er spilt ferdig", () => {
+  it("lukker cuprekka når uavgjort er avgjort på straffer", () => {
     const coverage = loadSeasonCoverage(2019)!;
-    expect(coverage.status).toBe("partial");
-    expect(coverage.blocker).toBe("cup_unfinished");
-    expect(coverage.cupClosed).toBe(false);
+    expect(coverage.cupClosed).toBe(true);
+    expect(coverage.status).toBe("complete");
+    expect(coverage.blocker).toBe("none");
 
-    // Serien er hel; det er bare året som ikke er det.
     const league = loadSeason(2019)!.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
     expect(league.coverage).toBe("complete");
+  });
+
+  /**
+   * 1955 er det som står igjen av samme slag: siste NM-kamp i arkivet er en
+   * seier, så neste runde mangler. Serien er også ufullstendig og meldes
+   * først, men cuprekka skal fortsatt stå som åpen.
+   */
+  it("kaller ikke cuprekka ferdig når siste kamp er en seier", () => {
+    const coverage = loadSeasonCoverage(1955)!;
+    expect(coverage.cupClosed).toBe(false);
+    expect(coverage.status).toBe("partial");
   });
 
   /**
@@ -99,8 +111,10 @@ describe("hele sesongen, ikke bare serien", () => {
     expect(coverage.status).toBe("complete");
   });
 
+  // 1954 og senere 1951 fikk seriekamper fra Tidens Krav i 2026. 1968 har fortsatt ingen, fordi
+  // avisa ikke gir spilledagen for noen av dem (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md).
   it("svarer unknown, ikke partial, for et år uten seriesesong i arkivet", () => {
-    const coverage = loadSeasonCoverage(1954)!;
+    const coverage = loadSeasonCoverage(1968)!;
     expect(coverage.status).toBe("unknown");
     expect(coverage.blocker).toBe("no_league_season");
   });

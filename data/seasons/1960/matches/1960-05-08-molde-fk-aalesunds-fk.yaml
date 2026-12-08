@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: molde-fk
-  score: 2
+  score: 1
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
-  score: 2
+  score: 1
   halfTimeScore: null
 neutralVenue: false
 events: []
@@ -23,7 +23,49 @@ providers:
     retrievedAt: 2026-08-23
     fields: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 9.5.1960 s. 4, lest i faksimile: lagene delte poengene, Molde ledet 1–0 ved pause. Resultatspalten har 1–1.'
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1965 s. 15: «ÅFK—Molde* 1—1».'
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: 'Medlemsbladet 1960 s. 60: «ÅFK—Molde* 1—2». Raden har trolig byttet resultat med Braatt-raden over.'
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
+    locked: false
+  - field: away.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1960 s. 69 som kilde. Resultatet står ikke på den siden.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 9.5.1960 s. 4.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 15.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1960 s. 60.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og 50-årsoversikten i medlemsbladet for 1965.
+    locked: false
 tags: []
 aliases: {}
 manual: []
@@ -44,12 +86,10 @@ sources:
       - away.clubId
     note: Landsdelsseriens samlede vårterminliste (s. 16) oppgir samme kamp og samme hjemmelag.
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
-    page: "69"
+    page: "60"
     fields:
       - status
-      - home.score
-      - away.score
-    note: Sesongoversikten dokumenterer landsdelsseriekampen mot Molde borte med 2–2 sett fra AaFK.
+    note: "Resultatlisten (s. 60) fører «ÅFK—Molde* 1—2». Arkivet følger Tidens Krav og medlemsbladet 1965, som begge har 1–1."
   - sourceId: sunnmorsposten-19600509-57fe28ee9f99d55aaab18f6bb2c2a52a
     page: "5"
     fields: []

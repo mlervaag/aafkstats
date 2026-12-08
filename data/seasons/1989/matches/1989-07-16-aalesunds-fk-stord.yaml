@@ -15,8 +15,51 @@ away:
   clubId: stord
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Bjørn Krohnborg
+events:
+  - minute: 11
+    type: goal
+    team: home
+    player: Sture Fladmark
+  - minute: 30
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 38
+    type: goal
+    team: home
+    player: Frank Austdal
+  - minute: 51
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 53
+    type: goal
+    team: home
+    player: Helge Bortne
+  - minute: 78
+    type: substitution
+    team: home
+    player: Ernie Rekdal
+    playerOff: Ingolf Røren
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Roger Hauknes
+      - Sture Fladmark
+      - Ingolf Røren
+      - Rune Sunde
+      - Petter Hagen
+      - Frank Austdal
+    subs:
+      - Ernie Rekdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/cb1e0c4bec956b621b5339f43712fc84?page=10
@@ -42,13 +85,15 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99067"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb1e0c4bec956b621b5339f43712fc84?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1989-07-17, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19890717-cb1e0c4bec956b621b5339f43712fc84
     page: "11"
@@ -57,3 +102,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99067"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

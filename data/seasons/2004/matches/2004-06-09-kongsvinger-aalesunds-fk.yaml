@@ -10,20 +10,61 @@ competition:
 home:
   clubId: kongsvinger
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 extraTime:
   home: 0
   away: 0
 penaltyShootout:
   home: 3
   away: 0
+venueId: gjemselund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 952
+referee: Tom Henning Øvrebø
+events:
+  - minute: 26
+    type: goal
+    team: away
+    player: Christian Steen
+  - minute: 37
+    type: own_goal
+    team: home
+    player: Kim Deinoff
+  - minute: 67
+    type: goal
+    team: home
+    player: Are Brodtkorb
+  - minute: 73
+    type: goal
+    team: away
+    player: Morten Moldskred
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+    subs:
+      - Joakim Austnes
+      - Jonny Hansen
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4ca3b0dad46000ed147048857c799bf?page=23
+    date: 2004-06-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/Cup.html
@@ -39,8 +80,42 @@ providers:
       - competition.round
       - extraTime
       - penaltyShootout
+  - providerId: rsssf
+    url: http://www.rsssf.no/2004/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4ca3b0dad46000ed147048857c799bf?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-06-10, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[2].minute
+    values:
+      - value: 67
+        providerId: rsssf
+        note: Rundestatistikken for norsk cup 2004 hos RSSSF.
+      - value: 65
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 10. juni 2004, side 24.
+      - value: 66
+        providerId: nasjonalbiblioteket
+        note: "Faktaboksen i Glåmdalen 10. juni 2004, side 24: https://www.nb.no/items/7d58a94ca6935702ba68232dc2d789d0?page=23"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Tre kilder har tre ulike minutter for Brodtkorbs mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Glåmdalen er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-cup-2004-06-09-kongsvinger-aalesunds-fk

@@ -15,9 +15,76 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: aker-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 11011
+referee: Espen Berntsen
+events:
+  - minute: 54
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Diego Silva
+  - minute: 66
+    type: substitution
+    team: home
+    player: Rune Ertsås
+    playerOff: José Mota
+  - minute: 66
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Denis Selimovic
+  - minute: 70
+    type: substitution
+    team: away
+    player: Pat Noonan
+    playerOff: Haraldur Gudmundsson
+  - minute: 80
+    type: substitution
+    team: home
+    player: Aksel Berget Skjølsvik
+    playerOff: Pape Pate Diouf
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Jan Kjell Larsen
+      - Kristoffer Paulsen Vatshaug
+      - Øyvind Gjerde
+      - Vegard Forren
+      - Knut Olav Rindarøy
+      - Toni Koskela
+      - Thomas Holm
+      - Magne Hoseth
+      - Mame Biram Diouf
+      - José Mota
+      - Pape Pate Diouf
+    subs:
+      - Rune Ertsås
+      - Aksel Berget Skjølsvik
+  away:
+    formation: 4-4-2
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås
+      - Daniel Arnefjord
+      - Haraldur Gudmundsson
+      - Denis Selimovic
+      - Johan Arneng
+      - Khari Stephenson
+      - Jonathan Parr
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Pat Noonan
+      - Trond Fredriksen
+      - Lasse Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fc1716718de208a08aa813bf9fdb4434?page=18
+    date: 2008-08-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2008/Premier.html
@@ -31,6 +98,24 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fc1716718de208a08aa813bf9fdb4434?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2008-08-05, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

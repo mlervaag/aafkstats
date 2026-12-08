@@ -39,6 +39,63 @@ eventuelt matchId
 
 Et kilderesultat kan stoppe på første nivå selv om datoen er eksakt.
 
+### Trukne påstander
+
+Noen ganger viser det seg at en påstand ikke står i kilden den viser til. Da
+kan den ikke bare slettes: beslutningsloggene under `data/discovery/` peker på
+påstander med kilde, sesong og nummer, og et nummer som blir ledig og gitt til
+en ny påstand, får gamle beslutninger til å peke på noe annet enn det de
+gjaldt.
+
+En slik påstand flyttes derfor fra `results` til `withdrawn` i samme sesong:
+
+```yaml
+withdrawn:
+  - claimId: srcclaim-…
+    no: 5
+    opponent: Sverre
+    score: [1, 3]
+    page: 69
+    withdrawnAt: 2026-12-07
+    reason: Viste til side 69, som er en prosaoppsummering uten enkeltresultater.
+```
+
+- Nummeret og `claimId` er brukt opp. `results` teller videre forbi trukne
+  numre, og skjemaet avviser en påstand som tar et av dem.
+- En trukket påstand er ikke et kilderesultat. Den telles ikke, vises ikke på
+  sesongsiden og kan ikke kobles til en kamp.
+- Oppføringen sier hva påstanden hevdet, så en gammel beslutning fortsatt kan
+  leses mot det den gjaldt.
+- `pnpm data:source-claim -- <kilde>#<år>-<nr>` svarer at påstanden er
+  trukket. I statusrapporten for avisløypa avsluttes hypotesen som
+  `rejected_source_mismatch`, og en fellesskapssak for den må pensjoneres med
+  `retirement.reason: missing_claim`.
+- Å trekke en påstand er en fjerning i bevaringsvernet og krever et godkjent
+  unntak, som all annen fjerning.
+
+### Rettede påstander
+
+Står raden i kilden, men med et annet resultat enn det som er ført, rettes
+påstanden på stedet. Den beholder nummer og `claimId`, og det den sa før,
+føres under `corrections`:
+
+```yaml
+score: [2, 2]
+corrections:
+  - correctedAt: 2026-12-07
+    previousScore: [1, 0]
+    reason: Raden var ført med 1–0. Resultatlisten på side 60 har et annet resultat.
+```
+
+Avisløypa kan ha lett etter det gamle resultatet. Uten `corrections` ville en
+slik hypotese sett ut som en hypotese om raden slik den står nå, og
+statusrapporten ville meldt en integritetsfeil. Med feltet avsluttes hypotesen
+som `rejected_source_mismatch`, merket `corrected`. Den rettede raden har da
+ingen gyldig hypotese og må søkes opp på nytt.
+
+Velg mellom de to slik: trekk påstanden når raden ikke står i kilden, rett
+den når raden står der med andre tall.
+
 ### Redaksjonell regel: «Navnelikhet er et kandidatgrunnlag, ikke bevis»
 
 - **Samme normaliserte navn** er ikke bevis for samme klubb (KFK og KBK er regresjonseksempelet).
@@ -89,6 +146,8 @@ data/
 ├── observations/   <observasjon-id>.yaml    Kildeførte historiske fakta (kanoniske)
 │   └── rsssf/      <ekstern-id>.yaml        Hva kilden sa, før normalisering
 ├── harvests/       <batch-id>.yaml          Batchmanifest for en innhøstingsrunde
+├── discovery/                               Kø, gjennomganger og lesinger for kildeløypene
+│   └── facsimile-readings/<avis>-<år>.yaml  Faktabokser lest for hånd i NBs faksimile
 ├── preservation-exceptions.yaml             Godkjente unntak fra additivitetsvernet
 ├── people/         <person-id>.yaml         Hvem personen er, ikke når hun spilte
 ├── standings/
@@ -749,6 +808,7 @@ kampdataene rekker.
 id: mathias-kristensen
 name: Mathias Kristensen
 names: [Mathias Kristensen Jr.]   # skrivemåter kildene bruker
+matchSeasons: { from: 2016 }      # bare for navnebrødre, se under
 nationality: Danmark              # slik kilden skrev den
 position: midtbane                # keeper | forsvar | midtbane | angrep
 wikidata: Q138807730
@@ -771,10 +831,24 @@ roles:                            # verv og tilknytninger som kilden uttrykkelig
 | Regel | Hvorfor |
 |---|---|
 | To filer kan ikke dele Wikidata-ID | Q-ID-en er den eneste identiteten her som ikke er en gjetning. Deler to filer den, er de samme person |
-| En skrivemåte kan bare stå på én person | Ellers vet ikke oppslaget fra oppstillingen hvem navnet gjelder |
+| En skrivemåte kan bare stå på én person, med ett unntak: navnebrødre | Ellers vet ikke oppslaget fra oppstillingen hvem navnet gjelder |
+| Navnebrødre har hver sin `matchSeasons`, og periodene overlapper ikke | Da er det sesongen som avgjør hvem en kamp hører til |
+| Står et delt navn i et laguttak, må en av filene dekke sesongen | Ellers hører kampen til ingen, og den utledede spillersiden ville fått samme adresse som personfila |
 | Ett draktnummer per sesong | To betyr at innhøstingen har lest to rader som samme mann |
 | Ingen biografi | Fødselsdato og karriere ligger på Wikidata. En peker holder seg oppdatert; en kopi blir gammel uten at noen merker det |
 | Alle roller har kilde og side | Organisasjonshistorikk uten proveniens blir raskt en navneliste ingen kan kontrollere |
+
+### Navnebrødre
+
+To personer kan ha samme navn. Sigurd Tafjord sto i mål for AaFK i 1957, og en annen
+Sigurd Tafjord spilte for klubben fra 2016. Navnenøkkelen alene kan ikke skille dem, så
+begge filene har en `matchSeasons`-periode, `{ to: 1962 }` og `{ from: 2016 }`. Feltet er
+valgfritt, har `from`, `to` eller begge, og skal bare brukes når to filer deler et navn.
+
+Kampene kobles til personer i byggesteget, per sesong, med `personIndex()` i
+`packages/schema`. Det samme oppslaget brukes av debutrapporten. Viewene, nettsidene og
+spørreverktøyet leser resultatet fra `core_appearances.person_id`, slik at alle fire svarer
+likt.
 
 ### Roller og organisasjon
 
@@ -878,6 +952,11 @@ står som to, fordi det kan være samme mann feilstavet og det kan være to menn
 `pnpm data:duplicates` rapporterer paret slik at et menneske kan avgjøre.
 
 Navnet som vises er den skrevne formen når begge finnes: «Määttä», ikke «Maeaettae».
+
+Hvilken personfil et navn hører til, avgjøres i byggesteget og lagres som
+`core_appearances.person_id`. Oppslaget går på navnenøkkelen og sesongen, slik at to
+navnebrødre i hver sin epoke får hver sine kamper (se «Navnebrødre» under Person). `squad` og
+`people` leser person_id, og `squad` får derfor én rad per person per sesong, ikke per navn.
 
 **Tre ting tallene ikke sier.** `appearances` teller oppsatte tropper, ikke spilletid, fordi
 kilden ikke skiller mellom en som satt på benken og en som kom inn. «Ny» betyr at spilleren

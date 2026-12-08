@@ -10,16 +10,64 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: hamarkameratene
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 0
 venueId: color-line-stadion
+neutralVenue: false
 attendance: 10903
-events: []
-externalReports: []
+referee: Tom Henning Øvrebø
+events:
+  - minute: 67
+    type: goal
+    team: away
+    player: Espen Olsen
+  - minute: 78
+    type: penalty_goal
+    team: home
+    player: Lasse Olsen
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Peter Werni
+      - Christian Steen
+      - Haraldur Gudmundsson
+      - Gustave Bahoken
+      - Morten Moldskred
+      - Karl Oskar Fjørtoft
+      - Trond Fredriksen
+      - Joakim Austnes
+      - Paulo dos Santos
+      - Lasse Olsen
+    subs:
+      - Eirik Hoseth
+      - Erlend Holm
+      - Frode Fagermo
+  away:
+    formation: 4-4-2
+    starters:
+      - Eddie Gustafsson
+      - Axel Smeets
+      - Joachim Sørum
+      - Jarl André Storbæk
+      - Ramiro Corrales
+      - Jan Michaelsen
+      - Kenneth Dokken
+      - Espen Haug
+      - Marius Gullerud
+      - Espen Olsen
+      - Markus Ringberg
+    subs:
+      - Vegar Bjerke
+      - Jess Thorup
+      - Geir Frigård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dd1107d84bdf40188b4fd4977c673482?page=20
+    date: 2005-08-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -33,11 +81,58 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/16s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd1107d84bdf40188b4fd4977c673482?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-08-04, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd1107d84bdf40188b4fd4977c673482?page=20
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40e7e1ddbd05dd3f9cbc4c47dce24310?page=25
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Hamar Arbeiderblad 2005-08-04, side 26, som tredje kilde der RSSSF og Sunnmørsposten er uenige om utligningen kom på straffe. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-color-line-stadion
-    fields: [venueId, attendance]
+    fields:
+      - venueId
+      - attendance
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 67 Espen Olsen (b), 78 Lasse Olsen (h)
+        providerId: rsssf
+      - value: 67 Espen Olsen (b), 78 str. Lasse Olsen (h)
+        providerId: nasjonalbiblioteket
+      - value: 67 Espen Olsen (b), 77 str. Lasse Olsen (h)
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Hamar Arbeiderblad 4. august 2005, side 26.
+    resolved: true
+    chosen: 67 Espen Olsen (b), 78 str. Lasse Olsen (h)
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Hamar Arbeiderblad fører utligningen som straffe, RSSSF som vanlig mål. Hamar Arbeiderblad har 77. minutt og RSSSF og Sunnmørsposten 78, så målet står i 78. minutt.
+    locked: false
+    note: Sunnmørsposten og Hamar Arbeiderblad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-08-03-aalesunds-fk-hamarkameratene

@@ -10,14 +10,78 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: lorenskog
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1190
+referee: Bjørn Gunnar Sælen
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Øystein Esjeholm
+  - minute: 37
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 49
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 57
+    type: substitution
+    team: away
+    player: Thomas Melby
+    playerOff: Stefan Amundsen
+  - minute: 73
+    type: substitution
+    team: away
+    player: Robert Alfsen
+    playerOff: Torje Sulland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Øystein Esjeholm
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Pål Stadsnes
+    subs:
+      - Eirik Hoseth
+      - Jonny Hansen
+      - Frode Fagermo
+      - Bjørnar Hoel
+  away:
+    formation: 4-4-2
+    starters:
+      - Leif Harboe-Ree
+      - Christian Gulbrandsen
+      - Erik Korslund
+      - Ola Bagge Skar
+      - Torje Sulland
+      - Stefan Amundsen
+      - Rune Skasberg
+      - Lorenzo Caroprese
+      - Amir Sharif
+      - Morten Haakenstad
+      - Per Ivar Steinbakk
+    subs:
+      - Thomas Melby
+      - Robert Alfsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f2ee93ac6f4648df91602bf0226b0222?page=16
+    date: 2002-04-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +95,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f2ee93ac6f4648df91602bf0226b0222?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-04-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

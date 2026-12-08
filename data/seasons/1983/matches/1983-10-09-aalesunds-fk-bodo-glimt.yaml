@@ -15,11 +15,56 @@ away:
   clubId: bodo-glimt
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 250
+referee: Arild Ødegård
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Erik Fosse
+  - minute: 45
+    type: goal
+    team: home
+    player: Frode Furseth
+  - minute: 46
+    type: substitution
+    team: home
+    player: John Helge Aam
+    playerOff: Frode Furseth
+  - minute: 66
+    type: substitution
+    team: home
+    player: Steinar Krøvel
+    playerOff: Stig Kavli
+  - minute: 67
+    type: goal
+    team: away
+    player: Kenneth Sande
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Stig Kavli
+      - Bjørn Hatlø
+      - Geir Sandal
+      - Jens Skarbø
+      - Terje Dahl
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Tore Brogstad
+      - Erik Fosse
+      - Harald Thorsen
+    subs:
+      - Steinar Krøvel
+      - John Helge Aam
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/346272997b750e7ea4d22d113f2f9dc8?page=9
+    date: 1983-10-10
+  - publisher: Nordlandsposten
+    url: https://www.nb.no/items/8d5ae6c1ca6d3a112d48539c9349e662?page=5
     date: 1983-10-10
 providers:
   - providerId: fotball-no
@@ -43,13 +88,21 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99129"
-manual: []
-note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d5ae6c1ca6d3a112d48539c9349e662?page=5
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Nordlandsposten 1983-10-10, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/346272997b750e7ea4d22d113f2f9dc8?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1983-10-10, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19831010-346272997b750e7ea4d22d113f2f9dc8
     page: "10"
@@ -59,4 +112,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 250
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99129"
+manual: []
+note: Bane og klokkeslett er bevisst utelatt. NFF-siden viser gjennomgående 00:00 og flere banefelt som åpenbart tilhører andre kamper.

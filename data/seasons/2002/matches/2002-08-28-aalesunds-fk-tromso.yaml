@@ -9,17 +9,68 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: tromso
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
-  home: 0
+  home: 2
   away: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 6000
+referee: Tom Henning Øvrebø
+events:
+  - minute: 97
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 108
+    type: goal
+    team: home
+    player: Eirik Hoseth
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Jonny Hansen
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Johnny Vattøy
+  away:
+    formation: 4-4-2
+    starters:
+      - Thomas Tøllefsen
+      - Svein Morten Johansen
+      - Roger Lange
+      - Arne Vidar Moen
+      - Hans Åge Yndestad
+      - Ole Andreas Nilsen
+      - Bjørn Johansen
+      - Roar Christensen
+      - Morten Gamst Pedersen
+      - Orri Oskarsson
+      - Peter Kovacs
+    subs:
+      - Lars Iver Strand
+      - Leo Olsen
+      - Vegard Berg Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f3a89af5a99938cfe326e6adb16853f5?page=19
+    date: 2002-08-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/Cup.html
@@ -34,6 +85,25 @@ providers:
       - away.score
       - competition.stage
       - extraTime
+  - providerId: rsssf
+    url: http://www.rsssf.no/2002/qcup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f3a89af5a99938cfe326e6adb16853f5?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - attendance
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-08-29, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "15"
@@ -48,9 +118,24 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 29. august 2002, side 20, lest i faksimile. Hoseth scoret i 98. og 108. minutt.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Begge målene falt etter 90 minutter, i 97. og 108. minutt hos rsssf og i 98. og 108. hos Sunnmørsposten. Da sto det 0–0 etter ordinær tid, og ekstraomgangene endte 2–0.
+    locked: false
 tags: []
 aliases:
   rsssf: 2002-cup-2002-08-28-aalesunds-fk-tromso
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: Resultatet er etter ekstraomganger. Det sto 0–0 etter ordinær tid, og begge målene falt i ekstraomgangene.

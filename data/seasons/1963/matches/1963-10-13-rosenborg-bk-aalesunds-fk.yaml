@@ -8,15 +8,18 @@ competition:
   stage: regular_season
 home:
   clubId: rosenborg-bk
-  score: 2
-  halfTimeScore: null
+  score: 5
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
-  score: 0
-  halfTimeScore: null
+  score: 1
+  halfTimeScore: 1
 neutralVenue: false
 events: []
 externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/9e1139de45809b6c377e66668df99988?page=0
+    date: 1963-10-14
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6637461fd4997dff99668dadd021d44e?page=8
     date: 1963-10-16
@@ -26,6 +29,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9e1139de45809b6c377e66668df99988?page=0
+    retrievedAt: 2026-12-08
+    fields:
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 14.10.1963 s. 1 og s. 10 av en assistent 8. desember 2026. Referatet på s. 1 sier at Ålesund ledet 1–0 ved pause «mot Rosenborg i Trondheim», og at Rosenborg etter pause scoret fem mål. Tippelista på s. 1 og resultatspalten på s. 10 fører Rosenborg–Ålesund 5–1. Dommer var Erling Bolsø fra Træff. Referatet oppgir ikke dagen; datoen kommer fra terminlisten. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -44,9 +57,13 @@ sources:
     page: "48"
     fields:
       - status
+    note: Sesongoversiktens seriekamper (s. 48) fører kampen mot Rosenborg borte med 0–2 sett fra AaFK. Tidens Krav 14.10.1963 og medlemsbladet 1965 fører 5–1 til Rosenborg. 0–2 er resultatet fra vårkampen på Aksla, som Tidens Krav 27.5.1963 fører som Ålesund–Rosenborg 0–2.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
       - home.score
       - away.score
-    note: Sesongoversiktens seriekamper (s. 48) fører kampen mot Rosenborg borte med 0–2 sett fra AaFK.
+    note: Oversikten over 1963 (s. 16) fører ÅFK–Rosenborg 1–5 som bortekamp under «Høst», som siste kamp i høstrekken.
   - sourceId: sunnmorsposten-19631016-6637461fd4997dff99668dadd021d44e
     page: "9"
     fields:

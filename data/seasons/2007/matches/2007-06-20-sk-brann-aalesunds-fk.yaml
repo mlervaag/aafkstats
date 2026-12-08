@@ -10,14 +10,68 @@ competition:
 home:
   clubId: sk-brann
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: brann-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 17112
+referee: Tom Henning Øvrebø
+events:
+  - minute: 46
+    type: goal
+    team: home
+    player: Petter Vaagan Moen
+  - minute: 48
+    type: goal
+    team: home
+    player: Bengt Sæternes
+  - minute: 90
+    type: goal
+    team: away
+    player: Karl Oskar Fjørtoft
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Johan Thorbjørnsen
+      - Cato Guntveit
+      - Kristjan Örn Sigurdsson
+      - Olafur Örn Bjarnason
+      - Ramiro Corrales
+      - Jan Gunnar Solli
+      - Martin Andresen
+      - Ardian Gashi
+      - Petter Vaagan Moen
+      - Bengt Sæternes
+      - Robbie Winters
+    subs:
+      - Erik Huseklepp
+      - Eirik Bakke
+      - Thorstein Helstad
+  away:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Gustave Bahoken
+      - Dag Roar Ørsal
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Denis Selimovic
+      - Jonathan Parr
+      - Erlend Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/88997371c27d989f11f82111d2a32b3b?page=24
+    date: 2007-06-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +85,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/11s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88997371c27d989f11f82111d2a32b3b?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-06-21, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

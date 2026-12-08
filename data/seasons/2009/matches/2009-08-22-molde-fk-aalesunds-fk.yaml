@@ -10,14 +10,72 @@ competition:
 home:
   clubId: molde-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aker-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 11154
+referee: Roy Helge Olsen
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Pape Pate Diouf
+  - minute: 25
+    type: goal
+    team: home
+    player: P. Diouf
+  - minute: 80
+    type: penalty_goal
+    team: away
+    player: Khari Stephenson
+  - minute: 81
+    type: goal
+    team: home
+    player: Mattias Moström
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Knut Dørum Lillebakk
+      - Kristoffer Paulsen Vatshaug
+      - Christian Steen
+      - Vegard Forren
+      - Knut Olav Rindarøy
+      - Daniel Berg Hestad
+      - Makhtar Thioune
+      - Magne Hoseth
+      - Mattias Moström
+      - Mame Biram Diouf
+      - Pape Pate Diouf
+    subs:
+      - Øyvind Gjerde
+      - José Mota
+      - Rune Ertsås
+  away:
+    starters:
+      - Sten Grytebust
+      - Jonathan Parr
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jonatan Tollås Nation
+      - Demar Phillips
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Glenn Roberts
+      - Tor Hogne Aarøy
+    subs:
+      - Pablo Herrera
+      - Khari Stephenson
+      - Diego Silva
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/37d59f0d5f62ac1721788b647d5ed091?page=14
+    date: 2009-08-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +89,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/22s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/37d59f0d5f62ac1721788b647d5ed091?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-08-24, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: cupminner-2009-30c4
     page: "13"

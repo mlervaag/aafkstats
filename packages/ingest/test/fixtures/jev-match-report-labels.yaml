@@ -1,0 +1,77 @@
+# Fasit for Jev-piloten på kampreferater 1915–1934.
+#
+# Hvert referat er lest i sin helhet på den koblede avissiden, og Aalesunds
+# målscorere er notert slik avisa navngir dem. Fasiten ble skrevet før Jev fikk
+# navnespørsmålene, men den er lest av assistenten som bygde piloten — ikke av
+# et menneske, og ikke mot faksimilen. Den måler om modellen leser OCR-teksten
+# som en nøye leser gjør, ikke om OCR-teksten er riktig.
+#
+# Flere former for samme spiller skilles med «|».
+contract: jev-match-report-labels@1
+labelledBy: assistent
+labelledAt: 2026-12-06
+basis: nb_alto_ocr
+labels:
+  - matchId: 1915-06-06-aalesunds-fk-rollon
+    aafkScorers: []
+    note: Notisen oppgir bare 2 mot 2.
+  - matchId: 1917-08-26-aalesunds-fk-sk-brann
+    aafkScorers: []
+    note: Aalesund scoret ikke. Ringdal og Per Mogstad er omtalt, ingen av dem som målscorer.
+  - matchId: 1918-09-08-aalesunds-fk-sverre
+    aafkScorers: [Flem]
+    note: Avisa skriver 5–1 og at høyre ving Flem scoret Aalesunds mål. Arkivet fører 0–5.
+  - matchId: 1919-09-07-sverre-aalesunds-fk
+    aafkScorers: []
+    note: Kort notis om 2–3, ingen målscorere.
+  - matchId: 1920-05-30-aalesunds-fk-braatt
+    aafkScorers: [Ringdal, Flem]
+    note: Første mål er et selvmål av Braatts venstreback etter Flems innlegg. Ringdal på straffe, Flem det tredje.
+  - matchId: 1920-06-13-aalesunds-fk-rollon
+    aafkScorers: []
+    note: Siden har bare annonsen for kampen dagen etter.
+  - matchId: 1920-08-02-rollon-aalesunds-fk
+    aafkScorers: []
+    note: Siden kunngjør en kamp to dager senere, ikke denne.
+  - matchId: 1920-09-12-aalesunds-fk-rollon
+    aafkScorers: [Ringdal, Johannesen]
+    note: Avisa skriver sluttresultat 2–0. Arkivet fører 2–1.
+  - matchId: 1922-08-20-aalesunds-fk-rollon
+    aafkScorers: []
+    note: Bare resultatet 5–1; nærmere omtale er utsatt til neste dags avis.
+  - matchId: 1922-09-03-aalesunds-fk-drafn
+    aafkScorers: []
+    note: Aalesund scoret ikke.
+  - matchId: 1925-06-01-aalesunds-fk-sk-gjoa
+    aafkScorers: [Hollevik|Jørgen, Johannessen|Johannesen|Tohannesren]
+    note: Siden har begge pinsekampene mot Gjøa. I 4–0-kampen scoret Jørgen Hollevik tre og Johannessen ett. Langva og Gåseide scoret i 3–1-kampen dagen før.
+  - matchId: 1925-09-13-viking-aalesunds-fk
+    aafkScorers: [Helset|Helseth]
+    note: Helset ga Aalesund ledelsen i første ekstraomgang.
+  - matchId: 1926-09-05-orn-aalesunds-fk
+    aafkScorers: []
+    note: Aalesund scoret ikke.
+  - matchId: 1928-08-26-aalesunds-fk-national
+    aafkScorers: [Hanne, Langva]
+    note: Hanne på straffespark, Langva på returen etter Korsnes' skudd. Referatet ligger spredt i fire spalter.
+  - matchId: 1929-05-19-aalesunds-fk-brage
+    aafkScorers: [Klakken|Inbrigtsén|Ingebrigtsen, Langva]
+    note: «Klakken (alias Inbrigtsén)» ett mål, Langva to. Samme side omtaler Sif–AaFK dagen etter.
+  - matchId: 1929-08-04-langevag-aalesunds-fk
+    aafkScorers: [Ingebrigtsen|Klakken, Langva, Hanne]
+    note: «av målene laget Ingebrigtsen og Langva hver sine to og Hanne tre».
+  - matchId: 1930-08-31-aalesunds-fk-selbak
+    aafkScorers: [Langva, Skarbøvik, Jørgen|Hollevik]
+    note: Første og femte mål er ikke knyttet til noen spiller. Jørgen scoret to.
+  - matchId: 1933-07-08-moss-aalesunds-fk
+    aafkScorers: [Skarbøvik, Klakken|Ingebrigtsen]
+    note: Skarbøvik to, Klakken ett.
+  - matchId: 1933-08-13-aalesunds-fk-nydalen
+    aafkScorers: [Skarbøvik, Ingebrigtsen|Klakken]
+    note: Skarbøvik tre, Ingebrigtsen ett. Klakken fikk et mål annullert tidligere i kampen.
+  - matchId: 1933-08-27-aalesunds-fk-fremad
+    aafkScorers: []
+    note: Aalesund scoret ikke.
+  - matchId: 1934-08-26-sarpsborg-aalesunds-fk
+    aafkScorers: [Hollevik|Jørgen]
+    note: Straffespark etter åtte minutter.

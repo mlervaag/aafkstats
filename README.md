@@ -53,12 +53,12 @@ leser fra.
 
 | | |
 |---|---|
-| **1 724 kamper** | Kamper registrert totalt i arkivet |
-| **2 149 kildedokumenterte resultatoppføringer** | Resultatobservasjoner bevart direkte fra historiske kilder; selve oppføringene teller ikke som kamper. **1 587 mangler fortsatt kobling til en kanonisk kamp.** |
-| **103 år med kanoniske kamper** | 1915–2026, år med minst én registrert kamp. Enkeltkamper tilbake til 1915, cupen til 1917, regionale kretskamper til 1920 og nasjonal serie til 1951 |
+| **1 906 kamper** | Kamper registrert totalt i arkivet |
+| **2 164 kildedokumenterte resultatoppføringer** | Resultatobservasjoner bevart direkte fra historiske kilder; selve oppføringene teller ikke som kamper. **1 432 mangler fortsatt kobling til en kanonisk kamp.** |
+| **105 år med kanoniske kamper** | 1915–2026, år med minst én registrert kamp. Enkeltkamper tilbake til 1915, cupen til 1917, regionale kretskamper til 1920 og nasjonal serie til 1951 |
 | **108 år med historisk kampinformasjon** | De kanoniske årene over, pluss år som foreløpig bare har kildedokumenterte resultater. Sesongoversikten viser disse |
-| **208 klubber · 98 stadion** | Med tidsavhengige navn, så 1975-kampen viser 1975-navnet |
-| **489 personer** | Registrerte spillere, trenere, ledere, stiftere, prosjektpersoner og hederspersoner med kildeførte detaljer eller avvikende navn |
+| **214 klubber · 89 stadion** | Med tidsavhengige navn, så 1975-kampen viser 1975-navnet |
+| **552 personer** | Registrerte spillere, trenere, ledere, stiftere, prosjektpersoner og hederspersoner med kildeførte detaljer eller avvikende navn |
 | **9 dataleverandører** | Der data hentes digitalt fra, hver med rettighetsstatus som data og ikke som prosa |
 | **802 historiske kilder** | Bøker, medlemsblad, årsmeldinger, nyhetssaker og andre dokumenter en enkelt opplysning kan peke på, med sidetall der det finnes |
 | **60 historiske observasjoner** | Kildeførte enkeltfakta og hendelser som ikke hører til én bestemt kamp — verv, protester, pokaler, baneåpninger — vist på personen, sesongen, kampen eller banen de gjelder |
@@ -164,8 +164,14 @@ rettighetsvurdering.
 | `pnpm build` | Bygger arkivfilen og deretter nettstedet |
 | `pnpm etter-kamp` | Holder sesongen à jour: egne kamper som er spilt, tabellen for hver seriesesong som pågår, og overgangen bak nye navn i kamptroppen |
 | `pnpm data:new-players` | Nye spillere i kamptroppen siste 30 dager, og om en overgang forklarer at de kom. `--sesong ÅR`, `--fra ÅÅÅÅ-MM-DD` eller `--alle` |
+| `pnpm data:readme-stats` | Sier om tallene i «Arkivet i tall» stemmer med arkivet. `-- --write` retter dem. `pnpm etter-kamp -- --write` gjør det av seg selv |
 | `pnpm ingest:fotmob -- --league ID --season ÅR --competition ID` | Tørrkjører én eksplisitt FotMob-sesong |
 | `pnpm ingest:rsssf -- --season ÅR --division SIDE --competition ID` | Tørrkjører én eksplisitt RSSSF-sesong |
+| `pnpm ingest:rsssf-round-stats -- --season ÅR --competition eliteserien` | Tørrkjører RSSSFs rundestatistikk for én toppseriesesong: pause, bane, tilskuertall, dommer og målscorere inn i kamper som finnes fra før |
+| `pnpm ingest:nb-result-box -- --season ÅR --competition ID [--newspaper Dagsavisen]` | Tørrkjører resultatboksene i en åpen riksavis hos Nasjonalbiblioteket: pause, tilskuertall, bane, dommer og målscorere inn i kamper som finnes fra før |
+| `pnpm ingest:nb-result-box -- --season ÅR --competition ID --resolve-conflicts` | Slår opp resultatboksen for kamper med uavgjort konflikt om tilskuertall eller dommer, og foreslår en avgjørelse der avisa er enig med nøyaktig én av verdiene. Endrer en konflikt som står, så `--write` krever unntak fra bevaringsvernet |
+| `pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/AVIS-ÅR.yaml` | Tørrkjører en lesefil fra faksimilelesing: fyller tomme felt og fører uenighet med det som står, som konflikt (tilskuertall, dommer, og hvem som scoret). Lesefila sier hvem som leste (`reader`); bare det et menneske har lest eller kontrollert, får `confidence: high` |
+| `pnpm ingest:wikipedia-season -- --season ÅR` | Tørrkjører sesongartikkelen på italiensk Wikipedia: bane, tilskuertall, dommer og målscorere inn i kamper som finnes fra før |
 | `pnpm ingest:rsssf-discover -- --from ÅR --to ÅR` | Kartlegger hva RSSSF har. Skriver aldri data |
 | `pnpm ingest:fotmob-standings -- --league ID --season ÅR --competition ID` | Tørrkjører tabellen og plasseringskurven for én sesong. Den eneste som kan hente en sesong som pågår |
 | `pnpm ingest:nb-newspaper-search -- --year ÅR --opponent LAG [--score 2-0] [--competition nm] [--round N]` | Leter opp avisutgaven som dekker én kamp, i Nasjonalbibliotekets aviser. Rapporterer bare kandidater — skriver aldri data |
@@ -282,14 +288,21 @@ hvis dokumentasjonen ikke stemmer med databasen.
 
 ## Kilder og rettigheter
 
-Fire kilder er i bruk for kampdata, og de utfyller hverandre gjennom historien:
+Seks kilder er i bruk for kampdata, og de utfyller hverandre gjennom historien:
 
 | Kilde | Periode | Gir |
 |---|---|---|
 | [FotMob](docs/data/FOTMOB_DEKNINGSTAK.md) | 2010→ | Kampfakta, hendelser, lagoppstillinger, statistikk, tilskuertall |
 | NFF Fotballdata (fotball.no) | 1982–2000 | Runde, dato, motstander, resultat og tabeller for utvalgte sesonger |
-| [RSSSF Norway](docs/data/RSSSF_DEKNING.md) | ←2010 | Dato, lag, resultat og runde for eldste sesonger |
+| [RSSSF Norway](docs/data/RSSSF_DEKNING.md) | ←2015 | Dato, lag, resultat, runde og sluttabeller. For toppserien 2003–2015 og cupen 2001–2009 også målscorere, pause, tilskuertall, bane og dommer |
+| Wikipedia (italiensk) | 2005, 2007–2020 | Dommer, tilskuertall, bane og målscorere fra kampmalene i sesongartiklene |
+| Dagsavisen hos Nasjonalbiblioteket | 2001–2006 | Resultatbokser for 1. divisjon: målscorere, pause, tilskuertall, bane og dommer |
 | [Sunnmøre Fotballkrets](docs/research/SFK_ARSRAPPORTER_INNHENTINGSPLAN.md) | 1952–2025 | Årsrapporter med historiske tabeller, cupresultater og kretsfakta |
+
+De tre i midten beriker kamper som finnes fra før: et tomt felt fylles, et felt med verdi
+røres ikke, og er kilden uenig om tilskuertall eller dommer, føres begge verdiene i
+`conflicts[]`. Hvor komplett arkivet er, og hva som står igjen, er gjennomgått i
+[arkivevalueringen](docs/research/ARKIVEVALUERING_2026-12.md).
 
 Dekningsdokumentene sier hvor kildene slutter og hvorfor — det er lettere å lese enn å
 gjenoppdage. Hvilke kilder som kan brukes, og hvordan, er kartlagt i
@@ -444,8 +457,10 @@ Kode under [MIT](LICENSE). Egne tekster og arkivets eget redaksjonelle innhold u
 ## Status
 
 Grunnmuren står: datamodell, database, guardrails, portal og datasettdokumentasjon.
-Arkivet dekker 1 724 kamper fra 1915 til i dag. FotMob gir kampdetaljer og hendelser for
-deler av perioden fra 2010, mens kampstatistikk finnes for deler av 2014–2026. Hovedfeltet
+Arkivet dekker 1 906 kamper fra 1915 til i dag. FotMob gir kampdetaljer og hendelser for
+deler av perioden fra 2010, mens kampstatistikk finnes for deler av 2014–2026. For 2001–2009
+har fire av fem kamper målscorere, tilskuertall og pause fra RSSSF, Wikipedia og Dagsavisen.
+Før 2001 er arkivet fortsatt nesten bare resultater. Hovedfeltet
 gir direkte kamptreff mens brukeren skriver år og motstander; Enter sender i stedet teksten
 til AI-søket.
 

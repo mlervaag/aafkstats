@@ -10,14 +10,44 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 6
 away:
   clubId: sunndal
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 395
+referee: Tor Ove Myrseth
+events:
+  - minute: 19
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 30
+    type: goal
+    team: home
+    player: Glenn Hartmann
+  - minute: 31
+    type: goal
+    team: home
+    player: Glenn Hartmann
+  - minute: 33
+    type: goal
+    team: home
+    player: Øyvind Gjerde
+  - minute: 37
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 40
+    type: goal
+    team: home
+    player: Øyvind Gjerde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/febce2bf00fd02b968e26c3291246421?page=18
+    date: 2000-09-11
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +62,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206120.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/febce2bf00fd02b968e26c3291246421?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-09-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

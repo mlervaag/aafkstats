@@ -10,14 +10,71 @@ competition:
 home:
   clubId: tromsdalen
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 133
+referee: Frank Vik
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Bård Karlsen
+  - minute: 33
+    type: penalty_goal
+    team: home
+    player: Bård Karlsen
+  - minute: 61
+    type: goal
+    team: home
+    player: Vegard Berg Johansen
+  - minute: 88
+    type: penalty_goal
+    team: away
+    player: Rune Johansen
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Hans Henrik Johansen
+      - Tobias Appelbom
+      - Eirik Bertheussen
+      - Tom Erik Richardsen
+      - Daniel Reinoso
+      - Bjørn Strøm
+      - Gaute Helstrup
+      - Thomas Heide
+      - Eirik Lamøy
+      - Bård Karlsen
+      - Vegard Berg Johansen
+    subs:
+      - Bjørn Vidar Stenersen
+      - David Lundblad
+      - Rudi Thomassen
+  away:
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Christian Steen
+      - Amund Skiri
+      - Joakim Austnes
+      - Eirik Hoseth
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Rune Johansen
+      - Morten Moldskred
+    subs:
+      - Nils Ottar Sandø
+      - Jonny Hansen
+      - Kristoffer Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5745f59fe612f67729296ac0662ed661?page=16
+    date: 2004-09-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,8 +88,109 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d6d30c0c093edc3f2aaba7afcd910da?page=30
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-09-06, side 31. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5745f59fe612f67729296ac0662ed661?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-09-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b12e928aa5513a3a57c8f85dc05240a4?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Nordlys 2004-09-06, side 24, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 6
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: 7
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: 7
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: 7
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Nordlys har 7. minutt, Dagsavisen 6.
+    locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[1].type
+    values:
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Nordlys fører Karlsens andre mål som straffe, og referatet sier at han scoret fra straffemerket etter en drøy halvtime. Dagsavisen og Sunnmørsposten har ikke straffemerket, men sier ikke noe annet.
+    locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[3].minute
+    values:
+      - value: 89
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: 88
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: 88
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Nordlys har 88. minutt, Dagsavisen 89.
+    locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+  - field: events[3].type
+    values:
+      - value: goal
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 6. september 2004, side 31.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 6. september 2004, side 17.
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen og referatet i Nordlys 6. september 2004, side 24.
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Nordlys fører Rune Johansens mål som straffe. Dagsavisen har ikke straffemerket.
+    locked: false
+    note: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-09-05-tromsdalen-aalesunds-fk

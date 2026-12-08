@@ -67,6 +67,29 @@ framfor å fylle tynt overalt.
 NB-kandidatlaget og de kildedokumenterte resultatene vokser konservativt i bakgrunnen. Det
 skal de fortsette å gjøre.
 
+Desember 2026 ble arkivet gjennomgått for bredde, dybde, kvalitet og kilder. Evalueringen
+og det som ble gjort etterpå står i
+[ARKIVEVALUERING_2026-12.md](research/ARKIVEVALUERING_2026-12.md). Kort:
+
+- 2001–2009 gikk fra bare resultater til målscorere, tilskuertall og pause for fire av
+  fem kamper. Før 2001 er det fortsatt nesten bare resultater.
+- 42 sesonger er komplette. Før 1982 har arkivet rundt en tredel av seriekampene
+  sluttabellene sier ble spilt.
+- Nasjonalbibliotekets API gir ikke lenger tekst rundt et søketreff, så den maskinelle
+  avisløypa for Sunnmørsposten står stille; se
+  [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
+  leses avisa i faksimile med innlogget tilgang: 2000–2009 er ført. Åpne riksaviser kan
+  fortsatt leses maskinelt.
+- 54 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
+  Dagsavisens resultatboks som tredje kilde. Det er et avgrenset unntak fra regelen under om
+  at maskinen ikke avgjør konflikter, og hver avgjørelse sier at den er maskinell.
+- Norgesserien 1937–1948 er egen konkurranse på nivå 1, ført på sluttåret. Seriekampene
+  1949–1962 står fortsatt på kalenderåret, mens tabellene står på sluttåret.
+- Gjennomgangen av arbeidet 7. desember, med det som bør rettes i arbeidsmåten og det som
+  er rettet, står i kapittel 15 i evalueringen. Kort: lesefilene sier hvem som leste, og
+  bare det et menneske har lest eller kontrollert får `confidence: high`. Et unntak fra
+  bevaringsvernet brukes én gang og flyttes så til en arkivfil.
+
 ## Hva vi bevisst ikke gjør
 
 Dette er like mye status som lista over. Flere av punktene har vært foreslått og er valgt

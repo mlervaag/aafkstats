@@ -10,14 +10,58 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: moss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4517
+referee: Kristoffer Helgerud
+events:
+  - minute: 58
+    type: goal
+    team: home
+    player: Morten Moldskred
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Rune Johansen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Adam Skumawitz
+      - Paulo dos Santos
+    subs:
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Nils Ottar Sandø
+  away:
+    starters:
+      - Per Morten Kristiansen
+      - Anders Østli
+      - Vidar Martinsen
+      - Tom Reidar Haraldsen
+      - Anders Juliussen
+      - Amin Askar
+      - Christian Michelsen
+      - Joachim Walltin
+      - Gard Kristiansen
+      - Håvard Sakariassen
+      - Rob Friend
+    subs:
+      - Alex Forsberg
+      - Tor Erik Moen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d55a9ba5858929b7af73cf09d9b05bb1?page=14
+    date: 2004-07-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,6 +75,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8937f0a285bc991fe8b45917ea16b314?page=33
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-07-05, side 34. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d55a9ba5858929b7af73cf09d9b05bb1?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-07-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

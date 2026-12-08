@@ -10,14 +10,79 @@ competition:
 home:
   clubId: follo
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 949
+referee: Roy Helge Olsen
+events:
+  - minute: 36
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 43
+    type: goal
+    team: away
+    player: Dag Roar Ørsal
+  - minute: 49
+    type: goal
+    team: away
+    player: Dedé Anderson
+  - minute: 52
+    type: goal
+    team: home
+    player: Bonaventure Maruti
+  - minute: 55
+    type: goal
+    team: home
+    player: Johan Nås
+  - minute: 88
+    type: goal
+    team: home
+    player: Henrik Nordnes
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Glenn Arne Hansen
+      - Lars Granaas
+      - Henrik Nordnes
+      - Morten Andersen
+      - John Reidar Jensen
+      - Jørgen Røssevold
+      - Mads Clausen
+      - Kjetil Nilsen
+      - Stian Birkeland
+      - Bonaventure Maruti
+      - Johan Nås
+    subs:
+      - Jon Sundsbø
+      - Kjetil Andreassen
+      - Peter Enckell
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Dag Roar Ørsal
+      - Karl Oskar Fjørtoft
+      - Amund Skiri
+      - Thomas Pedersen
+      - Dedé Anderson
+      - Joakim Austnes
+    subs:
+      - Lasse Olsen
+      - Christian Negouai
+      - Trond Fredriksen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e354e899c286d1ae9bffd57c82d75f35?page=22
+    date: 2006-09-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,6 +96,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f56e04b2c1223384e659692e6d4752a8?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-09-25, side 25. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e354e899c286d1ae9bffd57c82d75f35?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-09-25, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

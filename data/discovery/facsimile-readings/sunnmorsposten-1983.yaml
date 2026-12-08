@@ -1,0 +1,584 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1983.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen i 1983 står ved referatet og gir resultat og pause, bane, tilskuere, mål med
+# stilling og minutt («Mål: 1–0 Oddvar Tørset (13)»), dommer med klubb, gule kort og
+# AaFKs lag med innbytterne i parentes («Jarle Myking (75 min. Erik Fosse)»).
+# Stjernene etter laget er en vurdering og føres ikke. «Omkring 1000» føres som
+# omtrentlig tall.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1983.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-08
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Boksen 13. mai skriver navnet fullt ut, som personregisteret.
+  Jan Sørnes: Jan Erik Sørnes
+  Jan E. Sørnes: Jan Erik Sørnes
+  # Boksen 2. mai skriver navnet fullt ut.
+  Knut H. Eikrem: Knut Hallvard Eikrem
+  # Feiltrykk i boksen fra Høddvoll 29. august. Alle de andre boksene skriver Sandal.
+  Geir Samdal: Geir Sandal
+  # Kallenavnet. Stjernelista 29. september har «Bobbo» Aam, og laget samme dag har
+  # bare én Aam, John Helge Aam.
+  «Bobbo» Aam: John Helge Aam
+  # Boksen fra Ullevål 3. oktober har bindestrek midt i linja og skriver Jon for John.
+  # De andre boksene skriver Bjørn Andersen og John Helge Aam.
+  Bjørn-Andersen: Bjørn Andersen
+  Jon Helge Aam: John Helge Aam
+readings:
+  - matchId: 1983-04-24-strindheim-aalesunds-fk
+    issueId: "93d25378c683513a1f1c68d7b27e2090"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830425_101_93_1
+    issued: 1983-04-25
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Lerkendal stadion
+    attendanceApprox: 1000
+    referee: Steinar Aas
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 13, type: goal, team: home, player: Oddvar Tørset }
+      - { minute: 16, type: goal, team: home, player: Arve Aspaas }
+      - { minute: 44, type: goal, team: away, player: Jarle Myking }
+      - { minute: 69, type: penalty_goal, team: home, player: Per Jørgensen }
+      - { minute: 81, type: goal, team: away, player: Stig Kavli }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+      - { type: yellow_card, team: away, player: Jens Skarbø }
+    lineups:
+      - team: away
+        starters: [Reidar Roald, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Jens Skarbø, Stig Kavli, Geir Sandal, Tore Brogstad, Stan Williams, Jarle Myking, Roger Holand]
+        substitutes:
+          - { player: Erik Fosse, minute: 75, replaced: Jarle Myking }
+  - matchId: 1983-05-01-aalesunds-fk-molde-fk
+    issueId: "d2d7ffda948568c7556373c9a846a6a3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830502_101_99_1
+    issued: 1983-05-02
+    page: 9
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra
+    attendance: 4000
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 4, printedMinute: "3.30", type: goal, team: away, player: Per Arne Aase }
+      - { minute: 13, type: goal, team: home, player: Roger Holand }
+      - { minute: 43, type: goal, team: away, player: Steinar Henden }
+      - { minute: 51, type: goal, team: away, player: Jan Berg }
+      - { minute: 68, type: goal, team: away, player: Stein Olav Hestad }
+      - { type: yellow_card, team: home, player: Stan Williams }
+      - { type: yellow_card, team: home, player: Jens Skarbø }
+      - { type: yellow_card, team: home, player: Terje Dahl }
+      - { type: yellow_card, team: away, player: Per Arne Aase }
+    lineups:
+      - team: home
+        starters: [Reidar Roald, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Jens Skarbø, Stig Kavli, Jarle Myking, Tore Brogstad, Stan Williams, Erik Fosse, Roger Holand]
+        substitutes:
+          - { player: Gunnar Hagen, minute: 46, replaced: Steinar Krøvel }
+          - { player: Geir Sandal, minute: 81, replaced: Tore Brogstad }
+      - team: away
+        starters: [Inge Bratteteig, Ivar Helge Mittet, Bertil Stranden, Ulrich Møller, Tor G. Hagbø, Geir Malmedal, Per Arne Aase, Knut Hallvard Eikrem, Stein Olav Hestad, Jan Berg, Steinar Henden]
+        substitutes:
+          - { player: Einar Sekkeseter, minute: 64, replaced: Ivar Helge Mittet }
+          - { player: Rune Ulvestad, minute: 46, replaced: Knut Hallvard Eikrem }
+    note: Første mål er trykt «3.30 min.» og ført som 4. minutt.
+  - matchId: 1983-05-08-stromsgodset-aalesunds-fk
+    issueId: "69e65441d424909045e4168e61011992"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830509_101_105_1
+    issued: 1983-05-09
+    page: 11
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Marienlyst stadion
+    attendance: 2962
+    referee: Bjørn Johansen
+    refereeClub: Fredrikstad
+    events:
+      - { minute: 7, type: goal, team: away, player: Roger Holand }
+      - { minute: 68, type: goal, team: home, player: Jan Madsen }
+      - { minute: 85, type: own_goal, team: home }
+      - { type: yellow_card, team: home, player: Jan Madsen }
+      - { type: yellow_card, team: away, player: Terje Dahl }
+      - { type: yellow_card, team: away, player: Roger Holand }
+    lineups:
+      - team: away
+        starters: [Reidar Roald, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Jens Skarbø, Tore Brogstad, Frode Furseth, Jarle Myking, Stig Kavli, Stan Williams, Roger Holand]
+        substitutes:
+          - { player: Geir Sandal, minute: 46, replaced: Jens Skarbø }
+    note: Vinnermålet er trykt «2–1 selvmål (85)» uten navn.
+  - matchId: 1983-05-12-aalesunds-fk-steinkjer
+    issueId: "063149e170d64f91c82ce46e5339b974"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830513_101_108_1
+    issued: 1983-05-13
+    page: 7
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    attendanceApprox: 1000
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 7, type: goal, team: away, player: Jan Ola Ertsås }
+      - { minute: 46, type: goal, team: away, player: Bjørn Egil Wibe }
+      - { minute: 51, type: goal, team: away, player: Stein Egil Furuli }
+      - { minute: 77, type: goal, team: away, player: Stein Egil Furuli }
+      - { minute: 81, type: goal, team: home, player: Stan Williams }
+      - { minute: 85, type: goal, team: away, player: Joar Vaadal }
+    lineups:
+      - team: home
+        starters: [Reidar Roald, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Jens Skarbø, Frode Furseth, Jarle Myking, Tore Brogstad, Stig Kavli, Stan Williams, Roger Holand]
+        substitutes:
+          - { player: Jan Erik Sørnes, minute: 26, replaced: Jarle Myking }
+          - { player: Erik Fosse, minute: 71, replaced: Stig Kavli }
+  - matchId: 1983-05-15-mjolner-aalesunds-fk
+    issueId: "acdf1fc6f971fe1e386be9a67327d91e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830516_101_110_1
+    issued: 1983-05-16
+    page: 7
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Narvik stadion
+    attendance: 890
+    referee: Eirik Heim
+    refereeClub: Storsteinnes
+    events:
+      - { minute: 20, type: goal, team: home, player: Ivar Bøgeberg }
+      - { type: yellow_card, team: home, player: Einar Zimmermann }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Gunnar Hagen, Steinar Krøvel, Tore Brogstad, Stig Kavli, Frode Furseth, Jarle Myking, Stan Williams, Roger Holand, Tore Kristoffersen]
+        substitutes:
+          - { player: Erik Fosse, minute: 72, replaced: Roger Holand }
+  - matchId: 1983-05-23-aalesunds-fk-hodd
+    issueId: "41ed5933d357ff65598faf1d02990eed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830524_101_115_1
+    issued: 1983-05-24
+    page: 9
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    referee: Terje Klungerbo
+    refereeClub: Strindheim IL
+    events:
+      - { minute: 12, type: goal, team: away, player: Per Rune Tødenes }
+      - { minute: 18, type: penalty_goal, team: home, player: Frode Furseth }
+      - { minute: 21, type: goal, team: home, player: Stig Kavli }
+      - { minute: 61, type: penalty_goal, team: away, player: Audun Wingsternes }
+      - { minute: 84, type: goal, team: away, player: Jan Arild Roppen }
+      - { minute: 90, type: goal, team: away, player: Jan Arild Roppen }
+      - { type: yellow_card, team: away, player: Håvard Haanes }
+      - { type: yellow_card, team: home, player: Gunnar Hagen }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Tore Kristoffersen }
+      - { type: red_card, team: home, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bjørn Andersen, Gunnar Hagen, Steinar Krøvel, Tore Brogstad, Frode Furseth, Jarle Myking, Tore Kristoffersen, Stig Kavli, Stan Williams, Elling Kjerstad]
+      - team: away
+        starters: [Vidar Ulstein, Tor Hasund, Audun Wingsternes, Otto Sundgot, Håvard Haanes, Per Dimmen, Stig Ulstein, Arnleif Gjerde, Einar Magne Skeide, Jan Arild Roppen, Per Rune Tødenes]
+        substitutes:
+          - { player: Eldor Skeide, minute: 82, replaced: Stig Ulstein }
+          - { player: Andre Gjerde, minute: 62, replaced: Per Rune Tødenes }
+    note: Boksen har Tore Brogstad med både gult og rødt kort, uten å si om det røde kom etter to gule. Tilskuertallet står ikke i boksen.
+  - matchId: 1983-05-25-stranda-aalesunds-fk
+    issueId: "5a775581de694183b26ca91cd96ea684"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830526_101_117_1
+    issued: 1983-05-26
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Oddmund Kaldhussæther
+    refereeClub: Blindheim
+    events:
+      - { minute: 59, type: goal, team: home, player: Gisle Aaland }
+      - { minute: 85, type: goal, team: away, player: Jens Skarbø }
+      - { type: yellow_card, team: home, player: Egil Aasen }
+    note: Boksen trykker «1-1 (0-0) e.e.o.» og dommeren som «Kaldhussæter»; navnet følger boksen fra Hareid–ÅFK året før. Ingen bane eller tilskuere i boksen.
+  - matchId: 1983-05-29-tromso-aalesunds-fk
+    issueId: "608b2d028cd93494f5b8e29c115808d4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830530_101_120_1
+    issued: 1983-05-30
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Valhalla stadion
+    attendance: 1120
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 67, type: goal, team: away, player: Jarle Myking }
+      - { minute: 72, type: goal, team: away, player: Elling Kjerstad }
+      - { type: yellow_card, team: home, player: Tor Pedersen }
+      - { type: yellow_card, team: away, player: Bjørn Hatlø }
+      - { type: yellow_card, team: away, player: Elling Kjerstad }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Steinar Krøvel, Jens Skarbø, Gunnar Hagen, Jarle Myking, Jan Sørnes, Stan Williams, Stig Kavli, Elling Kjerstad]
+        substitutes:
+          - { player: Frode Furseth, minute: 84, replaced: Jan Sørnes }
+  - matchId: 1983-06-02-aalesunds-fk-stranda
+    issueId: "dc2b67f7042f2f614753d2bad08d58c5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830603_101_124_1
+    issued: 1983-06-03
+    page: 9
+    printed: { home: 1, away: 2 }
+    venue: Kråmyra
+    referee: Gunnar Aakernes
+    refereeClub: Blindheim
+    events:
+      - { minute: 61, type: goal, team: away, player: Lars Tore Opshaug }
+      - { minute: 72, type: own_goal, team: away }
+      - { minute: 75, type: goal, team: home, player: Stig Kavli }
+      - { type: yellow_card, team: away, player: Gisle Aaland }
+    note: Omkamp i 1. runde. Boksen trykker «0–2 sjølmål (72)» uten navn. Banen står i referatet. Ingen pause eller tilskuere i boksen.
+  - matchId: 1983-06-05-aalesunds-fk-mo-il
+    issueId: "4cc32db21051cbab408e7eaf91598eb3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830606_101_126_1
+    issued: 1983-06-06
+    page: 11
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 800
+    referee: Per Berge
+    refereeClub: KFK
+    events:
+      - { type: yellow_card, team: away, player: Morten Forslund }
+      - { type: yellow_card, team: away, player: Jøran Nilssen }
+      - { type: yellow_card, team: home, player: Elling Kjerstad }
+    lineups:
+      - team: home
+        starters: [Reidar Roald, Bjørn Andersen, Bjørn Hatlø, Steinar Krøvel, Jens Skarbø, Gunnar Hagen, Jarle Myking, Jan Erik Sørnes, Stan Williams, Stig Kavli, Elling Kjerstad]
+        substitutes:
+          - { player: Tore Brogstad, minute: 77, replaced: Jens Skarbø }
+          - { player: Erik Fosse, minute: 86, replaced: Stig Kavli }
+  - matchId: 1983-06-12-stjordals-blink-aalesunds-fk
+    issueId: "a0bc7adf63ac54539eb2eb14baa40cfe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830613_101_132_1
+    issued: 1983-06-13
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Øverlands Minde
+    referee: Sven Kjelbrott
+    refereeClub: Haugerud IF
+    events:
+      - { minute: 3, type: goal, team: home, player: Knut Sollihaug }
+      - { minute: 77, type: goal, team: home, player: Tore Welde }
+      - { type: red_card, team: away, player: Tore Brogstad }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Steinar Krøvel, Jens Skarbø, Gunnar Hagen, Jarle Myking, Jan Erik Sørnes, Stan Williams, Tore Brogstad, Roger Holand]
+        substitutes:
+          - { player: Frode Furseth, minute: 15, replaced: Jens Skarbø }
+          - { player: Tore Kristoffersen, minute: 75, replaced: Roger Holand }
+    note: Tilskuertallet står ikke i boksen.
+  - matchId: 1983-06-19-aalesunds-fk-lyn
+    issueId: "93c3cd10c45798c4631f6f07dd9e1683"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830620_101_138_1
+    issued: 1983-06-20
+    page: 9
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    attendanceApprox: 800
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 2, type: goal, team: away, player: Halvor Storskogen }
+      - { minute: 50, type: penalty_goal, team: away, player: Harald Eibakk }
+      - { minute: 75, type: goal, team: away, player: Rino Wilhelmsen }
+      - { minute: 77, type: goal, team: home, player: Roger Holand }
+      - { minute: 90, type: goal, team: away, player: Harald Eibakk }
+      - { type: yellow_card, team: away, player: Sverre Enger }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Gunnar Hagen, Steinar Krøvel, Jens Skarbø, Jarle Myking, Jan Erik Sørnes, Stan Williams, Stig Kavli, Elling Kjerstad]
+        substitutes:
+          - { player: Frode Furseth, minute: 46, replaced: Bjørn Hatlø }
+          - { player: Roger Holand, minute: 59, replaced: Stig Kavli }
+  - matchId: 1983-06-26-bodo-glimt-aalesunds-fk
+    issueId: "80c9dc0ffdec3c319e06b8cd69740a73"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830627_101_144_1
+    issued: 1983-06-27
+    page: 10
+    printed: { home: 0, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 686
+    referee: Audun Damås
+    refereeClub: Sprova
+    events:
+      - { type: yellow_card, team: away, player: Roger Holand }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Gunnar Hagen, Steinar Krøvel, Frode Furseth, Olav Aarø, Jarle Myking, Jan E. Sørnes, Stan Williams, Roger Holand, Elling Kjerstad]
+  - matchId: 1983-07-31-aalesunds-fk-strindheim
+    issueId: "cd21dffcf03b36b57221b9e968d05eed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830801_101_174_1
+    issued: 1983-08-01
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 500
+    referee: Øyvind Ramberg
+    refereeClub: Åssiden
+    events:
+      - { minute: 62, type: goal, team: away, player: Roar Melkvik }
+      - { type: yellow_card, team: away, player: Torgeir Vatten }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Frode Furseth, Jens Skarbø, Geir Sandal, Jan Erik Sørnes, John Helge Aam, Stan Williams, Harald Thorsen, Elling Kjerstad]
+        substitutes:
+          - { player: Terje Dahl, minute: 78, replaced: Bjørn Andersen }
+          - { player: Jarle Myking, minute: 66, replaced: Jan Erik Sørnes }
+  - matchId: 1983-08-07-molde-fk-aalesunds-fk
+    issueId: "9762e781cf5daee08a72b61357dcce84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830808_101_180_1
+    issued: 1983-08-08
+    page: 8
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Molde stadion
+    attendance: 2100
+    referee: Knut Sydtskow
+    refereeClub: Konnerud
+    events:
+      - { minute: 28, type: goal, team: home, player: Steinar Henden }
+      - { minute: 41, type: goal, team: home, player: Jan Berg }
+      - { minute: 56, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 70, type: goal, team: home, player: Jan Berg }
+      - { minute: 76, type: goal, team: home, player: Steinar Henden }
+      - { minute: 88, type: goal, team: home, player: Steinar Henden }
+    lineups:
+      - team: home
+        starters: [Inge Bratteteig, Tor G. Hagbø, Ulrich Møller, Bertil Stranden, Per Arne Aase, Einar Sekkeseter, Stein Olav Hestad, Rune Ulvestad, Knut H. Eikrem, Steinar Henden, Jan Berg]
+        substitutes:
+          - { player: Stig Monsen, minute: 80, replaced: Jan Berg }
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Geir Sandal, Steinar Krøvel, Jens Skarbø, Frode Furseth, Jan Erik Sørnes, Stan Williams, Harald Thorsen, Elling Kjerstad]
+        substitutes:
+          - { player: «Bobbo» Aam, minute: 65, replaced: Frode Furseth }
+          - { player: Jarle Myking, minute: 75, replaced: Jan Erik Sørnes }
+    note: Innbytteren for Frode Furseth er trykt med kallenavnet «Bobbo» Aam. Ingen kort i boksen.
+  - matchId: 1983-08-14-steinkjer-aalesunds-fk
+    issueId: "5c6cf07c684130e7a7c6a509e5e1ddfc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830815_101_186_1
+    issued: 1983-08-15
+    page: 10
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Guldbergaunet stadion
+    attendance: 750
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 31, type: goal, team: home, player: Eirik Tronstad }
+      - { minute: 53, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 68, type: penalty_goal, team: home, player: Joar Vaadal }
+      - { minute: 75, type: goal, team: home, player: Stein Egil Furuli }
+      - { printedMinute: "58", type: goal, team: away, player: John Helge Aam }
+      - { type: yellow_card, team: home, player: Geir Haagensen }
+      - { type: yellow_card, team: away, player: Harald Thorsen }
+    eventsWithheld: Boksen gir 3–2-målet til John Helge Aam i 58. minutt, men målet kom etter 3–1 i 75. minutt, og Aam kom inn i 70. Minuttet er feiltrykt, så målrekka føres ikke.
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Steinar Krøvel, Jens Skarbø, Geir Sandal, Frode Furseth, Jan Erik Sørnes, Stan Williams, Harald Thorsen, Elling Kjerstad]
+        substitutes:
+          - { player: Olav Aarø, minute: 65, replaced: Geir Sandal }
+          - { player: John Helge Aam, minute: 70, replaced: Elling Kjerstad }
+  - matchId: 1983-08-21-aalesunds-fk-stromsgodset
+    issueId: "04e855f364502eb72ecb07c1eb274fdc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830822_101_192_1
+    issued: 1983-08-22
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 900
+    referee: Arild Haugstad
+    refereeClub: Faaberg IL
+    events:
+      - { minute: 75, type: penalty_goal, team: away, player: Jan Madsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bjørn Andersen, Bjørn Hatlø, Steinar Krøvel, Jens Skarbø, Geir Sandal, Frode Furseth, Jan Erik Sørnes, John Helge Aam, Roger Holand, Harald Thorsen]
+        substitutes:
+          - { player: Olav Aarø, minute: 24, replaced: Jens Skarbø }
+          - { player: Stan Williams, minute: 54, replaced: Harald Thorsen }
+  - matchId: 1983-08-28-hodd-aalesunds-fk
+    issueId: "ef64711bee4ca7ddac3e2c5c11e11455"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830829_101_198_1
+    issued: 1983-08-29
+    page: 8
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 1000
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 21, type: goal, team: away, player: Roger Holand }
+      - { minute: 52, type: goal, team: home, player: Jan Arild Roppen }
+      - { minute: 69, type: goal, team: home, player: John Åge Sundal }
+      - { type: yellow_card, team: away, player: John Helge Aam }
+    lineups:
+      - team: home
+        starters: [Arve Løseth, Helge Gjerde, Audun Wingsternes, Otto Sundgot, Tor Hasund, Per Dimmen, Eldor Skeide, Arnleif Gjerde, John Åge Sundal, Jan Arild Roppen, Per Rune Tødenes]
+        substitutes:
+          - { player: Andre Gjerde, minute: 65, replaced: Per Rune Tødenes }
+      - team: away
+        starters: [Sverre Engeskar, Bjørn Andersen, Frode Furseth, Steinar Krøvel, Geir Samdal, Jan Erik Sørnes, Olav Aarø, Jens Skarbø, Tore Brogstad, Roger Holand, Stan Williams]
+        substitutes:
+          - { player: Erik Fosse, minute: 84, replaced: Jens Skarbø }
+          - { player: John Helge Aam, minute: 66, replaced: Tore Brogstad }
+    note: Dommerens klubb er trykt «Malmfjorden». Boksen fra 1982 skriver Malmefjorden.
+  - matchId: 1983-09-04-aalesunds-fk-mjolner
+    issueId: "a986ba8dc3870d9e5a2b99e88e77cc79"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830905_101_204_1
+    issued: 1983-09-05
+    page: 9
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 300
+    referee: Steinar Aas
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 28, type: own_goal, team: home }
+      - { minute: 33, type: goal, team: away, player: Per Høgmo }
+      - { minute: 42, type: goal, team: away, player: Ivar Morten Normark }
+      - { minute: 80, type: goal, team: home, player: Erik Fosse }
+      - { type: yellow_card, team: home, player: Stan Williams }
+      - { type: yellow_card, team: away, player: Ole Johan Olsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bjørn Andersen, Geir Sandal, Steinar Krøvel, Jens Skarbø, Jan Erik Sørnes, Olav Aarø, John Helge Aam, Bjørn Hatlø, Stan Williams, Tore Brogstad]
+        substitutes:
+          - { player: Roger Holand, minute: 61, replaced: Bjørn Hatlø }
+          - { player: Erik Fosse, minute: 73, replaced: Tore Brogstad }
+    note: Boksen trykker «1–0 selvmål (28)» uten navn, og stillingen etter Høgmos mål i 33. minutt som «2–2». Rekkefølgen og pausen gir 1–1.
+  - matchId: 1983-09-10-aalesunds-fk-tromso
+    issueId: "3c9e1cb20b89b7bc288bd2f4bcd514c8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830912_101_210_1
+    issued: 1983-09-12
+    page: 9
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 500
+    referee: Knut Skoglund
+    refereeClub: Malvik
+    events:
+      - { minute: 51, type: goal, team: away, player: Lars Espejord }
+      - { minute: 85, type: goal, team: away, player: Lars Espejord }
+      - { minute: 87, type: goal, team: away, player: Eivind Andreassen }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Bjørn Andersen, Geir Sandal, Steinar Krøvel, Jens Skarbø, Jan E. Sørnes, Olav Aarø, John Helge Aam, Frode Furseth, Stan Williams, Tore Brogstad]
+        substitutes:
+          - { player: Harald Thorsen, minute: 34, replaced: Jan E. Sørnes }
+          - { player: Roger Holand, minute: 54, replaced: John Helge Aam }
+  - matchId: 1983-09-18-mo-il-aalesunds-fk
+    issueId: "34a42c51283423abf061332255bb542b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830919_101_216_1
+    issued: 1983-09-19
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Sagbakken stadion
+    attendance: 700
+    referee: Terje Klungerbo
+    refereeClub: Steinkjer
+    events:
+      - { minute: 22, type: goal, team: home, player: Kurt Fjelldal }
+      - { type: yellow_card, team: away, player: Terje Dahl }
+      - { type: yellow_card, team: away, player: Stan Williams }
+      - { type: yellow_card, team: home, player: Asgeir Hansen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Frode Furseth, Stan Williams, Olav Aarø, Harald Thorsen, Tore Brogstad, Erik Fosse, Roger Holand]
+        substitutes:
+          - { player: Geir Sandal, minute: 46, replaced: Olav Aarø }
+          - { player: Jens Skarbø, minute: 59, replaced: Tore Brogstad }
+    note: Dommerens klubb er Steinkjer her og Strindheim IL i boksen fra 23. mai.
+  - matchId: 1983-09-25-aalesunds-fk-stjordals-blink
+    issueId: "47ca92e919b71064b6173cd605d844d8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830929_101_225_1
+    issued: 1983-09-29
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra
+    attendance: 200
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { minute: 7, type: goal, team: home, player: Erik Fosse }
+      - { minute: 37, type: goal, team: home, player: Frode Furseth }
+      - { minute: 43, type: goal, team: away, player: Odd Inge Berg }
+      - { minute: 50, type: goal, team: away, player: Karsten Bremseth }
+      - { minute: 69, type: goal, team: home, player: Roger Holand }
+      - { type: yellow_card, team: away, player: Tore Welde }
+      - { type: yellow_card, team: away, player: Kevan Bird }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Geir Sandal, Bjørn Hatlø, Frode Furseth, John Helge Aam, Jens Skarbø, Harald Thorsen, Erik Fosse]
+        substitutes:
+          - { player: Roger Holand, minute: 63, replaced: Steinar Krøvel }
+          - { player: Tore Brogstad, minute: 52, replaced: Jens Skarbø }
+    note: Kampen ble utsatt fra lørdag 24. september fordi Kråmyra var stengt (utgaven 26. september, side 9). Referatet 29. september sier «i går», altså onsdag 28. september. Arkivet har 25. september.
+  - matchId: 1983-10-02-lyn-aalesunds-fk
+    issueId: "8e71c172b2392d84ea74de03f1419011"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19831003_101_228_1
+    issued: 1983-10-03
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ullevål stadion
+    attendance: 41
+    referee: Kjell Nordby
+    refereeClub: Rygge
+    events:
+      - { minute: 73, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 84, type: goal, team: away, player: Roger Holand }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Stig Kavli, Bjørn-Andersen, Geir Sandal, Jens Skarbø, Tore Brogstad, Olav Aarø, Jon Helge Aam, Frode Furseth, Harald Thorsen, Erik Fosse]
+        substitutes:
+          - { player: Roger Holand, minute: 55, replaced: Olav Aarø }
+          - { player: Terje Dahl, minute: 80, replaced: Harald Thorsen }
+    note: Boksen setter selv utropstegn etter tilskuertallet, «41 (!)». Ingen kort i boksen.
+  - matchId: 1983-10-09-aalesunds-fk-bodo-glimt
+    issueId: "346272997b750e7ea4d22d113f2f9dc8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19831010_101_234_1
+    issued: 1983-10-10
+    page: 10
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 250
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 23, type: goal, team: home, player: Erik Fosse }
+      - { minute: 45, type: goal, team: home, player: Frode Furseth }
+      - { minute: 67, type: goal, team: away, player: Kenneth Sande }
+      - { type: yellow_card, team: away, player: Ivar Pedersen }
+      - { type: yellow_card, team: away, player: Øystein Benjaminsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Stig Kavli, Bjørn Hatlø, Geir Sandal, Jens Skarbø, Terje Dahl, Jan Erik Sørnes, Frode Furseth, Tore Brogstad, Erik Fosse, Harald Thorsen]
+        substitutes:
+          - { player: Steinar Krøvel, minute: 66, replaced: Stig Kavli }
+          - { player: «Bobbo» Aam, minute: 46, replaced: Frode Furseth }
+    note: Boksen sier «Ca. 250 tilskuere». Arkivet har 250 som eksakt tall fra en tidligere lesing.

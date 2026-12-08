@@ -15,8 +15,36 @@ away:
   clubId: mjolner
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 500
+referee: Kåre Erlandsen
+events:
+  - minute: 50
+    type: substitution
+    team: home
+    player: Arild Holm
+    playerOff: Tore Brogstad
+  - minute: 74
+    type: goal
+    team: home
+    player: Einar Arne Roth
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Frank Austdal
+      - Lars Johan Bjerknes
+      - Sture Fladmark
+      - Olav Aarø
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs:
+      - Arild Holm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9e6eb5fecf60c5d0920c1a96f8429066?page=8
@@ -45,13 +73,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99120"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9e6eb5fecf60c5d0920c1a96f8429066?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1987-09-28, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870928-9e6eb5fecf60c5d0920c1a96f8429066
     page: "9"
@@ -63,6 +91,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
-referee: Kåre Erlandsen
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99120"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

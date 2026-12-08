@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 5485
+referee: Sivert Amland
 events:
   - minute: 14
     type: goal
@@ -133,6 +135,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2018&oldid=152002552
+    retrievedAt: 2026-12-06
+    fields:
+      - attendance
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

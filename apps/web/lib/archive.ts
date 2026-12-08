@@ -522,12 +522,16 @@ export interface SeasonYear {
   coverage: SeasonCoverage | null;
 }
 
+// Turneringene er ført som friendly fordi de ikke er nasjonale, men de har egne runder og
+// finaler og skal ikke drukne blant de løse privatkampene samme år.
+const regionalTournaments = new Set(["paivas-pokal", "more-distriktslagspokal", "sunnmorscupen", "sommercupen"]);
+
 function competitionPriority(s: SeasonSummary): number {
   if (s.competitionType === "league") return 0;
   if (s.competitionType === "national_cup") return 10;
   if (s.competitionType === "european") return 20;
   if (s.competitionType === "playoff") return 30;
-  if (s.competitionId === "paivas-pokal") return 40;
+  if (regionalTournaments.has(s.competitionId)) return 40;
   if (s.competitionType === "friendly") return 50;
   return 45;
 }
@@ -1038,8 +1042,9 @@ function loadPersonIds(db: Db): Set<string> {
  *
  * Bare AaFKs egen oppstilling er med. Et navneoppslag på motstanderlaget ville
  * truffet en AaFK-spiller med samme navn, og det er verre enn ingen lenke.
- * Oppslaget på person_id speiler `squad`-viewet, så lenken peker dit stallen og
- * personregisteret allerede har plassert spilleren.
+ * person_id er avgjort per sesong i byggesteget, det samme som `squad`-viewet
+ * leser, så lenken peker dit stallen og personregisteret allerede har plassert
+ * spilleren — også når to navnebrødre i hver sin epoke deler navnet.
  */
 export function loadMatchPlayerLinks(matchId: string): Map<string, string> {
   const db = open();
@@ -1047,8 +1052,7 @@ export function loadMatchPlayerLinks(matchId: string): Map<string, string> {
     const personIds = loadPersonIds(db);
     const rows = all<{ name: string; person_key: string; person_id: string | null }>(
       db,
-      `SELECT DISTINCT a.name, a.person_key,
-              (SELECT n.person_id FROM core_person_names n WHERE n.person_key = a.person_key) AS person_id
+      `SELECT DISTINCT a.name, a.person_key, a.person_id
          FROM core_appearances a
         WHERE a.match_id = ?`,
       matchId,

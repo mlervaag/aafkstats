@@ -9,14 +9,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: odds-ballklubb
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10236
+referee: Roy Helge Olsen
+events:
+  - minute: 60
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Pablo Herrera
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Amund Skiri
+      - Alexander Mathisen
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Demar Phillips
+      - Tor Hogne Aarøy
+    subs:
+      - Peter Orry Larsen
+      - Trond Fredriksen
+      - Diego Silva
+  away:
+    formation: 4-3-3
+    starters:
+      - Arni Gautur Arason
+      - Steffen Hagen
+      - Morten Fevang
+      - Torjus Hansén
+      - Anders Rambekk
+      - Håvard Storbæk
+      - Kenneth Dokken
+      - Simen Brenne
+      - Jacob Sørensen
+      - Peter Kovacs
+      - Chukwuma Akabueze
+    subs:
+      - Magnus Lekven
+      - Tommy Svindal Larsen
+      - Fredrik Gulsvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e781d201dcff6981f347fb9ac6827fb4?page=34
+    date: 2009-09-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -30,10 +76,32 @@ providers:
       - home.score
       - away.score
       - competition.stage
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/scup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e781d201dcff6981f347fb9ac6827fb4?page=34
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-09-25, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"
-    fields: [home.score, away.score, competition.stage]
+    fields:
+      - home.score
+      - away.score
+      - competition.stage
 confidence: probable
 conflicts: []
 tags: []

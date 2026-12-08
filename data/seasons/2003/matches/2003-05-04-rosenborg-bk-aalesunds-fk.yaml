@@ -10,14 +10,59 @@ competition:
 home:
   clubId: rosenborg-bk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 16004
+referee: Per Ivar Staberg
+events:
+  - minute: 30
+    type: goal
+    team: home
+    player: Frode Johnsen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Espen Johnsen
+      - Christer Basma
+      - Erik Hoftun
+      - Vidar Riseth
+      - Janne Saarinen
+      - Frode Johnsen
+      - Fredrik Winsnes
+      - Ørjan Berg
+      - Christer George
+      - Azar Karadas
+      - Harald Martin Brattbakk
+    subs:
+      - Ståle Stensaas
+      - Roar Strand
+  away:
+    starters:
+      - Frank Mathiesen
+      - Bjørn Erik Melland
+      - Amund Skiri
+      - Christian Steen
+      - Øyvind Gjerde
+      - Morten Moldskred
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Erlend Holm
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+    subs:
+      - Marius Aam
+      - Jonny Hansen
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0ab81b58ccd88c72f2dbcf515d5524cb?page=16
+    date: 2003-05-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +76,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/4s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ab81b58ccd88c72f2dbcf515d5524cb?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-05-05, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

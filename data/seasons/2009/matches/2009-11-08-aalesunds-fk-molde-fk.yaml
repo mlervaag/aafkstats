@@ -9,20 +9,130 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 extraTime:
   home: 0
   away: 0
 penaltyShootout:
   home: 5
   away: 4
-neutralVenue: false
-events: []
-externalReports: []
+venueId: ullevaal
+neutralVenue: true
+attendance: 25109
+referee: Kristoffer Helgerud
+events:
+  - minute: 17
+    type: yellow_card
+    team: away
+    player: Magne Hoseth
+  - minute: 27
+    type: yellow_card
+    team: home
+    player: Fredrik Carlsen
+  - minute: 27
+    type: goal
+    team: away
+    player: Mame Biram Diouf
+  - minute: 37
+    type: substitution
+    team: away
+    player: Marcus Andreasson
+    playerOff: Øyvind Gjerde
+  - minute: 40
+    type: yellow_card
+    team: away
+    player: Daniel Berg Hestad
+  - minute: 45
+    type: yellow_card
+    team: home
+    player: Johan Arneng
+  - minute: 51
+    type: red_card
+    team: home
+    player: Fredrik Carlsen
+    note: To gule kort.
+  - minute: 54
+    type: goal
+    team: home
+    player: Glenn Roberts
+  - minute: 60
+    type: substitution
+    team: home
+    player: Pablo Herrera
+    playerOff: Glenn Roberts
+  - minute: 62
+    type: substitution
+    team: away
+    player: Thomas Holm
+    playerOff: Mattias Moström
+  - minute: 90
+    type: substitution
+    team: away
+    player: José Mota
+    playerOff: Magne Hoseth
+  - minute: 96
+    type: goal
+    team: away
+    player: Mame Biram Diouf
+  - minute: 102
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+    playerOff: Diego Silva
+  - minute: 103
+    type: substitution
+    team: home
+    player: Demar Phillips
+    playerOff: Trond Fredriksen
+  - minute: 115
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Amund Skiri
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Fredrik Carlsen
+      - Johan Arneng
+      - Diego Silva
+      - Khari Stephenson
+      - Glenn Roberts
+    subs:
+      - Pablo Herrera
+      - Tor Hogne Aarøy
+      - Demar Phillips
+  away:
+    formation: 4-3-3
+    starters:
+      - Knut Dørum Lillebakk
+      - Kristoffer Paulsen Vatshaug
+      - Christian Steen
+      - Vegard Forren
+      - Øyvind Gjerde
+      - Daniel Berg Hestad
+      - Magne Hoseth
+      - Makhtar Thioune
+      - Mattias Moström
+      - Mame Biram Diouf
+      - Pape Pate Diouf
+    subs:
+      - Marcus Andreasson
+      - Thomas Holm
+      - José Mota
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ab22d006f1661c0dc0a0bbbb2c1653e9?page=28
+    date: 2009-11-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -38,10 +148,30 @@ providers:
       - competition.stage
       - extraTime
       - penaltyShootout
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/fcup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups
+    note: |
+      Mål, pause, bane, tilskuertall og dommer er lest med rsssf-round-stats@1. Kort med minutt, bytter og lagoppstillinger er ført inn for hånd fra samme side. Benken har bare de tre som kom inn; kilden lister ikke de som ble sittende. Kilden skriver «M.B. Diouf» og «Tor Hogne Aaraøy» på de to siste målene og «Amund Robertsen Skiri» i oppstillingen; navnene er ført som Mame Biram Diouf, Tor Hogne Aarøy og Amund Skiri. Kilden oppgir ikke trenere.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab22d006f1661c0dc0a0bbbb2c1653e9?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-11-09, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"
-    fields: [competition.stage]
+    fields:
+      - competition.stage
     note: Rapporten oppgir finalen som Molde–AaFK 6–7; canonical-kampen beholder ordinær score 2–2 og straffesparkkonkurranse 5–4.
 confidence: probable
 conflicts: []

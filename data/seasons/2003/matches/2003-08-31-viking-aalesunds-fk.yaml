@@ -10,14 +10,71 @@ competition:
 home:
   clubId: viking
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 5760
+referee: Stig Rune Krokdal
+events:
+  - minute: 37
+    type: penalty_goal
+    team: home
+    player: André Schei Lindbæk
+  - minute: 43
+    type: goal
+    team: home
+    player: Tom Sanne
+  - minute: 77
+    type: goal
+    team: home
+    player: Erik Nevland
+  - minute: 90
+    type: goal
+    team: home
+    player: Kristian Sørli
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Frode Olsen
+      - Bjørn Dahl
+      - Frode Hansen
+      - Brede Paulsen Hangeland
+      - Thomas Pereira
+      - Tom Sanne
+      - Trygve Nygaard
+      - Bjarte Lunde Aarsheim
+      - Peter Kopteff
+      - Erik Nevland
+      - André Schei Lindbæk
+    subs:
+      - Kristian Sørli
+      - Hannes Sigurdsson
+      - Kjetil Thulin
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Jonny Hansen
+      - Morten Moldskred
+      - Adam Skumawitz
+      - Eirik Hoseth
+    subs:
+      - Nils Ottar Sandø
+      - Fredrik Klock
+      - Frode Fagermo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/66c35ef776590e14c4a4fb30e142d501?page=16
+    date: 2003-09-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +88,24 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/19s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/66c35ef776590e14c4a4fb30e142d501?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-09-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fk-quiz-2008-fd43
     page: "21"

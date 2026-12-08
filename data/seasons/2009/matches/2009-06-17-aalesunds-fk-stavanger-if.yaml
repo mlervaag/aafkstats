@@ -10,14 +10,51 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: stavanger-if
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1178
+referee: Trygve Kjensli
+events:
+  - minute: 50
+    type: goal
+    team: home
+    player: Glenn Roberts
+  - minute: 53
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 62
+    type: own_goal
+    team: away
+    player: Jonatan Tollås Nation
+lineups:
+  home:
+    formation: 4-2-1-3
+    starters:
+      - Andreas Lie
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Johan Arneng
+      - Reinieri Mayorquin
+      - Khari Stephenson
+      - Glenn Roberts
+      - Tor Hogne Aarøy
+      - Peter Kopteff
+    subs:
+      - Trond Fredriksen
+      - Jonathan Parr
+      - Amund Skiri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0e9f1f812a1be30dd1a95ede31d2da13?page=23
+    date: 2009-06-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Cup.html
@@ -31,10 +68,31 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e9f1f812a1be30dd1a95ede31d2da13?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-06-18, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

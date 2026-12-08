@@ -10,14 +10,51 @@ competition:
 home:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 791
+referee: Terje Hauge
+events:
+  - minute: 71
+    type: substitution
+    team: away
+    player: Gunnar Engeseth
+    playerOff: Petter Hagen
+  - minute: 78
+    type: goal
+    team: away
+    player: Sture Fladmark
+  - minute: 80
+    type: substitution
+    team: away
+    player: Frank Dyb-Sandnes
+    playerOff: Frank Austdal
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Helge Bortne
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Tore Brogstad
+      - Rune Sunde
+      - Sture Fladmark
+      - Roger Hauknes
+      - Petter Hagen
+      - Frank Austdal
+      - Ingolf Røren
+    subs:
+      - Gunnar Engeseth
+      - Frank Dyb-Sandnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0ecb32f0869c02c4f9e1626f67d76ef0?page=12
+    date: 1989-07-03
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83052&underside=kamper
@@ -32,6 +69,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99056.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ecb32f0869c02c4f9e1626f67d76ef0?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-07-03, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

@@ -10,14 +10,35 @@ competition:
 home:
   clubId: varegg-fotball-men
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 600
+referee: Dag Tallaksen
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Atle Hellesø
+  - minute: 38
+    type: goal
+    team: home
+    player: Trond Totland
+  - minute: 41
+    type: goal
+    team: home
+    player: Trond Totland
+  - minute: 90
+    type: goal
+    team: away
+    player: Jarle Myking
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2a35ee1fad65356e4a9b1153dc8c7455?page=8
+    date: 1982-08-23
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -32,6 +53,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99090.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2a35ee1fad65356e4a9b1153dc8c7455?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-08-23, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

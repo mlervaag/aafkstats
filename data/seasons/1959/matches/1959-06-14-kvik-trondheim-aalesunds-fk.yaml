@@ -1,0 +1,60 @@
+id: 1959-06-14-kvik-trondheim-aalesunds-fk
+date: 1959-06-14
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1959
+  stage: regular_season
+  round: 2
+home:
+  clubId: kvik-trondheim
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+extraTime:
+  home: 1
+  away: 0
+venueId: lerkendal-stadion
+neutralVenue: false
+attendance: 850
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7f8be8c06689c6f894bc20145f664542?page=5
+    date: 1959-06-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f8be8c06689c6f894bc20145f664542?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - venueId
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 15.6.1959 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 2. runde-kampen mellom Kvik og ÅFK ble spilt på Lerkendal stadion i Trondheim «i går», søndag 14. juni, foran 850 tilskuere. ÅFK scoret først, og Kvik utlignet tre minutter før pause. Det sto 1–1 etter ordinær tid, og Kvik vant 2–1 etter ekstraomganger. Tidens Krav 15.6.1959 s. 2 har resultatet, men ikke dagen. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - extraTime
+    note: Resultatlisten (s. 60) fører Kvik Trondheim–ÅFK 2–1 etter ekstraomganger, borte i NM 1959, 2. runde.

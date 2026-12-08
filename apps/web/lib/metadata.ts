@@ -49,6 +49,9 @@ export function matchDescription(m: MatchMetaInput): string {
   if (!isPlayed(m.status)) {
     if (m.status === "cancelled") return `${m.competition} ${when}. Kampen ble avlyst.`;
     if (m.status === "postponed") return `${m.competition} ${when}. Kampen er utsatt.`;
+    // En avbrutt kamp ligger bak oss. «Ikke spilt ennå» lovet et resultat som
+    // aldri kommer.
+    if (m.status === "abandoned") return `${m.competition} ${when}${where}. Kampen ble avbrutt.`;
     return `${m.competition} ${when}${where}. Kampen er ikke spilt ennå.`;
   }
 
@@ -58,6 +61,29 @@ export function matchDescription(m: MatchMetaInput): string {
 
   const crowd = m.attendance ? ` ${m.attendance} tilskuere.` : "";
   return `${m.homeName} ${m.homeScore}–${m.awayScore} ${m.awayName} i ${m.competition} ${when}${where}.${crowd}`;
+}
+
+export interface PersonTitleInput {
+  name: string;
+  appearances: number;
+  /** Antall verv i klubben. Spillere arkivet bare kjenner fra lagoppstillingene har ingen. */
+  roleCount?: number;
+}
+
+/**
+ * «Trond Fredriksen – 214 kamper for AaFK».
+ *
+ * Tittelen var bare navnet. I Search Console lå personsidene på plass 8–12 for
+ * navnesøk uten å bli klikket på: et navn alene sier ikke hvorfor akkurat denne
+ * siden er verdt å åpne, og mange av navnene deles med andre. Det arkivet vet om
+ * personen, er det som skiller treffet fra de andre.
+ */
+export function personTitle(p: PersonTitleInput): string {
+  if (p.appearances > 0) {
+    return `${p.name} – ${p.appearances} ${p.appearances === 1 ? "kamp" : "kamper"} for AaFK`;
+  }
+  if ((p.roleCount ?? 0) > 0) return `${p.name} – verv i AaFK`;
+  return p.name;
 }
 
 export interface SeasonMetaInput {

@@ -2,6 +2,23 @@ import { z } from "zod";
 import { isoDate, seasonYear, slug } from "./primitives.js";
 
 /** Et kompakt, menneskelesbart resultat i én årsgruppe. */
+/**
+ * En retting av det påstanden sa.
+ *
+ * Når en rad er ført inn med feil resultat, rettes den på stedet og beholder
+ * nummer og ID. Avisløypa kan ha lett etter det gamle resultatet, så det må
+ * stå igjen: ellers ser en gammel hypotese om «1–0» ut som en hypotese om
+ * raden slik den står nå.
+ */
+const sourceResultCorrection = z
+  .object({
+    correctedAt: isoDate,
+    /** Målene slik påstanden førte dem før rettingen, som [AaFK, motstander]. */
+    previousScore: z.tuple([z.number().int().min(0), z.number().int().min(0)]),
+    reason: z.string().min(1).max(500),
+  })
+  .strict();
+
 const sourceResultEntry = z
   .object({
     claimId: z.string().regex(/^srcclaim-[a-f0-9]{32}$/),
@@ -20,9 +37,15 @@ const sourceResultEntry = z
     resultGroupId: slug.optional(),
     matchId: slug.nullable().default(null),
     note: z.string().min(1).optional(),
+    corrections: z.array(sourceResultCorrection).min(1).optional(),
   })
   .strict()
   .superRefine((value, ctx) => {
+    for (const [index, correction] of (value.corrections ?? []).entries()) {
+      if (value.score && correction.previousScore[0] === value.score[0] && correction.previousScore[1] === value.score[1]) {
+        ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["corrections", index, "previousScore"], message: "rettingen fører samme resultat som påstanden har nå" });
+      }
+    }
     if (value.status === "played" && value.score === null) {
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["score"], message: "en spilt kamp må ha resultat" });
     }
@@ -31,16 +54,61 @@ const sourceResultEntry = z
     }
   });
 
+/**
+ * En påstand som er trukket fordi den ikke står i kilden.
+ *
+ * Beslutningsloggene under `data/discovery/` peker på påstander med sesong og
+ * løpenummer. Slettes en påstand og nummeret gis til en ny, peker en gammel
+ * beslutning på noe annet enn den ble tatt om. Derfor blir den trukne
+ * påstanden stående her med nummeret sitt og det den hevdet, og nummeret
+ * brukes aldri igjen. Den regnes ikke med blant kildens resultater.
+ */
+const withdrawnSourceResultEntry = z
+  .object({
+    claimId: z.string().regex(/^srcclaim-[a-f0-9]{32}$/),
+    no: z.number().int().min(1),
+    opponent: z.string().min(1).nullable().default(null),
+    /** Målene slik påstanden førte dem, som [AaFK, motstander]. */
+    score: z.tuple([z.number().int().min(0), z.number().int().min(0)]).nullable().default(null),
+    /** Siden påstanden viste til. */
+    page: z.number().int().min(1).optional(),
+    withdrawnAt: isoDate,
+    reason: z.string().min(1).max(500),
+  })
+  .strict();
+
 const sourceResultSeason = z
   .object({
     year: seasonYear,
     page: z.number().int().min(1),
     results: z.array(sourceResultEntry).min(1),
+    withdrawn: z.array(withdrawnSourceResultEntry).min(1).optional(),
   })
   .strict()
   .superRefine((value, ctx) => {
+    const withdrawn = value.withdrawn ?? [];
+    const retired = new Set<number>();
+    for (const [index, entry] of withdrawn.entries()) {
+      if (retired.has(entry.no)) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["withdrawn", index, "no"], message: `nummer ${entry.no} er trukket to ganger` });
+      retired.add(entry.no);
+    }
+    // Resultatene teller fortløpende og hopper over numrene som er trukket.
+    let expected = 1;
     for (const [index, result] of value.results.entries()) {
-      if (result.no !== index + 1) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["results", index, "no"], message: `forventet ${index + 1}, fant ${result.no}` });
+      while (retired.has(expected)) expected += 1;
+      if (result.no !== expected) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ["results", index, "no"],
+          message: retired.has(result.no) ? `nummer ${result.no} er trukket og kan ikke brukes igjen` : `forventet ${expected}, fant ${result.no}`,
+        });
+      }
+      expected += 1;
+    }
+    // Et trukket nummer må ha vært i bruk: det kan ikke ligge utenfor rekka.
+    const total = value.results.length + withdrawn.length;
+    for (const [index, entry] of withdrawn.entries()) {
+      if (entry.no > total) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["withdrawn", index, "no"], message: `nummer ${entry.no} ligger utenfor rekka på ${total}` });
     }
   });
 
@@ -63,6 +131,16 @@ export const sourceResultCollection = z
         }
         claimIds.add(result.claimId);
       }
+      for (const [wIdx, entry] of (season.withdrawn ?? []).entries()) {
+        if (claimIds.has(entry.claimId)) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            path: ["seasons", index, "withdrawn", wIdx, "claimId"],
+            message: `duplikat claimId «${entry.claimId}» innen kilde`,
+          });
+        }
+        claimIds.add(entry.claimId);
+      }
     }
   });
 
@@ -77,6 +155,8 @@ export interface SourceResult {
   replay: boolean; extraTime: boolean; round: number | null;
   resultGroupId?: string;
   matchId: string | null; note?: string;
+  /** Det påstanden sa før den ble rettet, nyeste sist. */
+  corrections?: { correctedAt: string; aafkGoals: number; opponentGoals: number; reason: string }[];
 }
 
 /** Flat form for database og visning. ID-en er stabil innen kilde og sesong, mens claimId er globalt stabil identitet. */
@@ -98,8 +178,36 @@ export function flattenSourceResults(collection: SourceResultCollection): Source
       matchId: result.matchId,
       ...(result.resultGroupId === undefined ? {} : { resultGroupId: result.resultGroupId }),
       ...(result.note === undefined ? {} : { note: result.note }),
+      ...(result.corrections === undefined ? {} : {
+        corrections: result.corrections.map((correction) => ({
+          correctedAt: correction.correctedAt,
+          aafkGoals: correction.previousScore[0], opponentGoals: correction.previousScore[1],
+          reason: correction.reason,
+        })),
+      }),
     };
   }));
+}
+
+export interface WithdrawnSourceResult {
+  id: string; claimId: string; sourceId: string; season: number; no: number;
+  page?: number;
+  opponent: string | null;
+  aafkGoals: number | null; opponentGoals: number | null;
+  withdrawnAt: string; reason: string;
+}
+
+/** De trukne påstandene i en kilde, i samme flate form som resultatene. */
+export function flattenWithdrawnSourceResults(collection: SourceResultCollection): WithdrawnSourceResult[] {
+  return collection.seasons.flatMap((season) => (season.withdrawn ?? []).map((entry) => ({
+    id: `${season.year}-${String(entry.no).padStart(3, "0")}`,
+    claimId: entry.claimId,
+    sourceId: collection.sourceId, season: season.year, no: entry.no,
+    ...(entry.page === undefined ? {} : { page: entry.page }),
+    opponent: entry.opponent,
+    aafkGoals: entry.score?.[0] ?? null, opponentGoals: entry.score?.[1] ?? null,
+    withdrawnAt: entry.withdrawnAt, reason: entry.reason,
+  })));
 }
 
 export function sourceResultPath(sourceId: string): string {

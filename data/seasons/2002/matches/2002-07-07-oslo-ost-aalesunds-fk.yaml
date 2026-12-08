@@ -10,14 +10,63 @@ competition:
 home:
   clubId: oslo-ost
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 450
+referee: Kristoffer Helgerud
+events:
+  - minute: 66
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 70
+    type: goal
+    team: home
+    player: Christen Seeberg
+  - minute: 80
+    type: goal
+    team: away
+    player: Paulo dos Santos
+lineups:
+  home:
+    starters:
+      - Espen Isaksen
+      - Jo Andreas Gundersen
+      - Ratib Lekhal
+      - Tom Reidar Haraldsen
+      - Finn Georg Tomulevski
+      - Christian Seeberg
+      - Ståle Andersen
+      - Christian Petersen
+      - Michael Vadseth
+      - Kenneth Kvalheim
+      - Espen Grina
+    subs:
+      - Daniel Kanstad
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Jonny Hansen
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Paulo dos Santos
+      - Øystein Esjeholm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9c3a79761601b1f6039a2bd048b45b99?page=15
+    date: 2002-07-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +80,24 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fbbeab331b156b1e6379e9ed6aaed17f?page=28
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-07-08, side 29. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c3a79761601b1f6039a2bd048b45b99?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-07-08, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

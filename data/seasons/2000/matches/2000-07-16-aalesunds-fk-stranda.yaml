@@ -10,14 +10,33 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: stranda
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 547
+referee: Ole Bjørn Moen
+events:
+  - minute: 71
+    type: goal
+    team: home
+    player: Ole Johnny Ødegaard
+  - minute: 85
+    type: goal
+    team: home
+    player: Glenn Hartmann
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: home
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0155dee42ea6a41f3de46db02c57e3d9?page=16
+    date: 2000-07-17
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +51,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206070.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0155dee42ea6a41f3de46db02c57e3d9?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-07-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

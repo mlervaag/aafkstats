@@ -1,4 +1,4 @@
-import { flattenSourceResults, type SourceResultCollection } from "./source-result.js";
+import { flattenSourceResults, flattenWithdrawnSourceResults, type SourceResultCollection } from "./source-result.js";
 import type { VerificationCase } from "./verification-case.js";
 
 /**
@@ -59,6 +59,7 @@ function scoreText(aafk: number | null, opponent: number | null): string {
 
 export function auditCommunityCases(input: CommunityCaseAuditInput): CommunityCaseFinding[] {
   const index = claimIndex(input.sourceResults);
+  const withdrawn = new Set(input.sourceResults.flatMap((collection) => flattenWithdrawnSourceResults(collection).map((entry) => `${collection.sourceId}|${entry.id}`)));
   const findings: CommunityCaseFinding[] = [];
 
   for (const item of input.verificationCases) {
@@ -71,7 +72,14 @@ export function auditCommunityCases(input: CommunityCaseAuditInput): CommunityCa
     const checkClaim = (snapshot: ClaimSnapshot, path: string, options: { canonicalIsBlocking: boolean }) => {
       const current = index.get(claimKey(snapshot.sourceId, snapshot.year, snapshot.no));
       if (!current) {
-        add(path, "missing_claim", `kilderesultat ${snapshot.year}-${snapshot.no} finnes ikke lenger i ${snapshot.sourceId}`);
+        const key = claimKey(snapshot.sourceId, snapshot.year, snapshot.no);
+        add(
+          path,
+          "missing_claim",
+          withdrawn.has(key)
+            ? `kilderesultat ${snapshot.year}-${snapshot.no} er trukket fra ${snapshot.sourceId}: påstanden står ikke i kilden`
+            : `kilderesultat ${snapshot.year}-${snapshot.no} finnes ikke lenger i ${snapshot.sourceId}`,
+        );
         return;
       }
       if (

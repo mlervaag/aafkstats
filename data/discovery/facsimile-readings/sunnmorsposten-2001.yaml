@@ -1,0 +1,869 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 2001.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+# Karakterene avisa gir spillerne er en vurdering og føres ikke.
+# Føres inn i kampfilene med: pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2001.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  Hermann Ekeberg: Herman Ekeberg
+  Nils Ottar Sando: Nils Ottar Sandø
+  Nils Ottar Sanø: Nils Ottar Sandø
+  Ole Johnny Ødegård: Ole Johnny Ødegaard
+  Joachim Austnes: Joakim Austnes
+  Frode Fagernes: Frode Fagermo
+  Bjørn Erik Meland: Bjørn Erik Melland
+  Eirik Hoset: Eirik Hoseth
+  Paolo dos Santos: Paulo dos Santos
+readings:
+  - matchId: 2001-04-22-sandefjord-aalesunds-fk
+    issueId: "7c00a6d29ac947da5a0eb10a8ec11c22"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010423_119_94_1
+    issued: 2001-04-23
+    page: 21
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Storstadion
+    attendance: 1143
+    referee: Thor Håversen
+    refereeClub: Våg
+    events:
+      - { minute: 7, type: goal, team: home, player: Fredrik Thorsen }
+      - { minute: 15, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 38, type: goal, team: home, player: Fredrik Thorsen }
+      - { type: goal, team: away, player: Erling Ytterland }
+      - { minute: 69, type: goal, team: away, player: Amund Skiri }
+      - { minute: 75, type: penalty_goal, team: home, player: Tom Roger Ellefsen }
+      - { type: yellow_card, team: home, player: Tom Richard Skuggedal }
+      - { type: yellow_card, team: home, player: Thomas Eftedal }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Frode Fagermo, Bjørn Erik Melland, Paulo dos Santos, Erling Ytterland, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 74, replaced: Frode Fagermo }
+          - { player: Joakim Austnes, minute: 74, replaced: Tor Hogne Aarøy }
+    note: Målet til 2–2 står uten minutt i faktaboksen.
+  - matchId: 2001-04-29-aalesunds-fk-l-f-honefoss
+    issueId: "975670d7344fbbdedf270c44f233ffb5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010430_119_99_1
+    issued: 2001-04-30
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 1389
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 24, type: goal, team: away, player: Mikael Edvardson }
+      - { minute: 39, type: goal, team: home, player: Nils Ottar Sando }
+      - { type: yellow_card, team: home, player: Paolo dos Santos }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Christer Ellefsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Johnny Vattøy, Øyvind Gjerde, Frode Fagermo, Bjørn Erik Melland, Paolo dos Santos, Erling Ytterland, Nils Ottar Sando, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Trond Fredriksen, minute: 50, replaced: Johnny Vattøy }
+          - { player: Joakim Austnes, minute: 88, replaced: Nils Ottar Sando }
+  - matchId: 2001-05-09-aalesunds-fk-spjelkavik
+    issueId: "0276844e711bd81fec3958bb597e1632"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010510_119_107_1
+    issued: 2001-05-10
+    page: 23
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 300
+    referee: Svein Inge Wiken
+    refereeClub: Kolstad
+    events:
+      - { minute: 18, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: penalty_goal, team: home, player: Frode Fagermo }
+      - { minute: 60, type: goal, team: home, player: Amund Skiri }
+      - { minute: 68, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 85, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Helge Kolseth }
+      - { type: yellow_card, team: away, player: Geir Anders Kirkholm }
+      - { type: yellow_card, team: away, player: Trond Skaug Pettersen }
+      - { type: yellow_card, team: away, player: Bjørnar Dalseth }
+      - { type: yellow_card, team: away, player: Alexander Håskjold }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Joachim Austnes, Tor Hogne Aarøy, Nils Ottar Sanø]
+        substitutes:
+          - { player: Hans Jørgen Andersen, minute: 45, replaced: Nils Ottar Sanø }
+          - { player: Fredrik Klock, minute: 59, replaced: Bjørn Erik Melland }
+          - { player: Bjørnar Hoel, minute: 70, replaced: Frank Mathiesen }
+      - team: away
+        starters: [Helge Kolseth, Børge Larsen, Geir Anders Kirkholm, Trond Skaug Pettersen, Rolf Marius Stuen Wiik, Frank Abelseth, Jan-Ove Lange, Bjørnar Dalseth, Lennart Sjøholt, Yngve Steffensen, Alexander Håskjold]
+        substitutes:
+          - { player: Erik Drabløs Pettersen, minute: 58, replaced: Yngve Steffensen }
+          - { player: Bjørn Erik Jørgensen, minute: 70, replaced: Geir Anders Kirkholm }
+    note: Straffemålet til 2–0 står uten minutt i faktaboksen.
+  - matchId: 2001-05-24-fk-haugesund-aalesunds-fk
+    issueId: "40b191ce80e42cd64822816dfccf9e10"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010525_119_118_1
+    issued: 2001-05-25
+    page: 23
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 3, away: 1 }
+    venue: Haugesund stadion
+    attendance: 2272
+    referee: Knut Ole Myrberg
+    refereeClub: Tjøme
+    events:
+      - { minute: 8, type: goal, team: home, player: Jostein Grindhaug }
+      - { minute: 13, type: goal, team: away, player: Nils Ottar Sando }
+      - { minute: 31, type: goal, team: home, player: Tarje Nordstrand Jacobsen }
+      - { minute: 44, type: goal, team: home, player: Arild Andersen }
+      - { minute: 54, type: goal, team: home, player: Bala Garba }
+      - { minute: 72, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 79, type: goal, team: home, player: Tarje Nordstrand Jacobsen }
+      - { minute: 85, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: home, player: Kenneth Høie }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Joakim Austnes, Tor Hogne Aarøy, Nils Ottar Sando]
+        substitutes:
+          - { player: Hans Jørgen Andersen, minute: 60, replaced: Joakim Austnes }
+          - { player: Erlend Holm, minute: 85, replaced: Paulo dos Santos }
+          - { player: Fredrik Klock, minute: 88, replaced: Nils Ottar Sando }
+  - matchId: 2001-05-27-aalesunds-fk-raufoss-il
+    issueId: "20a4a144746f09a36939d1851ad94519"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010528_119_120_1
+    issued: 2001-05-28
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 571
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 51, type: goal, team: away, player: Marino Rahmberg }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Marino Rahmberg }
+      - { type: yellow_card, team: away, player: Mikael Öhrman }
+      - { type: yellow_card, team: away, player: Kai Erik Moen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Paulo dos Santos, Trond Fredriksen, Erling Ytterland, Tor Hogne Aarøy, Nils Ottar Sando]
+        substitutes:
+          - { player: Hans Jørgen Andersen, minute: 46, replaced: Nils Ottar Sando }
+          - { player: Eirik Hoseth, minute: 58, replaced: Tor Hogne Aarøy }
+          - { player: Erlend Holm, minute: 74, replaced: Paulo dos Santos }
+  - matchId: 2001-06-17-skeid-aalesunds-fk
+    issueId: "9ed3f4b81126a5ab8709bf0a6d65fda9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010618_119_137_1
+    issued: 2001-06-18
+    page: 18
+    printed: { home: 0, away: 0 }
+    venue: Voldsløkka matchbane
+    attendance: 435
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { type: yellow_card, team: home, player: Ronny Løvlien }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erling Ytterland, Nils Ottar Sandø, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Joakim Austnes, minute: 80, replaced: Paulo dos Santos }
+          - { player: Eirik Hoset, minute: 86, replaced: Erling Ytterland }
+          - { player: Tor Hogne Aarøy, minute: 89, replaced: Nils Ottar Sandø }
+    note: Faktaboksen oppgir ikke pauseresultat.
+  - matchId: 2001-06-20-aalesunds-fk-forde
+    issueId: "2caeab31f560833595bb4b691eae9098"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010621_119_140_1
+    issued: 2001-06-21
+    page: 26
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 400
+    referee: Tor Ove Myrseth
+    refereeClub: Hundeidvik
+    events:
+      - { minute: 52, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Kai Vidar Nygård }
+      - { type: yellow_card, team: away, player: Tore Evensen }
+      - { type: yellow_card, team: away, player: Trond Hjelle }
+      - { type: yellow_card, team: away, player: Thomas Fraas }
+      - { type: yellow_card, team: away, player: Kjetil Bolsø }
+      - { type: yellow_card, team: away, player: Terje Sørbø }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Bjørn Erik Melland, Amund Skiri, Øyvind Gjerde, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Erling Ytterland, Hans Jørgen Andersen, Nils Ottar Sandø]
+        substitutes:
+          - { player: Joakim Austnes, minute: 66, replaced: Paulo dos Santos }
+  - matchId: 2001-06-24-aalesunds-fk-orn-horten
+    issueId: "4381e3e991f17efba63543867fdf6f60"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010625_119_143_1
+    issued: 2001-06-25
+    page: 17
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 880
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 8, type: goal, team: home, player: Øyvind Gjerde }
+      - { minute: 13, type: goal, team: home, player: Nils Ottar Sando }
+      - { minute: 51, type: goal, team: home, player: Nils Ottar Sando }
+      - { minute: 87, type: goal, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Tony Kirkhaug }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Erling Ytterland, Hans Jørgen Andersen, Nils Ottar Sando]
+        substitutes:
+          - { player: Joakim Austnes, minute: 69, replaced: Erling Ytterland }
+          - { player: Eirik Hoseth, minute: 83, replaced: Hans Jørgen Andersen }
+          - { player: Ole Johnny Ødegaard, minute: 86, replaced: Øyvind Gjerde }
+    note: Laguttaket står i spillerbørsen på samme side, ikke i faktaboksen.
+  - matchId: 2001-06-27-start-aalesunds-fk
+    issueId: "ead2f4bf52ea6711721bee4ba14861b1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010628_119_146_1
+    issued: 2001-06-28
+    page: 21
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kristiansand stadion
+    attendance: 1687
+    referee: Frode Lindboe
+    refereeClub: Randaberg
+    events:
+      - { minute: 101, type: goal, team: home, player: Andreas Ottosson }
+      - { minute: 118, type: goal, team: home, player: Andreas Ottosson }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: home, player: Tom Berhus }
+      - { type: yellow_card, team: home, player: Valdo Nyabaro }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Frank Mathiesen, Herman Ekeberg, Bjørn Erik Melland, Amund Skiri, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erling Ytterland, Hans Jørgen Andersen, Nils Ottar Sandø]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 82, replaced: Hans Jørgen Andersen }
+          - { player: Joakim Austnes, minute: 83, replaced: Nils Ottar Sandø }
+          - { player: Eirik Hoseth, minute: 95, replaced: Paulo dos Santos }
+    note: Avgjort etter ekstraomganger, 0–0 etter ordinær tid.
+  - matchId: 2001-07-22-aalesunds-fk-hamarkameratene
+    issueId: "7a7f8e0067bea98a40ae1d240c8af1f8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010723_119_167_1
+    issued: 2001-07-23
+    page: 7
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 1175
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 16, type: goal, team: home, player: Amund Skiri }
+      - { minute: 23, type: goal, team: away, player: Atle Maurud }
+      - { minute: 35, type: goal, team: away, player: Per Arne Gjerdalen }
+      - { minute: 68, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 69, type: goal, team: away, player: Daniel Novak }
+      - { minute: 90, type: goal, team: away, player: Atle Maurud }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Per Johansson }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Fredrik Klock, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Joakim Austnes, Nils Ottar Sandø, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Erling Ytterland, minute: 75, replaced: Joakim Austnes }
+          - { player: Tor Hogne Aarøy, minute: 76, replaced: Paulo dos Santos }
+          - { player: Eirik Hoseth, minute: 84, replaced: Hans Jørgen Andersen }
+  - matchId: 2001-08-19-aalesunds-fk-hodd
+    issueId: "d43d8688a9b034e839fb6516d8225aed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010820_119_191_1
+    issued: 2001-08-20
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1941
+    referee: Jonny Ditlefsen
+    refereeClub: Mo IL
+    note: Dommeren står som «Johnny Ditlevsen» i faktaboksen; arkivet og SMP ellers skriver Jonny Ditlefsen.
+    events:
+      - { minute: 34, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 55, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 64, type: goal, team: away, player: André Nevstad }
+      - { type: yellow_card, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Eirik Hoseth }
+      - { type: yellow_card, team: away, player: Bjørn Bakken }
+      - { type: yellow_card, team: away, player: Rune Frantsen }
+      - { type: yellow_card, team: away, player: Stig Haugland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Paulo dos Santos, Frode Fagermo, Trond Fredriksen, Erling Ytterland, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Joakim Austnes, minute: 66, replaced: Erling Ytterland }
+          - { player: Ole Johnny Ødegaard, minute: 76, replaced: Hermann Ekeberg }
+          - { player: Fredrik Klock, minute: 90, replaced: Paulo dos Santos }
+  - matchId: 2001-09-02-aalesunds-fk-fk-haugesund
+    issueId: "b6bd364603b50098ddff2b149a9622be"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010903_119_203_1
+    issued: 2001-09-03
+    page: 17
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 874
+    referee: Kjetil Sælen
+    refereeClub: Bjørnar
+    events:
+      - { minute: 7, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 9, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 54, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 60, type: goal, team: home, player: Øyvind Gjerde }
+      - { minute: 76, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 83, type: goal, team: home, player: Nils Ottar Sando }
+      - { minute: 86, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 71, type: second_yellow_card, team: away, player: Hans Berggren }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Hans Berggren }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Johnny Vattøy, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erlend Holm, Eirik Hoseth, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Hans Jørgen Andersen, minute: 58, replaced: Tor Hogne Aarøy }
+          - { player: Nils Ottar Sando, minute: 64, replaced: Eirik Hoseth }
+          - { player: Ole Johnny Ødegård, minute: 77, replaced: Øyvind Gjerde }
+  - matchId: 2001-09-09-raufoss-il-aalesunds-fk
+    issueId: "d330b1e99af54f323a647ea92379004a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010910_119_209_1
+    issued: 2001-09-10
+    page: 18
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Raufoss stadion
+    attendance: 389
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 31, type: penalty_goal, team: home, player: John Anders Bjørkøy }
+      - { minute: 63, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 68, type: goal, team: home, player: Mikael Øhrman }
+      - { minute: 75, type: own_goal, team: home }
+      - { type: yellow_card, team: home, player: Mikael Øhrman }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    note: Selvmålet til 3–1 står på Johnny Vattøy i faktaboksen.
+  - matchId: 2001-10-07-orn-horten-aalesunds-fk
+    issueId: "57e56683f01f413457abd14b5202189a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20011008_119_233_1
+    issued: 2001-10-08
+    page: 19
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 3 }
+    venue: Lystlunden stadion
+    attendance: 344
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 8, type: goal, team: away, player: Paolo dos Santos }
+      - { minute: 12, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 36, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 43, type: penalty_goal, team: home, player: Mohammed Idris }
+      - { minute: 86, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Jan Dale }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: away, player: Paolo dos Santos }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+  - matchId: 2001-10-28-hamarkameratene-aalesunds-fk
+    issueId: "18ccb89f168191d74faf3de2639dd3b5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20011029_119_251_1
+    issued: 2001-10-29
+    page: 16
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Briskeby stadion
+    attendance: 2394
+    referee: Jonny Ditlefsen
+    refereeClub: Mo IL
+    events:
+      - { minute: 14, type: goal, team: home, player: Sveinung Fjeldstad }
+      - { minute: 70, type: goal, team: home, player: Per Johansson }
+      - { minute: 88, type: goal, team: home, player: Stig K. Haaland }
+      - { type: yellow_card, team: home, player: Felix Ademola }
+      - { type: yellow_card, team: home, player: Mads Brannstorph }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Johnny Vattøy, Bjørn Erik Melland, Erling Ytterland, Trond Fredriksen, Frode Fagermo, Joakim Austnes, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Paulo dos Santos, minute: 63, replaced: Hans Jørgen Andersen }
+          - { player: Nils Ottar Sandø, minute: 69, replaced: Trond Fredriksen }
+          - { player: Ole Johnny Ødegaard, minute: 86, replaced: Joakim Austnes }
+  - matchId: 2001-05-06-tromsdalen-aalesunds-fk
+    issueId: "0770dc15cda8a3b291b02a23c51e015d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010507_119_104_1
+    issued: 2001-05-07
+    page: 16
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 422
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 44, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 53, type: goal, team: home, player: Håvard Karlsen }
+      - { type: yellow_card, team: home, player: Henrik Hannu }
+      - { type: yellow_card, team: home, player: Håvard Karlsen }
+      - { type: yellow_card, team: home, player: Håvard Ottesen }
+      - { type: yellow_card, team: away, player: Øyvind Gjerde }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erling Ytterland, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Joakim Austnes, minute: 75, replaced: Erling Ytterland }
+          - { player: Hans Jørgen Andersen, minute: 75, replaced: Nils Ottar Sandø }
+          - { player: Erlend Holm, minute: 89, replaced: Paulo dos Santos }
+  - matchId: 2001-05-16-hodd-aalesunds-fk
+    issueId: "4983cfeb31dd8f9c9b2f14e6aad45678"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010518_119_113_1
+    issued: 2001-05-18
+    page: 20
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 1301
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 36, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 60, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 61, type: goal, team: home, player: Harald Aasland Riise }
+      - { type: yellow_card, team: home, player: Lars Ivar Moldskred }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        starters: [Lars Ivar Moldskred, Cato Eiksund Rogne, Sindre Eid, Geir Televik, Jan Egil Tryggestad, Bjørn Bakken, Morten Moldskred, Tommy Sylte, André Nevstad, André Skotheim, Harald Aasland Riise]
+        substitutes:
+          - { player: Dag Roar Ørsal, minute: 21, replaced: Cato Eiksund Rogne }
+          - { player: Mads André Værnes, minute: 84, replaced: Dag Roar Ørsal }
+          - { player: Stig Haugland, minute: 90, replaced: Geir Televik }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erling Ytterland, Tor Hogne Aarøy, Nils Ottar Sando]
+        substitutes:
+          - { player: Hans Jørgen Andersen, minute: 77, replaced: Erling Ytterland }
+          - { player: Joakim Austnes, minute: 86, replaced: Nils Ottar Sando }
+          - { player: Fredrik Klock, minute: 90, replaced: Paulo dos Santos }
+  - matchId: 2001-05-20-aalesunds-fk-valerenga
+    issueId: "c16b64906b8aee5458aa3f1d702f906b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010521_119_115_1
+    issued: 2001-05-21
+    page: 19
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 2927
+    referee: Ole Kamben
+    refereeClub: Bamble
+    events:
+      - { minute: 4, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 27, type: goal, team: away, player: Steffen Karl }
+      - { minute: 62, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 63, type: goal, team: away, player: Åsmund Bjørkan }
+      - { minute: 66, type: red_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Freddy dos Santos }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erling Ytterland, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Hans Jørgen Andersen, minute: 79, replaced: Nils Ottar Sandø }
+  - matchId: 2001-06-04-kongsvinger-aalesunds-fk
+    issueId: "e4bbb5a2cb798145a0b4ea07fe394ff4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010605_119_126_1
+    issued: 2001-06-05
+    page: 18
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Gjemselund
+    attendance: 1263
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 16, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 28, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 45, type: goal, team: home, player: Harald Stormoen }
+      - { minute: 59, type: goal, team: home, player: Jørn Karlsrud }
+      - { type: yellow_card, team: home, player: Jørn Karlsrud }
+      - { type: yellow_card, team: away, player: Frode Fagermo }
+    lineups:
+      - team: away
+        starters: [Bjørnar Hoel, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Erling Ytterland, Paulo dos Santos, Frode Fagermo, Hans Jørgen Andersen, Erlend Holm, Nils Ottar Sandø]
+        substitutes:
+          - { player: Fredrik Klock, minute: 52 }
+          - { player: Tor Hogne Aarøy, minute: 65, replaced: Paulo dos Santos }
+          - { player: Joakim Austnes, minute: 73, replaced: Erlend Holm }
+    note: Spillerbørsen sier ikke hvem Fredrik Klock erstattet i 52. minutt.
+  - matchId: 2001-06-10-aalesunds-fk-kjelsas
+    issueId: "55e65ae14b32e8d216f4a04a66f73dcb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010611_119_131_1
+    issued: 2001-06-11
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: SIF stadion
+    attendance: 703
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 16, type: goal, team: away, player: Fredrik Henriksen }
+      - { minute: 40, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 51, type: goal, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+    lineups:
+      - team: home
+        starters: [Bjørnar Hoel, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erling Ytterland, Nils Ottar Sandø, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Joakim Austnes, minute: 73, replaced: Nils Ottar Sandø }
+          - { player: Erlend Holm, minute: 89, replaced: Paulo dos Santos }
+  - matchId: 2001-07-01-aalesunds-fk-start
+    issueId: "aa53658a333f29c2009173366a7c47cc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010702_119_149_1
+    issued: 2001-07-02
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 764
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 55, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 90, type: goal, team: away, player: Andreas Ottosson }
+      - { type: yellow_card, team: home, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Roger Risholt }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Bjørn Erik Melland, Amund Skiri, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erling Ytterland, Hans Jørgen Andersen, Nils Ottar Sandø]
+        substitutes:
+          - { player: Joakim Austnes, minute: 76, replaced: Nils Ottar Sandø }
+          - { player: Tor Hogne Aarøy, minute: 87, replaced: Hans Jørgen Andersen }
+          - { player: Johnny Vattøy, minute: 90, replaced: Paulo dos Santos }
+  - matchId: 2001-07-15-byasen-aalesunds-fk
+    issueId: "6827765bb0ee80301be34843d6183fc7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010716_119_161_1
+    issued: 2001-07-16
+    page: 7
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Dalgård gressbane
+    attendance: 120
+    referee: Børre Kristensen
+    refereeClub: Vestfossen
+    events:
+      - { minute: 10, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 14, type: penalty_goal, team: home, player: Terje Bye }
+      - { minute: 40, type: goal, team: away, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Ole Johan Singsdal }
+      - { type: yellow_card, team: home, player: Tom Eskil Grande }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { type: second_yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Nils Ottar Sandø, Hans Jørgen Andersen, Erling Ytterland]
+        substitutes:
+          - { player: Joakim Austnes, minute: 62, replaced: Nils Ottar Sandø }
+          - { player: Tor Hogne Aarøy, minute: 80, replaced: Erling Ytterland }
+  - matchId: 2001-07-29-aalesunds-fk-sandefjord
+    issueId: "3f9c1fc64b9fa3f1906e1827d302ef50"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010730_119_173_1
+    issued: 2001-07-30
+    page: 15
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 612
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 2, type: goal, team: away, player: Fredrik Thorsen }
+      - { minute: 39, type: goal, team: away, player: Tom Helge Jacobsen }
+      - { minute: 53, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 60, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 76, type: goal, team: home, player: Øyvind Gjerde }
+      - { minute: 87, type: penalty_goal, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: away, player: Tom Richard Skuggedal }
+      - { type: yellow_card, team: away, player: Fredrik Thorsen }
+      - { type: yellow_card, team: away, player: Tom Helge Jacobsen }
+      - { type: yellow_card, team: away, player: Erik Biseth }
+      - { type: yellow_card, team: away, player: Andreas Thomsson }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Joakim Austnes, Nils Ottar Sando, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 68, replaced: Nils Ottar Sando }
+  - matchId: 2001-08-01-l-f-honefoss-aalesunds-fk
+    issueId: "ae3db30aa31f35f75cd231326627d567"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010802_119_176_1
+    issued: 2001-08-02
+    page: 21
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Hønefoss idrettspark
+    attendance: 1130
+    referee: Frank Vik
+    refereeClub: Begby
+    events:
+      - { minute: 10, type: goal, team: home, player: Garret Kusch }
+      - { minute: 89, type: goal, team: home, player: Espen Horsrud }
+      - { minute: 90, stoppage: 4, printedMinute: "90+4", type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Are Pilskog }
+      - { type: yellow_card, team: home, player: Christer Ellefsen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Joakim Austnes, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Hans Jørgen Andersen, Nils Ottar Sando]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 60 }
+          - { player: Erling Ytterland, minute: 66, replaced: Joakim Austnes }
+          - { player: Ole Johnny Ødegaard, minute: 85, replaced: Øyvind Gjerde }
+    note: Spillerbørsen sier ikke hvem Tor Hogne Aarøy erstattet i 60. minutt.
+  - matchId: 2001-08-05-aalesunds-fk-tromsdalen
+    issueId: "2d4d1e044c497b7ea1e2c5b9840cd7a0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010806_119_179_1
+    issued: 2001-08-06
+    page: 15
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1096
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 27, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 69, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 73, type: goal, team: away, player: Aslak Sokki }
+      - { minute: 78, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 88, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Tom Erik Richardsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erling Ytterland, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Nils Ottar Sando, minute: 89, replaced: Hans Jørgen Andersen }
+          - { player: Eirik Hoseth, minute: 90, replaced: Tor Hogne Aarøy }
+  - matchId: 2001-08-12-mandalskameratene-aalesunds-fk
+    issueId: "4de094c40bac6e4101c16564c2d705eb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010813_119_185_1
+    issued: 2001-08-13
+    page: 15
+    printed: { home: 6, away: 3 }
+    venue: Idrettsparken
+    attendance: 1379
+    referee: Erik Sannerholt
+    refereeClub: Skotfoss
+    events:
+      - { minute: 28, type: goal, team: home, player: Erlend Falkgjerdet }
+      - { minute: 45, type: goal, team: home, player: Tor Olve Fagnastøl }
+      - { minute: 55, type: goal, team: away, player: Øyvind Gjerde }
+      - { minute: 70, type: goal, team: home, player: Tom Sagebakken }
+      - { minute: 73, type: goal, team: home, player: Tom Henning Hamre }
+      - { minute: 75, type: goal, team: home, player: Atle Roar Håland }
+      - { minute: 85, type: goal, team: home, player: Tor Olve Fagnastøl }
+      - { minute: 86, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 90, type: goal, team: away, player: Eirik Hoseth }
+      - { type: yellow_card, team: home, player: Frode Fugelsnes }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Bjørn Erik Melland, Amund Skiri, Øyvind Gjerde, Frode Fagermo, Trond Fredriksen, Paulo dos Santos, Erling Ytterland, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Joakim Austnes, minute: 77, replaced: Trond Fredriksen }
+          - { player: Eirik Hoseth, minute: 77, replaced: Hans Jørgen Andersen }
+          - { player: Fredrik Klock, minute: 83, replaced: Erling Ytterland }
+    note: Faktaboksen trykker pausen som 2–1, men målrekka gir 2–0 (Gjerde scoret i 55. minutt). Pausen er derfor ikke ført herfra.
+  - matchId: 2001-05-13-aalesunds-fk-mandalskameratene
+    issueId: "140dff057ecbbca50b5609bbaf978d51"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010514_119_110_1
+    issued: 2001-05-14
+    page: 19
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    attendance: 991
+    referee: Bjørn Gunnar Sælen
+    refereeClub: Bjørnar
+    events:
+      - { minute: 15, type: goal, team: away, player: Pål Kristian Økland }
+      - { type: yellow_card, team: away, player: Tor Olve Fagnastøl }
+      - { type: yellow_card, team: away, player: Ove Rugland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Joakim Austnes, Frode Fagermo, Trond Fredriksen, Erling Ytterland, Paulo dos Santos, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 46 }
+          - { player: Nils Ottar Sandø, minute: 73, replaced: Erling Ytterland }
+          - { player: Fredrik Klock, minute: 90, replaced: Hans Jørgen Andersen }
+    note: Spillerbørsen sier ikke hvem Tor Hogne Aarøy erstattet ved pause.
+  - matchId: 2001-08-27-valerenga-aalesunds-fk
+    issueId: "a415438b45a0b21cf55128177ff22262"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010828_119_198_1
+    issued: 2001-08-28
+    page: 20
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 3917
+    referee: Stig Are Sørensen
+    refereeClub: Ulfstind
+    events:
+      - { minute: 28, type: goal, team: home, player: Knut Haavel Heiaas }
+      - { minute: 61, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 86, type: goal, team: home, player: Aasmund Bjørkan }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Amund Skiri, Bjørn Erik Melland, Øyvind Gjerde, Paulo dos Santos, Frode Fagermo, Erling Ytterland, Erlend Holm, Eirik Hoseth, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Joakim Austnes, minute: 90, replaced: Erling Ytterland }
+          - { player: Nils Ottar Sandø, minute: 90, replaced: Hans Jørgen Andersen }
+  - matchId: 2001-09-16-aalesunds-fk-kongsvinger
+    issueId: "282c3fd8650288b41c728f269530430a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010917_119_215_1
+    issued: 2001-09-17
+    page: 17
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 932
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 25, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 30, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 63, type: goal, team: away, player: Odd Harald Konterud }
+      - { minute: 82, type: goal, team: home, player: Amund Skiri }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erling Ytterland, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Bjørnar Hoel, minute: 46, replaced: Frank Mathiesen }
+          - { player: Bjørn Erik Melland, minute: 83, replaced: Hans Jørgen Andersen }
+          - { player: Nils Ottar Sando, minute: 87, replaced: Tor Hogne Aarøy }
+  - matchId: 2001-09-23-kjelsas-aalesunds-fk
+    issueId: "449ff7c2c4751511a6049232508a6f5c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20010924_119_221_1
+    issued: 2001-09-24
+    page: 18
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Grefsen stadion
+    attendance: 341
+    referee: Børre Kristensen
+    refereeClub: Vestfossen
+    events:
+      - { minute: 31, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 68, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 85, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 90, type: goal, team: home, player: Stian Theting }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Øyvind Gjerde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Ole Johnny Ødegaard, Amund Skiri, Bjørn Erik Meland, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erling Ytterland, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 64, replaced: Paulo dos Santos }
+          - { player: Johnny Vattøy, minute: 70, replaced: Erling Ytterland }
+          - { player: Joakim Austnes, minute: 90, replaced: Hans Jørgen Andersen }
+  - matchId: 2001-09-30-aalesunds-fk-skeid
+    issueId: "b78ca378d0335720e89b959ba702a5ff"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20011001_119_227_1
+    issued: 2001-10-01
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 754
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 65, type: red_card, team: away, player: Ronny Løvlien }
+      - { minute: 70, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 90, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Erik Noppi }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Amund Skiri, Johnny Vattøy, Ole Johnny Ødegaard, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erling Ytterland, Hans Jørgen Andersen, Nils Ottar Sando]
+        substitutes:
+          - { player: Fredrik Klock, minute: 89, replaced: Nils Ottar Sando }
+          - { player: Joakim Austnes, minute: 90, replaced: Erling Ytterland }
+  - matchId: 2001-10-14-start-aalesunds-fk
+    issueId: "1a69ed8396df291dfdd30ea33fa6f3f8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20011015_119_239_1
+    issued: 2001-10-15
+    page: 18
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kristiansand stadion
+    attendance: 4269
+    referee: Bjørn Hansen
+    refereeClub: Lyn
+    events:
+      - { minute: 19, type: goal, team: home, player: Terje Leonardsen }
+      - { minute: 20, type: goal, team: home, player: Andreas Ottosson }
+      - { minute: 42, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 81, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 89, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Marek Lemsalu }
+      - { type: yellow_card, team: home, player: Stian Ohr }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Amund Skiri }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Bjørn Erik Melland, Johnny Vattøy, Amund Skiri, Ole Johnny Ødegård, Hans Jørgen Andersen, Trond Fredriksen, Frode Fagernes, Erling Ytterland, Tor Hogne Aarøy, Nils Ottar Sandø]
+        substitutes:
+          - { player: Joachim Austnes, minute: 46, replaced: Nils Ottar Sandø }
+          - { player: Hermann Ekeberg, minute: 73, replaced: Erling Ytterland }
+          - { player: Fredrik Klock, minute: 90, replaced: Bjørn Erik Melland }
+    note: Spillerbørsen skriver «Frode Fagernes»; det er Frode Fagermo.
+  - matchId: 2001-10-21-aalesunds-fk-byasen
+    issueId: "4cc8d55d1f19d1429234ed5c2b885a0d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20011022_119_245_1
+    issued: 2001-10-22
+    page: 19
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Sunnmørshallen
+    attendance: 900
+    referee: Rune Nordby
+    refereeClub: Tveita IL
+    events:
+      - { minute: 2, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 12, type: goal, team: away, player: Tom Eskil Grande }
+      - { minute: 33, type: goal, team: away, player: Tom Eskil Grande }
+      - { minute: 35, type: goal, team: home, player: Joakim Austnes }
+      - { type: yellow_card, team: home, player: Ole Johnny Ødegaard }
+      - { type: yellow_card, team: away, player: Espen Isaksen }
+    lineups:
+      - team: home
+        starters: [Bjørnar Hoel, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Ole Johnny Ødegaard, Paulo dos Santos, Frode Fagermo, Bjørn Erik Melland, Joakim Austnes, Hans Jørgen Andersen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Nils Ottar Sandø, minute: 58, replaced: Hans Jørgen Andersen }
+          - { player: Erling Ytterland, minute: 69, replaced: Paulo dos Santos }

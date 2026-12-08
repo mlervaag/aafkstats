@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 7804
+referee: Martin Lundby
 events:
   - minute: 32
     type: yellow_card
@@ -153,6 +154,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2014/26s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

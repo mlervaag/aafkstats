@@ -10,14 +10,62 @@ competition:
 home:
   clubId: manglerud-star
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: bislett-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1565
+referee: Kim Rune Borgersen
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Nikolai Hagen
+  - minute: 29
+    type: goal
+    team: away
+    player: Peter Werni
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Stian Straume
+      - Morten Enge
+      - Vadim Demidov
+      - Boye Sørensen
+      - Alpha Nyan
+      - Christian Torp
+      - Carl-Erik Torp
+      - Mike Dumboya
+      - Aleksander Midtsian
+      - Nikolai Hagen
+      - Espen Scherven
+    subs:
+      - Peter Stivang
+      - Daniel Hamnes
+  away:
+    starters:
+      - Adin Brown
+      - Gustave Bahoken
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Mattias Nylund
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Erlend Holm
+      - Lasse Olsen
+      - Dedé Anderson
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Alexandersson
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2252174e2e85f33b592edee02ca79636?page=19
+    date: 2006-05-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2006/First.html
@@ -31,8 +79,49 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0479ffbb25ac25b8ea58f66939d06a4b?page=27
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2006-05-30, side 28. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2252174e2e85f33b592edee02ca79636?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-05-30, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b996c7d7227c5274792e75ccddbcc47?page=17
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Nordstrands Blad 2006-06-01, side 18, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttet for Hagens mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 13
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 30. mai 2006, side 28.
+      - value: 14
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 30. mai 2006, side 20.
+      - value: 12
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Nordstrands Blad 1. juni 2006, side 18.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Tre aviser har tre ulike minutter for Hagens mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Nordstrands Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-05-29-manglerud-star-aalesunds-fk

@@ -10,14 +10,55 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: l-f-honefoss
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1389
+referee: Stig Rune Krokdal
+events:
+  - minute: 24
+    type: goal
+    team: away
+    player: Mikael Edvardson
+  - minute: 39
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 50
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Johnny Vattøy
+  - minute: 88
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Nils Ottar Sandø
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Johnny Vattøy
+      - Øyvind Gjerde
+      - Frode Fagermo
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Erling Ytterland
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Trond Fredriksen
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/975670d7344fbbdedf270c44f233ffb5?page=16
+    date: 2001-04-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +72,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/975670d7344fbbdedf270c44f233ffb5?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-04-30, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

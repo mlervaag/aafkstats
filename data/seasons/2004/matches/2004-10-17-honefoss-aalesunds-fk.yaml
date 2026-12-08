@@ -10,14 +10,62 @@ competition:
 home:
   clubId: honefoss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 878
+referee: Øyvind Alapnes
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Joakim Austnes
+  - minute: 51
+    type: goal
+    team: away
+    player: Morten Moldskred
+lineups:
+  home:
+    starters:
+      - Thomas Solvoll
+      - Frode Lafton
+      - Olav Zanetti
+      - Gudbrand Ensrud
+      - Harald Hauge
+      - Thomas Øverby
+      - Lennart Steffensen
+      - Christer Ellefsen
+      - John Anders Bjørkøy
+      - Kamal Saaliti
+      - Knut Hovel Heiaas
+    subs:
+      - Fredrik Garshol
+      - Kenneth Kvalheim
+      - Petar Rnkovic
+  away:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Trond Fredriksen
+      - Erlend Holm
+      - Paulo dos Santos
+      - Joakim Austnes
+      - Morten Moldskred
+    subs:
+      - Eirik Hoseth
+      - Jonny Hansen
+      - Kristoffer Tollås
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ee3d8c740b6f7c8f4ee2bc1e2becb520?page=16
+    date: 2004-10-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -31,8 +79,52 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c4b92890f92bc2ae6f3e30cfda6b0f65?page=31
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2004-10-18, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee3d8c740b6f7c8f4ee2bc1e2becb520?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-10-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e624f89abb420f0c68dabf9ff207fbaa?page=12
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+    note: Lest i faksimile av Ringerikes Blad 2004-10-18, side 13, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[1].minute
+    values:
+      - value: 53
+        providerId: nasjonalbiblioteket
+        note: Resultatboksen i Dagsavisen 18. oktober 2004, side 32.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 18. oktober 2004, side 17.
+      - value: 51
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Ringerikes Blad 18. oktober 2004, side 13.
+    resolved: true
+    chosen: 51
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Sunnmørsposten og Ringerikes Blad har 51. minutt, Dagsavisen 53.
+    locked: false
+    note: Sunnmørsposten og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-10-17-honefoss-aalesunds-fk

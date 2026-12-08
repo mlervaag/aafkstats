@@ -10,14 +10,66 @@ competition:
 home:
   clubId: lillestrom
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 9232
+referee: Espen Berntsen
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 20
+    type: goal
+    team: home
+    player: Shane Stefanutto
+  - minute: 40
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 45
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 46
+    type: goal
+    team: home
+    player: Olivier Occean
+  - minute: 68
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 75
+    type: goal
+    team: home
+    player: Karim Essediri
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Otto Fredriksson
+      - Anders Rambekk
+      - Frode Kippe
+      - Pål Steffen Andresen
+      - Shane Stefanutto
+      - Espen Søgård
+      - Khaled Mouelhi
+      - Simen Brenne
+      - Olivier Occean
+      - Arild Sundgot
+      - Magnus Myklebust
+    subs:
+      - Dan Anton Johansen
+      - Pål Strand
+      - Karim Essediri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b21175f5d8f66a6cd512aab94cf05951?page=21
+    date: 2007-08-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,8 +83,52 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/18s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2007&oldid=152149853
+    retrievedAt: 2026-12-06
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b21175f5d8f66a6cd512aab94cf05951?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-08-27, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b730b15efa3dddf064787cbeee742be3?page=27
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Espen Berntsen
+        providerId: rsssf
+      - value: Kjell Alseth
+        providerId: wikipedia
+      - value: Espen Berntsen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2007-08-27, side 28, resultatboks lest med OCR: https://www.nb.no/items/b730b15efa3dddf064787cbeee742be3?page=27"
+    resolved: true
+    chosen: Espen Berntsen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2007-08-27, side 28, oppgir Espen Berntsen, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2007-premier-2007-08-26-lillestrom-aalesunds-fk

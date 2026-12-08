@@ -10,14 +10,68 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sk-brann
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10756
+referee: Per Ivar Staberg
+events:
+  - minute: 51
+    type: goal
+    team: home
+    player: Pablo Herrera Barrantes
+  - minute: 63
+    type: own_goal
+    team: home
+    player: Olafur Örn Bjarnason
+  - minute: 71
+    type: goal
+    team: home
+    player: Alexander Mathisen
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Pablo Herrera
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Alexander Mathisen
+      - Peter Orry Larsen
+      - Amund Skiri
+      - Fredrik Carlsen
+      - Khari Stephenson
+      - Tor Hogne Aarøy
+    subs:
+      - Trond Fredriksen
+      - Diego Silva
+      - Didrik Fløtre
+  away:
+    formation: 4-4-2
+    starters:
+      - Nils Kenneth Udjus
+      - Hassan El Fakiri
+      - Olafur Örn Bjarnason
+      - Kristian Flittie Onstad
+      - Bjørnar Holmvik
+      - Jan Gunnar Solli
+      - Tijan Jaiteh
+      - Eirik Bakke
+      - Rodolph Austin
+      - Diego Guastavino
+      - Erik Huseklepp
+    subs:
+      - Gylfi Einarsson
+      - David Nielsen
+      - Petter Vaagan Moen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cf91240cd43837375a16b957a975453a?page=15
+    date: 2009-09-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +85,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/25s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cf91240cd43837375a16b957a975453a?page=15
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-09-21, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

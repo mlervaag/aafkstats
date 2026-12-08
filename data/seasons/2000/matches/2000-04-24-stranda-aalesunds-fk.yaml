@@ -10,14 +10,23 @@ competition:
 home:
   clubId: stranda
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 694
+referee: Per Ivar Staberg
+events:
+  - minute: 68
+    type: goal
+    team: away
+    player: Amund Skiri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d904ab161045dffd1ec9af9df8727cb0?page=16
+    date: 2000-04-25
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +41,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206004.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d904ab161045dffd1ec9af9df8727cb0?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-04-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

@@ -10,14 +10,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lillestrom
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10545
+referee: Tommy Skjerven
+events:
+  - minute: 57
+    type: goal
+    team: home
+    player: Lasse Olsen
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Gustave Bahoken
+      - Christian Steen
+      - Peter Werni
+      - Bjørn Erik Melland
+      - Herman Ekeberg
+      - Bechara Oliveira
+      - Frode Fagermo
+      - Erlend Holm
+      - Tor Hogne Aarøy
+      - Lasse Olsen
+    subs:
+      - Trond Fredriksen
+      - Morten Moldskred
+      - Haraldur Gudmundsson
+  away:
+    formation: 4-2-1-3
+    starters:
+      - Claus Reitmaier
+      - Christoffer Andersson
+      - Pål Steffen Andresen
+      - Anders Rambekk
+      - Pål Strand
+      - Kasey Wehrman
+      - Espen Søgård
+      - Arild Sundgot
+      - Bjørn Helge Riise
+      - Robert Koren
+      - Magnus Powell
+    subs:
+      - Magnus Myklebust
+      - Andreas Haddad
+      - Frode Kippe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/73832a9d21ad0059234ebcf35d3eb1d7?page=16
+    date: 2005-10-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +77,58 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/23s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/73832a9d21ad0059234ebcf35d3eb1d7?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-10-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c615c0045e444a4feb2740fc7fb092f6?page=21
+    retrievedAt: 2026-12-08
+    fields:
+      - events
+    note: Lest i faksimile av Romerikes Blad 2005-10-03, side 22, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Lasse Olsens mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events[0].minute
+    values:
+      - value: 56
+        providerId: rsssf
+        note: Rundesida hos RSSSF.
+      - value: 57
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Sunnmørsposten 3. oktober 2005, side 17.
+      - value: 57
+        providerId: nasjonalbiblioteket
+        note: Faktaboksen i Romerikes Blad 3. oktober 2005, side 22.
+    resolved: true
+    chosen: 57
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Sunnmørsposten og Romerikes Blad har 57. minutt, RSSSF 56.
+    locked: false
+    note: Sunnmørsposten og Romerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-10-02-aalesunds-fk-lillestrom

@@ -21,6 +21,10 @@ export interface FullPreservationSummary {
   destructiveChanges: number;
   staleExceptions: PreservationException[];
   selfApprovedExceptions: PreservationException[];
+  /** Godkjente unntak som dekket en endring her, og som derfor er brukt. */
+  usedExceptions: PreservationException[];
+  /** Brukte unntak som fortsatt står i fila i HEAD. Bør tas ut med `--consume`. */
+  unconsumedExceptions: PreservationException[];
 }
 
 export interface FullPreservationResult {
@@ -44,7 +48,7 @@ export async function runFullPreservationAudit(
   headSha: string,
   repoRoot: string,
 ): Promise<FullPreservationResult> {
-  const { authorized, selfApproved } = await loadAuthorizedExceptions(baseSha, headRef, repoRoot);
+  const { authorized, selfApproved, consumed } = await loadAuthorizedExceptions(baseSha, headRef, repoRoot);
   const migrations = await loadCoordinateMigrations(headRef, repoRoot);
 
   const basePeopleLoad = await loadYamlMap(baseSha, "data/people", person, repoRoot);
@@ -77,9 +81,13 @@ export async function runFullPreservationAudit(
 
   // Et unntak er «stale» først når verken personmotoren eller arkivkontrollen
   // fant en endring det dekker.
-  const staleExceptions = authorized.filter(
-    (ex) => peopleResult.summary.staleExceptions.includes(ex) && !archiveResult.usedExceptions.has(ex),
-  );
+  const unused = (ex: PreservationException) =>
+    peopleResult.summary.staleExceptions.includes(ex) && !archiveResult.usedExceptions.has(ex);
+  // Et unntak endringen selv har tatt ut, er ikke lenger en åpen dør, så det
+  // er ikke «stale» selv om det ikke dekket noe.
+  const staleExceptions = authorized.filter((ex) => unused(ex) && !consumed.includes(ex));
+  const usedExceptions = authorized.filter((ex) => !unused(ex));
+  const unconsumedExceptions = usedExceptions.filter((ex) => !consumed.includes(ex));
 
   const destructiveChanges =
     peopleResult.summary.destructiveChanges + archiveResult.destructiveChanges;
@@ -100,6 +108,8 @@ export async function runFullPreservationAudit(
     destructiveChanges,
     staleExceptions,
     selfApprovedExceptions: selfApproved,
+    usedExceptions,
+    unconsumedExceptions,
   };
 
   // Selvgodkjente unntak feller kjøringen uansett. Ellers ville en agent kunne

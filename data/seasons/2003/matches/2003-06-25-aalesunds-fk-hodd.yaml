@@ -10,14 +10,81 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: hodd
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2338
+referee: Tommy Skjerven
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 30
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 32
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 41
+    type: goal
+    team: away
+    player: Tommy Sylte
+  - minute: 44
+    type: goal
+    team: home
+    player: Nils Ottar Sandø
+  - minute: 68
+    type: penalty_goal
+    team: away
+    player: Tommy Sylte
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Amund Skiri
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Erlend Holm
+      - Trond Fredriksen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Rune Johansen
+      - Frode Fagermo
+      - Jonny Hansen
+  away:
+    formation: 4-4-2
+    starters:
+      - Lars Ivar Moldskred
+      - Cato Eiksund Rogne
+      - Georg Aursnes
+      - Øyvind Halkjelsvik
+      - Henning Nygård
+      - Sindre Eid
+      - André Nevstad
+      - Tommy Sylte
+      - Jan Egil Tryggestad
+      - Magnus Myklebust
+      - Geir Televik
+    subs:
+      - Mads André Værnes
+      - Dag Roar Ørsal
+      - Stig Haugland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/05362f7130d21fbd211acf0c85e71549?page=19
+    date: 2003-06-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Cup.html
@@ -31,6 +98,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/3cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/05362f7130d21fbd211acf0c85e71549?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-06-26, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"
@@ -40,7 +126,10 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
   - sourceId: sunnmore-fotballkrets-arsrapport-2003
     page: "12"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

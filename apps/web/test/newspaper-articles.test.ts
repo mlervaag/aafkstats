@@ -25,9 +25,18 @@ afterAll(() => {
 describe("Avisartikler i webarkivet", () => {
   it("lister alle kampkoblede artikler med kamp og faksimile", () => {
     const articles = getNewspaperArticles();
-    expect(articles).toHaveLength(510);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(493);
-    expect(articles.every((article) => ["Søndmørsposten", "Sunnmørsposten"].includes(article.publisher))).toBe(true);
+    // Seks kamper fikk referatet i Tidens Krav da de ble flyttet til datoen avisa gir. Herd-kampen
+    // i 1965 mistet samtidig et OCR-treff i Sunnmørsposten som gjaldt en annen kamp. Femten
+    // seriekamper fra sesongene 1948–49 til 1950–51 kom til med referatet i Tidens Krav.
+    expect(articles).toHaveLength(1077);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1016);
+    // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
+    // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
+    // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
+    // er også motstanderens aviser, med atten faktabokser fra kampene mot Bodø-klubbene,
+    // Fredrikstad og Moss 1976–1997.
+    const publishers = ["Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis"];
+    expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
   });
 

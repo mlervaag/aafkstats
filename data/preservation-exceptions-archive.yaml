@@ -1,0 +1,4342 @@
+# Brukte unntak fra bevaringsvernet.
+#
+# Vernet leser ikke denne fila. Den finnes fordi begrunnelsene sier hvorfor en
+# verdi i arkivet ble endret, og det skal kunne slås opp også etter at unntaket
+# er brukt. Oppføringene flyttes hit fra preservation-exceptions.yaml av
+# `pnpm data:historical-preservation -- --consume`.
+
+#
+# Hva de gjaldt, i den rekkefølgen de kom:
+#
+# Desember 2026: 68 seriekamper fra medlemsbladinnhøstingen lå i feil divisjon, og fire
+# kvalifiseringskamper sto som seriekamper. Se docs/research/ARKIVEVALUERING_2026-12.md, 5.2.
+#
+# Desember 2026: medlemsbladene 1957–1962 og avisinnhøstingen for 1955 er kontrollert mot
+# faksimile. Elleve kamper, to lagoppstillinger og kildepåstandene fra 1959, 1960 og 1962
+# er feil ført. Se docs/data/MEDLEMSBLAD_KONTROLL_MOT_FAKSIMILE.md.
+#
+# Desember 2026: Sunnmørsposten 2000–2002 er lest i faksimile. Lesingen fant ekstraomganger,
+# overtidsmål, OCR-feil og dommernavn kuttet ved punktum i tolv kamper, de to siste også i
+# 2004 og 2006. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+#
+# Desember 2026: Sunnmørsposten 2003 er lest i faksimile. Fire mål i tre kamper sto i
+# 90. minutt uten tilleggstid. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+#
+# Desember 2026: Sunnmørsposten 2004 er lest i faksimile. To mål sto i 90. minutt uten
+# tilleggstid. Der Dagsavisen og Sunnmørsposten er uenige, er en tredje avis lest, og elleve
+# kamper rettes etter den eller etter skrivemåten ellers i arkivet. Se
+# docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+#
+# Desember 2026: Sunnmørsposten 2005 og 2006 er lest i faksimile. Fem mål sto i 90. eller 92.
+# minutt uten tilleggstid. Der arkivets kilde og Sunnmørsposten er uenige, er en tredje avis
+# lest. Tretten kamper rettes etter den eller etter skrivemåten ellers i arkivet, og i én
+# beholdes arkivets tilskuertall. Se docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+#
+# Desember 2026: Tidens Krav er lest sesong for sesong for 1952–1976. Rosenborg–AaFK
+# 13.10.1963 rettes fra 2–0 til 5–1; 0–2 var vårkampen på Aksla. Se
+# docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md.
+
+exceptions:
+  - entity: match
+    id: 1964-05-10-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-05-24-kfk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-05-31-aalesunds-fk-langevag
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-06-14-aalesunds-fk-braatt
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1964-08-30-aalesunds-fk-herd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1964, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+        fields:
+          - table
+  - entity: match
+    id: 1967-05-15-langevag-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-05-21-aalesunds-fk-herd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-06-04-velledalen-ringen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-06-11-aalesunds-fk-spjelkavik
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-06-18-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-06-clausenengen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-13-aalesunds-fk-langevag
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-20-herd-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-08-27-aalesunds-fk-velledalen-ringen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-09-10-spjelkavik-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-10-01-aalesunds-fk-kfk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «forstedivisjon», men AaFK spilte i 3. divisjon Møre i 1967, og det er
+      «andredivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1972-04-30-aalesunds-fk-frigg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-05-07-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-05-14-clausenengen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-05-22-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-06-11-aalesunds-fk-valerenga
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1972-06-25-aalesunds-fk-brumunddal
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1972, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1972
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1973-05-13-skarbovik-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1973-05-27-aalesunds-fk-vard-haugesund
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1973-06-03-aalesunds-fk-clausenengen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1973-06-24-molde-fk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1973, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1973
+        page: "16"
+        fields:
+          - table
+  - entity: match
+    id: 1974-04-28-aalesunds-fk-clausenengen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-05-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-11-aalesunds-fk-moss
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-19-aalesunds-fk-eidsvold-turn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-05-26-frigg-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1974-06-03-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1974, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1974
+        page: "14"
+        fields:
+          - table
+  - entity: match
+    id: 1975-04-27-bryne-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-05-01-aalesunds-fk-lyn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-05-08-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-03-varegg-fotball-men-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-12-aalesunds-fk-frigg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-15-sunndal-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1975-06-29-vard-haugesund-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1975, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1975
+        page: "24"
+        fields:
+          - table
+  - entity: match
+    id: 1976-05-16-aalesunds-fk-moss
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-05-30-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-06-13-aalesunds-fk-sarpsborg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-06-27-aalesunds-fk-larvik-turn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-02-varegg-fotball-men-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-08-aalesunds-fk-stavanger-if
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-21-moss-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-08-29-aalesunds-fk-fram-larvik
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1976-09-26-aalesunds-fk-os
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling A i 1976, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1976
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1979-04-29-aalesunds-fk-hodd
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-06-mo-il-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-12-steinkjer-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-20-aalesunds-fk-stjordals-blink
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-24-frigg-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-05-27-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-04-tromso-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-10-aalesunds-fk-mjolner
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-17-strindheim-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-06-24-aalesunds-fk-nessegutten
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-07-01-lyn-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-07-29-hodd-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-08-06-aalesunds-fk-mo-il
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-08-18-stjordals-blink-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-08-26-aalesunds-fk-frigg
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-02-molde-fk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-09-aalesunds-fk-tromso
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-23-aalesunds-fk-strindheim
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-09-30-nessegutten-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1979-10-06-aalesunds-fk-lyn
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen lå i «andredivisjon», men AaFK spilte i 2. divisjon avdeling B i 1979, og det er
+      «forstedivisjon» i arkivet. Sesongfila og sluttabellen sa dette fra før, og
+      motstanderen står i samme tabell. Feilen kom av at «2. divisjon» og
+      «3. divisjon» ble lest som dagens navn i stedet for datidens. Ingen
+      opplysning fra kilden går tapt: dato, lag og resultat er uendret.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1979
+        page: "13"
+        fields:
+          - table
+  - entity: match
+    id: 1967-10-08-aalesunds-fk-falken
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Falken spilte ikke i 3. divisjon
+      Møre i 1967. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1967-10-15-falken-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Falken spilte ikke i 3. divisjon
+      Møre i 1967. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1967
+        page: "10"
+        fields:
+          - table
+  - entity: match
+    id: 1978-10-08-neset-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Neset spilte ikke i 3. divisjon
+      Møre i 1978. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1978
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1978-10-15-aalesunds-fk-neset
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen sto som ordinær seriekamp, men Neset spilte ikke i 3. divisjon
+      Møre i 1978. Den er en av de to kvalifiseringskampene om opprykk til
+      2. divisjon som sesongfila omtaler, og føres derfor som
+      «promotion_playoff» slik at den ikke teller mot de 14 eller 18
+      seriekampene i sluttabellen.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1978
+        page: "12"
+        fields:
+          - table
+  - entity: match
+    id: 1960-05-08-molde-fk-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 2–2 til 1–1. Tidens Krav 9.5.1960 s. 4 og medlemsbladet 1965
+      s. 15 har 1–1. Arkivets 2–2 står ikke i noen kilde.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-08-molde-fk-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 2–2 til 1–1. Tidens Krav 9.5.1960 s. 4 og medlemsbladet 1965
+      s. 15 har 1–1. Arkivets 2–2 står ikke i noen kilde.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-08-molde-fk-aalesunds-fk
+    path: sources/medlemsblad-for-aalesunds-fotb-1960-146a:69
+    change: remove
+    reason: >
+      Kildehenvisningen til side 69 erstattes med side 60. Side 69 er en prosaoppsummering
+      uten resultater; resultatlisten står på side 60.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-08-molde-fk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-08-molde-fk-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-15-braatt-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–4 til 2–1. Tidens Krav 16.5.1960 s. 4 og medlemsbladet 1965
+      s. 15 har 2–1 til Braatt. Arkivets 1–4 står ikke i noen kilde.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-15-braatt-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–4 til 2–1. Tidens Krav 16.5.1960 s. 4 og medlemsbladet 1965
+      s. 15 har 2–1 til Braatt. Arkivets 1–4 står ikke i noen kilde.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-15-braatt-aalesunds-fk
+    path: sources/medlemsblad-for-aalesunds-fotb-1960-146a:69
+    change: remove
+    reason: >
+      Kildehenvisningen til side 69 erstattes med side 60. Side 69 er en prosaoppsummering
+      uten resultater; resultatlisten står på side 60.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-15-braatt-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-15-braatt-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-22-aalesunds-fk-hodd
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–1 til 0–5. Tidens Krav 23.5.1960 s. 5 og medlemsbladene for
+      1960 (s. 60) og 1965 (s. 15) har 0–5.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+  - entity: match
+    id: 1960-05-22-aalesunds-fk-hodd
+    path: sources/medlemsblad-for-aalesunds-fotb-1960-146a:69
+    change: remove
+    reason: >
+      Kildehenvisningen til side 69 erstattes med side 60. Side 69 er en prosaoppsummering
+      uten resultater; resultatlisten står på side 60.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1960-05-22-aalesunds-fk-hodd
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+  - entity: match
+    id: 1962-08-05-clausenengen-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–1 til 2–4. Tidens Krav 6.8.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 4–2 til Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-08-05-clausenengen-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–1 til 2–4. Tidens Krav 6.8.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 4–2 til Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-08-05-clausenengen-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+    change: mutate
+    reason: >
+      Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk
+      fører.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: match
+    id: 1962-08-05-clausenengen-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-08-05-clausenengen-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-09-molde-fk-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–1 til 1–5. Tidens Krav 10.9.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 5–1 til Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-09-molde-fk-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+    change: mutate
+    reason: >
+      Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk
+      fører.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: match
+    id: 1962-09-09-molde-fk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-23-aalesunds-fk-braatt
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 8–0 til 5–1. Tidens Krav 24.9.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 5–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-23-aalesunds-fk-braatt
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 8–0 til 5–1. Tidens Krav 24.9.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 5–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-23-aalesunds-fk-braatt
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+    change: mutate
+    reason: >
+      Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk
+      fører.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: match
+    id: 1962-09-23-aalesunds-fk-braatt
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-23-aalesunds-fk-braatt
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-30-kfk-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 4–5 til 1–1. Tidens Krav 1.10.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 1–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-30-kfk-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 4–5 til 1–1. Tidens Krav 1.10.1962 s. 5 og medlemsbladet 1962
+      s. 59 har 1–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-30-kfk-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1962-5664:59/note
+    change: mutate
+    reason: >
+      Noten gjengir et resultat som ikke står på side 59. Den rettes til det siden faktisk
+      fører.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: match
+    id: 1962-09-30-kfk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1962-09-30-kfk-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten ble lagt inn uløst sammen med dette unntaket. Den erstattes av samme
+      konflikt som løst når resultatet rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1955-08-14-kfk-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Hjemmelaget er feil. Tidens Krav 15.8.1955 s. 2 og medlemsbladet 1965 s. 14 sier at
+      kampen gikk på Aksla og at Aalesund vant 2–0. Lagene er kampens identitet, så kampen
+      føres på nytt som 1955-08-14-aalesunds-fk-kfk.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "14"
+  - entity: match
+    id: 1955-10-09-aalesunds-fk-kfk
+    path: file
+    change: delete_file
+    reason: >
+      Hjemmelaget er feil. Tidens Krav 10.10.1955 s. 2 og medlemsbladet 1965 s. 14 sier at
+      kampen gikk i Kristiansund og at KFK vant 3–2. Kampen føres på nytt som
+      1955-10-09-kfk-aalesunds-fk.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "14"
+  - entity: match
+    id: 1955-09-25-langevag-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble ikke spilt. Tidens Krav 26.9.1955 s. 2 sier at Aalesund tapte 0–1 for
+      Molde på Aksla denne dagen, og at Langevåg vant 2–0 over Træff i Molde. Den riktige
+      kampen er ført som 1955-09-25-aalesunds-fk-molde-fk.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "14"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1955/results/claimId=srcclaim-fc95d2f504a58eac579db85560242600/matchId
+    change: mutate
+    reason: >
+      Påstanden «ÅFK—KFK* 2—3» peker på kampen 9. oktober 1955, som får ny ID når
+      hjemmelaget rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "14"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-c5adc21b12bc1ffa1f01c652e751b1cb/score[0]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 1–0 mot Clausenengen. Siden er lest i faksimile og
+      fører 4–2, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-c5adc21b12bc1ffa1f01c652e751b1cb/score[1]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 1–0 mot Clausenengen. Siden er lest i faksimile og
+      fører 4–2, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-c5adc21b12bc1ffa1f01c652e751b1cb/note
+    change: mutate
+    reason: >
+      Påstanden sier at side 59 fører 1–0 mot Clausenengen. Siden er lest i faksimile og
+      fører 4–2, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-b9a80b4aafb304c7dd5006325ae6e06d/score[1]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 1–1 mot Molde. Siden er lest i faksimile og fører
+      5–1, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-b9a80b4aafb304c7dd5006325ae6e06d/note
+    change: mutate
+    reason: >
+      Påstanden sier at side 59 fører 1–1 mot Molde. Siden er lest i faksimile og fører
+      5–1, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-4fe4d1f1034f7d6ffef98e94910561c2/score[0]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 8–0 mot Braatt. Siden er lest i faksimile og fører
+      5–1, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-4fe4d1f1034f7d6ffef98e94910561c2/score[1]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 8–0 mot Braatt. Siden er lest i faksimile og fører
+      5–1, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-4fe4d1f1034f7d6ffef98e94910561c2/note
+    change: mutate
+    reason: >
+      Påstanden sier at side 59 fører 8–0 mot Braatt. Siden er lest i faksimile og fører
+      5–1, sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-a6c1019b7605924d3f0462f57903a88d/score[0]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 5–4 mot KFK. Siden er lest i faksimile og fører 1–1,
+      sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-a6c1019b7605924d3f0462f57903a88d/score[1]
+    change: remove
+    reason: >
+      Påstanden sier at side 59 fører 5–4 mot KFK. Siden er lest i faksimile og fører 1–1,
+      sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1962-5664
+    path: seasons/year=1962/results/claimId=srcclaim-a6c1019b7605924d3f0462f57903a88d/note
+    change: mutate
+    reason: >
+      Påstanden sier at side 59 fører 5–4 mot KFK. Siden er lest i faksimile og fører 1–1,
+      sett fra Aalesund.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
+        page: "59"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-312c7527139eec7cbfae420b002c6e3f
+    change: remove
+    reason: >
+      Påstanden «Træff 1–0» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-59c751073412d9eb9e43d42670bddedf
+    change: remove
+    reason: >
+      Påstanden «Sverre 1–3» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-dcffce19ece0120df1e12e54594e60e0
+    change: remove
+    reason: >
+      Påstanden «Clausenengen 0–1» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-0b57cd6ac3e326856316f1a65c43ec64
+    change: remove
+    reason: >
+      Påstanden «Molde 2–2» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-7f1a21efab2a3139c488c268835160e4
+    change: remove
+    reason: >
+      Påstanden «Braatt 4–1» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-ebacd8c0cb8b76fc7c0b14977a1d4e9b
+    change: remove
+    reason: >
+      Påstanden «Hødd 0–1» viser til side 69, som er en prosaoppsummering uten resultater.
+      Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-8f07e6b9864a906732c5712bfc277b84
+    change: remove
+    reason: >
+      Påstanden «Skarbøvik 3–1» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-cbcb742438714027b2910e8101e18c38
+    change: remove
+    reason: >
+      Påstanden «Herd 1–2» viser til side 69, som er en prosaoppsummering uten resultater.
+      Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-5990ef73f178726f7eb888bb020a1f58
+    change: remove
+    reason: >
+      Påstanden «KFK 1–1» viser til side 69, som er en prosaoppsummering uten resultater.
+      Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-883a73cce28f0745c73ae4bea386dd83
+    change: remove
+    reason: >
+      Påstanden «Langevåg 1–2» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-e8f1fcc88cef39ccf0f371c4d5159ac6
+    change: remove
+    reason: >
+      Påstanden «Braatt 3–0» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-80ccc7db2b7e66bab15527ca213a430a
+    change: remove
+    reason: >
+      Påstanden «Hødd 2–0» viser til side 69, som er en prosaoppsummering uten resultater.
+      Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-fb3893433c3aa1bae0ba8b3e37adab4d
+    change: remove
+    reason: >
+      Påstanden «Molde 1–2» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-641e65109f107a791482f7b8664fb569
+    change: remove
+    reason: >
+      Påstanden «Rollon 2–1» viser til side 69, som er en prosaoppsummering uten
+      resultater. Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-53fab64156848ac93c907d0be519260e
+    change: remove
+    reason: >
+      Påstanden «Herd 3–2» viser til side 69, som er en prosaoppsummering uten resultater.
+      Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-c4f6e7d17713128bfaa3d671263e199e
+    change: remove
+    reason: >
+      Påstanden «KFK 4–3» viser til side 69, som er en prosaoppsummering uten resultater.
+      Resultatlisten på side 60 er lest i faksimile og føres inn på nytt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 1959-07-16-aalesunds-fk-tatran-presov
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt 12. juli og endte 0–3, ikke 1–4 den 16. juli. Tidens Krav 13.7.1959
+      s. 2 og medlemsbladet 1959 s. 39 og 60 er enige. Arkivets dato, resultat,
+      pausestilling, tilskuertall og lag står ikke på side 26, som kampen viser til.
+      Datoen er en del av ID-en, så kampen føres på nytt som
+      1959-07-12-aalesunds-fk-tatran-presov.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "39"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «Presov 0—3», lest i faksimile. Påstanden sa 1–4.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "39"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «Presov 0—3», lest i faksimile. Påstanden sa 1–4.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "39"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/date
+    change: mutate
+    reason: >
+      Kampen ble spilt 12. juli, ikke 16. juli. Medlemsbladet 1959 s. 39 og Tidens Krav
+      13.7.1959 s. 2.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "39"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/matchId
+    change: mutate
+    reason: >
+      Kampen får ny ID når datoen rettes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "39"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-6cf41453db322cc9168695e93ae4ba3e/note
+    change: mutate
+    reason: >
+      Merknaden gjentar resultatet 1–4, som ikke står i bladet.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "39"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: lineups/home/starters[0]
+    change: remove
+    reason: >
+      Einar Aas står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der er
+      lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen,
+      Tollås, Molværsmyr, Kristoffersen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: lineups/home/starters[3]
+    change: remove
+    reason: >
+      Asbjørn Korsnes står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget
+      der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth,
+      Larsen, Tollås, Molværsmyr, Kristoffersen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: lineups/home/starters[4]
+    change: remove
+    reason: >
+      Asbjørn Rutgerson står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget
+      der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth,
+      Larsen, Tollås, Molværsmyr, Kristoffersen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: lineups/home/starters[7]
+    change: remove
+    reason: >
+      Torid Fladmark står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget
+      der er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth,
+      Larsen, Tollås, Molværsmyr, Kristoffersen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: lineups/home/starters[8]
+    change: remove
+    reason: >
+      Kjell Iversen står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der
+      er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen,
+      Tollås, Molværsmyr, Kristoffersen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: lineups/home/starters[10]
+    change: remove
+    reason: >
+      Arne Finsnes står ikke i laget medlemsbladet 1957 s. 44 fører for kampen. Laget der
+      er lest i faksimile: Tafjord, Berg, Aarø, Hauknes, Meyer, Sunde, Vadseth, Larsen,
+      Tollås, Molværsmyr, Kristoffersen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: sources/medlemsblad-for-aalesunds-fotb-1957-7672:38
+    change: remove
+    reason: >
+      Referatet står på side 44, ikke side 38. Kildehenvisningen føres på nytt med riktig
+      side.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 1957-07-28-aalesunds-fk-westbahn-linz
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om laget ble ført inn uløst da avviket ble funnet. Den løses når laget
+      rettes etter medlemsbladet 1957 s. 44.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+        page: "44"
+  - entity: match
+    id: 2002-08-28-aalesunds-fk-tromso
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Begge AaFK-målene falt etter 90 minutter, i 97. og 108. minutt hos rsssf og i 98. og
+      108. i Sunnmørsposten 29. august 2002, side 20. Ekstraomgangene endte derfor 2–0,
+      ikke 0–0. Resultatet 2–0 er uendret, og konflikten med begrunnelsen føres i kampfila.
+  - entity: match
+    id: 2002-08-28-aalesunds-fk-tromso
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at stillingen etter ordinær tid var ukjent. Målminuttene viser at den var
+      0–0, så merknaden skrives om.
+  - entity: match
+    id: 2002-07-14-aalesunds-fk-raufoss-il
+    path: events[4]
+    change: remove
+    reason: >
+      Aarøys andre mål står i 45. minutt, men det sto 3–1 til pause, og med det målet hadde
+      det stått 4–1. Sunnmørsposten 15. juli 2002, side 15, fører målet på overtid (90+3).
+      Målet føres på nytt med samme scorer, lag og type.
+  - entity: match
+    id: 2002-04-21-raufoss-il-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      «Trond Fredrik Lundvigsen» er en OCR-feil fra resultatboksen i Dagsavisen for Trond
+      Fredriksen, som Sunnmørsposten 22. april 2002, side 18, fører som scorer på straffe.
+      Målet føres på nytt med samme minutt, lag og type.
+  - entity: match
+    id: 2002-04-21-raufoss-il-aalesunds-fk
+    path: events[5]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 22. april 2002, side 18, fører det på overtid
+      (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2002-06-19-fk-haugesund-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Målet sto i 45. minutt. Sunnmørsposten 20. juni 2002, side 20, fører det på overtid
+      (45+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2002-10-06-aalesunds-fk-fk-haugesund
+    path: events[6]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 7. oktober 2002, side 17, fører det på overtid
+      (90+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2001-07-29-aalesunds-fk-sandefjord
+    path: events[0]
+    change: remove
+    reason: >
+      «Frednk Thorsen» er en OCR-feil for Fredrik Thorsen, som Sunnmørsposten 30. juli 2001,
+      side 15, fører som scorer. Målet føres på nytt med samme minutt, lag og type.
+  - entity: match
+    id: 2002-06-26-aalesunds-fk-sogndal
+    path: events[0]
+    change: remove
+    reason: >
+      «Tor H. Aarøy» skrives fullt ut som Tor Hogne Aarøy, slik arkivet ellers fører ham og
+      Sunnmørsposten 27. juni 2002, side 20, skriver. Målet føres på nytt ellers uendret.
+  - entity: match
+    id: 2002-06-26-aalesunds-fk-sogndal
+    path: events[1]
+    change: remove
+    reason: >
+      «Nils O. Sandø» skrives fullt ut som Nils Ottar Sandø, slik arkivet ellers fører ham og
+      Sunnmørsposten 27. juni 2002, side 20, skriver. Målet føres på nytt ellers uendret.
+  - entity: match
+    id: 2002-06-26-aalesunds-fk-sogndal
+    path: events[3]
+    change: remove
+    reason: >
+      «Tor H. Aarøy» skrives fullt ut som Tor Hogne Aarøy, slik arkivet ellers fører ham og
+      Sunnmørsposten 27. juni 2002, side 20, skriver. Målet føres på nytt ellers uendret.
+  - entity: match
+    id: 2001-08-12-mandalskameratene-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 13. august 2001,
+      side 27, ble lest. Boksen har «Erik R. Sannerholt». Feilen i parseren er rettet.
+  - entity: match
+    id: 2002-09-24-skeid-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 25. september
+      2002, side 35, ble lest. Boksen har «Hans Chr. Stormoen», og Sunnmørsposten samme dag,
+      side 20, skriver navnet fullt ut. Feilen i parseren er rettet.
+  - entity: match
+    id: 2002-10-27-aalesunds-fk-sandefjord
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 28. oktober 2002,
+      side 27, ble lest. Boksen og Sunnmørsposten samme dag, side 19, har «Jon E.
+      Skjervold». Feilen i parseren er rettet.
+  - entity: match
+    id: 2004-06-27-kongsvinger-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 28. juni 2004,
+      side 32, ble lest. Boksen har «Jon E. Skjervold». Feilen i parseren er rettet.
+  - entity: match
+    id: 2006-07-16-kongsvinger-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommernavnet ble kuttet ved punktumet da resultatboksen i Dagsavisen 17. juli 2006,
+      side 26, ble lest. Boksen har «Petter K. Poppe». Feilen i parseren er rettet.
+  - entity: match
+    id: 2003-04-26-aalesunds-fk-sk-brann
+    path: events[5]
+    change: remove
+    reason: >
+      Valencias mål sto i 90. minutt. Sunnmørsposten 28. april 2003, side 17, fører det på
+      overtid (90+1). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2003-06-22-molde-fk-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Berg Hestads mål sto i 90. minutt. Sunnmørsposten 23. juni 2003, side 17, fører det på
+      overtid (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2003-06-22-molde-fk-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Gjerdes vinnermål sto i 90. minutt. Sunnmørsposten 23. juni 2003, side 17, fører det på
+      overtid (90+5), etter Molde-utligningen i 90+3. Målet føres på nytt med tilleggstiden og
+      ellers uendret.
+  - entity: match
+    id: 2003-08-16-aalesunds-fk-rosenborg-bk
+    path: events[1]
+    change: remove
+    reason: >
+      Storflors mål sto i 90. minutt. Sunnmørsposten 18. august 2003, side 15, fører det på
+      overtid (90+1). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-f5691d1f8e5f3f9235cc139c133dd5c9/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Rollon 2—2» blant privatkampene, lest i faksimile.
+      Påstanden nr. 4 sa 1–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-f5691d1f8e5f3f9235cc139c133dd5c9/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Rollon 2—2» blant privatkampene, lest i faksimile.
+      Påstanden nr. 4 sa 1–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-f5691d1f8e5f3f9235cc139c133dd5c9/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Rollon 2—2» blant privatkampene, lest i faksimile.
+      Påstanden nr. 4 sa 1–0. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-89aa9eecd53e9db8a4659480e8bcdb8b/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Hødd 1—0» blant privatkampene, lest i faksimile.
+      Påstanden nr. 5 sa 4–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-89aa9eecd53e9db8a4659480e8bcdb8b/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Hødd 1—0» blant privatkampene, lest i faksimile.
+      Påstanden nr. 5 sa 4–0. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-c9e2afcf57ddb4d42d8d84aac93613c9/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Ørsta 4—0» blant privatkampene, lest i faksimile.
+      Påstanden nr. 6 sa 3–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-c9e2afcf57ddb4d42d8d84aac93613c9/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Ørsta 4—0» blant privatkampene, lest i faksimile.
+      Påstanden nr. 6 sa 3–0. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-b3c20ff98be1c5efeb2e72a5c67a65d3/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Aksla 3—0» blant privatkampene, lest i faksimile.
+      Påstanden nr. 7 sa 0–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-b3c20ff98be1c5efeb2e72a5c67a65d3/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Aksla 3—0» blant privatkampene, lest i faksimile.
+      Påstanden nr. 7 sa 0–1. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-772fffaab7ed368d353738e32e517f16/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Aksla 3—0» i Vårcupen, lest i faksimile. Påstanden nr. 9
+      sa 2–2.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-772fffaab7ed368d353738e32e517f16/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Aksla 3—0» i Vårcupen, lest i faksimile. Påstanden nr. 9
+      sa 2–2.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-772fffaab7ed368d353738e32e517f16/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Aksla 3—0» i Vårcupen, lest i faksimile. Påstanden nr. 9
+      sa 2–2. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-d820928efba656e2e4579bdc507800d3/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Langevåg 0—1» i Vårcupen, lest i faksimile. Påstanden nr.
+      10 sa 2–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-d820928efba656e2e4579bdc507800d3/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Langevåg 0—1» i Vårcupen, lest i faksimile. Påstanden nr.
+      10 sa 2–0. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-a9ec4782de8d37810570d72a2bbf8aef/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Spjelkavik 2—0» i Sommercupen, lest i faksimile.
+      Påstanden nr. 11 sa 6–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-a9ec4782de8d37810570d72a2bbf8aef/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Spjelkavik 2—0» i Sommercupen, lest i faksimile.
+      Påstanden nr. 11 sa 6–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-a9ec4782de8d37810570d72a2bbf8aef/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Spjelkavik 2—0» i Sommercupen, lest i faksimile.
+      Påstanden nr. 11 sa 6–1. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-dc9b21c7599d508a20c610f4709b61f6/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Skarbøvik 6—1» i Sommercupen, lest i faksimile. Påstanden
+      nr. 12 sa 3–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-dc9b21c7599d508a20c610f4709b61f6/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Skarbøvik 6—1» i Sommercupen, lest i faksimile. Påstanden
+      nr. 12 sa 3–1. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-879964fa3220bb9240d540e07c883a44/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Herd 3—1» i Sommercupen, lest i faksimile. Påstanden nr.
+      13 sa 1–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-879964fa3220bb9240d540e07c883a44/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Herd 3—1» i Sommercupen, lest i faksimile. Påstanden nr.
+      13 sa 1–0. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-90d385e90efa96d074576107eeb5b2e2/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Skarbøvik 1—0» i cupens første runde, etter
+      ekstraomganger, lest i faksimile. Påstanden nr. 14 sa 2–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-90d385e90efa96d074576107eeb5b2e2/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Skarbøvik 1—0» i cupens første runde, etter
+      ekstraomganger, lest i faksimile. Påstanden nr. 14 sa 2–1. Noten gjengir det feilførte
+      resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-c7029a8a05e78bb322ee782dfcb5d512/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Braatt 4—1» i høstserien, lest i faksimile. Påstanden nr.
+      25 sa 3–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-c7029a8a05e78bb322ee782dfcb5d512/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Braatt 4—1» i høstserien, lest i faksimile. Påstanden nr.
+      25 sa 3–0.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-c7029a8a05e78bb322ee782dfcb5d512/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Braatt 4—1» i høstserien, lest i faksimile. Påstanden nr.
+      25 sa 3–0. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-7980447adbf76b93d7f8cab45737efc2/score[0]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Hødd 3—0» i høstserien, lest i faksimile. Påstanden nr.
+      26 sa 4–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-7980447adbf76b93d7f8cab45737efc2/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Hødd 3—0» i høstserien, lest i faksimile. Påstanden nr.
+      26 sa 4–1.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-7980447adbf76b93d7f8cab45737efc2/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—Hødd 3—0» i høstserien, lest i faksimile. Påstanden nr.
+      26 sa 4–1. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-a6993bd8b5f1327c8885fecc66cbcabd/score[1]
+    change: remove
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—KFK 1—5» i høstserien, lest i faksimile. Påstanden nr. 28
+      sa 1–3.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1959-515a
+    path: seasons/year=1959/results/claimId=srcclaim-a6993bd8b5f1327c8885fecc66cbcabd/note
+    change: mutate
+    reason: >
+      Resultatlisten på side 60 fører «ÅFK—KFK 1—5» i høstserien, lest i faksimile. Påstanden nr. 28
+      sa 1–3. Noten gjengir det feilførte resultatet og skrives om.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/page
+    change: mutate
+    reason: >
+      Sesongen viser til side 69, som er en prosaoppsummering uten enkeltresultater. Resultatlisten
+      «A-lagets resultater» står på side 60, og alle radene i sesongen har eget sidetall.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "69"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-d1b60d31a1f32cd887ce2cae9de5fe40
+    change: remove
+    reason: >
+      Påstanden «Sunnmørscupen 1960: ÅFK–Aksla 4–1» viser til side 19. Siden er lest i faksimile og
+      omtaler en treningskamp mot Aksla som endte 1–1. Resultatlisten på side 60 har ikke resultatet
+      i Sunnmørscupen. Påstanden trekkes og blir stående under withdrawn med nummeret sitt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "19"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1960-146a
+    path: seasons/year=1960/results/srcclaim-c3e3a3780099ccfc84de7c6a6d2d3ea6
+    change: remove
+    reason: >
+      Påstanden «Sunnmørscupen 1960: ÅFK–Langevåg 1–3» viser til side 19. Siden er lest i faksimile
+      og omtaler reservelagets 0–1 mot Langevåg. Resultatlisten på side 60 har ikke resultatet i
+      Sunnmørscupen. Påstanden trekkes og blir stående under withdrawn med nummeret sitt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "19"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: events[2]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 90. minutt. Sunnmørsposten 26. april 2004, side 17, fører det på
+      overtid (90+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2004-10-24-aalesunds-fk-kongsvinger
+    path: events[3]
+    change: remove
+    reason: >
+      Moldskreds andre mål sto i 90. minutt. Sunnmørsposten 25. oktober 2004, side 17, fører
+      det på overtid (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+#
+# Desember 2026, opprydding etter arkivevalueringen (kap. 11 og 14): samme bane under flere
+# ID-er, dommernavn FotMob har skrevet uten æ, ø og å, to cupfinaler ført som ikke-nøytral
+# bane, og én målscorer med RSSSFs skrivefeil.
+  - entity: match
+    id: 2006-08-13-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2009-07-08-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2010-07-04-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2010-08-22-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2011-07-31-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2011-10-30-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2012-05-24-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2012-09-30-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2013-08-18-tromso-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «alfheim» og «alfheim-stadion» er samme bane, Alfheim. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «alfheim-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2013-10-06-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2014-04-28-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «arasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2015-06-27-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «soer-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2015-09-13-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «aaraasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2015-11-01-mjondalen-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «mjoendalen-stadion» og «isachsen-stadion» er samme bane, Mjøndalens hjemmebane. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «isachsen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2016-04-21-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «aaraasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2016-09-09-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «soer-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2017-10-30-lillestrom-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «aaraasen» og «arasen-stadion» er samme bane, Åråsen. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «arasen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2018-11-11-strommen-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «stroemmen-stadion» og «strommen-stadion» er samme bane, Strømmen stadion. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «strommen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2019-03-30-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «soer-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2019-05-12-strommen-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «stroemmen-stadion» og «strommen-stadion» er samme bane, Strømmen stadion. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «strommen-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2020-08-30-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «sparebanken-sor-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2021-05-30-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «sparebanken-sor-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2021-06-18-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2022-05-19-fjora-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2024-04-06-start-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «sparebanken-sor-arena» og «sor-arena» er samme bane, Sør Arena i Kristiansand. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «sor-arena».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2024-10-05-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2025-04-05-sogndal-aalesunds-fk
+    path: venueId
+    change: mutate
+    reason: >
+      «fosshaugane-campus» og «fosshaugane-stadion» er samme bane, Fosshaugane i Sogndal. Arkivet hadde fått flere ID-er
+      for den fordi kildene skriver navnet ulikt, og de er slått sammen til «fosshaugane-stadion».
+      Kampen ble spilt på samme sted som før; bare ID-en endres.
+    sources: []
+  - entity: match
+    id: 2016-03-19-fk-haugesund-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-04-17-aalesunds-fk-viking
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-04-24-aalesunds-fk-tromso
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-05-22-bodo-glimt-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-07-10-odds-ballklubb-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-08-05-tromso-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-08-21-stabaek-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-08-26-aalesunds-fk-sarpsborg-08
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2016-09-18-aalesunds-fk-stromsgodset
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-04-09-stromsgodset-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-04-23-rosenborg-bk-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-05-06-molde-fk-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-05-12-aalesunds-fk-valerenga
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-07-01-sogndal-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Trond Ivar Doevle», uten æ, ø og å. Samme dommer står som «Trond Ivar Døvle» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-07-16-fk-haugesund-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-09-18-odds-ballklubb-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2017-10-21-aalesunds-fk-kristiansund
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-06-24-aalesunds-fk-sk-brann
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-06-28-stromsgodset-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Marius Hansen Groetta», uten æ, ø og å. Samme dommer står som «Marius Hansen Grøtta» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-07-01-aalesunds-fk-mjondalen
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Sivert Oeksnes Amland», uten æ, ø og å. Samme dommer står som «Sivert Øksnes Amland» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-07-15-sandefjord-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Sivert Oeksnes Amland», uten æ, ø og å. Samme dommer står som «Sivert Øksnes Amland» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-08-30-start-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-10-18-stabaek-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-11-08-bodo-glimt-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-12-02-aalesunds-fk-sandefjord
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Marius Hansen Groetta», uten æ, ø og å. Samme dommer står som «Marius Hansen Grøtta» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-12-09-aalesunds-fk-stromsgodset
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Sivert Oeksnes Amland», uten æ, ø og å. Samme dommer står som «Sivert Øksnes Amland» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2020-12-22-mjondalen-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Dag Vidar Hafsaas», uten æ, ø og å. Samme dommer står som «Dag Vidar Hafsås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2026-03-15-aalesunds-fk-lillestrom
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Espen Eskaas», uten æ, ø og å. Samme dommer står som «Espen Eskås» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2026-05-20-aalesunds-fk-sk-brann
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Joergen Haugen», uten æ, ø og å. Samme dommer står som «Jørgen Haugen» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2026-05-29-aalesunds-fk-hamarkameratene
+    path: referee
+    change: mutate
+    reason: >
+      FotMob skriver «Mathias Stoefringshaug», uten æ, ø og å. Samme dommer står som «Mathias Støfringshaug» i andre
+      kamper i arkivet. Det er en skrivemåte som rettes, ikke en annen dommer.
+    sources: []
+  - entity: match
+    id: 2009-11-08-aalesunds-fk-molde-fk
+    path: neutralVenue
+    change: mutate
+    reason: >
+      Cupfinalen 2009 mot Molde ble spilt på Ullevaal i Oslo, som ikke er hjemmebanen til noen av lagene.
+      Kampen sto som ikke-nøytral bane fordi kilden den først ble hentet fra, ikke skiller.
+    sources: []
+  - entity: match
+    id: 2011-11-06-sk-brann-aalesunds-fk
+    path: neutralVenue
+    change: mutate
+    reason: >
+      Cupfinalen 2011 mot Brann ble spilt på Ullevaal i Oslo, som ikke er hjemmebanen til noen av lagene.
+      Kampen sto som ikke-nøytral bane fordi kilden den først ble hentet fra, ikke skiller.
+    sources: []
+  - entity: match
+    id: 2005-05-29-aalesunds-fk-fredrikstad
+    path: events[0]
+    change: remove
+    reason: >
+      Målscoreren sto som «Paolo dos Santos», slik RSSSF skriver ham i denne ene kampen.
+      Han står som «Paulo dos Santos» i 27 andre mål i arkivet, fra Dagsavisen og
+      Sunnmørsposten. Målet føres på nytt med samme minutt, lag og type.
+    sources: []
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: events[1]
+    change: remove
+    reason: >
+      2–0-målet sto på Rune Wiken i 32. minutt, lest av Dagsavisen 13. april 2004, side 37.
+      Sunnmørsposten (side 17) og Haugesunds Avis (side 29) samme dag gir det til Christian
+      Grindheim i 33. minutt. Målet føres på nytt med Grindheim og 33. minutt, og uenigheten
+      står som avgjort konflikt i kampfila.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Thetings mål sto som vanlig mål i 37. minutt, lest av Dagsavisen 19. april 2004, side
+      36. Sunnmørsposten (side 17) og Varden (side 55) samme dag fører det som straffe i 36.
+      minutt. Målet føres på nytt som straffe i 36. minutt.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Braatens andre mål sto i 80. minutt etter Dagsavisen 19. april 2004. Sunnmørsposten og
+      Varden samme dag har 79. minutt. Målet føres på nytt i 79. minutt og ellers uendret.
+  - entity: match
+    id: 2004-06-09-kongsvinger-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Selvmålet sto på «Kim Deinhoff». Keeperen heter Kim Deinoff i alle andre kamper i
+      arkivet og i Sunnmørsposten. Hendelsen føres på nytt med den skrivemåten og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 4447 er lest av Dagsavisen 21. juni 2004, side 32. Sunnmørsposten (side
+      17) og Ringerikes Blad (side 17) samme dag har 4477.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[0]
+    change: remove
+    reason: >
+      Ekebergs mål sto i 16. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 17. minutt. Målet føres på nytt i 17. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[1]
+    change: remove
+    reason: >
+      Steffensens mål sto i 18. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 19. minutt. Målet føres på nytt i 19. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[2]
+    change: remove
+    reason: >
+      Saalitis mål sto i 32. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 34. minutt. Målet føres på nytt i 34. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: events[3]
+    change: remove
+    reason: >
+      Aarøys første mål sto i 40. minutt etter Dagsavisen 21. juni 2004. Sunnmørsposten og
+      Ringerikes Blad samme dag har 42. minutt. Målet føres på nytt i 42. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: events[0]
+    change: remove
+    reason: >
+      Ørsals første mål sto i 11. minutt, lest av Dagsavisen 29. august 2004, side 39.
+      Sunnmørsposten (side 17) og Varden (side 51) 30. august har 12. minutt. Målet føres på
+      nytt i 12. minutt og ellers uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: events[1]
+    change: remove
+    reason: >
+      Ørsals andre mål sto som vanlig mål etter Dagsavisen 29. august 2004. Sunnmørsposten og
+      Varden 30. august fører det som straffe. Målet føres på nytt som straffe i 60. minutt.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: events[2]
+    change: remove
+    reason: >
+      Dos Santos' mål sto i 69. minutt etter Dagsavisen 29. august 2004. Sunnmørsposten og
+      Varden 30. august har 68. minutt. Målet føres på nytt i 68. minutt og ellers uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Karlsens første mål sto i 6. minutt, lest av Dagsavisen 6. september 2004, side 31.
+      Sunnmørsposten (side 17) og Nordlys (side 24) samme dag har 7. minutt. Målet føres på
+      nytt i 7. minutt og ellers uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Karlsens andre mål sto som vanlig mål. Nordlys 6. september 2004, side 24, fører det som
+      straffe, og referatet sier at han scoret fra straffemerket etter en drøy halvtime. Målet
+      føres på nytt som straffe i 33. minutt.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto på «Vegard Berg-Johansen». Laguttaket i samme kamp, kampene i 2002,
+      Sunnmørsposten og Nordlys skriver Vegard Berg Johansen. Målet føres på nytt med den
+      skrivemåten og ellers uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Rune Johansens mål sto som vanlig mål i 89. minutt etter Dagsavisen 6. september 2004.
+      Sunnmørsposten og Nordlys samme dag fører det som straffe i 88. minutt. Målet føres på
+      nytt som straffe i 88. minutt.
+  - entity: match
+    id: 2004-09-19-vard-haugesund-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto på «Kristian Simonsen». Laguttaket i samme kamp og de andre kampene i arkivet
+      skriver Christian Simonsen. Målet føres på nytt med den skrivemåten og ellers uendret.
+  - entity: match
+    id: 2004-09-26-aalesunds-fk-sandefjord
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 4444 er lest av Dagsavisen 27. september 2004, side 33. Sunnmørsposten
+      (side 17) og Sandefjords Blad (side 15) samme dag har 4544.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Oyugas mål sto i 52. minutt, lest av Dagsavisen 4. oktober 2004, side 35. Sunnmørsposten
+      (side 17) og Jærbladet (side 15) samme dag har 51. minutt. Målet føres på nytt i 51.
+      minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Hoseths mål sto i 64. minutt, lest av Dagsavisen 4. oktober 2004, side 35.
+      Sunnmørsposten (side 17) og Jærbladet (side 15) samme dag har 65. minutt. Målet føres på
+      nytt i 65. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Austnes' andre mål sto i 87. minutt, lest av Dagsavisen 4. oktober 2004, side 35.
+      Sunnmørsposten (side 17) og Jærbladet (side 15) samme dag har 88. minutt. Målet føres på
+      nytt i 88. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-24-aalesunds-fk-kongsvinger
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 4789 er hentet fra klubbens historieside om Kråmyra Stadion fra 2018.
+      Sunnmørsposten (side 17) og Dagsavisen (side 31) 25. oktober 2004 har begge 5046.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto på «Jon André Fredriksen». Laguttaket i samme kamp og Sunnmørsposten skriver
+      John André Fredriksen. Målet føres på nytt med den skrivemåten og ellers uendret.
+  - entity: match
+    id: 1947-08-24-aalesunds-fk-molde-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1947-08-24-aalesunds-fk-molde-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Norgesserien 1947–48 gikk over høst og vår. Sesongen føres på sluttåret, 1948, slik at
+      høst- og vårkampene i samme serie står i samme sesong og kan måles mot sluttabellen.
+    sources: []
+  - entity: match
+    id: 1947-08-24-aalesunds-fk-nordlandet
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1947-08-24-aalesunds-fk-nordlandet
+    path: competition/season
+    change: mutate
+    reason: >
+      Norgesserien 1947–48 gikk over høst og vår. Sesongen føres på sluttåret, 1948, slik at
+      høst- og vårkampene i samme serie står i samme sesong og kan måles mot sluttabellen.
+    sources: []
+  - entity: match
+    id: 1947-09-07-clausenengen-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1947-09-07-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Norgesserien 1947–48 gikk over høst og vår. Sesongen føres på sluttåret, 1948, slik at
+      høst- og vårkampene i samme serie står i samme sesong og kan måles mot sluttabellen.
+    sources: []
+  - entity: match
+    id: 1947-09-21-kfk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1947-09-21-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Norgesserien 1947–48 gikk over høst og vår. Sesongen føres på sluttåret, 1948, slik at
+      høst- og vårkampene i samme serie står i samme sesong og kan måles mot sluttabellen.
+    sources: []
+  - entity: match
+    id: 1947-10-05-aalesunds-fk-clausenengen
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1947-10-05-aalesunds-fk-clausenengen
+    path: competition/season
+    change: mutate
+    reason: >
+      Norgesserien 1947–48 gikk over høst og vår. Sesongen føres på sluttåret, 1948, slik at
+      høst- og vårkampene i samme serie står i samme sesong og kan måles mot sluttabellen.
+    sources: []
+  - entity: match
+    id: 1948-05-06-nordlandet-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1948-05-24-molde-fk-aalesunds-fk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1948-05-30-aalesunds-fk-kfk
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hører til Norgesserien 1947–48, distrikt VII, som var øverste nivå.
+      Arkivet hadde ingen konkurranse for Norgesserien, så kampen sto under 1. divisjon.
+      De åtte kampene arkivet har (4–1–3, 18–9) går opp i RSSSFs sluttabell (10 kamper, 5–1–4, 24–14).
+    sources: []
+  - entity: match
+    id: 1951-06-03-aalesunds-fk-asker
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen er fra kvalifiseringen til Hovedserien i juni 1951, mellom avdelingsvinnerne i
+      Landsdelsserien. Den sto som vanlig seriekamp. RSSSFs side for 1950–51 fører den som kvalifisering.
+    sources: []
+  - entity: match
+    id: 1951-06-10-kvik-halden-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen er fra kvalifiseringen til Hovedserien i juni 1951, mellom avdelingsvinnerne i
+      Landsdelsserien. Den sto som vanlig seriekamp. RSSSFs side for 1950–51 fører den som kvalifisering.
+    sources: []
+  - entity: match
+    id: 1951-06-17-kvik-trondheim-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen er fra kvalifiseringen til Hovedserien i juni 1951, mellom avdelingsvinnerne i
+      Landsdelsserien. Den sto som vanlig seriekamp. RSSSFs side for 1950–51 fører den som kvalifisering.
+    sources: []
+  - entity: match
+    id: 2005-05-08-aalesunds-fk-tromso
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertall avgjøres med resultatboksen i Dagsavisen 2005-05-09, side 28,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (10450). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2005-07-24-aalesunds-fk-rosenborg-bk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertall avgjøres med resultatboksen i Dagsavisen 2005-07-25, side 31,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (10885). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2007-04-29-odds-ballklubb-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2007-04-30, side 27,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Kjetil Sælen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2007-06-17-aalesunds-fk-stabaek
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2007-06-18, side 23,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Kjetil Sælen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2007-07-02-rosenborg-bk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2007-07-03, side 24,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Terje Hauge). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2007-08-26-lillestrom-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2007-08-27, side 28,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Espen Berntsen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2008-03-29-valerenga-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertall avgjøres med resultatboksen i Dagsavisen 2008-03-31, side 22,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (14260). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2008-09-14-hamarkameratene-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2008-09-15, side 21,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Svein Oddvar Moen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2010-09-12-odds-ballklubb-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2010-09-13, side 29,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Ken Henry Johnsen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2011-08-21-stromsgodset-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2011-08-22, side 33,
+      som en tredje, uavhengig kilde. Den er enig med rsssf (Svein-Erik Edvartsen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2013-10-06-lillestrom-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2013-10-07, side 33,
+      som en tredje, uavhengig kilde. Den er enig med wikipedia (Ola Hobber Nilsen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2013-10-06-lillestrom-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Arkivet brukte «Fredrik Stoor» fra RSSSF. Wikipedia og resultatboksen i Dagsavisen 2013-10-07, side 33,
+      oppgir begge Ola Hobber Nilsen. Fredrik Stoor var spiller på Lillestrøm i 2013, ikke dommer,
+      så RSSSF har ført et spillernavn i dommerfeltet.
+    sources: []
+  - entity: match
+    id: 2017-04-17-aalesunds-fk-lillestrom
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertall avgjøres med resultatboksen i Dagsavisen 2017-04-19, side 34,
+      som en tredje, uavhengig kilde. Den er enig med fotmob (5370). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2020-11-28-sk-brann-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med resultatboksen i Dagsavisen 2020-11-30, side 26,
+      som en tredje, uavhengig kilde. Den er enig med fotmob (Ola Hobber Nilsen). Begge de opprinnelige verdiene
+      blir stående i konflikten, avisas verdi legges til, og avgjørelsen får begrunnelse og dato.
+    sources: []
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: events[1]
+    change: remove
+    reason: >
+      Holms mål sto i 65. minutt, lest av Dagsavisen 26. april 2004, side 32. Sunnmørsposten
+      (side 17) og Drammens Tidende (side 31) samme dag har 66. minutt. Målet føres på nytt i
+      66. minutt og ellers uendret.
+  - entity: match
+    id: 2004-05-31-aalesunds-fk-vard-haugesund
+    path: events[1]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 27. minutt, lest av Dagsavisen 1. juni 2004, side 36.
+      Sunnmørsposten (side 17) og Haugesunds Avis (side 29) samme dag har 28. minutt. Målet
+      føres på nytt i 28. minutt og ellers uendret.
+  - entity: match
+    id: 2004-06-27-kongsvinger-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Austnes' mål sto i 21. minutt, lest av Dagsavisen 28. juni 2004, side 32. Sunnmørsposten
+      (side 17) og Glåmdalen (side 16) samme dag har 23. minutt. Målet føres på nytt i 23.
+      minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Oyugas mål ble flyttet fra 52. til 51. minutt i #323 etter Sunnmørsposten og Jærbladet.
+      Rogalands Avis 4. oktober 2004, side 27, har 52 som Dagsavisen, så det står to mot to.
+      Målet føres tilbake i 52. minutt, verdien som sto der først.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Austnes' første mål sto i 85. minutt etter Dagsavisen 4. oktober 2004. Sunnmørsposten
+      (side 17) og Rogalands Avis (side 27) samme dag har 84. minutt, Jærbladet 83. Målet
+      føres på nytt i 84. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om Oyugas minutt sto som avgjort for 51. minutt. Med Rogalands Avis står det
+      to mot to, og konflikten føres på nytt som uavgjort med alle fire avisene.
+  - entity: match
+    id: 2004-10-17-honefoss-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 53. minutt, lest av Dagsavisen 18. oktober 2004, side 32.
+      Sunnmørsposten (side 17) og Ringerikes Blad (side 13) samme dag har 51. minutt. Målet
+      føres på nytt i 51. minutt og ellers uendret.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet ble ført på «John André Fredriksen» i #323 etter Sunnmørsposten, som også er
+      kilden til laguttaket. Dagsavisen og Moss Avis (side 16) 1. november 2004 skriver Jon
+      André, Moss Avis med bindestrek. Målet føres tilbake på Jon André Fredriksen og ellers
+      uendret.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: lineups/home/subs[2]
+    change: remove
+    reason: >
+      Innbytteren sto som «John André Fredriksen» etter Sunnmørsposten. Dagsavisen og Moss
+      Avis skriver Jon André. Navnet føres som Jon André Fredriksen, likt med målet.
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om scoreren av målet i 33. minutt (events[1].player) får en merknad:
+      Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av
+      et menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Grindheims mål (events[1].minute) får en merknad: Sunnmørsposten
+      og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Pozniaks mål (events[0].minute) beholder merknaden sin og får en
+      setning til: Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke
+      kontrollert av et menneske. Verdiene står uendret.
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Haugesunds Avis 2004-04-13, side 29, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om måltypen for Thetings mål, straffe eller ikke (events[1].type) får en merknad:
+      Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et
+      menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Thetings mål (events[1].minute) får en merknad: Sunnmørsposten og
+      Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Braatens mål (events[4].minute) får en merknad: Sunnmørsposten og
+      Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-04-18-skeid-aalesunds-fk
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Varden 2004-04-19, side 55, får setningen «Lest én gang av en assistent
+      og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av merknaden
+      står uendret.
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Skiris mål (events[0].minute) beholder merknaden sin og får en
+      setning til: Sunnmørsposten og Drammens Tidende er lest i faksimile av en assistent og ikke
+      kontrollert av et menneske. Verdiene står uendret.
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Holms mål (events[1].minute) får en merknad: Sunnmørsposten og
+      Drammens Tidende er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Drammens Tidende 2004-04-26, side 31, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-05-31-aalesunds-fk-vard-haugesund
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Moldskreds mål (events[1].minute) får en merknad: Sunnmørsposten
+      og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-05-31-aalesunds-fk-vard-haugesund
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Haugesunds Avis 2004-06-01, side 29, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-06-09-kongsvinger-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Brodtkorbs mål (events[2].minute) beholder merknaden sin og får
+      en setning til: Sunnmørsposten og Glåmdalen er lest i faksimile av en assistent og ikke
+      kontrollert av et menneske. Verdiene står uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om tilskuertallet (attendance) får en merknad: Sunnmørsposten og Ringerikes Blad
+      er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene, valget og
+      begrunnelsen står uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Ekebergs mål (events[0].minute) får en merknad: Sunnmørsposten og
+      Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Steffensens mål (events[1].minute) får en merknad: Sunnmørsposten
+      og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: conflicts[3]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Saalitis mål (events[2].minute) får en merknad: Sunnmørsposten og
+      Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: conflicts[4]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Aarøys mål (events[3].minute) får en merknad: Sunnmørsposten og
+      Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-06-20-aalesunds-fk-honefoss
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Ringerikes Blad 2004-06-21, side 17, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-06-27-kongsvinger-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Austnes' mål (events[0].minute) får en merknad: Sunnmørsposten og
+      Glåmdalen er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-06-27-kongsvinger-aalesunds-fk
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Glåmdalen 2004-06-28, side 16, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Ørsals mål (events[0].minute) får en merknad: Sunnmørsposten og
+      Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om måltypen for Ørsals mål, straffe eller ikke (events[1].type) får en merknad:
+      Sunnmørsposten og Varden er lest i faksimile av en assistent og ikke kontrollert av et
+      menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Santos' mål (events[2].minute) får en merknad: Sunnmørsposten og
+      Varden er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-08-28-aalesunds-fk-hodd
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Varden 2004-08-30, side 51, får setningen «Lest én gang av en assistent
+      og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av merknaden
+      står uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Karlsens mål (events[0].minute) får en merknad: Sunnmørsposten og
+      Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om måltypen for Karlsens mål, straffe eller ikke (events[1].type) får en merknad:
+      Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et
+      menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Johansens mål (events[3].minute) får en merknad: Sunnmørsposten
+      og Nordlys er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: conflicts[3]
+    change: remove
+    reason: >
+      Konflikten om måltypen for Johansens mål, straffe eller ikke (events[3].type) får en
+      merknad: Sunnmørsposten og Nordlys er lest i faksimile av en assistent og ikke kontrollert
+      av et menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-09-05-tromsdalen-aalesunds-fk
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Nordlys 2004-09-06, side 24, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-09-26-aalesunds-fk-sandefjord
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om tilskuertallet (attendance) får en merknad: Sunnmørsposten og Sandefjords Blad
+      er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene, valget og
+      begrunnelsen står uendret.
+  - entity: match
+    id: 2004-09-26-aalesunds-fk-sandefjord
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Sandefjords Blad 2004-09-27, sidene 14 og 15, får setningen «Lest én
+      gang av en assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.»
+      Resten av merknaden står uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Oyugas mål (events[0].minute) beholder merknaden sin og får en
+      setning til: Sunnmørsposten, Jærbladet og Rogalands Avis er lest i faksimile av en assistent
+      og ikke kontrollert av et menneske. Verdiene står uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Hoseths mål (events[1].minute) får en merknad: Sunnmørsposten og
+      Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Austnes' mål (events[4].minute) får en merknad: Sunnmørsposten og
+      Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene,
+      valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[3]
+    change: remove
+    reason: >
+      Konflikten om scoreren av målet i 88. minutt (events[4].player) får en merknad:
+      Sunnmørsposten og Jærbladet er lest i faksimile av en assistent og ikke kontrollert av et
+      menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: conflicts[4]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Austnes' mål (events[3].minute) får en merknad: Sunnmørsposten,
+      Jærbladet og Rogalands Avis er lest i faksimile av en assistent og ikke kontrollert av et
+      menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-03-bryne-aalesunds-fk
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringene for Jærbladet 2004-10-04, side 15 og Rogalands Avis 2004-10-04, side 27,
+      får setningen «Lest én gang av en assistent og ikke kontrollert av et menneske.» foran
+      «Ingen avistekst er lagret.» Resten av merknaden står uendret.
+  - entity: match
+    id: 2004-10-17-honefoss-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om minuttet for Moldskreds mål (events[1].minute) får en merknad: Sunnmørsposten
+      og Ringerikes Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
+      Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-17-honefoss-aalesunds-fk
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Ringerikes Blad 2004-10-18, side 13, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2004-10-24-aalesunds-fk-kongsvinger
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om tilskuertallet (attendance) får en merknad: Sunnmørsposten og Dagsavisen er
+      lest i faksimile av en assistent og ikke kontrollert av et menneske. Verdiene, valget og
+      begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om scoreren av målet i 86. minutt (events[2].player) får en merknad:
+      Sunnmørsposten og Moss Avis er lest i faksimile av en assistent og ikke kontrollert av et
+      menneske. Verdiene, valget og begrunnelsen står uendret.
+  - entity: match
+    id: 2004-10-31-moss-aalesunds-fk
+    path: providers/providerId=nasjonalbiblioteket/note
+    change: mutate
+    reason: >
+      Kildeoppføringen for Moss Avis 2004-11-01, side 16, får setningen «Lest én gang av en
+      assistent og ikke kontrollert av et menneske.» foran «Ingen avistekst er lagret.» Resten av
+      merknaden står uendret.
+  - entity: match
+    id: 2005-04-10-rosenborg-bk-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Strands mål sto i 57. minutt, slik RSSSF fører det. Sunnmørsposten (side 19) og
+      Dagsavisen (side 29) 11. april 2005 har 58. minutt. Målet føres på nytt i 58. minutt og
+      ellers uendret.
+  - entity: match
+    id: 2005-04-10-rosenborg-bk-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Helstads mål sto i 92. minutt, slik RSSSF fører det. Sunnmørsposten 11. april 2005,
+      side 19, fører det på overtid (90+2). Målet føres på nytt med tilleggstiden og ellers
+      uendret.
+  - entity: match
+    id: 2005-05-02-aalesunds-fk-sk-brann
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren sto som Roy Helge Olsen, slik Wikipedia fører det. Sunnmørsposten (side 19) og
+      Bergensavisen (side 22) 3. mai 2005 har Kjell Alseth, Stjørdals-Blink.
+  - entity: match
+    id: 2005-05-02-aalesunds-fk-sk-brann
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommer avgjøres med Bergensavisen 3. mai 2005, side 22, som
+      en tredje kilde. Den er enig med Sunnmørsposten (Kjell Alseth). Begge de opprinnelige
+      verdiene blir stående i konflikten, avisas verdi legges til, og avgjørelsen får
+      begrunnelse og dato.
+  - entity: match
+    id: 2005-05-11-hareid-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Målet sto på «Haraldur Freyr Guðmundsson». Spilleren heter Haraldur Gudmundsson i over
+      hundre andre kamper i arkivet. Målet føres på nytt med den skrivemåten og ellers uendret.
+  - entity: match
+    id: 2005-05-11-hareid-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Målet sto på «Abdoulaye Mbaye». Spilleren heter Abdoulaye M'Baye i tolv andre kamper i
+      arkivet og i Sunnmørsposten 12. mai 2005, side 22. Målet føres på nytt med den
+      skrivemåten og ellers uendret.
+  - entity: match
+    id: 2005-05-16-molde-fk-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Husøys mål sto i 54. minutt, slik RSSSF fører det. Sunnmørsposten (side 19) og
+      Dagsavisen (side 34) 18. mai 2005 har 55. minutt. Målet føres på nytt i 55. minutt og
+      ellers uendret.
+  - entity: match
+    id: 2005-05-16-molde-fk-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Moldskreds mål sto i 87. minutt, slik RSSSF fører det. Sunnmørsposten (side 19) og
+      Dagsavisen (side 34) 18. mai 2005 har 88. minutt. Målet føres på nytt i 88. minutt og
+      ellers uendret.
+  - entity: match
+    id: 2005-06-12-lillestrom-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Sundgots andre mål sto i 82. minutt, slik RSSSF fører det. Sunnmørsposten (side 17) og
+      Romerikes Blad (side 22) 13. juni 2005 har 81. minutt. Målet føres på nytt i 81. minutt
+      og ellers uendret.
+  - entity: match
+    id: 2005-06-19-aalesunds-fk-start
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 20. juni 2005, side 19, fører det på overtid
+      (90+2). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2005-07-31-odds-ballklubb-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Målet sto på «Oliver Occean». Spilleren heter Olivier Occean i Sunnmørsposten 1. august
+      2005, side 15, i Telemarksavisa samme dag, side 27, og i tolv andre kamper i arkivet.
+      Målet føres på nytt med den skrivemåten og ellers uendret.
+  - entity: match
+    id: 2005-08-03-aalesunds-fk-hamarkameratene
+    path: events[1]
+    change: remove
+    reason: >
+      Lasse Olsens utligning sto som vanlig mål, slik RSSSF fører det. Sunnmørsposten (side 21)
+      og Hamar Arbeiderblad (side 26) 4. august 2005 fører det som straffe. Målet føres på nytt
+      som straffemål i 78. minutt og ellers uendret.
+  - entity: match
+    id: 2005-08-03-aalesunds-fk-hamarkameratene
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres med Hamar Arbeiderblad 4. august 2005, side 26,
+      som en tredje kilde. Den er enig med Sunnmørsposten om at utligningen kom på straffe.
+      Begge de opprinnelige verdiene blir stående i konflikten, avisas verdi legges til, og
+      avgjørelsen får begrunnelse og dato.
+  - entity: match
+    id: 2005-09-13-aalesunds-fk-molde-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 14. september 2005, side 20, fører det på overtid
+      (90+3). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2005-10-02-aalesunds-fk-lillestrom
+    path: events[0]
+    change: remove
+    reason: >
+      Lasse Olsens mål sto i 56. minutt, slik RSSSF fører det. Sunnmørsposten (side 17) og
+      Romerikes Blad (side 22) 3. oktober 2005 har 57. minutt. Målet føres på nytt i 57. minutt
+      og ellers uendret.
+  - entity: match
+    id: 2005-10-29-viking-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 31. oktober 2005, side 20, fører det på overtid
+      (90+1). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2006-04-30-moss-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Aarøys andre mål sto i 78. minutt, lest av Dagsavisen. Sunnmørsposten (side 19) og Moss
+      Avis (side 20) 2. mai 2006 har 79. minutt. Målet føres på nytt i 79. minutt og ellers
+      uendret.
+  - entity: match
+    id: 2006-04-30-moss-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Fredriksens andre mål sto i 82. minutt, lest av Dagsavisen. Sunnmørsposten (side 19) og
+      Moss Avis (side 20) 2. mai 2006 har 83. minutt. Målet føres på nytt i 83. minutt og
+      ellers uendret.
+  - entity: match
+    id: 2006-04-30-moss-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Austnes' mål sto i 90. minutt, lest av Dagsavisen. Sunnmørsposten (side 19) og Moss Avis
+      (side 20) 2. mai 2006 har 89. minutt. Målet føres på nytt i 89. minutt og ellers uendret.
+  - entity: match
+    id: 2006-05-21-honefoss-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertall avgjøres med Ringerikes Blad 22. mai 2006,
+      side 13, som en tredje kilde. Den er enig med Dagsavisen (1509). Begge de opprinnelige
+      verdiene blir stående i konflikten, avisas verdi legges til, og avgjørelsen får
+      begrunnelse og dato.
+  - entity: match
+    id: 2006-07-05-lov-ham-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Målet sto på «Haraldur Gudmundson». Spilleren heter Haraldur Gudmundsson i over hundre
+      andre kamper i arkivet. Målet føres på nytt med den skrivemåten og ellers uendret.
+  - entity: match
+    id: 2006-07-19-valerenga-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Målet sto i 90. minutt. Sunnmørsposten 20. juli 2006, side 24, fører det på overtid
+      (90+4). Målet føres på nytt med tilleggstiden og ellers uendret.
+  - entity: match
+    id: 2006-09-03-aalesunds-fk-lov-ham
+    path: events[0]
+    change: remove
+    reason: >
+      Endre Hansens mål sto i 32. minutt, lest av Dagsavisen. Sunnmørsposten (side 21) og
+      Bergensavisen (side 28) 4. september 2006 har 33. minutt. Målet føres på nytt i 33.
+      minutt og ellers uendret.
+  - entity: match
+    id: 2006-09-03-aalesunds-fk-lov-ham
+    path: events[1]
+    change: remove
+    reason: >
+      Selvmålet sto i 40. minutt uten navn, lest av Dagsavisen. Sunnmørsposten (side 21) og
+      Bergensavisen (side 28) 4. september 2006 har 39. minutt og gir det til Arve Walde.
+      Selvmålet føres på nytt i 39. minutt med navnet og ellers uendret.
+  - entity: match
+    id: 2006-09-03-aalesunds-fk-lov-ham
+    path: events[2]
+    change: remove
+    reason: >
+      Selvmålet sto i 61. minutt uten navn, lest av Dagsavisen. Sunnmørsposten (side 21) og
+      Bergensavisen (side 28) 4. september 2006 har 62. minutt og gir det til Knut Walde.
+      Selvmålet føres på nytt i 62. minutt med navnet og ellers uendret.
+  - entity: match
+    id: 2006-10-29-aalesunds-fk-kongsvinger
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 10300 er lest av Dagsavisen 30. oktober 2006. Sunnmørsposten (side 23) og
+      Glåmdalen (side 18) samme dag har 10310.
+  - entity: match
+    id: 2006-10-29-aalesunds-fk-kongsvinger
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertall avgjøres med Glåmdalen 30. oktober 2006, side 18,
+      som en tredje kilde. Den er enig med Sunnmørsposten (10310). Begge de opprinnelige
+      verdiene blir stående i konflikten, avisas verdi legges til, og avgjørelsen får
+      begrunnelse og dato.
+  - entity: match
+    id: 2006-11-05-pors-grenland-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren sto som Frank Vig, lest av Dagsavisen. Sunnmørsposten (side 24) og Varden (side
+      42) 6. november 2006 har Frank Vik, Bergby, og han heter Frank Vik i seks andre kamper i
+      arkivet.
+  - entity: person
+    id: tellef-ytterland
+    path: file
+    change: delete_file
+    reason: >
+      «Tellef Ytterland» og «Tellef Brattberg Ytterland» er samme spiller. Begge filene gjelder
+      en AaFK-spiller fra akademiet i 2024–2026, og laguttakene 2024–2025 bruker bare den lange
+      formen. Proffkontrakten 15. juni 2025 sto på den korte fila, og samme dag står han i
+      laguttaket mot Stabæk. De to overgangene på fila (inn-academy-2025 og ut-levanger-2026)
+      flyttes uendret til tellef-brattberg-ytterland, og «Tellef Ytterland» føres i names der.
+  - entity: match
+    id: 1963-10-13-rosenborg-bk-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 2–0 til 5–1 til Rosenborg. Tidens Krav 14.10.1963 s. 1 (referat og
+      tippeliste) og s. 10 (resultatspalten) og medlemsbladet 1965 s. 16 («ÅFK—Rosenborg* 1—5»)
+      har 5–1. 0–2 er vårkampen på Aksla, som Tidens Krav 27.5.1963 fører som
+      Ålesund–Rosenborg 0–2.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: match
+    id: 1963-10-13-rosenborg-bk-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 2–0 til 5–1 til Rosenborg. Tidens Krav 14.10.1963 s. 1 (referat og
+      tippeliste) og s. 10 (resultatspalten) og medlemsbladet 1965 s. 16 («ÅFK—Rosenborg* 1—5»)
+      har 5–1. 0–2 er vårkampen på Aksla, som Tidens Krav 27.5.1963 fører som
+      Ålesund–Rosenborg 0–2.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: match
+    id: 1963-10-13-rosenborg-bk-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1963-400c:48/fields[1]
+    change: remove
+    reason: >
+      Sesongoversikten i medlemsbladet 1963 s. 48 fører 0–2 sett fra AaFK, som er resultatet
+      fra vårkampen. Kilden står fortsatt for at kampen ble spilt, men ikke for resultatet,
+      som nå hviler på Tidens Krav og medlemsbladet 1965.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: match
+    id: 1963-10-13-rosenborg-bk-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1963-400c:48/fields[2]
+    change: remove
+    reason: >
+      Sesongoversikten i medlemsbladet 1963 s. 48 fører 0–2 sett fra AaFK, som er resultatet
+      fra vårkampen. Kilden står fortsatt for at kampen ble spilt, men ikke for resultatet,
+      som nå hviler på Tidens Krav og medlemsbladet 1965.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: match
+    id: 1963-10-13-rosenborg-bk-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1963-400c:48/note
+    change: mutate
+    reason: >
+      Merknaden får med at Tidens Krav 14.10.1963 og medlemsbladet 1965 fører 5–1, og at 0–2
+      er vårkampen på Aksla. Den opprinnelige setningen står uendret først i merknaden.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1963-400c
+    path: seasons/year=1963/results/claimId=srcclaim-139f18d00a8730ae80244ee0a6772043/matchId
+    change: remove
+    reason: >
+      Påstanden «Rosenborg borte, 0–2 sett fra AaFK» (s. 48) pekte på kampen 13. oktober 1963,
+      som endte 5–1 til Rosenborg. 0–2 er vårkampen på Aksla, som ikke er i arkivet ennå.
+      Koblingen fjernes, og påstanden står ellers uendret.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1963/results/claimId=srcclaim-c6530b77d6047d1e0b50cc9ed27d297c/matchId
+    change: remove
+    reason: >
+      Linjen «ÅFK—Rosenborg 0—2» på s. 16 står uten stjerne og er vårkampen på Aksla, ikke
+      høstkampen i Trondheim 13. oktober 1963. Høstkampen er linjen «ÅFK—Rosenborg* 1—5» på
+      samme side. Vårkampen er ikke i arkivet ennå, så koblingen fjernes.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1977-07-27-aalesunds-fk-vard
+    path: file
+    change: delete_file
+    reason: >
+      Klubbfilene «vard» og «vard-haugesund» er samme klubb, SK Vard Haugesund. Ligatabellene i
+      2. divisjon 1973 og 1975 fører laget som «vard», mens AaFKs kamper mot det i de samme
+      seriene (27. mai 1973 og 29. juni 1975) står på vard-haugesund. Lagene er kampens
+      identitet, så NM-kampen 27. juli 1977 (Aalesund–Vard 1–2, 3. runde) føres på nytt som
+      1977-07-27-aalesunds-fk-vard-haugesund og ellers uendret. RSSSF-aliaset står som kilden
+      laget det.
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1977
+    path: seasons/year=1977/results/claimId=srcclaim-6b3a33750eca074cdd77ef4de2c7bcbc/opponentClubId
+    change: mutate
+    reason: >
+      Påstanden «Aalesund - Vard 1-2» på s. 13 er knyttet til klubbfila vard, som slås sammen
+      med vard-haugesund. Kildens egen skrivemåte «Vard» står uendret i opponent.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1977
+        page: "13"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1977
+    path: seasons/year=1977/results/claimId=srcclaim-6b3a33750eca074cdd77ef4de2c7bcbc/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på NM-kampen 27. juli 1977, som får ny ID når klubbene slås sammen:
+      1977-07-27-aalesunds-fk-vard-haugesund.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1977
+        page: "13"
+  - entity: match
+    id: 1964-05-10-aalesunds-fk-hodd
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt lørdag 9. mai, ikke 10. mai. Tidens Krav 11.5.1964 s. 6, lest i
+      faksimile, sier at Hødd og Aalesund spilte 1–1 «i Ålesund lørdag». Datoen 10. mai kom
+      fra terminlisten i medlemsbladet 1964 s. 20, som sier når kampen var satt opp. Datoen er
+      en del av ID-en, så kampen føres på nytt som 1964-05-09-aalesunds-fk-hodd, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+        page: "20"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1964-9418
+    path: seasons/year=1964/results/claimId=srcclaim-b3922b61bf07ca0a3bd8d66491ba0cd6/matchId
+    change: mutate
+    reason: >
+      Påstanden «Hødd 1–1» følger kampen til den nye ID-en 1964-05-09-aalesunds-fk-hodd.
+      Påstanden selv er uendret, også terminlistedatoen 10. mai, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1964/results/claimId=srcclaim-4466175c5139b163df90401fd8a592cc/matchId
+    change: mutate
+    reason: >
+      Linjen «ÅFK—Hødd 1—1» i oversikten over 1964 følger kampen til den nye ID-en
+      1964-05-09-aalesunds-fk-hodd.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: match
+    id: 1965-05-23-aalesunds-fk-herd
+    path: file
+    change: delete_file
+    reason: >
+      Serieåpningen mot Herd ble spilt søndag 2. mai, ikke 23. mai. Tidens Krav 3.5.1965 s. 12,
+      lest i faksimile, omtaler Ålesund–Herd 1–1 «på Aksla stadion i går» og kaller kampen
+      serieåpningen. 23. mai spilte ÅFK 5–4 mot KFK i Kristiansund, og Herd spilte 1–1 mot CFK
+      på Aksla (Tidens Krav 24.5.1965 s. 6). Datoen 23. mai kom fra en OCR-kobling mot
+      Sunnmørsposten 24.5.1965 s. 2 som trolig gjelder Herd–CFK, så den koblingen tas ikke med
+      videre. Kampen føres på nytt som 1965-05-02-aalesunds-fk-herd med lag og resultat
+      uendret, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "45"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1965/results/claimId=srcclaim-6bda887d43b4e9f504e280edfa75d652/matchId
+    change: mutate
+    reason: >
+      Linjen «ÅFK–Herd 1–1», den første i serien i oversikten over 1965, følger kampen til den
+      nye ID-en 1965-05-02-aalesunds-fk-herd.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "45"
+  - entity: match
+    id: 1972-04-30-aalesunds-fk-frigg
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt lørdag 29. april, ikke søndag 30. april. Tidens Krav 2.5.1972 s. 6, lest
+      i faksimile, sier at Frigg vant 2–0 over Aalesund i 2. divisjonspremieren «på Aksla stadion
+      lørdag». Datoen 30. april kom fra vårterminlisten i medlemsbladet 1972 s. 2. Kampen føres
+      på nytt som 1972-04-29-aalesunds-fk-frigg, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
+        page: "2"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+        page: "2"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1972-10d9
+    path: seasons/year=1972/results/claimId=srcclaim-ac4d591e9a990c55ff5e6d30b024e64b/matchId
+    change: mutate
+    reason: >
+      Påstanden «Frigg 0–2» følger kampen til den nye ID-en 1972-04-29-aalesunds-fk-frigg.
+      Påstanden selv er uendret, også terminlistedatoen 30. april, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+        page: "2"
+  - entity: match
+    id: 1973-06-24-molde-fk-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt St. Hansaften, lørdag 23. juni, ikke 24. juni. Tidens Krav 25.6.1973
+      s. 6, lest i faksimile, nevner seieren over Aalesund 1–0 «St. Hansaften på Molde stadion»
+      og «Kampen mot Aalesund lørdag». Datoen 24. juni kom fra vårterminlisten i medlemsbladet
+      1973 s. 4. Kampen føres på nytt som 1973-06-23-molde-fk-aalesunds-fk, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
+        page: "4"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-d4e1
+        page: "2"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1973-d4e1
+    path: seasons/year=1973/results/claimId=srcclaim-6583e11ca0a65656860ff883541d3c97/matchId
+    change: mutate
+    reason: >
+      Påstanden «Molde 0–1» følger kampen til den nye ID-en 1973-06-23-molde-fk-aalesunds-fk.
+      Påstanden selv er uendret, også terminlistedatoen 24. juni, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-d4e1
+        page: "2"
+  - entity: match
+    id: 1974-05-11-aalesunds-fk-moss
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt søndag 12. mai, ikke lørdag 11. mai. Tidens Krav 13.5.1974 s. 8, lest i
+      faksimile, sier at Aalesund slo Moss 2–1 «søndag» i 2. divisjonskampen på Aksla. Datoen
+      11. mai kom fra vårterminlisten i medlemsbladet 1974 s. 9. Kampen føres på nytt som
+      1974-05-12-aalesunds-fk-moss, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat
+      og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
+        page: "9"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-db4e
+        page: "7"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1974-db4e
+    path: seasons/year=1974/results/claimId=srcclaim-16550f42048b4bd7f08a8f576a876d43/matchId
+    change: mutate
+    reason: >
+      Påstanden «Moss 2–1» følger kampen til den nye ID-en 1974-05-12-aalesunds-fk-moss.
+      Påstanden selv er uendret, også terminlistedatoen 11. mai, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-db4e
+        page: "7"
+  - entity: match
+    id: 1975-06-03-varegg-fotball-men-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt søndag 25. mai, ikke tirsdag 3. juni. Tidens Krav 26.5.1975 s. 6, lest i
+      faksimile, har en NTB-melding fra Bergen om 1–1 mellom Varegg og Aalesund «på Krohnsminde
+      i 2. divisjonsoppgjøret søndag». Datoen 3. juni kom fra terminlisten i medlemsbladet 1975
+      s. 4. Kampen føres på nytt som 1975-05-25-varegg-fotball-men-aalesunds-fk, med lag og resultat uendret, terminlisten som kilde for oppsettet men ikke for datoen, Tidens Krav som referat og en avgjort konflikt om dato.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
+        page: "4"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1975-5323
+        page: "7"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1975-5323
+    path: seasons/year=1975/results/claimId=srcclaim-4bfb0ce24117df96adf933aa97d19cbe/matchId
+    change: mutate
+    reason: >
+      Påstanden «Varegg 1–1» følger kampen til den nye ID-en
+      1975-05-25-varegg-fotball-men-aalesunds-fk. Påstanden selv er uendret, også
+      terminlistedatoen 3. juni, som er det kilden sier.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1975-5323
+        page: "7"

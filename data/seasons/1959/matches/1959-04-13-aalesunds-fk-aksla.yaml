@@ -1,0 +1,62 @@
+id: 1959-04-13-aalesunds-fk-aksla
+date: 1959-04-13
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1959
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: aksla
+  score: 0
+  halfTimeScore: 0
+neutralVenue: true
+referee: Arthur Johannesen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7e5f2ea18dd08013ef220cc23bd72566?page=3
+    date: 1959-04-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7e5f2ea18dd08013ef220cc23bd72566?page=3
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten tirsdag 14.4.1959 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «ÅFK–Aksla 3–0» sier at ÅFK møtte Aksla «i Sunnmørscupen på Nørve i går», mandag 13. april, og vant 3–0 etter 2 × 20 minutter. To mål kom like før pause og det tredje i andre omgang, så det sto 2–0 ved pause. Dommer var Arthur Johannessen fra Rollon; navnet er ført med samme stavemåte som i ÅFK–Hødd 26.4.1959. Kampen gikk på Nørve, ikke på ÅFKs hjemmebane, og arkivet har ikke Nørvebanen som bane. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Aksla 3–0 i Vårcupen (2 × 20 minutter).
+  - sourceId: sunnmore-fotballkrets-arsrapport-1959
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Aksla 3–0 i Sunnmørscupen 1959, avdeling VI.

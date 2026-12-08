@@ -10,14 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: tromso
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10450
+referee: Tommy Skjerven
+events:
+  - minute: 61
+    type: goal
+    team: away
+    player: Lars Iver Strand
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Eirik Hoseth
+      - Lasse Olsen
+      - Morten Moldskred
+    subs:
+      - Kim Deinoff
+      - Rune Johansen
+      - Stian Johnsen
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Bo Andersen
+      - Thomas Hafstad
+      - Arne Vidar Moen
+      - Benjamin Kibebe
+      - Janne Hietanen
+      - Patrice Bernier
+      - Jonas Johansen
+      - Ole Andreas Nilsen
+      - Lars Iver Strand
+      - Hans Åge Yndestad
+      - Ole Martin Årst
+    subs:
+      - Bjørn Johansen
+      - Daniel Torres
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d036402ab7ec4816d581a9ed61d2f147?page=16
+    date: 2005-05-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,8 +76,54 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/6s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d036402ab7ec4816d581a9ed61d2f147?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8eba82dd8cf6a7722a35aefeac695ba7?page=27
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om tilskuertall; se conflicts.
+sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 10450
+        providerId: rsssf
+      - value: 10400
+        providerId: wikipedia
+      - value: 10450
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 2005-05-09, side 28, resultatboks lest med OCR: https://www.nb.no/items/8eba82dd8cf6a7722a35aefeac695ba7?page=27"
+    resolved: true
+    chosen: 10450
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: Resultatboksen i Dagsavisen 2005-05-09, side 28, oppgir 10450, og er en tredje kilde, uavhengig av de to som var uenige. Avgjort maskinelt etter regelen «en tredje kilde som er enig med nøyaktig én av verdiene»; boksen er lest med OCR, og ingen har sett på faksimilen, som er åpen hos Nasjonalbiblioteket.
+    locked: false
 tags: []
 aliases:
   rsssf: 2005-premier-2005-05-08-aalesunds-fk-tromso

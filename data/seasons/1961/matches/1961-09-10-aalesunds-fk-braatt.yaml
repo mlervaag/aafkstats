@@ -1,0 +1,50 @@
+id: 1961-09-10-aalesunds-fk-braatt
+date: 1961-09-10
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: braatt
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/8a3ac74182a8f7da1cdb9be0c234f04c?page=4
+    date: 1961-09-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a3ac74182a8f7da1cdb9be0c234f04c?page=4
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 11.9.1961 s. 5 av en assistent 8. desember 2026. Referatet omtaler 2. divisjonskampen mellom Ålesund og Braatt «på Aksla stadion i går», søndag 10. september, og sier at seieren ble 3–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Braatt 3–0 under «Høst».

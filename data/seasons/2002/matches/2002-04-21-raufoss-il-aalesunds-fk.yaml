@@ -10,14 +10,78 @@ competition:
 home:
   clubId: raufoss-il
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 714
+referee: Knut Ole Myrberg
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Christian Johnsen
+  - minute: 26
+    type: goal
+    team: away
+    player: Øystein Esjeholm
+  - minute: 31
+    type: goal
+    team: home
+    player: Arild Rebne
+  - minute: 43
+    type: penalty_goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 88
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 90
+    stoppage: 3
+    type: goal
+    team: home
+    player: Christian Johnsen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Kim Deinoff
+      - Espen Haug
+      - Jarl A. Storbæk
+      - Tomas Nygård
+      - Tom Larsen
+      - Jon A. Bjørkøy
+      - Arild Rebne
+      - Harald Lødemel
+      - Haraldur Ingolfsson
+      - Kristian Johnsen
+      - Marino Rahmberg
+    subs:
+      - Albert Cole
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Øystein Esjeholm
+    subs:
+      - Marius Aam
+      - Frode Fagermo
+      - Hans Jørgen Andersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    date: 2002-04-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +95,29 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/84a89f29085305af290df9f357a093b7?page=31
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med nb-result-box@1 fra resultatboksen i Dagsavisen 2002-04-22, side 32. Resultat og målrekke er kontrollert mot hverandre. Navnene er lest med OCR og ikke kontrollert mot faksimilen, som er åpen hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-04-22, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    retrievedAt: 2026-12-07
+    fields: []
+    note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"
@@ -39,7 +126,19 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 714
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/84a89f29085305af290df9f357a093b7?page=31
+      - value: 718
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-first-2002-04-21-raufoss-aalesunds-fk

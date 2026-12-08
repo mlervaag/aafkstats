@@ -10,14 +10,65 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1941
+referee: Jonny Ditlefsen
+events:
+  - minute: 34
+    type: goal
+    team: home
+    player: Eirik Hoseth
+  - minute: 55
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 64
+    type: goal
+    team: away
+    player: André Nevstad
+  - minute: 66
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Erling Ytterland
+  - minute: 76
+    type: substitution
+    team: home
+    player: Ole Johnny Ødegaard
+    playerOff: Herman Ekeberg
+  - minute: 90
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Paulo dos Santos
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Frode Fagermo
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Joakim Austnes
+      - Ole Johnny Ødegaard
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d43d8688a9b034e839fb6516d8225aed?page=16
+    date: 2001-08-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -31,6 +82,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d43d8688a9b034e839fb6516d8225aed?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-08-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

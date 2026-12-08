@@ -10,14 +10,103 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 11
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: mo-il
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 650
+referee: Terje Wisth
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Gøran Antonsen
+  - minute: 14
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 30
+    type: penalty_goal
+    team: away
+    player: Jarle Råum
+  - minute: 34
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 35
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 36
+    type: goal
+    team: home
+    player: Arild Holm
+  - minute: 41
+    type: goal
+    team: away
+    player: Jarle Råum
+  - minute: 50
+    type: goal
+    team: home
+    player: Arild Holm
+  - minute: 55
+    type: goal
+    team: home
+    player: Sture Fladmark
+  - minute: 60
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 67
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 68
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 68
+    type: substitution
+    team: home
+    player: John Helge Aam
+    playerOff: Tore Kristoffersen
+  - minute: 72
+    type: substitution
+    team: home
+    player: Frode Furseth
+    playerOff: Sture Fladmark
+  - minute: 74
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 85
+    type: goal
+    team: home
+    player: Geir Eidskrem
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Per Arne Aase
+      - Sture Fladmark
+      - Stan Williams
+      - Arild Holm
+      - Erling Ytterland
+      - Steinar Henden
+      - Einar Arne Roth
+    subs:
+      - John Helge Aam
+      - Frode Furseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/873ef91a8dbddf80cc091e49b8e60fc5?page=8
+    date: 1986-10-06
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -32,6 +121,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99125.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/873ef91a8dbddf80cc091e49b8e60fc5?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-10-06, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

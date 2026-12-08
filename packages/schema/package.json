@@ -18,6 +18,7 @@
     "opponents:unresolved": "tsx src/cli/opponents-unresolved.ts",
     "uncertain": "tsx src/cli/uncertain.ts",
     "new-players": "tsx src/cli/new-players.ts",
+    "readme-stats": "tsx src/cli/readme-stats.ts",
     "historical-preservation": "tsx src/cli/historical-preservation.ts",
     "historical-audit": "tsx src/cli/historical-audit.ts",
     "historical-harvest:init": "tsx src/cli/historical-harvest-init.ts",
@@ -32,7 +33,7 @@
     "newspaper-1980-1999-artifacts": "tsx src/cli/newspaper-1980-1999-artifacts.ts"
   },
   "dependencies": {
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "yaml": "^2.6.1",
     "zod": "^3.24.1"
   },

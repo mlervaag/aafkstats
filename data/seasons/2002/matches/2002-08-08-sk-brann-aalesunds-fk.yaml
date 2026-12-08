@@ -10,20 +10,52 @@ competition:
 home:
   clubId: sk-brann
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
 penaltyShootout:
   home: 5
   away: 6
+venueId: brann-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2661
+referee: Brage Sandmoen
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Petter Furuseth Olsen
+  - minute: 68
+    type: goal
+    team: away
+    player: Jonny Hansen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Hans Jørgen Andersen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Jonny Hansen
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+    subs:
+      - Nils Ottar Sandø
+      - Marius Aam
+      - Joakim Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ec075264b3d4fd0b2468e119bef9d02f?page=17
+    date: 2002-08-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/Cup.html
@@ -39,6 +71,24 @@ providers:
       - competition.round
       - extraTime
       - penaltyShootout
+  - providerId: rsssf
+    url: http://www.rsssf.no/2002/4cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec075264b3d4fd0b2468e119bef9d02f?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-08-09, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"

@@ -10,14 +10,76 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sandefjord
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 10545
+referee: Tom Harald Hagen
+events:
+  - minute: 39
+    type: goal
+    team: away
+    player: Adriano Munoz
+  - minute: 71
+    type: goal
+    team: home
+    player: Jonathan Parr
+  - minute: 78
+    type: goal
+    team: home
+    player: Lasse Olsen
+  - minute: 86
+    type: goal
+    team: home
+    player: Haraldur Gudmundsson
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Gustave Bahoken
+lineups:
+  home:
+    starters:
+      - Adin Brown
+      - Enar Jääger
+      - Haraldur Gudmundsson
+      - Benjamin Kibebe
+      - Gustave Bahoken
+      - Magnus Kihlberg
+      - Amund Skiri
+      - Karl Oskar Fjørtoft
+      - Jeffrey Aubynn
+      - Diego Silva
+      - Tor Hogne Aarøy
+    subs:
+      - Lasse Olsen
+      - Jonathan Parr
+      - Trond Fredriksen
+  away:
+    formation: 4-4-2
+    starters:
+      - Espen Bugge Pettersen
+      - Olav Zanetti
+      - Fredrik Kjølner
+      - Birger Madsen
+      - Martin Jensen
+      - Samuel Isaksen
+      - Tommy Knarvik
+      - Thomas Sobotzik
+      - Kari Arkivuo
+      - Fredrik Thorsen
+      - Adriano Munoz
+    subs:
+      - Ebrima Fohna
+      - Erik Mjelde
+      - Ørjan Røyrane
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6451a910858ac2b3923ea74976a67204?page=18
+    date: 2007-07-30
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2007/Premier.html
@@ -31,6 +93,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/15s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6451a910858ac2b3923ea74976a67204?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-07-30, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

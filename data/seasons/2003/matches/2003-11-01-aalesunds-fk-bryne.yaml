@@ -10,14 +10,63 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: bryne
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 7184
+referee: Tommy Skjerven
+events:
+  - minute: 35
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 88
+    type: goal
+    team: home
+    player: Joakim Austnes
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Morten Moldskred
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Eirik Hoseth
+      - Tor Hogne Aarøy
+      - Nils Ottar Sandø
+    subs:
+      - Joakim Austnes
+      - Fredrik Klock
+      - Adam Skumawitz
+  away:
+    formation: 4-4-2
+    starters:
+      - Roger Eskeland
+      - Einar Braut
+      - Marcus Andreasson
+      - Marek Lemsalu
+      - Ole Hjelmhaug
+      - Ville Väisänen
+      - Ragnvald Soma
+      - Dejan Pavlovic
+      - Trond Bjørnsen
+      - Kim Rune Hellesund
+      - Dag Frode Hornseth
+    subs:
+      - Lasse Strand
+      - Paul Anders Holte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2bbf9b59233fee0647164e32f1ee52c8?page=14
+    date: 2003-11-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Premier.html
@@ -31,6 +80,26 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/26s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2bbf9b59233fee0647164e32f1ee52c8?page=14
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-11-03, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

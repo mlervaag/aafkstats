@@ -304,6 +304,15 @@ describe("uavklarte historiske resultater og resultatgrupper", () => {
     expect(rank).toBeLessThan(0); // paivas kommer foran
   });
 
+  it("rangerer kretsturneringene i 1959 foran privatkampene samme år", () => {
+    const years = loadSeasonYears();
+    const y1959 = years.find((y) => y.year === 1959);
+    const order = [y1959?.primary, ...(y1959?.others ?? [])].map((s) => s?.competitionId);
+    expect(order).toEqual(expect.arrayContaining(["sommercupen", "sunnmorscupen", "treningskamp"]));
+    expect(order.indexOf("sommercupen")).toBeLessThan(order.indexOf("treningskamp"));
+    expect(order.indexOf("sunnmorscupen")).toBeLessThan(order.indexOf("treningskamp"));
+  });
+
   it("teller kun logiske uavklarte resultater i documentedResults i loadSeasonYears", () => {
     const years = loadSeasonYears();
     const y1920 = years.find((y) => y.year === 1920);

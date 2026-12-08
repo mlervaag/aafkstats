@@ -10,14 +10,81 @@ competition:
 home:
   clubId: stabaek
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: nadderud-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1688
+referee: Roy Helge Olsen
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 36
+    type: goal
+    team: home
+    player: Tommy Stenersen
+  - minute: 45
+    type: goal
+    team: away
+    player: Morten Moldskred
+  - minute: 72
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 81
+    type: goal
+    team: home
+    player: Martin Andresen
+  - minute: 89
+    type: goal
+    team: away
+    player: Morten Moldskred
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Morten M. Skjønsberg
+      - Mike Kjølø
+      - Inge André Olsen
+      - Christian Holter
+      - Tom Stenvoll
+      - Martin Andresen
+      - Tommy Stenersen
+      - Samir Fazlagic
+      - Thomas Finstad
+      - Peter Sand
+    subs:
+      - André Muri
+      - Christian Michelsen
+      - Branimir Poljac
+  away:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Herman Ekeberg
+      - Christian Steen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Rune Johansen
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Morten Moldskred
+      - Tor Hogne Aarøy
+    subs:
+      - Eirik Hoseth
+      - Frode Fagermo
+      - Fredrik Klock
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5d566bfc2eb9071d13fefcfd1e3718c5?page=17
+    date: 2003-08-08
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2003/Cup.html
@@ -31,6 +98,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2003/4cup
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5d566bfc2eb9071d13fefcfd1e3718c5?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2003-08-08, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

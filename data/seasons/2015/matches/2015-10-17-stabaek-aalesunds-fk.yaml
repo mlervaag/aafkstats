@@ -19,6 +19,7 @@ away:
 venueId: nadderud-stadion
 neutralVenue: false
 attendance: 3852
+referee: Ken Henry Johnsen
 events:
   - minute: 27
     type: missed_penalty
@@ -167,6 +168,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: rsssf
+    url: http://www.rsssf.no/2015/27s
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

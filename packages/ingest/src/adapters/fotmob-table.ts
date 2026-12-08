@@ -1,4 +1,4 @@
-import { fetchJson } from "../http.js";
+import { fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
 import type { DivisionResult, RawTableRow } from "./rsssf-table.js";
 
 /**
@@ -79,7 +79,11 @@ export async function fetchFotmobTable(options: {
 }): Promise<FotmobTable> {
   const askedFor = options.sourceSeason ?? String(options.season);
   const url = `${BASE}/leagues?id=${options.leagueId}&season=${encodeURIComponent(askedFor)}`;
-  const league = await fetchJson<RawLeague>(url, { refresh: options.refresh });
+  const league = await fetchFotmobWithPageFallback<RawLeague>(
+    url,
+    fotmobPageUrl.league(options.leagueId, askedFor),
+    { refresh: options.refresh },
+  );
   return parseFotmobTable(league, {
     askedFor,
     url: `https://www.fotmob.com/leagues/${options.leagueId}/table?season=${encodeURIComponent(askedFor)}`,

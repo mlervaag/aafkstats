@@ -15,9 +15,81 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4475
+referee: Svein Oddvar Moen
+events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: Bjarne Ingebretsen
+    playerOff: Leif Gunnar Smerud
+  - minute: 52
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 57
+    type: substitution
+    team: home
+    player: Kevin Larsen
+    playerOff: Øyvind Leonhardsen
+  - minute: 71
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Lasse Olsen
+  - minute: 79
+    type: substitution
+    team: home
+    player: Keijo Huusko
+    playerOff: Mounir Hamoud
+  - minute: 83
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Paulo dos Santos
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Ali Al-Habsi
+      - Kristian Onstad
+      - Tommy Berntsen
+      - Steven Lustü
+      - Daniel Theorin
+      - Mounir Hamoud
+      - Stefan Gislason
+      - Tomasz Sokolowski
+      - Øyvind Leonhardsen
+      - Jo Tessem
+      - Leif Gunnar Smerud
+    subs:
+      - Bjarne Ingebretsen
+      - Kevin Larsen
+      - Keijo Huusko
+  away:
+    starters:
+      - Adin Brown
+      - Herman Ekeberg
+      - Peter Werni
+      - Haraldur Gudmundsson
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Karl Oskar Fjørtoft
+      - Morten Moldskred
+      - Lasse Olsen
+      - Tor Hogne Aarøy
+    subs:
+      - Frode Fagermo
+      - Joakim Austnes
+      - Eirik Hoseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a30466d3125a560ff4cd696335cade95?page=16
+    date: 2005-06-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2005/Premier.html
@@ -31,6 +103,29 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2005/12s
+    retrievedAt: 2026-12-06
+    fields:
+      - venueId
+      - attendance
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: wikipedia
+    url: https://it.wikipedia.org/w/index.php?title=Aalesunds_Fotballklubb_2005&oldid=152002522
+    retrievedAt: 2026-12-06
+    fields:
+      - referee
+    note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a30466d3125a560ff4cd696335cade95?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-06-27, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

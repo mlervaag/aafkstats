@@ -8,11 +8,11 @@ competition:
   stage: regular_season
 home:
   clubId: aalesunds-fk
-  score: 8
+  score: 5
   halfTimeScore: null
 away:
   clubId: braatt
-  score: 0
+  score: 1
   halfTimeScore: null
 events: []
 externalReports:
@@ -26,7 +26,43 @@ providers:
     fields:
       - externalReports
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 8
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: 'Tidens Krav 24.9.1962 s. 5: «slo Braatt hele 5—1 på Aksla i går». OCR-teksten har 5–1 i ingress, referat og resultatspalte; faksimilen er lest av en bildemodell.'
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59, lest i faksimile.
+    resolved: true
+    chosen: 5
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
+    locked: false
+  - field: away.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, ført med medlemsbladet 1962 s. 59 som kilde. Siden sier noe annet.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 24.9.1962 s. 5.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1962 s. 59.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-07
+    reason: To uavhengige kilder er enige, Tidens Krav dagen etter og klubbens medlemsblad.
+    locked: false
 tags: []
 aliases: {}
 manual: []
@@ -45,7 +81,7 @@ sources:
       - status
       - home.score
       - away.score
-    note: Høstoppsummeringen (s. 59) dokumenterer AaFK mot Braatt 8–0.
+    note: Høstoppsummeringen (s. 59) fører AaFK mot Braatt 5–1.
   - sourceId: sunnmorsposten-19620924-6db46db382f6c1aed1deb3d303b7cd36
     page: "8"
     fields:

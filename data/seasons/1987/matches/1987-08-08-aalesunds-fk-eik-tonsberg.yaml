@@ -10,14 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: eik-tonsberg
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1400
+referee: Geir Grindheim
+events:
+  - minute: 34
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 53
+    type: goal
+    team: away
+    player: Geir Johansen
+  - minute: 65
+    type: own_goal
+    team: away
+    player: Eivind Syversen
+  - minute: 73
+    type: substitution
+    team: home
+    player: Arild Holm
+    playerOff: Einar Arne Roth
+  - minute: 77
+    type: substitution
+    team: home
+    player: Lars Johan Bjerknes
+    playerOff: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Olav Aarø
+      - Frank Austdal
+      - Erling Ytterland
+      - Sture Fladmark
+      - Morten Kristiansen
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Rune Ulvestad
+    subs:
+      - Lars Johan Bjerknes
+      - Arild Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/28686ff67049c609536e7302d0c0b6a6?page=8
+    date: 1987-08-10
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83042&underside=kamper
@@ -32,6 +77,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99074.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/28686ff67049c609536e7302d0c0b6a6?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-08-10, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

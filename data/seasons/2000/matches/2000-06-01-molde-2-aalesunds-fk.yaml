@@ -10,14 +10,35 @@ competition:
 home:
   clubId: molde-2
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 150
+referee: Modolf Holm
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 53
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 85
+    type: goal
+    team: away
+    player: Herman Ekeberg
+  - minute: 89
+    type: goal
+    team: away
+    player: Ole Johnny Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a7ea35f2520a35acb9c314d52e17a914?page=25
+    date: 2000-06-02
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -32,6 +53,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 23120206040.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a7ea35f2520a35acb9c314d52e17a914?page=25
+    retrievedAt: 2026-12-07
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-06-02, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

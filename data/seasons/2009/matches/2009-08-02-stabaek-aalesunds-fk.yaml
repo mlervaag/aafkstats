@@ -10,14 +10,67 @@ competition:
 home:
   clubId: stabaek
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 8430
+referee: Ken Henry Johnsen
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Fredrik Berglund
+  - minute: 21
+    type: goal
+    team: home
+    player: Pontus Farnerud
+  - minute: 62
+    type: goal
+    team: home
+    player: Espen Hoff
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jon Knudsen
+      - Morten M. Skjønsberg
+      - Pontus Segerström
+      - Thomas Rogne
+      - Vegar Eggen Hedenstad
+      - Espen Hoff
+      - Palmi Rafn Palmason
+      - Henning Hauger
+      - Pontus Farnerud
+      - Daniel Nannskog
+      - Fredrik Berglund
+    subs:
+      - Mikkel Diskerud
+      - Torstein Andersen Aase
+      - Daigo Kobayashi
+  away:
+    starters:
+      - Andreas Lie
+      - Jonatan Tollås Nation
+      - Amund Skiri
+      - Daniel Arnefjord
+      - Ville Jalasto
+      - Johan Arneng
+      - Khari Stephenson
+      - Demar Phillips
+      - Alexander Mathisen
+      - Diego Silva
+      - Jonathan Parr
+    subs:
+      - Glenn Roberts
+      - Reinieri Mayorquin
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/eda2e586bdb3d8424864c1792dead4c4?page=16
+    date: 2009-08-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2009/Premier.html
@@ -31,6 +84,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: rsssf
+    url: http://www.rsssf.no/2009/20s
+    retrievedAt: 2026-12-06
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eda2e586bdb3d8424864c1792dead4c4?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2009-08-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

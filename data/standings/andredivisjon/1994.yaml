@@ -1,0 +1,259 @@
+competitionId: andredivisjon
+season: 1994
+table:
+  - position: 1
+    name: Aalesund
+    clubId: aalesunds-fk
+    played: 22
+    wins: 17
+    draws: 3
+    losses: 2
+    goalsFor: 94
+    goalsAgainst: 26
+    points: 54
+    outcome: promoted
+    note: Promoted
+  - position: 2
+    name: Byåsen
+    clubId: byasen
+    played: 22
+    wins: 15
+    draws: 3
+    losses: 4
+    goalsFor: 61
+    goalsAgainst: 25
+    points: 48
+    outcome: none
+  - position: 3
+    name: Rosenborg 2
+    clubId: rosenborg-2
+    played: 22
+    wins: 13
+    draws: 3
+    losses: 6
+    goalsFor: 54
+    goalsAgainst: 30
+    points: 42
+    outcome: none
+  - position: 4
+    name: Orkdal
+    clubId: orkdal
+    played: 22
+    wins: 13
+    draws: 2
+    losses: 7
+    goalsFor: 47
+    goalsAgainst: 34
+    points: 41
+    outcome: none
+  - position: 5
+    name: Kolstad
+    clubId: kolstad-fotball
+    played: 22
+    wins: 12
+    draws: 3
+    losses: 7
+    goalsFor: 57
+    goalsAgainst: 38
+    points: 39
+    outcome: none
+  - position: 6
+    name: Clausenengen
+    clubId: clausenengen
+    played: 22
+    wins: 9
+    draws: 4
+    losses: 9
+    goalsFor: 48
+    goalsAgainst: 43
+    points: 31
+    outcome: none
+  - position: 7
+    name: Florø
+    clubId: floro
+    played: 22
+    wins: 9
+    draws: 3
+    losses: 10
+    goalsFor: 38
+    goalsAgainst: 52
+    points: 30
+    outcome: none
+  - position: 8
+    name: Melhus
+    clubId: melhus
+    played: 22
+    wins: 7
+    draws: 7
+    losses: 8
+    goalsFor: 43
+    goalsAgainst: 51
+    points: 28
+    outcome: none
+  - position: 9
+    name: Ørsta
+    clubId: orsta
+    played: 22
+    wins: 8
+    draws: 3
+    losses: 11
+    goalsFor: 38
+    goalsAgainst: 49
+    points: 27
+    outcome: none
+  - position: 10
+    name: Langevåg
+    clubId: langevag
+    played: 22
+    wins: 5
+    draws: 3
+    losses: 14
+    goalsFor: 31
+    goalsAgainst: 49
+    points: 18
+    outcome: relegated
+    note: Relegated
+  - position: 11
+    name: Volda
+    clubId: volda
+    played: 22
+    wins: 3
+    draws: 3
+    losses: 16
+    goalsFor: 21
+    goalsAgainst: 73
+    points: 12
+    outcome: relegated
+    note: Relegated
+  - position: 12
+    name: Sunndal
+    clubId: sunndal
+    played: 22
+    wins: 2
+    draws: 1
+    losses: 19
+    goalsFor: 17
+    goalsAgainst: 79
+    points: 7
+    outcome: relegated
+    note: Relegated
+progression:
+  - round: 1
+    position: 4
+    points: 1
+    played: 1
+    goalDifference: 0
+  - round: 2
+    position: 2
+    points: 4
+    played: 2
+    goalDifference: 5
+  - round: 3
+    position: 6
+    points: 4
+    played: 3
+    goalDifference: 3
+  - round: 4
+    position: 2
+    points: 7
+    played: 4
+    goalDifference: 7
+  - round: 5
+    position: 5
+    points: 8
+    played: 5
+    goalDifference: 7
+  - round: 6
+    position: 3
+    points: 11
+    played: 6
+    goalDifference: 13
+  - round: 7
+    position: 6
+    points: 12
+    played: 7
+    goalDifference: 13
+  - round: 8
+    position: 3
+    points: 15
+    played: 8
+    goalDifference: 14
+  - round: 9
+    position: 5
+    points: 15
+    played: 9
+    goalDifference: 11
+  - round: 10
+    position: 5
+    points: 18
+    played: 10
+    goalDifference: 18
+  - round: 11
+    position: 3
+    points: 21
+    played: 11
+    goalDifference: 23
+  - round: 12
+    position: 2
+    points: 24
+    played: 12
+    goalDifference: 27
+  - round: 13
+    position: 2
+    points: 27
+    played: 13
+    goalDifference: 34
+  - round: 14
+    position: 1
+    points: 30
+    played: 14
+    goalDifference: 35
+  - round: 15
+    position: 1
+    points: 33
+    played: 15
+    goalDifference: 36
+  - round: 16
+    position: 1
+    points: 36
+    played: 16
+    goalDifference: 38
+  - round: 17
+    position: 1
+    points: 39
+    played: 17
+    goalDifference: 39
+  - round: 18
+    position: 1
+    points: 42
+    played: 18
+    goalDifference: 44
+  - round: 19
+    position: 1
+    points: 45
+    played: 19
+    goalDifference: 47
+  - round: 20
+    position: 1
+    points: 48
+    played: 20
+    goalDifference: 51
+  - round: 21
+    position: 1
+    points: 51
+    played: 21
+    goalDifference: 62
+  - round: 22
+    position: 1
+    points: 54
+    played: 22
+    goalDifference: 68
+providers:
+  - providerId: rsssf
+    url: http://www.rsssf.no/1994/Second5.html
+    retrievedAt: 2026-12-06
+    fields:
+      - table
+      - progression
+    note: Lest med rsssf@1. Tabellen er hentet; kurven er regnet ut av rundene på samme side.
+sources: []

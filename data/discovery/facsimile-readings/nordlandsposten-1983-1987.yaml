@@ -1,0 +1,191 @@
+# Lesinger fra faksimilen av Nordlandsposten, kampene mot Bodø/Glimt og Grand Bodø 1983–1987.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Hver boks er lest tre ganger: av kode fra OCR-teksten, av Jev fra referatet ved siden av
+# (bare Aalesunds målscorere), og av assistenten fra utsnitt av faksimilen. Det som står
+# her, er lesingen fra faksimilen. Der Jev ikke navnga de samme målscorerne for Aalesund
+# som boksen, eller boksen strider mot seg selv, står `eventsWithheld`, og mål og kort
+# føres ikke i kampfila. Ingen lesing er kontrollert av et menneske.
+#
+# Nordlandsposten trykker laget til Bodø-klubben, og bare noen ganger. «(Navn, 30 min.)»
+# sier ikke om det er minuttet for byttet eller tiden innbytteren spilte, og føres uten
+# minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/nordlandsposten-1983-1987.yaml
+contract: nb-facsimile-readings@1
+newspaper: Nordlandsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-07
+reader: assistant
+access: >-
+  Nordlandsposten er åpen for alle hos Nasjonalbiblioteket for disse årgangene. Utgave og
+  side står ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Trykt «Brokstad» begge gangene i 1987 og «Brogstad» i 1985 og 1986. Fredriksstad Blad
+  # og Tidens Krav skriver også «Brogstad».
+  Tore Brokstad: Tore Brogstad
+  # Boksen 13. oktober 1986 skriver navnet fullt ut.
+  Einar A. Roth: Einar Arne Roth
+  # Laguttaket 29. april 1985 skriver navnet fullt ut.
+  Erling O. Karlsen: Erling Ole Karlsen
+readings:
+  - matchId: 1983-06-26-bodo-glimt-aalesunds-fk
+    issueId: "4c54fd330ce04c5c55ee84446adb1b39"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19830627_121_144_1
+    issued: 1983-06-27
+    page: 9
+    printed: { home: 0, away: 0 }
+    attendance: 686
+    referee: Audun Damås
+    refereeClub: Sprova
+    events:
+      - { type: yellow_card, team: away, player: Roger Holand }
+    note: >-
+      Boksen fører to innbyttere for Bodø/Glimt, Jan Ivar Jacobsen for Arild Olsen og
+      Frank Simonsen for Rolf Bakken, men ikke laget. De er ikke ført.
+  - matchId: 1983-10-09-aalesunds-fk-bodo-glimt
+    issueId: "8d5ae6c1ca6d3a112d48539c9349e662"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19831010_121_234_1
+    issued: 1983-10-10
+    page: 6
+    printed: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 250
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 23, type: goal, team: home, player: Erik Fosse }
+      - { minute: 54, type: goal, team: home, player: Frode Furseth }
+      - { minute: 67, type: goal, team: away, player: Kenneth Sande }
+      - { type: yellow_card, team: away, player: Ivar Pedersen }
+      - { type: yellow_card, team: away, player: Eystein Benjaminsen }
+    eventsWithheld: Boksen fører pause 2–0, men det andre målet i 54. minutt. Minuttet eller pausen er feil trykt.
+    note: >-
+      Pausen 2–0 er ikke lest inn, fordi den strider mot målrekka. Arkivet har samme pause
+      fra før. Avisa skriver «Kråkmyra stadion».
+  - matchId: 1985-04-28-grand-bodo-aalesunds-fk
+    issueId: "81c68cda834b8e8dfbba3952f5d943bb"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19850429_123_97_1
+    issued: 1985-04-29
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 525
+    referee: Knut Skoglung
+    refereeClub: Rosenborg
+    events:
+      - { minute: 20, type: goal, team: away, player: Stig Kavli }
+    lineups:
+      - team: home
+        starters:
+          - Stig Lommedal
+          - Erling Ole Karlsen
+          - Terje Buseth
+          - Viggo Bendiksen
+          - Per Erik Thoresen
+          - Kurt Andersen
+          - Morten Kristiansen
+          - Lasse Tjønnøy
+          - Lars Petter Karlsen
+          - Kjell Torbergsen
+          - Tommy Hansen
+        substitutes:
+          - { player: Stig Eggesvik, replaced: Tommy Hansen }
+    note: Tilskuertallet er «525 (betalende)». Dommerens navn er trykt «Skoglung».
+  - matchId: 1985-08-04-aalesunds-fk-grand-bodo
+    issueId: "5507ca355b23ce3433a535876486dc57"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19850805_123_177_1
+    issued: 1985-08-05
+    page: 8
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 46, type: goal, team: away, player: Erling O. Karlsen }
+      - { minute: 53, type: goal, team: away, player: Morten Kristiansen }
+      - { minute: 71, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 88, type: goal, team: home, player: Jan Erik Sørnes }
+      - { type: yellow_card, team: away, player: Lars Petter Karlsen }
+      - { type: yellow_card, team: away, player: Stig Eggesvik }
+  - matchId: 1986-06-29-aalesunds-fk-grand-bodo
+    issueId: "347e503e15b247872112c768d9f63808"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19860630_124_146_1
+    issued: 1986-06-30
+    page: 8
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 17, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 22, type: goal, team: away, player: Tommy Hansen }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Arild Holm }
+      - { type: yellow_card, team: away, player: Børre Lekang }
+      - { type: red_card, team: home, player: Tore Brogstad }
+  - matchId: 1986-10-12-grand-bodo-aalesunds-fk
+    issueId: "9d2bd612ff157ac2e1317813c4709f1a"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19861013_124_236_1
+    issued: 1986-10-13
+    page: 8
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    attendance: 115
+    referee: Trond Strand
+    refereeClub: Silsand
+    events:
+      - { minute: 13, type: goal, team: home, player: Kjell Torbergsen }
+      - { minute: 17, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 28, type: goal, team: away, player: Arild Holm }
+      - { minute: 70, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 75, type: goal, team: away, player: Erling Ytterland }
+  - matchId: 1987-06-13-aalesunds-fk-bodo-glimt
+    issueId: "24328368141afafe040a7277e388117b"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19870615_125_134_1
+    issued: 1987-06-15
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 1200
+    referee: Egil Nervik
+    refereeClub: Falken
+    events:
+      - { minute: 43, type: goal, team: home, player: Rune Ulvestad }
+      - { minute: 48, type: goal, team: away, player: Lars Helbostad }
+      - { minute: 62, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 78, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 89, type: penalty_goal, team: away, player: Jahn I. Jakobsen }
+      - { type: yellow_card, team: away, player: Ivar Pedersen }
+      - { type: yellow_card, team: home, player: Tore Brokstad }
+    eventsWithheld: Jev navnga også Torfinn Rolandsen som målscorer for Aalesund. Navnet står i nabosaken om en annen kamp, og boksen fører ham ikke.
+    note: Avisa skriver «Kråkmyra stadion».
+  - matchId: 1987-09-12-bodo-glimt-aalesunds-fk
+    issueId: "5c0f5c63934b41cba13234ffbdaeaf5c"
+    urn: URN:NBN:no-nb_digavis_nordlandsposten_null_null_19870914_125_212_1
+    issued: 1987-09-14
+    page: 8
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 2537
+    referee: Terje Singsås
+    refereeClub: Steinkjer
+    events:
+      - { minute: 2, type: goal, team: home, player: Lars Helbostad }
+      - { minute: 67, type: penalty_goal, team: away, player: Einar A. Roth }
+      - { minute: 78, type: goal, team: away, player: Tore Brokstad }
+      - { minute: 81, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Ivar Pedersen }
+      - { type: yellow_card, team: home, player: Ole Magnus Hagen }
+      - { type: yellow_card, team: away, player: Jarle Ødegård }
