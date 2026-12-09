@@ -43,7 +43,9 @@ Det som leses, føres i `data/discovery/facsimile-readings/<avis>-<sesong>.yaml`
 `packages/schema/src/historical/facsimile-readings.ts`): utgave, URN, side,
 resultat og pause slik avisa trykte dem, bane, tilskuere, dommer med klubb, mål, kort og
 laguttak med formasjon og innbyttere. Kort uten minutt og omtrentlige tilskuertall
-(«ca. 500») står bare der, fordi kampfila krever minutt og eksakte tall. Navn som avisa
+(«ca. 500») står bare der, fordi kampfila krever minutt på kort og eksakte tall. Mål uten
+minutt føres i kampfila. Da står målene og kortene med minutt i den rekkefølgen lesingen
+har dem, og byttene etter dem, fordi lesingens rekkefølge er den eneste kampfila har. Navn som avisa
 skriver ulikt for samme spiller, føres i `names` med formen arkivet bruker. Det er
 leserens avgjørelse, og den står synlig i fila.
 

@@ -273,6 +273,22 @@ events:
 `type` er én av `goal`, `own_goal`, `penalty_goal`, `missed_penalty`, `yellow_card`,
 `second_yellow_card`, `red_card`, `substitution`, `var_decision`.
 
+Et mål kan stå uten `minute`. Eldre referater gir ofte bare målscorerne («Mål: Hansen 2,
+Olsen»), og en målscorer uten minutt er bedre enn ingen. Da står målene i den rekkefølgen
+de falt, og lista sorteres ikke på minutt; `match_events` har `event_index` for
+rekkefølgen. Kort, bytter og andre hendelser må ha minutt, og `stoppage` forutsetter et
+minutt.
+
+```yaml
+events:
+  - type: goal
+    team: home
+    player: Per Hansen
+  - type: goal
+    team: away
+    player: Ola Olsen
+```
+
 ### Lagoppstilling og statistikk
 
 ```yaml

@@ -1,5 +1,5 @@
 import { isMap, isSeq, parseDocument } from "yaml";
-import type { FacsimileLedgerReading, MatchEvent } from "@aafkstats/schema";
+import type { FacsimileLedgerReading, MatchEvent, TimedMatchEvent } from "@aafkstats/schema";
 import type { MatchFacts } from "../enrich.js";
 
 /**
@@ -44,7 +44,7 @@ export function printedScoreMismatch(reading: Pick<FacsimileLedgerReading, "prin
   return `arkivet har ${home}-${away}${after}, avisa ${reading.printed.home}-${reading.printed.away}`;
 }
 
-/** Har hvert mål et minutt? Uten det kan ikke hendelsene føres. */
+/** Har hvert mål et minutt? Uten det står målene i lesingens rekkefølge, ikke sortert på minutt. */
 export function goalsHaveMinutes(reading: FacsimileLedgerReading): boolean {
   return goalsOf(reading).every((event) => event.minute !== undefined);
 }
@@ -113,38 +113,44 @@ export function readingRemarks(reading: FacsimileLedgerReading, names: Record<st
 }
 
 /**
- * Hendelsene kampfila kan ta imot: de med minutt, i rekkefølge, og byttene
+ * Hendelsene kampfila kan ta imot: målene, kortene med minutt og byttene
  * laguttaket gir minutt og utgående spiller for.
  *
- * Kort uten minutt står i lesingen, men ikke i kampfila, der minuttet er påkrevd.
- * Et selvmål har ingen spiller når avisa bare skriver «selvmål». Mangler et mål
- * minuttet, gir lesingen ingen hendelser.
+ * Har hvert mål et minutt, sorteres alt på minutt. Mangler et mål minuttet, står
+ * målene og kortene i den rekkefølgen lesingen har dem, og byttene etter dem. Da er
+ * lesingens rekkefølge den eneste kampfila har, og leseren fører målene i den
+ * rekkefølgen de falt.
+ *
+ * Kort uten minutt står i lesingen, men ikke i kampfila, der bare mål kan mangle
+ * minuttet. Et selvmål har ingen spiller når avisa bare skriver «selvmål».
  */
 export function readingEvents(reading: FacsimileLedgerReading, names: Record<string, string>): MatchEvent[] {
-  if (!goalsHaveMinutes(reading)) return [];
   const name = (value: string) => names[value] ?? value;
   // Holdes hendelsene tilbake, gjelder det mål og kort. Byttene kommer fra
   // laguttaket og føres som før.
   const events = (reading.eventsWithheld ? [] : reading.events)
-    .filter((event) => event.minute !== undefined)
+    .filter((event) => event.minute !== undefined || GOALS.has(event.type))
     .map((event): MatchEvent => ({
-      minute: event.minute!,
-      ...(event.stoppage !== undefined ? { stoppage: event.stoppage } : {}),
+      ...(event.minute !== undefined ? { minute: event.minute } : {}),
+      ...(event.minute !== undefined && event.stoppage !== undefined ? { stoppage: event.stoppage } : {}),
       type: event.type,
       team: event.team,
       ...(event.player ? { player: name(event.player) } : {}),
     }));
   const substitutions = reading.lineups.flatMap((lineup) => lineup.substitutes
     .filter((entry) => entry.minute !== undefined && entry.replaced)
-    .map((entry): MatchEvent => ({
+    .map((entry): TimedMatchEvent => ({
       minute: entry.minute!,
       type: "substitution",
       team: lineup.team,
       player: name(entry.player),
       playerOff: name(entry.replaced!),
     })));
-  return [...events, ...substitutions]
-    .sort((left, right) => left.minute - right.minute || (left.stoppage ?? 0) - (right.stoppage ?? 0));
+  const byMinute = (left: TimedMatchEvent, right: TimedMatchEvent) =>
+    left.minute - right.minute || (left.stoppage ?? 0) - (right.stoppage ?? 0);
+  const timed = (event: MatchEvent): event is TimedMatchEvent => event.minute !== undefined;
+  if (events.every(timed)) return [...events, ...substitutions].sort(byMinute);
+  return [...events, ...substitutions.sort(byMinute)];
 }
 
 export function readingFacts(reading: FacsimileLedgerReading, names: Record<string, string>): MatchFacts {

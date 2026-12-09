@@ -54,9 +54,20 @@ export const eventType = z.enum([
   "var_decision",
 ]);
 
+/** Hendelsene som kan stå uten minutt: målene. */
+export const GOAL_EVENT_TYPES: ReadonlySet<string> = new Set(["goal", "own_goal", "penalty_goal"]);
+
+/**
+ * En hendelse i kampen.
+ *
+ * Et mål kan stå uten minutt. Referater fra før 1980-tallet gir ofte bare
+ * «Mål: Hansen 2, Olsen», og en målscorer uten minutt er bedre enn ingen. Da står
+ * målene i den rekkefølgen kilden gir dem, og hendelsene sorteres ikke på minutt.
+ * Kort, bytter og andre hendelser må ha minutt, og tilleggstid forutsetter et minutt.
+ */
 const matchEvent = z
   .object({
-    minute: z.number().int().min(0).max(130),
+    minute: z.number().int().min(0).max(130).optional(),
     /** Tilleggstid: 45+2 skrives som minute 45, stoppage 2. */
     stoppage: z.number().int().min(0).max(30).optional(),
     type: eventType,
@@ -67,7 +78,24 @@ const matchEvent = z
     playerOff: z.string().optional(),
     note: z.string().optional(),
   })
-  .strict();
+  .strict()
+  .superRefine((value, ctx) => {
+    if (value.minute !== undefined) return;
+    if (!GOAL_EVENT_TYPES.has(value.type)) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["minute"],
+        message: `bare mål kan stå uten minutt, ikke «${value.type}»`,
+      });
+    }
+    if (value.stoppage !== undefined) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["stoppage"],
+        message: "tilleggstid forutsetter et minutt",
+      });
+    }
+  });
 
 const lineup = z
   .object({
@@ -274,3 +302,5 @@ export const match = z
 
 export type Match = z.infer<typeof match>;
 export type MatchEvent = z.infer<typeof matchEvent>;
+/** En hendelse med kjent minutt. Kildene som alltid gir minuttet, bygger og sorterer slike. */
+export type TimedMatchEvent = MatchEvent & { minute: number };
