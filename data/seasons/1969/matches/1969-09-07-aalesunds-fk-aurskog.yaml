@@ -1,0 +1,90 @@
+id: 1969-09-07-aalesunds-fk-aurskog
+date: 1969-09-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aurskog
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Trygve Storjord
+events:
+  - minute: 60
+    type: goal
+    team: home
+    player: Per Skotte
+  - minute: 83
+    type: goal
+    team: home
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/08233e0206d2569f08d68f718a3a9e57?page=1
+    date: 1969-09-08
+  - publisher: Glåmdalen
+    url: https://www.nb.no/items/2de41bd72237f5a5f0e9855c979218d8?page=6
+    date: 1969-09-08
+  - publisher: Indre Akershus Blad
+    url: https://www.nb.no/items/6ad487c716f3b3752b685f4975f583dc?page=5
+    date: 1969-09-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/08233e0206d2569f08d68f718a3a9e57?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 8.9.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2de41bd72237f5a5f0e9855c979218d8?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Glåmdalen 8.9.1969 s. 7 har et NTB-referat datert Ålesund 7. september, som sier at Ålesund vant 2–0 over Aurskog på Aksla stadion «søndag». Glåmdalen er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ad487c716f3b3752b685f4975f583dc?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Indre Akershus Blad 9.9.1969 s. 6 har eget referat om Aurskogs 0–2-tap på Aksla stadion, uten dag. Tidens Krav har ikke resultatet, bare tabellen. Indre Akershus Blad er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/08233e0206d2569f08d68f718a3a9e57?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-09-08, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2de41bd72237f5a5f0e9855c979218d8?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Glåmdalen 1969-09-08, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ad487c716f3b3752b685f4975f583dc?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Indre Akershus Blad 1969-09-09, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

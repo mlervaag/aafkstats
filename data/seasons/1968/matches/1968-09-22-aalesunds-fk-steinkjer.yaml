@@ -1,0 +1,74 @@
+id: 1968-09-22-aalesunds-fk-steinkjer
+date: 1968-09-22
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: steinkjer
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Odd Johannessen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9a221c4b163c5cbdb67dd42e667fd757?page=2
+    date: 1968-09-23
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/67d1b90cd8a0a988daea46bc82074daf?page=13
+    date: 1968-09-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a221c4b163c5cbdb67dd42e667fd757?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 23.9.1968 s. 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet omtaler «gårsdagens» kamp på Aksla, søndag 22. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/67d1b90cd8a0a988daea46bc82074daf?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 23.9.1968 s. 14 har eget referat fra en medarbeider, datert Ålesund «søndag», med 3–0 på Aksla. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d76fe5bfa6b06f0dd7aaf9ea900c3cee?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tabellen i Tidens Krav 23.9.1968 s. 6 gir 3–0 sammen med tabellen i Tidens Krav 9.9.1968 s. 10. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a221c4b163c5cbdb67dd42e667fd757?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-09-23, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/67d1b90cd8a0a988daea46bc82074daf?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1968-09-23, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

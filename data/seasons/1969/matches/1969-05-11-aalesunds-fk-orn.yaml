@@ -1,0 +1,80 @@
+id: 1969-05-11-aalesunds-fk-orn
+date: 1969-05-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: orn
+  score: 2
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Bjørn Eriksen
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Arvid Pedersen
+  - minute: 30
+    type: goal
+    team: away
+    player: Arvid Pedersen
+  - minute: 86
+    type: goal
+    team: home
+    player: Per Skotte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/91cfd5e345d829f8db7ec3283f8b7a56?page=1
+    date: 1969-05-12
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/75523e3924a259ff928c0ce69b021219?page=14
+    date: 1969-05-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91cfd5e345d829f8db7ec3283f8b7a56?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 12.5.1969 s. 2 og 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet omtaler «gårsdagens» kamp på Aksla stadion, søndag 11. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/75523e3924a259ff928c0ce69b021219?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 12.5.1969 s. 15 og 16 har eget referat fra en medarbeider, datert Ålesund «søndag», med 2–1 til Ørn. Tidens Krav har ikke resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91cfd5e345d829f8db7ec3283f8b7a56?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-05-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/75523e3924a259ff928c0ce69b021219?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1969-05-12, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

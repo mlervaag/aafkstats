@@ -1,0 +1,91 @@
+id: 1968-09-29-gjovik-lyn-aalesunds-fk
+date: 1968-09-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: gjovik-lyn
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+referee: Per W. Hansen
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Per Skotte
+  - minute: 31
+    type: goal
+    team: home
+    player: Terje Rostad
+  - minute: 39
+    type: goal
+    team: away
+    player: Per Skotte
+  - minute: 71
+    type: goal
+    team: away
+    player: Odd Arne Engvik
+  - minute: 80
+    type: goal
+    team: home
+    player: Knut Jensen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7398e8ce55304985269fb2ce61d6b7de?page=1
+    date: 1968-09-30
+  - publisher: Oppland Arbeiderblad
+    url: https://www.nb.no/items/628cc096341a52eec6a4f904185b6570?page=11
+    date: 1968-09-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7398e8ce55304985269fb2ce61d6b7de?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 30.9.1968 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/628cc096341a52eec6a4f904185b6570?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Oppland Arbeiderblad 30.9.1968 s. 9 sier at Gjøvik/Lyn tapte for Aalesund «i går», søndag 29. september, og s. 12 har eget referat fra årets siste seriekamp på Gjøvik. Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cf6033bd9678ddc68425d96d47a2ff6f?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 30.9.1968 s. 6 har Gjøvik Lyn–Ålesund 2–3 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7398e8ce55304985269fb2ce61d6b7de?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-09-30, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/628cc096341a52eec6a4f904185b6570?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Oppland Arbeiderblad 1968-09-30, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
