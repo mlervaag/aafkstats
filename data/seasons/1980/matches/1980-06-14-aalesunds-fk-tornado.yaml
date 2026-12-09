@@ -1,0 +1,62 @@
+id: 1980-06-14-aalesunds-fk-tornado
+date: 1980-06-14
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: tornado
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Per Bjørn Aspehaug
+events:
+  - minute: 46
+    type: own_goal
+    team: home
+    player: Rune Rutledal
+  - minute: 74
+    type: goal
+    team: away
+    player: Svein Ove Kvalheim
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3becb6bbaf8c0854192b7f47d6f9db56?page=8
+    date: 1980-06-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3becb6bbaf8c0854192b7f47d6f9db56?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 16.6.1980 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Tornado 1–1 sier at kampen ble spilt «lørdag», lørdag 14. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3becb6bbaf8c0854192b7f47d6f9db56?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-06-16, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
