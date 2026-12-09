@@ -339,14 +339,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1954-08 (mellom 1.8 og 15.8) | AaFK–Rollon | 5–3 | ikke funnet i TK | tabellen 16.8 viser kampen |
 | 1954-10-09/10 | AaFK–Hødd | 2–1 | TK 11.10.1954 s. 2 | «etter helgens kamper» |
 | 1958-09-06/07 | Volda–AaFK | 2–2 | TK 8.9.1958 s. 6 | bare spalten (Ålesund først); referatet i SMP 8.9.1958 s. 2 sier Volda stadion, men har ingen dag, og forhåndsomtalen i SMP 5.9 sier bare «i helgen». 1965-bladet sier bortekamp |
-| 1963-05-19 | Lisleby–AaFK | 0–1 | TK 20.5.1963 s. 10 | bare spalten «Kamper – mål» |
-| 1963-05-23 (Kristi himmelfart) | AaFK–Østsiden | 1–2 | TK 24.5.1963 s. 1 | bare tippelista |
-| 1963-05-26 | AaFK–Rosenborg | 0–2 | TK 27.5.1963 s. 1 og 6 | bare tippelista og spalten |
-| 1963-06-09 | Greåker–AaFK | 2–0 | TK 10.6.1963 s. 1 og 4 | bare tippelista og spalten |
-| 1963-06-16 | Raufoss–AaFK | 0–1 | TK 17.6.1963 s. 10 | bare spalten |
-| 1963-08-25 | AaFK–Raufoss | 0–2 | TK 26.8.1963 s. 10 | bare spalten og tippelista |
-| 1963-09 (mellom 8.9 og 6.10) | AaFK–Lisleby | 1–1 | ikke funnet i TK | 1965-bladet, rekkefølgen i høstrekken |
-| 1963-10-06 | AaFK–Greåker | 2–0 | TK 7.10.1963 s. 10 | bare spalten |
 | 1964-05-17/18 (pinse) | Herd–AaFK | 1–1 | TK 19.5.1964 s. 6 | NTB-lista «i pinsehelgen» og tippelista |
 | 1964 (mellom 22.6 og 3.8) | AaFK–Braatt | 2–0 | ikke funnet i TK | omkamp etter at kampen 14.6 ble avlyst; tabellen 3.8 viser kampen |
 | 1964-08 (mellom 10.8 og 7.9) | Hødd–AaFK | 4–0 | ikke funnet i TK | TK 17.8 s. 15 og 31.8 s. 12–21 gir 404 i API-et |
@@ -467,6 +459,14 @@ Nasjonalbiblioteket.
 | 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
 | 1961-08-20 | AaFK–Skarbøvik | 4–1 | «i morgen» | SMP lørdag 19.8.1961 s. 6; referatet SMP 21.8.1961 s. 7 | #383 |
 | 1961-09-24 | KFK–AaFK | 1–2 | «Søndag kl. 16.00» | TK lørdag 23.9.1961 s. 11, annonsen; referatet SMP 25.9.1961 s. 6 | #383 |
+| 1963-05-19 | Lisleby–AaFK | 0–1 | «i går» | SMP 20.5.1963 s. 2 | #PR1963 |
+| 1963-05-23 | AaFK–Østsiden | 1–2 | «i går» | SMP fredag 24.5.1963 s. 2 | #PR1963 |
+| 1963-05-26 | AaFK–Rosenborg | 0–2 | «i går» | SMP 27.5.1963 s. 3 | #PR1963 |
+| 1963-06-09 | Greåker–AaFK | 2–0 | «Moa Stadion søndag» | SMP 10.6.1963 s. 3 | #PR1963 |
+| 1963-06-16 | Raufoss–AaFK | 0–1 | «Raufoss, søndag» | SMP 17.6.1963 s. 3 | #PR1963 |
+| 1963-08-25 | AaFK–Raufoss | 0–2 | «i går» | SMP 26.8.1963 s. 3 | #PR1963 |
+| 1963-09-22 | AaFK–Lisleby | 1–1 | «i går» | SMP 23.9.1963 s. 3 og Fredriksstad Blad 23.9.1963 s. 8 | #PR1963 |
+| 1963-10-06 | AaFK–Greåker | 2–0 | «i går» | SMP 7.10.1963 s. 3 og 6 | #PR1963 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
@@ -550,6 +550,25 @@ Nasjonalbiblioteket.
   Tre av kampene har dem i kampfila, med minutt der avisa har det. I de to
   andre står ett mål uten målscorer i referatet, så målene er holdt tilbake.
   Ingen av referatene har laguttak.
+- **De åtte seriekampene fra 1963 står i SMP dagen etter.** AaFK–Østsiden
+  ble spilt Kristi himmelfartsdag torsdag 23. mai, og SMP fredag 24.5 har
+  referatet. Referatene fra Greåker og Raufoss har dagen i datolinja. Alle
+  resultatene stemmer med TK, og alle åtte radene i 1965-bladet er koblet til
+  kampene.
+- **AaFK–Lisleby ble spilt søndag 22. september.** Kampen er ikke funnet i TK,
+  men SMP 23.9 og Fredriksstad Blad samme dag sier begge «i går». Tabellen i
+  SMP 23.9 s. 2 gir ÅFK 12 kamper, 3–2–7 og 8–19, som arkivet nå har.
+- **1963 er komplett.** Arkivet har alle 14 seriekampene, 4–2–8 og 11–24, som
+  sluttabellen. Greåker er ny klubb i arkivet. Banen i Greåker, Moa stadion,
+  finnes ikke i arkivet og står bare i notatet.
+- **Målscorerne for 1963 er ført i lesefila**
+  [sunnmorsposten-1963.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1963.yaml).
+  Sju av kampene har dem i kampfila, fem med minutt på alle mål. AaFK–Raufoss
+  og AaFK–Greåker har mål uten minutt. I AaFK–Lisleby navngir ikke SMP
+  Lislebys straffeskytter, så målene er holdt tilbake. Fredriksstad Blad sier
+  Per Lund. Dommeren i den kampen er heller ikke ført, for SMP og Fredriksstad
+  Blad gir ulike navn. Fire referater har ÅFKs laguttak, og to av dem også
+  motstanderens.
 
 ## Der Tidens Krav sier noe annet enn arkivet
 

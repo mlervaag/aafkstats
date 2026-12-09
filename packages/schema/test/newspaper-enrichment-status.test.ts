@@ -202,8 +202,17 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(29).fill("pending"));
     expect(inRange.filter((entry) => flyttetEtterTidensKrav.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(["pending"]);
+    // De åtte seriekampene fra 2. divisjon 1963 i sunnmorsposten-1963.yaml ble lest etter at
+    // batchen ble kjørt, og har fått sin egen gjennomgang. De hører ikke til låsen.
+    const lestILesefil = new Set([
+      "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
+      "1963-06-09-greaker-aalesunds-fk", "1963-06-16-raufoss-il-aalesunds-fk", "1963-08-25-aalesunds-fk-raufoss-il",
+      "1963-09-22-aalesunds-fk-lisleby", "1963-10-06-aalesunds-fk-greaker",
+    ]);
+    expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(8).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
-      && !flyttetEtterTidensKrav.has(entry.matchId));
+      && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
 
     expect([1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971].map((year) => scaled.filter((entry) => entry.season === year).length))
       .toEqual([10, 7, 7, 1, 13, 1, 0, 0, 2]);

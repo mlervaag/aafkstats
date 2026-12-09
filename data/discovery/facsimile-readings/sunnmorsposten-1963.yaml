@@ -1,0 +1,214 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1963.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1963 har ingen faktaboks. Resultat, målscorere og dommer står i løpende
+# tekst. Et mål «etter en halvtime» føres som minutt 30, «et kvarter før full tid» som 75,
+# «5 min. før slutt» som 85, «sju minutter før full tid» som 83 og «få sekunder før pause»
+# som 45. Minuttene i 2. omgang er regnet fra pause: «det 25. min.» i 2. omgang er 70, og
+# «et kvarter ute i 2. omgang» er 60. Laguttaket står bare der referatet har det, og to av
+# referatene gir ÅFKs ellever bare som en vurderingsliste. Da er bare navnene ført, i den
+# rekkefølgen lista har dem.
+#
+# Kampene er de åtte seriekampene fra 2. divisjon 1963 som manglet i arkivet
+# (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1963.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Referatene 1963 skriver ofte bare etternavnet eller forbokstaven. Der en annen utgave av
+  # Sunnmørsposten samme vår gir ÅFK-spilleren fullt navn, og laget bare har én med det
+  # etternavnet, føres det fulle navnet.
+  # SMP 17.6 skriver «Sigurd Tafjord» i referatet og «S. Tafjord» i laguttaket.
+  Tafjord: Sigurd Tafjord
+  S. Tafjord: Sigurd Tafjord
+  # Bildeteksten 27.5 og referatet 10.6 skriver «Jarle Kleive».
+  Kleive: Jarle Kleive
+  # Ingressen 27.5 skriver «Torbj. Aarø», referatet 10.6 «Torbjørn Aarø».
+  Aarø: Torbjørn Aarø
+  T. Aarø: Torbjørn Aarø
+  # Referatene 24.5 og 17.6 skriver «Johan Pedersen».
+  J. Pedersen: Johan Pedersen
+  # Laguttaket 24.5 har «O. Pedersen» i forsvaret, og referatet kaller ham «Odda» Pedersen.
+  # Lista 27.5 har «Oddmund Pedersen» og nevner backtjenesten hans. Lista 7.10 har
+  # «O. Pedersen» i angrepet, som 27.5.
+  O. Pedersen: Oddmund Pedersen
+  # Laguttaket 17.6 skriver «Arne Finsnes».
+  Finsnes: Arne Finsnes
+  # Lista 27.5 og referatet 10.6 skriver «Arnfinn Gjerde».
+  Gjerde: Arnfinn Gjerde
+  # Referatene 20.5, 24.5 og 27.5 skriver «Kjell Iversen».
+  Iversen: Kjell Iversen
+  K. Iversen: Kjell Iversen
+  # Referatene 20.5 og 10.6 skriver «Steinar Nedregård».
+  Nedregård: Steinar Nedregård
+  S. Nedregård: Steinar Nedregård
+  # Lista 27.5 skriver «Gunnar Stakkeng».
+  Stakkeng: Gunnar Stakkeng
+  # Referatet 10.6 skriver «Einar With».
+  With: Einar With
+  E. With: Einar With
+  # Vurderingen 10.6 skriver «Jarle Kristoffersen».
+  J. Kristoffersen: Jarle Kristoffersen
+  # SMP 23.9 skriver «Svein Rødland».
+  Rødland: Svein Rødland
+readings:
+  - matchId: 1963-05-19-lisleby-aalesunds-fk
+    issueId: "aab11a8a9c4fb21e208fd6de32efd5df"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630520_81_114_1
+    issued: 1963-05-20
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendanceApprox: 1000
+    referee: Leif Gulliksen
+    refereeClub: Ørn
+    events:
+      - { minute: 4, type: penalty_goal, team: away, player: Bror Johansen }
+    note: >-
+      Ingen laguttak i referatet. Straffesparket kom etter at Kjell Iversen ble felt, og det var
+      kampens eneste mål. Dommeren er fra Ørn i Horten. Banen er ikke nevnt.
+  - matchId: 1963-05-23-aalesunds-fk-ostsiden-il
+    issueId: "1c4cf773676ad780a5ae68a2b24141bb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630524_81_117_1
+    issued: 1963-05-24
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla
+    attendanceApprox: 4500
+    referee: Arve Schøyen
+    refereeClub: Hamar
+    events:
+      - { minute: 17, type: goal, team: home, player: Kjell Iversen }
+      - { minute: 24, type: goal, team: away, player: Kai Johnsen }
+      - { minute: 70, type: goal, team: away, player: Dagfinn Thorvaldsen }
+    lineups:
+      - team: home
+        starters: [Tafjord, Kleive, O. Pedersen, Johansen, J. Pedersen, Aarø, Stakkeng, Finsnes, Gjerde, Iversen, Nedregård]
+        substitutes: []
+      - team: away
+        starters: [Per Hansen, Øyvind Johansen, Bjørn Moe, Dagfinn Thorvaldsen, Willy Robert Nilsen, Svein Karlsen, Åge Martinsen, Kai Johnsen, Ragnar Johnsen, Jan Johnsen, Egil Olsen]
+        substitutes: []
+    note: >-
+      Utligningen kom sju minutter etter Iversens mål. Thorvaldsens mål kom i det 25. minutt av
+      2. omgang. Laguttaket for ÅFK skriver «Johansen» uten fornavn, og den er ikke ført med
+      fullt navn.
+  - matchId: 1963-05-26-aalesunds-fk-rosenborg-bk
+    issueId: "8118ede13a1be53e2bd575097cf269ee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630527_81_119_1
+    issued: 1963-05-27
+    page: 3
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla
+    attendance: 6000
+    referee: Bøe
+    refereeClub: Sandviken
+    events:
+      - { minute: 25, type: penalty_goal, team: away, player: Kåre Rønnes }
+      - { minute: 75, type: goal, team: away, player: Jacobsen }
+    lineups:
+      - team: home
+        starters: [Tafjord, Kleive, Aarø, Harald Johansen, J. Pedersen, Jarle Kristoffersen, Nedregård, Oddmund Pedersen, Kjell Iversen, Arnfinn Gjerde, Gunnar Stakkeng]
+        substitutes: []
+    note: >-
+      ÅFKs ellever står i lista «fra mål til ytre venstre». Rosenborgs lag er ikke trykt. Dommeren
+      har ikke fornavn. Tilskuertallet står i ingressen uten «ca.». Jacobsens mål kom et kvarter
+      før full tid.
+  - matchId: 1963-06-09-greaker-aalesunds-fk
+    issueId: "9d3d2f9f9c16da1a754cf5ce2f499efb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630610_81_130_1
+    issued: 1963-06-10
+    page: 3
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    referee: S. E. Olsen
+    refereeClub: Akademisk Ballklubb
+    events:
+      - { minute: 20, type: goal, team: home, player: John Hansen }
+      - { minute: 85, type: goal, team: home, player: Roger Bjørklund }
+    note: >-
+      Ingen laguttak eller tilskuertall. Banen er trykt «Moa Stadion» og finnes ikke i arkivet.
+      Arne Finsnes ble skadet i det 35. minutt, og Arnfinn Gjerde kom inn.
+  - matchId: 1963-06-16-raufoss-il-aalesunds-fk
+    issueId: "9d8a6ac8d916041aaf47cc6f6768751c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630617_81_136_1
+    issued: 1963-06-17
+    page: 3
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    events:
+      - { minute: 30, type: goal, team: away, player: A. Rutgerson }
+    lineups:
+      - team: home
+        starters: [A. Engebretsen, O. Villåsen, U. Ness, K. Amundstuen, G. Steen, K. Solberg, R. Strandbakke, J. Bekkelien, E. Østeng, S. Bredo-Østlien, E. Langedal]
+        substitutes: []
+      - team: away
+        starters: [S. Tafjord, Kleive, T. Aarø, Bror Johansen, J. Pedersen, E. With, Arne Finsnes, J. Kristoffersen, A. Rutgerson, K. Iversen, S. Nedregård]
+        substitutes: []
+    note: >-
+      Dommeren og tilskuertallet er ikke nevnt, og banen heller ikke. Raufoss' venstre back ble
+      utvist ti minutter før slutt, men er ikke navngitt.
+  - matchId: 1963-08-25-aalesunds-fk-raufoss-il
+    issueId: "4a477924502c9fe7d40e95e4422fd3ea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630826_81_196_1
+    issued: 1963-08-26
+    page: 3
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla
+    referee: Arnold Nilsen
+    refereeClub: Nymark
+    events:
+      - { type: goal, team: away, player: Lindmoen }
+      - { type: penalty_goal, team: away, player: Roy Strandbakke }
+    note: >-
+      Lindmoen scoret i 1. omgang og Strandbakke på straffe midt i 2. omgang, men referatet gir
+      ikke minuttene. Ingen laguttak eller tilskuertall.
+  - matchId: 1963-09-22-aalesunds-fk-lisleby
+    issueId: "5a39148a14ea01b0856a7404a7c65642"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630923_81_220_1
+    issued: 1963-09-23
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla
+    attendance: 2000
+    events:
+      - { minute: 60, type: penalty_goal, team: away }
+      - { minute: 83, type: penalty_goal, team: home, player: Arne Finsnes }
+    eventsWithheld: Sunnmørsposten navngir ikke Lislebys straffeskytter.
+    note: >-
+      Fredriksstad Blad 23.9.1963 s. 8 sier at Per Lund scoret, og at utligningen kom fem minutter
+      før slutt. SMP skriver dommeren «Karl Ovesen», Fredriksstad Blad «Ove Sund», begge fra
+      Rosenborg, så dommeren er ikke ført. Ingen laguttak. Tilskuertallet er trykt uten «ca.».
+  - matchId: 1963-10-06-aalesunds-fk-greaker
+    issueId: "cb17c71c0717113454cba603737bde44"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19631007_81_232_1
+    issued: 1963-10-07
+    page: 3
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 1600
+    referee: Einar Nervik
+    refereeClub: Falken
+    events:
+      - { type: goal, team: home, player: Gjerde }
+      - { minute: 45, type: goal, team: home, player: Leif Aarøe }
+    lineups:
+      - team: home
+        starters: [Tafjord, Kleive, Aarø, Finsnes, Bror Johansen, With, Rødland, O. Pedersen, Iversen, Leif Aarøe, Gjerde]
+        substitutes: []
+    note: >-
+      Gjerde scoret tidlig i 1. omgang, men minuttet er ikke trykt. ÅFKs ellever står i lista på
+      s. 6. Greåkers lag er ikke trykt. Referatet kaller kampen ÅFKs siste hjemmekamp, men nevner
+      ikke banen.
