@@ -10,16 +10,28 @@ competition:
 home:
   clubId: rollon
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+referee: Naess
+events:
+  - minute: 32
+    type: goal
+    team: away
+    player: Tr. Olsen
+  - minute: 40
+    type: goal
+    team: away
+    player: Nedregård
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f45d12f207dc3cfb82b480e4041184ed?page=5
+    date: 1940-09-04
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/63ffa8bb6501c4a51e61c62e404a8191?page=2
     date: 1940-09-04
 providers:
   - providerId: rsssf
@@ -39,15 +51,25 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1940-cup-1940-09-03-rollon-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/63ffa8bb6501c4a51e61c62e404a8191?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1940-09-04, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19400904-f45d12f207dc3cfb82b480e4041184ed
     page: "6"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1940-cup-1940-09-03-rollon-aalesunds-fk
+manual: []

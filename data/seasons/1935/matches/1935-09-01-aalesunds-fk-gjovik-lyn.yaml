@@ -10,14 +10,17 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: gjovik-lyn
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
 events: []
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fad17415341d1347ba2c22141c0bde5f?page=7
+    date: 1935-09-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1935/Cup.html
@@ -31,11 +34,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fad17415341d1347ba2c22141c0bde5f?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1935-09-02, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: nff-arbok-1935
-    page: "111 (trykt; digital side 131)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score]
-    note: "Diagrammet viser Ålesund*–Lyn, Gjøvik 5–1 i runde 3; stjernen markerer hjemmelag."
+    page: 111 (trykt; digital side 131)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Diagrammet viser Ålesund*–Lyn, Gjøvik 5–1 i runde 3; stjernen markerer hjemmelag.
 confidence: probable
 conflicts: []
 tags: []

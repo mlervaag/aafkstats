@@ -17,7 +17,10 @@ away:
   halfTimeScore: null
 neutralVenue: false
 events: []
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9f189431a9c2c39b1b431353dde089e0?page=4
+    date: 1929-08-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1929/Cup.html
@@ -31,14 +34,27 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f189431a9c2c39b1b431353dde089e0?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1929-08-26, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: nff-arbok-1929
+    page: 95 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+    note: NM-diagrammet er visuelt kontrollert; hjemme/borte følger diagrammets stjerneforklaring.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1929-cup-1929-08-25-stromsgodset-aalesunds-fk
 manual: []
-sources:
-  - sourceId: nff-arbok-1929
-    page: "95 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
-    note: NM-diagrammet er visuelt kontrollert; hjemme/borte følger diagrammets stjerneforklaring.

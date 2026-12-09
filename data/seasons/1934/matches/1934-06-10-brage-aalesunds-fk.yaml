@@ -9,18 +9,22 @@ competition:
 home:
   clubId: brage
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
+attendance: 700
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Brage-Aalesund 1—1. Våre gutter får god kritikk. Brages mål på straffespark
-    date: 1934-06-11
     url: https://www.nb.no/items/5aabdbf0ab2e2ab7c747eb14b6a27a8a?page=3
+    date: 1934-06-11
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5aabdbf0ab2e2ab7c747eb14b6a27a8a?page=2
+    date: 1934-06-11
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/5aabdbf0ab2e2ab7c747eb14b6a27a8a?page=3
@@ -34,6 +38,14 @@ providers:
       - home.score
       - away.score
       - attendance
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5aabdbf0ab2e2ab7c747eb14b6a27a8a?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1934-06-11, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "114"
@@ -52,6 +64,4 @@ conflicts: []
 tags: []
 aliases: {}
 manual: []
-attendance: 700
-note: Privatkamp spilt i Trondheim søndag 10. juni 1934 foran 700 tilskuere.
-  AaFKs mål ble scoret av Sperre.
+note: Privatkamp spilt i Trondheim søndag 10. juni 1934 foran 700 tilskuere. AaFKs mål ble scoret av Sperre.

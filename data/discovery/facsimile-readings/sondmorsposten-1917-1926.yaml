@@ -1,0 +1,394 @@
+# Lesinger fra faksimilen av Søndmørsposten (fra 1927 Sunnmørsposten), AaFKs kamper i 1917–1926 som avisa har referat fra.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Referatene har ingen faktaboks. Resultat, målscorere og minutter står i løpende tekst.
+# OCR-teksten er brukt til å finne referatet, og navn, minutter og tall er lest i utsnitt av
+# faksimilen der OCR-en var uklar.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 10. min.» etter «2. omgang»
+# føres som 55. Et minutt føres bare der referatet oppgir det. «Etter kvarteret» og «etter en
+# halv time» gir ikke minutt. Mål i ekstraomgangene får minutt 91–120.
+#
+# Navnene står slik avisa trykte dem. Mangler navnet på en målscorer, står `eventsWithheld`,
+# og mål og kort føres ikke i kampfila. Gir referatet bare hvor mange mål hver spiller laget,
+# står målene i den rekkefølgen referatet nevner dem, og noten sier det.
+#
+# «Nørve» i referatene er Nørvebana og føres slik. Et omtrentlig tilskuertall («ca. 2500»)
+# føres i `attendanceApprox`. Står det «over» eller «henimot», føres det bare i noten.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sondmorsposten-1917-1926.yaml
+contract: nb-facsimile-readings@1
+newspaper: Søndmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Søndmørsposten til og med 1935 er åpen for alle hos Nasjonalbiblioteket. Utgave og side står
+  ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1917-08-26-aalesunds-fk-sk-brann
+    issueId: "3d6b8fc047e7a6c781962ff1d274bff3"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19170827_35_200_1
+    issued: 1917-08-27
+    page: 4
+    printed: { home: 0, away: 14 }
+    halfTime: { home: 0, away: 6 }
+    referee: Fredr. Hansen
+    refereeClub: Merkantile
+    eventsWithheld: Referatet navngir ikke Branns målscorere.
+    events:
+      - { minute: 10, type: goal, team: away }
+      - { minute: 27, type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    note: >-
+      2. runde i norgesmesterskapet. Referatet sier at Brann scoret seks mål før pause og åtte
+      etter, de to første etter 10 og 27 minutter. Dommeren var fra Merkantile i Kristiania.
+      «Et meget talrikt publikum», uten tall. Ingen bane eller laguttak.
+  - matchId: 1920-05-16-aalesunds-fk-rollon
+    issueId: "69d9401268202de5865a6a3d722e7fad"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19200518_38_112_1
+    issued: 1920-05-18
+    page: 4
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    referee: Røste
+    refereeClub: AaFK
+    events:
+      - { minute: 15, type: goal, team: home, player: Ringdal }
+      - { minute: 25, type: goal, team: home, player: Helseth }
+      - { minute: 30, type: goal, team: home, player: K. Hollevik }
+      - { type: goal, team: away, player: Loe }
+      - { type: goal, team: home, player: Seljesæther }
+      - { type: penalty_goal, team: home, player: Ringdal }
+    note: >-
+      Treningskamp med omganger på en halv time, den første på den utvidede banen med ny
+      tribune. Loe scoret 15 minutter inn i andre omgang, Seljesæther knapt to minutter etter.
+      Dommer Røste var fra AaFK. Ingen tilskuertall eller laguttak.
+  - matchId: 1920-05-23-aalesunds-fk-frigg
+    issueId: "71c0c8d7b650818dd19e84785560bc4b"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19200525_38_117_1
+    issued: 1920-05-25
+    page: 6
+    printed: { home: 3, away: 5 }
+    halfTime: { home: 3, away: 3 }
+    eventsWithheld: Referatet navngir ikke Friggs målscorere.
+    events:
+      - { minute: 2, type: goal, team: home, player: Ringdal }
+      - { minute: 7, type: goal, team: away }
+      - { minute: 12, type: goal, team: home, player: Seljesæther }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Seljesæther }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    note: >-
+      Første pinsedag, i regn og vind. Friggs venstre indre scoret tre av målene, men er ikke
+      navngitt. Begge Friggs mål etter pause kom de første ti minuttene. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1920-05-30-aalesunds-fk-braatt
+    issueId: "d367b485c5f55e27f684a0243890cb41"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19200531_38_122_1
+    issued: 1920-05-31
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    referee: Robert Olsen
+    eventsWithheld: Referatet navngir ikke Braatts målscorer.
+    events:
+      - { minute: 3, type: goal, team: away }
+      - { type: own_goal, team: home }
+      - { minute: 53, type: penalty_goal, team: home, player: Ringdal }
+      - { type: goal, team: home, player: Flem }
+    note: >-
+      Kampen gjaldt Paivas pokal. Braatts venstre indre scoret 0–1. AaFKs 1–1 var selvmål av
+      Braatts venstre back etter innlegg fra Flem. Dommeren var fra Kristiania. Tribunen var
+      overfylt, men tallet står ikke. Ingen laguttak.
+  - matchId: 1920-06-13-aalesunds-fk-rollon
+    issueId: "acabfed254813974f95b5ff21ccda19b"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19200614_38_134_1
+    issued: 1920-06-14
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { minute: 20, type: goal, team: home, player: Aas }
+      - { type: missed_penalty, team: home, player: Mogstad }
+      - { type: goal, team: away, player: Garshol }
+      - { type: goal, team: home, player: Seljesæther }
+      - { type: goal, team: home, player: Aas }
+    note: >-
+      Første kretskamp. Mogstad satte et straffespark utenfor mot slutten av første omgang.
+      Garshol scoret i de første minuttene etter pause. Dommeren var fra Kristiania. Ingen
+      tilskuertall eller laguttak.
+  - matchId: 1921-08-14-aalesunds-fk-rollon
+    issueId: "570703324ef30c1a9d1b7a9768d575fa"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19210815_39_188_1
+    issued: 1921-08-15
+    page: 3
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    referee: Gaupseth
+    events:
+      - { minute: 17, type: goal, team: home, player: R. Johannessen }
+      - { minute: 67, type: goal, team: home, player: Flem }
+      - { minute: 77, type: goal, team: home, player: Ringdal }
+    note: >-
+      1. runde i norgesmesterskapet. Dommeren var fra Kristiansund. Midt i andre omgang
+      reddet en Rollon-spiller med hånden, og Rollon-keeperen tok straffesparket. Skytteren er
+      ikke navngitt. «Et talrikt publikum», uten tall. Ingen bane eller laguttak.
+  - matchId: 1921-08-28-aalesunds-fk-rapp
+    issueId: "fef7f94cbb1a30a57e78cabcd26d43fc"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19210829_39_200_1
+    issued: 1921-08-29
+    page: 3
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    referee: Hans Ravn Bredag
+    refereeClub: Lyn
+    eventsWithheld: Referatet navngir ikke Rapps målscorere.
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Loe }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Gaaseide }
+      - { minute: 91, type: goal, team: home, player: Gaaseide }
+      - { type: goal, team: home, player: Gaaseide }
+      - { type: goal, team: home, player: Johansen }
+    note: >-
+      2. runde i norgesmesterskapet. Etter full tid sto det 2–2. Gaaseide utlignet halvannet
+      minutt før slutt, og AaFK vant ekstraomgangene 3–0. Rapps mål kom fra høyre indre og
+      senterløperen. Fullt på tribunene, uten tall. Ingen bane eller laguttak.
+  - matchId: 1921-09-11-gjovik-lyn-aalesunds-fk
+    issueId: "5622113990485753cf6afc0c5f12142b"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19210912_39_212_1
+    issued: 1921-09-12
+    page: 1
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 5, away: 1 }
+    referee: Trygve Lund
+    eventsWithheld: Meldingen navngir ikke Lyns målscorere.
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Erling Flem }
+      - { type: goal, team: away, player: Erling Flem }
+    note: >-
+      Telegram fra Kristiania om 3. runde i norgesmesterskapet, spilt på Gjøvik. Erling Flem
+      scoret begge AaFKs mål, ett i hver omgang. Dommeren var fra Kristiania. «Et stort
+      publikum», uten tall. Ingen bane eller laguttak.
+  - matchId: 1922-08-20-aalesunds-fk-rollon
+    issueId: "8f33873d5a865be39e06ea8e9a837f17"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19220823_40_98_1
+    issued: 1922-08-23
+    page: 2
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nørvebana
+    referee: Karl Andersen
+    events:
+      - { minute: 36, type: goal, team: home, player: Aas }
+      - { minute: 40, type: own_goal, team: home }
+      - { type: goal, team: away, player: Larsen }
+      - { minute: 71, type: goal, team: home, player: Aas }
+      - { minute: 77, type: goal, team: home, player: Flem }
+      - { type: goal, team: home, player: Johansen }
+    lineups:
+      - team: home
+        starters:
+          - Vegsund
+          - Rønning
+          - Solbjørg
+          - Strømmen
+          - Ringdal
+          - Hanne Hollevik
+          - Helseth
+          - Aas
+          - Johansen
+          - Flem
+          - Gaaseide
+      - team: away
+        starters:
+          - Rødseth
+          - Korsnes
+          - Pedersen
+          - Paulsen
+          - Bye
+          - Einang
+          - Lie
+          - Thorsen
+          - Larsen
+          - Garshol
+          - Ingebrigtsen
+    note: >-
+      3. runde i norgesmesterskapet. Rollons 0–2 var selvmål etter corner, fire minutter etter
+      1–0. Larsen reduserte etter pause. Dommeren var fra Fredrikshald. «8–900 tilskuere».
+      Lagene er gitt fra mål til venstre ving.
+  - matchId: 1922-09-03-aalesunds-fk-drafn
+    issueId: "ed591ad4a2216bdd3aa749c21a4b4ce9"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19220904_40_103_1
+    issued: 1922-09-04
+    page: 3
+    printed: { home: 0, away: 3 }
+    attendanceApprox: 2000
+    venue: Nørvebana
+    referee: R. Smedvik
+    eventsWithheld: Referatet navngir ikke Drafns målscorere.
+    events:
+      - { minute: 3, type: goal, team: away }
+      - { minute: 26, type: goal, team: away }
+      - { minute: 72, type: goal, team: away }
+    note: >-
+      4. runde i norgesmesterskapet. Drafns senterløper scoret etter tre minutter, og høyre indre
+      etter 27 minutter av andre omgang. «Ca. 2000 tilskuere», kalt rekord for Ålesund.
+      Dommeren var fra Kristiania. Ingen laguttak.
+  - matchId: 1924-08-31-falk-aalesunds-fk
+    issueId: "34b8d707991647a41c5d369814726e94"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19240901_42_203_2
+    issued: 1924-09-01
+    page: 1
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    events:
+      - { minute: 7, type: goal, team: away, player: R. Johannessen }
+    note: >-
+      Spilt i Horten for fullt besatte tribuner, uten tall. Helseth la opp til målet. Ingen
+      dommer, bane eller laguttak. Samme referat står i to utgaver fra 1.9.1924 hos NB.
+  - matchId: 1924-09-07-gjovik-lyn-aalesunds-fk
+    issueId: "aadd1c404577ec31667f494e1be92a43"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19240909_42_210_2
+    issued: 1924-09-09
+    page: 4
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    attendanceApprox: 2500
+    eventsWithheld: Referatet navngir ikke Lyns målscorere eller AaFKs andre målscorer.
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Johannessen }
+      - { type: goal, team: away }
+      - { minute: 80, type: goal, team: home }
+      - { type: goal, team: home }
+    note: >-
+      Referat gjengitt etter avisa «Hamar», fra kvartfinalen på Hamar. Johannessen utlignet
+      etter en halv time. AaFK ledet 2–1 etter pause, og Lyn utlignet etter 35 minutter av andre
+      omgang. Lyn scoret vinnermålet tidlig i andre ekstraomgang. «Ca. 2 500 mennesker».
+  - matchId: 1925-06-01-aalesunds-fk-sk-gjoa
+    issueId: "3a18f58efa66ed6a4b13690a05c1ebd3"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19250603_43_126_1
+    issued: 1925-06-03
+    page: 5
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    referee: Strømsheim
+    refereeClub: Rollon
+    events:
+      - { minute: 3, type: goal, team: home, player: Jørgen Hollevik }
+      - { type: goal, team: home, player: Jørgen Hollevik }
+      - { minute: 43, type: goal, team: home, player: Johannessen }
+      - { type: goal, team: home, player: Jørgen Hollevik }
+    note: >-
+      Andre pinsedag. Første mål kom etter «2½ min.», av ytre venstre Hollevik, som er Jørgen
+      Hollevik i laguttaket dagen før. Rolf Larsen, Gjøas høyre back, dømte andre omgang. Fullt
+      på tribunene, uten tall. Laguttak bare for kampen første pinsedag.
+  - matchId: 1925-08-30-aalesunds-fk-kfk
+    issueId: "c77cd411e538d7a17c49191a47140990"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19250831_43_203_1
+    issued: 1925-08-31
+    page: 3
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 1000
+    referee: Haukebø
+    events:
+      - { minute: 16, type: missed_penalty, team: home, player: Ringdal }
+      - { minute: 48, type: goal, team: home, player: Hanne }
+      - { minute: 53, type: goal, team: home, player: Johannessen }
+      - { minute: 56, type: goal, team: home, player: Helseth }
+      - { minute: 64, type: penalty_goal, team: home, player: Johannessen }
+      - { minute: 79, type: goal, team: home, player: Langva }
+    lineups:
+      - team: home
+        starters:
+          - Frøysa
+          - P. Mogstad
+          - Rønning
+          - H. Hollevik
+          - Ringdal
+          - Korsnes
+          - Helseth
+          - Langva
+          - Johannessen
+          - Gåseide
+          - J. Hollevik
+      - team: away
+        starters:
+          - K. Grønseth
+          - B. Sevaldsen
+          - L. Skjølsvik
+          - O. Jensen
+          - B. Hognes
+          - G. Aasprong
+          - A. Bjørlo
+          - O. Halsten
+          - P. Grønseth
+          - H. Halln
+          - J. Jacobsen
+    note: >-
+      3. runde i norgesmesterskapet. «Ca. 1000 mennesker» i regnværet. Ringdals straffespark
+      etter 16 minutter gikk i hendene på målmannen. Dommeren var fra Molde. Første bokstav i
+      «H. Halln» er uskarp i trykket.
+  - matchId: 1925-09-13-viking-aalesunds-fk
+    issueId: "f1b68d1de44b904a1c0e7ed8d8010a4e"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19250916_43_217_1
+    issued: 1925-09-16
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 4500
+    venue: Stavanger stadion
+    referee: Arnold Larsen
+    events:
+      - { type: goal, team: away, player: Helseth }
+      - { type: penalty_goal, team: home, player: Kvammen }
+      - { minute: 115, type: goal, team: home, player: Brodahl }
+    note: >-
+      Referat gjengitt etter Stavanger Aftenblad, fra 4. runde i norgesmesterskapet «på Stadion».
+      0–0 etter full tid. Helseth scoret i første ekstraomgang, Kvammen utlignet på straffespark
+      etter hands av Ringdal, og Brodahl avgjorde i 10. minutt av andre. «Omtrent 4500 tilskuere».
+  - matchId: 1926-09-05-orn-aalesunds-fk
+    issueId: "88cb85c15a5067aee5fd3c089913cd98"
+    urn: URN:NBN:no-nb_digavis_soendmoersposten_null_null_19260906_44_208_1
+    issued: 1926-09-06
+    page: 1
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    events:
+      - { type: goal, team: home, player: Sverre Fredriksen }
+      - { type: goal, team: home, player: Gunnar Dahl }
+      - { type: goal, team: home, player: Sverre Fredriksen }
+      - { type: goal, team: home, player: Gunnar Dahl }
+      - { type: goal, team: home, player: Gunnar Dahl }
+    note: >-
+      3. runde i norgesmesterskapet, på gressbanen i Oslo. Målrekka er gjengitt etter
+      Morgenposten. Fredriksens andre mål var en heading. Avisas eget referat på side 4 gir pausen
+      og sier at første mål kom etter en halv time, foran «over to tusen tilskuere». Ingen dommer
+      eller laguttak.

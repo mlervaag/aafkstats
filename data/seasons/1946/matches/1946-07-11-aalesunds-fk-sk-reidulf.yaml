@@ -9,18 +9,21 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: sk-reidulf
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1946-07-12 s. 2
-    date: 1946-07-12
     url: https://www.nb.no/items/ee4ec332eb33fc5f8b82d0e5708a7262?page=1
+    date: 1946-07-12
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/d5da69748b9adc608a5a7a98d7842842?page=5
+    date: 1946-07-13
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/ee4ec332eb33fc5f8b82d0e5708a7262?page=1
@@ -33,8 +36,17 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5da69748b9adc608a5a7a98d7842842?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1946-07-13, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19460712-ee4ec332eb33fc5f8b82d0e5708a7262
     page: "2"
     fields:
