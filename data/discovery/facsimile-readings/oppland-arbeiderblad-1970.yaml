@@ -1,0 +1,35 @@
+# Lesing fra faksimilen av Oppland Arbeiderblad, Raufoss–Aalesund 14. juni 1970.
+# Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Raufoss' lokalavis hadde eget referat dagen etter. Lest fra faksimilen og
+# OCR-teksten, som er åpen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/oppland-arbeiderblad-1970.yaml
+contract: nb-facsimile-readings@1
+newspaper: Oppland Arbeiderblad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Utgave og side står
+  ved lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte den ut.
+reviewLog: false
+readings:
+  - matchId: 1970-06-14-raufoss-il-aalesunds-fk
+    issueId: "e74d4140cde0f59f1477235449f1efd2"
+    urn: URN:NBN:no-nb_digavis_opplandarbeiderblad_null_null_19700615_47_134_1
+    issued: 1970-06-15
+    page: 10
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Raufoss stadion
+    events:
+      - { minute: 5, type: goal, team: away, player: Olav Rebbestad }
+      - { minute: 20, type: goal, team: home, player: John Mair }
+      - { minute: 34, printedMinute: "34 minutter ut i omgangen", type: goal, team: home, player: John Mair }
+    eventsWithheld: Minuttene skiller seg fra Sunnmørsposten, som har 5 og 10 for de to første målene, og fra Arbeiderbladet, som har 6, 20 og 35.
+    note: Eget referat. Dommeren er Eriksen fra Rygge, men fornavnet varierer mellom avisene. Resultatspalten på s. 9 har 2–1. Ingen laguttak eller tilskuertall.

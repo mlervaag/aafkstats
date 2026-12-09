@@ -9,18 +9,18 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: nydalen
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1933-08-14 s. 6
-    date: 1933-08-14
     url: https://www.nb.no/items/fb7e017f67ae6769862d37bc937c2183?page=5
+    date: 1933-08-14
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/fb7e017f67ae6769862d37bc937c2183?page=5
@@ -33,16 +33,31 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fb7e017f67ae6769862d37bc937c2183?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Sunnmørsposten 1933-08-14, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+    fields: []
   - sourceId: sunnmorsposten-19330814-fb7e017f67ae6769862d37bc937c2183
     page: "6"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: nff-arbok-1933
-    page: "62 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 62 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: Det roterte NM-diagrammet er visuelt kontrollert.
 confidence: confirmed
 conflicts: []

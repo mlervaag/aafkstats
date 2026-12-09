@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: aagotnes-stadion
 neutralVenue: false
 attendance: 200
 referee: Ole P. Sognve
@@ -88,6 +89,12 @@ providers:
       - events
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2002-06-13, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/90cea847433438aedfbc5fc6b7f18489?page=21
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-06-13, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192

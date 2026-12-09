@@ -10,18 +10,21 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: sk-hardy
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Aalesunds Fotballklub slog Hardy, Bergen 8-1
-    date: 1927-08-22
     url: https://www.nb.no/items/4f1b628c77e8cf9425eca19ebd8e9f41?page=5
+    date: 1927-08-22
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4f1b628c77e8cf9425eca19ebd8e9f41?page=4
+    date: 1927-08-22
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/4f1b628c77e8cf9425eca19ebd8e9f41?page=5
@@ -34,6 +37,14 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f1b628c77e8cf9425eca19ebd8e9f41?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1927-08-22, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "110"
@@ -48,8 +59,15 @@ sources:
       - away.score
     note: Cupen. trykt «Hardy, Bergen 8-1».
   - sourceId: nff-arbok-1927
-    page: "182 (trykt; NB-visning 191–192)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 182 (trykt; NB-visning 191–192)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: Det todelte, roterte NM-diagrammet er visuelt kontrollert.
 confidence: confirmed
 conflicts: []

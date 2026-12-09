@@ -10,14 +10,17 @@ competition:
 home:
   clubId: sk-brann
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
 events: []
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/11b615eaa4739f5f0417ac5856de7ba4?page=2
+    date: 1928-09-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1928/Cup.html
@@ -31,14 +34,29 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11b615eaa4739f5f0417ac5856de7ba4?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1928-09-03, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: nff-arbok-1928
+    page: 71 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+    note: NM-diagrammet er visuelt kontrollert; stjernen dokumenterer Brann som hjemmelag.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1928-cup-1928-09-02-brann-aalesunds-fk
 manual: []
-sources:
-  - sourceId: nff-arbok-1928
-    page: "71 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
-    note: NM-diagrammet er visuelt kontrollert; stjernen dokumenterer Brann som hjemmelag.

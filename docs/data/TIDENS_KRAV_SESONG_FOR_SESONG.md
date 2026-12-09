@@ -349,10 +349,9 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1966-09-11 (trolig) | VRF–AaFK | 1–0 | TK 12.9.1966 s. 10 | referatet har ingen dag |
 | 1966-09-25 (trolig) | CFK–AaFK | 2–2 | TK 26.9.1966 s. 6 | Atlanten, 2–1 ved pause, dommer Harry Elgsås; referatet har ingen dag |
 | 1966-10-02 (trolig) | AaFK–Åndalsnes | 5–1 | TK 3.10.1966 s. 10 | flyttet fra Aksla til grusbanen på Nørve, Åndalsnes protesterte; referatet har ingen dag |
-| 1968 (alle 14) | 2. divisjon | – | TK 13.5–7.10.1968 | bare resultatspalter, tippelister og korte notiser uten dag (Aurskog–AaFK 1–2 TK 17.6 s. 12, Raufoss–AaFK 0–3 TK 12.8 s. 8); tabellene går opp |
-| 1969 (13 av 14) | 2. divisjon avd. B | – | TK 14.4–28.10.1969 | resten er bare resultatspalter, tabeller, ukeoversikter og én NTB-notis uten dag (Frigg–Ålesund 0–3 på Bislet, TK 6.10.1969 s. 12) |
-| 1970 (13 av 14) | 2. divisjon avd. B | – | TK 13.4–27.10.1970 | resten er bare resultatspalter, tabeller og ukeoversikter uten dag (Ålesund–Lyn 0–4 «på egen bane», TK 2.6.1970 s. 6, sier bare «i helgen») |
-| 1971 (12 av 14) | 2. divisjon avd. B | – | TK 5.4–8.11.1971 | resten er bare resultatspalter, tabeller og tipperader uten dag; CFK–Ålesund 1–1 «på Aksla stadion i går» (TK 26.4.1971 s. 7) var en privatkamp, CFK spilte i 3. divisjon |
+| 1971-05-01/02 | Molde–AaFK | 0–1 | ikke funnet i TK | TK 3.5.1971 finnes ikke hos NB. SMP 1.5 og 3.5.1971 finnes heller ikke, og SMP 4.5 s. 6 har bare et leserinnlegg om kampen, uten dag. Arbeiderbladet, Nationen og Romerikes Blad 3.5 har bare resultatspalter |
+| 1971-05-23 (trolig) | AaFK–Stabæk | 3–0 | TK 24.5.1971 s. 8 | SMP 24.5.1971 har ikke referatet, bare tippeboksen s. 8 med kampdagene 22. og 23. mai. Arbeiderbladet 24.5.1971 s. 19 har et referat fra Aksla stadion «søndag», med tre mål av Arnulf Klausen |
+| 1971-09-19 (trolig) | AaFK–Skeid | 0–4 | TK 20.9.1971 s. 7 | SMP 20.9 og 21.9.1971 finnes ikke hos NB, og SMP 22.9 har ikke kampen. Arbeiderbladet 20.9.1971 s. 18 har et referat datert Ålesund «søndag», fra Aksla |
 | 1972 (4 av 18 mangler) | 2. divisjon avd. B | – | TK 4.4–30.10.1972 | Frigg–AaFK 2–1, AaFK–Raufoss og begge Stabæk-kampene står bare i resultatspalter og tabeller; arkivet hadde 6, nå 14 |
 | 1973 (9 av 18 mangler) | 2. divisjon | – | TK 9.4–30.10.1973 | begge Hødd- og Florvåg-kampene, hjemmekampene mot Skarbøvik, Molde, Sogndal og Steinkjer og bortekampen mot Bryne har ikke referat med dag i TK; arkivet hadde 4, nå 9 |
 | 1974 (5 av 18 mangler) | 2. divisjon | – | TK 22.4–29.10.1974 | begge Lyn-kampene, bortekampen mot Hødd og hjemmekampene mot Steinkjer og Henning har ikke referat med dag i TK; arkivet hadde 6, nå 13. Sunndal–Ålesund 0–2 «på Sande stadion lørdag» (TK 29.7.1974 s. 7) var ikke seriekamp, Sunndal var ikke i avdelingen |
@@ -467,6 +466,55 @@ Nasjonalbiblioteket.
 | 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #410 |
 | 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #410 |
 | 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #410 |
+| 1968-05-05 | AaFK–Raufoss | 2–1 | «i går» | SMP 6.5.1968 s. 3 og 6 | #417 |
+| 1968-05-12 | Mjøndalen–AaFK | 3–1 | «i går» | SMP 13.5.1968 s. 3 | #417 |
+| 1968-05-19 | AaFK–Hødd | 1–1 | «i går» | SMP 20.5.1968 s. 3 og 6 | #417 |
+| 1968-05-26 | AaFK–HamKam | 4–0 | «gårsdagens» | SMP 27.5.1968 s. 3 og 6 | #417 |
+| 1968-06-03 | Steinkjer–AaFK | 2–4 | «i går» | SMP tirsdag 4.6.1968 s. 3 og 6 | #417 |
+| 1968-06-09 | AaFK–Gjøvik-Lyn | 1–1 | «i går» | SMP 10.6.1968 s. 3 | #417 |
+| 1968-06-16 | Aurskog–AaFK | 1–2 | «søndag» | Arbeiderbladet 17.6.1968 s. 14; referatet SMP 17.6.1968 s. 2 | #417 |
+| 1968-08-11 | Raufoss–AaFK | 0–3 | «i går» | Oppland Arbeiderblad 12.8.1968 s. 12; referatet SMP 12.8.1968 s. 2 | #417 |
+| 1968-08-25 | AaFK–Mjøndalen | 0–1 | «i går» | SMP 26.8.1968 s. 3 | #417 |
+| 1968-09-01 | Hødd–AaFK | 1–0 | «i går» | SMP 2.9.1968 s. 3 og 6 | #417 |
+| 1968-09-08 | HamKam–AaFK | 2–1 | «i går» | SMP 9.9.1968 s. 2 | #417 |
+| 1968-09-22 | AaFK–Steinkjer | 3–0 | «gårsdagens» | SMP 23.9.1968 s. 3 | #417 |
+| 1968-09-29 | Gjøvik-Lyn–AaFK | 2–3 | «i går» | Oppland Arbeiderblad 30.9.1968 s. 9; referatet SMP 30.9.1968 s. 2 | #417 |
+| 1968-10-06 | AaFK–Aurskog | 2–0 | «i går» | SMP 7.10.1968 s. 3 og 6 | #417 |
+| 1969-05-04 | HamKam–AaFK | 0–0 | «i går» | SMP 5.5.1969 s. 2 | #417 |
+| 1969-05-11 | AaFK–Ørn | 1–2 | «gårsdagens» | SMP 12.5.1969 s. 2 og 3 | #417 |
+| 1969-05-15 | Falken–AaFK | 0–3 | «på Lerkendal i går» | SMP fredag 16.5.1969 s. 2 | #417 |
+| 1969-06-08 | Aurskog–AaFK | 1–1 | «i går» | SMP 9.6.1969 s. 3 | #417 |
+| 1969-06-15 | AaFK–Frigg | 0–3 | «søndag» | Arbeiderbladet 16.6.1969 s. 11; referatet SMP 16.6.1969 s. 3 og 6 | #417 |
+| 1969-06-21 | Raufoss–AaFK | 1–1 | «lørdag» | Oppland Arbeiderblad 23.6.1969 s. 10; referatet SMP 23.6.1969 s. 2 | #417 |
+| 1969-08-10 | AaFK–HamKam | 0–1 | «i går» | SMP 11.8.1969 s. 2 og 3 | #417 |
+| 1969-08-17 | Ørn–AaFK | 0–2 | «søndag» | SMP 18.8.1969 s. 2 | #417 |
+| 1969-08-31 | AaFK–Falken | 2–1 | «på Aksla i går» | SMP 1.9.1969 s. 2 | #417 |
+| 1969-09-07 | AaFK–Aurskog | 2–0 | «søndag» | Glåmdalen 8.9.1969 s. 7; referatet SMP 8.9.1969 s. 2 | #417 |
+| 1969-09-14 | Stabæk–AaFK | 5–1 | «i går» | Arbeiderbladet 15.9.1969 s. 17; referatet SMP 15.9.1969 s. 2 | #417 |
+| 1969-09-28 | AaFK–Raufoss | 6–1 | «i går» | SMP 29.9.1969 s. 3 | #417 |
+| 1969-10-05 | Frigg–AaFK | 0–3 | «på Bislett i går» | SMP 6.10.1969 s. 2 | #417 |
+| 1970-05-09 | Vålerengen–AaFK | 0–3 | «lørdag» | SMP 11.5.1970 s. 2 | #417 |
+| 1970-05-15 | AaFK–Steinkjer | 0–0 | «i går» | SMP lørdag 16.5.1970 s. 6 | #417 |
+| 1970-05-24 | Eik-Tønsberg–AaFK | 0–0 | «i går» | SMP 25.5.1970 s. 2 | #417 |
+| 1970-05-31 | AaFK–Lyn | 0–4 | «i går» | SMP 1.6.1970 s. 3 | #417 |
+| 1970-06-14 | Raufoss–AaFK | 2–1 | «i går» | SMP 15.6.1970 s. 2 | #417 |
+| 1970-06-21 | AaFK–Drafn | 3–1 | «i går» | SMP 22.6.1970 s. 2 | #417 |
+| 1970-08-02 | Aurskog–AaFK | 0–4 | «i går» | SMP 3.8.1970 s. 2 | #417 |
+| 1970-08-16 | AaFK–Vålerengen | 1–1 | «gårsdagens» | SMP 17.8.1970 s. 3 og 6 | #417 |
+| 1970-08-23 | Steinkjer–AaFK | 0–0 | «gårsdagens» | SMP 24.8.1970 s. 2 | #417 |
+| 1970-09-06 | AaFK–Eik-Tønsberg | 1–1 | «i går» | SMP 7.9.1970 s. 3 og 6 | #417 |
+| 1970-09-20 | Lyn–AaFK | 1–0 | «søndag» | Arbeiderbladet 21.9.1970 s. 16; referatet SMP 21.9.1970 s. 2 | #417 |
+| 1970-09-27 | AaFK–Raufoss | 2–0 | «i går» | SMP 28.9.1970 s. 7 | #417 |
+| 1970-10-11 | Drafn–AaFK | 0–1 | «i går» | SMP 12.10.1970 s. 6 | #417 |
+| 1971-05-09 | AaFK–Aurskog | 0–0 | «i går» | SMP 10.5.1971 s. 6 | #417 |
+| 1971-06-11 | Skeid–AaFK | 1–0 | «i går» | SMP lørdag 12.6.1971 s. 6 | #417 |
+| 1971-06-20 | AaFK–Steinkjer | 4–0 | «i går» | SMP 21.6.1971 s. 7 | #417 |
+| 1971-08-08 | AaFK–Molde | 2–1 | «i går» | SMP 9.8.1971 s. 3 | #417 |
+| 1971-08-22 | Aurskog–AaFK | 0–0 | «søndag» | SMP 23.8.1971 s. 6 | #417 |
+| 1971-08-29 | AaFK–Raufoss | 2–3 | «i går» | SMP 30.8.1971 s. 7 og 8 | #417 |
+| 1971-09-05 | Stabæk–AaFK | 2–1 | «i går» | SMP 6.9.1971 s. 6 | #417 |
+| 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #417 |
+| 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #417 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
@@ -593,6 +641,75 @@ Nasjonalbiblioteket.
   27.8, Langevåg–AaFK og AaFK–Molde. Bare referatet fra Hødd–AaFK har
   laguttak, for begge lag. ÅFKs keeper, Tafjord, og to andre spillere har ikke
   fornavn i noen av utgavene og står som avisa skriver dem.
+- **Alle 14 seriekampene fra 1968 står i SMP.** Elleve har dagen i
+  referatet. Aurskog–AaFK, Raufoss–AaFK og Gjøvik-Lyn–AaFK har den ikke, og
+  dagen er hentet fra egne referater i Arbeiderbladet og Oppland Arbeiderblad.
+  Steinkjer–AaFK ble spilt 2. pinsedag, mandag 3. juni, og SMP tirsdag 4.6
+  har referatet. TK har ikke resultatet for AaFK–Raufoss, AaFK–Mjøndalen og
+  AaFK–Steinkjer. Raufoss- og Steinkjer-kampen følger av TK-tabellene, og
+  Mjøndalen-kampen står i Drammens Tidende. 1968 er komplett: 8–2–4 og 27–15, som
+  sluttabellen.
+- **Hødd–AaFK 1. september 1968 endte 1–0 til Hødd.** TK 2.9.1968 s. 6 fører
+  Hødd–Ålesund 0–1, men SMP 2.9 s. 3 og Arbeiderbladet 2.9 s. 11 og 13 sier
+  begge at Hødd vant 1–0, og tabellene i TK går bare opp med det.
+- **De 13 manglende seriekampene fra 1969 står i SMP.** Ni har dagen i
+  referatet. For AaFK–Frigg, Raufoss–AaFK, AaFK–Aurskog og Stabæk–AaFK er
+  dagen hentet fra Arbeiderbladet, Oppland Arbeiderblad og Glåmdalen.
+  Falken–AaFK ble spilt Kristi himmelfartsdag, torsdag 15. mai, og
+  Raufoss–AaFK lørdag 21. juni. TK har ikke resultatet for AaFK–Ørn, begge
+  Aurskog-kampene, AaFK–Falken og Stabæk–AaFK. Der er det bekreftet i
+  Arbeiderbladet, Indre Akershus Blad, Glåmdalen eller Asker og Bærums
+  Budstikke. 1969 er komplett: 7–3–4 og 25–15, som sluttabellen.
+- **De 13 manglende seriekampene fra 1970 står i SMP.** Tolv har dagen i
+  referatet; for Lyn–AaFK er den hentet fra Arbeiderbladet. Vålerengen–AaFK
+  ble spilt lørdag 9. mai på Bislett, og AaFK–Steinkjer fredag 15. mai. TK har
+  ikke resultatet for AaFK–Steinkjer og AaFK–Vålerengen, og det er bekreftet i
+  Arbeiderbladet. 1970 er komplett: 5–6–3 og 17–11, som sluttabellen.
+- **Ni av de tolv manglende seriekampene fra 1971 står i SMP.** Åtte har dagen
+  i referatet; for AaFK–Eidsvold Turn er den hentet fra et NTB-referat i
+  Arbeiderbladet. Skeid–AaFK ble spilt fredag 11. juni på Ullevål. Tre kamper
+  er fortsatt holdt tilbake, fordi SMP mangler utgaven eller referatet. Med
+  resultatene deres går ÅFK-raden opp i sluttabellen, 6–3–5 og 15–12.
+- **Målscorerne for 1968–1971 er ført i lesefilene**
+  [sunnmorsposten-1968.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1968.yaml)
+  til
+  [sunnmorsposten-1971.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1971.yaml),
+  og fra de åpne avisene i egne lesefiler for hvert år. 24 av de 42 kampene
+  med mål har målene i kampfila. I 17 mangler minst ett mål minutt i
+  referatet, og i Steinkjer–AaFK 1971 gir SMP 36 og Arbeiderbladet 37
+  minutter. Bare referatene fra Aurskog 1968 og 1970 har ÅFKs laguttak.
+- **Tre uenigheter står som uløste konflikter i kampfilene:** tilskuertallet i
+  AaFK–Aurskog 1968 (SMP 1500, Arbeiderbladet 2000) og AaFK–Molde 1971 (SMP
+  1800, TK 1500), og dommeren i Stabæk–AaFK 1969, som avisene gir ulike navn.
+
+## Direkte kildekoblinger for 1956 og 1957
+
+Tolv rader i medlemsbladene er knyttet til eksisterende landsdelsseriekamper.
+Sesonghalvdel, motstander, resultat og hjemme/borte er avstemt mot kampfilene
+og de dokumenterte faksimilelesingene i Tidens Krav for 1956 og Sunnmørsposten
+for 1957.
+
+| Medlemsblad, side og rad | Kamp | Resultat |
+|---|---|---|
+| 1965, s. 14, rad 20 (1956) | 19.08.1956 AaFK–Braatt | 2–2 |
+| 1965, s. 14, rad 22 (1956) | 02.09.1956 AaFK–Framtid | 4–0 |
+| 1965, s. 14, rad 23 (1956) | 09.09.1956 Molde–AaFK | 3–2 |
+| 1965, s. 14, rad 24 (1956) | 23.09.1956 AaFK–KFK | 2–2 |
+| 1965, s. 14, rad 25 (1956) | 07.10.1956 AaFK–Rollon | 4–1 |
+| 1965, s. 14, rad 26 (1956) | 14.10.1956 Braatt–AaFK | 2–0 |
+| 1965, s. 14, rad 27 (1956) | 30.09.1956 Langevåg–AaFK | 1–2 |
+| 1957, s. 44, rad 17 | 19.05.1957 AaFK–Molde | 1–3 |
+| 1957, s. 44, rad 18 | 26.05.1957 KFK–AaFK | 2–0 |
+| 1957, s. 44, rad 19 | 02.06.1957 AaFK–Langevåg | 2–2 |
+| 1957, s. 44, rad 21 | 11.08.1957 Langevåg–AaFK | 2–0 |
+| 1957, s. 44, rad 25 | 08.09.1957 AaFK–Spjelkavik | 1–0 |
+
+KFK vant 2–0 både i Kristiansund i mai og i Ålesund i juli 1957. Rad 18
+står under vårsesongen 1956/57 og fører KFK hjemme. Rad 20 står under
+høstsesongen 1957/58 og er allerede koblet til julikampen. Rad 17, 21 og 25
+hadde fra før en kobling gjennom 1965-bladets rader i samme resultatgruppe.
+1957-bladets rad 25 stemmer med Sunnmørsposten om at AaFK var hjemmelaget
+mot Spjelkavik. 1965-bladets opplysning om bortekamp er bevart på den raden.
 
 ## Der Tidens Krav sier noe annet enn arkivet
 
@@ -803,7 +920,8 @@ følger av tabellene.
 Alle fjorten seriekampene fra 1968 er holdt tilbake. Tidens Krav dekket 2.
 divisjon det året nesten bare med resultatspalter, tippelister og korte
 NTB-notiser uten dag. Tabellene går opp, så resultatene er kjent, men ingen
-kamp har en sikker dag i avisen.
+kamp har en sikker dag i avisen. Alle fjorten er senere datert fra
+referatene i Sunnmørsposten og står under «Datert senere».
 
 ## Sesongene som ikke er lest
 
@@ -826,8 +944,9 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 - 1966-09-11: TK 12.9.1966 s. 8 har en notis om «Braatt og Ålesund» 2–2 på KFK-gresset «i går». Samme dag spilte ÅFK mot VRF (s. 10), og runden hadde Braatt–Åndalsnes. Notisen gjelder trolig Braatt–Åndalsnes med trykkfeil. Ikke ført.
 - 1966-10-02: Åndalsnes protesterte på at kampen ble flyttet til grusbanen på Nørve. Utfallet av protesten er ikke kontrollert.
 - 1967: med de tre kampene har arkivet alle 14 seriekampene i 3. divisjon Møre 1967.
-- 1968: TK 2.9.1968 s. 6 fører Hødd–Ålesund 0–1, men tabellene 12.8 og 9.9 viser at ÅFK tok null poeng i rundene 9–11. Ikke ført.
+- 1968: TK 2.9.1968 s. 6 fører Hødd–Ålesund 0–1, men tabellene 12.8 og 9.9 viser at ÅFK tok null poeng i rundene 9–11. SMP og Arbeiderbladet sier 1–0 til Hødd, og kampen er ført slik (se «Datert senere»).
 - 1969: AaFK–Molde 1–1 på Aksla lørdag 26.4 (TK 28.4.1969 s. 6) og Molde–Ålesund 2–1 i «tippekampen» på Molde stadion lørdag 5.7 (TK 7.7.1969 s. 1) er privatkamper; Molde spilte ikke i avdeling B. Ikke ført.
+- 1971: CFK–Ålesund 1–1 «på Aksla stadion i går» (TK 26.4.1971 s. 7) var en privatkamp; CFK spilte i 3. divisjon. Ikke ført.
 - 1973-08-19: TK 20.8.1973 s. 12 har ÅFK–MFK 3–2 «på Aksla stadion i går» under overskriften «Træff videre i cup». Overskriften gjelder juniorcupen, og tipperaden på samme side fører Molde–Raufoss 1–0 for 18. og 19. august. Det var altså ikke seriekampen. Ikke ført.
 - 1977: Sluttabellen i arkivet (27–23, 18 poeng, nr. 5) stemmer med TK-tabellen 19.9.1977 s. 9 og 1–1 mot CFK i siste runde. Fem kamper er ført inn og tolv holdt tilbake, fire av dem fordi arkivet har dem med feil resultat (se «1977»). AaFK–Bergsøy 3–2 i juni har bare tipperad og spalte. Kampene mot Rollon og Herd er byoppgjør.
 - 1978: TK-tabellen 2.10.1978 s. 9 gir Ålesund 11–4–3, 36–14 og 26 poeng, som sluttabellen i arkivet. Ni kamper er ført inn og ni holdt tilbake. Kretsens årsrapport 1978 har NM 1. runde Aalesund–Kristiansund 0–1 uten dato og uten kampkobling; ikke lest i TK.

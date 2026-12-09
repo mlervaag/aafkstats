@@ -1,0 +1,72 @@
+id: 1964-04-25-molde-fk-aalesunds-fk
+date: 1964-04-25
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+referee: Asbjørn Talsethagen
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Arnulf Klausen
+  - minute: 32
+    type: goal
+    team: away
+    player: Arthur Kornberg
+  - minute: 65
+    type: goal
+    team: away
+    player: Arthur Kornberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fe8a6fcf858e806daac06824f4181141?page=1
+    date: 1964-04-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fe8a6fcf858e806daac06824f4181141?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 27.4.1964 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 3–0 over Molde FK, og at det var mye knirk i maskinen «lørdag», 25. april. Banen er ikke nevnt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fe8a6fcf858e806daac06824f4181141?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-04-27, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Molde* 3—0» blant A-lagets resultater, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

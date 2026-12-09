@@ -10,17 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: rollon
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: norvebana
 neutralVenue: false
-events: []
+referee: Karl Andersen
+events:
+  - minute: 36
+    type: goal
+    team: home
+    player: Aas
+  - minute: 40
+    type: own_goal
+    team: home
+  - type: goal
+    team: away
+    player: Larsen
+  - minute: 71
+    type: goal
+    team: home
+    player: Aas
+  - minute: 77
+    type: goal
+    team: home
+    player: Flem
+  - type: goal
+    team: home
+    player: Johansen
+lineups:
+  home:
+    starters:
+      - Vegsund
+      - Rønning
+      - Solbjørg
+      - Strømmen
+      - Ringdal
+      - Hanne Hollevik
+      - Helseth
+      - Aas
+      - Johansen
+      - Flem
+      - Gaaseide
+    subs: []
+  away:
+    starters:
+      - Rødseth
+      - Korsnes
+      - Pedersen
+      - Paulsen
+      - Bye
+      - Einang
+      - Lie
+      - Thorsen
+      - Larsen
+      - Garshol
+      - Ingebrigtsen
+    subs: []
 externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/f56660529b2b0c241f7e29f05d959191?page=2
     date: 1922-08-21
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/8f33873d5a865be39e06ea8e9a837f17?page=1
+    date: 1922-08-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1922/Cup.html
@@ -39,12 +94,19 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1922-cup-1922-08-20-aalesunds-fk-rollon
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f33873d5a865be39e06ea8e9a837f17?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Søndmørsposten 1922-08-23, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19220821-f56660529b2b0c241f7e29f05d959191
     page: "3"
@@ -53,5 +115,17 @@ sources:
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: nff-arbok-1922
     page: "75"
-    fields: [home.clubId, away.clubId, home.score, away.score, competition.id, competition.round]
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.id
+      - competition.round
     note: Manuelt lest av NM-diagrammet.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1922-cup-1922-08-20-aalesunds-fk-rollon
+manual: []

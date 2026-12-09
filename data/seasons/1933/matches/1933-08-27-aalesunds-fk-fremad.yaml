@@ -10,12 +10,14 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: fremad
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
+attendance: 2400
+referee: Schielderop
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -39,12 +41,15 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1933-cup-1933-08-27-aalesunds-fk-fremad
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c33a056e51c4e4b03a14b1d4cd107036?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1933-08-28, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19330828-c33a056e51c4e4b03a14b1d4cd107036
     page: "8"
@@ -52,6 +57,19 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: nff-arbok-1933
-    page: "62 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 62 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: Det roterte NM-diagrammet er visuelt kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1933-cup-1933-08-27-aalesunds-fk-fremad
+manual: []

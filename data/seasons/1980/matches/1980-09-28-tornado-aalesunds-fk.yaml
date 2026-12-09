@@ -14,6 +14,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: refvik-stadion
 neutralVenue: false
 attendance: 700
 referee: Knut Stavang
@@ -49,6 +50,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-09-29, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb89f8403d9727cc4f781f4d137f12f4?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1980-09-29, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

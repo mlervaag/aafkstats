@@ -1,0 +1,86 @@
+id: 1971-08-08-aalesunds-fk-molde-fk
+date: 1971-08-08
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1800
+referee: Ole Venås
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7e94db2ee0a04059ab1d97e1373b5a41?page=2
+    date: 1971-08-09
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/025f970706da88e10b1e22b124f37e59?page=5
+    date: 1971-08-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7e94db2ee0a04059ab1d97e1373b5a41?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 9.8.1971 s. 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Molde tapte for ÅFK foran tilskuerne på Aksla «i går», søndag 8. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2681d8e417ace1551919ce039cfc425a?page=16
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 9.8.1971 s. 17 har et NTB-referat datert Ålesund som sier at kampen på Aksla stadion ble spilt «søndag», og s. 19 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/025f970706da88e10b1e22b124f37e59?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 9.8.1971 s. 6 har eget referat som sier at Molde tapte 1–2 på Aksla stadion «søndag», og resultatspalten på samme side har Aalesund–Molde 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7e94db2ee0a04059ab1d97e1373b5a41?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+    note: Lest i faksimile av Sunnmørsposten 1971-08-09, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/025f970706da88e10b1e22b124f37e59?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1971-08-09, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts:
+  - field: attendance
+    values:
+      - value: 1800
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/7e94db2ee0a04059ab1d97e1373b5a41?page=2
+      - value: 1500
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/025f970706da88e10b1e22b124f37e59?page=5"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases: {}
+manual: []

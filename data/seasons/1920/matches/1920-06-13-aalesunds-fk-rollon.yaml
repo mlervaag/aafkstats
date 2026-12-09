@@ -9,13 +9,46 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: rollon
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: norvebana
+neutralVenue: false
 referee: Th. Høgberg
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Aas
+  - type: goal
+    team: away
+    player: Garshol
+  - type: goal
+    team: home
+    player: Seljesæther
+  - type: goal
+    team: home
+    player: Aas
+externalReports:
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1
+    date: 1920-06-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3c5a94ce042e6c4992219d21e59fece9?page=2
+    retrievedAt: 2026-08-23
+    fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Søndmørsposten 1920-06-14, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aafk-historie-norvebana
     fields:
@@ -54,15 +87,11 @@ conflicts:
     resolved: false
     decision: unresolved
     locked: false
+tags: []
+aliases: {}
 manual:
   - competition.id
   - competition.stage
   - referee
 note: |
   Resultat, motstander og arena viser at kildene beskriver samme kamp. Datoen står som en uløst konflikt; filen beholder foreløpig 13. juni.
-externalReports: []
-providers:
-  - providerId: nasjonalbiblioteket
-    url: https://www.nb.no/items/3c5a94ce042e6c4992219d21e59fece9?page=2
-    retrievedAt: 2026-08-23
-    fields: []

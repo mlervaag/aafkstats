@@ -1,0 +1,251 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1968.
+# Bare fakta fra mandagsreferatene. Ingen avistekst, ingen bilder.
+#
+# Avisa hadde ingen faktaboks i 1968. Resultat, pause, bane, tilskuere, dommer og
+# målrekke er lest ut av selve referatet. Minuttet står bare når referatet sier det;
+# «i 4. minutt av annen omgang» føres som 49 med det trykte minuttet ved siden av.
+# Et mål uten minutt står her i rekkefølgen referatet gir, men føres ikke i kampfila.
+# «Omkring 4 000» og lignende føres som omtrentlig tall. Bare ett referat har
+# laguttak, ÅFKs lag i Aurskog 16. juni. En advarsel fra dommeren er ikke et kort og
+# står i notatet.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1968.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Laget fra Aurskog skriver forkortet og uten e. De andre referatene skriver
+  # Bugge Aarøe, og laget i Gjøvik-referatet Odd Arne Engvik.
+  Leif Bugge Aarø: Leif Bugge Aarøe
+  Odd A. Engvik: Odd Arne Engvik
+  # Referatet fra Hamar 8. september skriver forbokstaven. Arbeiderbladet og
+  # referatet 7. oktober skriver Anton Huus.
+  A. Huus: Anton Huus
+readings:
+  - matchId: 1968-05-05-aalesunds-fk-raufoss-il
+    issueId: "0e46b43903e39062107a0655678329bc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680506_86_104_1
+    issued: 1968-05-06
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Einar Nervik
+    refereeClub: Falken
+    events:
+      - { minute: 48, printedMinute: "3. min. av 2. omgang", type: goal, team: home, player: Olav Rebbestad }
+      - { type: goal, team: away, player: Skaugerud }
+      - { minute: 83, printedMinute: "7 min. før slutt", type: goal, team: home, player: Leif Bugge Aarøe }
+    note: Ingen laguttak i referatet, bare et lagbilde, og ikke tilskuertall. Referatet fortsetter på s. 6. Linjedommere var Sigmund Andersen og Robert Iversen.
+  - matchId: 1968-05-12-mjondalen-aalesunds-fk
+    issueId: "79dbd1cb8efc32f72bc274952ca7a251"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680513_86_110_1
+    issued: 1968-05-13
+    page: 3
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendanceApprox: 4000
+    referee: Rolf Bjerkvoll
+    refereeClub: Vardal
+    events:
+      - { type: goal, team: home, player: Jan Erik Holmen }
+      - { type: own_goal, team: away }
+      - { type: goal, team: home, player: Jan Erik Holmen }
+      - { type: penalty_goal, team: home }
+    eventsWithheld: Straffemålet til 3–1 står uten navn, og referatet gir bare omtrentlige minutter.
+    note: Ingen laguttak i referatet. Selvmålet til 1–1 ble laget av en Mjøndalen-back like før pause.
+  - matchId: 1968-05-19-aalesunds-fk-hodd
+    issueId: "c1f74c99572b18765ce598d5ee7f5dd7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680520_86_115_1
+    issued: 1968-05-20
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 8000
+    referee: Ole Venås
+    refereeClub: Leinstrand
+    events:
+      - { minute: 33, type: goal, team: away, player: Jon Gjerde }
+      - { minute: 44, printedMinute: "minuttet før pause", type: goal, team: home, player: Olav Rebbestad }
+    note: Ingen laguttak i referatet. Hødd satte inn Bernt Myklebust for Vik i 16. minutt av 2. omgang. Referatet fra Steinkjer 4.6.1968 skriver dommeren Ola Venås. Sidedommer var Åsmund Godø.
+  - matchId: 1968-05-26-aalesunds-fk-hamarkameratene
+    issueId: "2f6196b94e56518bd3cddb839fb9a193"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680527_86_120_1
+    issued: 1968-05-27
+    page: 3
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 3000
+    referee: Odd Kojen
+    refereeClub: Rosenborg
+    events:
+      - { minute: 1, printedMinute: "etter 8–11 sekunder", type: goal, team: home, player: Leif Bugge Aarøe }
+      - { minute: 42, printedMinute: "tre minutter før pause", type: goal, team: home, player: Olav Rebbestad }
+      - { type: goal, team: home, player: Leif Bugge Aarøe }
+      - { type: goal, team: home, player: Odd Arne Engvik }
+    note: Ingen laguttak i referatet. Jan Refsnes kom inn for Svein Rødland i 2. omgang, uten minutt. Referatet fortsetter på s. 6.
+  - matchId: 1968-06-03-steinkjer-aalesunds-fk
+    issueId: "c5e938bfcc9513dae6e9808132697016"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680604_86_126_1
+    issued: 1968-06-04
+    page: 3
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    attendanceApprox: 2000
+    referee: Ola Venås
+    refereeClub: Leinstrand
+    events:
+      - { minute: 8, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 16, type: goal, team: home, player: Torbjørn Skjerve }
+      - { minute: 18, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 62, type: goal, team: away, player: Jan Refsnes }
+      - { minute: 66, type: goal, team: away, player: Olav Rebbestad }
+      - { minute: 70, type: goal, team: home, player: Torbjørn Skjerve }
+    note: Ingen laguttak i referatet. Kampen ble spilt 2. pinsedag, og referatet står i tirsdagsavisa. Det fortsetter på s. 6.
+  - matchId: 1968-06-09-aalesunds-fk-gjovik-lyn
+    issueId: "f38f1e49e620574fcaffdc09945da821"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680610_86_131_1
+    issued: 1968-06-10
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 3200
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde FK
+    events:
+      - { minute: 49, printedMinute: "4. min. av 2. omgang", type: goal, team: away, player: Nilsen }
+      - { type: penalty_goal, team: home, player: Leif Bugge Aarøe }
+    note: Ingen laguttak i referatet. Linjedommere var Åsmund Godø og Sigmund Andersen.
+  - matchId: 1968-06-16-aurskog-aalesunds-fk
+    issueId: "b3fdca4e056bad9111b69199028fa744"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680617_86_137_1
+    issued: 1968-06-17
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    events:
+      - { minute: 44, type: goal, team: away, player: Magne Fylling }
+      - { minute: 47, printedMinute: "etter to min. av 2. omgang", type: goal, team: away, player: Olav Rebbestad }
+      - { type: goal, team: home, player: Fossum }
+    lineups:
+      - team: away
+        starters: [Paul Urke, Jarle Kleive, Bjørn Jørgensen, Svein Tøgersen, Steinar Nedregård, Einar With, Odd A. Engvik, Olav Rebbestad, Jan Refsnes, Magne Fylling, Leif Bugge Aarø]
+        substitutes:
+          - { player: Svein Rødland, replaced: Svein Tøgersen }
+          - { player: Harald Aarøe, replaced: Jan Refsnes }
+    note: Referatet sier ikke dagen. Tøgersen gikk ut skadet tidlig i kampen, og Harald Aarøe kom inn mot slutten av 2. omgang; ingen av byttene har minutt. Ikke tilskuertall eller dommer.
+  - matchId: 1968-08-11-raufoss-il-aalesunds-fk
+    issueId: "0c0be879f86cf3bdef8d482605ac235f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680812_86_185_1
+    issued: 1968-08-12
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    referee: Arne Eilertsen
+    refereeClub: Sparta
+    events:
+      - { minute: 1, printedMinute: "knapt et minutt", type: goal, team: away, player: Per Skotte }
+      - { minute: 18, type: goal, team: away, player: Svein Rødland }
+      - { minute: 54, printedMinute: "9 min. av 2. omgang", type: goal, team: away, player: Per Skotte }
+    note: Referatet sier ikke dagen. Ingen laguttak og ikke tilskuertall. Steinar Nedregård fikk advarsel sent i kampen. Terje Refsnes kom inn for Skotte et kvarter før slutt.
+  - matchId: 1968-08-25-aalesunds-fk-mjondalen
+    issueId: "4ec37b117ec8c46cbf21922345f3f456"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680826_86_197_1
+    issued: 1968-08-26
+    page: 3
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 6000
+    referee: Paul B. Brandzæg
+    events:
+      - { type: goal, team: away, player: Jan Erik Holmen }
+    note: Målet kom omtrent tjue minutter ut i 2. omgang. Referatet fra Hødd 2.9.1968 og Drammens Tidende sier 18. minutt av 2. omgang. Mjøndalen byttet keeper Larsen med Rune Nilsen i pausen. Ingen laguttak.
+  - matchId: 1968-09-01-hodd-aalesunds-fk
+    issueId: "e8eeb9b588646a3206a3382c33a021fe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680902_86_203_1
+    issued: 1968-09-02
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    attendanceApprox: 6000
+    referee: Rolf Bjerkvoll
+    refereeClub: Vardal
+    events:
+      - { minute: 63, printedMinute: "18. min. av 2. omgang", type: goal, team: home, player: Hallbjørn Hasund }
+    note: Ingen laguttak i referatet. Hødd satte inn Jan Ulfstein for Kåre Våge mot slutten av 1. omgang, uten minutt. Linjedommere var Robert Iversen og Sigmund Andersen.
+  - matchId: 1968-09-08-hamarkameratene-aalesunds-fk
+    issueId: "d8890d7bc61c6eed47f981e864f71495"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680909_86_209_1
+    issued: 1968-09-09
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 4000
+    referee: Arne Eilertsen
+    refereeClub: Sparta
+    events:
+      - { type: goal, team: home, player: Ola Elton }
+      - { minute: 60, printedMinute: "et kvarter av 2. omgang", type: goal, team: home, player: Bjørn Hansen }
+      - { minute: 73, printedMinute: "28. min. av 2. omgang", type: goal, team: away, player: A. Huus }
+      - { type: missed_penalty, team: home, player: Bjørn Hansen }
+    note: Ingen laguttak i referatet. Huus kom inn for Refsnes og Thøgersen for Skotte, uten minutt. Paul Urke reddet straffesparket etter 2–1.
+  - matchId: 1968-09-22-aalesunds-fk-steinkjer
+    issueId: "9a221c4b163c5cbdb67dd42e667fd757"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680923_86_221_1
+    issued: 1968-09-23
+    page: 3
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 3000
+    referee: Odd Johannessen
+    refereeClub: Vang
+    events:
+      - { type: goal, team: home, player: Olav Rebbestad }
+      - { type: goal, team: home, player: Olav Rebbestad }
+      - { type: goal, team: home, player: Per Skotte }
+    note: Ingen laguttak i referatet. Det første målet kom i 1. omgang, de to siste etter at det bare var sju minutter igjen.
+  - matchId: 1968-09-29-gjovik-lyn-aalesunds-fk
+    issueId: "7398e8ce55304985269fb2ce61d6b7de"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680930_86_227_1
+    issued: 1968-09-30
+    page: 2
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Gjøvik stadion
+    attendanceApprox: 1500
+    referee: Per W. Hansen
+    refereeClub: Tune
+    events:
+      - { minute: 10, type: goal, team: away, player: Per Skotte }
+      - { minute: 31, type: goal, team: home, player: Terje Rostad }
+      - { minute: 39, type: goal, team: away, player: Per Skotte }
+      - { minute: 71, printedMinute: "26 min. av 2. omgang", type: goal, team: away, player: Odd Arne Engvik }
+      - { minute: 80, printedMinute: "35 min. av 2. omgang", type: goal, team: home, player: Knut Jensen }
+    note: Referatet sier ikke dagen. Ingen laguttak. Jan Refsnes kom inn for den skadde Magne Fylling omtrent en halvtime ut i 2. omgang.
+  - matchId: 1968-10-06-aalesunds-fk-aurskog
+    issueId: "a17979806de251e99b0ab19f3405dbad"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19681007_86_233_1
+    issued: 1968-10-07
+    page: 3
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 1500
+    referee: Per Isdahl
+    refereeClub: Falken
+    events:
+      - { type: goal, team: home, player: Kjell Havnevik }
+      - { type: goal, team: home, player: Per Skotte }
+    note: Ingen laguttak i referatet. Havnevik scoret etter omtrent en halvtime, Skotte i de siste minuttene. Dagen står i en bildetekst ved referatet, som fortsetter på s. 6.

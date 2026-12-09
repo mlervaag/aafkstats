@@ -82,6 +82,15 @@ describe("sortNews", () => {
     ]);
     expect(sorted.map((entry) => entry.text)).toEqual(["d.", "c.", "b.", "a."]);
   });
+
+  it("beholder rekkefølgen fra fila for linjer fra samme PR", () => {
+    const sorted = sortNews([
+      line("2026-12-02", "hovedsaken.", 12),
+      line("2026-12-02", "i tillegg.", 12),
+      line("2026-12-01", "eldre.", 11),
+    ]);
+    expect(sorted.map((entry) => entry.text)).toEqual(["hovedsaken.", "i tillegg.", "eldre."]);
+  });
 });
 
 describe("groupByMonth", () => {

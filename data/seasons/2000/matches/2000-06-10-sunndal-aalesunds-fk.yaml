@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 5
   halfTimeScore: 4
+venueId: sande-stadion
 neutralVenue: false
 attendance: 87
 referee: Modolf Holm
@@ -67,6 +68,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-06-13, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a2e02f39a18b655c1cde1a64327d7d4?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-06-13, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

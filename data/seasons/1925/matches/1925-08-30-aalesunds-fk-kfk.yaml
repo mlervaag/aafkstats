@@ -10,14 +10,71 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: kfk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Haukebø
+events:
+  - minute: 16
+    type: missed_penalty
+    team: home
+    player: Ringdal
+  - minute: 48
+    type: goal
+    team: home
+    player: Hanne
+  - minute: 53
+    type: goal
+    team: home
+    player: Johannessen
+  - minute: 56
+    type: goal
+    team: home
+    player: Helseth
+  - minute: 64
+    type: penalty_goal
+    team: home
+    player: Johannessen
+  - minute: 79
+    type: goal
+    team: home
+    player: Langva
+lineups:
+  home:
+    starters:
+      - Frøysa
+      - P. Mogstad
+      - Rønning
+      - H. Hollevik
+      - Ringdal
+      - Korsnes
+      - Helseth
+      - Langva
+      - Johannessen
+      - Gåseide
+      - J. Hollevik
+    subs: []
+  away:
+    starters:
+      - K. Grønseth
+      - B. Sevaldsen
+      - L. Skjølsvik
+      - O. Jensen
+      - B. Hognes
+      - G. Aasprong
+      - A. Bjørlo
+      - O. Halsten
+      - P. Grønseth
+      - H. Halln
+      - J. Jacobsen
+    subs: []
+externalReports:
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
+    date: 1925-08-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1925/Cup.html
@@ -31,15 +88,33 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Søndmørsposten 1925-08-31, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: nff-arbok-1925
+    page: 68 (NB-visning; trykt 62)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+    note: NM-diagrammet er visuelt kontrollert; stjernen markerer AaFK som hjemmelag.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1925-cup-1925-08-30-aalesunds-fk-kristiansund
 manual: []
-sources:
-  - &nff1925
-    sourceId: nff-arbok-1925
-    page: "68 (NB-visning; trykt 62)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
-    note: NM-diagrammet er visuelt kontrollert; stjernen markerer AaFK som hjemmelag.

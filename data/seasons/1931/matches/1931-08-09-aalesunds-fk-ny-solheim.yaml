@@ -1,0 +1,32 @@
+id: 1931-08-09-aalesunds-fk-ny-solheim
+date: 1931-08-09
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1931
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 3
+away:
+  clubId: ny-solheim
+  score: 0
+attendance: 1050
+externalReports:
+  - publisher: Sunnmørsposten
+    date: 1931-08-10
+    url: https://www.nb.no/items/0568e5cba9bac364abfb15c710a4bd99?page=1
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0568e5cba9bac364abfb15c710a4bd99?page=1
+    retrievedAt: 2026-12-09
+    fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score]
+sources:
+  - { sourceId: sunnmorsposten-19310810-0568e5cba9bac364abfb15c710a4bd99, page: "2", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score], note: Samtidig kampreferat kontrollert i faksimilen. }
+  - { sourceId: nff-arbok-1931, page: "69", fields: [competition.id, competition.round, home.score, away.score] }
+  - { sourceId: nff-arbok-1931, page: "35 (digital side 49)", fields: [attendance], note: NFFs kampregnskap oppgir antall betalende tilskuere. }
+  - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86", fields: [home.score, away.score] }
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10", fields: [home.score, away.score] }
+confidence: confirmed

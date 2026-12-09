@@ -96,18 +96,14 @@ export function loadNews(dir = newsDir()): NewsEntry[] {
  * Samme dag går det høyeste PR-nummeret først. PR-er flettes ikke alltid i
  * nummerrekkefølge, men nummeret er det eneste linjene har som sier noe om tid
  * innenfor en dag. En linje uten nummer er som regel skrevet før PR-en fikk et,
- * og står derfor øverst. Ellers står det sist skrevne øverst.
+ * og står derfor øverst. Linjer fra samme PR beholder rekkefølgen i fila,
+ * siden den som skriver dem setter hovedsaken først.
  */
 export function sortNews(entries: NewsEntry[]): NewsEntry[] {
-  return entries
-    .map((entry, index) => ({ entry, index }))
-    .sort(
-      (a, b) =>
-        b.entry.date.localeCompare(a.entry.date) ||
-        (b.entry.pr ?? Infinity) - (a.entry.pr ?? Infinity) ||
-        b.index - a.index,
-    )
-    .map(({ entry }) => entry);
+  // Et tall i stedet for Infinity, så to linjer uten nummer gir 0 og ikke NaN.
+  const rank = (entry: NewsEntry) => entry.pr ?? Number.MAX_SAFE_INTEGER;
+  // sort er stabil, så likt sorterte linjer står som i filene.
+  return [...entries].sort((a, b) => b.date.localeCompare(a.date) || rank(b) - rank(a));
 }
 
 /** Linjene delt opp per måned, i den rekkefølgen de kommer inn. */

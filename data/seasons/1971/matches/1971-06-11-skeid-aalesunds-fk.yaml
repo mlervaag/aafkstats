@@ -1,0 +1,70 @@
+id: 1971-06-11-skeid-aalesunds-fk
+date: 1971-06-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: skeid
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: ullevaal
+neutralVenue: false
+attendance: 3046
+referee: Kjell Iversen
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Bjørn Skjønsberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cc2b1e370e229f6397d2fa6df3cc4106?page=5
+    date: 1971-06-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cc2b1e370e229f6397d2fa6df3cc4106?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 12.6.1971 s. 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra avisas Oslo-kontor sier at Skeid slo ÅFK på Ullevål «i går» kveld, fredag 11. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/adf1c7d3b46ce7b253416601c6cd31ff?page=16
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 14.6.1971 s. 17 har Skeid–Aalesund 1–0 i resultatspalten med «fredag» i parentes. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2e97a8e0d8751561f3fd417c5df478df?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 14.6.1971 s. 10 har Skeid–Aalesund 1–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cc2b1e370e229f6397d2fa6df3cc4106?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1971-06-12, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

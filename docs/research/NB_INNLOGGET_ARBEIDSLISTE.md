@@ -201,9 +201,8 @@ står med minutt i kampfila.
 - `1980-09-13-bergsoy-aalesunds-fk`: siste mål står som «91 min.» og er ført slik.
 - 13 kamper har bare omtrentlige tilskuertall, og de er ikke ført. Blink–AaFK 10. august
   står med «7–800».
-- Bortebanene Ranheim stadion, Vinnatrøa stadion (Neset), Elberg (Sverre), Sandane stadion,
-  Bergsøy stadion og Refvik (Tornado) finnes ikke i arkivet. De står i lesingen og er ikke
-  ført i kampfila. AaFK–Ranheim 16. august, Henning–AaFK og Ørsta–AaFK har ingen bane i
+- Bortebanene Ranheim stadion, Vinnatrøa stadion (Neset), Elberg (Sverre), Sandane stadion
+  og Bergsøy stadion finnes ikke i arkivet. De står i lesingen og er ikke ført i kampfila. AaFK–Ranheim 16. august, Henning–AaFK og Ørsta–AaFK har ingen bane i
   referatet.
 - Henning–AaFK og Bergsøy–AaFK har ingen dommer i referatet.
 - Navn: dommer Thorbjørn Aas fra Brage er trykt Torbjørn 10. august, og begge står som
@@ -1058,6 +1057,21 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).
 4. NFFs årbøker der den innloggede tilgangen åpner årganger som ikke var lesbare før.
+5. Laguttak 2000–2004 (kartlagt 9. desember 2026). Banene som Sunnmørsposten trykte for
+   2000–2003, er nå koblet til kampfilene, og alle sesongene har dommer, pause og målscorere
+   unntatt de to kampene fra 2002 som ikke er funnet. Det som mangler, er laguttak:
+   - Alle 23 kampene i 2000. Sunnmørsposten har ingen laguttak det året, så de må leses i
+     motstandernes aviser: Adresseavisen (Tiller, Rosenborg 2, Orkla), Romsdals Budstikke
+     (Molde 2, Træff), Driva (Sunndal), Tidens Krav (Clausenengen), Fjordenes Tidende
+     (Tornado), Strandbuen (Stranda), Vikebladet og andre lokalaviser på Sunnmøre (Dahle,
+     Skarbøvik, Spjelkavik). For hjemmekampene er motstanderens avis eneste mulighet.
+   - Raufoss–AaFK og Ørn-Horten–AaFK 2001 (Oppland Arbeiderblad og Gjengangeren).
+   - AaFK–Hødd 2002 (Vikebladet Vestposten), Velledalen/Ringen–AaFK og Åsane–AaFK 2002
+     (Sykkylvsbladet og Bergens Tidende, som også mangler alt annet enn resultatet), og AaFKs
+     lag i begge Haugesund-kampene 2002 (Haugesunds Avis).
+   - Hødd–AaFK og AaFK–Tromsdalen 2004 (Vikebladet Vestposten og Nordlys).
+   - Bane mangler for Molde 2–AaFK 2000 («Molde Stadion», kan være Aker stadion eller en
+     sidebane) og Tromsdalen–AaFK 2001 (boksen har ingen bane).
 
 Alt leses for hånd i NBs viser, én kamp eller utgave om gangen, etter at formålet er bekreftet
 for utgaven. Bare fakta føres. Ingen avistekst, OCR eller bilder lagres.
