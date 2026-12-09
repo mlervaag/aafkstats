@@ -113,11 +113,6 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-09-01, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-  - providerId: espn
-    url: https://www.espn.co.uk/football/match/_/gameId/251160/fredrikstad-aalesund
-    retrievedAt: 2026-12-09
-    fields: []
-    note: Brukt som tredje kilde for å avgjøre konflikt; se conflicts.
 sources: []
 confidence: probable
 conflicts:
@@ -127,16 +122,10 @@ conflicts:
         providerId: rsssf
       - value: 9731
         providerId: wikipedia
-      - value: 9741
-        providerId: espn
-        note: "ESPN, kampside: https://www.espn.co.uk/football/match/_/gameId/251160/fredrikstad-aalesund"
-    resolved: true
-    chosen: 9741
-    chosenProviderId: rsssf
-    decision: independent_source
-    decidedAt: 2026-12-09
-    reason: ESPN oppgir 9741, som RSSSF. Wikipedia har 9731.
+    resolved: false
+    decision: unresolved
     locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 note: Pausen 0–0 er utledet fordi kampen endte 0–0.
 tags: []
 aliases:
