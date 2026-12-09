@@ -1,0 +1,65 @@
+id: 1957-09-08-aalesunds-fk-spjelkavik
+date: 1957-09-08
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Rolf Larssen
+events:
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8cad542110f31df738709a4f14624b95?page=1
+    date: 1957-09-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8cad542110f31df738709a4f14624b95?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 9.9.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at divisjonskampen ble spilt «på Aksla Stadion i går», søndag 8. september, og kaller ÅFK hjemmelaget. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8cad542110f31df738709a4f14624b95?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-09-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Spjelkavik* 1—0», merket som bortekamp. Sunnmørsposten sier at kampen ble spilt på Aksla med ÅFK som hjemmelag.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
