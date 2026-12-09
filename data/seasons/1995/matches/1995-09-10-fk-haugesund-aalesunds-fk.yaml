@@ -10,14 +10,77 @@ competition:
 home:
   clubId: fk-haugesund
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1158
+referee: Terje Hauge
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Johnny Vattøy
+  - minute: 17
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 32
+    type: goal
+    team: home
+    player: Frode Hellesø
+  - minute: 43
+    type: goal
+    team: home
+    player: Frode Hellesø
+  - minute: 49
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 63
+    type: substitution
+    team: away
+    player: Kai Birger Myrold
+    playerOff: Christian Busæt
+  - minute: 64
+    type: penalty_goal
+    team: home
+    player: Jostein Grindhaug
+  - minute: 85
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 90
+    stoppage: 3
+    type: goal
+    team: home
+    player: Bjørn Helge Olsen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Ola Engvik
+      - Arnt Vidar Fiskerstrand
+      - Johnny Vattøy
+      - Erling Ytterland
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Kai Birger Myrold
+      - Pål Stadsnes
+      - Ingolf Røren
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e32bd2529f82e3fdc348bb1a7db3ed0d?page=16
+    date: 1995-09-11
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83064&underside=kamper
@@ -32,6 +95,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99113.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e32bd2529f82e3fdc348bb1a7db3ed0d?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-09-11, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

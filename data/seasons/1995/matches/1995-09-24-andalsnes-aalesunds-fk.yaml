@@ -10,14 +10,59 @@ competition:
 home:
   clubId: andalsnes
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 371
+referee: Roy Nedrud
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 38
+    type: goal
+    team: away
+    player: Johnny Vattøy
+  - minute: 61
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 78
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Christian Busæt
+  - minute: 84
+    type: substitution
+    team: away
+    player: Erik Birkevold
+    playerOff: Jan Erik Halkjelsvik
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Kai Birger Myrold
+      - Johnny Vattøy
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Roy Magne Sunde
+      - Erik Birkevold
+      - Ola Engvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2df168625ba5df7688558e8dc74d3577?page=18
+    date: 1995-09-25
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83064&underside=kamper
@@ -36,6 +81,23 @@ providers:
     url: https://www.nb.no/items/2df168625ba5df7688558e8dc74d3577?page=21
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2df168625ba5df7688558e8dc74d3577?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-09-25, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950925-2df168625ba5df7688558e8dc74d3577
+    page: "22"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +105,3 @@ aliases:
   fotball-no: "99123"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950925-2df168625ba5df7688558e8dc74d3577
-    page: "22"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
