@@ -1,0 +1,136 @@
+id: 1984-10-07-aalesunds-fk-hareid
+date: 1984-10-07
+dateConfidence: exact
+kickoff: 14:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 5
+away:
+  clubId: hareid
+  score: 1
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1000
+referee: Arne Reistadbakk
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Harald Rise
+  - minute: 5
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 7
+    type: goal
+    team: home
+    player: Olav Aarø
+  - minute: 17
+    type: goal
+    team: home
+    player: Stig Kavli
+  - minute: 25
+    type: goal
+    team: home
+    player: Odd-Egil Nøstdahl
+  - minute: 36
+    type: goal
+    team: home
+    player: John Helge Aam
+  - minute: 46
+    type: substitution
+    team: away
+    player: Einar Magne Skeide
+    playerOff: Erling Hareide
+  - minute: 73
+    type: substitution
+    team: home
+    player: Bjørn Hatlø
+    playerOff: John Helge Aam
+  - minute: 73
+    type: substitution
+    team: away
+    player: Anders Mork
+    playerOff: Jon Olav Slettebakk
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Olav Grønningsæter
+      - Bjørn Andersen
+      - Olav Aarø
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Harald Thorsen
+      - Tore Brogstad
+      - Stig Kavli
+      - Odd-Egil Nøstdahl
+    subs:
+      - Bjørn Hatlø
+  away:
+    starters:
+      - Lasse Flø
+      - Erling Hareide
+      - Dag Eliassen
+      - Arve Holstad
+      - Magnus Holstad
+      - Geir Holstad
+      - Idar Vattøy
+      - Jon Olav Slettebakk
+      - Harald Rise
+      - Einar Pieroth
+      - Tom Fredriksson
+    subs:
+      - Einar Magne Skeide
+      - Anders Mork
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/733b2b8243b7cb98cf6e627b12aa59be?page=8
+    date: 1984-10-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/24c49599d986d8af8974d642e0a5c0ed?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 6.10.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører ÅFK–Hareid i 3. divisjon avdeling D «søndag» kl. 14.00, søndag 7. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/733b2b8243b7cb98cf6e627b12aa59be?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 8.10.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Hareid 5–1 sier at kampen ble spilt «i går», søndag 7. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/733b2b8243b7cb98cf6e627b12aa59be?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-10-08, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

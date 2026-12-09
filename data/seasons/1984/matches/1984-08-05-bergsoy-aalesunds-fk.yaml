@@ -1,0 +1,116 @@
+id: 1984-08-05-bergsoy-aalesunds-fk
+date: 1984-08-05
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: bergsoy
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+referee: Robert V. Iversen
+events:
+  - minute: 14
+    type: goal
+    team: away
+    player: Odd-Egil Nøstdahl
+  - minute: 58
+    type: substitution
+    team: home
+    player: Tonny Pettersen
+    playerOff: Fred Frantzen
+  - minute: 69
+    type: goal
+    team: away
+    player: Olav Grønningsæter
+  - minute: 80
+    type: substitution
+    team: home
+    player: Perry Kopperstad
+    playerOff: Kurt Magne Berge
+  - minute: 80
+    type: substitution
+    team: away
+    player: Sture Fladmark
+    playerOff: John Helge Aam
+lineups:
+  home:
+    starters:
+      - Johnny Pettersen
+      - Loyd Kleppe
+      - Ivan Myklebust
+      - Gullik Kjelstadli
+      - Rolv Bakke
+      - Nils Roger Paulsen
+      - Kurt Magne Berge
+      - Marvin Arnesen
+      - Frode Wilhelmsen
+      - Trond Paulsen
+      - Fred Frantzen
+    subs:
+      - Perry Kopperstad
+      - Tonny Pettersen
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Geir Sandal
+      - Steinar Krøvel
+      - John Helge Aam
+      - Olav Aarø
+      - Olav Grønningsæter
+      - Tore Brogstad
+      - Odd-Egil Nøstdahl
+      - Harald Thorsen
+    subs:
+      - Sture Fladmark
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d974fe68a0171dede6d945ffae7adc08?page=12
+    date: 1984-08-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8188ba788326fc49cbe53d05b5b4800?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 4.8.1984 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Bergsøy–ÅFK i 3. divisjon avdeling D «søndag» kl. 16.00, søndag 5. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d974fe68a0171dede6d945ffae7adc08?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 6.8.1984 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Bergsøy–AaFK 0–2 sier at kampen ble spilt «i går», søndag 5. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d974fe68a0171dede6d945ffae7adc08?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-08-06, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
