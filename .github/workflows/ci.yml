@@ -84,30 +84,49 @@ jobs:
       # «Nytt i arkivet» (/nytt) skrives for hånd i hver PR som endrer det
       # arkivet inneholder. Uten denne sjekken ville lista stille sluttet å
       # følge med, og ingen ville merket det før noen lurte på hvorfor.
+      #
+      # Linja må også ha nummeret på PR-en. Uten det får den ingen lenke og havner
+      # øverst på dagen, og det glemmes lett når fila skrives før PR-en finnes.
       - name: Krev en linje i «Nytt i arkivet» for innholdsendringer
         if: github.event_name == 'pull_request'
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          CHANGED=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- \
+          # github.sha er PR-en flettet inn i main slik main er nå. Første forelder
+          # er derfor main, og diffen viser bare denne PR-ens filer, også når
+          # grenen har hentet inn main etter at PR-en ble åpnet.
+          BASE="$HEAD_SHA^1"
+          TODAY=$(TZ=Europe/Oslo date +%F)
+          NEWS=$(git diff --name-only --diff-filter=A "$BASE" "$HEAD_SHA" -- 'apps/web/content/nytt/*.yaml')
+          FAILED=0
+          for f in $NEWS; do
+            ITEMS=$(grep -cE '^- ' "$f" || true)
+            WITH_PR=$(grep -cE "^(- |  )pr: *$PR_NUMBER[[:space:]]*$" "$f" || true)
+            if [ "$ITEMS" != "$WITH_PR" ]; then
+              echo "::error file=$f::Hver linje i $f skal ha «pr: $PR_NUMBER», nummeret på denne PR-en. Legg det inn under date og push på nytt."
+              FAILED=1
+            fi
+          done
+          CHANGED=$(git diff --name-only "$BASE" "$HEAD_SHA" -- \
             data/seasons data/standings data/people data/clubs data/venues \
             data/sources data/observations data/competitions data/organization)
-          if [ -z "$CHANGED" ]; then
-            echo "Ingen endringer i arkivinnholdet — ingen linje påkrevd."
-            exit 0
-          fi
-          NEWS=$(git diff --name-only --diff-filter=AM "$BASE_SHA" "$HEAD_SHA" -- 'apps/web/content/nytt/*.yaml')
-          if [ -z "$NEWS" ]; then
-            echo "::error::PR-en endrer arkivinnholdet uten å legge til en linje i apps/web/content/nytt/."
-            echo "Legg til én fil, for eksempel apps/web/content/nytt/$(TZ=Europe/Oslo date +%F)-tema.yaml, med:"
-            echo "- date: $(TZ=Europe/Oslo date +%F)"
+          if [ -n "$CHANGED" ] && [ -z "$NEWS" ]; then
+            echo "::error::PR-en endrer arkivinnholdet uten å legge til en ny fil i apps/web/content/nytt/."
+            echo "Legg til én fil, for eksempel apps/web/content/nytt/$TODAY-tema.yaml, med:"
+            echo "- date: $TODAY"
+            echo "  pr: $PR_NUMBER"
             echo "  text: Laguttak og kampfakta for 24 kamper i 1996 lest i Sunnmørsposten."
             echo "Stilen står i apps/web/content/nytt/README.md."
-            exit 1
+            FAILED=1
           fi
-          echo "Linje funnet:"
-          echo "$NEWS"
+          if [ "$FAILED" = 1 ]; then exit 1; fi
+          if [ -z "$NEWS" ]; then
+            echo "Ingen ny linje i denne PR-en, og ingen påkrevd."
+          else
+            echo "Linje med pr: $PR_NUMBER funnet i:"
+            echo "$NEWS"
+          fi
 
       # Kontrollerer at eventuelle innhøstingsbatcher i data/harvests/ validerer og
       # at fullførte batcher oppfyller samtlige krav.
