@@ -457,11 +457,11 @@ Nasjonalbiblioteket.
 | 1955-08-28 | Hødd–AaFK | 4–0 | «i Ulsteinvik i går» | SMP 29.8.1955 s. 2 | #392 |
 | 1956-08-03 | AaFK–Rollon | 0–0 | «på Aksla stadion i går» | SMP lørdag 4.8.1956 s. 5 | #395 |
 | 1956-08-26 | Hødd–AaFK | 6–1 | «på Høddvoll i går» | SMP 27.8.1956 s. 2 og TK 27.8.1956 s. 2 | #395 |
-| 1957-05-19 | AaFK–Molde | 1–3 | «i går» | SMP 20.5.1957 s. 2 | #PR |
-| 1957-05-26 | KFK–AaFK | 2–0 | «på Gressbana i Kristiansund i går» | SMP 27.5.1957 s. 2 | #PR |
-| 1957-06-02 | AaFK–Langevåg | 2–2 | «på Aksla Stadion i går» | SMP 3.6.1957 s. 2 | #PR |
-| 1957-08-11 | Langevåg–AaFK | 2–0 | «på Langevågbanen i går» | SMP 12.8.1957 s. 2 | #PR |
-| 1957-09-08 | AaFK–Spjelkavik | 1–0 | «på Aksla Stadion i går» | SMP 9.9.1957 s. 2 | #PR |
+| 1957-05-19 | AaFK–Molde | 1–3 | «i går» | SMP 20.5.1957 s. 2 | #400 |
+| 1957-05-26 | KFK–AaFK | 2–0 | «på Gressbana i Kristiansund i går» | SMP 27.5.1957 s. 2 | #400 |
+| 1957-06-02 | AaFK–Langevåg | 2–2 | «på Aksla Stadion i går» | SMP 3.6.1957 s. 2 | #400 |
+| 1957-08-11 | Langevåg–AaFK | 2–0 | «på Langevågbanen i går» | SMP 12.8.1957 s. 2 | #400 |
+| 1957-09-08 | AaFK–Spjelkavik | 1–0 | «på Aksla Stadion i går» | SMP 9.9.1957 s. 2 | #400 |
 | 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #383 |
 | 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #383 |
 | 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
