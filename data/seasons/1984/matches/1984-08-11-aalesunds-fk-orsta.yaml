@@ -1,0 +1,130 @@
+id: 1984-08-11-aalesunds-fk-orsta
+date: 1984-08-11
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 300
+referee: Arne Reistadbakk
+events:
+  - minute: 32
+    type: penalty_goal
+    team: away
+    player: Per Rune Tødenes
+  - minute: 45
+    type: goal
+    team: home
+    player: Olav Aarø
+  - minute: 46
+    type: substitution
+    team: away
+    player: Ole Petter Bratteberg
+    playerOff: Karl Alsaker
+  - minute: 50
+    type: goal
+    team: home
+    player: John Helge Aam
+  - minute: 55
+    type: substitution
+    team: home
+    player: Frode Furseth
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 75
+    type: substitution
+    team: away
+    player: Ole P. Myklebust
+    playerOff: Trond Aam
+  - minute: 79
+    type: substitution
+    team: home
+    player: Jan Erik Sørnes
+    playerOff: Olav Aarø
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Geir Sandal
+      - Steinar Krøvel
+      - John Helge Aam
+      - Olav Aarø
+      - Olav Grønningsæter
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Jan Erik Sørnes
+      - Frode Furseth
+  away:
+    starters:
+      - Webjørn Saur
+      - Alvin Nupen
+      - Kjell E. Dagfinnrud
+      - Arnstein Sandvik
+      - Karl Alsaker
+      - Andor Osborg
+      - Roger Holen
+      - Einar Myrold
+      - Ove Krumsvik
+      - Per Rune Tødenes
+      - Trond Aam
+    subs:
+      - Ole Petter Bratteberg
+      - Ole P. Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/efcdc0a8037882148b8b533731bf2959?page=9
+    date: 1984-08-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f72cbd37ea98776476a71e5c5139046?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 11.8.1984 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører ÅFK–Ørsta i 3. divisjon avdeling D «i dag» kl. 16.00, lørdag 11. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/efcdc0a8037882148b8b533731bf2959?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 13.8.1984 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Ørsta 2–1 sier at kampen ble spilt «lørdagens», lørdag 11. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/efcdc0a8037882148b8b533731bf2959?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-08-13, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
