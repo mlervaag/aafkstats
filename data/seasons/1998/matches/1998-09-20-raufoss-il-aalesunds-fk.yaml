@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: raufoss-stadion
 neutralVenue: false
 attendance: 430
 referee: Erik Sannerholt
@@ -87,6 +88,12 @@ providers:
       - referee
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-09-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a970fd32fd62864199c167402789995b?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1998-09-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980921-a970fd32fd62864199c167402789995b

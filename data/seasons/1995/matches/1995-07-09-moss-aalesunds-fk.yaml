@@ -46,6 +46,21 @@ lineups:
       - Martin Steffensen
       - Eivind Arnesen
       - Rune Skarsfjord
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Jan Erik Halkjelsvik
+      - Christian Busæt
+      - Ola Engvik
+      - Kai Birger Myrold
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Rune Sunde
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c5b10b9dd03261226994853ab6ed598b?page=14
@@ -85,6 +100,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Moss Avis 1995-07-10, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c5b10b9dd03261226994853ab6ed598b?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1995-07-10, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19950710-c5b10b9dd03261226994853ab6ed598b
     page: "15"

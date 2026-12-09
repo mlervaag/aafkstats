@@ -10,14 +10,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: andalsnes
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 427
+referee: Erik Ræstad
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 37
+    type: own_goal
+    team: away
+    player: Johnny Vattøy
+  - minute: 42
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 71
+    type: goal
+    team: home
+    player: Ola Engvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9dd017b1e79a884ea38fd5e0f6a36c69?page=20
+    date: 1995-06-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1995/Cup.html
@@ -35,18 +57,34 @@ providers:
     url: https://www.nb.no/items/9dd017b1e79a884ea38fd5e0f6a36c69?page=20
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9dd017b1e79a884ea38fd5e0f6a36c69?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-06-01, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1995
+    page: "20"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
+  - sourceId: sunnmorsposten-19950601-9dd017b1e79a884ea38fd5e0f6a36c69
+    page: "21"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1995-cup-1995-05-31-aalesunds-fk-andalsnes
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1995
-    page: "20"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.
-  - sourceId: sunnmorsposten-19950601-9dd017b1e79a884ea38fd5e0f6a36c69
-    page: "21"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

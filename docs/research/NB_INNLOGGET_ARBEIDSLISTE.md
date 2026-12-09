@@ -21,6 +21,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
 | 1992 | Sunnmørsposten | 24 av 24 | |
 | 1994 | Sunnmørsposten | 24 av 24 | |
+| 1995 | Sunnmørsposten | 25 av 25 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 1998 | Sunnmørsposten | 29 av 29 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
@@ -500,6 +501,37 @@ kl. 15.00. Avsparket er ført i kampfila.
   Lien» i Sunndal–AaFK 3. juli. Arkivet skriver Lien i 2000 og 2003. Magne Tøsses klubb er
   trykt «Stordal IL» i AaFK–Ørsta og er ført som Stordal, som i de tre andre boksene.
 
+### 1995
+
+Alle 25 kampene i 1. divisjon og NM er lest. Boksen heter «fakta» og gir resultat med pause,
+bane, tilskuere, målrekka med minutt, dommer med klubb og kortene. AaFKs lag står i
+spillerbørsen. Mot Sogndal 28. mai og i NM mot Langevåg og Åndalsnes er det ingen børs. Mot Molde
+i NM står begge lagene. Lesingene fra Moss Avis og Moss Dagblad ble lest først. AaFKs kamper
+stemmer med tabellen: 8–8–6, 43–33 og 32 poeng. Ingen kamp har målscorere uten minutt.
+
+- `1995-07-09-moss-aalesunds-fk`: Sunnmørsposten har målene i 9. minutt, på straffe, og 42.
+  Moss Avis samme dag har 10. og 43., uten straffe. Mål og kort er holdt tilbake, og arkivets
+  målrekke fra Moss Avis står. Pause, bane, tilskuere, dommer og kort stemmer.
+- `1995-10-01-aalesunds-fk-moss`: boksen trykker ikke pausen. Resten stemmer med Moss Dagblad.
+- Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1995-05-10` Langevåg
+  (NM) og `1995-07-23` Drøbak/Frogn.
+- Selvmål uten navn står i Langevåg–AaFK i NM (53. minutt) og Fyllingen–AaFK 10. juni
+  (50. minutt). I AaFK–Åndalsnes i NM er selvmålet ført på Johnny Vattøy, med Åndalsnes som laget
+  som fikk målet, slik boksen har det.
+- `1995-06-05-aalesunds-fk-sarpsborg`: boksen gir 0–0 uten pause. Pausen 0–0 er utledet.
+- `1995-08-20-aalesunds-fk-sogndal`: det andre målet er trykt «Sunde». Roy Magne Sunde kom inn
+  først i 85. minutt, så målet i 69. minutt er ført på Rune Sunde.
+- Innbyttere uten «erstattet»: Halkjelsvik og Engvik mot Fana 25. juni, Birkevold mot Bryne
+  11. august, Stadsnes mot Haugesund 10. september og Myrold mot Fana 16. september. Mot
+  Åndalsnes 24. september står Engvik etter Fiskerstrand som «i 25 min.». Minuttet er ikke ført.
+- Navn: «Jan E. Halkjelsvik», «Arnt V. Fiskerstrand», «Ole G. Solskjær», «Ole B. Sundgot» og
+  «Frank Mathisen» er ført med fulle navn. Drøbak/Frogns «Jan Fjello» er ført som Jan Fjeller,
+  som kortet i samme boks. Usikkert: Langevåg-boksen skriver «Morten Viberg», de to andre
+  boksene «Wiberg». Navnet er ført som Wiberg uten at det er kontrollert. Drøbak/Frogns
+  målscorer står som «Nomerstad» i mai og «Nomestad» i juli, ført som trykt.
+- Trykt form som er beholdt: dommeren «Sjut Tollefsen», Jarl, i AaFK–Åndalsnes 2. juli. Erik
+  Ræstads klubb er trykt «MFK» og ført som Molde.
+
 ### 1997
 
 Alle 27 kampene i 1. divisjon og NM er lest. Faktaboksen står ved referatet og gir resultat
@@ -680,36 +712,35 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   Personfilene for Herman Ekeberg, Bjørn Erik Melland og Sverre Økland bygger på verv i
   klubben, ikke på en spillerprofil. De har ikke fått Wikidata-ID, fordi ID-en ville påstått at
   spilleren og den ansatte er samme person uten at en kilde sier det.
-- Banene som ikke finnes i arkivet, er listet av kommandoen. Flere av dem er trolig andre
-  navn på baner arkivet har, for eksempel «Alfheim stadion», «Molde Stadion» og «Lerkendal
-  Idrettspark». De kan få alias. Baner som virkelig mangler, opprettes for hånd. Fra 2003
-  kom «Nordøy stadion», «Stryn stadion», «Åråsen stadion», «Tromsø stadion», «Stavanger
-  stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
-  «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
-  «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan
-  gressbane», fra 2006 «Tromsdalen Idrettspark», «SIF stadion», «Krohnsminde stadion» og
-  «Krohnsminde Idrettsplass», «Hønefoss Idrettspark» og «Ski stadion», fra 2007
-  «Sykkylven kunstgras» og «Volda Stadion». 2008 ga ingen nye. «Åråsen stadion» var
-  tvetydig så lenge arkivet hadde banen under flere ID-er. Etter sammenslåingen fikk
-  `2008-06-08-lillestrom-aalesunds-fk` bane fra avisa. Fra 2009 kom «Telenor Arena» og
-  «Brattvåg stadion». Telenor Arena er trolig `fornebu-arena`. Fra 1982 kom «Sagbakken stadion» (Mo),
-  «Guldbergaunet stadion» (Steinkjer), «Krohnsminde» og «Åsebøen» (Kopervik) til, og fra 1983
-  «Narvik stadion», «Valhalla stadion» (Tromsø), «Øverlands Minde» (Stjørdal), «Molde
-  stadion» og «Ullevål stadion». Fra 1985 kom «Aspmyra kunstgras» (Bodø), «Steinmoegga
-  stadion» (Alvdal), «Kunstgressbanen» (Harstad), «Sande stadion» (Sunndal), «Gulbergaunet»
-  (Steinkjer) og «Alvheim stadion» (Tromsø) til, og fra 1986 «Stavanger stadion» (Vidar). Fra
-  1987 kom «Tønsberg grasbane» (Eik), «Lystlunden» (Ørn), «Kleppen stadion» (Namsos) og
-  «Voldsløkka matchbane» (Skeid) til, og fra 1989 «Stord stadion», «Varden kunstgress»
-  (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
-  (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
-  «Gressbanen» (KFK) til. Fra 1991 kom «Volda stadion», «Fana stadion», «Nedre Eiker stadion»
-  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til, og fra 1994
-  «Florø stadion», «Strindheim kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane»
-  (Rosenborg 2), «Langevåg stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane»
-  (Kolstad). Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
-  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til, og fra 1998 «Ullernbanen»
-  (Ullern, og Stabæk i NM), «Grefsen stadion» (Kjelsås), «Voldsløkka» (Skeid), «Dalgård Gressbane»
-  (Byåsen), «Odd Stadion» og «Dalemyra stadion» (Velledalen/Ringen).
+- Banene som ikke fantes i arkivet, ble listet av kommandoen. I desember 2026 er de lagt inn
+  for 1982–1990 og 2003–2009, og 70 kamper har fått bane. 38 nye banefiler har navnet slik
+  avisa trykte det og byen til hjemmelaget. Seks baner som fantes, har fått eldre navn eller
+  skrivemåter i `names`: Gressbanen (Kristiansund stadion til og med 2014), Odd stadion
+  (Skagerak Arena til november 2006), Telenor Arena (Fornebu Arena 2009–2024), Tromsdalen
+  kunstgress (TUIL Arena til april 2010), Alvheim stadion (Alfheim) og Briskeby gressbane
+  (Briskeby). En skrivemåte avisa brukte én dag, har den dagen som både `from` og `to`, så
+  andre kamper på banen ikke vises med den. Valhall (Tromsø), Vallhall Arena (Skeid 2004),
+  Raufoss stadion, Storstadion (Sandefjord), Idrettsparken (Mandal), Hønefoss stadion og
+  Skarbøvik stadion er egne baner. Raufoss stadion er ikke NAMMO Stadion, som er ny fra 2015.
+- Fortsatt uten bane: «Molde stadion» er den gamle banen i 1983 (i dag Molde idrettspark), men
+  Aker stadion i 2003, og navneoppslaget i berikelsen ser verken på dato eller by. «Tromsø
+  stadion» (2003) og «Kunstgressbanen» (Harstad 1985) er for generelle til å bli egne baner.
+  Fra 1997 kom «Haukerød Idrettspark» (Runar), «Harstad stadion» og «Seiersten stadion»
+  (Drøbak/Frogn) til. «Tønsberg Gressbane» fra 1997 treffer nå `tonsberg-gressbane`. Tidens
+  Krav har «Syltøran» (Surnadal 1991) og «Bruhagen stadion» (Averøykameratene 1999).
+  Fra 1991 mangler «Fana stadion», «Nedre Eiker stadion» (Mjøndalen), «Kristiansund
+  Gressbane» og «Syltøran stadion» (Surnadal), og fra 1994 «Florø stadion», «Strindheim
+  kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane» (Rosenborg 2), «Langevåg
+  stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane» (Kolstad). Med de nye
+  banefilene gir en ny kjøring av `sunnmorsposten-1991.yaml` bane til to kamper og
+  `sunnmorsposten-1994.yaml` til fire. De er ikke kjørt her, fordi 1991–1999 er lest i egne
+  PR-er. Fra 1995 mangler «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion»,
+  «Nesttun idrettsplass» (Fana) og «Øran stadion» (Åndalsnes), og 1995 gir ingen ny bane
+  med banefilene herfra. Med banefilene fikk seks kamper fra 1998 bane da lesefila ble kjørt
+  på nytt: Briskeby, Voldsløkka, Tønsberg Gressbane, Odd Stadion (Skagerak Arena), Kristiansand
+  stadion og Raufoss stadion. Fra 1998 mangler «Ullernbanen» (Ullern, og Stabæk i NM),
+  «Grefsen stadion» (Kjelsås), «Dalgård Gressbane» (Byåsen) og «Dalemyra stadion»
+  (Velledalen/Ringen).
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -760,7 +791,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1997–1998 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994–1995, 1997–1998 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

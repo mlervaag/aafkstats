@@ -10,13 +10,73 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: fyllingen
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 757
+referee: Tommy Skjerven
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Ola Engvik
+  - minute: 28
+    type: goal
+    team: home
+    player: Ola Engvik
+  - minute: 35
+    type: goal
+    team: away
+    player: Arild Stokke
+  - minute: 50
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 63
+    type: goal
+    team: away
+    player: Kristian Størkersen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Pål Stadsnes
+    playerOff: Rune Sunde
+  - minute: 66
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 67
+    type: substitution
+    team: home
+    player: Erik Birkevold
+    playerOff: Roy Magne Sunde
+  - minute: 82
+    type: substitution
+    team: home
+    player: Ingolf Røren
+    playerOff: Kristian Klausen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Christian Busæt
+      - Johnny Vattøy
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Erik Birkevold
+      - Pål Stadsnes
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4adea18990f42011088b68b69103728b?page=16
@@ -40,6 +100,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4adea18990f42011088b68b69103728b?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-09-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950904-4adea18990f42011088b68b69103728b
+    page: "17"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +125,3 @@ aliases:
   fotball-no: "99107"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950904-4adea18990f42011088b68b69103728b
-    page: "17"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

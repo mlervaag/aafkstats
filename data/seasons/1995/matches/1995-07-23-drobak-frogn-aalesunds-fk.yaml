@@ -10,13 +10,69 @@ competition:
 home:
   clubId: drobak-frogn
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 863
+referee: Roy Helge Olsen
+events:
+  - minute: 34
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 41
+    type: penalty_goal
+    team: home
+    player: Jan Fjeller
+  - minute: 49
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 49
+    type: goal
+    team: home
+    player: Jan Geir Nomestad
+  - minute: 69
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Kai Birger Myrold
+  - minute: 77
+    type: substitution
+    team: away
+    player: Erik Birkevold
+    playerOff: Jan Erik Halkjelsvik
+  - minute: 82
+    type: substitution
+    team: away
+    player: Marius Liavåg
+    playerOff: Ola Engvik
+  - minute: 90
+    stoppage: 5
+    type: goal
+    team: home
+    player: Tommy Olsen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Johnny Vattøy
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Pål Stadsnes
+      - Ola Engvik
+      - Erling Ytterland
+      - Kai Birger Myrold
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Erik Birkevold
+      - Marius Liavåg
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3cc9eddac9e7f07cad1fd35066681946?page=16
@@ -40,6 +96,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3cc9eddac9e7f07cad1fd35066681946?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1995-07-24, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950724-3cc9eddac9e7f07cad1fd35066681946
+    page: "17"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +120,3 @@ aliases:
   fotball-no: "99069"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950724-3cc9eddac9e7f07cad1fd35066681946
-    page: "17"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

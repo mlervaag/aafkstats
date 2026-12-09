@@ -1,0 +1,111 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1955.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1955 har ingen faktaboks. Resultat, målscorere og dommer står i løpende
+# tekst, og minuttet står bare ved noen av målene. Referatene gir ikke laguttak.
+# Et mål eller en utvisning som avisa plasserer «de siste 20 minuttene», føres som minutt 70.
+#
+# Kampene er de fire seriekampene som manglet i landsdelsserien 1954/55 og 1955/56
+# (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»), og finalen 6. november,
+# som arkivet hadde ført som en seriekamp mot Hødd etter OCR av samme side.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1955.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1955-05-15-rollon-aalesunds-fk
+    issueId: "4d863e801d0be7f77540793da36ed141"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550516_73_112_1
+    issued: 1955-05-16
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nørvebana
+    referee: Olav Bigseth
+    refereeClub: Aksla
+    events:
+      - { minute: 16, type: goal, team: away, player: Arne Finsnes }
+      - { type: goal, team: home, player: Arne Kalvø }
+      - { type: goal, team: home, player: Arne Jeppesen }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Banen er trykt «Nørve». Begge Rollon-målene
+      kom i 2. omgang og står uten minutt.
+  - matchId: 1955-05-19-aalesunds-fk-fk-sykkylven
+    issueId: "c5e5988d379d5ea705113f0833418f88"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550520_73_114_1
+    issued: 1955-05-20
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Aksla Stadion
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { minute: 40, type: goal, team: home, player: Arne Finsnes }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. ÅFK ledet 2–0 etter fem minutter, så de to
+      første målene står uten minutt. Pausen er ikke trykt, men det falt ingen mål etter pause.
+  - matchId: 1955-08-20-langevag-aalesunds-fk
+    issueId: "f924db5f70f70f0b6f5dc387c64e7895"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550822_73_193_1
+    issued: 1955-08-22
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    referee: Olav Bigset
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: home }
+      - { type: own_goal, team: away }
+      - { type: goal, team: home, player: Arne Fylling }
+      - { type: penalty_goal, team: home, player: Oddbjørn Løken }
+      - { minute: 70, type: red_card, team: away }
+    eventsWithheld: Langevågs første mål og selvmålet til 1–1 står uten navn i referatet.
+    note: >-
+      Ingen laguttak eller bane i referatet. Tilskuertallet er trykt som et spenn mellom 600 og 700
+      og føres ikke. En ÅFK-sidehalf ble utvist, og ÅFK spilte de siste 20 minuttene med ti mann.
+  - matchId: 1955-08-28-hodd-aalesunds-fk
+    issueId: "51cc7a54362c0e20225b0941babccd71"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550829_73_199_1
+    issued: 1955-08-29
+    page: 2
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { minute: 3, type: goal, team: home, player: Ottar Seljeseth }
+      - { type: goal, team: home, player: Gjerde }
+      - { type: goal, team: home, player: Arne Seljeseth }
+      - { type: goal, team: home, player: Ottar Seljeseth }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Kampen gikk «i Ulsteinvik», uten navn på
+      banen. Gjerde står uten fornavn. Bare det første målet har minutt.
+  - matchId: 1955-11-06-aalesunds-fk-aksla
+    issueId: "0618e8ea83cbc8b5739f892f5d280755"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19551107_73_259_1
+    issued: 1955-11-07
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebana
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Ivar Løge }
+      - { minute: 50, type: own_goal, team: away }
+      - { type: penalty_goal, team: home, player: Per Solbak }
+    eventsWithheld: Selvmålet til 1–1 ble laget av en ÅFK-forsvarer uten navn i referatet.
+    note: >-
+      Finalen i Vikingkameratenes jubileumsturnering. Ingen laguttak eller tilskuertall. Løge
+      scoret midt i 1. omgang, og Solbaks straffe kom et stykke ut i 2. omgang.
