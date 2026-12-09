@@ -9,6 +9,14 @@ import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enri
 // batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
 // til låsen for batchen.
 const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling E 1980. CFK–AaFK 8. juni er datert fra Tidens Krav.
+  "1980-04-27-skarbovik-aalesunds-fk", "1980-05-04-aalesunds-fk-stjordals-blink", "1980-05-10-ranheim-aalesunds-fk",
+  "1980-05-15-aalesunds-fk-sandane", "1980-05-18-neset-aalesunds-fk", "1980-05-26-aalesunds-fk-henning",
+  "1980-06-01-aalesunds-fk-bergsoy", "1980-06-14-aalesunds-fk-tornado", "1980-06-22-sverre-aalesunds-fk",
+  "1980-06-29-aalesunds-fk-orsta", "1980-08-03-aalesunds-fk-skarbovik", "1980-08-10-stjordals-blink-aalesunds-fk",
+  "1980-08-16-aalesunds-fk-ranheim", "1980-08-24-sandane-aalesunds-fk", "1980-08-31-aalesunds-fk-neset",
+  "1980-09-07-henning-aalesunds-fk", "1980-09-13-bergsoy-aalesunds-fk", "1980-09-20-aalesunds-fk-clausenengen",
+  "1980-09-28-tornado-aalesunds-fk", "1980-10-05-aalesunds-fk-sverre", "1980-10-12-orsta-aalesunds-fk",
   // 3. divisjon avdeling E 1981. De fire andre seriekampene er datert fra Tidens Krav.
   "1981-05-03-bryn-aalesunds-fk", "1981-05-06-aalesunds-fk-fram-skatval", "1981-05-16-roros-aalesunds-fk",
   "1981-05-31-aalesunds-fk-stjordals-blink", "1981-06-06-brekken-aalesunds-fk", "1981-06-14-aalesunds-fk-namsos",
@@ -224,14 +232,16 @@ describe("newspaper enrichment status", () => {
     // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
     // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
-    // gjelder de ti privatkampene, to NM-kampene og fire turneringskampene fra 1964 som ble lest
-    // senere. VRF–AaFK
+    // gjelder de ti privatkampene, to NM-kampene og fire turneringskampene fra 1964, og de tre
+    // treningskampene og NM-kampen fra 1963, som ble lest senere. VRF–AaFK
     // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni. De 49 seriekampene fra
     // 2. divisjon 1968–1971 i sunnmorsposten-1968.yaml til -1971.yaml hører heller ikke til låsen.
     const lestILesefil = new Set([
       "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
       "1963-06-09-greaker-aalesunds-fk", "1963-06-16-raufoss-il-aalesunds-fk", "1963-08-25-aalesunds-fk-raufoss-il",
       "1963-09-22-aalesunds-fk-lisleby", "1963-10-06-aalesunds-fk-greaker",
+      "1963-03-30-aalesunds-fk-herd", "1963-04-07-aalesunds-fk-rollon", "1963-04-21-clausenengen-aalesunds-fk",
+      "1963-06-03-aalesunds-fk-clausenengen",
       "1964-05-16-herd-aalesunds-fk", "1964-07-04-aalesunds-fk-braatt", "1964-08-16-hodd-aalesunds-fk",
       "1964-08-27-aalesunds-fk-herd", "1964-09-13-langevag-aalesunds-fk", "1964-10-04-aalesunds-fk-molde-fk",
       "1964-03-22-spjelkavik-aalesunds-fk", "1964-04-04-aalesunds-fk-spjelkavik", "1964-04-07-valder-aalesunds-fk",

@@ -29,8 +29,8 @@ describe("Avisartikler i webarkivet", () => {
     // i 1965 mistet samtidig et OCR-treff i Sunnmørsposten som gjaldt en annen kamp. Femten
     // seriekamper fra sesongene 1948–49 til 1950–51 kom til med referatet i Tidens Krav,
     // fjorten fra 3. divisjon 1977 og 1978 og fem fra 1980 og 1981. Sunnmørsposten ga elleve cupkamper
-    // og fire privatkamper fra 1960, de 18 manglende seriekampene fra 3. divisjon 1981, de 22
-    // seriekampene fra 3. divisjon 1984 og de 22 fra 2. divisjon 1988. Tre kamper der
+    // og fire privatkamper fra 1960, de 21 manglende seriekampene fra 3. divisjon 1980 og de 18
+    // fra 1981, de 22 seriekampene fra 3. divisjon 1984 og de 22 fra 2. divisjon 1988. Tre kamper der
     // Sunnmørsposten ikke har boksen, er lest i Bergens Arbeiderblad, Tidens Krav og Hamar
     // Arbeiderblad. Lesingen av 1991 lenket ni
     // referater som manglet, fire av dem til kamper som ikke hadde noe referat fra før.
@@ -64,8 +64,10 @@ describe("Avisartikler i webarkivet", () => {
     // AaFK–Skeid 1971 kom til med referatene i Arbeiderbladet, og Stabæk-kampen også med
     // referatet i Asker og Bærums Budstikke. Fire turneringskamper fra 1964 kom til med to
     // referater hver: Sunnmørsposten og Romsdals Budstikke eller Sunnmøre Arbeideravis.
-    expect(articles).toHaveLength(1531);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1331);
+    // Fire kamper fra 1963 kom til med ti referater: Sunnmørsposten og Sunnmøre Arbeideravis
+    // til alle fire, og Tidens Krav til de to mot Clausenengen.
+    expect(articles).toHaveLength(1562);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1356);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

@@ -36,6 +36,36 @@ events:
     type: own_goal
     team: home
     player: Enar Jääger
+  - minute: 47
+    type: substitution
+    team: home
+    player: Kevin Larsen
+    playerOff: Joel Lindpere
+  - minute: 69
+    type: substitution
+    team: home
+    player: Sigurd Rushfeldt
+    playerOff: Adriano Munoz
+  - minute: 75
+    type: substitution
+    team: home
+    player: Martin Knudsen
+    playerOff: Lars Iver Strand
+  - minute: 64
+    type: substitution
+    team: away
+    player: Diego Silva
+    playerOff: Khari Stephenson
+  - minute: 67
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Ville Jalasto
+  - minute: 80
+    type: substitution
+    team: away
+    player: Glenn Roberts
+    playerOff: Peter Kopteff
 lineups:
   home:
     formation: 4-4-2
@@ -108,6 +138,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-06-29, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/270141/aalesund-tromso
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

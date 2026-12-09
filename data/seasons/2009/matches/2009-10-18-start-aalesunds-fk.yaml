@@ -24,6 +24,36 @@ events:
     type: goal
     team: away
     player: Glenn Roberts
+  - minute: 46
+    type: substitution
+    team: home
+    player: Christian Bolanos
+    playerOff: Bård Borgersen
+  - minute: 59
+    type: substitution
+    team: home
+    player: Bernt Hulsker
+    playerOff: Morten Hæstad
+  - minute: 72
+    type: substitution
+    team: home
+    player: Branislav Milicevic
+    playerOff: Rolf Daniel Vikstøl
+  - minute: 76
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Glenn Roberts
+  - minute: 79
+    type: substitution
+    team: away
+    player: Amund Skiri
+    playerOff: Khari Stephenson
+  - minute: 81
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Diego Silva
 lineups:
   home:
     formation: 4-4-1-1
@@ -96,6 +126,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-10-19, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279577/aalesund-ik-start
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

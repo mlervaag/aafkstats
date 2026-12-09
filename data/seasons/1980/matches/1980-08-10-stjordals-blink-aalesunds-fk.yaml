@@ -1,0 +1,74 @@
+id: 1980-08-10-stjordals-blink-aalesunds-fk
+date: 1980-08-10
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: stjordals-blink
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: overlands-minde
+neutralVenue: false
+referee: Torbjørn Aas
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Karsten Bremseth
+  - minute: 20
+    type: goal
+    team: away
+    player: Roger Holand
+  - minute: 24
+    type: goal
+    team: home
+    player: Odd Inge Berg
+  - minute: 47
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 64
+    type: goal
+    team: home
+    player: Knut Sollihaug
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cf4f7cfa60ca40621673dac1ba032b46?page=7
+    date: 1980-08-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cf4f7cfa60ca40621673dac1ba032b46?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 11.8.1980 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Stjørdals/Blink–AaFK 3–2 sier at kampen ble spilt «i går ettermiddag», søndag 10. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cf4f7cfa60ca40621673dac1ba032b46?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-08-11, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

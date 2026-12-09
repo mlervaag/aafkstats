@@ -44,6 +44,32 @@ events:
     type: goal
     team: home
     player: Alex Valencia
+  - minute: 65
+    type: substitution
+    team: home
+    player: Magnus Lekven
+    playerOff: Håvard Storbæk
+  - minute: 90
+    stoppage: 2
+    type: substitution
+    team: home
+    player: Fredrik Gulsvik
+    playerOff: Alex Valencia
+  - minute: 81
+    type: substitution
+    team: away
+    player: Diego Silva
+    playerOff: Amund Skiri
+  - minute: 83
+    type: substitution
+    team: away
+    player: Glenn Roberts
+    playerOff: Peter Orry Larsen
+  - minute: 88
+    type: substitution
+    team: away
+    player: Ville Jalasto
+    playerOff: Enar Jääger
 lineups:
   home:
     formation: 4-3-3
@@ -116,6 +142,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-04-14, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/266276/aalesund-odds-bk
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

@@ -28,6 +28,36 @@ events:
     type: own_goal
     team: home
     player: Runar Berg
+  - minute: 69
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Pablo Herrera
+  - minute: 69
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Fredrik Carlsen
+  - minute: 85
+    type: substitution
+    team: home
+    player: Didrik Fløtre
+    playerOff: Khari Stephenson
+  - minute: 29
+    type: substitution
+    team: away
+    player: André Hanssen
+    playerOff: Christian Berg
+  - minute: 61
+    type: substitution
+    team: away
+    player: Jan Derek Sørensen
+    playerOff: Daniel Stensland
+  - minute: 80
+    type: substitution
+    team: away
+    player: Anders Konradsen
+    playerOff: Runar Berg
 lineups:
   home:
     starters:
@@ -100,6 +130,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-08-31, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279324/bodoglimt-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts:

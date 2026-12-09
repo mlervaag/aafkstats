@@ -28,6 +28,31 @@ events:
     type: goal
     team: home
     player: Diego Silva
+  - minute: 20
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Alexander Mathisen
+  - minute: 46
+    type: substitution
+    team: home
+    player: Pablo Herrera
+    playerOff: Ville Jalasto
+  - minute: 80
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Peter Orry Larsen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Stian Ohr
+    playerOff: Fredrik Nordkvelle
+  - minute: 70
+    type: substitution
+    team: away
+    player: Ousman Nyan
+    playerOff: Alfred Sankoh
 lineups:
   home:
     starters:
@@ -104,6 +129,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-11-02, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279660/stromsgodset-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts:

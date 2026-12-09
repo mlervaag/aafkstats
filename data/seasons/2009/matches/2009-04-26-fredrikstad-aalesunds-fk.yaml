@@ -24,6 +24,36 @@ events:
     type: goal
     team: away
     player: Jonathan Parr
+  - minute: 60
+    type: substitution
+    team: home
+    player: Levon Pachajyan
+    playerOff: Hans Erik Ramberg
+  - minute: 64
+    type: substitution
+    team: home
+    player: Gardar Jóhannsson
+    playerOff: Everton Santos da Costa
+  - minute: 72
+    type: substitution
+    team: home
+    player: Celso Borges
+    playerOff: Kasey Wehrman
+  - minute: 46
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Fredrik Carlsen
+  - minute: 73
+    type: substitution
+    team: away
+    player: Khari Stephenson
+    playerOff: Diego Silva
+  - minute: 82
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Ville Jalasto
 lineups:
   home:
     starters:
@@ -95,6 +125,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-04-27, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/266476/aalesund-fredrikstad
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

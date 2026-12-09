@@ -19,45 +19,45 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2099
-  withSmpMention: 1176
-  matchReports: 1072
-  postMatchEvidence: 1081
-  canonicalLinked: 1103
-  ocrCorrelated: 1087
-  facsimileReviewed: 883
+  canonicalMatchesInScope: 2120
+  withSmpMention: 1197
+  matchReports: 1093
+  postMatchEvidence: 1102
+  canonicalLinked: 1124
+  ocrCorrelated: 1108
+  facsimileReviewed: 904
   noOcrCandidate: 94
   notFound: 0
   pending: 900
   residualQueue: 1043
-  enrichmentComplete: 1056
+  enrichmentComplete: 1077
   residualNoOcrCandidate: 94
   residualConflictCandidate: 16
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 11
   lineups: 1184
-  goalscorers: 1578
-  arenas: 1518
-  attendances: 1276
-  referees: 1460
-  halfTimeScores: 1748
+  goalscorers: 1597
+  arenas: 1533
+  attendances: 1282
+  referees: 1479
+  halfTimeScores: 1778
   conflictCandidates: 16
   newLineups: 0
   newPlayers: 12105
   newGoalscorers: 0
-  newEvents: 2798
-  newArenas: 521
-  newAttendances: 477
-  newReferees: 615
-  newHalfTimeScores: 603
+  newEvents: 2867
+  newArenas: 534
+  newAttendances: 483
+  newReferees: 634
+  newHalfTimeScores: 624
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2021
-  ocrCandidates: 1979
-  visuallyReviewedPages: 884
-  averageCandidatesPerReviewedMatch: 1.65
+  searchedIssues: 2042
+  ocrCandidates: 2000
+  visuallyReviewedPages: 905
+  averageCandidatesPerReviewedMatch: 1.64
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2420,45 +2420,45 @@ seasons:
     visuallyReviewedPages: 1
     averageCandidatesPerReviewedMatch: 3.33
   "1980":
-    canonicalMatchesInScope: 3
-    withSmpMention: 1
-    matchReports: 1
-    postMatchEvidence: 1
-    canonicalLinked: 1
-    ocrCorrelated: 1
-    facsimileReviewed: 0
+    canonicalMatchesInScope: 24
+    withSmpMention: 22
+    matchReports: 22
+    postMatchEvidence: 22
+    canonicalLinked: 22
+    ocrCorrelated: 22
+    facsimileReviewed: 21
     noOcrCandidate: 1
     notFound: 0
     pending: 1
     residualQueue: 2
-    enrichmentComplete: 1
+    enrichmentComplete: 22
     residualNoOcrCandidate: 1
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 0
-    arenas: 1
-    attendances: 1
-    referees: 1
-    halfTimeScores: 2
+    goalscorers: 19
+    arenas: 14
+    attendances: 7
+    referees: 20
+    halfTimeScores: 23
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 0
-    newAttendances: 1
-    newReferees: 0
-    newHalfTimeScores: 1
+    newEvents: 69
+    newArenas: 13
+    newAttendances: 7
+    newReferees: 19
+    newHalfTimeScores: 22
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 10
-    ocrCandidates: 9
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4.5
+    searchedIssues: 31
+    ocrCandidates: 30
+    visuallyReviewedPages: 21
+    averageCandidatesPerReviewedMatch: 1.3
   "1981":
     canonicalMatchesInScope: 25
     withSmpMention: 21
@@ -3442,7 +3442,7 @@ seasons:
     arenas: 30
     attendances: 30
     referees: 30
-    halfTimeScores: 27
+    halfTimeScores: 30
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 774
@@ -3482,7 +3482,7 @@ seasons:
     arenas: 34
     attendances: 33
     referees: 34
-    halfTimeScores: 33
+    halfTimeScores: 34
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 897
@@ -3519,10 +3519,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 29
     goalscorers: 29
-    arenas: 29
+    arenas: 30
     attendances: 30
     referees: 30
-    halfTimeScores: 28
+    halfTimeScores: 30
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 776
@@ -3559,10 +3559,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 32
     goalscorers: 29
-    arenas: 31
+    arenas: 32
     attendances: 32
     referees: 32
-    halfTimeScores: 29
+    halfTimeScores: 32
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 833
@@ -30186,6 +30186,322 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1980-04-27-skarbovik-aalesunds-fk
+    date: 1980-04-27
+    season: 1980
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: away
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 77aaf5af8a94d17eac627816b60a0154
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800428_98_96_1
+      url: https://www.nb.no/items/77aaf5af8a94d17eac627816b60a0154?page=9
+      issued: 1980-04-28
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-04-28, side 10, bekrefter Skarbøvik–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-05-04-aalesunds-fk-stjordals-blink
+    date: 1980-05-04
+    season: 1980
+    opponent: Stjørdals Blink
+    opponentClubId: stjordals-blink
+    competition: andredivisjon
+    homeAway: home
+    score: 0-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0086e7b812cddb1170946a812f317059
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800505_98_102_1
+      url: https://www.nb.no/items/0086e7b812cddb1170946a812f317059?page=7
+      issued: 1980-05-05
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-05-05, side 8, bekrefter Aalesunds FK–Stjørdals Blink 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-05-10-ranheim-aalesunds-fk
+    date: 1980-05-10
+    season: 1980
+    opponent: Ranheim
+    opponentClubId: ranheim
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4105f1d9aaf4f9c1ab1d16ac9c41d9f2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800512_98_108_1
+      url: https://www.nb.no/items/4105f1d9aaf4f9c1ab1d16ac9c41d9f2?page=7
+      issued: 1980-05-12
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-05-12, side 8, bekrefter Ranheim–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-05-15-aalesunds-fk-sandane
+    date: 1980-05-15
+    season: 1980
+    opponent: Sandane
+    opponentClubId: sandane
+    competition: andredivisjon
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b98c48c7a7db0caf602a90f2fcb2037a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800516_98_111_1
+      url: https://www.nb.no/items/b98c48c7a7db0caf602a90f2fcb2037a?page=7
+      issued: 1980-05-16
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-05-16, side 8, bekrefter Aalesunds FK–Sandane 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-05-18-neset-aalesunds-fk
+    date: 1980-05-18
+    season: 1980
+    opponent: Neset
+    opponentClubId: neset
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b4a92d58cad3d8fc24a4aebb978b7253
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800519_98_112_1
+      url: https://www.nb.no/items/b4a92d58cad3d8fc24a4aebb978b7253?page=6
+      issued: 1980-05-19
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-05-19, side 7, bekrefter Neset–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-05-26-aalesunds-fk-henning
+    date: 1980-05-26
+    season: 1980
+    opponent: Henning
+    opponentClubId: henning
+    competition: andredivisjon
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: bf04529d3ae221dbb46bf9956734082f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800527_98_118_1
+      url: https://www.nb.no/items/bf04529d3ae221dbb46bf9956734082f?page=8
+      issued: 1980-05-27
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-05-27, side 9, bekrefter Aalesunds FK–Henning 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-05-29-hodd-aalesunds-fk
     date: 1980-05-29
     season: 1980
@@ -30239,6 +30555,59 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1980-06-01-aalesunds-fk-bergsoy
+    date: 1980-06-01
+    season: 1980
+    opponent: Bergsøy
+    opponentClubId: bergsoy
+    competition: andredivisjon
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 2086f4263b8beb49c106924dff395d80
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800602_98_123_1
+      url: https://www.nb.no/items/2086f4263b8beb49c106924dff395d80?page=8
+      issued: 1980-06-02
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-06-02, side 9, bekrefter Aalesunds FK–Bergsøy 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-06-08-clausenengen-aalesunds-fk
     date: 1980-06-08
     season: 1980
@@ -30263,6 +30632,59 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1980-06-14-aalesunds-fk-tornado
+    date: 1980-06-14
+    season: 1980
+    opponent: Tornado
+    opponentClubId: tornado
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 3becb6bbaf8c0854192b7f47d6f9db56
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800616_98_135_1
+      url: https://www.nb.no/items/3becb6bbaf8c0854192b7f47d6f9db56?page=8
+      issued: 1980-06-16
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-06-16, side 9, bekrefter Aalesunds FK–Tornado 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-06-18-eid-il-aalesunds-fk
     date: 1980-06-18
     season: 1980
@@ -30304,6 +30726,691 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1980-06-22-sverre-aalesunds-fk
+    date: 1980-06-22
+    season: 1980
+    opponent: Sverre
+    opponentClubId: sverre
+    competition: andredivisjon
+    homeAway: away
+    score: 2-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0c62dc16273b99c2f53058481d4602d6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800623_98_141_1
+      url: https://www.nb.no/items/0c62dc16273b99c2f53058481d4602d6?page=9
+      issued: 1980-06-23
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-06-23, side 10, bekrefter Sverre–Aalesunds FK 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-06-29-aalesunds-fk-orsta
+    date: 1980-06-29
+    season: 1980
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: andredivisjon
+    homeAway: home
+    score: 3-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8ff7c988f3121cea2f93d12f87db346b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800630_98_147_1
+      url: https://www.nb.no/items/8ff7c988f3121cea2f93d12f87db346b?page=6
+      issued: 1980-06-30
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-06-30, side 7, bekrefter Aalesunds FK–Ørsta 3–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-08-03-aalesunds-fk-skarbovik
+    date: 1980-08-03
+    season: 1980
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: home
+    score: 0-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4e52af272cdf9865a2ad6db96436bb16
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800804_98_177_1
+      url: https://www.nb.no/items/4e52af272cdf9865a2ad6db96436bb16?page=6
+      issued: 1980-08-04
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-08-04, side 7, bekrefter Aalesunds FK–Skarbøvik 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-08-10-stjordals-blink-aalesunds-fk
+    date: 1980-08-10
+    season: 1980
+    opponent: Stjørdals Blink
+    opponentClubId: stjordals-blink
+    competition: andredivisjon
+    homeAway: away
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: cf4f7cfa60ca40621673dac1ba032b46
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800811_98_183_1
+      url: https://www.nb.no/items/cf4f7cfa60ca40621673dac1ba032b46?page=7
+      issued: 1980-08-11
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-08-11, side 8, bekrefter Stjørdals Blink–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-08-16-aalesunds-fk-ranheim
+    date: 1980-08-16
+    season: 1980
+    opponent: Ranheim
+    opponentClubId: ranheim
+    competition: andredivisjon
+    homeAway: home
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 522a20d1e53dbb1b2f822aa439838bc2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800818_98_189_1
+      url: https://www.nb.no/items/522a20d1e53dbb1b2f822aa439838bc2?page=7
+      issued: 1980-08-18
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-08-18, side 8, bekrefter Aalesunds FK–Ranheim 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-08-24-sandane-aalesunds-fk
+    date: 1980-08-24
+    season: 1980
+    opponent: Sandane
+    opponentClubId: sandane
+    competition: andredivisjon
+    homeAway: away
+    score: 0-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 1a3434e544feaa03773234e3926d8584
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800825_98_195_1
+      url: https://www.nb.no/items/1a3434e544feaa03773234e3926d8584?page=10
+      issued: 1980-08-25
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-08-25, side 11, bekrefter Sandane–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-08-31-aalesunds-fk-neset
+    date: 1980-08-31
+    season: 1980
+    opponent: Neset
+    opponentClubId: neset
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 829b2608af6f85c841613a968963ccc0
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800901_98_201_1
+      url: https://www.nb.no/items/829b2608af6f85c841613a968963ccc0?page=7
+      issued: 1980-09-01
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-09-01, side 8, bekrefter Aalesunds FK–Neset 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-09-07-henning-aalesunds-fk
+    date: 1980-09-07
+    season: 1980
+    opponent: Henning
+    opponentClubId: henning
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 07949142609eb37d4ca0b4773d634c40
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800908_98_207_1
+      url: https://www.nb.no/items/07949142609eb37d4ca0b4773d634c40?page=8
+      issued: 1980-09-08
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-09-08, side 9, bekrefter Henning–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-09-13-bergsoy-aalesunds-fk
+    date: 1980-09-13
+    season: 1980
+    opponent: Bergsøy
+    opponentClubId: bergsoy
+    competition: andredivisjon
+    homeAway: away
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: adf0d28024ecbf92f20ba17924bb71f6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800915_98_213_1
+      url: https://www.nb.no/items/adf0d28024ecbf92f20ba17924bb71f6?page=7
+      issued: 1980-09-15
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-09-15, side 8, bekrefter Bergsøy–Aalesunds FK 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-09-20-aalesunds-fk-clausenengen
+    date: 1980-09-20
+    season: 1980
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: andredivisjon
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8234e99ee98f5b2f68d9b01ffff455c3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800922_98_219_1
+      url: https://www.nb.no/items/8234e99ee98f5b2f68d9b01ffff455c3?page=6
+      issued: 1980-09-22
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-09-22, side 7, bekrefter Aalesunds FK–Clausenengen 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-09-28-tornado-aalesunds-fk
+    date: 1980-09-28
+    season: 1980
+    opponent: Tornado
+    opponentClubId: tornado
+    competition: andredivisjon
+    homeAway: away
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: cb89f8403d9727cc4f781f4d137f12f4
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800929_98_225_1
+      url: https://www.nb.no/items/cb89f8403d9727cc4f781f4d137f12f4?page=7
+      issued: 1980-09-29
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+        - venueId
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-09-29, side 8, bekrefter Tornado–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-10-05-aalesunds-fk-sverre
+    date: 1980-10-05
+    season: 1980
+    opponent: Sverre
+    opponentClubId: sverre
+    competition: andredivisjon
+    homeAway: home
+    score: 6-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ce11092db4efbb88d9722d2667a7a077
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19801006_98_231_1
+      url: https://www.nb.no/items/ce11092db4efbb88d9722d2667a7a077?page=6
+      issued: 1980-10-06
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-10-06, side 7, bekrefter Aalesunds FK–Sverre 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1980-10-12-orsta-aalesunds-fk
+    date: 1980-10-12
+    season: 1980
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: andredivisjon
+    homeAway: away
+    score: 2-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e9c767285e7aec6cf7b5a69db0edb786
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19801013_98_237_1
+      url: https://www.nb.no/items/e9c767285e7aec6cf7b5a69db0edb786?page=8
+      issued: 1980-10-13
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1980-10-13, side 9, bekrefter Ørsta–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-05-03-bryn-aalesunds-fk
     date: 1981-05-03
     season: 1981
@@ -53849,7 +54956,7 @@ entries:
     opponentClubId: hodd
     competition: nm
     homeAway: away
-    score: 2-0
+    score: 0-0
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
@@ -55010,7 +56117,7 @@ entries:
     opponentClubId: tromsdalen
     competition: andredivisjon
     homeAway: away
-    score: 4-1
+    score: 3-1
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
@@ -63601,7 +64708,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -63852,7 +64959,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -64154,7 +65261,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -66363,7 +67470,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -66666,7 +67773,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -66920,7 +68027,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -67468,7 +68575,7 @@ entries:
     conflictCandidate: false
     lineup: false
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -68873,7 +69980,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -68971,7 +70078,7 @@ entries:
     conflictCandidate: false
     lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -69024,7 +70131,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
@@ -69125,7 +70232,7 @@ entries:
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete

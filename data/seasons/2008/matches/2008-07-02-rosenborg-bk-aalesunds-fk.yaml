@@ -36,6 +36,36 @@ events:
     type: goal
     team: home
     player: Steffen Iversen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Abdou Razack Traore
+    playerOff: Didier Ya Konan
+  - minute: 87
+    type: substitution
+    team: home
+    player: Andreas Nordvik
+    playerOff: Roar Strand
+  - minute: 89
+    type: substitution
+    team: home
+    player: Jo Sondre Aas
+    playerOff: Yssouf Koné
+  - minute: 23
+    type: substitution
+    team: away
+    player: Diego Silva
+    playerOff: Erlend Holm
+  - minute: 68
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Trond Fredriksen
+  - minute: 77
+    type: substitution
+    team: away
+    player: Razak Pimpong
+    playerOff: Alexander Mathisen
 lineups:
   home:
     formation: 4-4-2
@@ -108,6 +138,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-07-03, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/258654/aalesund-rosenborg
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []
