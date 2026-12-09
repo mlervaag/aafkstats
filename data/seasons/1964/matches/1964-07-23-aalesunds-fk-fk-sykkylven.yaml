@@ -1,0 +1,77 @@
+id: 1964-07-23-aalesunds-fk-fk-sykkylven
+date: 1964-07-23
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: fk-sykkylven
+  score: 2
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Øyvind Haagensen
+events:
+  - type: goal
+    team: away
+    player: Magnar Aursnes
+  - type: goal
+    team: away
+    player: Oddbjørn Ramstad
+  - type: goal
+    team: home
+    player: John Johnsen
+  - type: goal
+    team: home
+    player: Oskar Pedersen
+  - type: goal
+    team: home
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4b216e8bd63234b8a2c8d4fe4dee0c36?page=7
+    date: 1964-07-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b216e8bd63234b8a2c8d4fe4dee0c36?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 24.7.1964 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 3–2 over Sykkylven på Aksla «i går», torsdag 23. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b216e8bd63234b8a2c8d4fe4dee0c36?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-07-24, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Sykkylven 3—2» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

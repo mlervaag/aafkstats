@@ -224,7 +224,7 @@ describe("newspaper enrichment status", () => {
     // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
     // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
-    // gjelder de sju privatkampene og to NM-kampene fra 1964 som ble lest senere. VRF–AaFK
+    // gjelder de ti privatkampene og to NM-kampene fra 1964 som ble lest senere. VRF–AaFK
     // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni.
     const lestILesefil = new Set([
       "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
@@ -235,9 +235,10 @@ describe("newspaper enrichment status", () => {
       "1964-03-22-spjelkavik-aalesunds-fk", "1964-04-04-aalesunds-fk-spjelkavik", "1964-04-07-valder-aalesunds-fk",
       "1964-04-11-aalesunds-fk-skarbovik", "1964-04-18-aalesunds-fk-velledalen-ringen", "1964-04-25-molde-fk-aalesunds-fk",
       "1964-06-06-velledalen-ringen-aalesunds-fk", "1964-06-28-aalesunds-fk-zeljeznicar", "1964-07-01-aalesunds-fk-rollon",
+      "1964-07-18-fk-sykkylven-aalesunds-fk", "1964-07-23-aalesunds-fk-fk-sykkylven", "1964-07-25-aalesunds-fk-arstad-il",
     ]);
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(23).fill("complete"));
+      .toEqual(Array(26).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
       && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
 

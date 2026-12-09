@@ -50,14 +50,14 @@ describe("Avisartikler i webarkivet", () => {
     // Sunnmørsposten, og Hødd-kampen også med referatet i Tidens Krav. Lesingen av 1993
     // lenket tretten referater som manglet, sju av dem til kamper som ikke hadde noe referat
     // fra før. De fem seriekampene fra 1957 kom til med referatet i Sunnmørsposten, og de sju
-    // fra 1958, de åtte fra 1963 og de seks fra 1964 på samme måte. De sju privatkampene og to
+    // fra 1958, de åtte fra 1963 og de seks fra 1964 på samme måte. De ti privatkampene og to
     // NM-kampene fra 1964 kom til med referatet, og VRF–AaFK 19.4.1964, som ikke ble spilt,
     // ble slettet med sin artikkel. Lesingen av Tidens Krav 1965–1967 og
     // 1972–1979 lenket 32 referater som manglet, tretten av dem til kamper som ikke hadde noe
     // referat fra før. Faksimilen av Sunnmørsposten 1999 ga atten referater til, og tretten av
     // kampene hadde ingen artikkel fra før.
-    expect(articles).toHaveLength(1384);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1250);
+    expect(articles).toHaveLength(1387);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1253);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

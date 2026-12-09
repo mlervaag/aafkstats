@@ -8,7 +8,7 @@
 # i den rekkefølgen referatet har målene. Laguttaket står bare der referatet har det.
 #
 # Kampene er seks seriekamper fra 3. divisjon Møre 1964 som manglet i arkivet eller sto på
-# feil dato (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»). Sju privatkamper og
+# feil dato (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»). Ti privatkamper og
 # to NM-kamper er lest fordi medlemsbladet for 1965 (s. 16) fører dem uten dato.
 #
 # Føres inn i kampfilene med:
@@ -44,6 +44,8 @@ names:
   Kornberg: Arthur Kornberg
   Klausen: Arnulf Klausen
   Jansen: Odd Inge Jansen
+  # Referatet 24.7 s. 8 skriver både «Oscar Pedersen» og «Oskar Pedersen».
+  Oscar Pedersen: Oskar Pedersen
 readings:
   - matchId: 1964-05-16-herd-aalesunds-fk
     issueId: "c6a478732909ef5bce6469c22f752505"
@@ -320,3 +322,66 @@ readings:
     note: >-
       NM 2. runde. Målet kom i 18. minutt av 2. omgang. Referatet nevner ÅFK-spillere, men gir ikke
       hele laguttaket.
+  - matchId: 1964-07-18-fk-sykkylven-aalesunds-fk
+    issueId: "1572fbc85dc3207d5cdd35613ad8e454"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640720_82_166_1
+    issued: 1964-07-20
+    page: 3
+    printed: { home: 3, away: 5 }
+    halfTime: { home: 1, away: 3 }
+    referee: Øyvind Haagensen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away, player: John Johnsen }
+      - { type: goal, team: away, player: John Johnsen }
+      - { type: goal, team: away, player: Bugge Aarøe }
+      - { type: goal, team: home, player: Arne Jostein Lyshol }
+      - { type: goal, team: away, player: Bugge Aarøe }
+      - { type: own_goal, team: away }
+      - { type: goal, team: home, player: Magnar Aursnes }
+      - { type: goal, team: home, player: Magnar Aursnes }
+    note: >-
+      ÅFKs tre første mål kom de første 20 minuttene, uten minutt for hvert. Pausen følger av at det
+      ble to mål på hvert lag i 2. omgang. Selvmålet ga 5–1, men spilleren er ikke nevnt. Referatet
+      skriver «Øivind». Ingen laguttak, bane eller tilskuertall.
+  - matchId: 1964-07-23-aalesunds-fk-fk-sykkylven
+    issueId: "4b216e8bd63234b8a2c8d4fe4dee0c36"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640724_82_170_1
+    issued: 1964-07-24
+    page: 8
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla
+    referee: Øyvind Haagensen
+    events:
+      - { type: goal, team: away, player: Magnar Aursnes }
+      - { type: goal, team: away, player: Oddbjørn Ramstad }
+      - { type: goal, team: home, player: John Johnsen }
+      - { type: goal, team: home, player: Oscar Pedersen }
+      - { type: goal, team: home, player: Arne Finsnes }
+    note: >-
+      Referatet nevner målene i 1. omgang uten rekkefølge og uten minutt. Utligningen og seiersmålet
+      kom i siste kvarter. Referatet skriver «Øivind» og nevner ikke klubben. Ingen laguttak eller
+      tilskuertall.
+  - matchId: 1964-07-25-aalesunds-fk-arstad-il
+    issueId: "ae026d1112000e57f2e1f5326febdf79"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640727_82_172_1
+    issued: 1964-07-27
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde FK
+    events:
+      - { minute: 4, type: goal, team: home, player: John Johnsen }
+    lineups:
+      - team: home
+        starters: [Sigurd Tafjord, Kjell Dypvik, Oddmund Pedersen, Harald Johansen, Johan Pedersen, Einar With, Arnfinn Michaelsen, Arne Finsnes, Oskar Pedersen, John Johnsen, Gunnar Stakkeng]
+        substitutes: []
+      - team: away
+        starters: [Svein Solberg, Jan Martens Meyer, Olav Andersen, Nils Eide, Knut Kaalaas, Per Helge Woldseth, Arild Clausen, Steinar Knudsen, Erling Madsen, Rolf Simonsen, Cato Ellingsen jr.]
+        substitutes: []
+    note: >-
+      Laguttaket har «Harald Johansen», men referatet nevner Bror Johansen i forsvaret. Laguttaket
+      står som avisa trykker det. Oskar Pedersen la opp målet. Ingen tilskuertall.
