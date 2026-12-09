@@ -16,4 +16,54 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1999-05-05-hodd-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 6. mai 1999 s. 28, lest i faksimile, gir «2–0 EEO (0–0 ord. tid)», med
+      begge Hødd-målene i ekstraomgangene: selvmål i 105. og Georg Aursnes i 107. minutt. Arkivet
+      fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime, men har 2–0
+      som score og 0–0 i ekstraomgangene fra rsssf, som bare oppgir sluttresultatet. Kampen rettes
+      til 0–0 og 2–0 i ekstraomgangene; sluttresultatet 2–0 står.
+    sources:
+      - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
+        page: "28"
+  - entity: match
+    id: 1999-05-05-hodd-aalesunds-fk
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Sunnmørsposten 6. mai 1999 s. 28, lest i faksimile, gir «2–0 EEO (0–0 ord. tid)», med
+      begge Hødd-målene i ekstraomgangene: selvmål i 105. og Georg Aursnes i 107. minutt. Arkivet
+      fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime, men har 2–0
+      som score og 0–0 i ekstraomgangene fra rsssf, som bare oppgir sluttresultatet. Kampen rettes
+      til 0–0 og 2–0 i ekstraomgangene; sluttresultatet 2–0 står.
+    sources:
+      - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
+        page: "28"
+  - entity: match
+    id: 1999-05-05-hodd-aalesunds-fk
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sier at stillingen etter ordinær tid er ukjent. Sunnmørsposten 6. mai 1999 s. 28,
+      lest i faksimile, gir «0–0 ord. tid», så merknaden skrives om til å si at Hødd vant
+      ekstraomgangene 2–0.
+    sources:
+      - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
+        page: "28"
+  - entity: match
+    id: 1999-10-10-tromsdalen-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 11. oktober 1999 s. 19, lest i faksimile, gir «4-1 e.e.o., 3-1 ordinær tid»,
+      og målrekka har Georg Jensens mål for Tromsdalen i 119. minutt. Arkivet fører stillingen
+      etter ordinær tid i score og det som kom i tillegg i extraTime, men har 4–1 som score og
+      ingen extraTime fra turneringssiden, som bare oppgir sluttresultatet. Kampen rettes til 3–1
+      og 1–0 i ekstraomgangene; sluttresultatet 4–1 står.
+    sources:
+      - sourceId: sunnmorsposten-19991011-f15e67f870779fca91d9610ad4503a45
+        page: "19"
