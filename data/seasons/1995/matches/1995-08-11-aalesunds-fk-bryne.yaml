@@ -15,8 +15,47 @@ away:
   clubId: bryne
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 642
+referee: Stig Rune Krokdal
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Asle Andersen
+  - minute: 63
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 65
+    type: substitution
+    team: home
+    player: Marius Liavåg
+    playerOff: Roy Magne Sunde
+  - minute: 84
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Arnt Vidar Fiskerstrand
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Pål Stadsnes
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Christian Busæt
+      - Roy Magne Sunde
+      - Ola Engvik
+      - Erling Ytterland
+      - Arnt Vidar Fiskerstrand
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Marius Liavåg
+      - Erik Birkevold
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e50434b22f8c3dd5940b233a2c921e0b?page=22
@@ -45,13 +84,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99090"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e50434b22f8c3dd5940b233a2c921e0b?page=22
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-08-12, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19950812-e50434b22f8c3dd5940b233a2c921e0b
     page: "23"
@@ -63,6 +102,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 642
-referee: Stig Rune Krokdal
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99090"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

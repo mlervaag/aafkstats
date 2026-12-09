@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 5
   halfTimeScore: null
+venueId: pors-stadion
 neutralVenue: false
 attendance: 654
 referee: Frank Vik
@@ -127,6 +128,12 @@ providers:
     fields:
       - referee
     note: Lest i faksimile av Varden 2006-11-06, side 42, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om dommerens navn. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11f1b112a1b1e9c0d6529cf4e1011500?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2006-11-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

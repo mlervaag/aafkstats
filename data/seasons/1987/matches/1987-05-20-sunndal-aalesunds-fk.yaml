@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: sande-stadion
 neutralVenue: false
 attendance: 700
 referee: Stig Eriksen
@@ -64,6 +65,12 @@ providers:
     retrievedAt: 2026-12-08
     fields:
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-05-21, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c2836732303d97e4b6bd176637b190df?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1987-05-21, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19870521-c2836732303d97e4b6bd176637b190df

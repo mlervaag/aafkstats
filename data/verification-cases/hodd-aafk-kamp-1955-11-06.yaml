@@ -1,5 +1,5 @@
 id: hodd-aafk-kamp-1955-11-06
-status: open
+status: resolved
 category: match
 claim: AaFK vant 2–1 borte mot Hødd 6. november 1955.
 question: Spilte AaFK borte mot Hødd 6. november 1955 og vant 2–1?
@@ -12,7 +12,7 @@ instructions:
   - Les sportssiden i Sunnmørsposten 7. november 1955, side 2.
   - Kontroller hvem som spilte, hvor kampen gikk og hva den endte med.
   - Se om avisen sier hvilken turnering kampen gjaldt.
-target: { type: match, id: 1955-11-06-hodd-aalesunds-fk, field: score }
+target: { type: match, id: 1955-11-06-aalesunds-fk-aksla, field: score }
 sources:
   - { sourceId: sunnmorsposten-19551107-0618e8ea83cbc8b5739f892f5d280755, page: "2", role: supports, note: Arkivets eneste kilde. Bare OCR-teksten er brukt. }
   - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "14", role: contradicts, note: "50-årsoversikten har Hødd tre ganger i 1955: 2–0 hjemme, 1–4 borte og 0–4 borte i serien." }
@@ -20,3 +20,7 @@ searchHint: Sunnmørsposten etter 1935 kan bare leses fra norske nett. Vikeblade
 estimatedMinutes: 10
 priority: 50
 publishedAt: 2026-12-07
+resolution:
+  answer: no
+  reason: Sunnmørsposten 7.11.1955 s. 2, lest i faksimile, har ingen kamp mellom Hødd og AaFK. ÅFK slo Aksla 2–1 i finalen i Vikingkameratenes jubileumsturnering på Nørve 6. november. Kampen er ført som 1955-11-06-aalesunds-fk-aksla, og den feilførte seriekampen er fjernet.
+  resolvedAt: 2026-12-09

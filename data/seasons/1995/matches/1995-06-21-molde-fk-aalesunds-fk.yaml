@@ -16,7 +16,80 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 1481
+referee: Frode Kvam
+events:
+  - minute: 11
+    type: goal
+    team: home
+    player: Ole Gunnar Solskjær
+  - minute: 33
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 35
+    type: goal
+    team: home
+    player: Ole Gunnar Solskjær
+  - minute: 63
+    type: substitution
+    team: home
+    player: Tarje N. Jacobsen
+    playerOff: Bjarte Skuseth
+  - minute: 67
+    type: substitution
+    team: away
+    player: Kai Birger Myrold
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 82
+    type: substitution
+    team: home
+    player: Ole E. Stavrum
+    playerOff: Arild Stavrum
+  - minute: 82
+    type: substitution
+    team: away
+    player: Ola Engvik
+    playerOff: Pål Stadsnes
+  - minute: 83
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Rune Sunde
+lineups:
+  home:
+    starters:
+      - Morten Bakke
+      - Trond Andersen
+      - Flaco
+      - Sindre Rekdal
+      - Knut A. Fostervold
+      - Daniel Berg Hestad
+      - Petter Rudi
+      - Bjarte Skuseth
+      - Arild Stavrum
+      - Ole Gunnar Solskjær
+      - Ole Bjørn Sundgot
+    subs:
+      - Tarje N. Jacobsen
+      - Ole E. Stavrum
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Kai Birger Myrold
+      - Ola Engvik
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1bf990481218bd116b80ff86bd403a66?page=22
@@ -42,16 +115,23 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1995-cup-1995-06-21-molde-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1bf990481218bd116b80ff86bd403a66?page=22
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1995-06-22, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1995
     page: "20"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19950622-1bf990481218bd116b80ff86bd403a66
     page: "23"
@@ -61,4 +141,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1481
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1995-cup-1995-06-21-molde-aalesunds-fk
+manual: []

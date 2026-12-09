@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: krohnsminde
 neutralVenue: false
 attendance: 291
 referee: Morten Høgberg
@@ -108,6 +109,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Bergensavisen 2006-07-06, side 28, som tredje kilde der RSSSF og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5514d8bdce983e710028bd0c286393b1?page=23
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2006-07-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2006
     page: "19"

@@ -15,8 +15,54 @@ away:
   clubId: sogndal
   score: 2
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 700
+referee: Jarle Nilsen
+events:
+  - minute: 42
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 64
+    type: substitution
+    team: home
+    player: Kai Birger Myrold
+    playerOff: Pål Stadsnes
+  - minute: 69
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 75
+    type: penalty_goal
+    team: away
+    player: Ole Hjelmhaug
+  - minute: 83
+    type: goal
+    team: away
+    player: Eirik Bakke
+  - minute: 85
+    type: substitution
+    team: home
+    player: Roy Magne Sunde
+    playerOff: Erik Birkevold
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Birkevold
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Christian Busæt
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Johnny Vattøy
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Roy Magne Sunde
+      - Kai Birger Myrold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/409badd0597778b6e314107467738046?page=16
@@ -44,13 +90,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99096"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/409badd0597778b6e314107467738046?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-08-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19950821-409badd0597778b6e314107467738046
     page: "17"
@@ -61,5 +108,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 700
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99096"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
