@@ -1,0 +1,56 @@
+id: 1971-09-19-aalesunds-fk-skeid
+date: 1971-09-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: skeid
+  score: 4
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/74a7456bba25839d324cf54906ee82fd?page=17
+    date: 1971-09-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/74a7456bba25839d324cf54906ee82fd?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Arbeiderbladet 20.9.1971 s. 18 har eget referat datert Ålesund «søndag» som sier at Skeid vant 4–0 på Aksla, 19. september. Sunnmørsposten 20.9 og 21.9.1971 finnes ikke hos Nasjonalbiblioteket, så dagen er hentet herfra. Arbeiderbladet er åpen for alle. Ingen avistekst er lagret utover ordet i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/71d6859f6abcf00e1b25790b206bd1b7?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 20.9.1971 s. 7 har Aalesund–Skeid 0–4 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/74a7456bba25839d324cf54906ee82fd?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+    note: Lest i faksimile av Arbeiderbladet 1971-09-20, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

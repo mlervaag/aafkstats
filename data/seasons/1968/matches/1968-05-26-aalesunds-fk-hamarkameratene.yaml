@@ -17,7 +17,21 @@ away:
 neutralVenue: false
 attendance: 3000
 referee: Odd Kojen
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 42
+    type: goal
+    team: home
+    player: Olav Rebbestad
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Odd Arne Engvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2f6196b94e56518bd3cddb839fb9a193?page=2
@@ -49,6 +63,12 @@ providers:
       - away.halfTimeScore
       - attendance
       - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-05-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f6196b94e56518bd3cddb839fb9a193?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 1968-05-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
