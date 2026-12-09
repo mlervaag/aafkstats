@@ -10,13 +10,47 @@ competition:
 home:
   clubId: djerv-1919
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 1325
+referee: Terje Hauge
+events:
+  - minute: 70
+    type: goal
+    team: home
+    player: Joe Blochel
+  - minute: 73
+    type: substitution
+    team: away
+    player: Wegard Fladmark
+    playerOff: Jon Harjo
+  - minute: 78
+    type: substitution
+    team: away
+    player: Terje Johnsen
+    playerOff: Frode Myklebust
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Thomas Mala
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Erik Fosse
+      - Jon Harjo
+      - Frank Austdal
+      - Mark Quamina
+      - Arnt Vidar Fiskerstrand
+      - Rune Sunde
+      - Frode Myklebust
+    subs:
+      - Wegard Fladmark
+      - Terje Johnsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0d21a03339d2129ac950561309e21ac1?page=15
@@ -40,6 +74,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0d21a03339d2129ac950561309e21ac1?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-06-05, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900605-0d21a03339d2129ac950561309e21ac1
+    page: "16"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +99,3 @@ aliases:
   fotball-no: "99040"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900605-0d21a03339d2129ac950561309e21ac1
-    page: "16"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -10,13 +10,54 @@ competition:
 home:
   clubId: kfk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 679
+referee: Frode Kvam
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 55
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Roger Hauknes
+  - minute: 71
+    type: penalty_goal
+    team: away
+    player: Rune Sunde
+  - minute: 75
+    type: substitution
+    team: away
+    player: Jon Harjo
+    playerOff: Ingolf Røren
+  - minute: 83
+    type: goal
+    team: home
+    player: Geir Soleim
+lineups:
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Ingolf Røren
+      - Roger Hauknes
+      - Rune Sunde
+      - Frode Myklebust
+      - Ernie Rekdal
+    subs:
+      - Jon Harjo
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/55ce406c3ba4fe022bd30737c54d3454?page=14
@@ -40,6 +81,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/55ce406c3ba4fe022bd30737c54d3454?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-10-01, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19901001-55ce406c3ba4fe022bd30737c54d3454
+    page: "15"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +105,3 @@ aliases:
   fotball-no: "99130"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19901001-55ce406c3ba4fe022bd30737c54d3454
-    page: "15"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

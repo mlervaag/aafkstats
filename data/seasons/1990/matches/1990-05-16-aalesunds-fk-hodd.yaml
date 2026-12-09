@@ -10,16 +10,85 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 4500
+referee: Einar Halle
+events:
+  - minute: 32
+    type: goal
+    team: home
+    player: Ingolf Røren
+  - minute: 46
+    type: substitution
+    team: away
+    player: Einar Magne Skeide
+    playerOff: Per Ivar Roald
+  - minute: 49
+    type: goal
+    team: home
+    player: Mark Quamina
+  - minute: 68
+    type: substitution
+    team: away
+    player: Tor Arild Haddal
+    playerOff: Oddvin Kragset
+  - minute: 77
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 87
+    type: goal
+    team: away
+    player: Ole Bjørn Sundgot
+  - minute: 90
+    type: substitution
+    team: home
+    player: Wegard Fladmark
+    playerOff: Jon Harjo
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Jon Harjo
+      - Roger Hauknes
+      - Mark Quamina
+      - Frank Austdal
+      - Ingolf Røren
+      - Rune Sunde
+    subs:
+      - Wegard Fladmark
+  away:
+    starters:
+      - Bård Ringstad
+      - Egil Ulfstein
+      - Geir Sundal
+      - Einar Pieroth
+      - Thor Hasund
+      - Oddvin Kragset
+      - Geir Holstad
+      - Frank Otto Meinseth
+      - Per Ivar Roald
+      - Ole Bjørn Sundgot
+      - Geir Hasund
+    subs:
+      - Tor Arild Haddal
+      - Einar Magne Skeide
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=0
+    date: 1990-05-18
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=16
     date: 1990-05-18
 providers:
   - providerId: fotball-no
@@ -40,6 +109,26 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-05-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900518-31cdb0cb3e2156a0b261a493c9e7d696
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +136,3 @@ aliases:
   fotball-no: "99023"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900518-31cdb0cb3e2156a0b261a493c9e7d696
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -10,13 +10,59 @@ competition:
 home:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 920
+referee: Lars Kåre Rogne
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Einar Magne Skeide
+  - minute: 14
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 22
+    type: goal
+    team: away
+    player: Ingolf Røren
+  - minute: 29
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 50
+    type: substitution
+    team: away
+    player: Roger Hauknes
+    playerOff: Frank Austdal
+  - minute: 83
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Ingolf Røren
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Jon Harjo
+      - Frank Austdal
+      - Mark Quamina
+      - Ingolf Røren
+      - Rune Sunde
+      - Frode Myklebust
+    subs:
+      - Roger Hauknes
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3a44a75d4f17f237ec4163e7cb7b8f98?page=12
@@ -39,19 +85,35 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1990-cup-1990-07-01-hodd-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3a44a75d4f17f237ec4163e7cb7b8f98?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-07-02, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1990
     page: "17"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19900702-3a44a75d4f17f237ec4163e7cb7b8f98
     page: "13"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1990-cup-1990-07-01-hodd-aalesunds-fk
+manual: []
