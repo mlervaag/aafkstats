@@ -1,0 +1,77 @@
+id: 1970-08-23-steinkjer-aalesunds-fk
+date: 1970-08-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: steinkjer
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: guldbergaunet-stadion
+neutralVenue: false
+referee: Odd Løseth
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3b781e6e6084d7cf260cc6cab75be7f6?page=1
+    date: 1970-08-24
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/9d37f7d722970e03e22e640b78bff4d0?page=12
+    date: 1970-08-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b781e6e6084d7cf260cc6cab75be7f6?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 24.8.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet omtaler «gårsdagens» oppgjør på Guldbergaunet i Steinkjer, søndag 23. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d37f7d722970e03e22e640b78bff4d0?page=12
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 24.8.1970 s. 13 og 14 har eget referat datert Steinkjer «søndag», og s. 16 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b4477ba37254dfb603f0b17158461c48?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 24.8.1970 s. 2 har Steinkjer–Aalesund 0–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b781e6e6084d7cf260cc6cab75be7f6?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1970-08-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d37f7d722970e03e22e640b78bff4d0?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-08-24, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b781e6e6084d7cf260cc6cab75be7f6?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1970-08-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

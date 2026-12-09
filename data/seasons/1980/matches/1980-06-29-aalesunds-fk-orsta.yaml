@@ -1,0 +1,80 @@
+id: 1980-06-29-aalesunds-fk-orsta
+date: 1980-06-29
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: orsta
+  score: 3
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1200
+referee: Arne Thrana
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Paul Arne Håskjold
+  - minute: 31
+    type: own_goal
+    team: home
+    player: Karl Alsaker
+  - minute: 48
+    type: goal
+    team: away
+    player: Steinar Skodje
+  - minute: 71
+    type: penalty_goal
+    team: away
+    player: Stein Aam
+  - minute: 82
+    type: goal
+    team: home
+    player: Roger Holand
+  - minute: 85
+    type: goal
+    team: home
+    player: Odd-Egil Nøstdahl
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8ff7c988f3121cea2f93d12f87db346b?page=6
+    date: 1980-06-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8ff7c988f3121cea2f93d12f87db346b?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 30.6.1980 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Ørsta 3–3 sier at kampen ble spilt «i går», søndag 29. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8ff7c988f3121cea2f93d12f87db346b?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-06-30, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

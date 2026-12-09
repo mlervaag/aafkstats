@@ -1,0 +1,33 @@
+id: 1930-08-17-aalesunds-fk-skeid
+date: 1930-08-17
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1930
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 7
+away:
+  clubId: skeid
+  score: 0
+venueId: norvebana
+attendance: 1718
+externalReports:
+  - publisher: Sunnmørsposten
+    date: 1930-08-18
+    url: https://www.nb.no/items/9f3ae0683908845fc9a98f8e82b146e7?page=4
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f3ae0683908845fc9a98f8e82b146e7?page=4
+    retrievedAt: 2026-12-09
+    fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, venueId]
+sources:
+  - { sourceId: sunnmorsposten-19300818-9f3ae0683908845fc9a98f8e82b146e7, page: "5", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, venueId], note: Samtidig kampreferat kontrollert i faksimilen. }
+  - { sourceId: nff-arbok-1930, page: "85 (NB-visning)", fields: [competition.id, competition.round, home.score, away.score] }
+  - { sourceId: nff-arbok-1930, page: "44–46", fields: [attendance], note: NFFs kampregnskap oppgir antall betalende tilskuere. }
+  - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86", fields: [home.score, away.score] }
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10", fields: [home.score, away.score] }
+confidence: confirmed

@@ -9,6 +9,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
+| 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
@@ -174,6 +175,42 @@ Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere m
 `2007-04-15` Sandefjord (alle tre), `2007-05-16` Strømsgodset, `2007-05-28` Viking (Soma 80 eller 81,
 Pimpong 81 eller 83), `2007-09-02` Lyn (tre mål) og `2007-09-30` Tromsø (tre mål). Slike
 forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde avgjør.
+
+### 1980
+
+Arkivet hadde én seriekamp fra 3. divisjon avdeling E 1980, CFK–AaFK 8. juni, datert fra
+Tidens Krav. De 21 andre er nå opprettet fra Sunnmørsposten, og resultatene er de samme som i
+spaltene i Tidens Krav. Datoen står med dagordet fra referatet i 17 av dem. I tre står dagen
+ellers i samme utgave: på forsiden (AaFK–Sandane 15. mai), i bildeteksten ved referatet
+(Ranheim–AaFK 10. mai) og i omtalen av runden på samme side (AaFK–Sverre 5. oktober).
+Referatet fra Henning–AaFK oppgir datoen, 7. september. De 21 kampene og CFK–AaFK gir 11-6-5
+og 44–28, som sluttabellen. Ingen kamp er holdt tilbake.
+
+Få referater har faktaboks, og ingen gir laguttak. Innbytterne står derfor bare i lesingens
+`note`. Kortene står uten minutt og er bare i lesefila, og det samme gjelder utvisningen av
+AaFK-trener Eriksen mot Neset 18. mai. Stan Williams' brente straffe mot Skarbøvik 27. april
+står med minutt i kampfila.
+
+- Fire kamper har mål uten minutt: Ranheim–AaFK 10. mai (begge), AaFK–Sandane 15. mai (fire
+  av fem), Neset–AaFK 18. mai (to av tre) og AaFK–Sverre 5. oktober (Holands 1–1). Målene
+  står i den rekkefølgen referatet gir dem.
+- Fem referater teller minuttene fra pause, og 45 er lagt til: AaFK–Sandane 15. mai,
+  AaFK–Ranheim 16. august, Henning–AaFK 7. september, AaFK–Sverre 5. oktober og
+  Ørsta–AaFK 12. oktober.
+- To sjølmål står uten navn: Neset–AaFK 18. mai (en Neset-back) og AaFK–CFK 20. september.
+- `1980-09-13-bergsoy-aalesunds-fk`: siste mål står som «91 min.» og er ført slik.
+- 13 kamper har bare omtrentlige tilskuertall, og de er ikke ført. Blink–AaFK 10. august
+  står med «7–800».
+- Bortebanene Ranheim stadion, Vinnatrøa stadion (Neset), Elberg (Sverre), Sandane stadion
+  og Bergsøy stadion finnes ikke i arkivet. De står i lesingen og er ikke ført i kampfila. AaFK–Ranheim 16. august, Henning–AaFK og Ørsta–AaFK har ingen bane i
+  referatet.
+- Henning–AaFK og Bergsøy–AaFK har ingen dommer i referatet.
+- Navn: dommer Thorbjørn Aas fra Brage er trykt Torbjørn 10. august, og begge står som
+  trykt. Dommeren mot Sverre 5. oktober står bare som Aspehaug, Frei, og fornavnene er fra
+  boksen 14. juni. Åsmund Godø står uten klubb 27. april og med Valder 1. juni og
+  12. oktober. «Kallen» Johannessen står med kallenavnet. Den innbyttede guttespilleren
+  «Erik Foss» 5. oktober kan være Erik Fosse, som står i arkivet fra 1983, men er ført som
+  trykt.
 
 ### 1981
 
@@ -770,11 +807,11 @@ poeng. Kvalifiseringen endte 3–1 hjemme og 1–4 etter ekstraomganger borte, 4
 Tromsdalen rykket opp, slik sesongfila sier.
 
 - `1999-05-05-hodd-aalesunds-fk` (NM): boksen har «2–0 EEO (0–0 ord. tid)», uten pause. Arkivet
-  har resultatet 2–0 og ekstraomgangene 0–0. Etter regelen fra 1990 skal resultatet være 0–0 og
-  ekstraomgangene 2–0. Fila er ikke rettet. Referatet står på side 28, mens arkivets lenke viser
+  hadde resultatet 2–0 og ekstraomgangene 0–0. Rettet til 0–0 og ekstraomgangene 2–0 med
+  unntakene fra #422. Referatet står på side 28, mens arkivets lenke viser
   til side 27.
 - `1999-10-10-tromsdalen-aalesunds-fk`: boksen har «4–1 e.e.o., 3–1 ordinær tid». Arkivet har
-  4–1 uten ekstraomganger, og skulle hatt 3–1 og ekstraomgangene 1–0. Fila er ikke rettet. Banen
+  hadde 4–1 uten ekstraomganger. Rettet til 3–1 og ekstraomgangene 1–0 med unntaket fra #422. Banen
   «Tromsdalen kunstgress» er ikke ført, fordi kampfila sier at banen er utelatt med vilje, mens
   `tuil-arena.yaml` sier at banen het Tromsdalen kunstgress til april 2010. Det må avgjøres før
   kampen får bane. Selvmålet i 74. minutt har ikke navn.
@@ -1006,7 +1043,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1981–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
@@ -1020,6 +1057,21 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).
 4. NFFs årbøker der den innloggede tilgangen åpner årganger som ikke var lesbare før.
+5. Laguttak 2000–2004 (kartlagt 9. desember 2026). Banene som Sunnmørsposten trykte for
+   2000–2003, er nå koblet til kampfilene, og alle sesongene har dommer, pause og målscorere
+   unntatt de to kampene fra 2002 som ikke er funnet. Det som mangler, er laguttak:
+   - Alle 23 kampene i 2000. Sunnmørsposten har ingen laguttak det året, så de må leses i
+     motstandernes aviser: Adresseavisen (Tiller, Rosenborg 2, Orkla), Romsdals Budstikke
+     (Molde 2, Træff), Driva (Sunndal), Tidens Krav (Clausenengen), Fjordenes Tidende
+     (Tornado), Strandbuen (Stranda), Vikebladet og andre lokalaviser på Sunnmøre (Dahle,
+     Skarbøvik, Spjelkavik). For hjemmekampene er motstanderens avis eneste mulighet.
+   - Raufoss–AaFK og Ørn-Horten–AaFK 2001 (Oppland Arbeiderblad og Gjengangeren).
+   - AaFK–Hødd 2002 (Vikebladet Vestposten), Velledalen/Ringen–AaFK og Åsane–AaFK 2002
+     (Sykkylvsbladet og Bergens Tidende, som også mangler alt annet enn resultatet), og AaFKs
+     lag i begge Haugesund-kampene 2002 (Haugesunds Avis).
+   - Hødd–AaFK og AaFK–Tromsdalen 2004 (Vikebladet Vestposten og Nordlys).
+   - Bane mangler for Molde 2–AaFK 2000 («Molde Stadion», kan være Aker stadion eller en
+     sidebane) og Tromsdalen–AaFK 2001 (boksen har ingen bane).
 
 Alt leses for hånd i NBs viser, én kamp eller utgave om gangen, etter at formålet er bekreftet
 for utgaven. Bare fakta føres. Ingen avistekst, OCR eller bilder lagres.

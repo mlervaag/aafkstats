@@ -32,6 +32,26 @@ events:
     type: goal
     team: home
     player: Jan-Derek Sørensen
+  - minute: 71
+    type: substitution
+    team: home
+    player: Anders Konradsen
+    playerOff: Jan-Derek Sørensen
+  - minute: 29
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Ville Jalasto
+  - minute: 46
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Diego Silva
+  - minute: 61
+    type: substitution
+    team: away
+    player: Khari Stephenson
+    playerOff: Trond Fredriksen
 lineups:
   home:
     formation: 4-3-3
@@ -104,6 +124,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-05-22, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/267412/aalesund-bodoglimt
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

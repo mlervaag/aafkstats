@@ -29,8 +29,8 @@ describe("Avisartikler i webarkivet", () => {
     // i 1965 mistet samtidig et OCR-treff i Sunnmørsposten som gjaldt en annen kamp. Femten
     // seriekamper fra sesongene 1948–49 til 1950–51 kom til med referatet i Tidens Krav,
     // fjorten fra 3. divisjon 1977 og 1978 og fem fra 1980 og 1981. Sunnmørsposten ga elleve cupkamper
-    // og fire privatkamper fra 1960, de 18 manglende seriekampene fra 3. divisjon 1981, de 22
-    // seriekampene fra 3. divisjon 1984 og de 22 fra 2. divisjon 1988. Tre kamper der
+    // og fire privatkamper fra 1960, de 21 manglende seriekampene fra 3. divisjon 1980 og de 18
+    // fra 1981, de 22 seriekampene fra 3. divisjon 1984 og de 22 fra 2. divisjon 1988. Tre kamper der
     // Sunnmørsposten ikke har boksen, er lest i Bergens Arbeiderblad, Tidens Krav og Hamar
     // Arbeiderblad. Lesingen av 1991 lenket ni
     // referater som manglet, fire av dem til kamper som ikke hadde noe referat fra før.
@@ -50,24 +50,39 @@ describe("Avisartikler i webarkivet", () => {
     // Sunnmørsposten, og Hødd-kampen også med referatet i Tidens Krav. Lesingen av 1993
     // lenket tretten referater som manglet, sju av dem til kamper som ikke hadde noe referat
     // fra før. De fem seriekampene fra 1957 kom til med referatet i Sunnmørsposten, og de sju
-    // fra 1958, de åtte fra 1963 og de seks fra 1964 på samme måte. Lesingen av Tidens Krav 1965–1967 og
+    // fra 1958, de åtte fra 1963 og de seks fra 1964 på samme måte. De sju privatkampene og to
+    // NM-kampene fra 1964 kom til med referatet, og VRF–AaFK 19.4.1964, som ikke ble spilt,
+    // ble slettet med sin artikkel. Lesingen av Tidens Krav 1965–1967 og
     // 1972–1979 lenket 32 referater som manglet, tretten av dem til kamper som ikke hadde noe
     // referat fra før. Faksimilen av Sunnmørsposten 1999 ga atten referater til, og tretten av
-    // kampene hadde ingen artikkel fra før. Lesingen av Søndmørsposten og Sunnmørsposten
-    // 1917–1935 lenket 21 referater til, og lesingen av Romsdalsposten, Arbeiderbladet og
-    // Tidens Krav 1936–1947 lenket 15. 19 av kampene hadde ingen artikkel fra før. Sunnmørsposten
-    // 1936–1947, lest med innlogget tilgang, lenket 17 til, og Torp-kampen i 1936 fikk sin første.
-    expect(articles).toHaveLength(1429);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1262);
+    // kampene hadde ingen artikkel fra før. De 49 seriekampene fra 2. divisjon 1968–1971 kom til
+    // med referatet i Sunnmørsposten og 44 referater i åpne aviser: 30 i Arbeiderbladet, tre i
+    // Tidens Krav, fire i Oppland Arbeiderblad og sju i fem andre aviser.
+    // De åpne avisene 1917–1947 ga 36 nye artikler, der 19 kamper manglet en artikkel.
+    // Fire NM-kamper fra 1930–1931 kom til med hvert sitt kampreferat.
+    // Tre privatkamper fra juli 1964 kom til med hvert sitt kampreferat. AaFK–Stabæk og
+    // AaFK–Skeid 1971 kom til med referatene i Arbeiderbladet, og Stabæk-kampen også med
+    // referatet i Asker og Bærums Budstikke. Fire turneringskamper fra 1964 kom til med to
+    // referater hver: Sunnmørsposten og Romsdals Budstikke eller Sunnmøre Arbeideravis.
+    // Sunnmørsposten 1936–1947, lest med innlogget tilgang, lenket 17 referater til, og
+    // Torp-kampen i 1936 fikk sin første artikkel.
+    expect(articles).toHaveLength(1569);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1353);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
     // er også motstanderens aviser, med atten faktabokser fra kampene mot Bodø-klubbene,
     // Fredrikstad og Moss 1976–1997. Bergens Arbeiderblad, Hamar Arbeiderblad og Namdal Arbeiderblad
-    // har én boks hver, fra AaFK–Varegg 1982, AaFK–Ham-Kam 1990 og Namsos–AaFK 1986.
-    // For 1936–1947, da Sunnmørsposten bare kan leses med innlogget tilgang, står referatene også
-    // i Romsdalsposten, og ett i Arbeiderbladet: notisen om Reidulfs turné til Ålesund i 1946.
-    const publishers = ["Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis", "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad", "Romsdalsposten", "Arbeiderbladet"];
+    // har én boks hver, fra AaFK–Varegg 1982, AaFK–Ham-Kam 1990 og Namsos–AaFK 1986. De sju
+    // siste har referater fra seriekampene 1968–1971, der Sunnmørsposten mangler dagen eller
+    // minuttene, eller der referatet viser et avvik. Romsdals Budstikke og Sunnmøre Arbeideravis
+    // har egne referater fra turneringskampene i 1964, der Sunnmørsposten ikke nevner målscorerne.
+    const publishers = [
+      "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
+      "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
+      "Arbeiderbladet", "Oppland Arbeiderblad", "Indre Akershus Blad", "Asker og Bærums Budstikke", "Drammens Tidende",
+      "Glåmdalen", "Nationen", "Romsdalsposten", "Romsdals Budstikke", "Sunnmøre Arbeideravis",
+    ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
   });
@@ -81,7 +96,6 @@ describe("Avisartikler i webarkivet", () => {
   it("tar med faksimiler under avisas gamle navn, men ikke databaseoppslag", () => {
     const articles = getNewspaperArticles();
     const gamle = articles.filter((article) => article.publisher === "Søndmørsposten");
-    // De ni første, og elleve til fra lesingen av Søndmørsposten 1917–1926.
     expect(gamle).toHaveLength(20);
     expect(gamle.map((article) => article.matchId)).toContain("1915-06-06-aalesunds-fk-rollon");
     expect(articles.some((article) => article.publisher === "NIFS")).toBe(false);

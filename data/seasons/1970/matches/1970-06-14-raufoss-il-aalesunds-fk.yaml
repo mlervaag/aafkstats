@@ -1,0 +1,106 @@
+id: 1970-06-14-raufoss-il-aalesunds-fk
+date: 1970-06-14
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: raufoss-il
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: raufoss-stadion
+neutralVenue: false
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - minute: 10
+    type: goal
+    team: home
+    player: John Mair
+  - type: goal
+    team: home
+    player: John Mair
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/33eb187c3e5508612bf75154055cfd23?page=1
+    date: 1970-06-15
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/3365e0ebf216d46ffe44b770062f7e3c?page=18
+    date: 1970-06-15
+  - publisher: Oppland Arbeiderblad
+    url: https://www.nb.no/items/e74d4140cde0f59f1477235449f1efd2?page=9
+    date: 1970-06-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/33eb187c3e5508612bf75154055cfd23?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 15.6.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK tapte på Raufoss «i går», søndag 14. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e74d4140cde0f59f1477235449f1efd2?page=9
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Oppland Arbeiderblad 15.6.1970 s. 10 har eget referat som sier at kampen på Raufoss stadion ble spilt «i går», og s. 9 har resultatet. Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3365e0ebf216d46ffe44b770062f7e3c?page=18
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 15.6.1970 s. 19 har eget referat datert Gjøvik «søndag», og s. 17 har Raufoss–Aalesund 2–1. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0dfbec777090a9e0f06ef8bd5c17ea50?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 15.6.1970 s. 3 har Raufoss–Aalesund 2–1 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/33eb187c3e5508612bf75154055cfd23?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Sunnmørsposten 1970-06-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3365e0ebf216d46ffe44b770062f7e3c?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-06-15, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e74d4140cde0f59f1477235449f1efd2?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Oppland Arbeiderblad 1970-06-15, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/33eb187c3e5508612bf75154055cfd23?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-06-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3365e0ebf216d46ffe44b770062f7e3c?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Arbeiderbladet 1970-06-15, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

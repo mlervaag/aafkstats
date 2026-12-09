@@ -1,0 +1,99 @@
+id: 1968-10-06-aalesunds-fk-aurskog
+date: 1968-10-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aurskog
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1500
+referee: Per Isdahl
+events:
+  - type: goal
+    team: home
+    player: Kjell Havnevik
+  - type: goal
+    team: home
+    player: Per Skotte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
+    date: 1968-10-07
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/89654435fb99e58aedf2dc9e22816925?page=15
+    date: 1968-10-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 7.10.1968 s. 3 og 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. En bildetekst ved referatet sier «i går» på Aksla, søndag 6. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89654435fb99e58aedf2dc9e22816925?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Arbeiderbladet 7.10.1968 s. 16 har eget referat fra en medarbeider, datert Ålesund «søndag», med 2–0 på Aksla stadion. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef9d28549f92b3485b7fd14e275036f0?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 7.10.1968 s. 7 har Ålesund–Aurskog 2–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-10-07, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89654435fb99e58aedf2dc9e22816925?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1968-10-07, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-10-07, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts:
+  - field: attendance
+    values:
+      - value: 1500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
+      - value: 2000
+        providerId: nasjonalbiblioteket
+        note: "Arbeiderbladet: https://www.nb.no/items/89654435fb99e58aedf2dc9e22816925?page=15"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases: {}
+manual: []

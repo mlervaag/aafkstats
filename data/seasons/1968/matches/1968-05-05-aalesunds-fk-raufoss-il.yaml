@@ -1,0 +1,92 @@
+id: 1968-05-05-aalesunds-fk-raufoss-il
+date: 1968-05-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: raufoss-il
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Einar Nervik
+events:
+  - minute: 48
+    type: goal
+    team: home
+    player: Olav Rebbestad
+  - type: goal
+    team: away
+    player: Terje Skaugerud
+  - minute: 83
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0e46b43903e39062107a0655678329bc?page=2
+    date: 1968-05-06
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/d5427633b2b9b3f99f1b960a7a216623?page=15
+    date: 1968-05-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e46b43903e39062107a0655678329bc?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 6.5.1968 s. 3 og 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla sier at ÅFK tok poengene mot Raufoss «i går», søndag 5. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5427633b2b9b3f99f1b960a7a216623?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.score
+      - away.score
+    note: Arbeiderbladet 6.5.1968 s. 16 har eget referat fra en medarbeider, datert Ålesund «søndag», med 2–1 til hjemmelaget. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/99350396f43f2e86db0de4beb19d68ab?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 6.5.1968 har ikke kampen. Tabellen i Tidens Krav 13.5.1968 s. 7 gir 2–1 sammen med Mjøndalen–Ålesund 3–1 i andre runde. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e46b43903e39062107a0655678329bc?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-05-06, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5427633b2b9b3f99f1b960a7a216623?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1968-05-06, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e46b43903e39062107a0655678329bc?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-05-06, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

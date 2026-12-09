@@ -1,0 +1,53 @@
+id: 1980-05-04-aalesunds-fk-stjordals-blink
+date: 1980-05-04
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: stjordals-blink
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Kjell Aal
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0086e7b812cddb1170946a812f317059?page=7
+    date: 1980-05-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0086e7b812cddb1170946a812f317059?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 5.5.1980 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Stjørdals/Blink 0–0 sier at kampen ble spilt «i går ettermiddag», søndag 4. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0086e7b812cddb1170946a812f317059?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-05-05, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

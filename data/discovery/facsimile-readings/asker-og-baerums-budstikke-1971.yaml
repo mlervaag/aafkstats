@@ -1,0 +1,55 @@
+# Lesinger fra faksimilen av Asker og Bærums Budstikke, Aalesunds to kamper mot Stabæk
+# i 1971. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Stabæks lokalavis hadde eget referat mandagen etter begge kampene. Fra Nadderud
+# 5. september har det de samme målscorerne og den samme rekkefølgen som
+# Sunnmørsposten, men ingen av minuttene. Målene i kampfila kommer derfor fra
+# Sunnmørsposten, som er lest først. Fra Aksla 23. mai gir det dommeren, men
+# minuttene for to av målene er ikke de samme som i Arbeiderbladet, så målene holdes
+# tilbake. Lest fra faksimilen og OCR-teksten, som er åpen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/asker-og-baerums-budstikke-1971.yaml
+contract: nb-facsimile-readings@1
+newspaper: Asker og Bærums Budstikke
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Asker og Bærums Budstikke er åpen for alle hos Nasjonalbiblioteket. Utgave og side
+  står ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte dem ut.
+reviewLog: false
+readings:
+  - matchId: 1971-09-05-stabaek-aalesunds-fk
+    issueId: "d4971ce972499f4e121cc7d0ae0b069d"
+    urn: URN:NBN:no-nb_digavis_askerogbaerumsbudstikke_null_null_19710906_73_169_1
+    issued: 1971-09-06
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nadderud stadion
+    events:
+      - { type: goal, team: home, player: Eskild Follvar }
+      - { type: goal, team: away, player: Anders Farstad }
+      - { type: goal, team: home, player: Kenneth Sandvold }
+    note: Eget referat, som sier at kampen gikk på Nadderud søndag. Follvar scoret tidlig i kampen, Farstad etter vel et kvarter av andre omgang og Sandvold noen minutter senere. Ingen laguttak, dommer eller tilskuertall.
+  - matchId: 1971-05-23-aalesunds-fk-stabaek
+    issueId: "ecb8b878d4680ebd9e6ae3fad35d71ef"
+    urn: URN:NBN:no-nb_digavis_askerogbaerumsbudstikke_null_null_19710524_73_95_1
+    issued: 1971-05-24
+    page: 4
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 2000
+    referee: Einar Nervik
+    refereeClub: Falken
+    events:
+      - { minute: 29, printedMinute: "29. minutt av første omgang", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 65, printedMinute: "etter 20 minutter av andre omgang", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 83, printedMinute: "etter 38 minutter av andre omgang", type: goal, team: home, player: Arnulf Klausen }
+    eventsWithheld: Arbeiderbladet har 2–0 og 3–0 i det 22. og 34. minutt av andre omgang. Minuttene for de to siste målene er uenige.
+    note: Eget referat fra en medarbeider i Ålesund. Avisa mener 2–0 var offside. Morten Strand stod i Stabæk-målet. Ingen laguttak.

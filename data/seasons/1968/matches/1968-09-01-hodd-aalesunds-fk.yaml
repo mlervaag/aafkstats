@@ -1,0 +1,77 @@
+id: 1968-09-01-hodd-aalesunds-fk
+date: 1968-09-01
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Rolf Bjerkvoll
+events:
+  - minute: 63
+    type: goal
+    team: home
+    player: Hallbjørn Hasund
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e8eeb9b588646a3206a3382c33a021fe?page=2
+    date: 1968-09-02
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/701e53f97f892f49f3ef37ac44a1b714?page=10
+    date: 1968-09-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8eeb9b588646a3206a3382c33a021fe?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2.9.1968 s. 3 og 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Hødd vant på Høddvoll «i går», søndag 1. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/701e53f97f892f49f3ef37ac44a1b714?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 2.9.1968 s. 11 og 13 har eget referat fra en medarbeider, datert Ulsteinvik «søndag», med 1–0 til Hødd. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e2a5e32a22b3832aa60b15713042f3f?page=5
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Tidens Krav 2.9.1968 s. 6 fører kampen som Hødd–Ålesund 0–1. Det er feil vei, for Sunnmørsposten og Arbeiderbladet har 1–0 til Hødd, og tabellene i Tidens Krav 12.8 og 9.9 gir ÅFK null poeng i rundene 9–11. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8eeb9b588646a3206a3382c33a021fe?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-09-02, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/701e53f97f892f49f3ef37ac44a1b714?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1968-09-02, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

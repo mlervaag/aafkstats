@@ -4893,3 +4893,80 @@ exceptions:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
         page: "16"
+  - entity: match
+    id: 1964-04-19-velledalen-ringen-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble ikke spilt 19. april. Arkivet førte VRF–AaFK 1–3 som privatkamp den dagen etter
+      Sunnmørsposten 20.4.1964, men siden sier, lest i faksimile, at ÅFK slo VRF 6–0 på Nørvebanen
+      «lørdag ettermiddag», 18. april. 1–3 er NM 1. runde, som årsrapporten for 1964 fører uten dato.
+      Sunnmørsposten 8.6.1964 s. 2 sier at ÅFK vant 3–1 over VRF på Straumgjerde «lørdag
+      ettermiddag», 6. juni, og fikk plass i 2. runde. Kampen føres som
+      1964-06-06-velledalen-ringen-aalesunds-fk i NM, og 6–0-kampen 18. april føres for seg.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1964
+    path: seasons/year=1964/results/claimId=srcclaim-5c22bc310a077d0d71338507bc11222c/matchId
+    change: mutate
+    reason: >
+      Påstanden er NM 1. runde VRF–AAFK 1–3, og årsrapporten oppgir ingen dato. Den pekte på en
+      privatkamp 19. april som ikke ble spilt. Sunnmørsposten 8.6.1964 s. 2 daterer cupkampen til
+      lørdag 6. juni, og påstanden kobles til 1964-06-06-velledalen-ringen-aalesunds-fk.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+  - entity: match
+    id: 1999-05-05-hodd-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 6. mai 1999 s. 28, lest i faksimile, gir «2–0 EEO (0–0 ord. tid)», med
+      begge Hødd-målene i ekstraomgangene: selvmål i 105. og Georg Aursnes i 107. minutt. Arkivet
+      fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime, men har 2–0
+      som score og 0–0 i ekstraomgangene fra rsssf, som bare oppgir sluttresultatet. Kampen rettes
+      til 0–0 og 2–0 i ekstraomgangene; sluttresultatet 2–0 står.
+    sources:
+      - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
+        page: "28"
+  - entity: match
+    id: 1999-05-05-hodd-aalesunds-fk
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Sunnmørsposten 6. mai 1999 s. 28, lest i faksimile, gir «2–0 EEO (0–0 ord. tid)», med
+      begge Hødd-målene i ekstraomgangene: selvmål i 105. og Georg Aursnes i 107. minutt. Arkivet
+      fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime, men har 2–0
+      som score og 0–0 i ekstraomgangene fra rsssf, som bare oppgir sluttresultatet. Kampen rettes
+      til 0–0 og 2–0 i ekstraomgangene; sluttresultatet 2–0 står.
+    sources:
+      - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
+        page: "28"
+  - entity: match
+    id: 1999-05-05-hodd-aalesunds-fk
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sier at stillingen etter ordinær tid er ukjent. Sunnmørsposten 6. mai 1999 s. 28,
+      lest i faksimile, gir «0–0 ord. tid», så merknaden skrives om til å si at Hødd vant
+      ekstraomgangene 2–0.
+    sources:
+      - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
+        page: "28"
+  - entity: match
+    id: 1999-10-10-tromsdalen-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 11. oktober 1999 s. 19, lest i faksimile, gir «4-1 e.e.o., 3-1 ordinær tid»,
+      og målrekka har Georg Jensens mål for Tromsdalen i 119. minutt. Arkivet fører stillingen
+      etter ordinær tid i score og det som kom i tillegg i extraTime, men har 4–1 som score og
+      ingen extraTime fra turneringssiden, som bare oppgir sluttresultatet. Kampen rettes til 3–1
+      og 1–0 i ekstraomgangene; sluttresultatet 4–1 står.
+    sources:
+      - sourceId: sunnmorsposten-19991011-f15e67f870779fca91d9610ad4503a45
+        page: "19"

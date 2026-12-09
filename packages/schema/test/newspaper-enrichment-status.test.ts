@@ -9,6 +9,14 @@ import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enri
 // batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
 // til låsen for batchen.
 const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling E 1980. CFK–AaFK 8. juni er datert fra Tidens Krav.
+  "1980-04-27-skarbovik-aalesunds-fk", "1980-05-04-aalesunds-fk-stjordals-blink", "1980-05-10-ranheim-aalesunds-fk",
+  "1980-05-15-aalesunds-fk-sandane", "1980-05-18-neset-aalesunds-fk", "1980-05-26-aalesunds-fk-henning",
+  "1980-06-01-aalesunds-fk-bergsoy", "1980-06-14-aalesunds-fk-tornado", "1980-06-22-sverre-aalesunds-fk",
+  "1980-06-29-aalesunds-fk-orsta", "1980-08-03-aalesunds-fk-skarbovik", "1980-08-10-stjordals-blink-aalesunds-fk",
+  "1980-08-16-aalesunds-fk-ranheim", "1980-08-24-sandane-aalesunds-fk", "1980-08-31-aalesunds-fk-neset",
+  "1980-09-07-henning-aalesunds-fk", "1980-09-13-bergsoy-aalesunds-fk", "1980-09-20-aalesunds-fk-clausenengen",
+  "1980-09-28-tornado-aalesunds-fk", "1980-10-05-aalesunds-fk-sverre", "1980-10-12-orsta-aalesunds-fk",
   // 3. divisjon avdeling E 1981. De fire andre seriekampene er datert fra Tidens Krav.
   "1981-05-03-bryn-aalesunds-fk", "1981-05-06-aalesunds-fk-fram-skatval", "1981-05-16-roros-aalesunds-fk",
   "1981-05-31-aalesunds-fk-stjordals-blink", "1981-06-06-brekken-aalesunds-fk", "1981-06-14-aalesunds-fk-namsos",
@@ -223,31 +231,63 @@ describe("newspaper enrichment status", () => {
     // De åtte seriekampene fra 2. divisjon 1963 i sunnmorsposten-1963.yaml og de seks fra
     // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
-    // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet.
+    // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
+    // gjelder de ti privatkampene, to NM-kampene og fire turneringskampene fra 1964 som ble lest
+    // senere. VRF–AaFK
+    // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni. De 49 seriekampene fra
+    // 2. divisjon 1968–1971 i sunnmorsposten-1968.yaml til -1971.yaml hører heller ikke til låsen.
     const lestILesefil = new Set([
       "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
       "1963-06-09-greaker-aalesunds-fk", "1963-06-16-raufoss-il-aalesunds-fk", "1963-08-25-aalesunds-fk-raufoss-il",
       "1963-09-22-aalesunds-fk-lisleby", "1963-10-06-aalesunds-fk-greaker",
       "1964-05-16-herd-aalesunds-fk", "1964-07-04-aalesunds-fk-braatt", "1964-08-16-hodd-aalesunds-fk",
       "1964-08-27-aalesunds-fk-herd", "1964-09-13-langevag-aalesunds-fk", "1964-10-04-aalesunds-fk-molde-fk",
+      "1964-03-22-spjelkavik-aalesunds-fk", "1964-04-04-aalesunds-fk-spjelkavik", "1964-04-07-valder-aalesunds-fk",
+      "1964-04-11-aalesunds-fk-skarbovik", "1964-04-18-aalesunds-fk-velledalen-ringen", "1964-04-25-molde-fk-aalesunds-fk",
+      "1964-06-06-velledalen-ringen-aalesunds-fk", "1964-06-28-aalesunds-fk-zeljeznicar", "1964-07-01-aalesunds-fk-rollon",
+      "1964-07-18-fk-sykkylven-aalesunds-fk", "1964-07-23-aalesunds-fk-fk-sykkylven", "1964-07-25-aalesunds-fk-arstad-il",
+      "1964-09-19-traeff-aalesunds-fk", "1964-09-20-molde-fk-aalesunds-fk", "1964-10-17-aalesunds-fk-velledalen-ringen",
+      "1964-10-18-stranda-aalesunds-fk",
+      "1968-05-05-aalesunds-fk-raufoss-il", "1968-05-12-mjondalen-aalesunds-fk", "1968-05-19-aalesunds-fk-hodd",
+      "1968-05-26-aalesunds-fk-hamarkameratene", "1968-06-03-steinkjer-aalesunds-fk", "1968-06-09-aalesunds-fk-gjovik-lyn",
+      "1968-06-16-aurskog-aalesunds-fk", "1968-08-11-raufoss-il-aalesunds-fk", "1968-08-25-aalesunds-fk-mjondalen",
+      "1968-09-01-hodd-aalesunds-fk", "1968-09-08-hamarkameratene-aalesunds-fk", "1968-09-22-aalesunds-fk-steinkjer",
+      "1968-09-29-gjovik-lyn-aalesunds-fk", "1968-10-06-aalesunds-fk-aurskog", "1969-05-04-hamarkameratene-aalesunds-fk",
+      "1969-05-11-aalesunds-fk-orn", "1969-05-15-falken-aalesunds-fk", "1969-06-08-aurskog-aalesunds-fk",
+      "1969-06-15-aalesunds-fk-frigg", "1969-06-21-raufoss-il-aalesunds-fk", "1969-08-10-aalesunds-fk-hamarkameratene",
+      "1969-08-17-orn-aalesunds-fk", "1969-08-31-aalesunds-fk-falken", "1969-09-07-aalesunds-fk-aurskog",
+      "1969-09-14-stabaek-aalesunds-fk", "1969-09-28-aalesunds-fk-raufoss-il", "1969-10-05-frigg-aalesunds-fk",
+      "1970-05-09-valerenga-aalesunds-fk", "1970-05-15-aalesunds-fk-steinkjer", "1970-05-24-eik-tonsberg-aalesunds-fk",
+      "1970-05-31-aalesunds-fk-lyn", "1970-06-14-raufoss-il-aalesunds-fk", "1970-06-21-aalesunds-fk-drafn",
+      "1970-08-02-aurskog-aalesunds-fk", "1970-08-16-aalesunds-fk-valerenga", "1970-08-23-steinkjer-aalesunds-fk",
+      "1970-09-06-aalesunds-fk-eik-tonsberg", "1970-09-20-lyn-aalesunds-fk", "1970-09-27-aalesunds-fk-raufoss-il",
+      "1970-10-11-drafn-aalesunds-fk", "1971-05-09-aalesunds-fk-aurskog", "1971-06-11-skeid-aalesunds-fk",
+      "1971-06-20-aalesunds-fk-steinkjer", "1971-08-08-aalesunds-fk-molde-fk", "1971-08-22-aurskog-aalesunds-fk",
+      "1971-08-29-aalesunds-fk-raufoss-il", "1971-09-05-stabaek-aalesunds-fk", "1971-09-12-aalesunds-fk-eidsvold-turn",
+      "1971-10-03-steinkjer-aalesunds-fk",
     ]);
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(14).fill("complete"));
+      .toEqual(Array(lestILesefil.size).fill("complete"));
+    // AaFK–Stabæk og AaFK–Skeid 1971 er datert fra Arbeiderbladet fordi SMP mangler referatene.
+    // Uten en SMP-gjennomgang står de som rest, og de hører ikke til låsen.
+    const utenSmp = new Set(["1971-05-23-aalesunds-fk-stabaek", "1971-09-19-aalesunds-fk-skeid"]);
+    expect(inRange.filter((entry) => utenSmp.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(["residual", "residual"]);
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
-      && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
+      && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !utenSmp.has(entry.matchId));
 
     expect([1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971].map((year) => scaled.filter((entry) => entry.season === year).length))
-      .toEqual([10, 5, 7, 1, 13, 1, 0, 0, 2]);
-    expect(scaled).toHaveLength(39);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(28);
+      .toEqual([10, 4, 7, 1, 13, 1, 0, 0, 2]);
+    expect(scaled).toHaveLength(38);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(27);
     expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(25);
     expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(23);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(14);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(13);
     expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(20);
     expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(21);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(18);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(21);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(20);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
 
     const regression1972 = status.entries.filter((entry) => entry.season === 1972 && !tidensKravSesongForSesong.has(entry.matchId));
@@ -294,7 +334,10 @@ describe("newspaper enrichment status", () => {
     // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
     // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte, og
     // de fem fra 1957 i sunnmorsposten-1957.yaml og de sju fra 1958 i sunnmorsposten-1958.yaml.
+    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch.
     const lestILesefil = new Set([
+      "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
+      "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
       "1961-04-28-aalesunds-fk-herd", "1961-05-07-kfk-aalesunds-fk", "1961-06-04-hodd-aalesunds-fk",
       "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
       "1955-05-15-rollon-aalesunds-fk", "1955-05-19-aalesunds-fk-fk-sykkylven", "1955-08-20-langevag-aalesunds-fk",
@@ -310,7 +353,7 @@ describe("newspaper enrichment status", () => {
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(47).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(24).fill("complete"));
+      .toEqual(Array(lestILesefil.size).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
     const scaled = inRange.filter((entry) =>

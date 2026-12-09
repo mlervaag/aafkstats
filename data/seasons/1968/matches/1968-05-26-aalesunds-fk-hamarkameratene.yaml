@@ -1,0 +1,78 @@
+id: 1968-05-26-aalesunds-fk-hamarkameratene
+date: 1968-05-26
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: hamarkameratene
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 3000
+referee: Odd Kojen
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 42
+    type: goal
+    team: home
+    player: Olav Rebbestad
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Odd Arne Engvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2f6196b94e56518bd3cddb839fb9a193?page=2
+    date: 1968-05-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f6196b94e56518bd3cddb839fb9a193?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 27.5.1968 s. 3 og 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet omtaler «gårsdagens» kamp, søndag 26. mai. Det var ÅFKs hjemmekamp; bortekampen mot Ham-Kam ble spilt i Hamar 8. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ece54c2d2af453c3ce57826ac5bd0275?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 27.5.1968 s. 8 har Ålesund–H.Kam. 4–0 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f6196b94e56518bd3cddb839fb9a193?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-05-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f6196b94e56518bd3cddb839fb9a193?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-05-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

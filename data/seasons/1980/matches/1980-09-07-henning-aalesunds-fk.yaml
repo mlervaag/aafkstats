@@ -1,0 +1,58 @@
+id: 1980-09-07-henning-aalesunds-fk
+date: 1980-09-07
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: henning
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+events:
+  - minute: 63
+    type: goal
+    team: away
+    player: Eivind Syversen
+  - minute: 73
+    type: goal
+    team: away
+    player: Harald Thorsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/07949142609eb37d4ca0b4773d634c40?page=8
+    date: 1980-09-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/07949142609eb37d4ca0b4773d634c40?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 8.9.1980 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Henning–AaFK 0–2 oppgir datoen «7. sept. 1980», søndag 7. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/07949142609eb37d4ca0b4773d634c40?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-09-08, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

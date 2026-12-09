@@ -28,6 +28,21 @@ events:
     type: goal
     team: away
     player: Everton Santos da Costa
+  - minute: 74
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Peter Kopteff
+  - minute: 81
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Peter Orry Larsen
+  - minute: 71
+    type: substitution
+    team: away
+    player: Andreas Tegström
+    playerOff: Abgar Barsom
 lineups:
   home:
     starters:
@@ -98,6 +113,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-07-28, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/276246/fredrikstad-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

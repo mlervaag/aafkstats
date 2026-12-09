@@ -8,7 +8,10 @@
 # i den rekkefølgen referatet har målene. Laguttaket står bare der referatet har det.
 #
 # Kampene er seks seriekamper fra 3. divisjon Møre 1964 som manglet i arkivet eller sto på
-# feil dato (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
+# feil dato (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»). Ti privatkamper og
+# to NM-kamper er lest fordi medlemsbladet for 1965 (s. 16) fører dem uten dato.
+# Fire kamper fra jubileumsturneringene til Træff (september) og Stranda (oktober) er lest
+# av samme grunn. Romsdals Budstikke og Sunnmøre Arbeideravis har målscorerne for dem.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1964.yaml
@@ -28,6 +31,7 @@ names:
   # lest for 1964, og står som avisa skriver dem.
   # Referatene 19.5 og 6.7 skriver «Leif Bugge Aarøe».
   Bugge Aarøe: Leif Bugge Aarøe
+  Aarøe: Leif Bugge Aarøe
   # Laguttaket 17.8 og referatet 14.9 skriver «Oddm. Pedersen», referatet 28.8 «Odda».
   # Sunnmørsposten 27.5.1963 skriver «Oddmund Pedersen».
   Oddm. Pedersen: Oddmund Pedersen
@@ -38,6 +42,12 @@ names:
   Finsnes: Arne Finsnes
   # Sunnmørsposten 5.10 s. 11 skriver «Gunnar Stakkeng».
   Stakkeng: Gunnar Stakkeng
+  # Referatet 8.4 s. 6 skriver «Arthur Kornberg», «Arnulf Klausen» og «Odd Inge Jansen».
+  Kornberg: Arthur Kornberg
+  Klausen: Arnulf Klausen
+  Jansen: Odd Inge Jansen
+  # Referatet 24.7 s. 8 skriver både «Oscar Pedersen» og «Oskar Pedersen».
+  Oscar Pedersen: Oskar Pedersen
 readings:
   - matchId: 1964-05-16-herd-aalesunds-fk
     issueId: "c6a478732909ef5bce6469c22f752505"
@@ -149,3 +159,287 @@ readings:
       Ingen laguttak. Referatet fortsetter på s. 11, der dommeren står uten fornavn. Johnsens
       utligning kom midt i 1. omgang og har ikke minutt. Han styrte inn et skudd fra Bror
       Johansen.
+  - matchId: 1964-03-22-spjelkavik-aalesunds-fk
+    issueId: "e44db80d8a1ecaa85cb3d81d093e45f6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640323_82_70_1
+    issued: 1964-03-23
+    page: 3
+    printed: { home: 0, away: 4 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ikke hvem som scoret de fire målene.
+    lineups:
+      - team: away
+        starters: [Tafjord, Kleive, With, Johansen, J. Pedersen, Finsnes, Rødland, Jansen, O. Pedersen, Klausen, Stakkeng]
+        substitutes: []
+    note: >-
+      Sesongens første kamp. Referatet har laguttaket, men ikke pause, bane eller dommer. «O. Pedersen» kan være Oskar eller Oddmund og står som avisa skriver det.
+  - matchId: 1964-04-04-aalesunds-fk-spjelkavik
+    issueId: "7da8447156ee4de1e3f0ba8a6112c2ac"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640406_82_79_1
+    issued: 1964-04-06
+    page: 3
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendanceApprox: 600
+    events:
+      - { type: goal, team: away, player: Viddal }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet nevner bare Viddal, som scoret for Spjelkavik i 1. omgang. ÅFKs tre mål i siste kvarter står uten navn.
+    note: >-
+      Laguttaket har ti navn og ikke keeperen, så det er ikke ført. Ingen dommer.
+  - matchId: 1964-04-07-valder-aalesunds-fk
+    issueId: "e2945a0c383a4f5a800393027019dbf4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640408_82_81_1
+    issued: 1964-04-08
+    page: 6
+    printed: { home: 2, away: 8 }
+    halfTime: { home: 2, away: 6 }
+    events:
+      - { type: goal, team: away, player: Jansen }
+      - { type: goal, team: away, player: Jansen }
+      - { type: goal, team: away, player: Jansen }
+      - { type: goal, team: away, player: Klausen }
+      - { type: goal, team: away, player: Klausen }
+      - { type: goal, team: away, player: Terje Nilsen }
+      - { type: goal, team: away, player: Kornberg }
+      - { type: goal, team: away, player: Oskar Pedersen }
+      - { type: goal, team: home, player: Ronald Aarseth }
+      - { type: goal, team: home, player: Birger Aarseth }
+    note: >-
+      Referatet lister målscorerne per spiller, ikke i rekkefølge, og uten minutter. Ingen
+      laguttak eller dommer.
+  - matchId: 1964-04-11-aalesunds-fk-skarbovik
+    issueId: "bfa43636d4a25b6e3fbeb57b3dbb857b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640413_82_85_1
+    issued: 1964-04-13
+    page: 6
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 3, away: 0 }
+    referee: Øyvind Haagensen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: home, player: Bugge Aarøe }
+      - { type: goal, team: home, player: Bugge Aarøe }
+      - { type: goal, team: home, player: Bugge Aarøe }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner bare at Leif Bugge Aarøe scoret tre. De to andre ÅFK-målene og Skarbøviks to mål i 2. omgang står uten navn.
+    note: >-
+      Ingen minutter, laguttak eller tilskuertall.
+  - matchId: 1964-04-18-aalesunds-fk-velledalen-ringen
+    issueId: "0afe6b3e6664a05c703c5237acab2af9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640420_82_91_1
+    issued: 1964-04-20
+    page: 3
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    events:
+      - { type: goal, team: home, player: Rødland }
+      - { type: goal, team: home, player: Kornberg }
+      - { type: goal, team: home, player: Klausen }
+      - { type: penalty_goal, team: home, player: Finsnes }
+      - { type: goal, team: home, player: Aarøe }
+      - { type: goal, team: home, player: Finsnes }
+    note: >-
+      Målene står i rekkefølge, men uten minutter: Rødland midt i 1. omgang, og 4–0 over en
+      halvtime ut i 2. omgang. Ingen laguttak, dommer eller tilskuertall.
+  - matchId: 1964-04-25-molde-fk-aalesunds-fk
+    issueId: "fe8a6fcf858e806daac06824f4181141"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640427_82_97_1
+    issued: 1964-04-27
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde FK
+    events:
+      - { minute: 12, type: goal, team: away, player: Klausen }
+      - { minute: 32, type: goal, team: away, player: Kornberg }
+      - { minute: 65, type: goal, team: away, player: Kornberg }
+    note: >-
+      Det tredje målet kom i 20. minutt av 2. omgang. Aarøe la opp det første. Ingen laguttak, bane
+      eller tilskuertall.
+  - matchId: 1964-06-06-velledalen-ringen-aalesunds-fk
+    issueId: "0463173fe00847f140904aaa6b2f9c37"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640608_82_130_1
+    issued: 1964-06-08
+    page: 2
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 3 }
+    referee: Erling Bolsø
+    refereeClub: Træff
+    events:
+      - { minute: 30, type: goal, team: away, player: John Johnsen }
+      - { type: goal, team: away, player: Kornberg }
+      - { type: penalty_goal, team: away, player: Arne Finsnes }
+      - { type: goal, team: home, player: Amund Tharaldseth }
+    note: >-
+      Kornbergs mål kom like etter det første, og straffesparket kort før pause. VRF reduserte i
+      2. omgang. Ingen minutter for dem, og ingen laguttak eller tilskuertall.
+  - matchId: 1964-06-28-aalesunds-fk-zeljeznicar
+    issueId: "cd26a200c291065b985aef9358da5d9e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640629_82_148_1
+    issued: 1964-06-29
+    page: 3
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 1, away: 3 }
+    venue: Aksla
+    attendanceApprox: 1000
+    referee: Øyvind Haagensen
+    refereeClub: ÅFK
+    events:
+      - { minute: 1, type: goal, team: away, player: Osim }
+      - { minute: 6, type: goal, team: home, player: Kjetil Hasund }
+      - { type: goal, team: away, player: Dizdrevic }
+      - { type: goal, team: away, player: Osim }
+      - { minute: 75, type: goal, team: away, player: Osim }
+      - { minute: 75, type: goal, team: away, player: Smajlovic }
+    note: >-
+      Jubileumskamp mot et forsterket ÅFK-lag. 2–1 og 3–1 kom før pause uten minutt. De to siste målene kom i samme minutt en halvtime ut i 2. omgang. Ingen laguttak.
+  - matchId: 1964-07-01-aalesunds-fk-rollon
+    issueId: "0a14481638b321c8ba31ce8bf248ae60"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640702_82_151_1
+    issued: 1964-07-02
+    page: 3
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla
+    attendanceApprox: 1500
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde FK
+    events:
+      - { minute: 63, type: goal, team: away, player: Magne Holen }
+    lineups:
+      - team: away
+        starters: [Per Lervik, Leif Bryne, Knut Strømsheim, Thor Holen, Steinar Myklebust, Arne Olsen, Oskar Tvedt, Gunnar Ellingsen, Nils Furnes, Magne Holen, Kjell Ivar Olsen]
+        substitutes: []
+    note: >-
+      NM 2. runde. Målet kom i 18. minutt av 2. omgang. Referatet nevner ÅFK-spillere, men gir ikke
+      hele laguttaket.
+  - matchId: 1964-07-18-fk-sykkylven-aalesunds-fk
+    issueId: "1572fbc85dc3207d5cdd35613ad8e454"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640720_82_166_1
+    issued: 1964-07-20
+    page: 3
+    printed: { home: 3, away: 5 }
+    halfTime: { home: 1, away: 3 }
+    referee: Øyvind Haagensen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away, player: John Johnsen }
+      - { type: goal, team: away, player: John Johnsen }
+      - { type: goal, team: away, player: Bugge Aarøe }
+      - { type: goal, team: home, player: Arne Jostein Lyshol }
+      - { type: goal, team: away, player: Bugge Aarøe }
+      - { type: own_goal, team: away }
+      - { type: goal, team: home, player: Magnar Aursnes }
+      - { type: goal, team: home, player: Magnar Aursnes }
+    note: >-
+      ÅFKs tre første mål kom de første 20 minuttene, uten minutt for hvert. Pausen følger av at det
+      ble to mål på hvert lag i 2. omgang. Selvmålet ga 5–1, men spilleren er ikke nevnt. Referatet
+      skriver «Øivind». Ingen laguttak, bane eller tilskuertall.
+  - matchId: 1964-07-23-aalesunds-fk-fk-sykkylven
+    issueId: "4b216e8bd63234b8a2c8d4fe4dee0c36"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640724_82_170_1
+    issued: 1964-07-24
+    page: 8
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla
+    referee: Øyvind Haagensen
+    events:
+      - { type: goal, team: away, player: Magnar Aursnes }
+      - { type: goal, team: away, player: Oddbjørn Ramstad }
+      - { type: goal, team: home, player: John Johnsen }
+      - { type: goal, team: home, player: Oscar Pedersen }
+      - { type: goal, team: home, player: Arne Finsnes }
+    note: >-
+      Referatet nevner målene i 1. omgang uten rekkefølge og uten minutt. Utligningen og seiersmålet
+      kom i siste kvarter. Referatet skriver «Øivind» og nevner ikke klubben. Ingen laguttak eller
+      tilskuertall.
+  - matchId: 1964-07-25-aalesunds-fk-arstad-il
+    issueId: "ae026d1112000e57f2e1f5326febdf79"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640727_82_172_1
+    issued: 1964-07-27
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde FK
+    events:
+      - { minute: 4, type: goal, team: home, player: John Johnsen }
+    lineups:
+      - team: home
+        starters: [Sigurd Tafjord, Kjell Dypvik, Oddmund Pedersen, Harald Johansen, Johan Pedersen, Einar With, Arnfinn Michaelsen, Arne Finsnes, Oskar Pedersen, John Johnsen, Gunnar Stakkeng]
+        substitutes: []
+      - team: away
+        starters: [Svein Solberg, Jan Martens Meyer, Olav Andersen, Nils Eide, Knut Kaalaas, Per Helge Woldseth, Arild Clausen, Steinar Knudsen, Erling Madsen, Rolf Simonsen, Cato Ellingsen jr.]
+        substitutes: []
+    note: >-
+      Laguttaket har «Harald Johansen», men referatet nevner Bror Johansen i forsvaret. Laguttaket
+      står som avisa trykker det. Oskar Pedersen la opp målet. Ingen tilskuertall.
+  - matchId: 1964-09-19-traeff-aalesunds-fk
+    issueId: "43737205b77ad2f2a75f1d284628188b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640921_82_220_1
+    issued: 1964-09-21
+    page: 6
+    printed: { home: 0, away: 1 }
+    events:
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ikke målscoreren.
+    note: >-
+      Træffs jubileumsturnering i Molde, kampene over 2 × 35 minutter. Romsdals Budstikke samme dag
+      har målscoreren. Ingen pause, bane, dommer eller tilskuertall.
+  - matchId: 1964-09-20-molde-fk-aalesunds-fk
+    issueId: "43737205b77ad2f2a75f1d284628188b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640921_82_220_1
+    issued: 1964-09-21
+    page: 6
+    printed: { home: 1, away: 2 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ikke målscorerne. Molde ledet 1–0, og ÅFK scoret begge målene etterpå.
+    note: >-
+      Finalen i Træffs jubileumsturnering. Medlemsbladet for 1965 fører 1–0, se konfliktene i kampfila.
+      Ingen pause, bane, dommer eller tilskuertall.
+  - matchId: 1964-10-17-aalesunds-fk-velledalen-ringen
+    issueId: "88086e5577f1c8dafc731378f04ac295"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641019_82_244_1
+    issued: 1964-10-19
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { type: goal, team: home, player: Torbjørn Aarø }
+    note: >-
+      Åpningskampen i Strandas jubileumsturnering på Ringstadmoa stadion, som arkivet ikke har. Målet
+      kom i 2. omgang, så det sto 0–0 ved pause. Ingen dommer eller tilskuertall.
+  - matchId: 1964-10-18-stranda-aalesunds-fk
+    issueId: "88086e5577f1c8dafc731378f04ac295"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641019_82_244_1
+    issued: 1964-10-19
+    page: 6
+    printed: { home: 1, away: 5 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet nevner ikke målscorerne.
+    note: >-
+      Finalen i Strandas jubileumsturnering på Ringstadmoa stadion. Ingressen har 5–1, men lenger ned
+      står «5—2», se konfliktene i kampfila. Publikumsrekord for Stranda i år, uten tall. Ingen pause
+      eller dommer.

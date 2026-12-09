@@ -32,6 +32,31 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 59
+    type: substitution
+    team: home
+    player: Azar Karadas
+    playerOff: David Nielsen
+  - minute: 68
+    type: substitution
+    team: home
+    player: Rodolph Austin
+    playerOff: Eirik Bakke
+  - minute: 74
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Ville Jalasto
+  - minute: 78
+    type: substitution
+    team: away
+    player: Khari Stephenson
+    playerOff: Diego Silva
+  - minute: 82
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Jonathan Parr
 lineups:
   home:
     starters:
@@ -107,6 +132,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-06-26, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/268021/aalesund-sk-brann
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

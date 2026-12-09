@@ -1,0 +1,95 @@
+id: 1970-06-21-aalesunds-fk-drafn
+date: 1970-06-21
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: drafn
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 664
+referee: Arthur Johnsen
+events:
+  - minute: 72
+    type: goal
+    team: home
+    player: Per Skotte
+  - minute: 79
+    type: goal
+    team: home
+    player: Olav Rebbestad
+  - minute: 89
+    type: goal
+    team: home
+    player: Per Skotte
+  - type: goal
+    team: away
+    player: Roar Løwer Nilsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6ce837618293f22cb156a224483d8bbc?page=1
+    date: 1970-06-22
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/e2aa0e306246298bcd2d22f0fd678786?page=14
+    date: 1970-06-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ce837618293f22cb156a224483d8bbc?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 22.6.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla viser til ÅFKs spill «i går», søndag 21. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2aa0e306246298bcd2d22f0fd678786?page=14
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 22.6.1970 s. 15 har eget referat som sier at Ålesund fikk se hjemmelaget vinne 3–1 «søndag», og s. 14 har Aalesund–Drafn 3–1. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1bbf2cd439d55823eb2b7604c76ccb20?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 22.6.1970 s. 8 har Aalesund–Drafn 3–1 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ce837618293f22cb156a224483d8bbc?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1970-06-22, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2aa0e306246298bcd2d22f0fd678786?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-06-22, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ce837618293f22cb156a224483d8bbc?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-06-22, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

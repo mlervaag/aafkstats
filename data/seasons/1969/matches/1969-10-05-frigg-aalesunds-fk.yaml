@@ -1,0 +1,86 @@
+id: 1969-10-05-frigg-aalesunds-fk
+date: 1969-10-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: frigg
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+venueId: bislett-stadion
+neutralVenue: false
+attendance: 916
+referee: Arne Eilertsen
+events:
+  - minute: 40
+    type: goal
+    team: away
+    player: Svein Rødland
+  - minute: 60
+    type: goal
+    team: away
+    player: Svein Rødland
+  - type: goal
+    team: away
+    player: Olav Rebbestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4c79a4d1c6defff54add236c52d5484?page=1
+    date: 1969-10-06
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/3ebe9001b3382f85496270db3a5686e5?page=7
+    date: 1969-10-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4c79a4d1c6defff54add236c52d5484?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 6.10.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Oslo-kontoret sier at ÅFK tok revansje «på Bislett i går», søndag 5. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f8d3f194068bd7d05bb5326234744ae3?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 6.10.1969 s. 12 har Frigg–Ålesund 0–3, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4c79a4d1c6defff54add236c52d5484?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1969-10-06, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ebe9001b3382f85496270db3a5686e5?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1969-10-06, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4c79a4d1c6defff54add236c52d5484?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-10-06, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

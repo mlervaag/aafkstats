@@ -32,6 +32,31 @@ events:
     type: goal
     team: away
     player: Jonathan Parr
+  - minute: 77
+    type: substitution
+    team: home
+    player: Johan Andersson
+    playerOff: Somen A. Tchoyi
+  - minute: 87
+    type: substitution
+    team: home
+    player: Henning Hauger
+    playerOff: Veigar Pall Gunnarsson
+  - minute: 29
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Alexander Mathisen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Diego Silva
+  - minute: 77
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Trond Fredriksen
 lineups:
   home:
     formation: 4-4-2
@@ -103,6 +128,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-05-27, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/258633/aalesund-stabaek
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

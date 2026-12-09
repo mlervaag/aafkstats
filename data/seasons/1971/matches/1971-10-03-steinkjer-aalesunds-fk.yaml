@@ -1,0 +1,77 @@
+id: 1971-10-03-steinkjer-aalesunds-fk
+date: 1971-10-03
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: steinkjer
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: guldbergaunet-stadion
+neutralVenue: false
+referee: Odd Løseth
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d0100b79e7ac3a5555c34e7b1dc867ec?page=5
+    date: 1971-10-04
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/ab2a4c0e53570b073433b09ecb21a6f6?page=15
+    date: 1971-10-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d0100b79e7ac3a5555c34e7b1dc867ec?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 4.10.1971 s. 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Steinkjer slo ÅFK på Guldbergaunet «i går», søndag 3. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab2a4c0e53570b073433b09ecb21a6f6?page=15
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 4.10.1971 s. 16 har et NTB-referat datert Steinkjer som sier at kampen ble spilt «søndag», og s. 19 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b68d9ba6bb51377c9f5e1d93ab02e2a?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 4.10.1971 s. 6 har Steinkjer–Ålesund 1–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d0100b79e7ac3a5555c34e7b1dc867ec?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1971-10-04, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab2a4c0e53570b073433b09ecb21a6f6?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1971-10-04, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d0100b79e7ac3a5555c34e7b1dc867ec?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1971-10-04, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

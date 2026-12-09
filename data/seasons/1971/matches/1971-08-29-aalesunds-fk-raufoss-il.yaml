@@ -1,0 +1,103 @@
+id: 1971-08-29-aalesunds-fk-raufoss-il
+date: 1971-08-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: raufoss-il
+  score: 3
+  halfTimeScore: 3
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 2091
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Johnny Bekkelien
+  - minute: 25
+    type: penalty_goal
+    team: away
+    player: Johnny Bekkelien
+  - minute: 38
+    type: goal
+    team: away
+    player: Rolf Nereng
+  - minute: 45
+    stoppage: 7
+    type: goal
+    team: home
+    player: Arnulf Klausen
+  - minute: 60
+    type: goal
+    team: home
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5e3d54c650dfc9eeb93c39edf9b1222d?page=6
+    date: 1971-08-30
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/0677b8fdc66da937e8aae297030bc883?page=7
+    date: 1971-08-30
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/a7c6a9eeea5c71735070c5322bcc0403?page=15
+    date: 1971-08-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5e3d54c650dfc9eeb93c39edf9b1222d?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 30.8.1971 s. 7 og 8 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK ble slått av Raufoss på Aksla «i går», søndag 29. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a7c6a9eeea5c71735070c5322bcc0403?page=15
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 30.8.1971 s. 16 har eget referat som sier at Raufoss vant 3–2 over Aalesund «i går», og s. 14 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0677b8fdc66da937e8aae297030bc883?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 30.8.1971 s. 8 har eget referat som sier at Raufoss vant 3–2 på Aksla stadion «søndag», og s. 7 har Aalesund–Raufoss 2–3 i resultatspalten. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5e3d54c650dfc9eeb93c39edf9b1222d?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1971-08-30, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0677b8fdc66da937e8aae297030bc883?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1971-08-30, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a7c6a9eeea5c71735070c5322bcc0403?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1971-08-30, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

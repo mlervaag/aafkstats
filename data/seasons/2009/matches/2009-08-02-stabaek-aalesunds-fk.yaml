@@ -32,6 +32,36 @@ events:
     type: goal
     team: home
     player: Espen Hoff
+  - minute: 57
+    type: substitution
+    team: home
+    player: Daigo Kobayashi
+    playerOff: Fredrik Berglund
+  - minute: 70
+    type: substitution
+    team: home
+    player: Mikkel Diskerud
+    playerOff: Palmi Rafn Palmason
+  - minute: 79
+    type: substitution
+    team: home
+    player: Torstein Andersen Aase
+    playerOff: Pontus Farnerud
+  - minute: 60
+    type: substitution
+    team: away
+    player: Glenn Roberts
+    playerOff: Ville Jalasto
+  - minute: 69
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Diego Silva
+  - minute: 69
+    type: substitution
+    team: away
+    player: Reinieri Mayorquin
+    playerOff: Johan Arneng
 lineups:
   home:
     formation: 4-4-2
@@ -109,6 +139,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2009-08-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/276397/aalesund-stabaek
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

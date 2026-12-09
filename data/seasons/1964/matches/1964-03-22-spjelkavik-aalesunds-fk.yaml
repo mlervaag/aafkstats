@@ -1,0 +1,71 @@
+id: 1964-03-22-spjelkavik-aalesunds-fk
+date: 1964-03-22
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+neutralVenue: false
+events: []
+lineups:
+  away:
+    starters:
+      - Tafjord
+      - Kleive
+      - With
+      - Johansen
+      - J. Pedersen
+      - Arne Finsnes
+      - Rødland
+      - Odd Inge Jansen
+      - O. Pedersen
+      - Arnulf Klausen
+      - Gunnar Stakkeng
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e44db80d8a1ecaa85cb3d81d093e45f6?page=2
+    date: 1964-03-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e44db80d8a1ecaa85cb3d81d093e45f6?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 23.3.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 4–0 over Spjelkavik «i går», søndag 22. mars, i sesongens første kamp. Banen er ikke nevnt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e44db80d8a1ecaa85cb3d81d093e45f6?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-03-23, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Spjelkavik* 4—0» først blant A-lagets resultater, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -9,12 +9,15 @@ competition:
   stage: promotion_playoff
 home:
   clubId: tromsdalen
-  score: 4
+  score: 3
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: null
+extraTime:
+  home: 1
+  away: 0
 neutralVenue: false
 attendance: 830
 referee: Tor-Arne Fiskum
@@ -96,6 +99,8 @@ providers:
       - referee
       - events
       - lineups.away
+      - home.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 1999-10-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19991011-f15e67f870779fca91d9610ad4503a45
@@ -104,7 +109,22 @@ sources:
       - externalReports
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 4
+        providerId: fotball-no
+        note: Turneringssiden fører sluttresultatet 4–1 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 11. oktober 1999, side 19, lest i faksimile. Boksen gir «4-1 e.e.o., 3-1 ordinær tid».
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime. Boksen gir 3–1 etter ordinær tid, og Georg Jensens mål i 119. minutt avgjorde.
+    locked: false
 tags: []
 aliases: {}
 manual: []

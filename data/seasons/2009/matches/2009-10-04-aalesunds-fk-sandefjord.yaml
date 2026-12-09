@@ -28,6 +28,31 @@ events:
     type: goal
     team: home
     player: Pablo Herrera Barrantes
+  - minute: 52
+    type: substitution
+    team: home
+    player: Khari Stephenson
+    playerOff: Johan Arneng
+  - minute: 52
+    type: substitution
+    team: home
+    player: Jonatan Tollås Nation
+    playerOff: Demar Phillips
+  - minute: 71
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Alexander Mathisen
+  - minute: 74
+    type: substitution
+    team: away
+    player: Victor Demba Bindia
+    playerOff: Fenan Salcinovic
+  - minute: 74
+    type: substitution
+    team: away
+    player: Eirik André Lamøy
+    playerOff: Ørjan Røyrane
 lineups:
   home:
     starters:
@@ -100,6 +125,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-10-05, side 31, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279511/sandefjord-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []
