@@ -1,0 +1,47 @@
+# Lesinger fra faksimilen av Arbeiderbladet, AaFKs kamper i 1946 som avisa har referat fra.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Arbeiderbladet i Oslo hadde en notis om Reidulfs turné til Ålesund.
+#
+# OCR-teksten er brukt til å finne referatet, og navn, minutter og tall er lest i utsnitt av
+# faksimilen.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 10. min.» etter «2. omgang»
+# føres som 55. Et minutt føres bare der referatet oppgir det. «Etter kvarteret» og «etter en
+# halv time» gir ikke minutt.
+#
+# Navnene står slik avisa trykte dem. Mangler navnet på en målscorer, står `eventsWithheld`,
+# og mål og kort føres ikke i kampfila. Pause, dommer og lenken til referatet føres likevel.
+# Et omtrentlig tilskuertall («om lag 3000») føres i `attendanceApprox` og havner bare i
+# noten. Et spenn («4–5000») føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/arbeiderbladet-1946.yaml
+contract: nb-facsimile-readings@1
+newspaper: Arbeiderbladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Utgavene av Arbeiderbladet som er brukt her, er åpne for alle hos Nasjonalbiblioteket. Utgave og
+  side står ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1946-07-11-aalesunds-fk-sk-reidulf
+    issueId: "d5da69748b9adc608a5a7a98d7842842"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19460713_59_159_1
+    issued: 1946-07-13
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    attendanceApprox: 3500
+    eventsWithheld: Notisen navngir ikke AaFKs straffesparkskytter.
+    events:
+      - { minute: 10, type: penalty_goal, team: home }
+      - { type: goal, team: away, player: Th. Aas }
+    note: >-
+      Notis om Reidulfs turné. AaFK tok ledelsen på straffespark etter 10 minutter, og Th. Aas
+      utlignet i andre omgang. Dommeren var fra Ålesund. «Om lag 3500 tilskuere».

@@ -325,7 +325,10 @@ describe("newspaper enrichment status", () => {
       scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 70]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
     expect(scaled).toHaveLength(186);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(146);
+    // Lesingen av Søndmørsposten 1917–1926 og Sunnmørsposten 1927–1935 lenket referater til
+    // 15 kamper i batchen som ikke hadde en samtidig Smp-omtale fra før. Kampene blir i
+    // batchen, men nå med omtalen.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(161);
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(129);
     expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(117);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(9);

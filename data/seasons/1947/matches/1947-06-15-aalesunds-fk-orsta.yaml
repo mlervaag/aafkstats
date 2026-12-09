@@ -9,18 +9,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: orsta
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: A. Heen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-06-16 s. 2
-    date: 1947-06-16
     url: https://www.nb.no/items/b9f26b17b28591454cc2728abf168881?page=1
+    date: 1947-06-16
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/35de2ea6cd946c242ce5959d17195afc?page=3
+    date: 1947-06-16
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/b9f26b17b28591454cc2728abf168881?page=1
@@ -33,8 +37,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/35de2ea6cd946c242ce5959d17195afc?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1947-06-16, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19470616-b9f26b17b28591454cc2728abf168881
     page: "2"
     fields:
