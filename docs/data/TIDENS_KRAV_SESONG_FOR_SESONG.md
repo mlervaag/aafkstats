@@ -462,11 +462,11 @@ Nasjonalbiblioteket.
 
 | Dato | Kamp | Resultat | Dagordet | Utgave og side | PR |
 |---|---|---|---|---|---|
-| 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #PRNR |
-| 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #PRNR |
-| 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #PRNR |
-| 1961-08-20 | AaFK–Skarbøvik | 4–1 | «i morgen» | SMP lørdag 19.8.1961 s. 6; referatet SMP 21.8.1961 s. 7 | #PRNR |
-| 1961-09-24 | KFK–AaFK | 1–2 | «Søndag kl. 16.00» | TK lørdag 23.9.1961 s. 11, annonsen; referatet SMP 25.9.1961 s. 6 | #PRNR |
+| 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #383 |
+| 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #383 |
+| 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
+| 1961-08-20 | AaFK–Skarbøvik | 4–1 | «i morgen» | SMP lørdag 19.8.1961 s. 6; referatet SMP 21.8.1961 s. 7 | #383 |
+| 1961-09-24 | KFK–AaFK | 1–2 | «Søndag kl. 16.00» | TK lørdag 23.9.1961 s. 11, annonsen; referatet SMP 25.9.1961 s. 6 | #383 |
 
 - **Hødd–AaFK er ført 0–2.** Referatene i SMP og TK sier begge 2–0 til
   Ålesund. Resultatspalten i TK sier 2–1 til Hødd og 1961-bladet 1–0 til
