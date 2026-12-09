@@ -1,0 +1,79 @@
+id: 1981-06-06-brekken-aalesunds-fk
+date: 1981-06-06
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1981
+  stage: regular_season
+home:
+  clubId: brekken
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 3
+neutralVenue: false
+attendance: 700
+referee: Sigmund Husby
+events:
+  - minute: 14
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 37
+    type: goal
+    team: away
+    player: John Helge Aam
+  - minute: 42
+    type: goal
+    team: away
+    player: John Helge Aam
+  - minute: 73
+    type: goal
+    team: away
+    player: Jon Kåre Storås
+  - minute: 88
+    type: goal
+    team: away
+    player: John Helge Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7b6a5e3cd81562f9f3087d59ec9bccab?page=7
+    date: 1981-06-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b6a5e3cd81562f9f3087d59ec9bccab?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 9.6.1981 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Brekken–AaFK 0–5 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Arbeidets Rett 10.6.1981. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/de2b433ff7d70f093785ec69b04c3198?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Lest i faksimile av Arbeidets Rett onsdag 10.6.1981 s. 14, som er åpen for alle hos Nasjonalbiblioteket. Referatet om Brekken–AaFK 0–5 sier at kampen ble spilt «Pinseaften», lørdag 6. juni. Bare dagen er ført fra denne avisa. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b6a5e3cd81562f9f3087d59ec9bccab?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1981-06-09, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

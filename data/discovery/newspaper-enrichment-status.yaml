@@ -19,45 +19,45 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2007
-  withSmpMention: 1071
-  matchReports: 981
-  postMatchEvidence: 990
-  canonicalLinked: 1012
-  ocrCorrelated: 996
-  facsimileReviewed: 792
+  canonicalMatchesInScope: 2025
+  withSmpMention: 1089
+  matchReports: 999
+  postMatchEvidence: 1008
+  canonicalLinked: 1030
+  ocrCorrelated: 1014
+  facsimileReviewed: 810
   noOcrCandidate: 95
   notFound: 0
   pending: 898
   residualQueue: 1042
-  enrichmentComplete: 965
+  enrichmentComplete: 983
   residualNoOcrCandidate: 95
   residualConflictCandidate: 16
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 11
   lineups: 1177
-  goalscorers: 1485
-  arenas: 1419
-  attendances: 1249
-  referees: 1362
-  halfTimeScores: 1614
+  goalscorers: 1502
+  arenas: 1430
+  attendances: 1252
+  referees: 1379
+  halfTimeScores: 1632
   conflictCandidates: 16
   newLineups: 0
   newPlayers: 12036
   newGoalscorers: 0
-  newEvents: 2589
-  newArenas: 449
-  newAttendances: 457
-  newReferees: 552
-  newHalfTimeScores: 520
+  newEvents: 2627
+  newArenas: 460
+  newAttendances: 460
+  newReferees: 569
+  newHalfTimeScores: 538
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1934
-  ocrCandidates: 1892
-  visuallyReviewedPages: 792
-  averageCandidatesPerReviewedMatch: 1.71
+  searchedIssues: 1952
+  ocrCandidates: 1910
+  visuallyReviewedPages: 810
+  averageCandidatesPerReviewedMatch: 1.69
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2420,45 +2420,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 4.5
   "1981":
-    canonicalMatchesInScope: 7
-    withSmpMention: 3
-    matchReports: 3
-    postMatchEvidence: 3
-    canonicalLinked: 3
-    ocrCorrelated: 2
-    facsimileReviewed: 0
+    canonicalMatchesInScope: 25
+    withSmpMention: 21
+    matchReports: 21
+    postMatchEvidence: 21
+    canonicalLinked: 21
+    ocrCorrelated: 20
+    facsimileReviewed: 18
     noOcrCandidate: 0
     notFound: 0
     pending: 4
     residualQueue: 5
-    enrichmentComplete: 2
+    enrichmentComplete: 20
     residualNoOcrCandidate: 0
     residualConflictCandidate: 1
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 0
-    arenas: 1
-    attendances: 1
-    referees: 4
-    halfTimeScores: 4
+    goalscorers: 17
+    arenas: 12
+    attendances: 4
+    referees: 21
+    halfTimeScores: 22
     conflictCandidates: 1
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 0
-    newAttendances: 0
-    newReferees: 0
-    newHalfTimeScores: 0
+    newEvents: 38
+    newArenas: 11
+    newAttendances: 3
+    newReferees: 17
+    newHalfTimeScores: 18
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 14
-    ocrCandidates: 13
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4.33
+    searchedIssues: 32
+    ocrCandidates: 31
+    visuallyReviewedPages: 18
+    averageCandidatesPerReviewedMatch: 1.48
   "1982":
     canonicalMatchesInScope: 24
     withSmpMention: 20
@@ -26504,6 +26504,111 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1981-05-03-bryn-aalesunds-fk
+    date: 1981-05-03
+    season: 1981
+    opponent: Bryn
+    opponentClubId: bryn
+    competition: andredivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a7f1063a3758825067139cadd3f41bfe
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810504_99_100_1
+      url: https://www.nb.no/items/a7f1063a3758825067139cadd3f41bfe?page=9
+      issued: 1981-05-04
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-05-04, side 10, bekrefter Bryn–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-05-06-aalesunds-fk-fram-skatval
+    date: 1981-05-06
+    season: 1981
+    opponent: Fram (Skatval)
+    opponentClubId: fram-skatval
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 049072f673f570604aef2ed80cf8acc4
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810507_99_103_1
+      url: https://www.nb.no/items/049072f673f570604aef2ed80cf8acc4?page=6
+      issued: 1981-05-07
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-05-07, side 7, bekrefter Aalesunds FK–Fram (Skatval) 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-05-10-aalesunds-fk-clausenengen
     date: 1981-05-10
     season: 1981
@@ -26528,6 +26633,58 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1981-05-16-roros-aalesunds-fk
+    date: 1981-05-16
+    season: 1981
+    opponent: Røros
+    opponentClubId: roros
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b924173627ebfa729c3935cc59b63fa2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810518_99_112_1
+      url: https://www.nb.no/items/b924173627ebfa729c3935cc59b63fa2?page=7
+      issued: 1981-05-18
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-05-18, side 8, bekrefter Røros–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-05-23-andalsnes-aalesunds-fk
     date: 1981-05-23
     season: 1981
@@ -26602,6 +26759,217 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1981-05-31-aalesunds-fk-stjordals-blink
+    date: 1981-05-31
+    season: 1981
+    opponent: Stjørdals Blink
+    opponentClubId: stjordals-blink
+    competition: andredivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b52e783d53238e9f628aca92a23a50cc
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810601_99_123_1
+      url: https://www.nb.no/items/b52e783d53238e9f628aca92a23a50cc?page=6
+      issued: 1981-06-01
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-06-01, side 7, bekrefter Aalesunds FK–Stjørdals Blink 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-06-06-brekken-aalesunds-fk
+    date: 1981-06-06
+    season: 1981
+    opponent: Brekken
+    opponentClubId: brekken
+    competition: andredivisjon
+    homeAway: away
+    score: 0-5
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7b6a5e3cd81562f9f3087d59ec9bccab
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810609_99_129_1
+      url: https://www.nb.no/items/7b6a5e3cd81562f9f3087d59ec9bccab?page=7
+      issued: 1981-06-09
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-06-09, side 8, bekrefter Brekken–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-06-14-aalesunds-fk-namsos
+    date: 1981-06-14
+    season: 1981
+    opponent: Namsos
+    opponentClubId: namsos
+    competition: andredivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: be45557b3d522cb77a74a5d677d00069
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810615_99_134_1
+      url: https://www.nb.no/items/be45557b3d522cb77a74a5d677d00069?page=10
+      issued: 1981-06-15
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-06-15, side 11, bekrefter Aalesunds FK–Namsos 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-06-21-strindheim-aalesunds-fk
+    date: 1981-06-21
+    season: 1981
+    opponent: Strindheim
+    opponentClubId: strindheim
+    competition: andredivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f6bec804df6b1fff74d2620bca8f5a3b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810622_99_140_1
+      url: https://www.nb.no/items/f6bec804df6b1fff74d2620bca8f5a3b?page=7
+      issued: 1981-06-22
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-06-22, side 8, bekrefter Strindheim–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-06-24-molde-fk-aalesunds-fk
     date: 1981-06-24
     season: 1981
@@ -26654,6 +27022,111 @@ entries:
         canonical: 0-0
         newspaper: 3-0
       note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+  - matchId: 1981-06-27-aalesunds-fk-skarbovik
+    date: 1981-06-27
+    season: 1981
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 06db98878e6e109e13df9d79a0443175
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810629_99_146_1
+      url: https://www.nb.no/items/06db98878e6e109e13df9d79a0443175?page=6
+      issued: 1981-06-29
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-06-29, side 7, bekrefter Aalesunds FK–Skarbøvik 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-07-05-sverre-aalesunds-fk
+    date: 1981-07-05
+    season: 1981
+    opponent: Sverre
+    opponentClubId: sverre
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f21f89ab0bdc41ed4380719ffd190cfe
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810706_99_152_1
+      url: https://www.nb.no/items/f21f89ab0bdc41ed4380719ffd190cfe?page=7
+      issued: 1981-07-06
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-07-06, side 8, bekrefter Sverre–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-07-08-aalesunds-fk-molde-fk
     date: 1981-07-08
     season: 1981
@@ -26703,6 +27176,111 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1981-08-02-fram-skatval-aalesunds-fk
+    date: 1981-08-02
+    season: 1981
+    opponent: Fram (Skatval)
+    opponentClubId: fram-skatval
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: cf810262e78e5b91a5ece7606f2b6413
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810803_99_176_1
+      url: https://www.nb.no/items/cf810262e78e5b91a5ece7606f2b6413?page=6
+      issued: 1981-08-03
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-08-03, side 7, bekrefter Fram (Skatval)–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-08-08-aalesunds-fk-bryn
+    date: 1981-08-08
+    season: 1981
+    opponent: Bryn
+    opponentClubId: bryn
+    competition: andredivisjon
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ec61c449ce022cdbee55ab9817031203
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810810_99_182_1
+      url: https://www.nb.no/items/ec61c449ce022cdbee55ab9817031203?page=6
+      issued: 1981-08-10
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-08-10, side 7, bekrefter Aalesunds FK–Bryn 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-08-19-clausenengen-aalesunds-fk
     date: 1981-08-19
     season: 1981
@@ -26727,6 +27305,58 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1981-08-23-aalesunds-fk-roros
+    date: 1981-08-23
+    season: 1981
+    opponent: Røros
+    opponentClubId: roros
+    competition: andredivisjon
+    homeAway: home
+    score: 0-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8c2f0b08117445b4446627ec6024ba27
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810824_99_194_1
+      url: https://www.nb.no/items/8c2f0b08117445b4446627ec6024ba27?page=7
+      issued: 1981-08-24
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-08-24, side 8, bekrefter Aalesunds FK–Røros 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-08-29-aalesunds-fk-andalsnes
     date: 1981-08-29
     season: 1981
@@ -26751,6 +27381,324 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1981-09-06-stjordals-blink-aalesunds-fk
+    date: 1981-09-06
+    season: 1981
+    opponent: Stjørdals Blink
+    opponentClubId: stjordals-blink
+    competition: andredivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 365d3a81d8682bd17df2a4c7f4b7ef59
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810907_99_206_1
+      url: https://www.nb.no/items/365d3a81d8682bd17df2a4c7f4b7ef59?page=6
+      issued: 1981-09-07
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-09-07, side 7, bekrefter Stjørdals Blink–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-09-13-aalesunds-fk-brekken
+    date: 1981-09-13
+    season: 1981
+    opponent: Brekken
+    opponentClubId: brekken
+    competition: andredivisjon
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: dbf782a5cf381c8d91a7d8e8e761ce60
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810914_99_212_1
+      url: https://www.nb.no/items/dbf782a5cf381c8d91a7d8e8e761ce60?page=7
+      issued: 1981-09-14
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-09-14, side 8, bekrefter Aalesunds FK–Brekken 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-09-20-namsos-aalesunds-fk
+    date: 1981-09-20
+    season: 1981
+    opponent: Namsos
+    opponentClubId: namsos
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: addafe8457e94fa2344de55cbaa297d6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810921_99_218_1
+      url: https://www.nb.no/items/addafe8457e94fa2344de55cbaa297d6?page=9
+      issued: 1981-09-21
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-09-21, side 10, bekrefter Namsos–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-09-27-aalesunds-fk-strindheim
+    date: 1981-09-27
+    season: 1981
+    opponent: Strindheim
+    opponentClubId: strindheim
+    competition: andredivisjon
+    homeAway: home
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 1717a326849fe4a9656cd07257cc21c6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810928_99_224_1
+      url: https://www.nb.no/items/1717a326849fe4a9656cd07257cc21c6?page=6
+      issued: 1981-09-28
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-09-28, side 7, bekrefter Aalesunds FK–Strindheim 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-10-03-skarbovik-aalesunds-fk
+    date: 1981-10-03
+    season: 1981
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 81abd33230a291700c76f6014b6e9787
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19811005_99_230_1
+      url: https://www.nb.no/items/81abd33230a291700c76f6014b6e9787?page=6
+      issued: 1981-10-05
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-10-05, side 7, bekrefter Skarbøvik–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1981-10-11-aalesunds-fk-sverre
+    date: 1981-10-11
+    season: 1981
+    opponent: Sverre
+    opponentClubId: sverre
+    competition: andredivisjon
+    homeAway: home
+    score: 4-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7bd9ba8b83da57477243a7ded3af816f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19811012_99_236_1
+      url: https://www.nb.no/items/7bd9ba8b83da57477243a7ded3af816f?page=6
+      issued: 1981-10-12
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1981-10-12, side 7, bekrefter Aalesunds FK–Sverre 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1982-04-25-hodd-aalesunds-fk
     date: 1982-04-25
     season: 1982

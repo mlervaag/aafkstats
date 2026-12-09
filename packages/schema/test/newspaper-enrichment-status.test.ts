@@ -9,6 +9,13 @@ import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enri
 // batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
 // til låsen for batchen.
 const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling E 1981. De fire andre seriekampene er datert fra Tidens Krav.
+  "1981-05-03-bryn-aalesunds-fk", "1981-05-06-aalesunds-fk-fram-skatval", "1981-05-16-roros-aalesunds-fk",
+  "1981-05-31-aalesunds-fk-stjordals-blink", "1981-06-06-brekken-aalesunds-fk", "1981-06-14-aalesunds-fk-namsos",
+  "1981-06-21-strindheim-aalesunds-fk", "1981-06-27-aalesunds-fk-skarbovik", "1981-07-05-sverre-aalesunds-fk",
+  "1981-08-02-fram-skatval-aalesunds-fk", "1981-08-08-aalesunds-fk-bryn", "1981-08-23-aalesunds-fk-roros",
+  "1981-09-06-stjordals-blink-aalesunds-fk", "1981-09-13-aalesunds-fk-brekken", "1981-09-20-namsos-aalesunds-fk",
+  "1981-09-27-aalesunds-fk-strindheim", "1981-10-03-skarbovik-aalesunds-fk", "1981-10-11-aalesunds-fk-sverre",
   // 3. divisjon avdeling D 1984.
   "1984-04-29-aalesunds-fk-bergsoy", "1984-05-13-aalesunds-fk-ny-krohnborg", "1984-05-15-skarbovik-aalesunds-fk",
   "1984-05-20-aalesunds-fk-halsnoy", "1984-05-23-orsta-aalesunds-fk", "1984-05-27-os-aalesunds-fk",

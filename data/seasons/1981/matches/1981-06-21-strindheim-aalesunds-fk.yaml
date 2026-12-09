@@ -1,0 +1,62 @@
+id: 1981-06-21-strindheim-aalesunds-fk
+date: 1981-06-21
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1981
+  stage: regular_season
+home:
+  clubId: strindheim
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: lerkendal-stadion
+neutralVenue: false
+referee: Viglund Rimolsrønning
+events:
+  - minute: 42
+    type: penalty_goal
+    team: home
+    player: Arve Aspaas
+  - minute: 77
+    type: goal
+    team: home
+    player: Hans Ivar Myran
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f6bec804df6b1fff74d2620bca8f5a3b?page=7
+    date: 1981-06-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f6bec804df6b1fff74d2620bca8f5a3b?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 22.6.1981 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Strindheim–AaFK 2–0 sier at kampen ble spilt «i går», søndag 21. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f6bec804df6b1fff74d2620bca8f5a3b?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1981-06-22, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

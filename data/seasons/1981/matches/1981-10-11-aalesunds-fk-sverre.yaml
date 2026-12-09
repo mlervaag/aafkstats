@@ -1,0 +1,74 @@
+id: 1981-10-11-aalesunds-fk-sverre
+date: 1981-10-11
+dateConfidence: exact
+kickoff: 13:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1981
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: sverre
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 2500
+referee: Jan Anders Olsen
+events:
+  - type: goal
+    team: home
+    player: Eivind Syversen
+  - type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 33
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - type: goal
+    team: home
+    player: Harald Thorsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7bd9ba8b83da57477243a7ded3af816f?page=6
+    date: 1981-10-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5067a990607dbc44e4e4582958650345?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 10.10.1981 s. 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. AaFKs annonse for kampen mot Sverre oppgir avspark «søndag 11. oktober» kl. 13.00 på Kråmyra eller Aksla stadion, søndag 11. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7bd9ba8b83da57477243a7ded3af816f?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 12.10.1981 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Sverre 4–0 kaller Sverre «søndagens» motstander, søndag 11. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7bd9ba8b83da57477243a7ded3af816f?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1981-10-12, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
