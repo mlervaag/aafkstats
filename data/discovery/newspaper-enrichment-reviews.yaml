@@ -13176,39 +13176,46 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1986-05-20, side 9, bekrefter Aalesunds FK–Vidar 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-13-namsos-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: b6bfd16b8dbc29df72e71cb8a3919331
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860524_104_115_1
-        url: https://www.nb.no/items/b6bfd16b8dbc29df72e71cb8a3919331?page=8
-        issued: 1986-05-24
+      - issueId: 48d5164ca91c20933a4a3235c1896c4e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860814_104_185_1
+        url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+        issued: 1986-08-14
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a292
-          - fixture_list
-          - preview
-    issueId: b6bfd16b8dbc29df72e71cb8a3919331
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860524_104_115_1
-    url: https://www.nb.no/items/b6bfd16b8dbc29df72e71cb8a3919331?page=8
-    issued: 1986-05-24
+        genres:
+          - match_report
+    issueId: 48d5164ca91c20933a4a3235c1896c4e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860814_104_185_1
+    url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+    issued: 1986-08-14
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a292
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1986-08-14, side 9, bekrefter Namsos–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-06-01-aalesunds-fk-sk-brann
     status: ocr_correlated
     reviewMethod: facsimile
