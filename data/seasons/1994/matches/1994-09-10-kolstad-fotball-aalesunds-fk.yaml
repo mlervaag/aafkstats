@@ -10,14 +10,53 @@ competition:
 home:
   clubId: kolstad-fotball
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+referee: Bjarne Hansen
+events:
+  - minute: 4
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 16
+    type: goal
+    team: home
+    player: Nils Brå
+  - minute: 39
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 54
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 61
+    type: own_goal
+    team: away
+  - minute: 69
+    type: goal
+    team: home
+    player: Øyvind Lein
+  - minute: 73
+    type: goal
+    team: home
+    player: Cato Sundberg
+  - minute: 81
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 87
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8a00ba623d2814db5f03665c5b4bc613?page=17
+    date: 1994-09-12
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +70,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a00ba623d2814db5f03665c5b4bc613?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-09-12, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

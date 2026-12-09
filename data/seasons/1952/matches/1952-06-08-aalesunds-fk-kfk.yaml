@@ -15,7 +15,32 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 2000
+events:
+  - minute: 3
+    type: own_goal
+    team: home
+    player: Mokkelbost
+  - minute: 14
+    type: missed_penalty
+    team: away
+    player: Mokkelbost
+  - minute: 48
+    type: goal
+    team: away
+    player: Larsen
+  - minute: 64
+    type: goal
+    team: away
+    player: Frank Aspen
+  - minute: 66
+    type: goal
+    team: home
+    player: Bernt Sulebust
+  - minute: 74
+    type: goal
+    team: home
+    player: Ringdal
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/b248924bf21a2d0c27c6aa04640d88c8?page=3
@@ -34,11 +59,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 9.6.1952 s. 4 av en assistent 8. desember 2026. Referatet sier at Ålesund vant seriekampen mot KFK 3–2 «i går», søndag 8. juni, etter 1–0 ved pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b248924bf21a2d0c27c6aa04640d88c8?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - events
+    note: Lest i faksimile av Tidens Krav 1952-06-09, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -48,3 +75,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1952 (s. 13) fører ÅFK–KFK 3–2 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

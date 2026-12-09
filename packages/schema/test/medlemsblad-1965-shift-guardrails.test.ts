@@ -93,8 +93,9 @@ describe("Medlemsblad 1965 Scan 14 Year Shift Guardrails - PR 204", () => {
 
     const independentNbMatches = [
       "1955-04-22-aalesunds-fk-rollon",
-      "1955-05-15-aalesunds-fk-rollon",
-      "1955-05-19-aalesunds-fk-rollon",
+      // Kampene mot Rollon 15. mai og Sykkylven 19. mai og finalen mot Aksla 6. november er lest
+      // i faksimilen av Sunnmørsposten og ført på nytt. Rollon og Sykkylven er koblet til linjene
+      // for 1955 i medlemsbladet.
       "1955-05-30-aalesunds-fk-molde-fk",
       "1955-07-11-aalesunds-fk-hodd",
       // De to KFK-kampene hadde feil hjemmelag og er ført på nytt. Kampen mot Langevåg
@@ -102,7 +103,6 @@ describe("Medlemsblad 1965 Scan 14 Year Shift Guardrails - PR 204", () => {
       "1955-08-14-aalesunds-fk-kfk",
       "1955-09-12-aalesunds-fk-guard",
       "1955-10-09-kfk-aalesunds-fk",
-      "1955-11-06-hodd-aalesunds-fk",
     ];
 
     for (const mId of independentNbMatches) {

@@ -1,0 +1,120 @@
+id: 1988-06-26-bodo-glimt-aalesunds-fk
+date: 1988-06-26
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: bodo-glimt
+  score: 6
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: aspmyra-stadion
+neutralVenue: false
+attendance: 1170
+referee: Terje Singsaas
+events:
+  - minute: 2
+    type: penalty_goal
+    team: home
+    player: Bjørn Nilsen
+  - minute: 31
+    type: goal
+    team: home
+    player: Steinar Nordvik
+  - minute: 40
+    type: goal
+    team: home
+    player: Bjørn Nilsen
+  - minute: 58
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 67
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Lars Johan Bjerknes
+  - minute: 70
+    type: goal
+    team: home
+    player: Bjørn Nilsen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Petter Hagen
+    playerOff: Einar Arne Roth
+  - minute: 86
+    type: goal
+    team: home
+    player: Steinar Nordvik
+  - minute: 88
+    type: penalty_goal
+    team: home
+    player: Steinar Nordvik
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Morten Kristiansen
+      - Lars Johan Bjerknes
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Arild Holm
+    subs:
+      - Ernie Rekdal
+      - Petter Hagen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fc2e149aa21139f0270fe35025652ad9?page=8
+    date: 1988-06-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c3c1d27d5a70b9a8f447bf030144457?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 25.6.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Bodø/Glimt–ÅFK i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 26. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fc2e149aa21139f0270fe35025652ad9?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 27.6.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Bildeteksten ved referatet om Bodø/Glimt–AaFK 6–1 sier at kampen ble spilt «i går», søndag 26. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fc2e149aa21139f0270fe35025652ad9?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-06-27, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

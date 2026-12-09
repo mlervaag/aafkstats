@@ -10,17 +10,72 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: start
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1230
+referee: Kjell Alseth
+events:
+  - minute: 35
+    type: substitution
+    team: home
+    player: Petter Hagen
+    playerOff: Brian Strømsholm
+  - minute: 39
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 44
+    type: goal
+    team: away
+    player: Krister Isaksen
+  - minute: 48
+    type: substitution
+    team: home
+    player: Rune Dyb
+    playerOff: Frank Mathiesen
+  - minute: 58
+    type: goal
+    team: away
+    player: Frode Fredriksen
+  - minute: 80
+    type: goal
+    team: away
+    player: Krister Isaksen
+  - minute: 81
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Dag Petter Breivik
+      - Arnt Vidar Fiskerstrand
+      - Glenn Hartmann
+      - Erling Ytterland
+      - Kristian Klausen
+      - Bjørn Tore Hansen
+    subs:
+      - Rune Dyb
+      - Petter Hagen
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/947929ba32d051b627bf4628a0c9f1f5?page=19
     date: 1997-05-07
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/539d16a607e4744d4a066740bd82633e?page=18
+    date: 1997-05-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1997/First.html
@@ -39,15 +94,28 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-05-04-aalesunds-fk-start
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/539d16a607e4744d4a066740bd82633e?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1997-05-05, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970507-947929ba32d051b627bf4628a0c9f1f5
     page: "20"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-05-04-aalesunds-fk-start
+manual: []

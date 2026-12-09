@@ -43,7 +43,9 @@ Det som leses, føres i `data/discovery/facsimile-readings/<avis>-<sesong>.yaml`
 `packages/schema/src/historical/facsimile-readings.ts`): utgave, URN, side,
 resultat og pause slik avisa trykte dem, bane, tilskuere, dommer med klubb, mål, kort og
 laguttak med formasjon og innbyttere. Kort uten minutt og omtrentlige tilskuertall
-(«ca. 500») står bare der, fordi kampfila krever minutt og eksakte tall. Navn som avisa
+(«ca. 500») står bare der, fordi kampfila krever minutt på kort og eksakte tall. Mål uten
+minutt føres i kampfila. Da står målene og kortene med minutt i den rekkefølgen lesingen
+har dem, og byttene etter dem, fordi lesingens rekkefølge er den eneste kampfila har. Navn som avisa
 skriver ulikt for samme spiller, føres i `names` med formen arkivet bruker. Det er
 leserens avgjørelse, og den står synlig i fila.
 
@@ -55,7 +57,18 @@ følger Sunnmørsposten, og en lesing fra en annen avis ville byttet den ut.
 bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel. Et mål uten
 navn stanser ellers hele lesingen, men ikke når målene er holdt tilbake. Lesingene av
 Tidens Krav, Nordlandsposten, Fredriksstad Blad, Moss Dagblad og Moss Avis er beskrevet i
-[JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md).
+[JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md). Der Sunnmørsposten ikke har boksen, er tre kamper
+lest i en annen avis, hver i sin fil: AaFK–Varegg 1982 i Bergens Arbeiderblad, AaFK–Hødd 1982
+i NTB-boksen i Tidens Krav og AaFK–Ham-Kam 1990 i Hamar Arbeiderblad. Namsos–AaFK 1986 er
+lest i både Sunnmørsposten og Namdal Arbeiderblad. Lokalavisa bekrefter boksen, men har ikke
+Namsos' startellever.
+
+Referatene i Tidens Krav fra 1948–1954 har ingen boks. Målscorere, minutter og dommer står i
+løpende tekst, og spillerne kalles ofte bare ved plassen på laget («i.h.», «c.l.»). Lesingene
+står i `tidens-krav-1948-1954.yaml`. Minutt i andre omgang er regnet fra pause og ført med 45
+lagt til, og «åtte minutter før slutt» er ført som 82. Mangler navnet på én målscorer, er
+hele mållista holdt tilbake med `eventsWithheld`. Kampene der avisa bare har resultatet i en
+spalte, er ikke lest.
 
 Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
 kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i
@@ -108,6 +121,11 @@ spillerbørsen og motstanderens i boksen:
   egne rader med minutt og hvem de erstattet. Cupfinalen står som 2–2 etter ekstraomganger i
   toppen av boksen. Hvordan målene fordelte seg på ordinær tid og ekstraomganger, står i
   lesingens `note`.
+- 1981: de fleste referatene fra 3. divisjon har ingen faktaboks. Der det er en boks, gir den
+  resultat og pause, bane, tilskuere, mål med minutt, dommer med klubb og kort, men ikke
+  laguttak. Ellers leses minutt, dommer og tilskuere i referatteksten. Mål uten minutt føres
+  i den rekkefølgen referatet gir dem. AaFKs annonse i avisa dagen før gir avsparkstiden for
+  hjemmekampene.
 - 1982: boksen står under kamptittelen («ÅFK–Steinkjer 1–1 (0–0)») og gir bane,
   tilskuere, målrekka med minutt («Mål: 1–0 Harald Thorsen (60)» eller «65 min. 1–0»),
   dommer med klubb og gule kort. Den har ikke laguttak. «Ca. 2000 tilskuere» føres som
@@ -117,8 +135,11 @@ spillerbørsen og motstanderens i boksen:
   innbytterne i parentes («Jarle Myking (75 min. Erik Fosse)»). Noen bokser gir begge lag.
   Stjernene etter laget er en vurdering og føres ikke. Kallenavnet «Bobbo» Aam føres som
   John Helge Aam.
-- 1984: boksen er som i 1982, uten laguttak. Boksen fra Atlanten gir innbytterne i
+- 1984: NM-boksen er som i 1982, uten laguttak. Boksen fra Atlanten gir innbytterne i
   stedet for dommeren. Uten startelleveren føres de ikke, men står i lesingens `note`.
+  Seriekampboksen gir i tillegg AaFKs lag med innbyttere, minutt og hvem de erstattet, og
+  noen ganger motstanderens lag. To bokser gir laget bare med etternavn. Fotballrunden i
+  lørdagsavisa gir dag og avsparkstid for helgens kamper.
 - 1985: boksen er som i 1983, med AaFKs lag og innbytterne i parentes. Gule kort står uten
   minutt. En boks som lister flere spillere enn elleve uten å si hvem som gikk ut, gir ikke
   laguttak.
@@ -128,10 +149,58 @@ spillerbørsen og motstanderens i boksen:
 - 1987: boksen er som i 1986. Etter uavgjort gir boksen straffesparkkonkurransen. Kampfila
   har ikke noe felt for den, så den står i lesingens `note`.
 - 1988: boksen er som i 1987. Står laget bare med etternavn, og ingen annen boks samme år
-  gir fornavnene, føres ikke laget.
+  gir fornavnene, føres ikke laget. Kampprogrammet i avisa dagen før gir dag og avsparkstid
+  for seriekampene. En boks som gir færre enn elleve spillere, gir ikke laguttak.
 - 1989: boksen heter «kampfakta» fra juni, men innholdet er som i 1988.
 - 1990: boksen heter «kampfakta» hele året og er som i 1989. En boks der laget mangler et
   navn, føres uten lag.
+- 1991: boksen er som i 1990. Innbytterne står i parentes etter spilleren de erstattet
+  («Roger Lervik (Kai Birger Myrold 70. minutt)»). Tallet etter dommerklubben og stjernene
+  under laget er vurderinger og føres ikke. NM-boksene kan stå uten laguttak. Er
+  Sunnmørsposten og Tidens Krav uenige om et målminutt, holdes målene tilbake med
+  `eventsWithheld`.
+- 1992: boksen har ikke laguttak lenger. AaFKs lag står i poengbørsen på samme side, med
+  innbytterne i parentes under spilleren de erstattet («(Petter Hagen 58. min.)»). Mot Hødd har
+  børsen begge lagene. Poengene i børsen og tallet etter dommerens klubb føres ikke. Et omtrentlig
+  tilskuertall («Ca. 700») står som `attendanceApprox` i lesingen.
+- 1993: boksen og børsen er som i 1992. Mot Hødd har spelarbørsene begge lagene og gir
+  spilletid («i 7 min.»), ikke innbyttingsminutt, så byttene føres uten minutt. Står innbytteren
+  på egen rad med minutt, føres bare minuttet. For kampene mot Moss er lesingene fra Moss Avis og
+  Moss Dagblad lest først. Der Sunnmørsposten avviker, holdes mål og kort tilbake.
+- 1994: boksen heter «fakta» og står ved referatet. Den gir divisjon, resultat med pause,
+  bane, tilskuere, målrekka med stilling og minutt, dommer med klubb og gule kort, men ikke
+  laguttak. Tallet etter dommerens klubb og «Stjerner AaFK» er vurderinger og føres ikke.
+  Avisa har ingen spillerbørs for AaFK, og resultatspalten på sportssidene gir bare
+  resultater og tabeller. Dagsordet står i ingressen, i bildeteksten eller i referatet, ikke
+  i boksen. Boksene fra Ørsta er på nynorsk. I NM gir boksen sluttresultatet etter
+  ekstraomgangene, og målrekka viser med minutt over 90 hvordan målene fordelte seg. Et mål
+  uten minutt («1–11 Klausen») gjør at hendelsene ikke føres.
+- 1995: boksen heter «fakta» og gir resultat med pause, bane, tilskuere, målrekka med stilling
+  og minutt, dommer med klubb og kortene. AaFKs lag står i spillerbørsen («AaFK-børsen»,
+  «Poengbørs AaFK» eller «Spillerbørs AaFK»), med innbytteren i parentes under spilleren han
+  erstattet. Står innbytteren på egen rad med minutt, føres bare minuttet. Mot Sogndal i mai og
+  i to av NM-kampene har avisa ingen børs. Mot Molde i NM står begge lagene. Karakterene i børsen
+  og tallet etter dommerens klubb føres ikke. For kampene mot Moss er lesingene fra Moss Avis og
+  Moss Dagblad lest først. Der Sunnmørsposten avviker, holdes mål og kort tilbake.
+- 1996: boksen heter «fakta» og er som i 1995. AaFKs lag står i «AaFK-børsen», med innbytteren
+  i parentes under spilleren han erstattet. Står innbytteren på samme rad som en spiller, med
+  minutt og karakter, er det uklart hvem han erstattet, og bare minuttet føres. To børser
+  oppgir hvor lenge innbytteren spilte («i 38 min.»), ikke når han kom inn. Da føres ingen
+  minutt. Mot Hødd hjemme og borte står begge lagene. I NM mot Skarbøvik har avisa ingen børs.
+  Karakterene i børsen og tallet etter dommerens klubb føres ikke.
+- 1997: faktaboksen står ved referatet og gir resultat og pause, bane, tilskuere, målrekka
+  med minutt, dommer med klubb og kortene uten minutt. AaFKs lag står i spillerbørsen, med
+  innbytterne i parentes under spilleren de erstattet. Mot Hødd har begge lagene egen børs,
+  ellers står bare AaFKs lag. En innbytter som spilte lenge nok til å få karakter, står på egen
+  rad, som «Navn (46. min.)», uten å si hvem han erstattet. Da føres bare minuttet. Karakterene
+  i børsen og tallet etter dommerens klubb føres ikke.
+- 1998: som i 1997. Fra høsten skriver flere børser spilletid («i 21 min.») i stedet for
+  innbyttingsminutt. Da føres hvem som gikk ut, og minuttet regnes som 90 minus spilletiden.
+- 1999: boksen heter «fakta» og gir resultat og pause, bane, tilskuere, målrekka med minutt,
+  dommer med klubb og kortene uten minutt. Den har ikke laget, og det er ingen spillerbørs ved
+  referatet. Bare returkampen i kvalifiseringen mot Tromsdalen har «AaFKs lag» med innbyttere.
+  «Stjerner AaFK» er en vurdering og føres ikke, og det gjør heller ikke tallet etter dommerens
+  klubb.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -160,7 +229,7 @@ fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 ka
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
 med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
 32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
-og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. Fra 1984 har arkivet bare de fire NM-kampene, og alle er lest. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. Fra 1988 har arkivet bare de to NM-kampene, og begge er lest. 1989 er lest med alle 22 kampene i 2. divisjon, og 1990 med 25 av 26 kamper i 2. divisjon og NM. For Velledalen/Ringen–AaFK
+og NM. Fra tiden før 2000 er 1981 lest med de 18 seriekampene i 3. divisjon som manglet, og de er opprettet fra lesingen. 1982 er lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. 1984 er lest med alle 26 kampene i 3. divisjon og NM. De 22 seriekampene er opprettet fra lesingen. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. 1988 er lest med alle 24 kampene i 2. divisjon og NM. De 22 seriekampene er opprettet fra lesingen. 1989 er lest med alle 22 kampene i 2. divisjon, og 1990 med 25 av 26 kamper i 2. divisjon og NM. Nivå 2 heter 1. divisjon fra 1991, og 1991 er lest med 24 av 25 kamper i 1. divisjon og NM. 1992 er lest med alle 24 kamper i 1. divisjon og NM, og 1993 med alle 25. 1994 er lest med alle 24 kampene i 2. divisjon, som da var nivå 3, og NM, og 1995 med alle 25 kampene i 1. divisjon og NM. 1996 er lest med alle 23 kampene i 1. divisjon og NM. 1997 er lest med alle 27 kamper i 1. divisjon og NM, og 1998 med alle 29. 1999 er lest med alle 25 kampene i 2. divisjon, som da var nivå 3, NM og kvalifiseringen. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i

@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 2
+venueId: varden-kunstgress
 neutralVenue: false
 attendance: 1200
 referee: Geir Charles Grindheim
@@ -103,6 +104,12 @@ providers:
       - referee
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1989-06-19, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/21a2cd305b230f8f28a7790de04cba95?page=14
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1989-06-19, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19890619-21a2cd305b230f8f28a7790de04cba95

@@ -379,7 +379,7 @@ const getMatch = defineTool({
     const events = await query(
       ctx,
       `SELECT minute, stoppage, event_type, team, player, assist
-       FROM match_events WHERE match_id = ${id} ORDER BY minute, stoppage`,
+       FROM match_events WHERE match_id = ${id} ORDER BY event_index`,
     );
     if (match.isError) return match;
     if (resultRows(match).length === 0) {

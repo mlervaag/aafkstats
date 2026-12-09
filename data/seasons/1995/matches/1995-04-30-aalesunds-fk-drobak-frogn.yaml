@@ -10,13 +10,55 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: drobak-frogn
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1305
+referee: Per Ivar Staberg
+events:
+  - minute: 18
+    type: penalty_goal
+    team: away
+    player: Jan Fjeller
+  - minute: 62
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Kristian Klausen
+  - minute: 71
+    type: goal
+    team: away
+    player: Thomas Michelsen
+  - minute: 72
+    type: substitution
+    team: home
+    player: Kai Birger Myrold
+    playerOff: Ola Engvik
+  - minute: 81
+    type: goal
+    team: away
+    player: Jan Geir Nomerstad
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Ola Engvik
+      - Christian Busæt
+      - Pål Stadsnes
+      - Rune Sunde
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Kai Birger Myrold
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/38b1a575da5f5b47dd2b8086017f17c4?page=18
@@ -40,6 +82,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38b1a575da5f5b47dd2b8086017f17c4?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-05-02, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950502-38b1a575da5f5b47dd2b8086017f17c4
+    page: "19"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +107,3 @@ aliases:
   fotball-no: "99003"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950502-38b1a575da5f5b47dd2b8086017f17c4
-    page: "19"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

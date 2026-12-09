@@ -15,9 +15,42 @@ away:
   clubId: vard-haugesund
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 620
+referee: Tor Sunde
+events:
+  - minute: 64
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Kristian Klausen
+  - minute: 76
+    type: substitution
+    team: home
+    player: Ingolf Røren
+    playerOff: Petter Hagen
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Petter Hagen
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Ingolf Røren
+      - Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/659731ee386f89346997664ac4621ec4?page=16
+    date: 1992-09-14
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83061&underside=kamper
@@ -32,6 +65,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99114.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/659731ee386f89346997664ac4621ec4?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-09-14, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

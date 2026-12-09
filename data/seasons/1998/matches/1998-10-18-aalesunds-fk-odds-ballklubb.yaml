@@ -15,8 +15,40 @@ away:
   clubId: odds-ballklubb
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 800
+referee: Stig Rune Krokdal
+events:
+  - minute: 49
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 69
+    type: substitution
+    team: home
+    player: Brian Strømsholm
+    playerOff: Christian Busæt
+  - minute: 82
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Per Olav Sætre
+      - Herman Ekeberg
+      - Joachim Torp
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Kenneth Ove Sunde
+      - Arnt Vidar Fiskerstrand
+      - Johnny Vattøy
+      - Pål Stadsnes
+    subs:
+      - Brian Strømsholm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4b1a60ea855bb3357a03561013ab68e8?page=16
@@ -43,12 +75,14 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-10-18-aalesunds-fk-odd
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b1a60ea855bb3357a03561013ab68e8?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-10-19, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19981019-4b1a60ea855bb3357a03561013ab68e8
     page: "17"
@@ -59,5 +93,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 800
-referee: Stig Rune Krokdal
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-10-18-aalesunds-fk-odd
+manual: []

@@ -10,14 +10,45 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: skarbovik
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1880
+referee: Sindre Eikrem
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 30
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 60
+    type: goal
+    team: home
+    player: Roy Magne Sunde
+  - minute: 75
+    type: goal
+    team: away
+    player: Tom Gøran Jonsson
+  - minute: 87
+    type: goal
+    team: home
+    player: Ole Johnny Ødegaard
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: home
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d302372e738c2250bcc824e80606ef63?page=16
+    date: 1999-08-09
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=113181&underside=kamper
@@ -32,6 +63,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 15120206090.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d302372e738c2250bcc824e80606ef63?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-08-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

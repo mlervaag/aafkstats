@@ -9,16 +9,30 @@ competition:
 home:
   clubId: bryne
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+events:
+  - minute: 47
+    type: goal
+    team: home
+    player: Geir Herrem
+  - minute: 55
+    type: goal
+    team: home
+    player: Asgeir Kleppa
+  - type: goal
+    team: away
+    player: Helge Nøstdahl
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/08359e53bbf8dc83521fa5c7aceaf4fa?page=0
+    date: 1975-04-28
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/6876a2eca7936904bca7ba691a37f01a?page=6
     date: 1975-04-28
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +40,15 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6876a2eca7936904bca7ba691a37f01a?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1975-04-28, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
@@ -52,3 +70,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

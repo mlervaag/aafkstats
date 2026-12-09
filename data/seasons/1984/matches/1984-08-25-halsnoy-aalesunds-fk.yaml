@@ -1,0 +1,105 @@
+id: 1984-08-25-halsnoy-aalesunds-fk
+date: 1984-08-25
+dateConfidence: exact
+kickoff: 15:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: halsnoy
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+neutralVenue: false
+attendance: 700
+referee: Carl Helge Hana
+events:
+  - minute: 28
+    type: goal
+    team: away
+    player: Odd-Egil Nøstdahl
+  - minute: 30
+    type: goal
+    team: away
+    player: Odd-Egil Nøstdahl
+  - minute: 53
+    type: goal
+    team: home
+    player: Halvor Øvrevik
+  - minute: 60
+    type: substitution
+    team: away
+    player: Tore Brogstad
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 62
+    type: goal
+    team: home
+    player: Halvor Øvrevik
+  - minute: 65
+    type: substitution
+    team: away
+    player: Steinar Skodje
+    playerOff: Terje Dahl
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Geir Sandal
+      - Olav Aarø
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Grønningsæter
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Frode Furseth
+    subs:
+      - Steinar Skodje
+      - Tore Brogstad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a87387cbad3b89b77b660f3705b6893e?page=8
+    date: 1984-08-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/47bad78ceeb3a09df61bd8fb95229a79?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 25.8.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Halsnøy–ÅFK i 3. divisjon avdeling D «i dag» kl. 15.00, lørdag 25. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a87387cbad3b89b77b660f3705b6893e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 27.8.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Halsnøy–AaFK 2–2 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 25.8.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a87387cbad3b89b77b660f3705b6893e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-08-27, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

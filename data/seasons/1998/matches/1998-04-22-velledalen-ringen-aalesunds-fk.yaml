@@ -10,14 +10,38 @@ competition:
 home:
   clubId: velledalen-ringen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 neutralVenue: false
-events: []
-externalReports: []
+referee: Sindre Eikrem
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: John Arne Riise
+  - minute: 14
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 55
+    type: goal
+    team: away
+    player: John Arne Riise
+  - minute: 75
+    type: goal
+    team: away
+    player: Bjørn Tore Hansen
+  - minute: 88
+    type: goal
+    team: away
+    player: Bjørn Tore Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/52ab2dec10295a6f69c73a148019d7f5?page=25
+    date: 1998-04-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1998/Cup.html
@@ -31,6 +55,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52ab2dec10295a6f69c73a148019d7f5?page=25
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-04-23, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

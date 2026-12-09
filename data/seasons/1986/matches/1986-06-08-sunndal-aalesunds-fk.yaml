@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 2
+venueId: sande-stadion
 neutralVenue: false
 attendance: 500
 referee: Steinar Aas
@@ -124,6 +125,12 @@ providers:
     fields:
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1986-06-09, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3fc656179f4083aece19d83a215d7c02?page=10
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1986-06-09, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860609-3fc656179f4083aece19d83a215d7c02

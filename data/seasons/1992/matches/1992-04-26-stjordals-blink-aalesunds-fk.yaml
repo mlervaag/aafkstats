@@ -15,11 +15,38 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: overlands-minde
 neutralVenue: false
-events: []
+attendance: 735
+referee: Thorbjørn Aass
+events:
+  - minute: 58
+    type: substitution
+    team: away
+    player: Petter Hagen
+    playerOff: Ingolf Røren
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Terje Skauvik
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Ingolf Røren
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Petter Hagen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/fd52cbcf4709fe00ddecb34d94cfeaae?page=0
+    date: 1992-04-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fd52cbcf4709fe00ddecb34d94cfeaae?page=14
     date: 1992-04-27
 providers:
   - providerId: fotball-no
@@ -40,6 +67,28 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fd52cbcf4709fe00ddecb34d94cfeaae?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-04-27, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fd52cbcf4709fe00ddecb34d94cfeaae?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1992-04-27, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920427-fd52cbcf4709fe00ddecb34d94cfeaae
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +96,3 @@ aliases:
   fotball-no: "99006"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920427-fd52cbcf4709fe00ddecb34d94cfeaae
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -15,7 +15,16 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 5
+    type: own_goal
+    team: away
+  - type: goal
+    team: away
+    player: Helge Nøstdahl
+  - type: goal
+    team: home
+    player: Øivind Kringstad
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/96dfb7fa2ed6f1abe11031c4c60e6053?page=8
@@ -32,9 +41,15 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 29.5.1978 s. 9 av en assistent 8. desember 2026. Notisen sier at Aalesund vant seriekampen mot Valder på Vigra «lørdag», 27. mai, etter selvmål og et mål av Helge Nøstdahl før Valder reduserte. Resultatlista på samme side fører Valder–Aalesund 1–2, og kampen ble spilt på Vigra, ikke i Ålesund. Notisen gir ikke stillingen ved pause, dommer eller tilskuertall. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/96dfb7fa2ed6f1abe11031c4c60e6053?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1978-05-29, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

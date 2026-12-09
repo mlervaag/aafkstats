@@ -1,0 +1,120 @@
+id: 1988-09-11-aalesunds-fk-hamarkameratene
+date: 1988-09-11
+dateConfidence: exact
+kickoff: 17:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+away:
+  clubId: hamarkameratene
+  score: 2
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 3224
+referee: Geir Ch. Grindheim
+events:
+  - minute: 12
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 33
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 49
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 53
+    type: goal
+    team: home
+    player: Lars Johan Bjerknes
+  - minute: 61
+    type: goal
+    team: away
+    player: Espen Eikebråten
+  - minute: 79
+    type: goal
+    team: away
+    player: Hallgeir Finbråten
+  - minute: 83
+    type: substitution
+    team: home
+    player: Ernie Rekdal
+    playerOff: Lars Johan Bjerknes
+  - minute: 84
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 88
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Per Arne Aase
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Jarle Ødegård
+      - Axel Martinussen
+      - Eivind Syversen
+      - Per Arne Aase
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Tore Brogstad
+    subs:
+      - Ernie Rekdal
+      - Flemming Dyrkorn
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ac984e7f6b358b4adf9ae3a5024b9c55?page=8
+    date: 1988-09-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/99ffb5e9334f1ff96112e58cd0e3ef91?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 10.9.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–HamKam i 2. divisjon avdeling B «Søndag» kl. 17.00, søndag 11. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac984e7f6b358b4adf9ae3a5024b9c55?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 12.9.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Bildeteksten ved referatet om AaFK–HamKam 5–2 viser til kampen «i går», søndag 11. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac984e7f6b358b4adf9ae3a5024b9c55?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-09-12, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

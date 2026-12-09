@@ -1,0 +1,93 @@
+id: 1963-06-16-raufoss-il-aalesunds-fk
+date: 1963-06-16
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: raufoss-il
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: A. Rutgerson
+lineups:
+  home:
+    starters:
+      - A. Engebretsen
+      - O. Villåsen
+      - U. Ness
+      - K. Amundstuen
+      - G. Steen
+      - K. Solberg
+      - R. Strandbakke
+      - J. Bekkelien
+      - E. Østeng
+      - S. Bredo-Østlien
+      - E. Langedal
+    subs: []
+  away:
+    starters:
+      - Sigurd Tafjord
+      - Jarle Kleive
+      - Torbjørn Aarø
+      - Bror Johansen
+      - Johan Pedersen
+      - Einar With
+      - Arne Finsnes
+      - Jarle Kristoffersen
+      - A. Rutgerson
+      - Kjell Iversen
+      - Steinar Nedregård
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9d8a6ac8d916041aaf47cc6f6768751c?page=2
+    date: 1963-06-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d8a6ac8d916041aaf47cc6f6768751c?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 17.6.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet er datert «Raufoss, søndag», søndag 16. juni, og sier at ÅFK vant 1–0. Banen er ikke nevnt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d8a6ac8d916041aaf47cc6f6768751c?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-06-17, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Raufoss* 1—0» blant kampene i 2. divisjon, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

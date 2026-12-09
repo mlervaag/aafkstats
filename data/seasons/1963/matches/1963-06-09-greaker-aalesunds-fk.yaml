@@ -1,0 +1,68 @@
+id: 1963-06-09-greaker-aalesunds-fk
+date: 1963-06-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: greaker
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: S. E. Olsen
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: John Hansen
+  - minute: 85
+    type: goal
+    team: home
+    player: Roger Bjørklund
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9d3d2f9f9c16da1a754cf5ce2f499efb?page=2
+    date: 1963-06-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d3d2f9f9c16da1a754cf5ce2f499efb?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 10.6.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet er datert «Moa Stadion søndag», søndag 9. juni, og sier at Greåker vant 2–0. Banen finnes ikke i arkivet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d3d2f9f9c16da1a754cf5ce2f499efb?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-06-10, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Greåker* 0—2» blant kampene i 2. divisjon, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

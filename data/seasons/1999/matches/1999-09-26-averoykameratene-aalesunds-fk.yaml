@@ -16,6 +16,7 @@ away:
   score: 5
   halfTimeScore: 1
 neutralVenue: false
+attendance: 86
 referee: Ole Bjørn Moen
 events:
   - minute: 26
@@ -60,6 +61,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/dae84b67958e42bfa0e9ee170df50563?page=17
     date: 1999-09-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/659bd99179fd8a3f910431c8f70be976?page=18
+    date: 1999-09-27
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=113181&underside=kamper
@@ -85,6 +89,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Tidens Krav 1999-09-27, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/659bd99179fd8a3f910431c8f70be976?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-09-27, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

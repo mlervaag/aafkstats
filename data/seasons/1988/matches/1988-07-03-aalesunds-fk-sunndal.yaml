@@ -1,0 +1,96 @@
+id: 1988-07-03-aalesunds-fk-sunndal
+date: 1988-07-03
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: sunndal
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Arne Grindstuen
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Morten Kristiansen
+  - minute: 70
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 70
+    type: substitution
+    team: home
+    player: Arild Holm
+    playerOff: Ernie Rekdal
+  - minute: 82
+    type: goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Ernie Rekdal
+    subs:
+      - Arild Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d9359079704c17c105b3ac3c625153e7?page=10
+    date: 1988-07-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8583923182e42518d4e70bed2c34086e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 2.7.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Sunndal i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 3. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d9359079704c17c105b3ac3c625153e7?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 4.7.1988 s. 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Sunndal 3–0 nevner ikke dagen, men en sidesak på samme side sier at Kjetil Osvold var på Kråmyra «i går» for å se AaFK, søndag 3. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d9359079704c17c105b3ac3c625153e7?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-07-04, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

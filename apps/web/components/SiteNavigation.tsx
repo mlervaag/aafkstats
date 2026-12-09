@@ -19,6 +19,7 @@ const primary: NavigationLink[] = [
 ];
 
 const project: NavigationLink[] = [
+  { href: "/nytt", label: "Nytt i arkivet", active: (path) => path === "/nytt" },
   { href: "/mangler", label: "Hva mangler?", active: (path) => path === "/mangler" || path.startsWith("/mangler/") },
   { href: "/data", label: "Datasettet", active: (path) => path === "/data" },
   { href: "/utviklere", label: "For utviklere", active: (path) => path === "/utviklere" },

@@ -1,0 +1,64 @@
+id: 1963-05-19-lisleby-aalesunds-fk
+date: 1963-05-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: lisleby
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+referee: Leif Gulliksen
+events:
+  - minute: 4
+    type: penalty_goal
+    team: away
+    player: Bror Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aab11a8a9c4fb21e208fd6de32efd5df?page=1
+    date: 1963-05-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab11a8a9c4fb21e208fd6de32efd5df?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 20.5.1963 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 1–0 over Lisleby, og bildeteksten sier at kampen ble spilt «i går», søndag 19. mai. Banen er ikke nevnt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab11a8a9c4fb21e208fd6de32efd5df?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-05-20, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Lisleby* 1—0» blant kampene i 2. divisjon, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

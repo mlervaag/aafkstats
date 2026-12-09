@@ -10,14 +10,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: vard-haugesund
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 760
+referee: Kjell Alseth
+events:
+  - minute: 60
+    type: goal
+    team: away
+    player: Wim Balm
+  - minute: 60
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Kristian Klausen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Bjørn Brungot
+    playerOff: Erik Fosse
+  - minute: 75
+    type: goal
+    team: away
+    player: Ivar B. Arnesen
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: away
+    player: Ivar B. Arnesen
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Eivind Syversen
+      - Erik Fosse
+      - Petter Hagen
+      - Jan Ove Lange
+      - Ole André Fet
+      - Bjarte Skuseth
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Bjørn Brungot
+      - Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/eab9c0bac2d3ce6faeec28a0c88d5b7c?page=14
+    date: 1993-07-12
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83060&underside=kamper
@@ -32,6 +78,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99058.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eab9c0bac2d3ce6faeec28a0c88d5b7c?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-07-12, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

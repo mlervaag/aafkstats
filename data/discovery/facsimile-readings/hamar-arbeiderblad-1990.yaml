@@ -1,0 +1,62 @@
+# Lesing fra faksimilen av Hamar Arbeiderblad, AaFK–Ham-Kam 10. juni 1990.
+# Bare fakta fra faktaboksen ved kampreferatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten 11. juni 1990 var en nødutgave under en konflikt i 65 aviser og har bare
+# resultatet. Hamar Arbeiderblad kom ut som vanlig, og boksen «Kampfakta» har bane, mål med
+# minutt, begge lagene, dommer og tilskuere. «(Navn 13 min.)» sier ikke om det er minuttet for
+# byttet eller tiden innbytteren spilte, og byttene føres uten minutt. «Ham-Kams beste» er en
+# vurdering og føres ikke.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/hamar-arbeiderblad-1990.yaml
+contract: nb-facsimile-readings@1
+newspaper: Hamar Arbeiderblad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Hamar Arbeiderblad er åpen for alle hos Nasjonalbiblioteket for denne årgangen. Utgave og
+  side står ved lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Navnene på AaFK-spillerne holdes som i Sunnmørsposten 1990, så ingen deles i to.
+  Helge Botne: Helge Bortne
+  Frank Austdahl: Frank Austdal
+  John Harjo: Jon Harjo
+  # Sunnmørsposten fører Arnt Vidar Fiskerstrand i alle 1990-boksene. Han er den eneste
+  # Fiskerstrand i AaFK-lagene det året.
+  Arnt O. Fiskerstrand: Arnt Vidar Fiskerstrand
+readings:
+  - matchId: 1990-06-10-aalesunds-fk-hamarkameratene
+    issueId: "8ae477c94592aca9976dffa364a28f12"
+    urn: URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_19900611_66_130_1
+    issued: 1990-06-11
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 800
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 39, type: goal, team: home, player: Helge Botne }
+      - { minute: 50, type: goal, team: away, player: Ståle Solbakken }
+      - { minute: 60, type: goal, team: away, player: Terje Kojedal }
+      - { minute: 70, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 73, type: goal, team: home, player: Frode Myklebust }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Thomas Mala, Eivind Syversen, Helge Botne, Frank Austdahl, John Harjo, Mark Quamina, Rune Sunde, Frode Myklebust, Terje Johnsen]
+        substitutes:
+          - { player: Arnt O. Fiskerstrand, replaced: Terje Johnsen }
+      - team: away
+        starters: [Morten Svalstad, Knut Hagen, Tor Inge Smedås, Terje Kojedal, Hallgeir Finbråten, Cato Erstad, Vegard Skogheim, Ståle Solbakken, Espen Eikebråten, Stein Kollshaugen, Arve Svorkmo]
+        substitutes:
+          - { player: Stein Arne Ingelstad, replaced: Hallgeir Finbråten }
+          - { player: Truls Nordby Johansen, replaced: Vegard Skogheim }
+    note: >-
+      Tilskuertallet er trykt «Ca. 800». Byttene står som «13 min.», «45 min.» og «8 min.» og
+      er ført uten minutt.

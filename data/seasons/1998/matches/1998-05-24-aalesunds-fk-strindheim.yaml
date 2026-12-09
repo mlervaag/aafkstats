@@ -15,8 +15,56 @@ away:
   clubId: strindheim
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 548
+referee: Per Ivar Staberg
+events:
+  - minute: 10
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 21
+    type: goal
+    team: away
+    player: Thomas Melum
+  - minute: 46
+    type: substitution
+    team: home
+    player: Roy Magne Sunde
+    playerOff: Joachim Torp
+  - minute: 74
+    type: substitution
+    team: home
+    player: Ola Svensson
+    playerOff: Dag Petter Breivik
+  - minute: 85
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 85
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Bjørn Tore Hansen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - John Arne Riise
+      - Erling Ytterland
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
+      - Joachim Torp
+    subs:
+      - Ola Svensson
+      - Christian Busæt
+      - Roy Magne Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4f8d1cdf10a7d18d2e33521092ccfe19?page=16
@@ -43,12 +91,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-05-24-aalesunds-fk-strindheim
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f8d1cdf10a7d18d2e33521092ccfe19?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-05-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980525-4f8d1cdf10a7d18d2e33521092ccfe19
     page: "17"
@@ -59,5 +109,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 548
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-05-24-aalesunds-fk-strindheim
+manual: []

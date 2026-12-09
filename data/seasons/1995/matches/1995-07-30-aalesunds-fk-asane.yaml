@@ -10,16 +10,47 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: asane
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1100
+referee: Egil Arne Kleven
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 70
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Erik Birkevold
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Pål Stadsnes
+      - Roy Magne Sunde
+      - Jan Erik Halkjelsvik
+      - Erik Birkevold
+      - Erling Ytterland
+      - Kai Birger Myrold
+      - Ola Engvik
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/577403d9c28c01e09911bea784d60dba?page=6
+    date: 1995-07-31
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/577403d9c28c01e09911bea784d60dba?page=14
     date: 1995-07-31
 providers:
   - providerId: fotball-no
@@ -40,6 +71,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/577403d9c28c01e09911bea784d60dba?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-07-31, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950731-577403d9c28c01e09911bea784d60dba
+    page: "7"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +97,3 @@ aliases:
   fotball-no: "99077"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950731-577403d9c28c01e09911bea784d60dba
-    page: "7"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

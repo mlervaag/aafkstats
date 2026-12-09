@@ -1,0 +1,95 @@
+id: 1984-08-19-ny-krohnborg-aalesunds-fk
+date: 1984-08-19
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: ny-krohnborg
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 75
+referee: Jan Vallestad
+events:
+  - minute: 21
+    type: goal
+    team: home
+    player: Roald Hjørnevik
+  - minute: 46
+    type: goal
+    team: away
+    player: Odd-Egil Nøstdahl
+  - minute: 71
+    type: goal
+    team: home
+    player: Kjell Rune Pedersen
+  - minute: 77
+    type: goal
+    team: away
+    player: Odd-Egil Nøstdahl
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Steinar Krøvel
+      - John Helge Aam
+      - Frode Furseth
+      - Olav Grønningsæter
+      - Tore Brogstad
+      - Odd-Egil Nøstdahl
+      - Harald Thorsen
+    subs:
+      - Sture Fladmark
+      - Geir Sandal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7ea433fecfc8eab3bab2e76399983d58?page=9
+    date: 1984-08-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4ef2b71ed1c965dfd763020afe0cc4e?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 18.8.1984 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Ny-Krohnborg–ÅFK i 3. divisjon avdeling D «søndag» kl. 16.00, søndag 19. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ea433fecfc8eab3bab2e76399983d58?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 20.8.1984 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Ny-Krohnborg–AaFK 2–2 sier at kampen ble spilt «i går», søndag 19. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ea433fecfc8eab3bab2e76399983d58?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-08-20, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

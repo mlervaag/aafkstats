@@ -1,0 +1,75 @@
+id: 1964-07-04-aalesunds-fk-braatt
+date: 1964-07-04
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: braatt
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 33
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 75
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a2ff42e17ce29d186323cfaf930d80bf?page=6
+    date: 1964-07-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a2ff42e17ce29d186323cfaf930d80bf?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 6.7.1964 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–0 over Braatt «Lørdag», 4. juli, og bildeteksten sier Aksla. Det var omkampen etter at kampen 14. juni ble avbrutt i tåke. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a2ff42e17ce29d186323cfaf930d80bf?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-07-06, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+    page: "48"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: Sesongoversiktens seriekamper (s. 48) fører kampen mot Braatt hjemme med 2–0 sett fra AaFK.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Braatt 2—0» blant seriekampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

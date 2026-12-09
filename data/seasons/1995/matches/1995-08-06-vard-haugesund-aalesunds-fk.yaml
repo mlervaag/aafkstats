@@ -10,14 +10,57 @@ competition:
 home:
   clubId: vard-haugesund
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 232
+referee: Ansgar Ophuus
+events:
+  - minute: 60
+    type: goal
+    team: home
+    player: Paul Lindholm
+  - minute: 64
+    type: substitution
+    team: away
+    player: Marius Liavåg
+    playerOff: Johnny Vattøy
+  - minute: 69
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Ola Engvik
+  - minute: 85
+    type: substitution
+    team: away
+    player: Erik Birkevold
+    playerOff: Kai Birger Myrold
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Christian Busæt
+      - Erling Ytterland
+      - Ola Engvik
+      - Pål Stadsnes
+      - Kai Birger Myrold
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Marius Liavåg
+      - Arnt Vidar Fiskerstrand
+      - Erik Birkevold
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3a5a30f383018dfe131929e98bc9d273?page=19
+    date: 1995-08-07
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83064&underside=kamper
@@ -36,6 +79,24 @@ providers:
     url: https://www.nb.no/items/3a5a30f383018dfe131929e98bc9d273?page=19
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3a5a30f383018dfe131929e98bc9d273?page=19
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-08-07, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950807-3a5a30f383018dfe131929e98bc9d273
+    page: "20"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +104,3 @@ aliases:
   fotball-no: "99081"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950807-3a5a30f383018dfe131929e98bc9d273
-    page: "20"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

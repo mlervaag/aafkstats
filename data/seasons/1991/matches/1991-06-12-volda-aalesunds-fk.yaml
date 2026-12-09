@@ -10,14 +10,28 @@ competition:
 home:
   clubId: volda
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: volda-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 650
+referee: Lars Kåre Rogne
+events:
+  - minute: 38
+    type: goal
+    team: away
+    player: Kai Birger Myrold
+  - minute: 84
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/14e00c4b6f4d51a2b553c1979c98d13e?page=18
+    date: 1991-06-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1991/Cup.html
@@ -31,14 +45,35 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/14e00c4b6f4d51a2b553c1979c98d13e?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1991-06-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/14e00c4b6f4d51a2b553c1979c98d13e?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1991-06-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1991
+    page: "19"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1991-cup-1991-06-12-volda-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1991
-    page: "19"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.

@@ -1,0 +1,107 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1957.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1957 har ingen faktaboks. Resultat, målscorere og dommer står i løpende
+# tekst, og minuttet står bare ved noen av målene. Referatene gir ikke laguttak.
+# Et mål som avisa plasserer «etter en halvtime» av 2. omgang, føres som minutt 75, og et mål
+# «29 minutter» etter pause som minutt 74.
+#
+# Kampene er de fem seriekampene som manglet i landsdelsserien 1956/57 og 1957/58
+# (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1957-05-19-aalesunds-fk-molde-fk
+    issueId: "5fe45e5f61846ea2824b285b18a10d1e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570520_75_114_1
+    issued: 1957-05-20
+    page: 2
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla Stadion
+    referee: Arthur Johannesen
+    events:
+      - { minute: 30, type: goal, team: away, player: Kåre Elvsås }
+      - { type: goal, team: home, player: Asbjørn Rutgersen }
+      - { minute: 48, type: goal, team: away, player: Kåre Elvsås }
+      - { type: goal, team: away, player: Hemnes }
+    note: >-
+      Ingen laguttak, tilskuertall eller dommerklubb i referatet. Målrekken gir 1–3. Rutgersen
+      utlignet like før pause. Siste mål var et langskudd av indre høyre Hemnes, som en ÅFK-spiller
+      styrte i mål. Referatet gir bare etternavnet.
+  - matchId: 1957-05-26-kfk-aalesunds-fk
+    issueId: "1b4787a7daccb63d9b093e8d38771556"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570527_75_120_1
+    issued: 1957-05-27
+    page: 2
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Gressbanen
+    referee: Olav Kvendseth
+    refereeClub: Vågen
+    events:
+      - { minute: 74, type: goal, team: home, player: Kjell Larsen }
+      - { type: goal, team: home, player: Kjell Larsen }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Banen er trykt «Gressbana». Det første målet
+      kom 29 minutter etter pause, og det andre en stund senere.
+  - matchId: 1957-06-02-aalesunds-fk-langevag
+    issueId: "37582d4a46f01a62da946f4b375be3d8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570603_75_125_1
+    issued: 1957-06-03
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla Stadion
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { minute: 6, type: goal, team: away, player: Magne Fylling }
+      - { type: goal, team: away, player: Magne Fylling }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: home, player: Jan Larsen }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Pausen er ikke trykt, men Langevåg ledet 1–0
+      og økte til 2–0 tidlig i 2. omgang.
+  - matchId: 1957-08-11-langevag-aalesunds-fk
+    issueId: "c4db852e22c3dbd8bb231bb23e10dc3d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570812_75_184_1
+    issued: 1957-08-12
+    page: 2
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Einar Wangsvik
+    refereeClub: Hødd
+    events:
+      - { minute: 75, type: goal, team: home, player: Jarle Sæther }
+      - { type: goal, team: home, player: Jarle Sæther }
+      - { minute: 85, type: missed_penalty, team: away }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Banen er trykt «Langevågbanen» og finnes ikke
+      i arkivet. Første mål kom etter en halvtime av 2. omgang, det andre like etter. ÅFKs
+      straffespark fem minutter før slutt gikk utenfor. Skytteren er ikke nevnt.
+  - matchId: 1957-09-08-aalesunds-fk-spjelkavik
+    issueId: "8cad542110f31df738709a4f14624b95"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570909_75_208_1
+    issued: 1957-09-09
+    page: 2
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    referee: Rolf Larssen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Pausen er ikke trykt, men målet kom tidlig i
+      2. omgang.

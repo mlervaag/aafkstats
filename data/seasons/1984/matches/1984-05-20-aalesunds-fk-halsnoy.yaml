@@ -1,0 +1,100 @@
+id: 1984-05-20-aalesunds-fk-halsnoy
+date: 1984-05-20
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: halsnoy
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 700
+referee: Bernhard Riksfjord
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 49
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 67
+    type: substitution
+    team: home
+    player: Steinar Krøvel
+    playerOff: Jan Erik Sørnes
+  - minute: 72
+    type: substitution
+    team: home
+    player: Gunnar Fugelsø
+    playerOff: Geir Sandal
+  - minute: 78
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 87
+    type: goal
+    team: away
+    player: Kjell Inge Hansen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Geir Sandal
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Harald Thorsen
+      - Stig Kavli
+      - Tore Brogstad
+    subs:
+      - Gunnar Fugelsø
+      - Steinar Krøvel
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/76130ced0df59b463190b2b087fadfd5?page=11
+    date: 1984-05-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/76130ced0df59b463190b2b087fadfd5?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 21.5.1984 s. 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Halsnøy 3–1 sier at kampen ble spilt «i går», søndag 20. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/76130ced0df59b463190b2b087fadfd5?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-05-21, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

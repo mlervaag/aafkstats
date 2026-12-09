@@ -10,14 +10,19 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: rosenborg-bk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: aksla-stadion
 neutralVenue: false
+attendance: 2500
 events: []
-externalReports: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/0fea6edbf021d5eba710ee234fd28360?page=7
+    date: 1965-08-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1965/Cup.html
@@ -34,23 +39,33 @@ providers:
   - providerId: sunnmore-fotballkrets
     url: https://www.fotball.no/globalassets/krets/sunnmore/om-kretsen/arsrapporter/arsrapport-1965.pdf
     retrievedAt: 2026-08-15
-    fields: &a1
+    fields:
       - competition
       - competition.round
       - home.clubId
       - away.clubId
       - home.score
       - away.score
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1965-cup-1965-08-01-aalesunds-fk-rosenborg
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0fea6edbf021d5eba710ee234fd28360?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1965-08-02, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1965
     page: "4"
-    fields: *a1
+    fields:
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
     fields:
@@ -58,3 +73,9 @@ sources:
       - away.score
       - competition
     note: Klubbens egen sesongoppstilling (skann 45) fører NM 3. runde ÅFK–Rosenborg 3–2 hjemme. Bekrefter resultatet uavhengig av kretsårsrapporten; kilden gir ingen dato.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1965-cup-1965-08-01-aalesunds-fk-rosenborg
+manual: []

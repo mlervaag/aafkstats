@@ -15,8 +15,46 @@ away:
   clubId: lyn
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 543
+referee: Stig Rune Krokdal
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 62
+    type: goal
+    team: home
+    player: Joachim Torp
+  - minute: 84
+    type: substitution
+    team: home
+    player: Dag Petter Breivik
+    playerOff: Erling Ytterland
+  - minute: 88
+    type: substitution
+    team: home
+    player: Kristian Klausen
+    playerOff: Johnny Vattøy
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Per Olav Sætre
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Joachim Torp
+      - Kenneth Ove Sunde
+      - Amund Skiri
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Johnny Vattøy
+      - Erling Ytterland
+    subs:
+      - Kristian Klausen
+      - Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f4aab34723258938f281072e387fd908?page=18
@@ -43,12 +81,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-09-13-aalesunds-fk-lyn
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4aab34723258938f281072e387fd908?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-09-14, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980914-f4aab34723258938f281072e387fd908
     page: "19"
@@ -59,5 +99,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 543
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-09-13-aalesunds-fk-lyn
+manual: []

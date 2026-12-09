@@ -186,6 +186,8 @@ events:
 Gyldige typer: goal, own_goal, penalty_goal, missed_penalty, yellow_card,
 second_yellow_card, red_card, substitution (med playerOff), var_decision.
 Tilleggstid skrives som minute: 45 med stoppage: 2 — ikke som minute: 47.
+Gir kilden bare målscorerne, utelates minute på målene, og målene står i den
+rekkefølgen de falt. Kort og bytter må ha minutt.
 
 ${SOURCE_RULES}
 

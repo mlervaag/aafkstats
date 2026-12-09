@@ -15,8 +15,46 @@ away:
   clubId: mjondalen
   score: 2
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2000
+referee: Jarle Nilsen
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Per Ivar Fornes
+  - minute: 37
+    type: goal
+    team: away
+    player: Tommy Hansen
+  - minute: 61
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Terje Johnsen
+  - minute: 79
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Kai Birger Myrold
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Jon Harjo
+      - Kai Birger Myrold
+      - Dag Petter Breivik
+      - Frode Myklebust
+      - Terje Johnsen
+    subs:
+      - Flemming Dyrkorn
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/69b1ab872448a50f579d4d2fd942dd29?page=12
@@ -45,13 +83,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99027"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69b1ab872448a50f579d4d2fd942dd29?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1991-05-27, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910527-69b1ab872448a50f579d4d2fd942dd29
     page: "13"
@@ -63,6 +101,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2000
-referee: Jarle Nilsen
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99027"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

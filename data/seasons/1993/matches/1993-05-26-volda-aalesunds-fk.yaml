@@ -10,16 +10,45 @@ competition:
 home:
   clubId: volda
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 266
+referee: Einar Halle
+events:
+  - minute: 19
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 21
+    type: goal
+    team: home
+    player: Stein Holsvik
+  - minute: 49
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 57
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 71
+    type: goal
+    team: home
+    player: Oddvar Sæter
+  - minute: 85
+    type: goal
+    team: away
+    player: Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=0
+    date: 1993-05-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=20
     date: 1993-05-27
 providers:
   - providerId: rsssf
@@ -39,19 +68,34 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1993-cup-1993-05-26-volda-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-05-27, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1993
     page: "19"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19930527-b8a12b3a8407c5219b0fa7900031dea9
     page: "1"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1993-cup-1993-05-26-volda-aalesunds-fk
+manual: []

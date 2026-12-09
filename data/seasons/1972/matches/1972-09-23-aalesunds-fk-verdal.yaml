@@ -14,9 +14,17 @@ away:
   clubId: verdal
   score: 0
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+events:
+  - minute: 56
+    type: goal
+    team: home
+    player: Per Skotte
+  - minute: 60
+    type: goal
+    team: home
+    player: Svein Rødland
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/2aafa15f17f7d5542103391ebbacc700?page=5
@@ -36,9 +44,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 25.9.1972 s. 6 av en assistent 8. desember 2026. Referatet sier at første omgang var målløs under vanskelige forhold «på Aksla stadion lørdag», 23. september. Etter pause scoret Per Skotte 1–0 og Svein Rødland 2–0, som ble sluttresultatet mot bunnlaget Verdal. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2aafa15f17f7d5542103391ebbacc700?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1972-09-25, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

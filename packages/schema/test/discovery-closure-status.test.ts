@@ -75,7 +75,10 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1955 && entry.currentCoordinate.season <= 1964)).toHaveLength(100);
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1965 && entry.currentCoordinate.season <= 1974)).toHaveLength(16);
     // Tidligere ukoblede Wave 2-påstander som nå er koblet til kanoniske kamper
-    // skal ikke bli liggende i review-køen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(83);
+    // skal ikke bli liggende i review-køen. De fire linjene for 1955 mot Rollon, Sykkylven,
+    // Langevåg og Hødd er koblet til kamper lest i Sunnmørsposten, og det samme gjelder
+    // linjene for høsten 1956 mot Rollon og Hødd, og for 1957 mot Molde, KFK, Langevåg (to)
+    // og Spjelkavik. Det samme gjelder 1958-linjene som er koblet til kamper lest i Sunnmørsposten.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(70);
   }, 120_000);
 });

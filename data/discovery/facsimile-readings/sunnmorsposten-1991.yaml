@@ -1,0 +1,632 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1991.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «kampfakta» og står ved referatet. Den gir divisjon, resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb, gule kort uten minutt og AaFKs lag
+# med innbytterne i parentes («Roger Lervik (Kai Birger Myrold 70. minutt)»). Tallet etter
+# dommerklubben og stjernene under laget er en vurdering og føres ikke.
+#
+# Dagen er kontrollert mot referatet etter tabellen «Hva som teller som sikker dag» i
+# docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md. Dagordet står som kommentar over hver lesing.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1991.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Boksen fra Haugesund 1. juni skriver Mathisen og Myrvold. De andre boksene og arkivet
+  # skriver Mathiesen og Myrold.
+  Frank Mathisen: Frank Mathiesen
+  Kai Birger Myrvold: Kai Birger Myrold
+  # Boksen fra Strømmen 23. juni skriver John Harjo. De andre boksene skriver Jon.
+  John Harjo: Jon Harjo
+readings:
+  # Dag: «i går» i mandagsavisa 29. april.
+  - matchId: 1991-04-28-aalesunds-fk-bryne
+    issueId: "d2898d5562d066f6efc72e98996259a7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910429_109_97_1
+    issued: 1991-04-29
+    page: 13
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1350
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 49, type: goal, team: home, player: Terje Johnsen }
+      - { minute: 90, type: penalty_goal, team: home, player: Helge Bortne }
+      - { type: yellow_card, team: away, player: Jan Harald Forsmo }
+      - { type: yellow_card, team: away, player: Ola Lanes }
+      - { type: yellow_card, team: away, player: Magnar Birkeland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Dag Petter Breivik, Frank Austdal, Roger Lervik, Ingolf Røren, Frode Myklebust, Terje Johnsen]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 70, replaced: Roger Lervik }
+          - { player: Jon Harjo, minute: 77, replaced: Ingolf Røren }
+    note: Boksen gir bare AaFKs lag.
+  # Dag: «gårsdagens Høddvoll-møte» i mandagsavisa 6. mai.
+  - matchId: 1991-05-05-hodd-aalesunds-fk
+    issueId: "6ecdc2938374e91ac7449111e3f19037"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910506_109_102_1
+    issued: 1991-05-06
+    page: 19
+    printed: { home: 0, away: 0 }
+    venue: Høddvoll
+    attendance: 2212
+    referee: Terje Klungerbo
+    refereeClub: Rosenborg
+    events:
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: home, player: Per Ivar Roald }
+    lineups:
+      - team: home
+        starters: [Arve Løseth, Geir Sundal, Einar Pieroth, Per Ivar Roald, Thor Hasund, Einar Magne Skeide, André Nevstad, Geir Holstad, Geir Hasund, Tor Arild Haddal, Tommy Sylte]
+        substitutes:
+          - { player: Roger Hauknes, minute: 84, replaced: Einar Magne Skeide }
+          - { player: Magnus Holstad, minute: 84, replaced: Tommy Sylte }
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Kai Birger Myrold, Dag Petter Breivik, Frode Myklebust, Terje Johnsen]
+        substitutes:
+          - { player: Jon Harjo, minute: 46, replaced: Ingolf Røren }
+          - { player: Arnt Vidar Fiskerstrand, minute: 77, replaced: Terje Johnsen }
+    note: Boksen gir ikke pausestilling.
+  # Dag: «Fana i går gjestet Kråmyra» i mandagsavisa 13. mai.
+  - matchId: 1991-05-12-aalesunds-fk-fana
+    issueId: "91d201888e0b2eb975a4fdfb2d637311"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910513_109_107_1
+    issued: 1991-05-13
+    page: 15
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1400
+    referee: Terje Klungerbo
+    refereeClub: Rosenborg
+    events:
+      - { minute: 9, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 29, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 32, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 50, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 85, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 89, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: away, player: Terje Jacobsen }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Dag Petter Breivik, Kai Birger Myrold, Frank Austdal, Jon Harjo, Frode Myklebust, Terje Johnsen]
+        substitutes:
+          - { player: Christian Busæt, minute: 85, replaced: Dag Petter Breivik }
+          - { player: Arnt Vidar Fiskerstrand, minute: 69, replaced: Terje Johnsen }
+    note: >-
+      Målrekka gir Myrolds og Myklebusts andre mål bare med etternavn. Boksen gir bare AaFKs
+      lag.
+  # Dag: «i går gjestet» Bislett i tirsdagsavisa 21. mai, etter 2. pinsedag.
+  - matchId: 1991-05-20-valerenga-aalesunds-fk
+    issueId: "cfbd5a9c350da4d88aaec7f9349b14f0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910521_109_112_1
+    issued: 1991-05-21
+    page: 16
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bislett stadion
+    attendance: 1704
+    referee: Arild Haugstad
+    refereeClub: Faaberg
+    events:
+      - { minute: 44, type: goal, team: home, player: Egil Johansen }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Jon Harjo, Terje Johnsen, Frode Myklebust]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 70, replaced: Dag Petter Breivik }
+          - { player: Arnt Vidar Fiskerstrand, minute: 80, replaced: Terje Johnsen }
+    note: Boksen fører hjemmelaget som «VIF Fotball». Boksen gir bare AaFKs lag.
+  # Dag: «Gårsdagens tap» på Kråmyra i mandagsavisa 27. mai.
+  - matchId: 1991-05-26-aalesunds-fk-mjondalen
+    issueId: "69b1ab872448a50f579d4d2fd942dd29"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910527_109_117_1
+    issued: 1991-05-27
+    page: 13
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 2000
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 10, type: goal, team: away, player: Per Ivar Fornes }
+      - { minute: 37, type: goal, team: away, player: Tommy Hansen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Jon Harjo, Kai Birger Myrold, Dag Petter Breivik, Frode Myklebust, Terje Johnsen]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 79, replaced: Kai Birger Myrold }
+          - { player: Johnny Vattøy, minute: 61, replaced: Terje Johnsen }
+    note: Boksen gir bare AaFKs lag. Boksen har ingen gule kort.
+  # Stranda–AaFK i NM 29. mai: Sunnmørsposten 30. mai, side 19, har bare NTBs resultatliste
+  # («Stranda–Aalesund 0-1 e.o.»), uten referat og uten boks. Utgavene 31. mai og 1. juni har
+  # heller ikke referat. Kampen er ikke ført her.
+  # Dag: ikke nevnt i referatet i mandagsavisa 3. juni. Datoen står fra NFF.
+  - matchId: 1991-06-01-haugar-aalesunds-fk
+    issueId: "600ac355dc22f62a0759c9ab01c3edd0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910603_109_123_1
+    issued: 1991-06-03
+    page: 13
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Haugesund stadion
+    attendance: 405
+    referee: Erling Haugen
+    refereeClub: Just
+    events:
+      - { minute: 23, type: goal, team: home, player: Atle Nesheim }
+      - { minute: 51, type: goal, team: away, player: Eivind Syversen }
+      - { minute: 69, type: goal, team: away, player: Frode Myklebust }
+      - { minute: 80, type: penalty_goal, team: home, player: Helge Bjønsaas }
+      - { type: yellow_card, team: home, player: Sjur Hauge }
+    lineups:
+      - team: away
+        starters: [Frank Mathisen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Frank Austdal, Kai Birger Myrvold, Jon Harjo, Dag Petter Breivik, Frode Myklebust, Flemming Dyrkorn]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 70, replaced: Dag Petter Breivik }
+    note: >-
+      Innbyttet står «(Arnt Vidar Fiskerstrand 70 minutter)» etter Breivik, i samme form som
+      «70. minutt» i de andre boksene, og er ført som minutt 70. Boksen gir bare AaFKs lag.
+  # Dag: «0-0 mot KFK i går» i mandagsavisa 10. juni.
+  - matchId: 1991-06-09-aalesunds-fk-kfk
+    issueId: "f7a295ab76df6b858c187d0ed57e0891"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910610_109_129_1
+    issued: 1991-06-10
+    page: 13
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1450
+    referee: Rune Tollefsen
+    refereeClub: Jarl
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Jon Harjo, Frode Myklebust, Flemming Dyrkorn]
+        substitutes:
+          - { player: Bjarte Skuseth, minute: 80, replaced: Kai Birger Myrold }
+          - { player: Arnt Vidar Fiskerstrand, minute: 66, replaced: Flemming Dyrkorn }
+    note: Boksen gir ikke pausestilling. Boksen gir bare AaFKs lag. Boksen har ingen gule kort.
+  # Dag: «I 2. runde-kampen på Volda stadion i går» i torsdagsavisa 13. juni.
+  - matchId: 1991-06-12-volda-aalesunds-fk
+    issueId: "14e00c4b6f4d51a2b553c1979c98d13e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910613_109_132_1
+    issued: 1991-06-13
+    page: 19
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Volda stadion
+    attendance: 650
+    referee: Lars Kåre Rogne
+    refereeClub: Brattvåg
+    events:
+      - { minute: 38, type: goal, team: away, player: Kai Birger Myrold }
+      - { minute: 84, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+    note: >-
+      Boksen har ikke laguttak. Referatet sier at Bjarte Skuseth og Arnt Vidar Fiskerstrand kom
+      inn for Jon Harjo og Dag Petter Breivik de siste 20 minuttene, uten å si hvem som
+      erstattet hvem. Boksen har ingen gule kort.
+  # Dag: «gårsdagens viktige kamp mot Surnadal» i mandagsavisa 17. juni.
+  - matchId: 1991-06-16-aalesunds-fk-surnadal
+    issueId: "29d74956c8ba4512212db30f22c17e48"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910617_109_135_1
+    issued: 1991-06-17
+    page: 13
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1100
+    referee: Terje Berentzen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 1, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 39, type: goal, team: home, player: Eivind Syversen }
+      - { minute: 65, type: goal, team: away, player: Svein Inge Kvande }
+      - { type: yellow_card, team: away, player: Ronald Snekvik }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Dag Petter Breivik, Bjarte Skuseth, Frank Austdal, Kai Birger Myrold, Frode Myklebust, Einar Arne Roth]
+        substitutes:
+          - { player: Jon Harjo, minute: 33, replaced: Bjarte Skuseth }
+    note: Boksen gir bare AaFKs lag.
+  # Dag: «i gårsdagens serierunde» og «i gårsdagens oppgjør på Strømmen stadion» i
+  # mandagsavisa 24. juni.
+  - matchId: 1991-06-23-strommen-aalesunds-fk
+    issueId: "d45bd3aaffddb196bc1be61d91f13687"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910624_109_141_1
+    issued: 1991-06-24
+    page: 16
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Strømmen stadion
+    attendance: 294
+    referee: Arild Torp
+    refereeClub: Stabæk
+    events:
+      - { type: goal, team: home, player: Tore Kallstad }
+      - { type: goal, team: home, player: Espen Hoff }
+      - { type: goal, team: home, player: Tom Selmer }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, John Harjo, Frode Myklebust, Einar Arne Roth]
+        substitutes:
+          - { player: Terje Johnsen, minute: 77, replaced: Dag Petter Breivik }
+          - { player: Arnt Vidar Fiskerstrand, minute: 46, replaced: John Harjo }
+    note: >-
+      Boksen har ikke målrekke eller bane. Banen står i referatet. Referatet gir målene til Tore
+      Kallstad, Espen Hoff og innbytteren Tom Selmer uten minutter. De står i avisas rekkefølge.
+      Boksen gir bare AaFKs lag.
+  # Dag: «gårsdagens 3. runde» i torsdagsavisa 27. juni.
+  - matchId: 1991-06-26-aalesunds-fk-molde-fk
+    issueId: "43c0db7a1889bc8f761b011049b81a65"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910627_109_144_1
+    issued: 1991-06-27
+    page: 21
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 1884
+    referee: Kjell Ahlseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 3, type: goal, team: away, player: Adrian Pennock }
+      - { minute: 24, type: goal, team: away, player: Petter Belsvik }
+      - { minute: 90, type: penalty_goal, team: home, player: Helge Bortne }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: Adrian Pennock }
+      - { type: yellow_card, team: away, player: Øystein Neerland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Jon Harjo, Frank Austdal, Kai Birger Myrold, Arnt Vidar Fiskerstrand, Frode Myklebust, Einar Arne Roth]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 64, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Tor Ola Pracy, minute: 80, replaced: Frode Myklebust }
+      - team: away
+        starters: [Morten Bakke, Geir Sperre, Adrian Pennock, Ulrich Møller, Sindre Rekdal, Bjørn Nilsen, Jan Erlend Kruse, Morten Kristiansen, Øyvind Leonhardsen, Petter Belsvik, Øystein Neerland]
+    note: >-
+      Lagene står bare med etternavn. AaFKs fornavn er tatt fra de andre boksene i 1991. Moldes
+      fornavn er tatt fra boksen Molde–Lyn i samme avis 22. juli, side 13, der de samme elleve
+      står med fullt navn.
+  # Dag: «I går løsnet» i mandagsavisa 15. juli.
+  - matchId: 1991-07-14-aalesunds-fk-frigg
+    issueId: "557dc50bb5ec52c8ba815d5e5d7f8af6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910715_109_159_1
+    issued: 1991-07-15
+    page: 11
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 997
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 28, type: goal, team: away, player: Lars Bang }
+      - { minute: 61, type: goal, team: home, player: Flemming Dyrkorn }
+      - { type: yellow_card, team: away, player: Alexander Sveen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Terje Johnsen, Roger Lervik, Jon Harjo, Flemming Dyrkorn, Einar Arne Roth]
+        substitutes:
+          - { player: Bjarte Skuseth, minute: 62, replaced: Terje Johnsen }
+          - { player: Frode Myklebust, minute: 78, replaced: Flemming Dyrkorn }
+    note: Boksen gir bare AaFKs lag.
+  # Dag: ikke nevnt i referatet i mandagsavisa 22. juli. Datoen står fra NFF.
+  - matchId: 1991-07-21-djerv-1919-aalesunds-fk
+    issueId: "ab373771a00a0c4321394c0d3d77a837"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910722_109_165_1
+    issued: 1991-07-22
+    page: 11
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 663
+    referee: Ivar Eriksen
+    refereeClub: Vikersund
+    events:
+      - { minute: 81, type: goal, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Karl Erik Karlsen }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Roger Lervik, Kai Birger Myrold, Jon Harjo, Flemming Dyrkorn, Einar Arne Roth]
+        substitutes:
+          - { player: Bjarte Skuseth, minute: 65, replaced: Roger Lervik }
+          - { player: Frode Myklebust, minute: 65, replaced: Jon Harjo }
+    note: Dommeren er trykt «Ivar A. Eriksen, Vikersund». Boksen gir bare AaFKs lag.
+  # Dag: «på Bryne stadion i går» i mandagsavisa 29. juli.
+  - matchId: 1991-07-28-bryne-aalesunds-fk
+    issueId: "e3113232d7a5a9fddfad3b051784ccfd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910729_109_171_1
+    issued: 1991-07-29
+    page: 11
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bryne stadion
+    attendance: 1007
+    referee: Terje Berentsen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 32, type: goal, team: home, player: Stig Norheim }
+      - { minute: 52, type: goal, team: home, player: Jan Bø }
+      - { type: yellow_card, team: home, player: Jan Bø }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Bjarte Skuseth, Kai Birger Myrold, Jon Harjo, Flemming Dyrkorn, Einar Arne Roth]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 75, replaced: Jon Harjo }
+          - { player: Frode Myklebust, minute: 56, replaced: Flemming Dyrkorn }
+    note: >-
+      Dommeren er trykt «Terje Berentsen». Boksen fra Surnadal-kampen 17. juni skriver
+      «Berentzen». Begge står som trykt, og avviket står i arbeidslista. Boksen gir bare AaFKs
+      lag.
+  # Dag: «gårsdagens kamp» i mandagsavisa 5. august.
+  - matchId: 1991-08-04-aalesunds-fk-hodd
+    issueId: "a61171a1e8673ffe3a3fd247f334b1c2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910805_109_177_1
+    issued: 1991-08-05
+    page: 11
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2100
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 71, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 87, type: goal, team: away, player: Geir Hasund }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Magnus Holstad }
+      - { type: yellow_card, team: away, player: Bjørge Worren }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Bjarte Skuseth, Kai Birger Myrold, Jon Harjo, Flemming Dyrkorn, Einar Arne Roth]
+        substitutes:
+          - { player: Frode Myklebust, minute: 86, replaced: Flemming Dyrkorn }
+      - team: away
+        starters: [Arve Løseth, Geir Sundal, Egil Ulfstein, Per Ivar Roald, André Gjerde, Magnus Holstad, André Nevstad, Geir Holstad, Einar Magne Skeide, Geir Hasund, Bjørge Worren]
+        substitutes:
+          - { player: Tommy Sylte, minute: 79, replaced: Magnus Holstad }
+          - { player: Thor Hasund, minute: 70, replaced: André Nevstad }
+    note: Boksen skriver banen bare «Kråmyra».
+  # Dag: ikke nevnt i referatet i mandagsavisa 12. august. Datoen (lørdag 10. august) står
+  # fra NFF.
+  - matchId: 1991-08-10-fana-aalesunds-fk
+    issueId: "eabfebbfe35264648f2bce62083282e5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910812_109_183_1
+    issued: 1991-08-12
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Fana stadion
+    attendance: 300
+    referee: Rune Tollefsen
+    refereeClub: Jarl
+    events:
+      - { minute: 46, type: goal, team: home, player: Pål Nysæther }
+      - { minute: 53, type: goal, team: home, player: Pål Nysæther }
+      - { minute: 65, type: goal, team: away, player: Frode Myklebust }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Jon Harjo, Bjarte Skuseth, Kai Birger Myrold, Einar Arne Roth, Frode Myklebust]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 58, replaced: Bjarte Skuseth }
+    note: >-
+      Målrekka gir Nysæthers andre mål bare med etternavn. Boksen har ingen gule kort. Boksen
+      gir bare AaFKs lag.
+  # Dag: «ÅFKs siste mål i går» i bildeteksten i mandagsavisa 19. august.
+  - matchId: 1991-08-18-aalesunds-fk-valerenga
+    issueId: "0d1596d310482eb32fb84c7e74e26145"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910819_109_189_1
+    issued: 1991-08-19
+    page: 11
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1183
+    referee: Svein G. Hermansen
+    refereeClub: Viking
+    events:
+      - { minute: 34, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 52, type: goal, team: home, player: Flemming Dyrkorn }
+      - { minute: 87, type: goal, team: away, player: Anders Jacobsen }
+      - { minute: 88, type: goal, team: home, player: Frode Myklebust }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Kai Birger Myrold, Bjarte Skuseth, Einar Arne Roth, Frank Austdal, Frode Myklebust, Flemming Dyrkorn]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 89, replaced: Kai Birger Myrold }
+          - { player: Jon Harjo, minute: 75, replaced: Flemming Dyrkorn }
+    note: >-
+      Boksen fører bortelaget som «VIF Fotball» og har ingen gule kort. Målrekka gir Myklebusts
+      andre mål bare med etternavn. Boksen gir bare AaFKs lag.
+  # Dag: «søndag ettermiddag» i mandagsavisa 26. august.
+  - matchId: 1991-08-25-mjondalen-aalesunds-fk
+    issueId: "333dcae56f35d19a5a1793e6a45d3cb1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910826_109_195_1
+    issued: 1991-08-26
+    page: 11
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nedre Eiker stadion
+    attendance: 1371
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { minute: 39, type: goal, team: home, player: Yngve Helmersen }
+      - { minute: 54, type: goal, team: home, player: Per Terje Markussen }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: home, player: Pål Skistad }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Bjarte Skuseth, Kai Birger Myrold, Einar Arne Roth, Flemming Dyrkorn, Frode Myklebust]
+        substitutes:
+          - { player: Jon Harjo, minute: 65, replaced: Bjarte Skuseth }
+          - { player: Ingolf Røren, minute: 65, replaced: Flemming Dyrkorn }
+    note: Boksen har ingen gule kort. Boksen gir bare AaFKs lag.
+  # Dag: «Spissene var ikke gode i går» i mandagsavisa 2. september.
+  - matchId: 1991-09-01-aalesunds-fk-haugar
+    issueId: "5182d3581d1ce171efcad31149ff2062"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910902_109_201_1
+    issued: 1991-09-02
+    page: 15
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1000
+    referee: Tor Sunde
+    refereeClub: Kristiansund
+    events:
+      - { minute: 32, type: goal, team: away, player: Frode Sandvik }
+      - { minute: 52, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 57, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 64, type: goal, team: home, player: Kai Birger Myrold }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Jan Erik Halkjelsvik, Eivind Syversen, Erik Fosse, Frank Austdal, Bjarte Skuseth, Kai Birger Myrold, Einar Arne Roth, Flemming Dyrkorn, Frode Myklebust]
+        substitutes:
+          - { player: Tor Ola Pracy, minute: 46, replaced: Bjarte Skuseth }
+          - { player: Jon Harjo, minute: 62, replaced: Frode Myklebust }
+    note: >-
+      Boksen skriver banen bare «Kråmyra» og har ingen gule kort. Målrekka gir Myrolds andre mål
+      bare med etternavn. Boksen gir bare AaFKs lag.
+  # Dag: «Gårsdagens uhyre viktige bunnkamp mot KFK» i mandagsavisa 9. september.
+  - matchId: 1991-09-08-kfk-aalesunds-fk
+    issueId: "cd90c98e69c5b08e2d4ad22de343b0a2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910909_109_207_1
+    issued: 1991-09-09
+    page: 13
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kristiansund Gressbane
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 62, type: goal, team: home, player: Ivar Pedersen }
+      - { minute: 77, type: goal, team: home, player: Ronald Wenaas }
+      - { minute: 78, type: goal, team: away, player: Tor Ola Pracy }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Jan Erik Halkjelsvik, Eivind Syversen, Erik Fosse, Jon Harjo, Frank Austdal, Kai Birger Myrold, Einar Arne Roth, Frode Myklebust, Flemming Dyrkorn]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 70, replaced: Jon Harjo }
+          - { player: Tor Ola Pracy, minute: 46, replaced: Flemming Dyrkorn }
+    eventsWithheld: >-
+      Målrekka gir Ivar Pedersen 62., Ronald Wenaas 77. og Tor Ola Pracy 78. minutt. Tidens
+      Krav gir 63, 77 og 77, og arkivet har minuttene derfra. Uenigheten står i arbeidslista,
+      og hendelsene er ikke ført herfra.
+    note: >-
+      Boksen sier 693 tilskuere, Tidens Krav 692. Tallet er holdt tilbake og står i
+      arbeidslista. Boksen gir bare AaFKs lag.
+  # Dag: «ÅFK gjorde jobben i går» i mandagsavisa 16. september.
+  - matchId: 1991-09-15-aalesunds-fk-strommen
+    issueId: "9ceca56f58530b22310294929f0fa5dd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910916_109_213_1
+    issued: 1991-09-16
+    page: 13
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 400
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 7, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 57, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 62, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 79, type: goal, team: home, player: Roger Lervik }
+      - { type: yellow_card, team: home, player: Ingolf Røren }
+      - { type: yellow_card, team: away, player: Tore J. Tømmerberg }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Eivind Syversen, Jan Erik Halkjelsvik, Erik Fosse, Ingolf Røren, Kai Birger Myrold, Roger Lervik, Tor Ola Pracy, Flemming Dyrkorn, Einar Arne Roth]
+        substitutes:
+          - { player: Christian Busæt, minute: 73, replaced: Ingolf Røren }
+          - { player: Bjarte Skuseth, minute: 60, replaced: Flemming Dyrkorn }
+    note: Målrekka gir Myrolds andre mål bare med etternavn. Boksen gir bare AaFKs lag.
+  # Dag: «gårsdagens bortekamp» i mandagsavisa 23. september.
+  - matchId: 1991-09-22-surnadal-aalesunds-fk
+    issueId: "c13435da4440b05c643921463bc2588e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910923_109_219_1
+    issued: 1991-09-23
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Syltøran stadion
+    attendance: 500
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 50, type: goal, team: away, player: Kai Birger Myrold }
+      - { minute: 75, type: penalty_goal, team: home, player: Steinar Sæter }
+      - { type: yellow_card, team: home, player: Arve Heggset }
+      - { type: yellow_card, team: home, player: Svein Inge Kvande }
+      - { type: yellow_card, team: home, player: Steinar Sæter }
+      - { type: yellow_card, team: away, player: Kai Birger Myrold }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Johnny Vattøy, Tor Ola Pracy, Kai Birger Myrold, Roger Lervik, Ingolf Røren, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Helge Bortne, minute: 71, replaced: Ingolf Røren }
+          - { player: Frode Myklebust, minute: 81, replaced: Einar Arne Roth }
+    eventsWithheld: >-
+      Målrekka gir 0-1 til Kai Birger Myrold i 50. og 1-1 til Steinar Sæter på straffe i 75.
+      minutt. Tidens Krav gir Myrolds mål i 48. minutt. Uenigheten står i arbeidslista, og
+      hendelsene er ikke ført.
+    note: Boksen gir bare AaFKs lag.
+  # Dag: «kunne blitt involvert med tap i går» i mandagsavisa 30. september.
+  - matchId: 1991-09-29-aalesunds-fk-djerv-1919
+    issueId: "758146ae28c4526136c14ece6b2cc9e6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910930_109_225_1
+    issued: 1991-09-30
+    page: 13
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 821
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 15, type: goal, team: away, player: Jostein Grindhaug }
+      - { minute: 64, type: goal, team: home, player: Kai Birger Myrold }
+      - { minute: 67, type: goal, team: home, player: Frode Myklebust }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Roger Lervik, Ingolf Røren, Kai Birger Myrold, Einar Arne Roth, Tor Ola Pracy, Frank Austdal]
+        substitutes:
+          - { player: Christian Busæt, minute: 77, replaced: Roger Lervik }
+          - { player: Frode Myklebust, minute: 46, replaced: Ingolf Røren }
+    note: Boksen har ingen gule kort. Boksen gir bare AaFKs lag.
+  # Dag: ikke nevnt i referatet i mandagsavisa 7. oktober. Datoen står fra NFF.
+  - matchId: 1991-10-06-frigg-aalesunds-fk
+    issueId: "23c7ec674bf85a0d584f96ecbc53bfa5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19911007_109_231_1
+    issued: 1991-10-07
+    page: 14
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Bislett stadion
+    attendance: 109
+    referee: Bjørn Kronborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 45, type: goal, team: away, player: Flemming Dyrkorn }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Terje Skauvik, Eivind Syversen, Jan Erik Halkjelsvik, Erik Fosse, Helge Bortne, Roger Lervik, Kai Birger Myrold, Flemming Dyrkorn, Ingolf Røren, Frode Myklebust]
+        substitutes:
+          - { player: Jon Harjo, minute: 22, replaced: Kai Birger Myrold }
+          - { player: Johnny Vattøy, minute: 60, replaced: Ingolf Røren }
+    note: Boksen har ingen gule kort. Boksen gir bare AaFKs lag.

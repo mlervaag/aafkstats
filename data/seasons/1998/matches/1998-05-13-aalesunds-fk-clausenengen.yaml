@@ -17,6 +17,8 @@ away:
   halfTimeScore: 1
 venueId: kramyra-stadion
 neutralVenue: false
+attendance: 239
+referee: Njål Rønning
 events:
   - minute: 4
     type: goal
@@ -34,11 +36,43 @@ events:
     type: goal
     team: home
     player: Erling Ytterland
+  - minute: 55
+    type: substitution
+    team: home
+    player: John Arne Riise
+    playerOff: Johnny Vattøy
+  - minute: 76
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Petter Hagen
   - minute: 77
     type: goal
     team: home
     player: Glenn Hartmann
+  - minute: 80
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Arnt Vidar Fiskerstrand
 lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Petter Hagen
+      - Kenneth Ove Sunde
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Johnny Vattøy
+      - Erling Ytterland
+      - Dag Petter Breivik
+    subs:
+      - Christian Busæt
+      - Trond Fredriksen
+      - John Arne Riise
   away:
     starters:
       - Terje Sjøasæther
@@ -62,6 +96,9 @@ externalReports:
     date: 1998-05-13
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0e3b9b42f934b9e28551df485b396854?page=16
+    date: 1998-05-14
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/52f4d699f16caa4c9f31f1571cfb7d31?page=22
     date: 1998-05-14
 providers:
   - providerId: rsssf
@@ -92,6 +129,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Tidens Krav 1998-05-14, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52f4d699f16caa4c9f31f1571cfb7d31?page=22
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-05-14, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret. AaFKs tre bytter med minutt er ført for hånd fra børsen, fordi kampen hadde målrekka fra Tidens Krav. Målminuttene er ikke endret, se lesefila.
 sources:
   - sourceId: sunnmorsposten-19980513-00f4e12867aaa3be72c1199733c54cc6
     page: "11"

@@ -10,14 +10,42 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: volda
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Stig Gule
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Glenn Hartmann
+  - minute: 19
+    type: goal
+    team: home
+    player: Ole Johnny Ødegaard
+  - minute: 28
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 49
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 77
+    type: goal
+    team: home
+    player: Trond Fredriksen
+  - minute: 89
+    type: goal
+    team: home
+    player: Geir Televik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/81cd5ae813c8084b82277761675caea1?page=23
+    date: 1999-09-20
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=113181&underside=kamper
@@ -36,6 +64,21 @@ providers:
     url: https://www.nb.no/items/81cd5ae813c8084b82277761675caea1?page=23
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81cd5ae813c8084b82277761675caea1?page=23
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-09-20, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19990920-81cd5ae813c8084b82277761675caea1
+    page: "24"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +86,3 @@ aliases:
   fotball-no: "15120206126"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19990920-81cd5ae813c8084b82277761675caea1
-    page: "24"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

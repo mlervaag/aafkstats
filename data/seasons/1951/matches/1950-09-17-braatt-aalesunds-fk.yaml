@@ -16,7 +16,14 @@ away:
   halfTimeScore: 2
 neutralVenue: false
 referee: Oskar Kvendseth
-events: []
+events:
+  - minute: 41
+    type: goal
+    team: away
+    player: O. Walderhaug
+  - type: goal
+    team: away
+    player: O. Walderhaug
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
@@ -36,11 +43,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 18.9.1950 s. 6 av en assistent 8. desember 2026. Referatet sier at Ålesund slo Braatt 2–0 «i går», søndag 17. september. Begge målene kom i første omgang, i 41. minutt og like før pause. Dommer var Oskar Kvendseth, C.F.K. Referatet sier ikke hvor kampen ble spilt. Annonsen for kampen i Tidens Krav 16.9.1950 s. 7 gir Braatts juniorer gratis adgang, så det var Braatt som arrangerte den, og medlemsbladet fra 1950 legger kampen til Kristiansund. Annonsen setter likevel Ålesund først. Tilskuertallet er oppgitt omtrentlig og er ikke ført. Tabellen på samme side viser Ålesund med 17–5 i mål etter seks kamper. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1950-09-18, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
     page: "6"
@@ -58,3 +66,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1950 (s. 13) fører ÅFK–Braatt 2–0 som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

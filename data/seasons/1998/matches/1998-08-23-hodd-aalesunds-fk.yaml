@@ -10,16 +10,91 @@ competition:
 home:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1283
+referee: Frode Kvam
+events:
+  - minute: 18
+    type: goal
+    team: home
+    player: Harald Aasland Riise
+  - minute: 67
+    type: substitution
+    team: home
+    player: Tor Arild Haddal
+    playerOff: Georg Aursnes
+  - minute: 72
+    type: substitution
+    team: away
+    player: Amund Skiri
+    playerOff: Christian Busæt
+  - minute: 74
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Bjørn Brungot
+  - minute: 79
+    type: substitution
+    team: home
+    player: Cato Eiksund Rogne
+    playerOff: Henning Nygård
+  - minute: 79
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Kenneth Ove Sunde
+  - minute: 83
+    type: substitution
+    team: home
+    player: Vidar Hasund
+    playerOff: Jan Egil Tryggestad
+lineups:
+  home:
+    starters:
+      - Trond Hjelle
+      - Per Otto Ringstad
+      - Sindre Eid
+      - Stein Holsvik
+      - Henning Nygård
+      - Jan Egil Tryggestad
+      - André Nevstad
+      - Kenneth Giske
+      - Georg Aursnes
+      - Harald Aasland Riise
+      - André Skotheim
+    subs:
+      - Cato Eiksund Rogne
+      - Vidar Hasund
+      - Tor Arild Haddal
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Per Olav Sætre
+      - Herman Ekeberg
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Bjørn Brungot
+      - Kenneth Ove Sunde
+      - Johnny Vattøy
+      - Erling Ytterland
+      - Dag Petter Breivik
+    subs:
+      - Amund Skiri
+      - Roy Magne Sunde
+      - Trond Fredriksen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/61ca75d799b395315d2caf3a1601df93?page=0
+    date: 1998-08-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/61ca75d799b395315d2caf3a1601df93?page=16
     date: 1998-08-24
 providers:
   - providerId: rsssf
@@ -39,15 +114,29 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-08-23-hodd-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/61ca75d799b395315d2caf3a1601df93?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-08-24, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980824-61ca75d799b395315d2caf3a1601df93
     page: "1"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-08-23-hodd-aalesunds-fk
+manual: []

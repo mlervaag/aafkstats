@@ -10,14 +10,62 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: ski
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 181
+referee: Geir Tore Mathisen
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 53
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+  - minute: 55
+    type: goal
+    team: away
+    player: Kjetil Nilsen
+  - minute: 60
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 66
+    type: substitution
+    team: home
+    player: Kristian Klausen
+    playerOff: Eivind Syversen
+  - minute: 69
+    type: goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Christian Busæt
+      - Johnny Vattøy
+      - Eivind Syversen
+      - Brian Strømsholm
+      - Petter Hagen
+      - Roger Lervik
+      - Bjørn Brungot
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Terje Halvorsen
+    subs:
+      - Kristian Klausen
+      - Dag Petter Breivik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b101d7e81b2535f5baf22aeb30d91d01?page=15
+    date: 1993-10-04
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83060&underside=kamper
@@ -36,6 +84,24 @@ providers:
     url: https://www.nb.no/items/b101d7e81b2535f5baf22aeb30d91d01?page=15
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b101d7e81b2535f5baf22aeb30d91d01?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-10-04, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19931004-b101d7e81b2535f5baf22aeb30d91d01
+    page: "16"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +109,3 @@ aliases:
   fotball-no: "99129"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19931004-b101d7e81b2535f5baf22aeb30d91d01
-    page: "16"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

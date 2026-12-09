@@ -1,0 +1,832 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1998.
+# Bare fakta fra faktaboksene og spillerbørsene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «fakta» og står ved referatet, som i 1997. Den gir resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb og gule kort uten minutt. Tallet etter
+# dommerens klubb er en karakter og føres ikke. Laget står i «AaFK-børsen» ved siden av, med
+# innbytterne i parentes under spilleren de erstattet («(Per Olav Sætre 64. min.)»). Karakterene i
+# børsen er en vurdering og føres ikke. Mot Hødd har begge lag egen børs. Mot de andre lagene står
+# bare AaFKs lag i avisa.
+#
+# Fra høsten skriver flere børser spilletid i stedet for innbyttingsminutt («i 21 min.»). Da er
+# minuttet regnet som 90 minus spilletiden, slik NB_FAKSIMILE_AGENTOPPDRAG.md sier. En innbytter
+# som står på egen rad uten parentes, som «Navn (60. min.)», har bare fått minuttet ført, fordi
+# det er uklart hvem han erstattet.
+# NM-kampen mot Velledalen/Ringen har bare boksen, uten lag og tilskuertall.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1998.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Børsen skriver oftest Arnt V. Fiskerstrand, som i 1997. Arkivet har Arnt Vidar Fiskerstrand.
+  Arnt V. Fiskerstrand: Arnt Vidar Fiskerstrand
+  # Avisa veksler mellom Herman og Hermann. Arkivet har Herman Ekeberg.
+  Hermann Ekeberg: Herman Ekeberg
+  # Boksen fra Lyn–AaFK skriver Mathisen ved det røde kortet.
+  Frank Mathisen: Frank Mathiesen
+  # Børsene skriver ellers Kenneth Ove Sunde, Christian Busæt, Ola Svensson og Bjørn Brungot.
+  Kenneth Sunde: Kenneth Ove Sunde
+  Christian Buset: Christian Busæt
+  Ola Svenson: Ola Svensson
+  Ola Svendsson: Ola Svensson
+  Bjørn Brundgot: Bjørn Brungot
+  # Reservekeeperen står som Rune Dyb i børsen mot Start 1997, der han erstattet Frank Mathiesen.
+  Rune Alnes Dyb: Rune Dyb
+readings:
+  - matchId: 1998-04-19-hamarkameratene-aalesunds-fk
+    issueId: "8eb436f50230307c23a93167e3232ded"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980420_116_90_1
+    issued: 1998-04-20
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Briskeby gressbane
+    attendance: 1438
+    referee: Svein Haugom
+    refereeClub: Rælingen
+    events:
+      - { minute: 20, type: goal, team: home, player: Stian Berget }
+      - { minute: 65, type: goal, team: home, player: Atle Maurud }
+      - { minute: 90, type: goal, team: home, player: Atle Maurud }
+      - { type: yellow_card, team: home, player: Atle Maurud }
+      - { type: yellow_card, team: home, player: Daniel Novak }
+      - { type: yellow_card, team: home, player: Frederik Garshol }
+      - { type: yellow_card, team: away, player: Joachim Torp }
+      - { type: yellow_card, team: away, player: Bjørn Brungot }
+      - { type: yellow_card, team: away, player: Pål Stadsnes }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Joachim Torp, Herman Ekeberg, Pål Stadsnes, Arnt Vidar Fiskerstrand, Bjørn Brungot, Glenn Hartmann, Johnny Vattøy, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Brian Strømsholm, minute: 68, replaced: Herman Ekeberg }
+          - { player: Kenneth Ove Sunde, minute: 80, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Bjørn Tore Hansen, minute: 66, replaced: Johnny Vattøy }
+    note: Ingressen sier «i går» i mandagsavisa. Boksen skriver «Briskeby Gressbane». Ingen laguttak for Ham-Kam.
+  - matchId: 1998-04-22-velledalen-ringen-aalesunds-fk
+    issueId: "52ab2dec10295a6f69c73a148019d7f5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980423_116_93_1
+    issued: 1998-04-23
+    page: 26
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Dalemyra stadion
+    referee: Sindre Eikrem
+    refereeClub: Mauseidvåg & Solevåg
+    events:
+      - { minute: 6, type: goal, team: away, player: John Arne Riise }
+      - { minute: 14, type: goal, team: away, player: Amund Skiri }
+      - { minute: 55, type: goal, team: away, player: John Arne Riise }
+      - { minute: 75, type: goal, team: away, player: Bjørn Tore Hansen }
+      - { minute: 88, type: goal, team: away, player: Bjørn Tore Hansen }
+      - { type: yellow_card, team: home, player: Tor Olav Sveinhaug }
+    note: 1. runde i NM. Boksen er på nynorsk og skriver «VRF–AaFK». Referatet sier «i går» i torsdagsavisa. Boksen har ikke tilskuertall eller lag.
+  - matchId: 1998-04-26-aalesunds-fk-start
+    issueId: "0db67c6b14833c1e07998c892a31d1c3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980427_116_96_1
+    issued: 1998-04-27
+    page: 21
+    printed: { home: 1, away: 6 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 638
+    referee: Erik Sannerholt
+    refereeClub: Skotfoss
+    events:
+      - { minute: 6, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 28, type: goal, team: away, player: Bjørn Stephansen }
+      - { minute: 43, type: goal, team: away, player: Asbjørn Tenden }
+      - { minute: 56, type: goal, team: away, player: Krister Isaksen }
+      - { minute: 58, type: goal, team: away, player: Asbjørn Tenden }
+      - { minute: 74, type: goal, team: away, player: Frode Fredriksen }
+      - { minute: 90, type: goal, team: away, player: Preben Gundersen }
+      - { type: yellow_card, team: home, player: Glenn Hartmann }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Christian Busæt }
+      - { type: yellow_card, team: home, player: Bjørn Brungot }
+      - { type: yellow_card, team: away, player: Anders Jacobsen }
+      - { type: red_card, team: home, player: Dag Petter Breivik }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Christian Busæt, Petter Hagen, Arnt Vidar Fiskerstrand, Bjørn Brungot, Glenn Hartmann, Johnny Vattøy, Erling Ytterland, Dag Petter Breivik]
+        substitutes:
+          - { player: Joachim Torp, minute: 60, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Ola Svensson, minute: 46, replaced: Bjørn Brungot }
+          - { player: Bjørn Tore Hansen, minute: 62, replaced: Johnny Vattøy }
+    note: Ingressen sier «I går» i mandagsavisa. Boksen gir rødt kort til Breivik uten minutt. Ingen laguttak for Start.
+  - matchId: 1998-05-03-aalesunds-fk-bryne
+    issueId: "1290e77ffaa4706638b7f48e3b3a0d84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980504_116_101_1
+    issued: 1998-05-04
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 655
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 16, type: goal, team: home, player: John Arne Riise }
+      - { minute: 58, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 90, stoppage: 1, printedMinute: "90 + 1", type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Thomas Dahl }
+      - { type: yellow_card, team: away, player: Peter Mørk }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Brian Strømsholm, Petter Hagen, Glenn Hartmann, Joachim Torp, Arnt V. Fiskerstrand, Erling Ytterland, Johnny Vattøy, John Arne Riise]
+        substitutes:
+          - { player: Bjørn Brungot, minute: 84, replaced: Joachim Torp }
+          - { player: Bjørn Tore Hansen, minute: 86, replaced: Johnny Vattøy }
+    note: Ingressen sier «i går» i mandagsavisa. Ingen laguttak for Bryne.
+  - matchId: 1998-05-10-skeid-aalesunds-fk
+    issueId: "68d9f846b40253d4345f3f3a8d995051"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980511_116_107_1
+    issued: 1998-05-11
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Voldsløkka
+    attendance: 621
+    referee: Børre Kristensen
+    refereeClub: Liungen
+    events:
+      - { minute: 4, type: goal, team: home, player: Iver Sletten }
+      - { minute: 21, type: goal, team: home, player: Dagfinn Enerly }
+      - { minute: 49, type: goal, team: home, player: Knut Helge Hagen }
+      - { type: yellow_card, team: away, player: Joachim Torp }
+      - { type: yellow_card, team: away, player: Dag Petter Breivik }
+      - { type: yellow_card, team: away, player: Brian Strømsholm }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Brian Strømsholm, Herman Ekeberg, Petter Hagen, Arnt Vidar Fiskerstrand, Joachim Torp, Glenn Hartmann, Erling Ytterland, Johnny Vattøy, John Arne Riise]
+        substitutes:
+          - { player: Kenneth Ove Sunde, minute: 66, replaced: Joachim Torp }
+          - { player: Dag Petter Breivik, minute: 61, replaced: Johnny Vattøy }
+          - { player: Bjørn Tore Hansen, minute: 75, replaced: John Arne Riise }
+    note: >-
+      Ingressen sier «i går» i mandagsavisa. Boksen skriver dommeren «Børje Kristensen». Boksen fra
+      Odd–AaFK 1997 og arkivet skriver Børre Kristensen. Ingen laguttak for Skeid.
+  - matchId: 1998-05-13-aalesunds-fk-clausenengen
+    issueId: "52f4d699f16caa4c9f31f1571cfb7d31"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980514_116_110_1
+    issued: 1998-05-14
+    page: 23
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 239
+    referee: Njål Rønning
+    refereeClub: Valder
+    events:
+      - { minute: 4, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 14, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 29, type: goal, team: away, player: Ola Lyngvær }
+      - { minute: 51, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 78, type: goal, team: home, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Jan Erlend Kruse }
+      - { type: yellow_card, team: away, player: Kjetil Johnsen }
+    eventsWithheld: >-
+      Sunnmørsposten fører 2–0 i 14. og 4–1 i 78. minutt, Tidens Krav samme dag i 13. og 77. minutt.
+      Målscorerne og de andre minuttene er de samme.
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Brian Strømsholm, Petter Hagen, Kenneth Ove Sunde, Glenn Hartmann, Arnt V. Fiskerstrand, Johnny Vattøy, Erling Ytterland, Dag Petter Breivik]
+        substitutes:
+          - { player: Christian Busæt, minute: 76, replaced: Petter Hagen }
+          - { player: Trond Fredriksen, minute: 80, replaced: Arnt V. Fiskerstrand }
+          - { player: John Arne Riise, minute: 55, replaced: Johnny Vattøy }
+    note: >-
+      2. runde i NM. Ingressen sier «i går» i torsdagsavisa. Boksen gir AaFKs lag.
+  - matchId: 1998-05-16-aalesunds-fk-hodd
+    issueId: "1e7ab9d141f291434442d04ade8f3dcb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980518_116_113_1
+    issued: 1998-05-18
+    page: 17
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 3 }
+    venue: Kråmyra stadion
+    attendance: 1740
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 26, type: goal, team: away, player: André Skotheim }
+      - { minute: 33, type: goal, team: away, player: Frode Tømmerbakk }
+      - { minute: 36, type: goal, team: away, player: Harald Aasland Riise }
+      - { type: yellow_card, team: home, player: Petter Hagen }
+      - { type: yellow_card, team: home, player: Kenneth Ove Sunde }
+      - { type: yellow_card, team: away, player: Harald Aasland Riise }
+      - { type: yellow_card, team: away, player: Kenneth Giske }
+      - { type: yellow_card, team: away, player: Cato Eiksund Rogne }
+      - { type: yellow_card, team: away, player: André Nevstad }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Brian Strømsholm, Petter Hagen, Kenneth Ove Sunde, Glenn Hartmann, Arnt V. Fiskerstrand, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Christian Busæt, minute: 46 }
+          - { player: Bjørn Tore Hansen, minute: 63, replaced: Kenneth Ove Sunde }
+          - { player: Joachim Torp, minute: 40, replaced: Arnt V. Fiskerstrand }
+      - team: away
+        starters: [Trond Hjelle, Cato Eiksund Rogne, Stein Holsvik, Sindre Eid, Henning Nygård, Kenneth Giske, André Nevstad, Jan Egil Tryggestad, Frode Tømmerbakk, Harald Aasland Riise, André Skotheim]
+        substitutes:
+          - { player: Olav Haug Vikebakk, minute: 85, replaced: Jan Egil Tryggestad }
+          - { player: Georg Aursnes, minute: 80, replaced: Frode Tømmerbakk }
+    note: >-
+      Boksen sier «1. divisjon lørdag», og ingressen «På Kråmyra lørdag». Begge lagene har egen børs.
+      Christian Busæt står med «(46. min.)» på egen rad uten parentes, under Petter Hagen. Bare
+      minuttet er ført.
+  - matchId: 1998-05-21-eik-tonsberg-aalesunds-fk
+    issueId: "283cdd3e6cabe0f256c3c461ad389d6a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980522_116_116_1
+    issued: 1998-05-22
+    page: 19
+    printed: { home: 0, away: 0 }
+    venue: Tønsberg Gressbane
+    attendance: 493
+    referee: Bjørn Hansen
+    refereeClub: Lyn
+    events:
+      - { type: yellow_card, team: away, player: Glenn Hartmann }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Johnny Vattøy, Herman Ekeberg, John Arne Riise, Dag Petter Breivik, Trond Fredriksen, Joachim Torp, Glenn Hartmann, Erling Ytterland, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Kenneth Ove Sunde, minute: 80, replaced: Dag Petter Breivik }
+          - { player: Roy Magne Sunde, minute: 88, replaced: Bjørn Tore Hansen }
+    note: >-
+      Ingressen sier «i går» i fredagsavisa, altså torsdag 21. mai. Boksen har ikke pausestilling. Laget
+      er fra AaFK-børsen. Ingen laguttak for Eik.
+  - matchId: 1998-05-24-aalesunds-fk-strindheim
+    issueId: "4f8d1cdf10a7d18d2e33521092ccfe19"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980525_116_118_1
+    issued: 1998-05-25
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 548
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 10, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { minute: 21, type: goal, team: away, player: Thomas Melum }
+      - { minute: 85, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Lars Grevskott }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Johnny Vattøy, Herman Ekeberg, John Arne Riise, Erling Ytterland, Trond Fredriksen, Glenn Hartmann, Dag Petter Breivik, Bjørn Tore Hansen, Joachim Torp]
+        substitutes:
+          - { player: Ola Svensson, minute: 74, replaced: Dag Petter Breivik }
+          - { player: Christian Busæt, minute: 85, replaced: Bjørn Tore Hansen }
+          - { player: Roy Magne Sunde, minute: 46, replaced: Joachim Torp }
+    note: >-
+      Referatet sier «i går» i mandagsavisa. Boksen skriver dommerklubben «Sunndal IL». Laget er fra
+      AaFK-børsen. Ingen laguttak for Strindheim.
+  - matchId: 1998-05-28-ullern-aalesunds-fk
+    issueId: "3dbb47d217a708227519e5f52278d9a1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980529_116_122_1
+    issued: 1998-05-29
+    page: 22
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ullernbanen
+    attendance: 150
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 80, type: goal, team: home, player: Pål Flønes }
+      - { type: yellow_card, team: home, player: Christian Steen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erling Ytterland, Glenn Hartmann, Johnny Vattøy, Bjørn Tore Hansen, John Arne Riise, Trond Fredriksen, Hermann Ekeberg, Amund Skiri, Joachim Torp, Dag Petter Breivik]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 83, replaced: Bjørn Tore Hansen }
+          - { player: Ola Svenson, minute: 83, replaced: Trond Fredriksen }
+          - { player: Christian Buset, minute: 46, replaced: Joachim Torp }
+    note: >-
+      Referatet har ikke dagord. På samme side står Kjelsås–Skeid fra samme runde som «1. divisjon
+      fotball menn torsdag», og resultatlista fører Ullern–Aalesund sammen med den. Laget er fra
+      AaFK-børsen, som skriver «Ola Svenson», «Christian Buset» og «Hermann Ekeberg». Ingen laguttak
+      for Ullern.
+  - matchId: 1998-06-01-lyn-aalesunds-fk
+    issueId: "fba39abb2cd38a7de1ec890168783aea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980602_116_124_1
+    issued: 1998-06-02
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bislett stadion
+    attendance: 434
+    referee: Rune Pedersen
+    refereeClub: Sprint/Jeløy
+    events:
+      - { minute: 26, type: goal, team: home, player: Per Egil Swift }
+      - { type: yellow_card, team: home, player: Knut Nilsen }
+      - { minute: 87, type: red_card, team: away, player: Frank Mathisen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Johnny Vattøy, Herman Ekeberg, John Arne Riise, Dag Petter Breivik, Erling Ytterland, Trond Fredriksen, Glenn Hartmann, Pål Stadsnes, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Amund Skiri, minute: 79, replaced: Christian Busæt }
+          - { player: Roy Magne Sunde, minute: 85, replaced: Trond Fredriksen }
+          - { player: Ola Svensson, minute: 46, replaced: Bjørn Tore Hansen }
+    note: >-
+      Ingressen sier «mot Lyn i går» i tirsdagsavisa, altså 2. pinsedag. Boksen skriver keeperen
+      «Frank Mathisen» ved det røde kortet. Laget er fra AaFK-børsen. Ingen laguttak for Lyn.
+  - matchId: 1998-06-04-stabaek-aalesunds-fk
+    issueId: "48a06b6deeabd3d983dee8d7bcf08b15"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980605_116_127_1
+    issued: 1998-06-05
+    page: 25
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ullernbanen
+    attendance: 345
+    referee: Jon E. Skjervold
+    refereeClub: Fet
+    events:
+      - { minute: 36, type: goal, team: home, player: Andre Flem }
+      - { type: yellow_card, team: away, player: Hermann Ekeberg }
+      - { type: yellow_card, team: home, player: Inge Andre Olsen }
+      - { type: yellow_card, team: home, player: Martin Andresen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Hermann Ekeberg, Johnny Vattøy, John Arne Riise, Pål Stadsnes, Ola Svensson, Glenn Hartmann, Trond Fredriksen, Dag Petter Breivik, Erling Ytterland]
+        substitutes:
+          - { player: Amund Skiri, minute: 89, replaced: Johnny Vattøy }
+          - { player: Kenneth Sunde, minute: 85, replaced: Trond Fredriksen }
+          - { player: Bjørn Tore Hansen, minute: 80, replaced: Dag Petter Breivik }
+    note: >-
+      3. runde i NM. Bildeteksten sier «i går kveld» i fredagsavisa. Børsen gir spilletid
+      (Skiri 1, Sunde 5 og Hansen 10 minutter), og minuttet er 90 minus spilletiden. Dommeren
+      Jon E. Skjervold, Fet, ble byttet ut med Erik Ræstad, Molde, fra 38. minutt. Ingen
+      laguttak for Stabæk.
+  - matchId: 1998-06-07-aalesunds-fk-raufoss-il
+    issueId: "41f73b0c8385002719c9c3352163b252"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980608_116_129_1
+    issued: 1998-06-08
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 617
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 20, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 40, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 89, type: goal, team: away, player: Arild Rebne }
+      - { type: yellow_card, team: home, player: John Arne Riise }
+      - { type: yellow_card, team: away, player: Tom Larsen }
+      - { type: yellow_card, team: away, player: Sveinung Fjeldstad }
+    lineups:
+      - team: home
+        starters: [Rune Alnes Dyb, Christian Busæt, Herman Ekeberg, Johnny Vattøy, Pål Stadsnes, Glenn Hartmann, Trond Fredriksen, Ola Svensson, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Brian Strømsholm, minute: 88, replaced: Glenn Hartmann }
+          - { player: Bjørn Brungot, minute: 75, replaced: Trond Fredriksen }
+          - { player: Amund Skiri, minute: 79, replaced: Ola Svensson }
+    note: >-
+      Ingressen sier «i går» i mandagsavisa. Laget er fra AaFK-børsen. Ingen laguttak for Raufoss.
+  - matchId: 1998-06-14-kjelsas-aalesunds-fk
+    issueId: "34268fd70ab397f5be99a55034ec597f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980615_116_135_1
+    issued: 1998-06-15
+    page: 24
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Grefsen stadion
+    attendance: 458
+    referee: Steinar Roland
+    refereeClub: Vardal
+    events:
+      - { minute: 22, type: goal, team: home, player: Peter Sørensen }
+      - { minute: 50, type: goal, team: home, player: Ole Petter Skonnord }
+      - { minute: 56, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 60, type: penalty_goal, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, John Arne Riise, Ola Svensson, Glenn Hartmann, Amund Skiri, Dag Petter Breivik, Erling Ytterland]
+        substitutes:
+          - { player: Christian Busæt, minute: 63, replaced: Johnny Vattøy }
+          - { player: Kenneth Sunde, minute: 80, replaced: Ola Svensson }
+          - { player: Bjørn Tore Hansen, minute: 83, replaced: Dag Petter Breivik }
+    note: >-
+      Referatet nevner «gårsdagens kamp» i mandagsavisa. Boksen merker ikke straffe, men referatet sier
+      at Ytterlands mål i 60. minutt kom på straffespark. Boksen har ingen kort. Laget er fra
+      AaFK-børsen. Ingen laguttak for Kjelsås.
+  - matchId: 1998-06-21-aalesunds-fk-byasen
+    issueId: "5ae2e8f00d918f0298db71731f12631b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980622_116_141_1
+    issued: 1998-06-22
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 509
+    referee: Thor Håversen
+    refereeClub: Solbygg
+    events:
+      - { minute: 2, type: goal, team: home, player: John Arne Riise }
+      - { minute: 13, type: goal, team: away, player: Arne Winsnes }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Ola Svendsson }
+      - { type: yellow_card, team: away, player: Håvard Halvorsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, Amund Skiri, Glenn Hartmann, Ola Svendsson, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Bjørn Brundgot, minute: 85, replaced: Ola Svendsson }
+    note: >-
+      Referatet sier at Byåsen-treneren var fornøyd «i går» i mandagsavisa. Laget er fra
+      AaFK-børsen, som skriver «Ola Svendsson» og «Bjørn Brundgot». Innbytteren står med
+      spilletid («i 5 min.»), og minuttet er regnet som 90 minus spilletiden. Ingen laguttak
+      for Byåsen.
+  - matchId: 1998-06-28-odds-ballklubb-aalesunds-fk
+    issueId: "82872f62e05c1491e83af3ea6157b147"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980629_116_147_1
+    issued: 1998-06-29
+    page: 22
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Odd Stadion
+    attendance: 912
+    referee: Espen Berntsen
+    refereeClub: Rælingen
+    events:
+      - { minute: 9, type: goal, team: home, player: Arne Sandstø }
+      - { minute: 15, type: goal, team: home, player: Thomas Røed }
+      - { minute: 57, type: goal, team: home, player: Tom Helge Jacobsen }
+      - { minute: 58, type: goal, team: home, player: Morten Fevang }
+      - { minute: 86, type: own_goal, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: home, player: Frode Johnsen }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, Glenn Hartmann, Amund Skiri, Ola Svensson, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Bjørn Brungot, minute: 60 }
+          - { player: Christian Busæt, minute: 68, replaced: Dag Petter Breivik }
+          - { player: Joachim Torp, minute: 79, replaced: John Arne Riise }
+    note: >-
+      Ingressen sier «borte mot Odd Grenland i går» i mandagsavisa. Laget er fra AaFK-børsen. Bjørn
+      Brungot står med «(60. min.)» på egen rad under Brian Strømsholm, uten parentes rundt navnet.
+      Bare minuttet er ført. Ingen laguttak for Odd.
+  - matchId: 1998-07-05-aalesunds-fk-hamarkameratene
+    issueId: "2b0d394476ab1c0f093ac61da4e87158"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980706_116_152_1
+    issued: 1998-07-06
+    page: 15
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 319
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 25, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 42, type: goal, team: away, player: Erik Rudi }
+      - { minute: 66, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 79, type: goal, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Vegar Bjerke }
+      - { type: yellow_card, team: away, player: Trond Olav Lie }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, Glenn Hartmann, Amund Skiri, Ola Svensson, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Arnt V. Fiskerstrand, minute: 60, replaced: Ola Svensson }
+    note: >-
+      Bildeteksten sier «I går» i mandagsavisa. Laget er fra AaFK-børsen. Referatet sier at Arnt Vidar
+      Fiskerstrand avløste Ola Svensson. Ingen laguttak for Ham-Kam. Utgaven ble funnet ved å søke på
+      «Hamarkameratene» for 5.–8. juli.
+  - matchId: 1998-07-12-start-aalesunds-fk
+    issueId: "dd16580df74ceb74837d08dacd85f107"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980713_116_159_1
+    issued: 1998-07-13
+    page: 17
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kristiansand stadion
+    attendance: 943
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 5, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 27, type: goal, team: away, player: John Arne Riise }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Dag Petter Breivik, Amund Skiri, Bjørn Brungot, Arnt Vidar Fiskerstrand, John Arne Riise, Erling Ytterland]
+        substitutes:
+          - { player: Ola Svensson, minute: 89, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Christian Busæt, minute: 86, replaced: John Arne Riise }
+    note: >-
+      Referatet sier «i går» i mandagsavisa. Boksen har «Gule kort: Ingen.» Laget er fra AaFK-børsen.
+      Ingen laguttak for Start.
+  - matchId: 1998-08-02-aalesunds-fk-ullern
+    issueId: "0f641e3012daa063fc75abbc168832db"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980803_116_177_1
+    issued: 1998-08-03
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 652
+    referee: Ivar A. Eriksen
+    refereeClub: Krødsherad
+    events:
+      - { minute: 36, type: goal, team: home, player: John Arne Riise }
+      - { minute: 59, type: own_goal, team: away, player: Herman Ekeberg }
+      - { minute: 60, type: goal, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: away, player: Trond Olsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Arnt V. Fiskerstrand, Bjørn Brungot, Amund Skiri, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Glenn Hartmann, minute: 30 }
+          - { player: Christian Busæt, minute: 82, replaced: Bjørn Brungot }
+          - { player: Joachim Torp, minute: 86, replaced: Erling Ytterland }
+    note: >-
+      Referatet sier at Mathiesen måtte kapitulere «i går» i mandagsavisa. Boksen kaller 1–1-målet
+      «sjølmål Herman Ekeberg». Laget er fra AaFK-børsen. Glenn Hartmann står med «(30. min.)» på egen
+      rad under Brian Strømsholm, uten parentes rundt navnet. Bare minuttet er ført. Ingen laguttak for
+      Ullern.
+  - matchId: 1998-08-09-bryne-aalesunds-fk
+    issueId: "c41426bb3a73c7dca220a75990aa09d2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980810_116_183_1
+    issued: 1998-08-10
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Bryne stadion
+    attendance: 1516
+    referee: Ivar A. Eriksen
+    refereeClub: Krødsherad
+    events:
+      - { minute: 8, type: goal, team: home, player: Geir Atle Undheim }
+      - { minute: 28, type: goal, team: home, player: Ragnar Arnason }
+      - { type: yellow_card, team: home, player: Knut Sirevåg }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Dag Petter Breivik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Roy Magne Sunde, Arnt V. Fiskerstrand, Bjørn Brungot, Amund Skiri, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
+        substitutes:
+          - { player: Glenn Hartmann, minute: 41 }
+          - { player: Christian Busæt, minute: 41 }
+          - { player: Joachim Torp, minute: 77, replaced: Amund Skiri }
+    note: >-
+      «Glapp i går» i mandagsavisa. Boksen skriver dommeren «Ivar A. Fredriksen». Boksen fra
+      AaFK–Ullern 2. august og arkivet har Ivar A. Eriksen, Krødsherad. Hartmann og Busæt står med «(41.
+      min.)» på egne rader, så bare minuttene er ført. Ingen laguttak for Bryne.
+  - matchId: 1998-08-16-aalesunds-fk-skeid
+    issueId: "c19d3f6291b8fec9932d62fd5533375d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980817_116_189_1
+    issued: 1998-08-17
+    page: 15
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 578
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 64, type: goal, team: away, player: Ole-Martin Johansen }
+      - { minute: 83, type: penalty_goal, team: away, player: Jan Fjeller }
+      - { type: yellow_card, team: home, player: Glenn Hartmann }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Petter Halvorsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Per Olav Sætre, Herman Ekeberg, Brian Strømsholm, Roy Magne Sunde, Dag Petter Breivik, Glenn Hartmann, Bjørn Brungot, Amund Skiri, Erling Ytterland, Johnny Vattøy]
+        substitutes:
+          - { player: Christian Busæt, minute: 77, replaced: Roy Magne Sunde }
+          - { player: John Arne Riise, minute: 46 }
+          - { player: Arnt Vidar Fiskerstrand, minute: 59, replaced: Johnny Vattøy }
+    note: >-
+      Ingressen sier «i går» i mandagsavisa og at Riise «spilte 2. omgang». Laget er fra AaFK-børsen.
+      Riise står med «(46. minutt)» bak navnet uten å stå under en annen spiller, så bare minuttet er
+      ført. Ingen laguttak for Skeid.
+  - matchId: 1998-08-23-hodd-aalesunds-fk
+    issueId: "61ca75d799b395315d2caf3a1601df93"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980824_116_195_1
+    issued: 1998-08-24
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Høddvoll
+    attendance: 1283
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 18, type: goal, team: home, player: Harald Aasland Riise }
+      - { type: yellow_card, team: home, player: André Nevstad }
+      - { type: yellow_card, team: home, player: Kenneth Giske }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+    lineups:
+      - team: home
+        starters: [Trond Hjelle, Per Otto Ringstad, Sindre Eid, Stein Holsvik, Henning Nygård, Jan Egil Tryggestad, André Nevstad, Kenneth Giske, Georg Aursnes, Harald Aasland Riise, André Skotheim]
+        substitutes:
+          - { player: Cato Eiksund Rogne, minute: 79, replaced: Henning Nygård }
+          - { player: Vidar Hasund, minute: 83, replaced: Jan Egil Tryggestad }
+          - { player: Tor Arild Haddal, minute: 67, replaced: Georg Aursnes }
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Per Olav Sætre, Herman Ekeberg, Glenn Hartmann, Arnt V. Fiskerstrand, Bjørn Brungot, Kenneth Ove Sunde, Johnny Vattøy, Erling Ytterland, Dag Petter Breivik]
+        substitutes:
+          - { player: Amund Skiri, minute: 72, replaced: Christian Busæt }
+          - { player: Roy Magne Sunde, minute: 74, replaced: Bjørn Brungot }
+          - { player: Trond Fredriksen, minute: 79, replaced: Kenneth Ove Sunde }
+    note: >-
+      Ingressen sier «i går» i mandagsavisa. Begge lagene har egen børs.
+  - matchId: 1998-08-30-aalesunds-fk-eik-tonsberg
+    issueId: "d060f73dd701981576d7752993ab737d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980831_116_201_1
+    issued: 1998-08-31
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 620
+    referee: Thor Håversen
+    refereeClub: Solbygg
+    events:
+      - { minute: 18, type: goal, team: home, player: Kenneth Ove Sunde }
+      - { minute: 54, type: goal, team: away, player: Robert Pedersen }
+      - { minute: 86, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: away, player: Robert Pedersen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Herman Ekeberg, Per Olav Sætre, Roy Magne Sunde, Arnt V. Fiskerstrand, Bjørn Brungot, Glenn Hartmann, Dag Petter Breivik, Erling Ytterland, Kenneth Ove Sunde]
+        substitutes:
+          - { player: Brian Strømsholm, minute: 60 }
+          - { player: Joachim Torp, minute: 66, replaced: Glenn Hartmann }
+          - { player: Amund Skiri, minute: 78, replaced: Kenneth Ove Sunde }
+    note: >-
+      Referatet sier «I går spilte han» om Kenneth Ove Sunde i mandagsavisa. Laget er fra AaFK-børsen.
+      Brian Strømsholm står med «(60. min.)» på egen rad under Christian Busæt, uten parentes rundt
+      navnet. Bare minuttet er ført. Ingen laguttak for Eik.
+  - matchId: 1998-09-06-strindheim-aalesunds-fk
+    issueId: "6e79f2d0b83748f7f09a38d8be4e05e9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980907_116_207_1
+    issued: 1998-09-07
+    page: 18
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lerkendal stadion
+    attendance: 125
+    referee: Svein Haugom
+    refereeClub: Rælingen
+    events:
+      - { minute: 69, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 88, type: goal, team: home, player: Vegard Strickert }
+      - { type: yellow_card, team: away, player: Brian Strømsholm }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Per Olav Sætre, Brian Strømsholm, Herman Ekeberg, Glenn Hartmann, Arnt V. Fiskerstrand, Johnny Vattøy, Bjørn Brungot, Kenneth Ove Sunde, Dag Petter Breivik, Erling Ytterland]
+        substitutes:
+          - { player: Joachim Torp, minute: 73, replaced: Johnny Vattøy }
+          - { player: Amund Skiri, minute: 10 }
+          - { player: Kristian Klausen, minute: 57 }
+    note: >-
+      Ingressen nevner «gårsdagens oppgjør mot Strindheim» i mandagsavisa. Laget er fra AaFK-børsen.
+      Amund Skiri og Kristian Klausen står med minutt bak navnet på egne rader, så bare minuttene er
+      ført. Bjørn Brungot har strek i stedet for karakter. Ingen laguttak for Strindheim.
+  - matchId: 1998-09-13-aalesunds-fk-lyn
+    issueId: "f4aab34723258938f281072e387fd908"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980914_116_213_1
+    issued: 1998-09-14
+    page: 19
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 543
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 17, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 62, type: goal, team: home, player: Joachim Torp }
+      - { type: yellow_card, team: home, player: Per Olav Sætre }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Per Olav Sætre, Herman Ekeberg, Brian Strømsholm, Joachim Torp, Kenneth Ove Sunde, Amund Skiri, Glenn Hartmann, Arnt Vidar Fiskerstrand, Johnny Vattøy, Erling Ytterland]
+        substitutes:
+          - { player: Kristian Klausen, minute: 88, replaced: Johnny Vattøy }
+          - { player: Dag Petter Breivik, minute: 84, replaced: Erling Ytterland }
+    note: >-
+      Bildeteksten sier «på Kråmyra i går» i mandagsavisa. Laget er fra AaFK-børsen.
+      Innbytterne står med spilletid, Klausen 2 og Breivik 6 minutter, og minuttene er regnet
+      som 90 minus spilletiden. Ingen laguttak for Lyn. Dommeren står som «Stig-Rune Krokdal»
+      og er ført med arkivets skrivemåte.
+  - matchId: 1998-09-20-raufoss-il-aalesunds-fk
+    issueId: "a970fd32fd62864199c167402789995b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980921_116_219_1
+    issued: 1998-09-21
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Raufoss stadion
+    attendance: 430
+    referee: Erik Sannerholt
+    refereeClub: Skotfoss
+    events:
+      - { minute: 55, type: goal, team: home, player: Lars Bergh }
+      - { minute: 66, type: goal, team: home, player: Ronny Børthus }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Per Olav Sætre, Herman Ekeberg, Brian Strømsholm, Joachim Torp, Arnt Vidar Fiskerstrand, Kenneth Ove Sunde, Amund Skiri, Glenn Hartmann, Johnny Vattøy, Erling Ytterland]
+        substitutes:
+          - { player: Christian Busæt, minute: 60 }
+          - { player: Dag Petter Breivik, minute: 65, replaced: Kenneth Ove Sunde }
+          - { player: Kristian Klausen, minute: 75, replaced: Amund Skiri }
+    note: >-
+      Referatet sier «Raufoss sitt 2–0-mål i går» i mandagsavisa. Laget er fra AaFK-børsen. Christian
+      Busæt står med «(60. min.)» på egen rad under Per Olav Sætre, uten parentes rundt navnet, så
+      bare minuttet er ført. Ingen laguttak for Raufoss.
+  - matchId: 1998-09-27-aalesunds-fk-kjelsas
+    issueId: "015e52f597aae84aa296c14d83bbc3b1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980928_116_225_1
+    issued: 1998-09-28
+    page: 17
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 598
+    referee: Steinar Roland
+    refereeClub: Vardal
+    events:
+      - { minute: 33, type: goal, team: away, player: Knut Erik Brændvang }
+      - { minute: 41, type: goal, team: away, player: Øyvind Berre }
+      - { minute: 59, type: goal, team: away, player: Knut Erik Brændvang }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Joachim Torp }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Brian Strømsholm, Herman Ekeberg, Joachim Torp, Arnt V. Fiskerstrand, Trond Fredriksen, Glenn Hartmann, Johnny Vattøy, Kristian Klausen, Pål Stadsnes]
+        substitutes:
+          - { player: Per Olav Sætre, minute: 64, replaced: Amund Skiri }
+          - { player: Kenneth Ove Sunde, minute: 64, replaced: Kristian Klausen }
+          - { player: Christian Busæt, minute: 72, replaced: Pål Stadsnes }
+    note: >-
+      Referatet i mandagsavisa sier «spiller laget som i går» og at AaFK møter Byåsen borte «kommende
+      lørdag». Laget er fra AaFK-børsen. Ingen laguttak for Kjelsås.
+  - matchId: 1998-10-03-byasen-aalesunds-fk
+    issueId: "4706ee4813ec1484663d90516ba7b553"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19981005_116_231_1
+    issued: 1998-10-05
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Dalgård Gressbane
+    attendance: 130
+    referee: Stig Arne Sørensen
+    refereeClub: Ulfstind
+    events:
+      - { minute: 42, type: goal, team: away, player: Kenneth Ove Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Per Olav Sætre, Pål Stadsnes, Arnt Vidar Fiskerstrand, Trond Fredriksen, Erling Ytterland, Glenn Hartmann, Johnny Vattøy, Kristian Klausen]
+        substitutes:
+          - { player: Kenneth Ove Sunde, minute: 14, replaced: Glenn Hartmann }
+          - { player: Christian Busæt, minute: 87, replaced: Johnny Vattøy }
+          - { player: Brian Strømsholm, minute: 72, replaced: Kristian Klausen }
+    note: >-
+      Referatet i mandagsavisa sier «mot Byåsen lørdag». Laget er fra AaFK-børsen, med
+      spilletid (Sunde 76, Busæt 3 og Strømsholm 18 minutter), og minuttet er 90 minus
+      spilletiden. Boksen har ingen kortlinje. Ingen laguttak for Byåsen. Arkivet har dommeren
+      bare som «Stig Arne».
+  - matchId: 1998-10-18-aalesunds-fk-odds-ballklubb
+    issueId: "4b1a60ea855bb3357a03561013ab68e8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19981019_116_243_1
+    issued: 1998-10-19
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 800
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 49, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 82, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: home, player: Joachim Torp }
+      - { type: yellow_card, team: away, player: Ronny Deila }
+      - { type: yellow_card, team: away, player: Bård Borgersen }
+      - { type: yellow_card, team: away, player: Knut Stian Knutsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Per Olav Sætre, Herman Ekeberg, Joachim Torp, Trond Fredriksen, Erling Ytterland, Kenneth Ove Sunde, Arnt Vidar Fiskerstrand, Johnny Vattøy, Pål Stadsnes]
+        substitutes:
+          - { player: Brian Strømsholm, minute: 69, replaced: Christian Busæt }
+    note: >-
+      Referatet i mandagsavisa sier «i går var Odd-laget en stor skuffelse». Laget er fra
+      AaFK-børsen. Innbytteren står med spilletid («i 21 min.»), og minuttet er regnet som 90
+      minus spilletiden. Ingen laguttak for Odd.

@@ -14,9 +14,20 @@ away:
   clubId: velledalen-ringen
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+events:
+  - type: penalty_goal
+    team: home
+    player: Arild Bjørge
+  - minute: 65
+    type: goal
+    team: home
+    player: Harald Aarøe
+  - minute: 85
+    type: goal
+    team: away
+    player: Einar Fet
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/ec2d139e235e708ec9f207c32d967b7c?page=6
@@ -36,9 +47,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 31.5.1966 s. 7 av en assistent 8. desember 2026. Referatet i tirsdagsavisa sier at ÅFK vant 2–1 over VRF i 3. divisjonskampen «på Aksla stadion i går», altså mandag 30. mai (2. pinsedag), og at ÅFK ledet 1–0 ved pause. Tidens Krav kom ikke ut på 2. pinsedag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec2d139e235e708ec9f207c32d967b7c?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1966-05-31, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

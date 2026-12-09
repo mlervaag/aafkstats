@@ -10,16 +10,31 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: hodd
-  score: 2
-  halfTimeScore: null
+  score: 1
+  halfTimeScore: 0
 extraTime:
   home: 0
-  away: 0
+  away: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 800
+referee: Ole Bjørn Moen
+events:
+  - minute: 58
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 59
+    type: goal
+    team: away
+    player: Geir Televik
+  - minute: 100
+    type: goal
+    team: away
+    player: Tommy Sylte
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bc3a98c67088e9a143c3576ec410f0a9?page=16
@@ -45,17 +60,26 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1994-cup-1994-05-19-aalesunds-fk-hodd
-manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc3a98c67088e9a143c3576ec410f0a9?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - away.score
+      - extraTime
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1994-05-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1994
     page: "23"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19940520-bc3a98c67088e9a143c3576ec410f0a9
     page: "17"
@@ -64,5 +88,40 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 800
-referee: Ole Bjorn
+confidence: probable
+conflicts:
+  - field: away.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 1–2 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 20. mai 1994, side 17, lest i faksimile. Boksen gir «1–2 e.e.o.» og 1–1 etter ordinær tid.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime. Boksen gir 1–1 etter ordinær tid, og målrekka har Tommy Syltes vinnermål i 100. minutt.
+    locked: false
+  - field: extraTime.away
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 20. mai 1994, side 17, lest i faksimile. Tommy Sylte scoret i 100. minutt.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Boksen gir 1–1 etter ordinær tid og 1–2 etter ekstraomganger, så Hødd vant ekstraomgangene 1–0.
+    locked: false
+tags: []
+aliases:
+  rsssf: 1994-cup-1994-05-19-aalesunds-fk-hodd
+manual: []
+note: Avgjort etter ekstraomganger. Stillingen var 1–1 etter ordinær tid, og Hødd vant ekstraomgangene 1–0 på Tommy Syltes mål i 100. minutt, etter faktaboksen i Sunnmørsposten 20. mai 1994.

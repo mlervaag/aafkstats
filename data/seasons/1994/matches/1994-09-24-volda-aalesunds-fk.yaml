@@ -10,14 +10,69 @@ competition:
 home:
   clubId: volda
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 12
-  halfTimeScore: null
+  halfTimeScore: 4
+venueId: volda-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 80
+referee: Magne Tøsse
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Vidar Egset
+  - minute: 10
+    type: own_goal
+    team: away
+  - minute: 30
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 40
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 45
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 50
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 53
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 65
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+  - minute: 66
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 67
+    type: goal
+    team: away
+    player: Rune Sunde
+  - minute: 69
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - type: goal
+    team: away
+    player: Kristian Klausen
+  - type: goal
+    team: away
+    player: Kai Birger Myrold
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/921d38361cc63bf755058fad23c18714?page=14
+    date: 1994-09-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +86,23 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/921d38361cc63bf755058fad23c18714?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-09-26, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/921d38361cc63bf755058fad23c18714?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1994-09-26, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

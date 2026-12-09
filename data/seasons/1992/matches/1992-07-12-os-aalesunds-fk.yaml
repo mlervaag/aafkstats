@@ -10,13 +10,47 @@ competition:
 home:
   clubId: os
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kuventrae-stadion
 neutralVenue: false
-events: []
+attendance: 245
+referee: Rune Tollefsen
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Jon Norvald Kuven
+  - minute: 60
+    type: substitution
+    team: away
+    player: Bjarte Skuseth
+    playerOff: Bjørn Brungot
+  - minute: 70
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Ingolf Røren
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Terje Skauvik
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Bjørn Brungot
+      - Ingolf Røren
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Bjarte Skuseth
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8f9daade9efeaf822d6b2a37b0ae41a8?page=12
@@ -40,6 +74,29 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f9daade9efeaf822d6b2a37b0ae41a8?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1992-07-13, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f9daade9efeaf822d6b2a37b0ae41a8?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1992-07-13, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920713-8f9daade9efeaf822d6b2a37b0ae41a8
+    page: "13"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +104,3 @@ aliases:
   fotball-no: "99060"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920713-8f9daade9efeaf822d6b2a37b0ae41a8
-    page: "13"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -1,0 +1,88 @@
+id: 1963-05-26-aalesunds-fk-rosenborg-bk
+date: 1963-05-26
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: rosenborg-bk
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 6000
+referee: Bøe
+events:
+  - minute: 25
+    type: penalty_goal
+    team: away
+    player: Kåre Rønnes
+  - minute: 75
+    type: goal
+    team: away
+    player: Jacobsen
+lineups:
+  home:
+    starters:
+      - Sigurd Tafjord
+      - Jarle Kleive
+      - Torbjørn Aarø
+      - Harald Johansen
+      - Johan Pedersen
+      - Jarle Kristoffersen
+      - Steinar Nedregård
+      - Oddmund Pedersen
+      - Kjell Iversen
+      - Arnfinn Gjerde
+      - Gunnar Stakkeng
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8118ede13a1be53e2bd575097cf269ee?page=2
+    date: 1963-05-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8118ede13a1be53e2bd575097cf269ee?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 27.5.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Rosenborg vant 2–0 på Aksla, og at ÅFK spilte «i går», søndag 26. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8118ede13a1be53e2bd575097cf269ee?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-05-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Rosenborg 0—2» blant kampene i 2. divisjon.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

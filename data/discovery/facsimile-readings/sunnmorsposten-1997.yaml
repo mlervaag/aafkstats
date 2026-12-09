@@ -1,0 +1,764 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1997.
+# Bare fakta fra faktaboksene og spillerbørsene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «fakta» og står ved referatet. Den gir resultat og pause, bane, tilskuere, mål
+# med stilling og minutt, dommer med klubb og gule kort uten minutt. Tallet etter dommerens
+# klubb er en karakter og føres ikke. Laget står ikke i boksen, men i «AaFK-børsen» ved siden av,
+# med innbytterne i parentes under spilleren de erstattet («(Rune Dyb 48. minutt)»).
+# Karakterene i børsen er en vurdering og føres ikke. Mot Hødd har begge lag egen børs. Mot de
+# andre lagene står bare AaFKs lag i avisa.
+#
+# En innbytter som spilte lenge nok til å få karakter, står på egen rad uten parentes, som
+# «Navn (46. min.)». Da er det uklart hvem han erstattet, og bare minuttet føres. Spilleren
+# over har iblant strek i stedet for karakter, men det sier ikke sikkert at han gikk ut.
+# NM-kampen mot Volda har bare boksen, uten lag.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1997.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Børsen skriver oftest Arnt V. Fiskerstrand. Arkivet har ham som Arnt Vidar Fiskerstrand
+  # fra 2000, og boksene i 1997 bruker også det fulle navnet.
+  Arnt V. Fiskerstrand: Arnt Vidar Fiskerstrand
+  # Avisa veksler mellom Herman og Hermann. Arkivet har Herman Ekeberg fra 2000 til 2006.
+  Hermann Ekeberg: Herman Ekeberg
+  # Børsen mot Ham-Kam 5. oktober har Mathisen og Myrvold. Ellers skriver avisa Mathiesen og
+  # Myrold, som arkivet.
+  Frank Mathisen: Frank Mathiesen
+  Kai Birger Myrvold: Kai Birger Myrold
+  # Tre av fire børser skriver Ole Hermann Gjerskaug.
+  Ole Herman Gjerskaug: Ole Hermann Gjerskaug
+  # Hødd-børsen forkorter mellomnavnene. Arkivet har begge fra Hødd–AaFK 2001.
+  Jan E. Tryggestad: Jan Egil Tryggestad
+  Tarje N. Jacobsen: Tarje Nordstrand Jacobsen
+readings:
+  - matchId: 1997-04-20-aalesunds-fk-hodd
+    issueId: "506a119e961d9ae3179ac82fceff64c9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970421_115_91_1
+    issued: 1997-04-21
+    page: 17
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1490
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 10, type: goal, team: home, player: Bjørn Tore Hansen }
+      - { minute: 13, type: goal, team: home, player: Bjørn Tore Hansen }
+      - { minute: 53, type: goal, team: away, player: André Nevstad }
+      - { minute: 54, type: goal, team: home, player: Bjørn Tore Hansen }
+      - { minute: 57, type: own_goal, team: home, player: Trond Helgesen }
+      - { minute: 74, type: own_goal, team: away, player: Brian Strømsholm }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: away, player: Lee Hughes }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Hermann Ekeberg, Brian Strømsholm, Petter Hagen, Dag Petter Breivik, Arnt V. Fiskerstrand, Glenn Hartmann, Pål Stadsnes, Erling Ytterland, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 75, replaced: Dag Petter Breivik }
+          - { player: Christian Busæt, minute: 83, replaced: Arnt V. Fiskerstrand }
+      - team: away
+        starters: [Trond Hjelle, Trond Helgesen, Even Blakstad, Sindre Eid, Lee Hughes, Tor Arild Haddal, André Nevstad, Jan E. Tryggestad, Tarje N. Jacobsen, Stein Holsvik, Harald Aasland Riise]
+        substitutes:
+          - { player: Per Otto Ringstad, minute: 88, replaced: Trond Helgesen }
+          - { player: Frode Tømmerbakk, minute: 17 }
+    note: >-
+      Referatet sier «i går». Hødds børs fører Frode Tømmerbakk på egen rad uten parentes, med
+      «(17. min.)», rett under Harald Aasland Riise, som har strek i stedet for karakter. Bare
+      minuttet er ført.
+  - matchId: 1997-04-27-eik-tonsberg-aalesunds-fk
+    issueId: "514de975dc0923e364e73d7dd88e6911"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970428_115_97_1
+    issued: 1997-04-28
+    page: 17
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Tønsberg Gressbane
+    attendance: 1746
+    referee: Bjørn Hansen
+    refereeClub: Lyn
+    events:
+      - { minute: 26, type: goal, team: away, player: Bjørn Tore Hansen }
+      - { minute: 30, type: goal, team: home, player: Jan Frode Nornes }
+      - { minute: 37, type: goal, team: home, player: Robert Pedersen }
+      - { minute: 67, type: goal, team: home, player: Frode Birkeland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Brian Strømsholm, Herman Ekeberg, Petter Hagen, Dag Petter Breivik, Erling Ytterland, Glenn Hartmann, Arnt Vidar Fiskerstrand, Roy Magne Sunde, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Christian Busæt, minute: 86, replaced: Johnny Vattøy }
+          - { player: Kenneth Ove Sunde, minute: 78, replaced: Petter Hagen }
+          - { player: Erik Birkevold, minute: 72, replaced: Dag Petter Breivik }
+    note: Referatet sier «i går». Boksen sier «Ingen kort».
+  - matchId: 1997-05-04-aalesunds-fk-start
+    issueId: "539d16a607e4744d4a066740bd82633e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970505_115_102_1
+    issued: 1997-05-05
+    page: 19
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1230
+    referee: Kjell Alseth
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 39, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 44, type: goal, team: away, player: Krister Isaksen }
+      - { minute: 58, type: goal, team: away, player: Frode Fredriksen }
+      - { minute: 80, type: goal, team: away, player: Krister Isaksen }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Øyvind Rodal }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Roy Magne Sunde, Dag Petter Breivik, Arnt Vidar Fiskerstrand, Glenn Hartmann, Erling Ytterland, Kristian Klausen, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Rune Dyb, minute: 48, replaced: Frank Mathiesen }
+          - { player: Petter Hagen, minute: 35, replaced: Brian Strømsholm }
+          - { player: Christian Busæt, minute: 81, replaced: Erling Ytterland }
+    note: Referatet sier «på Kråmyra i går kveld».
+  - matchId: 1997-05-08-moss-aalesunds-fk
+    issueId: "e546051cadec9bade890309a951ef97a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970509_115_105_1
+    issued: 1997-05-09
+    page: 19
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Melløs stadion
+    attendance: 1927
+    referee: Svein Haugom
+    refereeClub: Rælingen
+    events:
+      - { minute: 87, type: goal, team: home, player: Thomas Pereira }
+      - { type: yellow_card, team: away, player: Kristian Klausen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Dag Petter Breivik, Arnt Vidar Fiskerstrand, Erling Ytterland, Kenneth Ove Sunde, Kristian Klausen, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Erik Birkevold, minute: 84, replaced: Johnny Vattøy }
+          - { player: Christian Busæt, minute: 80, replaced: Herman Ekeberg }
+    note: >-
+      Referatet sier «i går» i fredagsavisa, altså torsdag 8. mai. Boksen skriver bare «Melløs».
+  - matchId: 1997-05-16-aalesunds-fk-bryne
+    issueId: "b29b58e2f39ba73a1ff534f0845ec18c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970520_115_112_1
+    issued: 1997-05-20
+    page: 18
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1254
+    referee: Espen Berntsen
+    refereeClub: Rælingen
+    events:
+      - { minute: 47, type: goal, team: away, player: Fredrik Horn }
+      - { minute: 83, type: goal, team: away, player: Caleb Francis }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Brian Strømsholm, Hermann Ekeberg, Roy Magne Sunde, Arnt V. Fiskerstrand, Erling Ytterland, Glenn Hartmann, Erik Birkevold, Kristian Klausen, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Petter Hagen, minute: 40 }
+          - { player: Dag Petter Breivik, minute: 74, replaced: Arnt V. Fiskerstrand }
+          - { player: Kenneth Ove Sunde, minute: 57 }
+    note: >-
+      Boksen sier «1. divisjon fredag», og referatet «på Kråmyra fredag» i tirsdagsavisa. Det kom
+      ingen avis 17. og 19. mai. Petter Hagen og Kenneth Ove Sunde står på egen rad uten parentes,
+      under Vattøy og Hartmann, så det er uklart hvem de erstattet.
+  - matchId: 1997-05-19-odds-ballklubb-aalesunds-fk
+    issueId: "b29b58e2f39ba73a1ff534f0845ec18c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970520_115_112_1
+    issued: 1997-05-20
+    page: 18
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Odd stadion
+    referee: Børre Kristensen
+    refereeClub: Liungen
+    events:
+      - { minute: 6, type: goal, team: home, player: Ole Halvor Kolstad }
+      - { minute: 24, type: goal, team: away, player: Bjørn Tore Hansen }
+      - { type: yellow_card, team: home, player: Bengt Sæternes }
+      - { type: yellow_card, team: home, player: Ole Halvor Kolstad }
+      - { type: second_yellow_card, team: home, player: Ole Halvor Kolstad }
+      - { type: yellow_card, team: away, player: Glenn Hartmann }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Hermann Ekeberg, Roy Magne Sunde, Glenn Hartmann, Kristian Klausen, Arnt V. Fiskerstrand, Erling Ytterland, Kenneth Ove Sunde, Dag Petter Breivik, Bjørn Tore Hansen]
+        substitutes:
+          - { player: John Arne Riise, minute: 75, replaced: Dag Petter Breivik }
+    note: >-
+      Boksen sier «1. divisjon mandag», og referatet «i går kveld» i tirsdagsavisa. Boksen gir
+      rødt kort til Kolstad, og referatet sier at det var hans andre gule. Boksen har ikke
+      tilskuertall.
+  - matchId: 1997-05-21-aalesunds-fk-volda
+    issueId: "7ae2307383955b7440282c272db78f53"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970522_115_114_1
+    issued: 1997-05-22
+    page: 23
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendanceApprox: 150
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 12, type: goal, team: away, player: Henning Nydal }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: away, player: Knut Pettersen }
+      - { type: yellow_card, team: home, player: John Arne Riise }
+      - { type: yellow_card, team: home, player: Trond Olsen }
+    note: >-
+      1. runde i NM. Referatet sier «I går» i torsdagsavisa. Boksen skriver bare «Kråmyra» og
+      «Ca. 150 tilskuere», og gir ikke laget.
+  - matchId: 1997-05-25-aalesunds-fk-byasen
+    issueId: "4425377f61a6a5d62b098369f5ea6bf1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970526_115_117_1
+    issued: 1997-05-26
+    page: 17
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 637
+    referee: Terje Berentsen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 5, type: goal, team: away, player: Geir Håvard Hjelde }
+      - { minute: 87, type: goal, team: away, player: Ulf Nerland }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: away, player: John Eirik Ødegaard }
+      - { type: yellow_card, team: away, player: Egil Berg }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Hermann Ekeberg, Roy Magne Sunde, Petter Hagen, Arnt V. Fiskerstrand, Erling Ytterland, Kenneth Ove Sunde, Dag Petter Breivik, Bjørn Tore Hansen, Johnny Vattøy]
+        substitutes:
+          - { player: Kristian Klausen, minute: 74, replaced: Arnt V. Fiskerstrand }
+          - { player: Glenn Hartmann, minute: 54, replaced: Dag Petter Breivik }
+          - { player: Erik Birkevold, minute: 66, replaced: Johnny Vattøy }
+    note: Referatet sier «I går».
+  - matchId: 1997-06-01-aalesunds-fk-valerenga
+    issueId: "1bf82caaac45a9d3e3726c885b39fe01"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970602_115_123_1
+    issued: 1997-06-02
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1321
+    referee: Terje Berentsen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 10, type: goal, team: home, player: Bjørn Tore Hansen }
+      - { minute: 58, type: penalty_goal, team: away, player: Dag Riisnæs }
+      - { minute: 71, type: goal, team: away, player: Espen Haug }
+      - { type: yellow_card, team: home, player: Trond Olsen }
+      - { type: yellow_card, team: away, player: Bjørn Viljugrein }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Amund Skiri, Christian Busæt, Herman Ekeberg, Roy Magne Sunde, Trond Olsen, Glenn Hartmann, Arnt V. Fiskerstrand, Johnny Vattøy, Bjørn Tore Hansen, Kenneth Ove Sunde]
+        substitutes:
+          - { player: John Arne Riise, minute: 84, replaced: Trond Olsen }
+          - { player: Erik Birkevold, minute: 78, replaced: Arnt V. Fiskerstrand }
+          - { player: Kristian Klausen, minute: 79, replaced: Johnny Vattøy }
+    note: Referatet sier «på Kråmyra i går».
+  - matchId: 1997-06-08-runar-aalesunds-fk
+    issueId: "c91170e8d901956291228d114aae731f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970609_115_129_1
+    issued: 1997-06-09
+    page: 16
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Haukerød Idrettspark
+    attendance: 565
+    referee: Svein Haugom
+    refereeClub: Rælingen
+    events:
+      - { minute: 14, type: goal, team: home, player: Jørn Sætervik }
+      - { minute: 25, type: goal, team: home, player: Fredrik Thorsen }
+      - { minute: 70, type: goal, team: home, player: Jan Erik Stenersen }
+      - { minute: 90, type: goal, team: away, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Jørgen Næss }
+      - { type: yellow_card, team: away, player: Pål Stadsnes }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Christian Busæt, Roy Magne Sunde, Erling Ytterland, Glenn Hartmann, Kenneth Ove Sunde, Dag Petter Breivik, Bjørn Tore Hansen, Pål Stadsnes]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 75, replaced: Amund Skiri }
+          - { player: Erik Birkevold, minute: 46 }
+          - { player: Kristian Klausen, minute: 46 }
+    note: >-
+      Referatet sier «i går». Erik Birkevold og Kristian Klausen står på egen rad med «(46. min.)»,
+      uten parentes, så det er uklart hvem de erstattet.
+  - matchId: 1997-06-15-aalesunds-fk-drobak-frogn
+    issueId: "89a5cb1437cb295d151fce643e57eb81"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970616_115_135_1
+    issued: 1997-06-16
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 434
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 68, type: goal, team: home, player: Bjørn Tore Hansen }
+      - { minute: 76, type: goal, team: home, player: John Arne Riise }
+      - { minute: 83, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Ruben Bakke }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Herman Ekeberg, Pål Stadsnes, Erling Ytterland, Glenn Hartmann, Arnt V. Fiskerstrand, Dag Petter Breivik, Kristian Klausen, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Amund Skiri, minute: 85, replaced: Brian Strømsholm }
+          - { player: John Arne Riise, minute: 73, replaced: Dag Petter Breivik }
+    note: >-
+      Referatet sier «I går». Boksen skriver «Kjell Ahlseth», ellers skriver avisa Kjell Alseth,
+      som arkivet.
+  - matchId: 1997-06-22-sarpsborg-aalesunds-fk
+    issueId: "257d692e31b57cdb9f8f473134195da3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970623_115_141_1
+    issued: 1997-06-23
+    page: 15
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Sarpsborg stadion
+    attendance: 564
+    referee: Bjørn Hansen
+    refereeClub: Lyn
+    events:
+      - { minute: 47, type: goal, team: away, player: Bjørn Tore Hansen }
+      - { minute: 69, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Sture Fladmark }
+      - { type: second_yellow_card, team: away, player: Sture Fladmark }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Herman Ekeberg, Pål Stadsnes, Sture Fladmark, Glenn Hartmann, Arnt Vidar Fiskerstrand, Erling Ytterland, Kristian Klausen, Bjørn Tore Hansen]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 90, replaced: Kristian Klausen }
+          - { player: Kai Birger Myrold, minute: 90, replaced: Bjørn Tore Hansen }
+    note: >-
+      Referatet sier «i går», og at Fladmark fikk to gule kort og dermed rødt ti minutter før
+      slutt. Boksen gir gult og rødt kort uten minutt.
+  - matchId: 1997-06-29-aalesunds-fk-hamarkameratene
+    issueId: "2127c352531250bf8e9ed96a2b940b30"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970630_115_147_1
+    issued: 1997-06-30
+    page: 15
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 731
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 48, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 77, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 90, type: goal, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Truls Vaagan }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, Erling Ytterland, Glenn Hartmann, Arnt V. Fiskerstrand, Dag Petter Breivik, Bjørn Tore Hansen, Kristian Klausen]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 83, replaced: Dag Petter Breivik }
+          - { player: Kai Birger Myrold, minute: 50 }
+    note: >-
+      Referatet sier «I går». Kai Birger Myrold står nederst med «(50. min.)», uten parentes, så
+      det er uklart hvem han erstattet.
+  - matchId: 1997-07-06-harstad-aalesunds-fk
+    issueId: "9a593fab267aec8d5445b5089411d63d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970707_115_153_1
+    issued: 1997-07-07
+    page: 15
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Harstad stadion
+    attendance: 400
+    referee: Trond Magne Hansen
+    refereeClub: Bardu
+    events:
+      - { minute: 30, type: goal, team: away, player: Bjørn Tore Hansen }
+      - { minute: 38, type: goal, team: home, player: Kjell Arne Eriksen }
+      - { minute: 78, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Jan Hugo Heggen }
+      - { type: yellow_card, team: home, player: Kevin Allsop }
+      - { type: yellow_card, team: away, player: Pål Stadsnes }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Herman Ekeberg, Pål Stadsnes, Arnt V. Fiskerstrand, Glenn Hartmann, Sture Fladmark, Dag Petter Breivik, Bjørn Tore Hansen, Erling Ytterland]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 56 }
+          - { player: Kai Birger Myrold, minute: 80, replaced: Dag Petter Breivik }
+    note: >-
+      Referatet sier «i går». Johnny Vattøy står med «(56. min.)» på egen rad uten parentes, under
+      Fiskerstrand, så det er uklart hvem han erstattet.
+  - matchId: 1997-07-13-hodd-aalesunds-fk
+    issueId: "94ece659fa94abe91400ed0f338c415f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970714_115_159_1
+    issued: 1997-07-14
+    page: 15
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Høddvoll
+    attendance: 1973
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 5, type: goal, team: home, player: Harald Aasland Riise }
+      - { minute: 76, type: goal, team: home, player: Frode Tømmerbakk }
+      - { minute: 90, type: goal, team: home, player: André Nevstad }
+      - { type: yellow_card, team: home, player: Harald Aasland Riise }
+      - { type: yellow_card, team: home, player: Stein Holsvik }
+      - { type: yellow_card, team: home, player: Lee Hughes }
+      - { type: yellow_card, team: away, player: Sture Fladmark }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: home
+        starters: [Trond Hjelle, Trond Helgesen, Even Blakstad, Sindre Eid, Bjørn Bakken, Tor Arild Haddal, André Nevstad, Kenneth Giske, Tarje N. Jacobsen, Frode Tømmerbakk, Harald Aasland Riise]
+        substitutes:
+          - { player: Stein Holsvik, minute: 27 }
+          - { player: Lee Hughes, minute: 81, replaced: Stein Holsvik }
+          - { player: Olav Haug Vikebakk, minute: 89, replaced: Frode Tømmerbakk }
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, Sture Fladmark, Glenn Hartmann, Arnt V. Fiskerstrand, Dag Petter Breivik, Bjørn Tore Hansen, Kristian Klausen]
+        substitutes:
+          - { player: Kenneth Ove Sunde, minute: 81, replaced: Sture Fladmark }
+          - { player: Christian Busæt, minute: 77, replaced: Arnt V. Fiskerstrand }
+          - { player: Johnny Vattøy, minute: 8 }
+    note: >-
+      Referatet sier «i går». Stein Holsvik og Johnny Vattøy står på egen rad uten parentes, rett
+      under Even Blakstad og Bjørn Tore Hansen, som har strek i stedet for karakter. Bare
+      minuttet er ført.
+  - matchId: 1997-07-20-aalesunds-fk-eik-tonsberg
+    issueId: "7c2f5c920f2053934b8f5d6a3c31bff4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970721_115_165_1
+    issued: 1997-07-21
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 850
+    referee: Arild Haugstad
+    refereeClub: Faaberg
+    events:
+      - { minute: 7, type: goal, team: away, player: Frode Berg }
+      - { minute: 14, type: goal, team: away, player: Kristian Bye-Andersen }
+      - { minute: 59, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: away, player: Jørn Sukke }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Herman Ekeberg, Pål Stadsnes, Dag Petter Breivik, Arnt Vidar Fiskerstrand, Glenn Hartmann, Erling Ytterland, John Arne Riise, Kristian Klausen]
+        substitutes:
+          - { player: Christian Busæt, minute: 45, replaced: Pål Stadsnes }
+          - { player: Erik Birkevold, minute: 61, replaced: Dag Petter Breivik }
+          - { player: Sture Fladmark, minute: 80, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Referatet sier «i går» i mandagsavisa. Innbytterne står i parentes under spilleren de
+      erstattet.
+  - matchId: 1997-08-03-start-aalesunds-fk
+    issueId: "d97e67fa3bee78a85fd59153ef444351"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970804_115_177_1
+    issued: 1997-08-04
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kristiansand stadion
+    attendance: 1471
+    referee: Espen Berntsen
+    refereeClub: Rælingen
+    events:
+      - { minute: 5, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 45, type: goal, team: home, player: Terje Leonhardsen }
+      - { type: yellow_card, team: home, player: Krister Isaksen }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Pål Stadsnes, Johnny Vattøy, Kenneth Ove Sunde, Glenn Hartmann, Arnt Vidar Fiskerstrand, Dag Petter Breivik, Erling Ytterland]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 75, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Kristian Klausen, minute: 7, replaced: Dag Petter Breivik }
+          - { player: John Arne Riise, minute: 78 }
+    note: >-
+      Faktaboksen har «1. divisjon fotball søndag», og referatet sier «i går». Boksen skriver
+      «Hermann Ekeberg». Under Breivik står både Klausen (7. minutt) og Riise («fra 78. minutt»)
+      i samme parentes, så det er uklart hvem Riise erstattet. Bare minuttet er ført.
+  - matchId: 1997-08-10-aalesunds-fk-moss
+    issueId: "b88b196d165a8c11cf9ecac11af43e79"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970811_115_183_1
+    issued: 1997-08-11
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 850
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 86, type: goal, team: away, player: Anders Kiel }
+      - { type: yellow_card, team: home, player: Kai Birger Myrold }
+      - { type: yellow_card, team: away, player: Kenneth Løvlie }
+      - { type: yellow_card, team: away, player: Geir Johansen }
+      - { type: red_card, team: home, player: Kai Birger Myrold }
+    eventsWithheld: Sunnmørsposten fører målet i 86. minutt, Moss Avis samme dag i 85. minutt.
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Johnny Vattøy, Arnt Vidar Fiskerstrand, Kai Birger Myrold, Glenn Hartmann, Pål Stadsnes, Erling Ytterland]
+        substitutes:
+          - { player: Tor Hogne Aarøy, minute: 86, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Kenneth Ove Sunde, minute: 76, replaced: Glenn Hartmann }
+    note: >-
+      Referatet sier «i går». Boksen fører Myrold både under gule kort og rødt kort, uten å si
+      om utvisningen kom på to gule. Moss Avis skriver «Kenneth Løvlien».
+  - matchId: 1997-08-17-bryne-aalesunds-fk
+    issueId: "34a0c6540a9f00b6f62ca00a150b2848"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970818_115_189_1
+    issued: 1997-08-18
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Bryne stadion
+    attendance: 754
+    referee: Håkon Bondal
+    refereeClub: Eik-Tønsberg
+    events:
+      - { minute: 65, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Rune Medalen }
+      - { type: yellow_card, team: away, player: Christian Busæt }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Herman Ekeberg, Brian Strømsholm, Roy Magne Sunde, Johnny Vattøy, Glenn Hartmann, Arnt V. Fiskerstrand, Pål Stadsnes, Erling Ytterland, Ole Hermann Gjerskaug]
+        substitutes:
+          - { player: Kenneth Ove Sunde, minute: 88, replaced: Johnny Vattøy }
+          - { player: Petter Hagen, minute: 86, replaced: Pål Stadsnes }
+          - { player: Dag Petter Breivik, minute: 69, replaced: Ole Hermann Gjerskaug }
+    note: >-
+      Referatet og boksen nevner ikke dagen. Jærbladet samme dag har «Bryne stadion 17.8.» og
+      målet i 65. minutt, som her. Arbeiderbladet (NTB) har 64. minutt.
+  - matchId: 1997-08-24-aalesunds-fk-odds-ballklubb
+    issueId: "62cdf137db0909ffd2f27a1dff4b442c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970825_115_195_1
+    issued: 1997-08-25
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 799
+    referee: Steinar Sætra-Pedersen
+    refereeClub: Rygene
+    events:
+      - { minute: 24, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 78, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { minute: 84, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Christian Busæt }
+      - { type: yellow_card, team: away, player: Ole Halvor Kolstad }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Arnt V. Fiskerstrand, Ole Hermann Gjerskaug, Glenn Hartmann, Johnny Vattøy, Erling Ytterland, Pål Stadsnes]
+        substitutes:
+          - { player: Petter Hagen, minute: 77, replaced: Christian Busæt }
+          - { player: Kai Birger Myrold, minute: 64, replaced: Ole Hermann Gjerskaug }
+          - { player: Dag Petter Breivik, minute: 46 }
+    note: >-
+      Referatet sier «i går». Boksen skriver bare «Kråmyra». Breivik står med «(46. min.)» på
+      egen rad uten parentes, så det er uklart hvem han erstattet. Bare minuttet er ført.
+  - matchId: 1997-08-30-byasen-aalesunds-fk
+    issueId: "e2fa59b3f1099cb3e5c7c5ef5af0ab6e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970901_115_201_1
+    issued: 1997-09-01
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal stadion
+    attendance: 109
+    referee: Harald Hansen
+    refereeClub: Bodø/Glimt
+    events:
+      - { minute: 17, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 77, type: goal, team: home, player: Rune Ydstie }
+      - { minute: 87, type: goal, team: home, player: Tom Erik Sørum }
+      - { type: yellow_card, team: home, player: Arne Winsnes }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 70, type: red_card, team: away, player: Arnt Vidar Fiskerstrand }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Johnny Vattøy, Arnt V. Fiskerstrand, Glenn Hartmann, Ole Hermann Gjerskaug, Erling Ytterland, Pål Stadsnes]
+        substitutes:
+          - { player: Petter Hagen, minute: 89, replaced: Christian Busæt }
+          - { player: Kai Birger Myrold, minute: 46 }
+          - { player: Dag Petter Breivik, minute: 46 }
+    note: >-
+      Ingressen nevner «lørdagens møte». Boksen skriver «Lerkendal» og «1–2» for Byåsens andre
+      mål. Myrold og Breivik står med «(46. min.)» på egne rader uten parentes, så det er uklart
+      hvem de erstattet.
+  - matchId: 1997-09-05-valerenga-aalesunds-fk
+    issueId: "e33e2ac5fb555c11e88787932de1cea9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970906_115_206_1
+    issued: 1997-09-06
+    page: 26
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bislett stadion
+    attendance: 4323
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 34, type: goal, team: home, player: Espen Haug }
+      - { type: yellow_card, team: home, player: Joachim Walltin }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Petter Hagen, Dag Petter Breivik, Johnny Vattøy, Pål Stadsnes, Kai Birger Myrold, Erling Ytterland]
+        substitutes:
+          - { player: Ole Herman Gjerskaug, minute: 83, replaced: Johnny Vattøy }
+          - { player: John Arne Riise, minute: 83, replaced: Pål Stadsnes }
+          - { player: Kenneth Ove Sunde, minute: 25 }
+    note: >-
+      Referatet i lørdagsavisa sier «i går». Kenneth Ove Sunde står med «(25. min.)» på egen rad
+      uten parentes, under Myrold, som har strek i stedet for karakter. Bare minuttet er ført.
+  - matchId: 1997-09-14-aalesunds-fk-runar
+    issueId: "83fa9e60bc23747b239791b26c0ce0d3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970915_115_213_1
+    issued: 1997-09-15
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 409
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 25, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 61, type: own_goal, team: home }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Brian Strømsholm }
+      - { type: yellow_card, team: home, player: Kenneth Ove Sunde }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Arnt Vidar Fiskerstrand, Kai Birger Myrold, Glenn Hartmann, Johnny Vattøy, Erling Ytterland, Pål Stadsnes]
+        substitutes:
+          - { player: John Arne Riise, minute: 82, replaced: Glenn Hartmann }
+          - { player: Kenneth Ove Sunde, minute: 65, replaced: Johnny Vattøy }
+    note: >-
+      Ingressen sier «i går». Boksen fører «409 betalende tilskuere» og 2–0 som «selvmål» uten
+      navn.
+  - matchId: 1997-09-21-drobak-frogn-aalesunds-fk
+    issueId: "3c9b4d11d28f631099dcd3d0795f7db4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970922_115_219_1
+    issued: 1997-09-22
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Seiersten stadion
+    attendance: 338
+    referee: Sven Kjellbrot
+    refereeClub: Haugerud
+    events:
+      - { minute: 45, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Tom Rune Fagernes }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Herman Ekeberg, Roy Magne Sunde, Arnt Vidar Fiskerstrand, Kai Birger Myrold, Glenn Hartmann, Pål Stadsnes, Johnny Vattøy, Erling Ytterland]
+        substitutes:
+          - { player: Petter Hagen, minute: 88, replaced: Christian Busæt }
+          - { player: Amund Skiri, minute: 83, replaced: Roy Magne Sunde }
+          - { player: Dag Petter Breivik, minute: 62, replaced: Kai Birger Myrold }
+    note: >-
+      Boksen har «1. divisjon fotball menn søndag», og referatet nevner «gårsdagens seier».
+  - matchId: 1997-09-28-aalesunds-fk-sarpsborg
+    issueId: "8f8cc9fd4d6564a2a20a1e353827f319"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970929_115_225_1
+    issued: 1997-09-29
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 823
+    referee: Thor Håversen
+    refereeClub: Solbygg
+    events:
+      - { minute: 15, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 40, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 60, type: goal, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Jon Bjerkholt }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Herman Ekeberg, Brian Strømsholm, Roy Magne Sunde, Johnny Vattøy, Arnt V. Fiskerstrand, Kai Birger Myrold, Glenn Hartmann, Erling Ytterland, Pål Stadsnes]
+        substitutes:
+          - { player: Amund Skiri, minute: 58 }
+          - { player: Dag Petter Breivik, minute: 78, replaced: Erling Ytterland }
+          - { player: John Arne Riise, minute: 68, replaced: Pål Stadsnes }
+    note: >-
+      Referatet sier «i går». Boksen skriver bare «Kråmyra», og dommerklubben står som «Solbygg
+      (Kr.sand)». Skiri står med «(58. min.)» på egen rad uten parentes. Bare minuttet er ført.
+  - matchId: 1997-10-05-hamarkameratene-aalesunds-fk
+    issueId: "e834450a878f6af22ff1db4d0c3a8c3b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19971006_115_231_1
+    issued: 1997-10-06
+    page: 17
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Briskeby gressbane
+    attendance: 610
+    referee: Erik Sannerholt
+    refereeClub: Skotfoss
+    events:
+      - { minute: 10, type: goal, team: away, player: Brian Strømsholm }
+      - { minute: 25, type: goal, team: home, player: Rune Burkeland }
+      - { minute: 34, type: goal, team: home, player: Per Arne Gjerdalen }
+      - { minute: 61, type: goal, team: home, player: Thomas Øverby }
+      - { minute: 84, type: goal, team: home, player: Mads Brannstorph }
+      - { type: yellow_card, team: home, player: Erik Rudi }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+      - { minute: 33, type: yellow_card, team: away, player: Roy Magne Sunde }
+      - { minute: 38, type: second_yellow_card, team: away, player: Roy Magne Sunde }
+    eventsWithheld: >-
+      Sunnmørsposten fører 2–1 i 34. og 3–1 i 61. minutt, Hamar Arbeiderblad samme dag i 36. og
+      59. minutt.
+    lineups:
+      - team: away
+        starters: [Frank Mathisen, Christian Busæt, Herman Ekeberg, Brian Strømsholm, Roy Magne Sunde, Pål Stadsnes, Glenn Hartmann, Arnt V. Fiskerstrand, Kai Birger Myrvold, Johnny Vattøy, Erling Ytterland]
+        substitutes:
+          - { player: Amund Skiri, minute: 77, replaced: Pål Stadsnes }
+          - { player: Petter Hagen, minute: 66, replaced: Glenn Hartmann }
+          - { player: John Arne Riise, minute: 77, replaced: Erling Ytterland }
+    note: >-
+      Boksen og referatet nevner ikke dagen. Hamar Arbeiderblad sier «i går» i mandagsavisa.
+      Referatet gir Sundes to gule kort i 33. og 38. minutt. Ingen laguttak for Ham-Kam.
+  - matchId: 1997-10-12-aalesunds-fk-harstad
+    issueId: "319f74c658ab8135231bcfd2653e01b0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19971013_115_237_1
+    issued: 1997-10-13
+    page: 17
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 899
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 19, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 27, type: goal, team: away, player: Jørn Ove Jacobsen }
+      - { minute: 33, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 76, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Pål Mathisen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Herman Ekeberg, Brian Strømsholm, Petter Hagen, Dag Petter Breivik, Arnt V. Fiskerstrand, Kai Birger Myrold, Glenn Hartmann, Pål Stadsnes, Erling Ytterland]
+        substitutes:
+          - { player: Erik Birkevold, minute: 48 }
+          - { player: Amund Skiri, minute: 89, replaced: Kai Birger Myrold }
+    note: >-
+      Referatet sier «på Kråmyra i går». Birkevold står med «(48. min.)» på egen rad uten
+      parentes, under Breivik. Bare minuttet er ført. Ingen laguttak for Harstad.

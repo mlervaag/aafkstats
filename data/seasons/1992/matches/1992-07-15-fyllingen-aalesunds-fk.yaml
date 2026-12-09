@@ -16,7 +16,46 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Jarle Nilsen
+events:
+  - minute: 18
+    type: penalty_goal
+    team: home
+    player: Håkon Knudsen
+  - minute: 42
+    type: penalty_goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 83
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 86
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Kristian Klausen
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Håkon Knudsen
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Terje Skauvik
+      - Dag Petter Breivik
+      - Bjarte Skuseth
+      - Brian Strømsholm
+      - Petter Hagen
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Kai Birger Myrold
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6c8d37e716da2149378e20e7eaa0ad5a?page=16
@@ -42,13 +81,14 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99036"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c8d37e716da2149378e20e7eaa0ad5a?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1992-07-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19920716-6c8d37e716da2149378e20e7eaa0ad5a
     page: "17"
@@ -57,3 +97,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99036"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

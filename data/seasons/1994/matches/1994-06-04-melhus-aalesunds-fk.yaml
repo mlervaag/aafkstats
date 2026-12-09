@@ -10,14 +10,28 @@ competition:
 home:
   clubId: melhus
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: gruva-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 100
+referee: Jan Roger Strømsvåg
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Bjarte Skuseth
+  - minute: 87
+    type: goal
+    team: home
+    player: Odd Inge Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/748730f3da6a7ecd962a9327f4ade611?page=13
+    date: 1994-06-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +45,23 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/748730f3da6a7ecd962a9327f4ade611?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-06-06, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/748730f3da6a7ecd962a9327f4ade611?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1994-06-06, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

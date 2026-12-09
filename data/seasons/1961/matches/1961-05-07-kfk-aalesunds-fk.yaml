@@ -1,0 +1,61 @@
+id: 1961-05-07-kfk-aalesunds-fk
+date: 1961-05-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 3
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+venueId: atlanten
+neutralVenue: false
+referee: Nils Henriksen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
+    date: 1961-05-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 8.5.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK snudde 1–3 til 4–3 mot KFK på Atlanten, og bildeteksten ved referatet sier at kampen var «i går», søndag 7. mai. Spalten i Tidens Krav 8.5.1961 fører samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-05-08, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "36"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten for våren 1961 (s. 36) fører KFK–ÅFK 3–4, og at ÅFK lå under 1–3.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -9,16 +9,37 @@ competition:
 home:
   clubId: sunndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: sande-stadion
 neutralVenue: false
-events: []
+referee: Torbjørn Aas
+events:
+  - minute: 40
+    type: goal
+    team: away
+    player: Kallen Johannessen
+  - minute: 52
+    type: goal
+    team: home
+    player: Torbjørn Brøske
+  - minute: 69
+    type: goal
+    team: away
+    player: Kallen Johannessen
+  - minute: 80
+    type: goal
+    team: away
+    player: Bjarte Steinsbu
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bbb5383a6fdc7e7df945415526de7a69?page=5
+    date: 1975-06-16
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/86a4fe73e71ef0a41016f183932b5552?page=5
     date: 1975-06-16
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +47,17 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/86a4fe73e71ef0a41016f183932b5552?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1975-06-16, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
@@ -52,3 +79,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -14,9 +14,13 @@ away:
   clubId: sunndal
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: kramyra-stadion
-events: []
+neutralVenue: false
+events:
+  - minute: 47
+    type: goal
+    team: away
+    player: Olav Thorvaldsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0020d2796906899ae2b81b4ecfacd168?page=6
@@ -36,9 +40,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 26.6.1978 s. 7 av en assistent 8. desember 2026. Referatet sier at Sunndal vant 1–0 på Kråmyra, og bildeteksten sier at sunndalingene kunne juble der «i går», søndag 25. juni. Kampens eneste mål kom knapt to minutter ut i andre omgang, så det sto 0–0 ved pause. Referatet nevner ikke dommer eller tilskuertall. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0020d2796906899ae2b81b4ecfacd168?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1978-06-26, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -16,7 +16,46 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 130
+referee: Stig Arne
+events:
+  - minute: 14
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Glenn Hartmann
+  - minute: 42
+    type: goal
+    team: away
+    player: Kenneth Ove Sunde
+  - minute: 72
+    type: substitution
+    team: away
+    player: Brian Strømsholm
+    playerOff: Kristian Klausen
+  - minute: 87
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Johnny Vattøy
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Per Olav Sætre
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Johnny Vattøy
+      - Kristian Klausen
+    subs:
+      - Kenneth Ove Sunde
+      - Christian Busæt
+      - Brian Strømsholm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4706ee4813ec1484663d90516ba7b553?page=16
@@ -43,12 +82,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-10-03-byasen-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4706ee4813ec1484663d90516ba7b553?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-10-05, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19981005-4706ee4813ec1484663d90516ba7b553
     page: "17"
@@ -59,5 +99,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 130
-referee: Stig Arne
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-10-03-byasen-aalesunds-fk
+manual: []

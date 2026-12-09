@@ -14,8 +14,10 @@ away:
   clubId: braatt
   score: 2
   halfTimeScore: 1
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
+attendance: 1800
+referee: Sv. Myklebust
 events: []
 externalReports:
   - publisher: Tidens Krav
@@ -36,9 +38,16 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 5.9.1949 s. 5 av en assistent 8. desember 2026. Referatet sier at Braatt spilte sin beste kamp «igår» i Ålesund, søndag 4. september, og tok uavgjort 2–2 på gresset på Aksla. Det sto 1–1 ved pause. Resultatspalten på s. 2 fører Ålesund–Braatt 2–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52fe8accbb6b82f8d0c4137b418fbf75?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - referee
+    note: Lest i faksimile av Tidens Krav 1949-09-05, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []
