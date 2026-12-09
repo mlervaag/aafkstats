@@ -384,6 +384,14 @@ Tre ruter gjør noe mer enn å lese:
   en sak i en separat GitHub-innboks. Den skriver aldri i arkivet. Datafeil, manglende
   kamper og kildetips går til egne issue-maler i hovedrepoet i stedet.
 
+**`/nytt`** («Nytt i arkivet») er den ene siden som ikke leser arkivfilen. Den viser én
+håndskrevet linje per endring i arkivinnholdet, fra YAML-filer i
+[`apps/web/content/nytt/`](../apps/web/content/nytt/README.md). Lista kan ikke utledes fra
+git ved bygging, for Vercel bygger fra en grunn klone uten historikken. Hver PR skriver
+derfor sin egen fil, slik at parallelle PR-er ikke kolliderer, og CI stopper en PR som
+endrer arkivinnholdet uten å legge til en. Siden genereres ferdig ved bygging, så filene
+trenger ikke ligge i funksjonsbunten.
+
 Arkivfilen leses av serverkoden ved kjøring, og må derfor spores inn i funksjonsbunten. Det
 er `outputFileTracingIncludes` i [`next.config.mjs`](../apps/web/next.config.mjs) — sammen med
 to andre bundler-tilpasninger som er kommentert der de står, fordi `node:sqlite` fortsatt er

@@ -48,6 +48,12 @@ const checks: Check[] = [
     mustNot: ["MVP"],
   },
   {
+    // Leser content/nytt og ikke arkivfilen, så linjene er de ekte også når
+    // bygget bruker fixture-data. Den første linja i historikken skal stå der.
+    page: "nytt",
+    must: ["Nytt i arkivet", "August 2026", "den eldste kampen i arkivet er nå fra 26. august 1917"],
+  },
+  {
     page: "sesong/1998",
     // «Dette mangler for 1998» er dekningsgraden gjort handlingsorientert: den skal
     // stå der med en Bidra-knapp, ikke bare som et merke som sier «Delvis».
