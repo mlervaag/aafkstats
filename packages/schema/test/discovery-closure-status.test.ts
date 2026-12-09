@@ -78,7 +78,7 @@ describe("autoritativ discovery closure-ledger", () => {
     // skal ikke bli liggende i review-køen. De fire linjene for 1955 mot Rollon, Sykkylven,
     // Langevåg og Hødd er koblet til kamper lest i Sunnmørsposten, og det samme gjelder
     // linjene for høsten 1956 mot Rollon og Hødd, og for 1957 mot Molde, KFK, Langevåg (to)
-    // og Spjelkavik.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(72);
+    // og Spjelkavik. Det samme gjelder 1958-linjene som er koblet til kamper lest i Sunnmørsposten.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(70);
   }, 120_000);
 });
