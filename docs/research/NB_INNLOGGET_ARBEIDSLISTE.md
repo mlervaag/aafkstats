@@ -40,7 +40,8 @@ før. Det lesingen fant, er derfor rettet for hånd, med unntak i
 står avgjørelsen og begrunnelsen som en konflikt i kampfila.
 
 - `2002-08-28-aalesunds-fk-tromso` (NM): ekstraomgangene endte 2–0, ikke 0–0. Begge målene
-  falt etter 90 minutter hos både rsssf og Sunnmørsposten.
+  falt etter 90 minutter hos både rsssf og Sunnmørsposten. Rettelsen lot score stå på 2–0, så
+  kampen ble summert til 4–0. Score er senere rettet til 0–0 med unntakene fra #376.
 - `2002-07-14-aalesunds-fk-raufoss-il`: Aarøys andre mål kom på overtid (90+3), ikke i 45.
   Med målet før pause hadde pausestillingen vært 4–1, ikke 3–1.
 - Overtidsmål som sto uten tilleggstid: `2002-04-21-raufoss-il-aalesunds-fk` (90+3),
@@ -151,7 +152,8 @@ Fra 2007. Disse må rettes i en egen PR, med unntak først:
 - `2007-09-17-aalesunds-fk-stromsgodset`: scoreren heter «Jeffey Aubynn» i arkivet. Det er
   Jeffrey Aubynn, som han heter i laguttaket.
 - `2007-06-13-volda-aalesunds-fk` (NM): kampen sto 0–0 etter ordinær tid, og alle fire målene
-  falt i ekstraomgangene. Arkivet har likevel `extraTime` 0–0. Arkivet har også Johnny Nerbø
+  falt i ekstraomgangene. Arkivet hadde 1–3 som score og `extraTime` 0–0 fra RSSSF, og er
+  rettet til 0–0 og 1–3 i ekstraomgangene med unntakene fra #376. Arkivet har også Johnny Nerbø
   som straffescorer i 119. minutt, men boksen viser at Nerbø ble byttet ut i 82. Boksen fører
   ikke Voldas mål, så scoreren må finnes i en annen kilde.
 
@@ -405,8 +407,9 @@ Disse må rettes i en egen PR, med unntak først, som funnene fra 2007:
   90+3), `2008-07-09-hodd-aalesunds-fk` (Aarøy, 90+2), `2008-07-12-aalesunds-fk-tromso`
   (Rushfeldt, 90+3) og `2008-11-08-sogndal-aalesunds-fk` (Silva, 90+4).
 - `2008-06-04-asane-aalesunds-fk` (NM): kampen sto 3–3 etter ordinær tid, og tre mål falt i
-  ekstraomgangene (Silva 95, Gjesdal 105 og Fløtre 114). Arkivet har likevel `extraTime`
-  0–0, som Volda-kampen fra 2007. Fem målminutter i ordinær tid skiller seg også, med opptil
+  ekstraomgangene (Silva 95, Gjesdal 105 og Fløtre 114). Arkivet hadde 4–5 som score og
+  `extraTime` 0–0, som Volda-kampen fra 2007, og er rettet til 3–3 og 1–2 i ekstraomgangene med
+  unntakene fra #376. Fem målminutter i ordinær tid skiller seg også, med opptil
   sju minutter: Hansen 9 eller 8, Aarøy 53 eller 60, Silva 61 eller 64, Parr 63 eller 66 og
   Raunehaug 78 eller 80 (arkivet først).
 - Målscorere: i `2008-10-26-lyn-aalesunds-fk` har arkivet Kim Holmen i 62. minutt, avisa
@@ -430,10 +433,10 @@ Disse må rettes i en egen PR, med unntak først, som funnene fra 2007:
 
 Disse må rettes i en egen PR, med unntak først:
 
-- `2009-11-08-aalesunds-fk-molde-fk` (NM-finalen): arkivet har 2–2 etter ordinær tid og
-  `extraTime` 0–0, men har selv målene i 96. og 115. minutt. Boksen gir 1–1 etter 90 minutter
+- `2009-11-08-aalesunds-fk-molde-fk` (NM-finalen): arkivet hadde 2–2 etter ordinær tid og
+  `extraTime` 0–0, men hadde selv målene i 96. og 115. minutt. Boksen gir 1–1 etter 90 minutter
   (Mame Biram Diouf 27, Roberts 54) og 1–1 i ekstraomgangene (Diouf 96, Aarøy 115), som
-  Volda–AaFK i 2007.
+  Volda–AaFK i 2007. Kampen er rettet til det med unntakene fra #376.
 - `2009-08-30-aalesunds-fk-bodo-glimt`: arkivet har selvmålet i 44. minutt på Runar Berg,
   avisa på Johan Lædre Bjørdal, som også scoret Glimts mål i 42. Uenigheten står som
   konflikt i kampfila.
