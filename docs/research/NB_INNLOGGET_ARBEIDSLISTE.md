@@ -365,12 +365,13 @@ Disse må rettes i en egen PR, med unntak først, som AaFK–Stranda fra 1990:
 
 Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1994-04-24` Florø,
 `1994-08-14` Langevåg og `1994-09-10` Kolstad. For `1994-10-01` Sunndal gir heller ikke
-referatet dagen, men en annonse i lørdagsavisa 1. oktober sier at kampen går «i dag lørdag».
+referatet dagen, men en annonse i lørdagsavisa 1. oktober sier at kampen går «i dag lørdag»
+kl. 15.00. Avsparket er ført i kampfila.
 
 - `1994-05-04-brattvag-aalesunds-fk`: boksen sier «Rundt 200 tilskuere». Arkivet har 200
   som eksakt tall fra en tidligere lesing. Tallet er ikke endret.
 - `1994-09-24-volda-aalesunds-fk` (1–12): boksen gir ikke minutt for de to siste målene, så
-  hendelsene er ikke ført. Mandagsavisa 3. oktober skriver at Kristian Klausen ville ha
+  hendelsene er ikke ført. Målene står i lesefila med navn og lag i avisas rekkefølge. Mandagsavisa 3. oktober skriver at Kristian Klausen ville ha
   selvmålet i 10. minutt godskrevet, fordi han skjøt i mål via en Volda-spiller. Lesingen
   fører det som boksen, som selvmål uten navn.
 - Selvmål uten navn står også i AaFK–Clausenengen 1. mai (6. minutt) og Kolstad–AaFK

@@ -1,6 +1,7 @@
 id: 1994-10-01-aalesunds-fk-sunndal
 date: 1994-10-01
 dateConfidence: exact
+kickoff: "15:00"
 status: played
 competition:
   id: andredivisjon
@@ -73,6 +74,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-10-03, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/930a1e3c4eea84de51dc73c1c2623a3c?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 1.10.1994 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp «AAFK-SUNNDAL» på Kråmyra «i dag lørdag» kl. 15.00. Referatet 3. oktober bekrefter kampen. Ingen avistekst er lagret utover ordene i anførselstegn.
 sources: []
 confidence: probable
 conflicts: []
