@@ -9,18 +9,34 @@ competition:
 home:
   clubId: kfk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Edv. Roven
+events:
+  - minute: 21
+    type: goal
+    team: home
+    player: Wirum
+  - minute: 34
+    type: goal
+    team: home
+    player: Wirum
+  - minute: 39
+    type: goal
+    team: home
+    player: Enge
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-06-09 s. 2
-    date: 1947-06-09
     url: https://www.nb.no/items/615037d700dcdbd7d732b0f4198039a2?page=2
+    date: 1947-06-09
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/5ceb3eefe1e7861438074bdc9b897045?page=1
+    date: 1947-06-09
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/615037d700dcdbd7d732b0f4198039a2?page=2
@@ -33,8 +49,19 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5ceb3eefe1e7861438074bdc9b897045?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1947-06-09, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19470609-615037d700dcdbd7d732b0f4198039a2
     page: "2"
     fields:

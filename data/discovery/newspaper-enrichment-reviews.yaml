@@ -878,6 +878,36 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1930-08-10-kfk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: 9cc0c90a3d95221f22da63519be1b299
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19300811_48_184_1
+    url: https://www.nb.no/items/9cc0c90a3d95221f22da63519be1b299?page=4
+    issued: 1930-08-11
+    page: "5"
+    visuallyReviewedPages: 1
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
+  - matchId: 1930-08-17-aalesunds-fk-skeid
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: 9f3ae0683908845fc9a98f8e82b146e7
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19300818_48_190_1
+    url: https://www.nb.no/items/9f3ae0683908845fc9a98f8e82b146e7?page=4
+    issued: 1930-08-18
+    page: "5"
+    visuallyReviewedPages: 1
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, venueId]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
   - matchId: 1930-08-31-aalesunds-fk-selbak
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -931,6 +961,36 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1931-08-09-aalesunds-fk-ny-solheim
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: 0568e5cba9bac364abfb15c710a4bd99
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19310810_49_182_1
+    url: https://www.nb.no/items/0568e5cba9bac364abfb15c710a4bd99?page=1
+    issued: 1931-08-10
+    page: "2"
+    visuallyReviewedPages: 1
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
+  - matchId: 1931-08-16-gjovik-lyn-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: a94cf130198cf38db6d9b9f740b789bc
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19310817_49_188_1
+    url: https://www.nb.no/items/a94cf130198cf38db6d9b9f740b789bc?page=1
+    issued: 1931-08-17
+    page: "2"
+    visuallyReviewedPages: 2
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, attendance, home.halfTimeScore, away.halfTimeScore]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
   - matchId: 1932-08-28-aalesunds-fk-larvik-turn
     status: not_digitized
     reviewMethod: ocr_api
@@ -7989,6 +8049,128 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1964-07-18-fk-sykkylven-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 1572fbc85dc3207d5cdd35613ad8e454
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640720_82_166_1
+        url: https://www.nb.no/items/1572fbc85dc3207d5cdd35613ad8e454?page=2
+        issued: 1964-07-20
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 1572fbc85dc3207d5cdd35613ad8e454
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640720_82_166_1
+    url: https://www.nb.no/items/1572fbc85dc3207d5cdd35613ad8e454?page=2
+    issued: 1964-07-20
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 8
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1964-07-20, side 3, bekrefter FK Sykkylven–Aalesunds FK 3–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-07-23-aalesunds-fk-fk-sykkylven
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 4b216e8bd63234b8a2c8d4fe4dee0c36
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640724_82_170_1
+        url: https://www.nb.no/items/4b216e8bd63234b8a2c8d4fe4dee0c36?page=7
+        issued: 1964-07-24
+        page: "8"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 4b216e8bd63234b8a2c8d4fe4dee0c36
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640724_82_170_1
+    url: https://www.nb.no/items/4b216e8bd63234b8a2c8d4fe4dee0c36?page=7
+    issued: 1964-07-24
+    page: "8"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1964-07-24, side 8, bekrefter Aalesunds FK–FK Sykkylven 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-07-25-aalesunds-fk-arstad-il
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: ae026d1112000e57f2e1f5326febdf79
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640727_82_172_1
+        url: https://www.nb.no/items/ae026d1112000e57f2e1f5326febdf79?page=2
+        issued: 1964-07-27
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: ae026d1112000e57f2e1f5326febdf79
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640727_82_172_1
+    url: https://www.nb.no/items/ae026d1112000e57f2e1f5326febdf79?page=2
+    issued: 1964-07-27
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 22
+    newEvents: 1
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1964-07-27, side 3, bekrefter Aalesunds FK–Årstad IL 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-08-16-hodd-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -32798,6 +32980,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 1
     newHistoricalObservations: 0
@@ -32960,6 +33143,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 1
     newHistoricalObservations: 0
@@ -33000,6 +33184,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 1
     newHistoricalObservations: 0
@@ -33166,6 +33351,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 5
     newHistoricalObservations: 0
@@ -33207,6 +33393,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 3
     newHistoricalObservations: 0
@@ -33332,6 +33519,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 4
     newHistoricalObservations: 0
@@ -33414,6 +33602,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 8
     newHistoricalObservations: 0
@@ -33497,6 +33686,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 13
     newHistoricalObservations: 0
@@ -33706,6 +33896,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 2
     newHistoricalObservations: 0
@@ -33747,8 +33938,10 @@ entries:
       - referee
       - lineups.away
       - externalReports
+      - venueId
+      - events
     newPlayers: 13
-    newEvents: 0
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -33870,8 +34063,9 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - events
     newPlayers: 27
-    newEvents: 0
+    newEvents: 10
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -34143,6 +34337,7 @@ entries:
     fieldsAdded:
       - lineups.home
       - externalReports
+      - venueId
     newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
@@ -34183,6 +34378,7 @@ entries:
       - events
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 3
     newHistoricalObservations: 0
@@ -34306,6 +34502,7 @@ entries:
       - referee
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
@@ -34380,6 +34577,7 @@ entries:
     fieldsAdded:
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
@@ -34496,6 +34694,7 @@ entries:
     fieldsAdded:
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
@@ -34570,6 +34769,7 @@ entries:
     fieldsAdded:
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
@@ -34732,6 +34932,7 @@ entries:
       - away.halfTimeScore
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 4
     newHistoricalObservations: 0
@@ -34806,6 +35007,7 @@ entries:
     fieldsAdded:
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
@@ -34884,6 +35086,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 5
     newHistoricalObservations: 0
@@ -34921,6 +35124,7 @@ entries:
     fieldsAdded:
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
@@ -34958,6 +35162,7 @@ entries:
     fieldsAdded:
       - lineups.home
       - externalReports
+      - venueId
     newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
@@ -35077,6 +35282,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 26
     newEvents: 0
     newHistoricalObservations: 0
@@ -35162,6 +35368,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 26
     newEvents: 1
     newHistoricalObservations: 0
@@ -35243,6 +35450,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 27
     newEvents: 8
     newHistoricalObservations: 0
@@ -35318,6 +35526,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 27
     newEvents: 0
     newHistoricalObservations: 0
@@ -35444,6 +35653,7 @@ entries:
       - events
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 14
     newEvents: 5
     newHistoricalObservations: 0
@@ -35600,6 +35810,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 28
     newEvents: 3
     newHistoricalObservations: 0
@@ -35638,6 +35849,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 25
     newEvents: 0
     newHistoricalObservations: 0
@@ -35758,6 +35970,7 @@ entries:
       - events
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 15
     newEvents: 8
     newHistoricalObservations: 0
@@ -35877,6 +36090,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 27
     newEvents: 7
     newHistoricalObservations: 0
@@ -36079,6 +36293,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 28
     newEvents: 0
     newHistoricalObservations: 0
@@ -37026,6 +37241,7 @@ entries:
       - lineups.home
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 27
     newEvents: 0
     newHistoricalObservations: 0

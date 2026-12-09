@@ -10,18 +10,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: freidig
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 neutralVenue: false
+referee: Alf Moen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1946-08-26 s. 2
-    date: 1946-08-26
     url: https://www.nb.no/items/2ffab381c3eeeb980689adba79b8dde4?page=2
+    date: 1946-08-26
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/c05f91fb3803b6ff83e8f182882fae3e?page=1
+    date: 1946-08-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1946/Cup.html
@@ -50,6 +54,15 @@ providers:
     url: https://www.nb.no/items/b2d57b4ca37b95f78d562ec85ec2ac90?page=2
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c05f91fb3803b6ff83e8f182882fae3e?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1946-08-26, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "233"
@@ -58,6 +71,7 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19460823-b2d57b4ca37b95f78d562ec85ec2ac90
     page: "3"
     fields: []

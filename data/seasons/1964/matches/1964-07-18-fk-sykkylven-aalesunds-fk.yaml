@@ -1,0 +1,83 @@
+id: 1964-07-18-fk-sykkylven-aalesunds-fk
+date: 1964-07-18
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: fk-sykkylven
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 3
+neutralVenue: false
+referee: Øyvind Haagensen
+events:
+  - type: goal
+    team: away
+    player: John Johnsen
+  - type: goal
+    team: away
+    player: John Johnsen
+  - type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Arne Jostein Lyshol
+  - type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: own_goal
+    team: away
+  - type: goal
+    team: home
+    player: Magnar Aursnes
+  - type: goal
+    team: home
+    player: Magnar Aursnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1572fbc85dc3207d5cdd35613ad8e454?page=2
+    date: 1964-07-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1572fbc85dc3207d5cdd35613ad8e454?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 20.7.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 5–3 i privatkampen mellom Sykkylven og ÅFK i Sykkylven «lørdag», 18. juli. Banen er ikke nevnt ved navn. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1572fbc85dc3207d5cdd35613ad8e454?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-07-20, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Sykkylven* 5—3» blant A-lagets resultater, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

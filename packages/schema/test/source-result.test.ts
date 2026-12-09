@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { match } from "../src/match.js";
 import { findPossibleCanonicalMatchLinks, findPossibleDuplicateSourceResults, flattenSourceResults, flattenWithdrawnSourceResults, sourceResultCollection } from "../src/source-result.js";
 
 describe("kildedokumenterte resultater", () => {
@@ -246,20 +247,54 @@ describe("kildedokumenterte resultater", () => {
         id: "1917-08-26-aalesunds-fk-sk-brann",
         file: "1917-08-26-aalesunds-fk-sk-brann.yaml",
         date: "1917-08-26",
+        status: "played",
         competition: {
           id: "nm",
           season: 1917,
           round: 2,
         },
-        home: { clubId: "aalesunds-fk", goals: 0 },
-        away: { clubId: "sk-brann", goals: 14 },
+        home: { clubId: "aalesunds-fk", score: 0 },
+        away: { clubId: "sk-brann", score: 14 },
       },
-    ];
+    ].map(({ file, ...input }) => ({ ...match.parse(input), file }));
 
     const links = findPossibleCanonicalMatchLinks([source], matches);
     expect(links).toHaveLength(1);
     expect(links[0]?.candidateMatch.id).toBe("1917-08-26-aalesunds-fk-sk-brann");
     expect(links[0]?.sourceResult.id).toBe("1917-001");
+  });
+
+  it("bruker sluttresultatet fra AaFKs side og holder walkover adskilt", () => {
+    const source = sourceResultCollection.parse({
+      sourceId: "kilde-b",
+      scorePerspective: "aafk",
+      seasons: [{
+        year: 1930,
+        page: 85,
+        results: [
+          { claimId: "srcclaim-19300000000000000000000000000001", no: 1, opponent: "KFK", opponentClubId: "kfk", score: [2, 1], extraTime: true },
+          { claimId: "srcclaim-19300000000000000000000000000002", no: 2, opponent: "KFK", opponentClubId: "kfk", score: null, status: "walkover" },
+        ],
+      }],
+    });
+    const matches = [
+      { id: "1930-07-27-kfk-aalesunds-fk", date: "1930-07-27", status: "played", extraTime: { home: 0, away: 1 } },
+      { id: "1930-08-10-kfk-aalesunds-fk", date: "1930-08-10", status: "awarded" },
+    ].map((input) => ({
+      ...match.parse({
+        ...input,
+        competition: { id: "nm", season: 1930 },
+        home: { clubId: "kfk", score: 1 },
+        away: { clubId: "aalesunds-fk", score: 1 },
+      }),
+      file: `${input.id}.yaml`,
+    }));
+
+    const links = findPossibleCanonicalMatchLinks([source], matches);
+    expect(links.map(({ sourceResult, candidateMatch }) => [sourceResult.id, candidateMatch.id, candidateMatch.scoreText])).toEqual([
+      ["1930-001", "1930-07-27-kfk-aalesunds-fk", "2–1"],
+      ["1930-002", "1930-08-10-kfk-aalesunds-fk", "walkover"],
+    ]);
   });
 
   describe("strukturerte kampdatoer i source-results", () => {
@@ -397,19 +432,21 @@ describe("kildedokumenterte resultater", () => {
           id: "1958-04-17-aalesunds-fk-rollon",
           file: "1958-04-17-aalesunds-fk-rollon.yaml",
           date: "1958-04-17",
+          status: "played",
           competition: { id: "treningskamp", season: 1958 },
-          home: { clubId: "aalesunds-fk", goals: 2 },
-          away: { clubId: "rollon", goals: 0 },
+          home: { clubId: "aalesunds-fk", score: 2 },
+          away: { clubId: "rollon", score: 0 },
         },
         {
           id: "1958-04-15-aalesunds-fk-rollon",
           file: "1958-04-15-aalesunds-fk-rollon.yaml",
           date: "1958-04-15",
+          status: "played",
           competition: { id: "treningskamp", season: 1958 },
-          home: { clubId: "aalesunds-fk", goals: 2 },
-          away: { clubId: "rollon", goals: 0 },
+          home: { clubId: "aalesunds-fk", score: 2 },
+          away: { clubId: "rollon", score: 0 },
         },
-      ];
+      ].map(({ file, ...input }) => ({ ...match.parse(input), file }));
 
       const links = findPossibleCanonicalMatchLinks([sourceWithDate], matches);
       // Matcher kun kampen på 1958-04-15, ikke 1958-04-17

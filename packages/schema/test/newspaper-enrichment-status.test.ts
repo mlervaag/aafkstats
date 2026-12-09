@@ -224,7 +224,7 @@ describe("newspaper enrichment status", () => {
     // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
     // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
-    // gjelder de sju privatkampene og to NM-kampene fra 1964 som ble lest senere. VRF–AaFK
+    // gjelder de ti privatkampene og to NM-kampene fra 1964 som ble lest senere. VRF–AaFK
     // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni. De 49 seriekampene fra
     // 2. divisjon 1968–1971 i sunnmorsposten-1968.yaml til -1971.yaml hører heller ikke til låsen.
     const lestILesefil = new Set([
@@ -236,6 +236,7 @@ describe("newspaper enrichment status", () => {
       "1964-03-22-spjelkavik-aalesunds-fk", "1964-04-04-aalesunds-fk-spjelkavik", "1964-04-07-valder-aalesunds-fk",
       "1964-04-11-aalesunds-fk-skarbovik", "1964-04-18-aalesunds-fk-velledalen-ringen", "1964-04-25-molde-fk-aalesunds-fk",
       "1964-06-06-velledalen-ringen-aalesunds-fk", "1964-06-28-aalesunds-fk-zeljeznicar", "1964-07-01-aalesunds-fk-rollon",
+      "1964-07-18-fk-sykkylven-aalesunds-fk", "1964-07-23-aalesunds-fk-fk-sykkylven", "1964-07-25-aalesunds-fk-arstad-il",
       "1968-05-05-aalesunds-fk-raufoss-il", "1968-05-12-mjondalen-aalesunds-fk", "1968-05-19-aalesunds-fk-hodd",
       "1968-05-26-aalesunds-fk-hamarkameratene", "1968-06-03-steinkjer-aalesunds-fk", "1968-06-09-aalesunds-fk-gjovik-lyn",
       "1968-06-16-aurskog-aalesunds-fk", "1968-08-11-raufoss-il-aalesunds-fk", "1968-08-25-aalesunds-fk-mjondalen",
@@ -255,7 +256,7 @@ describe("newspaper enrichment status", () => {
       "1971-10-03-steinkjer-aalesunds-fk",
     ]);
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(72).fill("complete"));
+      .toEqual(Array(lestILesefil.size).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
       && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
 
@@ -317,7 +318,10 @@ describe("newspaper enrichment status", () => {
     // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
     // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte, og
     // de fem fra 1957 i sunnmorsposten-1957.yaml og de sju fra 1958 i sunnmorsposten-1958.yaml.
+    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch.
     const lestILesefil = new Set([
+      "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
+      "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
       "1961-04-28-aalesunds-fk-herd", "1961-05-07-kfk-aalesunds-fk", "1961-06-04-hodd-aalesunds-fk",
       "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
       "1955-05-15-rollon-aalesunds-fk", "1955-05-19-aalesunds-fk-fk-sykkylven", "1955-08-20-langevag-aalesunds-fk",
@@ -333,7 +337,7 @@ describe("newspaper enrichment status", () => {
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(47).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(24).fill("complete"));
+      .toEqual(Array(lestILesefil.size).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
     const scaled = inRange.filter((entry) =>
@@ -355,7 +359,10 @@ describe("newspaper enrichment status", () => {
       scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 70]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
     expect(scaled).toHaveLength(186);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(146);
+    // Lesingen av Søndmørsposten 1917–1926 og Sunnmørsposten 1927–1935 lenket referater til
+    // 15 kamper i batchen som ikke hadde en samtidig Smp-omtale fra før. Kampene blir i
+    // batchen, men nå med omtalen.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(161);
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(129);
     expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(117);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(9);

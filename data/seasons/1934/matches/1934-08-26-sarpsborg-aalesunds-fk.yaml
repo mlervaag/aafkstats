@@ -10,13 +10,30 @@ competition:
 home:
   clubId: sarpsborg
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - minute: 8
+    type: penalty_goal
+    team: away
+    player: Hollevik
+  - type: goal
+    team: home
+    player: Torolf Hansen
+  - minute: 55
+    type: goal
+    team: home
+    player: Gundersen
+  - type: goal
+    team: home
+    player: T. Hansen
+  - type: goal
+    team: home
+    player: Jamissen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8f387f00c1f1e59ce19bc43495baba3d?page=5
@@ -39,12 +56,14 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1934-cup-1934-08-26-sarpsborg-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f387f00c1f1e59ce19bc43495baba3d?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1934-08-28, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19340828-8f387f00c1f1e59ce19bc43495baba3d
     page: "6"
@@ -52,6 +71,19 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: nff-arbok-1934
-    page: "149 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 149 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: Det roterte NM-diagrammet er visuelt kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1934-cup-1934-08-26-sarpsborg-aalesunds-fk
+manual: []

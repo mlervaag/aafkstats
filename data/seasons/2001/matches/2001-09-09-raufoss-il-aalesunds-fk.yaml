@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: raufoss-stadion
 neutralVenue: false
 attendance: 389
 referee: Svein Oddvar Moen
@@ -66,6 +67,12 @@ providers:
       - away.halfTimeScore
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-09-10, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d330b1e99af54f323a647ea92379004a?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-09-10, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable

@@ -18,14 +18,18 @@ away:
 extraTime:
   home: 2
   away: 0
+venueId: norvebana
 neutralVenue: false
+referee: Kåre Grytting
 events: []
 externalReports:
   - publisher: Sunnmørsposten
-    title: Ålesund—Brage 5—3 etter ekstraomganger. Skarbøvik reddet to straffespark
-      fenomenalt
-    date: 1935-08-19
+    title: Ålesund—Brage 5—3 etter ekstraomganger. Skarbøvik reddet to straffespark fenomenalt
     url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=5
+    date: 1935-08-19
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=4
+    date: 1935-08-19
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=5
@@ -40,6 +44,13 @@ providers:
       - away.score
       - venueId
       - extraTime
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1935-08-19, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "115"
@@ -54,36 +65,53 @@ sources:
       - away.score
     note: Cupen. trykt «Brage, Trondheim 5-3».
   - sourceId: nff-arbok-1935
-    page: "111 (trykt; digital side 131)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, extraTime]
-    note: "Diagrammet viser Brage*–Ålesund 3–5 e i runde 2; stjernen markerer hjemmelag."
+    page: 111 (trykt; digital side 131)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - extraTime
+    note: Diagrammet viser Brage*–Ålesund 3–5 e i runde 2; stjernen markerer hjemmelag.
 confidence: confirmed
 conflicts:
   - field: competition.round
     values:
-      - { value: 3, providerId: nasjonalbiblioteket, note: "Sunnmørsposten 19. august 1935 og dagens daterte kamp." }
-      - { value: 2, providerId: nasjonalbiblioteket, note: "NFF-årboka 1935, trykt side 111." }
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 19. august 1935 og dagens daterte kamp.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: NFF-årboka 1935, trykt side 111.
     resolved: false
     decision: unresolved
     locked: false
     note: Kildene plasserer kampen i ulike runder.
   - field: home.clubId
     values:
-      - { value: aalesunds-fk, providerId: nasjonalbiblioteket, note: "Sunnmørsposten 19. august 1935." }
-      - { value: brage, providerId: nasjonalbiblioteket, note: "NFF-diagrammets hjemmelagsstjerne." }
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 19. august 1935.
+      - value: brage
+        providerId: nasjonalbiblioteket
+        note: NFF-diagrammets hjemmelagsstjerne.
     resolved: false
     decision: unresolved
     locked: false
   - field: away.clubId
     values:
-      - { value: brage, providerId: nasjonalbiblioteket, note: "Sunnmørsposten 19. august 1935." }
-      - { value: aalesunds-fk, providerId: nasjonalbiblioteket, note: "NFF-diagrammets hjemmelagsstjerne." }
+      - value: brage
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 19. august 1935.
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: NFF-diagrammets hjemmelagsstjerne.
     resolved: false
     decision: unresolved
     locked: false
 tags: []
 aliases: {}
 manual: []
-venueId: norvebana
-note: NM 3. runde spilt på Nørvebana søndag 18. august 1935. Stillingen ved
-  ordinær tid var 3–3. AaFK vant 5–3 etter ekstraomganger.
+note: NM 3. runde spilt på Nørvebana søndag 18. august 1935. Stillingen ved ordinær tid var 3–3. AaFK vant 5–3 etter ekstraomganger.

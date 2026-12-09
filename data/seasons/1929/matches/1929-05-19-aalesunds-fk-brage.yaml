@@ -9,18 +9,18 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: brage
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Jubileumskampene i pinsen. „Brage“ tok pokalen med seire over Aa. F. K. (4-3) og „Rollon“ (4 — 1)
-    date: 1929-05-21
     url: https://www.nb.no/items/a1e0dfcd8b68d032cc5c22568510b153?page=2
+    date: 1929-05-21
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/a1e0dfcd8b68d032cc5c22568510b153?page=2
@@ -33,6 +33,13 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1e0dfcd8b68d032cc5c22568510b153?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Sunnmørsposten 1929-05-21, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "111"
