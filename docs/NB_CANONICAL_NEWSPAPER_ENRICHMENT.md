@@ -55,7 +55,9 @@ følger Sunnmørsposten, og en lesing fra en annen avis ville byttet den ut.
 bekrefter målscorerne. Pause, tilskuere, dommer og laguttak føres likevel. Et mål uten
 navn stanser ellers hele lesingen, men ikke når målene er holdt tilbake. Lesingene av
 Tidens Krav, Nordlandsposten, Fredriksstad Blad, Moss Dagblad og Moss Avis er beskrevet i
-[JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md).
+[JEV_REFERAT_PILOT.md](JEV_REFERAT_PILOT.md). Der Sunnmørsposten ikke har boksen, er tre kamper
+lest i en annen avis, hver i sin fil: AaFK–Varegg 1982 i Bergens Arbeiderblad, AaFK–Hødd 1982
+i NTB-boksen i Tidens Krav og AaFK–Ham-Kam 1990 i Hamar Arbeiderblad.
 
 Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
 kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i
