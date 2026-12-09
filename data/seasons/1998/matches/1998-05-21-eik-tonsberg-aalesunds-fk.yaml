@@ -15,8 +15,38 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: tonsberg-gressbane
 neutralVenue: false
-events: []
+attendance: 493
+referee: Bjørn Hansen
+events:
+  - minute: 80
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Dag Petter Breivik
+  - minute: 88
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Bjørn Tore Hansen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - John Arne Riise
+      - Dag Petter Breivik
+      - Trond Fredriksen
+      - Joachim Torp
+      - Glenn Hartmann
+      - Erling Ytterland
+      - Bjørn Tore Hansen
+    subs:
+      - Kenneth Ove Sunde
+      - Roy Magne Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/283cdd3e6cabe0f256c3c461ad389d6a?page=18
@@ -41,12 +71,19 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-05-21-eik-tonsberg-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/283cdd3e6cabe0f256c3c461ad389d6a?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-05-22, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/283cdd3e6cabe0f256c3c461ad389d6a?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1998-05-22, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980522-283cdd3e6cabe0f256c3c461ad389d6a
     page: "19"
@@ -55,5 +92,9 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 493
-referee: Bjørn Hansen
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-05-21-eik-tonsberg-aalesunds-fk
+manual: []

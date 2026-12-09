@@ -10,14 +10,68 @@ competition:
 home:
   clubId: odds-ballklubb
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: skagerak-arena
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 912
+referee: Espen Berntsen
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Arne Sandstø
+  - minute: 15
+    type: goal
+    team: home
+    player: Thomas Røed
+  - minute: 57
+    type: goal
+    team: home
+    player: Tom Helge Jacobsen
+  - minute: 58
+    type: goal
+    team: home
+    player: Morten Fevang
+  - minute: 68
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Dag Petter Breivik
+  - minute: 79
+    type: substitution
+    team: away
+    player: Joachim Torp
+    playerOff: John Arne Riise
+  - minute: 86
+    type: own_goal
+    team: home
+    player: Herman Ekeberg
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Glenn Hartmann
+      - Amund Skiri
+      - Ola Svensson
+      - Dag Petter Breivik
+      - Erling Ytterland
+      - John Arne Riise
+    subs:
+      - Bjørn Brungot
+      - Christian Busæt
+      - Joachim Torp
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/82872f62e05c1491e83af3ea6157b147?page=21
+    date: 1998-06-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1998/First.html
@@ -31,6 +85,25 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/82872f62e05c1491e83af3ea6157b147?page=21
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-06-29, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/82872f62e05c1491e83af3ea6157b147?page=21
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1998-06-29, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

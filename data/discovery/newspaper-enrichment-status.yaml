@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1988
-  withSmpMention: 1036
-  matchReports: 946
-  postMatchEvidence: 955
-  canonicalLinked: 977
-  ocrCorrelated: 956
-  facsimileReviewed: 717
-  noOcrCandidate: 111
+  withSmpMention: 1039
+  matchReports: 949
+  postMatchEvidence: 958
+  canonicalLinked: 980
+  ocrCorrelated: 962
+  facsimileReviewed: 746
+  noOcrCandidate: 108
   notFound: 0
   pending: 898
-  residualQueue: 1063
-  enrichmentComplete: 925
-  residualNoOcrCandidate: 111
-  residualConflictCandidate: 21
+  residualQueue: 1057
+  enrichmentComplete: 931
+  residualNoOcrCandidate: 108
+  residualConflictCandidate: 18
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 11
-  lineups: 1143
-  goalscorers: 1352
-  arenas: 1335
-  attendances: 1209
-  referees: 1285
-  halfTimeScores: 1532
-  conflictCandidates: 21
+  lineups: 1171
+  goalscorers: 1379
+  arenas: 1352
+  attendances: 1221
+  referees: 1309
+  halfTimeScores: 1544
+  conflictCandidates: 18
   newLineups: 0
-  newPlayers: 11526
+  newPlayers: 11935
   newGoalscorers: 0
-  newEvents: 2301
-  newArenas: 419
-  newAttendances: 425
-  newReferees: 488
-  newHalfTimeScores: 471
+  newEvents: 2431
+  newArenas: 436
+  newAttendances: 437
+  newReferees: 512
+  newHalfTimeScores: 483
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2079
-  ocrCandidates: 2028
-  visuallyReviewedPages: 717
-  averageCandidatesPerReviewedMatch: 1.86
+  searchedIssues: 1988
+  ocrCandidates: 1941
+  visuallyReviewedPages: 746
+  averageCandidatesPerReviewedMatch: 1.78
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -3101,44 +3101,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1
   "1998":
     canonicalMatchesInScope: 29
-    withSmpMention: 26
-    matchReports: 26
-    postMatchEvidence: 26
-    canonicalLinked: 26
-    ocrCorrelated: 23
-    facsimileReviewed: 0
-    noOcrCandidate: 3
+    withSmpMention: 29
+    matchReports: 29
+    postMatchEvidence: 29
+    canonicalLinked: 29
+    ocrCorrelated: 29
+    facsimileReviewed: 29
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 6
-    enrichmentComplete: 23
-    residualNoOcrCandidate: 3
-    residualConflictCandidate: 3
+    residualQueue: 0
+    enrichmentComplete: 29
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 1
-    arenas: 7
-    attendances: 16
-    referees: 5
-    halfTimeScores: 16
-    conflictCandidates: 3
+    lineups: 28
+    goalscorers: 28
+    arenas: 24
+    attendances: 28
+    referees: 29
+    halfTimeScores: 28
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 409
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 6
-    newAttendances: 16
-    newReferees: 5
-    newHalfTimeScores: 15
+    newEvents: 130
+    newArenas: 23
+    newAttendances: 28
+    newReferees: 29
+    newHalfTimeScores: 27
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 120
-    ocrCandidates: 116
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4
+    searchedIssues: 29
+    ocrCandidates: 29
+    visuallyReviewedPages: 29
+    averageCandidatesPerReviewedMatch: 1
   "1999":
     canonicalMatchesInScope: 25
     withSmpMention: 13
@@ -4637,12 +4637,6 @@ queue:
   - 1982-09-12-aalesunds-fk-kfk
   - 1990-06-10-aalesunds-fk-hamarkameratene
   - 1991-05-29-stranda-aalesunds-fk
-  - 1998-04-22-velledalen-ringen-aalesunds-fk
-  - 1998-05-03-aalesunds-fk-bryne
-  - 1998-05-13-aalesunds-fk-clausenengen
-  - 1998-06-07-aalesunds-fk-raufoss-il
-  - 1998-06-28-odds-ballklubb-aalesunds-fk
-  - 1998-08-30-aalesunds-fk-eik-tonsberg
   - 1999-04-25-kolstad-fotball-aalesunds-fk
   - 1999-05-12-aalesunds-fk-molde-2
   - 1999-05-16-skarbovik-aalesunds-fk
@@ -46453,46 +46447,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 8eb436f50230307c23a93167e3232ded
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980420_116_90_1
-      url: https://www.nb.no/items/8eb436f50230307c23a93167e3232ded?page=20
+      url: https://www.nb.no/items/8eb436f50230307c23a93167e3232ded?page=16
       issued: 1998-04-20
-      page: "21"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+        - venueId
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-04-20, side 17, bekrefter Hamarkameratene–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-04-22-velledalen-ringen-aalesunds-fk
     date: 1998-04-22
     season: 1998
@@ -46501,39 +46498,50 @@ entries:
     competition: nm
     homeAway: away
     score: 0-5
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 52ab2dec10295a6f69c73a148019d7f5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980423_116_93_1
+      url: https://www.nb.no/items/52ab2dec10295a6f69c73a148019d7f5?page=25
+      issued: 1998-04-23
+      page: "26"
       searchedIssues: 1
       ocrCandidates: 1
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1998-04-23, side 26, bekrefter Velledalen/Ringen–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-04-26-aalesunds-fk-start
     date: 1998-04-26
     season: 1998
@@ -46546,44 +46554,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 0db67c6b14833c1e07998c892a31d1c3
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980427_116_96_1
       url: https://www.nb.no/items/0db67c6b14833c1e07998c892a31d1c3?page=20
       issued: 1998-04-27
       page: "21"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - fixture_list
-        - results_board
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 14
+      newEvents: 10
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-04-27, side 21, bekrefter Aalesunds FK–Start 1–6. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-03-aalesunds-fk-bryne
     date: 1998-05-03
     season: 1998
@@ -46596,48 +46609,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 1290e77ffaa4706638b7f48e3b3a0d84
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980504_116_101_1
       url: https://www.nb.no/items/1290e77ffaa4706638b7f48e3b3a0d84?page=16
       issued: 1998-05-04
       page: "17"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - fixture_list
         - match_report
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 3-0
-        newspaper: 2-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1998-05-04, side 17, bekrefter Aalesunds FK–Bryne 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-10-skeid-aalesunds-fk
     date: 1998-05-10
     season: 1998
@@ -46650,48 +46663,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 68d9f846b40253d4345f3f3a8d995051
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980511_116_107_1
       url: https://www.nb.no/items/68d9f846b40253d4345f3f3a8d995051?page=16
       issued: 1998-05-11
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-        - results_board
-        - advertisement
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+        - venueId
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-05-11, side 17, bekrefter Skeid–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-13-aalesunds-fk-clausenengen
     date: 1998-05-13
     season: 1998
@@ -46704,47 +46717,45 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
+    conflictCandidate: false
+    lineup: true
     goalscorers: true
     arena: true
-    attendance: false
-    referee: false
+    attendance: true
+    referee: true
     halfTimeScore: true
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
-      issueId: 00f4e12867aaa3be72c1199733c54cc6
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980513_116_109_1
-      url: https://www.nb.no/items/00f4e12867aaa3be72c1199733c54cc6?page=10
-      issued: 1998-05-13
-      page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: 52f4d699f16caa4c9f31f1571cfb7d31
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980514_116_110_1
+      url: https://www.nb.no/items/52f4d699f16caa4c9f31f1571cfb7d31?page=22
+      issued: 1998-05-14
+      page: "23"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - preview
-      fieldsAdded: []
-      newPlayers: 0
+      fieldsAdded:
+        - attendance
+        - referee
+        - lineups.home
+        - externalReports
+      newPlayers: 14
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 4-1
-        newspaper: 4-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1998-05-14, side 23, bekrefter Aalesunds FK–Clausenengen 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-16-aalesunds-fk-hodd
     date: 1998-05-16
     season: 1998
@@ -46757,43 +46768,50 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 1e7ab9d141f291434442d04ade8f3dcb
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980518_116_113_1
-      url: https://www.nb.no/items/1e7ab9d141f291434442d04ade8f3dcb?page=0
+      url: https://www.nb.no/items/1e7ab9d141f291434442d04ade8f3dcb?page=16
       issued: 1998-05-18
-      page: "1"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - fixture_list
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 27
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-05-18, side 17, bekrefter Aalesunds FK–Hødd 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-21-eik-tonsberg-aalesunds-fk
     date: 1998-05-21
     season: 1998
@@ -46806,13 +46824,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: false
@@ -46820,32 +46838,32 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 283cdd3e6cabe0f256c3c461ad389d6a
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980522_116_116_1
       url: https://www.nb.no/items/283cdd3e6cabe0f256c3c461ad389d6a?page=18
       issued: 1998-05-22
       page: "19"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+        - venueId
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-05-22, side 19, bekrefter Eik-Tønsberg–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-24-aalesunds-fk-strindheim
     date: 1998-05-24
     season: 1998
@@ -46858,47 +46876,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 4f8d1cdf10a7d18d2e33521092ccfe19
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980525_116_118_1
       url: https://www.nb.no/items/4f8d1cdf10a7d18d2e33521092ccfe19?page=16
       issued: 1998-05-25
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-05-25, side 17, bekrefter Aalesunds FK–Strindheim 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-05-28-ullern-aalesunds-fk
     date: 1998-05-28
     season: 1998
@@ -46911,45 +46930,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: e047c03eda7c43ff359f2569cf3e261e
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980530_116_123_1
-      url: https://www.nb.no/items/e047c03eda7c43ff359f2569cf3e261e?page=32
-      issued: 1998-05-30
-      page: "33"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: 3dbb47d217a708227519e5f52278d9a1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980529_116_122_1
+      url: https://www.nb.no/items/3dbb47d217a708227519e5f52278d9a1?page=21
+      issued: 1998-05-29
+      page: "22"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - results_board
-        - standings
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-05-29, side 22, bekrefter Ullern–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-06-01-lyn-aalesunds-fk
     date: 1998-06-01
     season: 1998
@@ -46962,12 +46984,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -46976,22 +46998,19 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: fba39abb2cd38a7de1ec890168783aea
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980602_116_124_1
       url: https://www.nb.no/items/fba39abb2cd38a7de1ec890168783aea?page=16
       issued: 1998-06-02
       page: "17"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - unknown
         - match_report
       fieldsAdded:
         - attendance
@@ -46999,12 +47018,14 @@ entries:
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-06-02, side 17, bekrefter Lyn–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-06-04-stabaek-aalesunds-fk
     date: 1998-06-04
     season: 1998
@@ -47017,47 +47038,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 48a06b6deeabd3d983dee8d7bcf08b15
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980605_116_127_1
       url: https://www.nb.no/items/48a06b6deeabd3d983dee8d7bcf08b15?page=24
       issued: 1998-06-05
       page: "25"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 1
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-06-05, side 25, bekrefter Stabæk–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-06-07-aalesunds-fk-raufoss-il
     date: 1998-06-07
     season: 1998
@@ -47070,47 +47091,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 41f73b0c8385002719c9c3352163b252
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980608_116_129_1
       url: https://www.nb.no/items/41f73b0c8385002719c9c3352163b252?page=18
       issued: 1998-06-08
       page: "19"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 2-1
-        newspaper: 1-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1998-06-08, side 19, bekrefter Aalesunds FK–Raufoss IL 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-06-14-kjelsas-aalesunds-fk
     date: 1998-06-14
     season: 1998
@@ -47123,47 +47145,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 34268fd70ab397f5be99a55034ec597f
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980615_116_135_1
       url: https://www.nb.no/items/34268fd70ab397f5be99a55034ec597f?page=23
       issued: 1998-06-15
       page: "24"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-06-15, side 24, bekrefter Kjelsås–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-06-21-aalesunds-fk-byasen
     date: 1998-06-21
     season: 1998
@@ -47176,47 +47198,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 5ae2e8f00d918f0298db71731f12631b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980622_116_141_1
       url: https://www.nb.no/items/5ae2e8f00d918f0298db71731f12631b?page=16
       issued: 1998-06-22
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-06-22, side 17, bekrefter Aalesunds FK–Byåsen 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-06-28-odds-ballklubb-aalesunds-fk
     date: 1998-06-28
     season: 1998
@@ -47225,39 +47248,53 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 5-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 82872f62e05c1491e83af3ea6157b147
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980629_116_147_1
+      url: https://www.nb.no/items/82872f62e05c1491e83af3ea6157b147?page=21
+      issued: 1998-06-29
+      page: "22"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+        - venueId
+      newPlayers: 14
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1998-06-29, side 22, bekrefter Odds Ballklubb–Aalesunds FK 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-07-05-aalesunds-fk-hamarkameratene
     date: 1998-07-05
     season: 1998
@@ -47270,44 +47307,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 2b0d394476ab1c0f093ac61da4e87158
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980706_116_152_1
-      url: https://www.nb.no/items/2b0d394476ab1c0f093ac61da4e87158?page=18
+      url: https://www.nb.no/items/2b0d394476ab1c0f093ac61da4e87158?page=14
       issued: 1998-07-06
-      page: "19"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-07-06, side 15, bekrefter Aalesunds FK–Hamarkameratene 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-07-12-start-aalesunds-fk
     date: 1998-07-12
     season: 1998
@@ -47320,13 +47362,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -47334,8 +47376,8 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: dd16580df74ceb74837d08dacd85f107
@@ -47343,25 +47385,25 @@ entries:
       url: https://www.nb.no/items/dd16580df74ceb74837d08dacd85f107?page=16
       issued: 1998-07-13
       page: "17"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+        - venueId
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-07-13, side 17, bekrefter Start–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-08-02-aalesunds-fk-ullern
     date: 1998-08-02
     season: 1998
@@ -47374,48 +47416,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 0f641e3012daa063fc75abbc168832db
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980803_116_177_1
       url: https://www.nb.no/items/0f641e3012daa063fc75abbc168832db?page=14
       issued: 1998-08-03
       page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - standings
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-08-03, side 15, bekrefter Aalesunds FK–Ullern 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-08-09-bryne-aalesunds-fk
     date: 1998-08-09
     season: 1998
@@ -47428,44 +47470,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: c41426bb3a73c7dca220a75990aa09d2
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980810_116_183_1
-      url: https://www.nb.no/items/c41426bb3a73c7dca220a75990aa09d2?page=18
+      url: https://www.nb.no/items/c41426bb3a73c7dca220a75990aa09d2?page=16
       issued: 1998-08-10
-      page: "19"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - unknown
-        - results_board
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-08-10, side 17, bekrefter Bryne–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-08-16-aalesunds-fk-skeid
     date: 1998-08-16
     season: 1998
@@ -47478,48 +47525,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c19d3f6291b8fec9932d62fd5533375d
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980817_116_189_1
       url: https://www.nb.no/items/c19d3f6291b8fec9932d62fd5533375d?page=14
       issued: 1998-08-17
       page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-08-17, side 15, bekrefter Aalesunds FK–Skeid 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-08-23-hodd-aalesunds-fk
     date: 1998-08-23
     season: 1998
@@ -47532,43 +47579,50 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 61ca75d799b395315d2caf3a1601df93
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980824_116_195_1
-      url: https://www.nb.no/items/61ca75d799b395315d2caf3a1601df93?page=0
+      url: https://www.nb.no/items/61ca75d799b395315d2caf3a1601df93?page=16
       issued: 1998-08-24
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 28
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-08-24, side 17, bekrefter Hødd–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-08-30-aalesunds-fk-eik-tonsberg
     date: 1998-08-30
     season: 1998
@@ -47577,39 +47631,53 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 2-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d060f73dd701981576d7752993ab737d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980831_116_201_1
+      url: https://www.nb.no/items/d060f73dd701981576d7752993ab737d?page=16
+      issued: 1998-08-31
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 14
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1998-08-31, side 17, bekrefter Aalesunds FK–Eik-Tønsberg 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-09-06-strindheim-aalesunds-fk
     date: 1998-09-06
     season: 1998
@@ -47622,44 +47690,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 6e79f2d0b83748f7f09a38d8be4e05e9
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980907_116_207_1
       url: https://www.nb.no/items/6e79f2d0b83748f7f09a38d8be4e05e9?page=17
       issued: 1998-09-07
       page: "18"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-09-07, side 18, bekrefter Strindheim–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-09-13-aalesunds-fk-lyn
     date: 1998-09-13
     season: 1998
@@ -47672,48 +47745,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: f4aab34723258938f281072e387fd908
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980914_116_213_1
       url: https://www.nb.no/items/f4aab34723258938f281072e387fd908?page=18
       issued: 1998-09-14
       page: "19"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-09-14, side 19, bekrefter Aalesunds FK–Lyn 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-09-20-raufoss-il-aalesunds-fk
     date: 1998-09-20
     season: 1998
@@ -47726,46 +47799,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: a970fd32fd62864199c167402789995b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980921_116_219_1
       url: https://www.nb.no/items/a970fd32fd62864199c167402789995b?page=16
       issued: 1998-09-21
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+        - venueId
+      newPlayers: 14
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-09-21, side 17, bekrefter Raufoss IL–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-09-27-aalesunds-fk-kjelsas
     date: 1998-09-27
     season: 1998
@@ -47778,48 +47853,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 015e52f597aae84aa296c14d83bbc3b1
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980928_116_225_1
       url: https://www.nb.no/items/015e52f597aae84aa296c14d83bbc3b1?page=16
       issued: 1998-09-28
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-09-28, side 17, bekrefter Aalesunds FK–Kjelsås 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-10-03-byasen-aalesunds-fk
     date: 1998-10-03
     season: 1998
@@ -47832,12 +47907,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
@@ -47846,33 +47921,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 4706ee4813ec1484663d90516ba7b553
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19981005_116_231_1
       url: https://www.nb.no/items/4706ee4813ec1484663d90516ba7b553?page=16
       issued: 1998-10-05
       page: "17"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 1
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-10-05, side 17, bekrefter Byåsen–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-10-18-aalesunds-fk-odds-ballklubb
     date: 1998-10-18
     season: 1998
@@ -47885,13 +47960,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -47899,32 +47974,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 4b1a60ea855bb3357a03561013ab68e8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19981019_116_243_1
       url: https://www.nb.no/items/4b1a60ea855bb3357a03561013ab68e8?page=16
       issued: 1998-10-19
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1998-10-19, side 17, bekrefter Aalesunds FK–Odds Ballklubb 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-04-25-kolstad-fotball-aalesunds-fk
     date: 1999-04-25
     season: 1999
