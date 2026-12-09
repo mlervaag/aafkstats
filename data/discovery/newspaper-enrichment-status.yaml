@@ -19,8 +19,8 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1926
-  withSmpMention: 938
+  canonicalMatchesInScope: 1930
+  withSmpMention: 942
   matchReports: 843
   postMatchEvidence: 856
   canonicalLinked: 883
@@ -28,8 +28,8 @@ totals:
   facsimileReviewed: 458
   noOcrCandidate: 125
   notFound: 0
-  pending: 916
-  residualQueue: 1116
+  pending: 920
+  residualQueue: 1120
   enrichmentComplete: 810
   residualNoOcrCandidate: 125
   residualConflictCandidate: 33
@@ -40,8 +40,8 @@ totals:
   goalscorers: 1103
   arenas: 1100
   attendances: 1057
-  referees: 1043
-  halfTimeScores: 1344
+  referees: 1044
+  halfTimeScores: 1348
   conflictCandidates: 33
   newLineups: 0
   newPlayers: 8544
@@ -1580,8 +1580,8 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 4
   "1960":
-    canonicalMatchesInScope: 27
-    withSmpMention: 20
+    canonicalMatchesInScope: 31
+    withSmpMention: 24
     matchReports: 4
     postMatchEvidence: 4
     canonicalLinked: 4
@@ -1589,8 +1589,8 @@ seasons:
     facsimileReviewed: 0
     noOcrCandidate: 0
     notFound: 0
-    pending: 23
-    residualQueue: 25
+    pending: 27
+    residualQueue: 29
     enrichmentComplete: 2
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
@@ -1601,8 +1601,8 @@ seasons:
     goalscorers: 0
     arenas: 12
     attendances: 0
-    referees: 1
-    halfTimeScores: 13
+    referees: 2
+    halfTimeScores: 17
     conflictCandidates: 2
     newLineups: 0
     newPlayers: 0
@@ -4343,8 +4343,8 @@ queue:
   - 1948-06-13-traeff-aalesunds-fk
   - 1948-07-04-aalesunds-fk-bodo-glimt
   - 1948-08-22-kfk-aalesunds-fk
-  - 1948-09-12-aalesunds-fk-rollon
   - 1948-09-12-clausenengen-aalesunds-fk
+  - 1948-09-12-aalesunds-fk-rollon
   - 1948-10-17-orsta-aalesunds-fk
   - 1949-05-15-aalesunds-fk-molde-fk
   - 1949-05-22-aalesunds-fk-clausenengen
@@ -4440,9 +4440,12 @@ queue:
   - 1959-09-20-skarbovik-aalesunds-fk
   - 1959-09-27-aalesunds-fk-kfk
   - 1959-10-04-langevag-aalesunds-fk
+  - 1960-04-03-langevag-aalesunds-fk
   - 1960-04-05-aalesunds-fk-herd
   - 1960-04-07-aalesunds-fk-valder
+  - 1960-04-10-aalesunds-fk-aksla
   - 1960-04-21-aalesunds-fk-langevag
+  - 1960-04-24-aalesunds-fk-langevag
   - 1960-04-27-aalesunds-fk-spjelkavik
   - 1960-05-15-braatt-aalesunds-fk
   - 1960-05-19-aalesunds-fk-skarbovik
@@ -4451,6 +4454,7 @@ queue:
   - 1960-06-03-herd-aalesunds-fk
   - 1960-06-12-velledalen-ringen-aalesunds-fk
   - 1960-06-25-aalesunds-fk-hodd
+  - 1960-07-02-orsta-aalesunds-fk
   - 1960-07-06-aalesunds-fk-langevag
   - 1960-07-09-aalesunds-fk-spjelkavik
   - 1960-07-10-aalesunds-fk-hodd
@@ -10124,6 +10128,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1948-09-12-clausenengen-aalesunds-fk
+    date: 1948-09-12
+    season: 1949
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: true
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1948-09-12-aalesunds-fk-rollon
     date: 1948-09-12
     season: 1948
@@ -10165,30 +10193,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1948-09-12-clausenengen-aalesunds-fk
-    date: 1948-09-12
-    season: 1949
-    opponent: Clausenengen
-    opponentClubId: clausenengen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1948-10-03-molde-fk-aalesunds-fk
     date: 1948-10-03
     season: 1948
@@ -14773,6 +14777,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1960-04-03-langevag-aalesunds-fk
+    date: 1960-04-03
+    season: 1960
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: treningskamp
+    homeAway: away
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1960-04-05-aalesunds-fk-herd
     date: 1960-04-05
     season: 1960
@@ -14821,6 +14849,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1960-04-10-aalesunds-fk-aksla
+    date: 1960-04-10
+    season: 1960
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: treningskamp
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1960-04-21-aalesunds-fk-langevag
     date: 1960-04-21
     season: 1960
@@ -14829,6 +14881,30 @@ entries:
     competition: sunnmorscupen
     homeAway: home
     score: 4-1
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-04-24-aalesunds-fk-langevag
+    date: 1960-04-24
+    season: 1960
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: treningskamp
+    homeAway: home
+    score: 3-3
     hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
@@ -15143,6 +15219,30 @@ entries:
     arena: true
     attendance: false
     referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
+  - matchId: 1960-07-02-orsta-aalesunds-fk
+    date: 1960-07-02
+    season: 1960
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: treningskamp
+    homeAway: away
+    score: 2-7
+    hasSmpMention: true
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
     halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
@@ -18008,6 +18108,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1965-06-20-andalsnes-aalesunds-fk
+    date: 1965-06-20
+    season: 1965
+    opponent: Åndalsnes
+    opponentClubId: andalsnes
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1965-06-20-aalesunds-fk-herd
     date: 1965-06-20
     season: 1965
@@ -18059,30 +18183,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1965-06-20-andalsnes-aalesunds-fk
-    date: 1965-06-20
-    season: 1965
-    opponent: Åndalsnes
-    opponentClubId: andalsnes
-    competition: andredivisjon
-    homeAway: away
-    score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1965-06-27-aalesunds-fk-herd
     date: 1965-06-27
     season: 1965
