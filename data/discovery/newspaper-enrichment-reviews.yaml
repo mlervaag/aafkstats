@@ -8506,6 +8506,128 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1970-10-12, side 6, bekrefter Drafn–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-05-09-aalesunds-fk-aurskog
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 509536d3ed7907006b1014dc3c1120eb
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710510_89_106_1
+        url: https://www.nb.no/items/509536d3ed7907006b1014dc3c1120eb?page=5
+        issued: 1971-05-10
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 509536d3ed7907006b1014dc3c1120eb
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710510_89_106_1
+    url: https://www.nb.no/items/509536d3ed7907006b1014dc3c1120eb?page=5
+    issued: 1971-05-10
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-05-10, side 6, bekrefter Aalesunds FK–Aurskog 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-06-11-skeid-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: cc2b1e370e229f6397d2fa6df3cc4106
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710612_89_132_1
+        url: https://www.nb.no/items/cc2b1e370e229f6397d2fa6df3cc4106?page=5
+        issued: 1971-06-12
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: cc2b1e370e229f6397d2fa6df3cc4106
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710612_89_132_1
+    url: https://www.nb.no/items/cc2b1e370e229f6397d2fa6df3cc4106?page=5
+    issued: 1971-06-12
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    newPlayers: 0
+    newEvents: 1
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-06-12, side 6, bekrefter Skeid–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-06-20-aalesunds-fk-steinkjer
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 55832979c439fc2df1be9e346e02d7e2
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710621_89_139_1
+        url: https://www.nb.no/items/55832979c439fc2df1be9e346e02d7e2?page=6
+        issued: 1971-06-21
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 55832979c439fc2df1be9e346e02d7e2
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710621_89_139_1
+    url: https://www.nb.no/items/55832979c439fc2df1be9e346e02d7e2?page=6
+    issued: 1971-06-21
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    newPlayers: 0
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-06-21, side 7, bekrefter Aalesunds FK–Steinkjer 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1971-08-01-aalesunds-fk-bodo-glimt
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -8541,6 +8663,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1971-08-08-aalesunds-fk-molde-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 7e94db2ee0a04059ab1d97e1373b5a41
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710809_89_181_1
+        url: https://www.nb.no/items/7e94db2ee0a04059ab1d97e1373b5a41?page=2
+        issued: 1971-08-09
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 7e94db2ee0a04059ab1d97e1373b5a41
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710809_89_181_1
+    url: https://www.nb.no/items/7e94db2ee0a04059ab1d97e1373b5a41?page=2
+    issued: 1971-08-09
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-08-09, side 3, bekrefter Aalesunds FK–Molde FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1971-08-15-mjolner-aalesunds-fk
     status: no_ocr_candidate
     reviewMethod: ocr_api
@@ -8559,6 +8720,200 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1971-08-22-aurskog-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 604550609715acb31acd4084ba60ec85
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710823_89_193_1
+        url: https://www.nb.no/items/604550609715acb31acd4084ba60ec85?page=5
+        issued: 1971-08-23
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 604550609715acb31acd4084ba60ec85
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710823_89_193_1
+    url: https://www.nb.no/items/604550609715acb31acd4084ba60ec85?page=5
+    issued: 1971-08-23
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-08-23, side 6, bekrefter Aurskog–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-08-29-aalesunds-fk-raufoss-il
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 5e3d54c650dfc9eeb93c39edf9b1222d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710830_89_199_1
+        url: https://www.nb.no/items/5e3d54c650dfc9eeb93c39edf9b1222d?page=6
+        issued: 1971-08-30
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 5e3d54c650dfc9eeb93c39edf9b1222d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710830_89_199_1
+    url: https://www.nb.no/items/5e3d54c650dfc9eeb93c39edf9b1222d?page=6
+    issued: 1971-08-30
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-08-30, side 7, bekrefter Aalesunds FK–Raufoss IL 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-09-05-stabaek-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 1b9327be14e6c6be748d5879a4bf6756
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710906_89_205_1
+        url: https://www.nb.no/items/1b9327be14e6c6be748d5879a4bf6756?page=5
+        issued: 1971-09-06
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 1b9327be14e6c6be748d5879a4bf6756
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710906_89_205_1
+    url: https://www.nb.no/items/1b9327be14e6c6be748d5879a4bf6756?page=5
+    issued: 1971-09-06
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-09-06, side 6, bekrefter Stabæk–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-09-12-aalesunds-fk-eidsvold-turn
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 672f138dc6ce64b606ef1bf4006ceebd
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710913_89_211_1
+        url: https://www.nb.no/items/672f138dc6ce64b606ef1bf4006ceebd?page=5
+        issued: 1971-09-13
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 672f138dc6ce64b606ef1bf4006ceebd
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710913_89_211_1
+    url: https://www.nb.no/items/672f138dc6ce64b606ef1bf4006ceebd?page=5
+    issued: 1971-09-13
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-09-13, side 6, bekrefter Aalesunds FK–Eidsvold Turn 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-10-03-steinkjer-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d0100b79e7ac3a5555c34e7b1dc867ec
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19711004_89_229_1
+        url: https://www.nb.no/items/d0100b79e7ac3a5555c34e7b1dc867ec?page=5
+        issued: 1971-10-04
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d0100b79e7ac3a5555c34e7b1dc867ec
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19711004_89_229_1
+    url: https://www.nb.no/items/d0100b79e7ac3a5555c34e7b1dc867ec?page=5
+    issued: 1971-10-04
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1971-10-04, side 6, bekrefter Steinkjer–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-04-29-aalesunds-fk-frigg
     status: ocr_correlated
     reviewMethod: ocr_api

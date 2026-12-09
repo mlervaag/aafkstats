@@ -1,0 +1,72 @@
+id: 1971-09-12-aalesunds-fk-eidsvold-turn
+date: 1971-09-12
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: eidsvold-turn
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1717
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/672f138dc6ce64b606ef1bf4006ceebd?page=5
+    date: 1971-09-13
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/9881292c1936d89bf2f7beef331b03dc?page=13
+    date: 1971-09-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/672f138dc6ce64b606ef1bf4006ceebd?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 13.9.1971 s. 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9881292c1936d89bf2f7beef331b03dc?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Arbeiderbladet 13.9.1971 s. 14 har et NTB-referat datert Ålesund som sier at Aalesund og Eidsvold Turn spilte 0–0 på Aksla stadion «søndag», 12. september, og s. 17 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c48488b42b2dfd96172533e31f15957a?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 13.9.1971 s. 8 har Aalesund–Eidsvold Turn 0–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/672f138dc6ce64b606ef1bf4006ceebd?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+    note: Lest i faksimile av Sunnmørsposten 1971-09-13, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9881292c1936d89bf2f7beef331b03dc?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1971-09-13, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
