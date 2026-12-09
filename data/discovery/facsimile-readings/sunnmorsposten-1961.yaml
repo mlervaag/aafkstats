@@ -1,0 +1,119 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1961.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1961 har ingen faktaboks. Resultat, pause, målscorere og dommer står i
+# løpende tekst, og minuttet står bare ved noen av målene. Referatene gir ikke laguttak.
+# Et mål som avisa plasserer «10 min før slutt», føres som minutt 80.
+#
+# Kampene er de fem seriekampene i landsdelsserien som Tidens Krav holdt tilbake fordi
+# dagen manglet (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1961.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Referatene bruker bare etternavnet. Laguttaket mot Canto do Rio 6.7.1961 (medlemsbladet
+  # 1961 s. 31) har spillerne med fullt navn, og ingen andre i ÅFK-stallen het det samme.
+  Finsnes: Arne Finsnes
+  Rutgerson: Asbjørn Rutgerson
+  Luthentun: Kjell Luthentun
+readings:
+  - matchId: 1961-04-28-aalesunds-fk-herd
+    issueId: "27612f30d89175790a1c36b10a0ea45e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610429_79_99_1
+    issued: 1961-04-29
+    page: 6
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 0 }
+    events:
+      - { minute: 40, type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Finsnes }
+      - { type: goal, team: away, player: Trygve Dahl }
+      - { minute: 70, type: goal, team: away, player: Rødsethol }
+      - { type: goal, team: home, player: Kjell Iversen }
+    note: >-
+      Ingen laguttak, dommer eller tilskuertall i referatet. Bane fra forhåndsomtalen 27.4. Finsnes
+      satte inn 2–0 kort etter Iversens mål. Rødsethol nikket inn 2–2 med 20 minutter igjen.
+      Iversens vinnermål kom i de siste sekundene og står uten minutt.
+  - matchId: 1961-05-07-kfk-aalesunds-fk
+    issueId: "89e7262c51715862f7183904afebefed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610508_79_105_1
+    issued: 1961-05-08
+    page: 6
+    printed: { home: 3, away: 4 }
+    halfTime: { home: 3, away: 2 }
+    venue: Atlanten
+    referee: Nils Henriksen
+    refereeClub: Goma
+    events:
+      - { minute: 16, type: goal, team: home, player: Kjell Larsen }
+      - { minute: 35, type: goal, team: home, player: Kjell Larsen }
+      - { type: goal, team: away, player: Finsnes }
+      - { minute: 38, type: goal, team: home }
+      - { minute: 43, type: goal, team: away, player: Kjell Iversen }
+      - { type: goal, team: away, player: Rolf Sperre }
+      - { type: goal, team: away, player: Bror Johansen }
+    eventsWithheld: KFKs tredje mål, sju minutter før pause, står uten målscorer i referatet.
+    note: >-
+      Ingen laguttak i referatet. Tilskuertallet er trykt som et spenn mellom 400 og 500 og føres
+      ikke. Finsnes reduserte til 1–2 kort etter 35 min. KFKs tredje mål kom 7 minutter før pause.
+      Sperres og Bror Johansens mål i 2. omgang står uten minutt.
+  - matchId: 1961-06-04-hodd-aalesunds-fk
+    issueId: "97475ee537388b380bd26d0d29efbae0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610605_79_126_1
+    issued: 1961-06-05
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll Stadion
+    referee: Arne Henningsen
+    refereeClub: Guard
+    events:
+      - { minute: 5, type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Thorbjørn Østrem }
+    note: >-
+      Dommeren er trykt Arne Hennengsen. Arkivet har Arne Henningsen fra 1952. Østrems mål var et
+      frispark som gikk via en Hødd-forsvarer, midt i 2. omgang. Ingen laguttak eller tilskuertall
+      i referatet.
+  - matchId: 1961-08-20-aalesunds-fk-skarbovik
+    issueId: "aab091e8242ff3ad9bd7134a3f23c48d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610821_79_192_1
+    issued: 1961-08-21
+    page: 7
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    referee: Jacob Foss
+    events:
+      - { minute: 5, type: own_goal, team: home, player: Østrem }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Rutgerson }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Jarle Skuseth }
+    eventsWithheld: Målet til 4–0 står uten målscorer i referatet.
+    note: >-
+      Første mål er et selvmål av SIF-spilleren Østrem under press fra Kjell Iversen. Målet til 4–0
+      kom etter innlegg fra Finsnes. Ingen laguttak, bane eller tilskuertall i referatet.
+  - matchId: 1961-09-24-kfk-aalesunds-fk
+    issueId: "4736f7e8742546e752a4a991189ee0d1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610925_79_222_1
+    issued: 1961-09-25
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    referee: Karl Kristiansen
+    events:
+      - { minute: 80, type: goal, team: home, player: Kjell Larsen }
+      - { minute: 85, type: goal, team: away, player: Luthentun }
+      - { type: goal, team: away, player: Bror Johansen }
+    note: >-
+      Minuttene er regnet fra 10 og 5 minutter før slutt. Vinnermålet kom i siste minutt og står
+      uten minutt. Pausen er ikke trykt, men alle målene falt i 2. omgang. Ingen laguttak, bane
+      eller tilskuertall i referatet. Bane og avspark fra annonsen i Tidens Krav 23.9.

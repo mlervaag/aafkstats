@@ -1,0 +1,141 @@
+id: 1961-06-04-hodd-aalesunds-fk
+date: 1961-06-04
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Arne Henningsen
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    player: Thorbjørn Østrem
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/27db881b992571f56f9adb6279e90118?page=4
+    date: 1961-06-05
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/97475ee537388b380bd26d0d29efbae0?page=5
+    date: 1961-06-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97475ee537388b380bd26d0d29efbae0?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 5.6.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–0 over Hødd «på Høddvoll i går», søndag 4. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/27db881b992571f56f9adb6279e90118?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 5.6.1961 s. 5 hos Nasjonalbiblioteket. Referatet sier også at Ålesund vant 2–0 på Høddvoll «i går». Resultatspalten på samme side fører Hødd–Ålesund 2–1, se konflikten. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97475ee537388b380bd26d0d29efbae0?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-06-05, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97475ee537388b380bd26d0d29efbae0?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1961-06-05, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "36"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten for våren 1961 (s. 36) fører Hødd–ÅFK 0–1 på Høddvoll. Se konflikten.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Hødd* 2–0 under Landsdelsserien, merket som bortekamp.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 5.6.1961 s. 6, referatet, lest i faksimile.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 5.6.1961 s. 5, referatet «Ålesund slo Hødd».
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 5.6.1961 s. 5, resultatspalten: Hødd–Ålesund 2–1."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 16: ÅFK–Hødd* 2–0."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1961 s. 36: Hødd–ÅFK 0–1 på Høddvoll."
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatene i Sunnmørsposten og Tidens Krav og 50-årsoversikten i 1965 sier 2–0 til ÅFK. Sluttabellen for 1960/61 (9–1–4, 32–23) går bare opp med 2–0. Resultatspalten i Tidens Krav og medlemsbladet for 1961 avviker.
+    locked: false
+  - field: away.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 5.6.1961 s. 6, referatet, lest i faksimile.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 5.6.1961 s. 5, referatet «Ålesund slo Hødd».
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 5.6.1961 s. 5, resultatspalten: Hødd–Ålesund 2–1."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 16: ÅFK–Hødd* 2–0."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1961 s. 36: Hødd–ÅFK 0–1 på Høddvoll."
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatene i Sunnmørsposten og Tidens Krav og 50-årsoversikten i 1965 sier 2–0 til ÅFK. Sluttabellen for 1960/61 (9–1–4, 32–23) går bare opp med 2–0. Resultatspalten i Tidens Krav og medlemsbladet for 1961 avviker.
+    locked: false
+tags: []
+aliases: {}
+manual: []

@@ -48,6 +48,22 @@ lineups:
     subs:
       - Pål Forsnes
       - Arne Ingebrigtsen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Erik Fosse
+      - Jon Harjo
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Einar Arne Roth
+      - Frode Myklebust
+      - Flemming Dyrkorn
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Tor Ola Pracy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/cd90c98e69c5b08e2d4ad22de343b0a2?page=12
@@ -86,6 +102,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Tidens Krav 1991-09-09, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd90c98e69c5b08e2d4ad22de343b0a2?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-09-09, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910909-cd90c98e69c5b08e2d4ad22de343b0a2
     page: "13"

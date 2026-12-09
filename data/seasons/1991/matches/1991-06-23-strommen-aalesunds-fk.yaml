@@ -15,8 +15,28 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: strommen-stadion
 neutralVenue: false
+attendance: 294
+referee: Arild Torp
 events: []
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Jon Harjo
+      - Frode Myklebust
+      - Einar Arne Roth
+    subs:
+      - Terje Johnsen
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d45bd3aaffddb196bc1be61d91f13687?page=15
@@ -44,13 +64,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99050"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d45bd3aaffddb196bc1be61d91f13687?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-06-24, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910624-d45bd3aaffddb196bc1be61d91f13687
     page: "16"
@@ -61,5 +81,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 294
-referee: Arild Torp
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99050"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
