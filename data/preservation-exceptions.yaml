@@ -16,4 +16,41 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1990-06-06-aalesunds-fk-stranda
+    path: home/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 7. juni 1990 s. 22 gir «ÅFK–Stranda 5–3 e.e.o.» og «3–3 (0–2) ordinær tid»,
+      med AaFKs fjerde og femte mål i 94. og 104. minutt. Arkivet fører stillingen etter ordinær
+      tid i score og det som kom i tillegg i extraTime, men har 5–3 og 0–0 i ekstraomgangene fra
+      rsssf, som bare oppgir sluttresultatet. Kampen rettes til 3–3 og 2–0 i ekstraomgangene;
+      sluttresultatet 5–3 står.
+    sources:
+      - sourceId: sunnmorsposten-19900607-71c9456f3fe5f0eb7f1d89967a957ae5
+        page: "22"
+  - entity: match
+    id: 1990-06-06-aalesunds-fk-stranda
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Sunnmørsposten 7. juni 1990 s. 22 gir «ÅFK–Stranda 5–3 e.e.o.» og «3–3 (0–2) ordinær tid»,
+      med AaFKs fjerde og femte mål i 94. og 104. minutt. Arkivet fører stillingen etter ordinær
+      tid i score og det som kom i tillegg i extraTime, men har 5–3 og 0–0 i ekstraomgangene fra
+      rsssf, som bare oppgir sluttresultatet. Kampen rettes til 3–3 og 2–0 i ekstraomgangene;
+      sluttresultatet 5–3 står.
+    sources:
+      - sourceId: sunnmorsposten-19900607-71c9456f3fe5f0eb7f1d89967a957ae5
+        page: "22"
+  - entity: match
+    id: 1990-06-06-aalesunds-fk-stranda
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at fordelingen mellom ordinær tid og ekstraomganger var ukjent. Sunnmørsposten
+      7. juni 1990 s. 22 gir den: 3–3 etter ordinær tid og 2–0 i ekstraomgangene. Merknaden skrives
+      om til det.
+    sources:
+      - sourceId: sunnmorsposten-19900607-71c9456f3fe5f0eb7f1d89967a957ae5
+        page: "22"
