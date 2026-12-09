@@ -1,0 +1,83 @@
+id: 1963-10-06-aalesunds-fk-greaker
+date: 1963-10-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: greaker
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Einar Nervik
+events:
+  - type: goal
+    team: home
+    player: Arnfinn Gjerde
+  - minute: 45
+    type: goal
+    team: home
+    player: Leif Aarøe
+lineups:
+  home:
+    starters:
+      - Sigurd Tafjord
+      - Jarle Kleive
+      - Torbjørn Aarø
+      - Arne Finsnes
+      - Bror Johansen
+      - Einar With
+      - Svein Rødland
+      - Oddmund Pedersen
+      - Kjell Iversen
+      - Leif Aarøe
+      - Arnfinn Gjerde
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cb17c71c0717113454cba603737bde44?page=2
+    date: 1963-10-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb17c71c0717113454cba603737bde44?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 7.10.1963 s. 3 og 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–0 over Greåker i sin siste hjemmekamp, og at Greåker spilte «i går», søndag 6. oktober. Banen er ikke nevnt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb17c71c0717113454cba603737bde44?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-10-07, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Greåker 2—0» blant høstkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
