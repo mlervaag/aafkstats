@@ -9,6 +9,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
+| 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
 | 1984 | Sunnmørsposten | 26 av 26 | |
@@ -173,6 +174,46 @@ Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere m
 `2007-04-15` Sandefjord (alle tre), `2007-05-16` Strømsgodset, `2007-05-28` Viking (Soma 80 eller 81,
 Pimpong 81 eller 83), `2007-09-02` Lyn (tre mål) og `2007-09-30` Tromsø (tre mål). Slike
 forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde avgjør.
+
+### 1981
+
+Arkivet hadde fire seriekamper fra 3. divisjon avdeling E 1981, datert fra Tidens Krav. De 18
+andre er nå opprettet fra Sunnmørsposten. Datoen står med dagordet fra referatet i tolv av
+dem. I tre står dagordet ellers i samme utgave: i omtalen av runden (Bryn–AaFK 3. mai og
+AaFK–Namsos 14. juni) og i en sidesak på samme side (Namsos–AaFK 20. september). Bryn–AaFK
+har dagen også fra Romsdals Budstikke. Tre referater nevner ikke dagen. Der er datoen fra en
+annen lokalavis med eget referat: Arbeidets Rett for Brekken–AaFK 6. juni, Stjørdalens Blad for
+Stjørdals/Blink–AaFK 6. september og Sunnmøre Arbeideravis for AaFK–Strindheim
+27. september. AaFKs annonse i avisa dagen før gir avsparkstiden for sju hjemmekamper. De 18
+kampene og de fire fra Tidens Krav gir 15-4-3 og 36–12, som sluttabellen. Ingen kamp er holdt
+tilbake.
+
+De fleste referatene har ingen faktaboks, og ingen boks gir laguttak. Innbytterne står
+derfor bare i lesingens `note`. Kortene står uten minutt og er bare i lesefila, og det samme
+gjelder de to straffene Harald Thorsen brente mot Namsos 20. september og Strindheim
+27. september.
+
+- Fem kamper har mål uten minutt: Røros–AaFK 16. mai, AaFK–Namsos 14. juni, Fram–AaFK
+  2. august, Namsos–AaFK 20. september og AaFK–Sverre 11. oktober. Målene står i den
+  rekkefølgen referatet gir dem.
+- `1981-06-14-aalesunds-fk-namsos`: referatet gir 2–1 ti minutter før slutt, men et annet
+  avsnitt sier 85 minutter. Minuttene er ikke ført.
+- `1981-05-03-bryn-aalesunds-fk`: Sunnmørsposten sier ca. 300 tilskuere, Romsdals Budstikke
+  800. Tallet er ikke ført.
+- `1981-09-06-stjordals-blink-aalesunds-fk`: boksen fører lagene som Ålesund–Stjørdals-Blink
+  0–1, men kampen var på Øverlands Minde og AaFK vant. Resten av boksen stemmer med referatet.
+- `1981-10-11-aalesunds-fk-sverre`: annonsen sa Kråmyra eller Aksla stadion, og referatet
+  nevner Aksla. Banen er ikke ført.
+- Bortebanen Elberg stadion (Sverre) finnes ikke i arkivet. Den står i lesingen og er ikke ført
+  i kampfila. Bryn stadion står bare i Romsdals Budstikke og er heller ikke ført.
+- Navn: Jon Kåre Storås er trykt John Kåre i referatet fra Brekken 6. juni og Jan Kåre i
+  boksen fra Strindheim 21. juni, og føres som Jon Kåre. Odd-Egil Nøstdahl er trykt med og
+  uten bindestrek i samme boks. Elling Kjerstad er trykt Kjærstad som innbytter
+  6. september. Dommer Per Bjørn Aspehaug er trykt Asphaug i Romsdals Budstikke, og Knut M.
+  Gravbrøt står uten mellomnavn i referatet 21. september.
+- Røros, Fram (Skatval), Brekken og Bryn er lagt inn som klubber og koblet i tabellen.
+  `pnpm data:duplicates` melder bryn/bryne og fram-larvik/fram-skatval som mulige dubletter.
+  Det er ulike klubber.
 
 ### 1982
 
@@ -965,7 +1006,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1981–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

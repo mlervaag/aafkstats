@@ -1,0 +1,60 @@
+id: 1981-10-03-skarbovik-aalesunds-fk
+date: 1981-10-03
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1981
+  stage: regular_season
+home:
+  clubId: skarbovik
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: skarbovik-stadion
+neutralVenue: false
+attendance: 2145
+referee: Per Berge
+events:
+  - minute: 72
+    type: goal
+    team: away
+    player: Harald Thorsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/81abd33230a291700c76f6014b6e9787?page=6
+    date: 1981-10-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81abd33230a291700c76f6014b6e9787?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 5.10.1981 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Skarbøvik–AaFK 0–1 sier at kampen ble spilt «lørdag», lørdag 3. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81abd33230a291700c76f6014b6e9787?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1981-10-05, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
