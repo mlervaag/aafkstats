@@ -268,7 +268,9 @@ andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
   ble avlyst den helga (utgaven 24. mai, side 9) og spilt onsdag 13. august, og er flyttet med
   unntaket fra #380. Faktaboksen står i utgaven 14. august, side 9, og er ført. Den har bare
   ÅFKs lag, ingen gule kort og ikke navn på selvmålet. Namdal Arbeiderblad 26. mai har ikke
-  kampen.
+  kampen. Namdal Arbeiderblad 14. august, side 9, er lest for å finne Namsos' lag, men boksen
+  har bare innbytterne. Den bekrefter resultat, pause, målminutter, dommer og 1250 betalende
+  tilskuere, og referatet er lenket. Namsos' startellever er ikke funnet.
 - `1986-05-08-aalesunds-fk-hodd`: Hødds lag er ikke ført. Flø og Haugland står ikke med
   fornavn i noen boks fra 1986.
 - AaFK–Vidar 16. mai står i utgaven 20. mai. Det kom ingen avis 17. mai eller 2. pinsedag.
