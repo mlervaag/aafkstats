@@ -9,18 +9,23 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: kfk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: norvebana
 neutralVenue: false
+referee: Martin Korsbrekke
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1945-10-22 s. 2
-    date: 1945-10-22
     url: https://www.nb.no/items/4076b5718933169ce47626e61f265d43?page=2
+    date: 1945-10-22
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4076b5718933169ce47626e61f265d43?page=1
+    date: 1945-10-22
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/4076b5718933169ce47626e61f265d43?page=2
@@ -33,8 +38,19 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4076b5718933169ce47626e61f265d43?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1945-10-22, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19451022-4076b5718933169ce47626e61f265d43
     page: "2"
     fields:

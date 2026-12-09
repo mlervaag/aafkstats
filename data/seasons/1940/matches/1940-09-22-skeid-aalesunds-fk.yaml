@@ -9,13 +9,34 @@ competition:
 home:
   clubId: skeid
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: bislett-stadion
 neutralVenue: false
-events: []
+attendance: 16636
+referee: Kjell Nilsen
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Sætrang
+  - type: goal
+    team: home
+    player: Sætrang
+  - type: goal
+    team: away
+    player: Refsnes
+  - minute: 73
+    type: goal
+    team: home
+    player: Laurendz
+  - minute: 84
+    type: goal
+    team: away
+    player: Trygve Olsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f1fe0fd578a85cf5478e6378376ceb35?page=0
@@ -38,6 +59,17 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1fe0fd578a85cf5478e6378376ceb35?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1940-09-23, side 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklubb-35-ar-e-1950-2e6c
     page: "10"

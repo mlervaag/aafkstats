@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 2
+venueId: norvebana
 neutralVenue: false
 referee: Naess
 events:
@@ -61,6 +62,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1940-09-04, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f45d12f207dc3cfb82b480e4041184ed?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1940-09-04, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19400904-f45d12f207dc3cfb82b480e4041184ed
     page: "6"

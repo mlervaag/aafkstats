@@ -9,18 +9,19 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: freidig
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: Martin Korsbrekke
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-05-27 s. 1
-    date: 1947-05-27
     url: https://www.nb.no/items/09ea0074947dcf87a3989d629c6a3d1b?page=0
+    date: 1947-05-27
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/09ea0074947dcf87a3989d629c6a3d1b?page=0
@@ -33,8 +34,17 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/09ea0074947dcf87a3989d629c6a3d1b?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1947-05-27, side 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19470527-09ea0074947dcf87a3989d629c6a3d1b
     page: "1"
     fields:

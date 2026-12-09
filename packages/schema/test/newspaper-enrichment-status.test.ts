@@ -365,6 +365,7 @@ describe("newspaper enrichment status", () => {
       matchId: string;
       canonicalLinked: boolean;
       fieldsAdded: string[];
+      reviewMethod?: string;
       evidenceIssues?: Array<{ page?: string; url?: string }>;
       page?: string;
       url?: string;
@@ -379,19 +380,24 @@ describe("newspaper enrichment status", () => {
     expect(scaled).toHaveLength(186);
     // Lesingen av Søndmørsposten 1917–1926 og Sunnmørsposten 1927–1935 lenket referater til
     // 15 kamper i batchen som ikke hadde en samtidig Smp-omtale fra før. Kampene blir i
-    // batchen, men nå med omtalen.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(161);
-    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(129);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(117);
-    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(9);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(56);
+    // batchen, men nå med omtalen. Sunnmørsposten 1936–1947, lest med innlogget tilgang, ga én
+    // kamp til omtalen og koblet to gjennomganger til kampfilene. Lesingen ga tre kamper til
+    // referat, fjernet én konfliktkandidat og flyttet fire kamper fra rest til komplett.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(162);
+    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(131);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(8);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(54);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(117);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(117);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(108);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(78);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(112);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(74);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
-    expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(1);
+    // Bare faksimilegjennomganger legger til felt: OCR-batchen skal aldri gjøre det. De 26 lesingene
+    // av Sunnmørsposten 1936–1947 kom i tillegg til den ene som var her fra før.
+    expect(reviews.filter((entry) => entry.reviewMethod !== "facsimile" && entry.fieldsAdded.length > 0)).toHaveLength(0);
+    expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(27);
     expect(scaled.find((entry) => entry.matchId === "1962-09-05-aalesunds-fk-sk-brann")).toMatchObject({
       reviewStatus: "ocr_correlated",
       conflictCandidate: false,
