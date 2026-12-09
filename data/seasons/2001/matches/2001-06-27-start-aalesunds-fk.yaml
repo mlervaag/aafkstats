@@ -9,14 +9,14 @@ competition:
   round: 3
 home:
   clubId: start
-  score: 2
+  score: 0
   halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
 extraTime:
-  home: 0
+  home: 2
   away: 0
 neutralVenue: false
 attendance: 1687
@@ -83,6 +83,8 @@ providers:
       - referee
       - lineups.away
       - externalReports
+      - home.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 2001-06-28, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2001
@@ -94,9 +96,39 @@ sources:
       - home.score
       - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 2–0 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 28. juni 2001, side 21, lest i faksimile. Boksen gir 2–0 etter ekstraomganger og 0–0 etter ordinær tid.
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Det sto 0–0 etter ordinær tid, og begge Ottossons mål falt i 101. og 118. minutt.
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 28. juni 2001, side 21, lest i faksimile. Ottosson scoret i 101. og 118. minutt.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Boksen gir 0–0 etter ordinær tid og 2–0 etter ekstraomganger, så ekstraomgangene endte 2–0.
+    locked: false
 tags: []
 aliases:
   rsssf: 2001-cup-2001-06-27-start-aalesunds-fk
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: Avgjort etter ekstraomganger. Det sto 0–0 etter ordinær tid, og Start vant ekstraomgangene 2–0, etter faktaboksen i Sunnmørsposten 28. juni 2001.
