@@ -15,8 +15,50 @@ away:
   clubId: djerv-1919
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 821
+referee: Egil Nervik
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Jostein Grindhaug
+  - minute: 46
+    type: substitution
+    team: home
+    player: Frode Myklebust
+    playerOff: Ingolf Røren
+  - minute: 64
+    type: goal
+    team: home
+    player: Kai Birger Myrold
+  - minute: 67
+    type: goal
+    team: home
+    player: Frode Myklebust
+  - minute: 77
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Roger Lervik
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Roger Lervik
+      - Ingolf Røren
+      - Kai Birger Myrold
+      - Einar Arne Roth
+      - Tor Ola Pracy
+      - Frank Austdal
+    subs:
+      - Christian Busæt
+      - Frode Myklebust
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/758146ae28c4526136c14ece6b2cc9e6?page=12
@@ -44,13 +86,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99125"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/758146ae28c4526136c14ece6b2cc9e6?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1991-09-30, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910930-758146ae28c4526136c14ece6b2cc9e6
     page: "13"
@@ -61,5 +104,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 821
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99125"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

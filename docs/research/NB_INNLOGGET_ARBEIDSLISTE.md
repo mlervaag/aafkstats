@@ -18,6 +18,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 1989 | Sunnmørsposten | 22 av 22 | |
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
+| 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
 | 1994 | Sunnmørsposten | 24 av 24 | |
 | 1995 | Sunnmørsposten | 25 av 25 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
@@ -365,6 +366,39 @@ som i 1989.
   Wirum, slik arkivet har ham fra 1991.
 - Trykt form som er beholdt: dommerklubben «Malmefjorden» for Arild Ødegård.
 
+### 1991
+
+24 av 25 kamper i 1. divisjon og NM er lest. Nivå 2 heter 1. divisjon fra 1991. Boksen heter
+«kampfakta», står ved referatet og er ellers som i 1990. Resultatet stemmer med tabellen
+(9–6–7, 31–24).
+
+- `1991-05-29-stranda-aalesunds-fk` (NM): avisa 30. mai har bare NTBs resultatliste
+  («Stranda–Aalesund 0-1 e.o.»), og utgavene 31. mai og 1. juni har ikke referat. Kampen har
+  ingen lesing.
+- Referatet nevner ikke dagen for Haugar–AaFK 1. juni, Djerv 1919–AaFK 21. juli, Fana–AaFK
+  lørdag 10. august og Frigg–AaFK 6. oktober. Datoene står fra NFF, og mandagsavisa har
+  referatet, så kampene er lest. Dagen er ikke bekreftet av avisa.
+- `1991-09-08-kfk-aalesunds-fk`: boksen gir målene i 62., 77. og 78. minutt (Ivar Pedersen,
+  Ronald Wenaas, Tor Ola Pracy) og 693 tilskuere. Arkivet har 63, 77 og 77 og 692 tilskuere
+  fra Tidens Krav. Målene og tallet er holdt tilbake, og ingenting er endret. Bare AaFKs lag er
+  ført herfra.
+- `1991-09-22-surnadal-aalesunds-fk`: boksen gir Kai Birger Myrolds mål i 50. minutt og Steinar
+  Sæters straffe i 75. Tidens Krav gir Myrolds mål i 48. Målene og kortene er holdt tilbake, så
+  kampen har fortsatt ingen målrekke. En tredje kilde, for eksempel Arbeiderbladet, må avgjøre
+  minuttet.
+- `1991-06-23-strommen-aalesunds-fk`: boksen har ikke målrekke. Referatet gir målene til Tore
+  Kallstad, Espen Hoff og Tom Selmer uten minutter, så hendelsene er ikke ført.
+- `1991-06-12-volda-aalesunds-fk` (NM): boksen har ikke laguttak. Referatet nevner to innbyttere
+  uten å si hvem de erstattet. Laget er ikke ført.
+- `1991-06-26-aalesunds-fk-molde-fk` (NM): begge lagene står bare med etternavn. AaFKs fornavn
+  er tatt fra de andre boksene fra 1991, Moldes fra boksen Molde–Lyn 22. juli, der de samme
+  elleve står med fullt navn.
+- Navn: «Frank Mathisen» og «Kai Birger Myrvold» fra Haugesund 1. juni og «John Harjo» fra
+  Strømmen 23. juni er ført som Frank Mathiesen, Kai Birger Myrold og Jon Harjo, slik de andre
+  boksene og arkivet skriver.
+- Trykte former som er beholdt: dommer «Terje Berentzen» (Lyngbø) i juni og «Terje Berentsen»
+  i juli, og «Ivar A. Eriksen» (Vikersund), ført som Ivar Eriksen.
+
 ### 1994
 
 Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke laguttak, og
@@ -607,9 +641,11 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   «Voldsløkka matchbane» (Skeid) til, og fra 1989 «Stord stadion», «Varden kunstgress»
   (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
   (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
-  «Gressbanen» (KFK) til, og fra 1994 «Florø stadion», «Strindheim kunstgressbane» (Byåsen),
-  «Ørsta stadion», «Ranheim grusbane» (Rosenborg 2), «Langevåg stadion», «Fannremsmoen
-  stadion» (Orkdal) og «Heimdal gressbane» (Kolstad). Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
+  «Gressbanen» (KFK) til. Fra 1991 kom «Volda stadion», «Fana stadion», «Nedre Eiker stadion»
+  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til, og fra 1994
+  «Florø stadion», «Strindheim kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane»
+  (Rosenborg 2), «Langevåg stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane»
+  (Kolstad). Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
   (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til. Fra 1995 kom
   «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion», «Nesttun idrettsplass» (Fana)
   og «Øran stadion» (Åndalsnes) til.
@@ -663,7 +699,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1991, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

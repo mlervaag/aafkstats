@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1935
-  withSmpMention: 974
-  matchReports: 879
-  postMatchEvidence: 892
-  canonicalLinked: 915
-  ocrCorrelated: 885
-  facsimileReviewed: 565
-  noOcrCandidate: 120
+  withSmpMention: 976
+  matchReports: 882
+  postMatchEvidence: 894
+  canonicalLinked: 917
+  ocrCorrelated: 888
+  facsimileReviewed: 589
+  noOcrCandidate: 118
   notFound: 0
   pending: 898
-  residualQueue: 1086
-  enrichmentComplete: 849
-  residualNoOcrCandidate: 120
-  residualConflictCandidate: 30
+  residualQueue: 1082
+  enrichmentComplete: 853
+  residualNoOcrCandidate: 118
+  residualConflictCandidate: 29
   residualPreviewOnly: 20
   residualFixtureOnly: 0
-  residualWeakCandidate: 16
-  lineups: 1006
-  goalscorers: 1204
-  arenas: 1155
-  attendances: 1121
-  referees: 1141
-  halfTimeScores: 1423
-  conflictCandidates: 30
+  residualWeakCandidate: 15
+  lineups: 1029
+  goalscorers: 1223
+  arenas: 1166
+  attendances: 1131
+  referees: 1156
+  halfTimeScores: 1432
+  conflictCandidates: 29
   newLineups: 0
-  newPlayers: 9556
+  newPlayers: 9888
   newGoalscorers: 0
-  newEvents: 1563
-  newArenas: 254
-  newAttendances: 340
-  newReferees: 357
-  newHalfTimeScores: 364
+  newEvents: 1657
+  newArenas: 265
+  newAttendances: 350
+  newReferees: 372
+  newHalfTimeScores: 373
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2314
-  ocrCandidates: 2257
-  visuallyReviewedPages: 565
-  averageCandidatesPerReviewedMatch: 2.18
+  searchedIssues: 2249
+  ocrCandidates: 2194
+  visuallyReviewedPages: 589
+  averageCandidatesPerReviewedMatch: 2.12
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2821,44 +2821,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.04
   "1991":
     canonicalMatchesInScope: 25
-    withSmpMention: 23
-    matchReports: 21
-    postMatchEvidence: 23
-    canonicalLinked: 23
-    ocrCorrelated: 22
-    facsimileReviewed: 0
-    noOcrCandidate: 2
+    withSmpMention: 25
+    matchReports: 24
+    postMatchEvidence: 25
+    canonicalLinked: 25
+    ocrCorrelated: 25
+    facsimileReviewed: 24
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 5
-    enrichmentComplete: 20
-    residualNoOcrCandidate: 2
-    residualConflictCandidate: 1
+    residualQueue: 1
+    enrichmentComplete: 24
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
-    residualWeakCandidate: 2
-    lineups: 0
-    goalscorers: 1
-    arenas: 8
-    attendances: 14
-    referees: 9
-    halfTimeScores: 13
-    conflictCandidates: 1
+    residualWeakCandidate: 1
+    lineups: 23
+    goalscorers: 20
+    arenas: 19
+    attendances: 24
+    referees: 24
+    halfTimeScores: 22
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 332
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 8
-    newAttendances: 13
-    newReferees: 8
-    newHalfTimeScores: 12
+    newEvents: 94
+    newArenas: 19
+    newAttendances: 23
+    newReferees: 23
+    newHalfTimeScores: 21
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 95
-    ocrCandidates: 92
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3.68
+    searchedIssues: 30
+    ocrCandidates: 29
+    visuallyReviewedPages: 24
+    averageCandidatesPerReviewedMatch: 1.16
   "1992":
     canonicalMatchesInScope: 24
     withSmpMention: 22
@@ -4637,10 +4637,6 @@ queue:
   - 1982-09-12-aalesunds-fk-kfk
   - 1990-06-10-aalesunds-fk-hamarkameratene
   - 1991-05-29-stranda-aalesunds-fk
-  - 1991-06-09-aalesunds-fk-kfk
-  - 1991-06-12-volda-aalesunds-fk
-  - 1991-08-18-aalesunds-fk-valerenga
-  - 1991-09-01-aalesunds-fk-haugar
   - 1992-05-24-aalesunds-fk-haugar
   - 1992-05-28-skarbovik-aalesunds-fk
   - 1992-06-08-aalesunds-fk-fana
@@ -34241,12 +34237,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -34255,35 +34251,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: d2898d5562d066f6efc72e98996259a7
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910429_109_97_1
       url: https://www.nb.no/items/d2898d5562d066f6efc72e98996259a7?page=12
       issued: 1991-04-29
       page: "13"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-04-29, side 13, bekrefter Aalesunds FK–Bryne 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-05-05-hodd-aalesunds-fk
     date: 1991-05-05
     season: 1991
@@ -34296,13 +34291,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: false
@@ -34310,30 +34305,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 6ecdc2938374e91ac7449111e3f19037
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910506_109_102_1
       url: https://www.nb.no/items/6ecdc2938374e91ac7449111e3f19037?page=18
       issued: 1991-05-06
       page: "19"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 26
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-05-06, side 19, bekrefter Hødd–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-05-12-aalesunds-fk-fana
     date: 1991-05-12
     season: 1991
@@ -34346,48 +34344,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 91d201888e0b2eb975a4fdfb2d637311
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910513_109_107_1
       url: https://www.nb.no/items/91d201888e0b2eb975a4fdfb2d637311?page=14
       issued: 1991-05-13
       page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - unknown
-        - fixture_list
         - match_report
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-05-13, side 15, bekrefter Aalesunds FK–Fana 6–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-05-20-valerenga-aalesunds-fk
     date: 1991-05-20
     season: 1991
@@ -34400,12 +34398,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -34414,8 +34412,8 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: cfbd5a9c350da4d88aaec7f9349b14f0
@@ -34423,24 +34421,25 @@ entries:
       url: https://www.nb.no/items/cfbd5a9c350da4d88aaec7f9349b14f0?page=15
       issued: 1991-05-21
       page: "16"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-05-21, side 16, bekrefter Vålerenga–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-05-26-aalesunds-fk-mjondalen
     date: 1991-05-26
     season: 1991
@@ -34453,12 +34452,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -34467,8 +34466,8 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 69b1ab872448a50f579d4d2fd942dd29
@@ -34476,27 +34475,25 @@ entries:
       url: https://www.nb.no/items/69b1ab872448a50f579d4d2fd942dd29?page=12
       issued: 1991-05-27
       page: "13"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-05-27, side 13, bekrefter Aalesunds FK–Mjøndalen 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-05-29-stranda-aalesunds-fk
     date: 1991-05-29
     season: 1991
@@ -34558,48 +34555,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 600ac355dc22f62a0759c9ab01c3edd0
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910603_109_123_1
-      url: https://www.nb.no/items/600ac355dc22f62a0759c9ab01c3edd0?page=15
+      url: https://www.nb.no/items/600ac355dc22f62a0759c9ab01c3edd0?page=12
       issued: 1991-06-03
-      page: "16"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - standings
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-06-03, side 13, bekrefter Haugar–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-06-09-aalesunds-fk-kfk
     date: 1991-06-09
     season: 1991
@@ -34608,39 +34606,51 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
+    arena: true
+    attendance: true
+    referee: true
     halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f7a295ab76df6b858c187d0ed57e0891
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910610_109_129_1
+      url: https://www.nb.no/items/f7a295ab76df6b858c187d0ed57e0891?page=12
+      issued: 1991-06-10
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1991-06-10, side 13, bekrefter Aalesunds FK–Kristiansund Fotballklubb 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-06-12-volda-aalesunds-fk
     date: 1991-06-12
     season: 1991
@@ -34649,625 +34659,12 @@ entries:
     competition: nm
     homeAway: away
     score: 0-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1991-06-16-aalesunds-fk-surnadal
-    date: 1991-06-16
-    season: 1991
-    opponent: Surnadal
-    opponentClubId: surnadal
-    competition: forstedivisjon
-    homeAway: home
-    score: 2-1
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: true
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 29d74956c8ba4512212db30f22c17e48
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910617_109_135_1
-      url: https://www.nb.no/items/29d74956c8ba4512212db30f22c17e48?page=12
-      issued: 1991-06-17
-      page: "13"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - unknown
-        - match_report
-        - results_board
-        - fixture_list
-      fieldsAdded:
-        - attendance
-        - venueId
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-06-23-strommen-aalesunds-fk
-    date: 1991-06-23
-    season: 1991
-    opponent: Strømmen
-    opponentClubId: strommen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: true
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: d45bd3aaffddb196bc1be61d91f13687
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910624_109_141_1
-      url: https://www.nb.no/items/d45bd3aaffddb196bc1be61d91f13687?page=15
-      issued: 1991-06-24
-      page: "16"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - match_report
-        - fixture_list
-        - results_board
-        - unknown
-      fieldsAdded:
-        - attendance
-        - referee
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-06-26-aalesunds-fk-molde-fk
-    date: 1991-06-26
-    season: 1991
-    opponent: Molde FK
-    opponentClubId: molde-fk
-    competition: nm
-    homeAway: home
-    score: 1-2
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 43c0db7a1889bc8f761b011049b81a65
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910627_109_144_1
-      url: https://www.nb.no/items/43c0db7a1889bc8f761b011049b81a65?page=0
-      issued: 1991-06-27
-      page: "1"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres:
-        - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-07-14-aalesunds-fk-frigg
-    date: 1991-07-14
-    season: 1991
-    opponent: Frigg
-    opponentClubId: frigg
-    competition: forstedivisjon
-    homeAway: home
-    score: 1-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: true
-    attendance: true
-    referee: true
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 557dc50bb5ec52c8ba815d5e5d7f8af6
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910715_109_159_1
-      url: https://www.nb.no/items/557dc50bb5ec52c8ba815d5e5d7f8af6?page=10
-      issued: 1991-07-15
-      page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - unknown
-        - match_report
-        - fixture_list
-        - standings
-      fieldsAdded:
-        - attendance
-        - referee
-        - venueId
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-07-21-djerv-1919-aalesunds-fk
-    date: 1991-07-21
-    season: 1991
-    opponent: Djerv 1919
-    opponentClubId: djerv-1919
-    competition: forstedivisjon
-    homeAway: away
-    score: 0-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: ab373771a00a0c4321394c0d3d77a837
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910722_109_165_1
-      url: https://www.nb.no/items/ab373771a00a0c4321394c0d3d77a837?page=10
-      issued: 1991-07-22
-      page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - unknown
-        - fixture_list
-        - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-07-28-bryne-aalesunds-fk
-    date: 1991-07-28
-    season: 1991
-    opponent: Bryne
-    opponentClubId: bryne
-    competition: forstedivisjon
-    homeAway: away
-    score: 2-0
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: medium
-      canonicalLinked: true
-      issueId: 239523a2eaf4bc7e99a09ca2f3f58bee
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910730_109_171_1
-      url: https://www.nb.no/items/239523a2eaf4bc7e99a09ca2f3f58bee?page=17
-      issued: 1991-07-30
-      page: "18"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres:
-        - fixture_list
-        - match_report
-        - unknown
-        - results_board
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-08-04-aalesunds-fk-hodd
-    date: 1991-08-04
-    season: 1991
-    opponent: Hødd
-    opponentClubId: hodd
-    competition: forstedivisjon
-    homeAway: home
-    score: 1-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: true
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: a61171a1e8673ffe3a3fd247f334b1c2
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910805_109_177_1
-      url: https://www.nb.no/items/a61171a1e8673ffe3a3fd247f334b1c2?page=10
-      issued: 1991-08-05
-      page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - match_report
-        - results_board
-        - fixture_list
-        - result_note
-      fieldsAdded:
-        - attendance
-        - referee
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-08-10-fana-aalesunds-fk
-    date: 1991-08-10
-    season: 1991
-    opponent: Fana
-    opponentClubId: fana
-    competition: forstedivisjon
-    homeAway: away
-    score: 2-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: medium
-      canonicalLinked: true
-      issueId: 58421ec24fa3ea7fbba80ea1fb7d369b
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910810_109_182_1
-      url: https://www.nb.no/items/58421ec24fa3ea7fbba80ea1fb7d369b?page=17
-      issued: 1991-08-10
-      page: "18"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - preview
-        - fixture_list
-        - unknown
-        - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-08-18-aalesunds-fk-valerenga
-    date: 1991-08-18
-    season: 1991
-    opponent: Vålerenga
-    opponentClubId: valerenga
-    competition: forstedivisjon
-    homeAway: home
-    score: 3-1
-    hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: weak_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: medium
-      canonicalLinked: true
-      issueId: 0d1596d310482eb32fb84c7e74e26145
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910819_109_189_1
-      url: https://www.nb.no/items/0d1596d310482eb32fb84c7e74e26145?page=0
-      issued: 1991-08-19
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres:
-        - fixture_list
-        - results_board
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-08-25-mjondalen-aalesunds-fk
-    date: 1991-08-25
-    season: 1991
-    opponent: Mjøndalen
-    opponentClubId: mjondalen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: true
-    referee: false
-    halfTimeScore: true
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 333dcae56f35d19a5a1793e6a45d3cb1
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910826_109_195_1
-      url: https://www.nb.no/items/333dcae56f35d19a5a1793e6a45d3cb1?page=10
-      issued: 1991-08-26
-      page: "11"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - fixture_list
-        - match_report
-      fieldsAdded:
-        - attendance
-        - home.halfTimeScore
-        - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1991-09-01-aalesunds-fk-haugar
-    date: 1991-09-01
-    season: 1991
-    opponent: Haugar
-    opponentClubId: haugar
-    competition: forstedivisjon
-    homeAway: home
-    score: 3-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
-      canonicalLinked: true
-      issueId: 5182d3581d1ce171efcad31149ff2062
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910902_109_201_1
-      url: https://www.nb.no/items/5182d3581d1ce171efcad31149ff2062?page=14
-      issued: 1991-09-02
-      page: "15"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres:
-        - match_report
-        - fixture_list
-        - results_board
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      conflict:
-        field: score
-        canonical: 3-1
-        newspaper: 1-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
-  - matchId: 1991-09-08-kfk-aalesunds-fk
-    date: 1991-09-08
-    season: 1991
-    opponent: Kristiansund Fotballklubb
-    opponentClubId: kfk
-    competition: forstedivisjon
-    homeAway: away
-    score: 2-1
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
@@ -35280,8 +34677,659 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 14e00c4b6f4d51a2b553c1979c98d13e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910613_109_132_1
+      url: https://www.nb.no/items/14e00c4b6f4d51a2b553c1979c98d13e?page=18
+      issued: 1991-06-13
+      page: "19"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-06-13, side 19, bekrefter Volda–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-06-16-aalesunds-fk-surnadal
+    date: 1991-06-16
+    season: 1991
+    opponent: Surnadal
+    opponentClubId: surnadal
+    competition: forstedivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 29d74956c8ba4512212db30f22c17e48
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910617_109_135_1
+      url: https://www.nb.no/items/29d74956c8ba4512212db30f22c17e48?page=12
+      issued: 1991-06-17
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - venueId
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-06-17, side 13, bekrefter Aalesunds FK–Surnadal 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-06-23-strommen-aalesunds-fk
+    date: 1991-06-23
+    season: 1991
+    opponent: Strømmen
+    opponentClubId: strommen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: false
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d45bd3aaffddb196bc1be61d91f13687
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910624_109_141_1
+      url: https://www.nb.no/items/d45bd3aaffddb196bc1be61d91f13687?page=15
+      issued: 1991-06-24
+      page: "16"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - referee
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - lineups.away
+      newPlayers: 13
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-06-24, side 16, bekrefter Strømmen–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-06-26-aalesunds-fk-molde-fk
+    date: 1991-06-26
+    season: 1991
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: nm
+    homeAway: home
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 43c0db7a1889bc8f761b011049b81a65
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910627_109_144_1
+      url: https://www.nb.no/items/43c0db7a1889bc8f761b011049b81a65?page=20
+      issued: 1991-06-27
+      page: "21"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 24
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-06-27, side 21, bekrefter Aalesunds FK–Molde FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-07-14-aalesunds-fk-frigg
+    date: 1991-07-14
+    season: 1991
+    opponent: Frigg
+    opponentClubId: frigg
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 557dc50bb5ec52c8ba815d5e5d7f8af6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910715_109_159_1
+      url: https://www.nb.no/items/557dc50bb5ec52c8ba815d5e5d7f8af6?page=10
+      issued: 1991-07-15
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - referee
+        - venueId
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-07-15, side 11, bekrefter Aalesunds FK–Frigg 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-07-21-djerv-1919-aalesunds-fk
+    date: 1991-07-21
+    season: 1991
+    opponent: Djerv 1919
+    opponentClubId: djerv-1919
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ab373771a00a0c4321394c0d3d77a837
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910722_109_165_1
+      url: https://www.nb.no/items/ab373771a00a0c4321394c0d3d77a837?page=10
+      issued: 1991-07-22
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-07-22, side 11, bekrefter Djerv 1919–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-07-28-bryne-aalesunds-fk
+    date: 1991-07-28
+    season: 1991
+    opponent: Bryne
+    opponentClubId: bryne
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e3113232d7a5a9fddfad3b051784ccfd
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910729_109_171_1
+      url: https://www.nb.no/items/e3113232d7a5a9fddfad3b051784ccfd?page=10
+      issued: 1991-07-29
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-07-29, side 11, bekrefter Bryne–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-08-04-aalesunds-fk-hodd
+    date: 1991-08-04
+    season: 1991
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a61171a1e8673ffe3a3fd247f334b1c2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910805_109_177_1
+      url: https://www.nb.no/items/a61171a1e8673ffe3a3fd247f334b1c2?page=10
+      issued: 1991-08-05
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - referee
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 25
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-08-05, side 11, bekrefter Aalesunds FK–Hødd 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-08-10-fana-aalesunds-fk
+    date: 1991-08-10
+    season: 1991
+    opponent: Fana
+    opponentClubId: fana
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: eabfebbfe35264648f2bce62083282e5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910812_109_183_1
+      url: https://www.nb.no/items/eabfebbfe35264648f2bce62083282e5?page=14
+      issued: 1991-08-12
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-08-12, side 15, bekrefter Fana–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-08-18-aalesunds-fk-valerenga
+    date: 1991-08-18
+    season: 1991
+    opponent: Vålerenga
+    opponentClubId: valerenga
+    competition: forstedivisjon
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0d1596d310482eb32fb84c7e74e26145
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910819_109_189_1
+      url: https://www.nb.no/items/0d1596d310482eb32fb84c7e74e26145?page=10
+      issued: 1991-08-19
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-08-19, side 11, bekrefter Aalesunds FK–Vålerenga 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-08-25-mjondalen-aalesunds-fk
+    date: 1991-08-25
+    season: 1991
+    opponent: Mjøndalen
+    opponentClubId: mjondalen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 333dcae56f35d19a5a1793e6a45d3cb1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910826_109_195_1
+      url: https://www.nb.no/items/333dcae56f35d19a5a1793e6a45d3cb1?page=10
+      issued: 1991-08-26
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-08-26, side 11, bekrefter Mjøndalen–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-09-01-aalesunds-fk-haugar
+    date: 1991-09-01
+    season: 1991
+    opponent: Haugar
+    opponentClubId: haugar
+    competition: forstedivisjon
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 5182d3581d1ce171efcad31149ff2062
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910902_109_201_1
+      url: https://www.nb.no/items/5182d3581d1ce171efcad31149ff2062?page=14
+      issued: 1991-09-02
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1991-09-02, side 15, bekrefter Aalesunds FK–Haugar 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1991-09-08-kfk-aalesunds-fk
+    date: 1991-09-08
+    season: 1991
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: cd90c98e69c5b08e2d4ad22de343b0a2
@@ -35289,19 +35337,19 @@ entries:
       url: https://www.nb.no/items/cd90c98e69c5b08e2d4ad22de343b0a2?page=12
       issued: 1991-09-09
       page: "13"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
+      fieldsAdded:
+        - lineups.away
+      newPlayers: 13
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-09-09, side 13, bekrefter Kristiansund Fotballklubb–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-09-15-aalesunds-fk-strommen
     date: 1991-09-15
     season: 1991
@@ -35314,44 +35362,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 9ceca56f58530b22310294929f0fa5dd
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910916_109_213_1
-      url: https://www.nb.no/items/9ceca56f58530b22310294929f0fa5dd?page=0
+      url: https://www.nb.no/items/9ceca56f58530b22310294929f0fa5dd?page=12
       issued: 1991-09-16
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-09-16, side 13, bekrefter Aalesunds FK–Strømmen 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-09-22-surnadal-aalesunds-fk
     date: 1991-09-22
     season: 1991
@@ -35364,11 +35417,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: false
     attendance: true
@@ -35378,34 +35431,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c13435da4440b05c643921463bc2588e
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910923_109_219_1
       url: https://www.nb.no/items/c13435da4440b05c643921463bc2588e?page=14
       issued: 1991-09-23
       page: "15"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - standings
       fieldsAdded:
         - attendance
         - referee
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-09-23, side 15, bekrefter Surnadal–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-09-29-aalesunds-fk-djerv-1919
     date: 1991-09-29
     season: 1991
@@ -35418,48 +35470,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 758146ae28c4526136c14ece6b2cc9e6
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19910930_109_225_1
       url: https://www.nb.no/items/758146ae28c4526136c14ece6b2cc9e6?page=12
       issued: 1991-09-30
       page: "13"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-09-30, side 13, bekrefter Aalesunds FK–Djerv 1919 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-10-06-frigg-aalesunds-fk
     date: 1991-10-06
     season: 1991
@@ -35472,46 +35524,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 23c7ec674bf85a0d584f96ecbc53bfa5
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19911007_109_231_1
       url: https://www.nb.no/items/23c7ec674bf85a0d584f96ecbc53bfa5?page=13
       issued: 1991-10-07
       page: "14"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - result_note
         - match_report
-        - fixture_list
-        - unknown
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1991-10-07, side 14, bekrefter Frigg–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-04-26-stjordals-blink-aalesunds-fk
     date: 1992-04-26
     season: 1992

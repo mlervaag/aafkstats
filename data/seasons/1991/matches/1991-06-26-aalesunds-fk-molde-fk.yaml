@@ -10,16 +10,75 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1884
+referee: Kjell Ahlseth
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Adrian Pennock
+  - minute: 24
+    type: goal
+    team: away
+    player: Petter Belsvik
+  - minute: 64
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 80
+    type: substitution
+    team: home
+    player: Tor Ola Pracy
+    playerOff: Frode Myklebust
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Helge Bortne
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Jon Harjo
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Arnt Vidar Fiskerstrand
+      - Frode Myklebust
+      - Einar Arne Roth
+    subs:
+      - Flemming Dyrkorn
+      - Tor Ola Pracy
+  away:
+    starters:
+      - Morten Bakke
+      - Geir Sperre
+      - Adrian Pennock
+      - Ulrich Møller
+      - Sindre Rekdal
+      - Bjørn Nilsen
+      - Jan Erlend Kruse
+      - Morten Kristiansen
+      - Øyvind Leonhardsen
+      - Petter Belsvik
+      - Øystein Neerland
+    subs: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/43c0db7a1889bc8f761b011049b81a65?page=0
+    date: 1991-06-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/43c0db7a1889bc8f761b011049b81a65?page=20
     date: 1991-06-27
 providers:
   - providerId: rsssf
@@ -39,19 +98,37 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1991-cup-1991-06-26-aalesunds-fk-molde
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/43c0db7a1889bc8f761b011049b81a65?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1991-06-27, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1991
     page: "20"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19910627-43c0db7a1889bc8f761b011049b81a65
     page: "1"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1991-cup-1991-06-26-aalesunds-fk-molde
+manual: []

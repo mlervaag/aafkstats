@@ -15,11 +15,54 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 405
+referee: Erling Haugen
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Atle Nesheim
+  - minute: 51
+    type: goal
+    team: away
+    player: Eivind Syversen
+  - minute: 69
+    type: goal
+    team: away
+    player: Frode Myklebust
+  - minute: 70
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Dag Petter Breivik
+  - minute: 80
+    type: penalty_goal
+    team: home
+    player: Helge Bjønsaas
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Jon Harjo
+      - Dag Petter Breivik
+      - Frode Myklebust
+      - Flemming Dyrkorn
+    subs:
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/600ac355dc22f62a0759c9ab01c3edd0?page=15
+    date: 1991-06-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/600ac355dc22f62a0759c9ab01c3edd0?page=12
     date: 1991-06-03
 providers:
   - providerId: fotball-no
@@ -44,13 +87,15 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99031"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/600ac355dc22f62a0759c9ab01c3edd0?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1991-06-03, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910603-600ac355dc22f62a0759c9ab01c3edd0
     page: "16"
@@ -61,5 +106,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 405
-venueId: haugesund-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99031"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
