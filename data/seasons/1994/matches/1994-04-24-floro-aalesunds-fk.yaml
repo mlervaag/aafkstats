@@ -27,9 +27,44 @@ events:
     type: goal
     team: home
     player: Steinar Hopen
+lineups:
+  home:
+    starters:
+      - Bjørn Henrik Knapstad
+      - Hans Erik Hansen
+      - Dag Rune Nygård
+      - Edvin Førde
+      - Per Øyvind Helle
+      - Arve Sunnarvik
+      - Øyvind Rotnes
+      - Terje Rognsø
+      - Steinar Hopen
+      - Kjell Gunnar Ildhusøy
+      - Bengt Solheim Olsen
+    subs:
+      - Arne Petter Grindheim
+      - Frode Nybø
+  away:
+    starters:
+      - Sverre Engeskar
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Rolf Solnørdal
+      - Christian Busæt
+      - Jan Ove Lange
+      - Kai Birger Myrold
+      - Arnt Vidar Fiskerstrand
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Lennart Clausen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e4055fae3cf9c6e3bc0af6ba3f6d7425?page=14
+    date: 1994-04-25
+  - publisher: Firda
+    url: https://www.nb.no/items/fd6cc9570c3c2a8fbdadc4ab8d733ed8?page=14
     date: 1994-04-25
 providers:
   - providerId: rsssf
@@ -54,6 +89,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-04-25, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fd6cc9570c3c2a8fbdadc4ab8d733ed8?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Firda 1994-04-25, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

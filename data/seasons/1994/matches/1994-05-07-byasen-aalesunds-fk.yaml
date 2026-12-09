@@ -16,6 +16,7 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
+attendance: 50
 referee: Thorbjørn Aass
 events:
   - minute: 9
@@ -26,9 +27,27 @@ events:
     type: goal
     team: home
     player: Arve Svorkmo
+lineups:
+  home:
+    starters:
+      - Espen Juel
+      - Trond Nisja
+      - Jørn Stave
+      - Dag Christian Sørum
+      - Knut Kløvvik
+      - Rune Ydstie
+      - Tom Erik Sørum
+      - Ketil Eggan
+      - John Terje Heimstad
+      - Arve Svorkmo
+      - Arild Brovold
+    subs: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9c147b64556d8d8df7080f5c580ee6ec?page=16
+    date: 1994-05-09
+  - publisher: Avisa Trondheim
+    url: https://www.nb.no/items/5ab50af116f04e38f196067d8d370e63?page=18
     date: 1994-05-09
 providers:
   - providerId: rsssf
@@ -53,6 +72,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-05-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5ab50af116f04e38f196067d8d370e63?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Avisa Trondheim 1994-05-09, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -1,7 +1,7 @@
 id: 1994-10-01-aalesunds-fk-sunndal
 date: 1994-10-01
 dateConfidence: exact
-kickoff: "15:00"
+kickoff: 15:00
 status: played
 competition:
   id: andredivisjon
@@ -45,9 +45,29 @@ events:
     type: goal
     team: home
     player: Christian Busæt
+lineups:
+  away:
+    starters:
+      - Harald Johnsen
+      - Runar Sørvik
+      - Espen Bolstad
+      - Sigbjørn Svisdal
+      - Eddy Monsøy
+      - Pål Innvik
+      - Harald Ottem
+      - Rune Volden
+      - Geir Bråthen
+      - Øyvind Bråthen
+      - Per Egil Reiten
+    subs:
+      - Johnny Lunde
+      - Ståle Rønningen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b9a97c589e007a5f2005d41ba3356bf2?page=14
+    date: 1994-10-03
+  - publisher: Driva
+    url: https://www.nb.no/items/153523ca1c3141423a628c98b5e09dee?page=15
     date: 1994-10-03
 providers:
   - providerId: rsssf
@@ -80,6 +100,13 @@ providers:
     fields:
       - kickoff
     note: Lest i faksimile av Sunnmørsposten lørdag 1.10.1994 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp «AAFK-SUNNDAL» på Kråmyra «i dag lørdag» kl. 15.00. Referatet 3. oktober bekrefter kampen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/153523ca1c3141423a628c98b5e09dee?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Driva 1994-10-03, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

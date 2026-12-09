@@ -1,0 +1,102 @@
+# Lesinger fra faksimilen av Møre-Nytt, kampene mellom Ørsta og AaFK i 1994.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Møre-Nytt trykker Ørstas lag med fulle navn.
+# Innbytteren står i parentes etter spilleren han erstattet. «62. min» er minuttet for
+# byttet. «52 min» uten punktum kan være både minuttet og tida på banen, og føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/more-nytt-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Møre-Nytt
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Mållista skriver fullt navn første gang og etternavnet etter det.
+  Simonnes: Jan Petter Simonnes
+  Klausen: Kristian Klausen
+  Tømmerbakk: Frode Tømmerbakk
+  Arnt Vidar Fikserstrand: Arnt Vidar Fiskerstrand
+  Jonny Vattøy: Johnny Vattøy
+readings:
+  - matchId: 1994-05-23-orsta-aalesunds-fk
+    issueId: "26890b057639f9b6666146e3a6fe0730"
+    urn: URN:NBN:no-nb_digavis_morenytt_null_null_19940525_60_59_1
+    issued: 1994-05-25
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    attendance: 789
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 3, type: goal, team: home, player: Jan Petter Simonnes }
+      - { minute: 14, type: goal, team: home, player: Simonnes }
+      - { minute: 35, type: goal, team: away, player: Arnt Vidar Fikserstrand }
+      - { minute: 88, type: goal, team: away, player: Bjarte Skuseth }
+    lineups:
+      - team: home
+        starters:
+          - Sindre Halkjelsvik
+          - Svein Åge Tømmerbakk
+          - Bjarne Austrheim
+          - Stig Osdal
+          - Arve Halkjelsvik
+          - Richard Olsen
+          - Jetmund Vartdal
+          - Jan Magne Leira
+          - Svein Erik Grevsnes
+          - Jan Petter Simonnes
+          - Frode Digernes
+        substitutes:
+          - { player: Rolf Fiksdal, replaced: Bjarne Austrheim }
+          - { player: Frode Tømmerbakk, replaced: Jan Magne Leira }
+    note: Boksen har ikke bane. Byttene er trykt «52 min» og «30 min» uten punktum og er ført uten minutt.
+  - matchId: 1994-08-21-aalesunds-fk-orsta
+    issueId: "19b69b6bbba1fd101b2be37d6d9ce9b3"
+    urn: URN:NBN:no-nb_digavis_morenytt_null_null_19940823_60_98_1
+    issued: 1994-08-23
+    page: 5
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 797
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 14, type: goal, team: away, player: Frode Tømmerbakk }
+      - { minute: 43, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 48, type: goal, team: home, player: Klausen }
+      - { minute: 53, type: goal, team: home, player: Klausen }
+      - { minute: 75, type: goal, team: away, player: Tømmerbakk }
+      - { minute: 80, type: goal, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: away, player: Frode Tømmerbakk }
+      - { type: yellow_card, team: away, player: Tore Brekke Halse }
+      - { type: yellow_card, team: home, player: Jonny Vattøy }
+      - { type: yellow_card, team: home, player: Brian Strømsholm }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters:
+          - Sindre Halkjelsvik
+          - Svein Åge Tømmerbakk
+          - Bjarne Austrheim
+          - Stig Osdal
+          - Jan Petter Simonnes
+          - Jetmund Vartdal
+          - Arve Halkjelsvik
+          - Rikken Grevsnes
+          - Tore Brekke Halse
+          - Frode Tømmerbakk
+          - Rolf Fiksdal
+        substitutes:
+          - { player: Frode Digernes, minute: 62, replaced: Rolf Fiksdal }

@@ -17,6 +17,7 @@ away:
   halfTimeScore: 1
 venueId: sande-stadion
 neutralVenue: false
+attendance: 200
 referee: Roe Vidar Lien
 events:
   - minute: 34
@@ -39,9 +40,29 @@ events:
     type: goal
     team: away
     player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Harald Johnsen
+      - Runar Sørvik
+      - Espen Bolstad
+      - Harald Ottem
+      - Eddy Monsøy
+      - Pål Innvik
+      - John Arne Hoås
+      - Rune Volden
+      - Geir Bråten
+      - Øyvind Kårvand
+      - Per Egil Reiten
+    subs:
+      - Sigbjørn Svisdal
+      - Roar Bersås
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1bc2e1fd3e84aec8a2870a90749d49be?page=16
+    date: 1994-07-04
+  - publisher: Aura Avis
+    url: https://www.nb.no/items/40315488ee407c20752eabef35337be3?page=11
     date: 1994-07-04
 providers:
   - providerId: rsssf
@@ -72,6 +93,14 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 1994-07-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40315488ee407c20752eabef35337be3?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Aura Avis 1994-07-04, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

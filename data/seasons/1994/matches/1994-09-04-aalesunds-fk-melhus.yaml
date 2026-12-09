@@ -58,10 +58,29 @@ events:
     type: goal
     team: home
     player: Kristian Klausen
+lineups:
+  away:
+    starters:
+      - John Konstad
+      - John Hokseggen
+      - Tor Arne Bjørnbeth
+      - Jan Tore Klausen
+      - Rune Langørgen
+      - Rune Dahl
+      - Stig Enlid
+      - Tore Hansen
+      - Odd Inge Olsen
+      - Tom Kjeldsberg
+      - Jørgen Kristengård
+    subs:
+      - Bård Ove Øien
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e03f17a7e872006a998086f77b10110b?page=14
     date: 1994-09-05
+  - publisher: Trønderbladet
+    url: https://www.nb.no/items/c73195934339517b7b12cff827c19f4c?page=18
+    date: 1994-09-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -87,6 +106,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-09-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c73195934339517b7b12cff827c19f4c?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Trønderbladet 1994-09-06, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
