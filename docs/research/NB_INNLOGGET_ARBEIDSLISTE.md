@@ -18,6 +18,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 1989 | Sunnmørsposten | 22 av 22 | |
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
+| 1997 | Sunnmørsposten | 27 av 27 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -360,6 +361,40 @@ som i 1989.
   Wirum, slik arkivet har ham fra 1991.
 - Trykt form som er beholdt: dommerklubben «Malmefjorden» for Arild Ødegård.
 
+### 1997
+
+Alle 27 kampene i 1. divisjon og NM er lest. Faktaboksen står ved referatet og gir resultat
+og pause, bane, tilskuere, målrekka med minutt, dommer med klubb og kortene uten minutt. AaFKs
+lag står i spillerbørsen, med innbytterne i parentes under spilleren de erstattet. Mot Hødd
+har begge lagene egen børs. Mot de andre lagene står bare AaFKs lag.
+
+- `1997-08-10-aalesunds-fk-moss`: Sunnmørsposten har Anders Kiels mål i 86. minutt, Moss Avis
+  samme dag i 85., som arkivet. Mål og kort er holdt tilbake, og arkivets målrekke står. Boksen
+  gir Kai Birger Myrold både gult og rødt kort uten å si om det røde kom på to gule. Moss Avis
+  skriver «Kenneth Løvlien», Sunnmørsposten «Løvlie».
+- `1997-10-05-hamarkameratene-aalesunds-fk`: Sunnmørsposten har 2–1 i 34. og 3–1 i 61. minutt,
+  Hamar Arbeiderblad samme dag 36. og 59. Dagsavisen har bare resultatlista. Mål og kort er
+  holdt tilbake, så kampen har ingen målrekke. Hamar Dagblad og Østlandets Blad samme dag er
+  åpne og kan avgjøre. Ham-Kams lag står ikke i Sunnmørsposten, men i Hamar Arbeiderblad.
+- `1997-08-17-bryne-aalesunds-fk` og `1997-10-05-hamarkameratene-aalesunds-fk`:
+  Sunnmørsposten nevner ikke dagen. Jærbladet 18. august har «Bryne stadion 17.8.» og målet i
+  65. minutt, som Sunnmørsposten. Arbeiderbladet (NTB) har 64. Hamar Arbeiderblad sier «i går»
+  i mandagsavisa 6. oktober. Begge datoene står.
+- `1997-05-21-aalesunds-fk-volda` (NM): boksen har «ca. 150» tilskuere og ikke laget.
+- `1997-05-19-odds-ballklubb-aalesunds-fk`: boksen har ikke tilskuertall.
+- Seksten innbyttere i tolv kamper står på egen rad med minutt, uten parentes, eller to i samme
+  parentes. Da er det uklart hvem de erstattet, og bare minuttet er ført.
+- Navn: «Arnt V. Fiskerstrand» er ført som Arnt Vidar Fiskerstrand, «Hermann Ekeberg» som
+  Herman Ekeberg og «Ole Herman Gjerskaug» som Ole Hermann Gjerskaug. Børsen mot Ham-Kam har
+  «Frank Mathisen» og «Kai Birger Myrvold», som er ført som Frank Mathiesen og Kai Birger
+  Myrold. Hødd-børsen har «Jan E. Tryggestad» og «Tarje N. Jacobsen», som er ført med fulle
+  navn, slik arkivet har dem fra 2001. Dommeren «Kjell Ahlseth» i én boks er ført som Kjell
+  Alseth, slik avisa skriver ellers.
+- Usikkert navn: Starts målscorer er trykt «Terje Leonhardsen». Arkivet har «Terje
+  Leonardsen» i Start–AaFK 2001. Navnet er ført som trykt.
+- Trykt form som er beholdt: dommeren «Erik Sannerholt» (arkivet har «Erik R. Sannerholt» i
+  2001) og «Sven Kjellbrot» (arkivet har «Sven Kjellbrott» i 1986).
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -495,7 +530,8 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   «Voldsløkka matchbane» (Skeid) til, og fra 1989 «Stord stadion», «Varden kunstgress»
   (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
   (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
-  «Gressbanen» (KFK) til.
+  «Gressbanen» (KFK) til. Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
+  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -546,7 +582,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990, 1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

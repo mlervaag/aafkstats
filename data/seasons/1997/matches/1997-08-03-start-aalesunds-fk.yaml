@@ -10,14 +10,55 @@ competition:
 home:
   clubId: start
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1471
+referee: Espen Berntsen
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Herman Ekeberg
+  - minute: 7
+    type: substitution
+    team: away
+    player: Kristian Klausen
+    playerOff: Dag Petter Breivik
+  - minute: 45
+    type: goal
+    team: home
+    player: Terje Leonhardsen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Kai Birger Myrold
+    playerOff: Arnt Vidar Fiskerstrand
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Pål Stadsnes
+      - Johnny Vattøy
+      - Kenneth Ove Sunde
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Erling Ytterland
+    subs:
+      - Kai Birger Myrold
+      - Kristian Klausen
+      - John Arne Riise
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d97e67fa3bee78a85fd59153ef444351?page=16
+    date: 1997-08-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1997/First.html
@@ -35,14 +76,26 @@ providers:
     url: https://www.nb.no/items/d04279bb4f14683a3f6ad8caa859b69c?page=22
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d97e67fa3bee78a85fd59153ef444351?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1997-08-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19970801-d04279bb4f14683a3f6ad8caa859b69c
+    page: "23"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1997-first-1997-08-03-start-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmorsposten-19970801-d04279bb4f14683a3f6ad8caa859b69c
-    page: "23"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

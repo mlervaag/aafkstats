@@ -15,8 +15,56 @@ away:
   clubId: valerenga
   score: 2
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1321
+referee: Terje Berentsen
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Bjørn Tore Hansen
+  - minute: 58
+    type: penalty_goal
+    team: away
+    player: Dag Riisnæs
+  - minute: 71
+    type: goal
+    team: away
+    player: Espen Haug
+  - minute: 78
+    type: substitution
+    team: home
+    player: Erik Birkevold
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 79
+    type: substitution
+    team: home
+    player: Kristian Klausen
+    playerOff: Johnny Vattøy
+  - minute: 84
+    type: substitution
+    team: home
+    player: John Arne Riise
+    playerOff: Trond Olsen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Christian Busæt
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Trond Olsen
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Johnny Vattøy
+      - Bjørn Tore Hansen
+      - Kenneth Ove Sunde
+    subs:
+      - John Arne Riise
+      - Erik Birkevold
+      - Kristian Klausen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1bf82caaac45a9d3e3726c885b39fe01?page=16
@@ -43,12 +91,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-06-01-aalesunds-fk-valerenga
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1bf82caaac45a9d3e3726c885b39fe01?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1997-06-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970602-1bf82caaac45a9d3e3726c885b39fe01
     page: "17"
@@ -59,5 +109,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1321
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-06-01-aalesunds-fk-valerenga
+manual: []

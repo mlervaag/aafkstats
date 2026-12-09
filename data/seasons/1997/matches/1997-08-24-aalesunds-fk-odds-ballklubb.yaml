@@ -15,8 +15,51 @@ away:
   clubId: odds-ballklubb
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 799
+referee: Steinar Sætra-Pedersen
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 64
+    type: substitution
+    team: home
+    player: Kai Birger Myrold
+    playerOff: Ole Hermann Gjerskaug
+  - minute: 77
+    type: substitution
+    team: home
+    player: Petter Hagen
+    playerOff: Christian Busæt
+  - minute: 78
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 84
+    type: goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Ole Hermann Gjerskaug
+      - Glenn Hartmann
+      - Johnny Vattøy
+      - Erling Ytterland
+      - Pål Stadsnes
+    subs:
+      - Petter Hagen
+      - Kai Birger Myrold
+      - Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/62cdf137db0909ffd2f27a1dff4b442c?page=16
@@ -42,12 +85,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-08-24-aalesunds-fk-odds-ballklubb
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62cdf137db0909ffd2f27a1dff4b442c?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1997-08-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970825-62cdf137db0909ffd2f27a1dff4b442c
     page: "17"
@@ -57,4 +103,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 799
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-08-24-aalesunds-fk-odds-ballklubb
+manual: []

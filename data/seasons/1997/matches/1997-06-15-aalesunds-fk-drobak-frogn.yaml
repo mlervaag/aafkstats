@@ -10,16 +10,61 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: drobak-frogn
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 434
+referee: Kjell Alseth
+events:
+  - minute: 68
+    type: goal
+    team: home
+    player: Bjørn Tore Hansen
+  - minute: 73
+    type: substitution
+    team: home
+    player: John Arne Riise
+    playerOff: Dag Petter Breivik
+  - minute: 76
+    type: goal
+    team: home
+    player: John Arne Riise
+  - minute: 83
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 85
+    type: substitution
+    team: home
+    player: Amund Skiri
+    playerOff: Brian Strømsholm
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Pål Stadsnes
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Bjørn Tore Hansen
+    subs:
+      - Amund Skiri
+      - John Arne Riise
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=0
+    date: 1997-06-16
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=16
     date: 1997-06-16
 providers:
   - providerId: rsssf
@@ -39,15 +84,28 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-06-15-aalesunds-fk-drobak-frogn
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1997-06-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970616-89a5cb1437cb295d151fce643e57eb81
     page: "1"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-06-15-aalesunds-fk-drobak-frogn
+manual: []
