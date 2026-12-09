@@ -10,14 +10,35 @@ competition:
 home:
   clubId: orsta
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 789
+referee: Ola Aarheim
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Jan Petter Simonnes
+  - minute: 14
+    type: goal
+    team: home
+    player: Jan Petter Simonnes
+  - minute: 34
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+  - minute: 89
+    type: goal
+    team: away
+    player: Bjarte Skuseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2b30ee610708dc2239dc28e2f160a87a?page=19
+    date: 1994-05-24
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +52,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2b30ee610708dc2239dc28e2f160a87a?page=19
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-05-24, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

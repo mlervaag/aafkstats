@@ -10,14 +10,63 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: clausenengen
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 519
+referee: Ola Aarheim
+events:
+  - minute: 6
+    type: own_goal
+    team: home
+  - minute: 27
+    type: goal
+    team: away
+    player: Ole Gunnar Solskjær
+  - minute: 37
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 46
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 57
+    type: goal
+    team: away
+    player: Ole Gunnar Solskjær
+  - minute: 59
+    type: goal
+    team: home
+    player: Jan Ove Lange
+  - minute: 62
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 69
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 71
+    type: goal
+    team: away
+    player: Ole Gunnar Solskjær
+  - minute: 74
+    type: penalty_goal
+    team: home
+    player: Terje Halvorsen
+  - minute: 87
+    type: goal
+    team: home
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/05cdac8ad22563648611f36737779ebf?page=16
+    date: 1994-05-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +80,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/05cdac8ad22563648611f36737779ebf?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-05-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
