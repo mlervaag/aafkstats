@@ -10,14 +10,31 @@ competition:
 home:
   clubId: orkdal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 150
+referee: Jan Roger Strømsvåg
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Jon Birger Ustad
+  - minute: 37
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 89
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5bad2deefdfd4fb0da3ad2a20ca9fd20?page=16
+    date: 1994-08-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +48,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5bad2deefdfd4fb0da3ad2a20ca9fd20?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-08-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

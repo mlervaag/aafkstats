@@ -10,14 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: byasen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 725
+referee: Jan Roger Strømsvåg
+events:
+  - minute: 19
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 54
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 72
+    type: goal
+    team: away
+    player: Arve Svorkmo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/24d0f4aec755de99e9ac007132f4824c?page=18
+    date: 1994-07-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +49,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/24d0f4aec755de99e9ac007132f4824c?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-07-23, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -10,14 +10,31 @@ competition:
 home:
   clubId: langevag
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1291
+referee: Magne Tøsse
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 57
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 83
+    type: goal
+    team: home
+    player: Stian Bjørdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aa8af99b787b886d719efcc48930b0a0?page=14
+    date: 1994-08-15
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +48,17 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa8af99b787b886d719efcc48930b0a0?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-08-15, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

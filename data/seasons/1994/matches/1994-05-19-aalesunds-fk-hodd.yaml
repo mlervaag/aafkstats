@@ -10,16 +10,31 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: hodd
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 800
+referee: Ole Bjorn
+events:
+  - minute: 58
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 59
+    type: goal
+    team: away
+    player: Geir Televik
+  - minute: 100
+    type: goal
+    team: away
+    player: Tommy Sylte
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bc3a98c67088e9a143c3576ec410f0a9?page=16
@@ -45,17 +60,23 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1994-cup-1994-05-19-aalesunds-fk-hodd
-manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc3a98c67088e9a143c3576ec410f0a9?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1994-05-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1994
     page: "23"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19940520-bc3a98c67088e9a143c3576ec410f0a9
     page: "17"
@@ -64,5 +85,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 800
-referee: Ole Bjorn
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1994-cup-1994-05-19-aalesunds-fk-hodd
+manual: []
+note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.

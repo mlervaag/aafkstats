@@ -20,6 +20,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
 | 1992 | Sunnmørsposten | 24 av 24 | |
+| 1994 | Sunnmørsposten | 24 av 24 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 1998 | Sunnmørsposten | 29 av 29 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
@@ -457,6 +458,48 @@ Resultatet stemmer med tabellen (6–8–8, 31–28). Ingen kamper har målscore
 - Trykt form som er beholdt: dommer «Thorbjørn Aass» (Rosenborg). Arkivet har en Torbjørn Aas
   fra Brage i 1982, og navnene er ikke slått sammen.
 
+### 1994
+
+Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke laguttak, og
+avisa har ingen spillerbørs for AaFK. Kampene kom fra RSSSF, og datoene er holdt mot
+dagsordet i referatet, ingressen eller bildeteksten.
+
+Disse må rettes i en egen PR, med unntak først, som AaFK–Stranda fra 1990:
+
+- `1994-05-04-brattvag-aalesunds-fk` (NM): boksen trykker «2–5 e.e.o. 2–2 (1–1)», og
+  målrekka har AaFKs tre siste mål i 104., 116. og 118. minutt. Det sto altså 2–2 etter
+  ordinær tid og 0–3 i ekstraomgangene. Arkivet har 2–5 som score og ingen `extraTime`.
+- `1994-05-19-aalesunds-fk-hodd` (NM): boksen trykker 1–2 etter ekstraomganger og 1–1 etter
+  ordinær tid, med Tommy Syltes vinnermål i 100. minutt. Arkivet har 1–2 som score og
+  `extraTime` 0–0. Arkivet har også dommeren som «Ole Bjorn» fra en tidligere OCR-lesing.
+  Boksen skriver Ole Bjørn Moen, Malmefjorden, som i to seriekamper samme år.
+- `1994-07-23-aalesunds-fk-byasen`: referatet står i lørdagsavisa 23. juli og kaller kampen
+  «gårsdagens toppoppgjør», altså fredag 22. juli. Arkivet har 23. juli. Mandagsavisa
+  25. juli har bare resultatet. Datoen er ikke endret.
+
+Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1994-04-24` Florø,
+`1994-08-14` Langevåg og `1994-09-10` Kolstad. For `1994-10-01` Sunndal gir heller ikke
+referatet dagen, men en annonse i lørdagsavisa 1. oktober sier at kampen går «i dag lørdag»
+kl. 15.00. Avsparket er ført i kampfila.
+
+- `1994-05-04-brattvag-aalesunds-fk`: boksen sier «Rundt 200 tilskuere». Arkivet har 200
+  som eksakt tall fra en tidligere lesing. Tallet er ikke endret.
+- `1994-09-24-volda-aalesunds-fk` (1–12): boksen gir ikke minutt for de to siste målene, så
+  hendelsene er ikke ført. Målene står i lesefila med navn og lag i avisas rekkefølge. Mandagsavisa 3. oktober skriver at Kristian Klausen ville ha
+  selvmålet i 10. minutt godskrevet, fordi han skjøt i mål via en Volda-spiller. Lesingen
+  fører det som boksen, som selvmål uten navn.
+- Selvmål uten navn står også i AaFK–Clausenengen 1. mai (6. minutt) og Kolstad–AaFK
+  10. september (61. minutt).
+- Brente straffespark uten minutt står bare i lesingens `note`: AaFK–Hødd i NM, kort før
+  slutt på ordinær tid, og Terje Halvorsens to i AaFK–Volda 26. juni.
+- `1994-06-18-rosenborg-2-aalesunds-fk`: kampen ble flyttet fra gressbanen til grusbanen på
+  Ranheim like før avspark. Klausens røde kort står uten minutt.
+- `1994-07-17-clausenengen-aalesunds-fk`: Heiki Bakken står med både gult og rødt kort, uten
+  at boksen sier om det røde kom etter to gule.
+- Trykte former som er beholdt: dommer «Roe Vidar Lie» i AaFK–Volda 26. juni og «Roe Vidar
+  Lien» i Sunndal–AaFK 3. juli. Arkivet skriver Lien i 2000 og 2003. Magne Tøsses klubb er
+  trykt «Stordal IL» i AaFK–Ørsta og er ført som Stordal, som i de tre andre boksene.
+
 ### 1997
 
 Alle 27 kampene i 1. divisjon og NM er lest. Faktaboksen står ved referatet og gir resultat
@@ -660,11 +703,13 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
   (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
   «Gressbanen» (KFK) til. Fra 1991 kom «Volda stadion», «Fana stadion», «Nedre Eiker stadion»
-  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til. Fra 1997 kom
-  «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark» (Runar), «Harstad stadion» og «Seiersten
-  stadion» (Drøbak/Frogn) til, og fra 1998 «Ullernbanen» (Ullern, og Stabæk i NM), «Grefsen
-  stadion» (Kjelsås), «Voldsløkka» (Skeid), «Dalgård Gressbane» (Byåsen), «Odd Stadion» og
-  «Dalemyra stadion» (Velledalen/Ringen).
+  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til, og fra 1994
+  «Florø stadion», «Strindheim kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane»
+  (Rosenborg 2), «Langevåg stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane»
+  (Kolstad). Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
+  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til, og fra 1998 «Ullernbanen»
+  (Ullern, og Stabæk i NM), «Grefsen stadion» (Kjelsås), «Voldsløkka» (Skeid), «Dalgård Gressbane»
+  (Byåsen), «Odd Stadion» og «Dalemyra stadion» (Velledalen/Ringen).
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -715,7 +760,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1997–1998 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1997–1998 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
