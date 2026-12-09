@@ -20,6 +20,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
 | 1997 | Sunnmørsposten | 27 av 27 | |
+| 1998 | Sunnmørsposten | 29 av 29 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -457,6 +458,39 @@ har begge lagene egen børs. Mot de andre lagene står bare AaFKs lag.
 - Trykt form som er beholdt: dommeren «Erik Sannerholt» (arkivet har «Erik R. Sannerholt» i
   2001) og «Sven Kjellbrot» (arkivet har «Sven Kjellbrott» i 1986).
 
+### 1998
+
+Alle 29 kampene i 1. divisjon og NM er lest. Boksen og børsen er som i 1997. Fra høsten
+skriver flere børser spilletid i stedet for innbyttingsminutt («i 21 min.»). Da er det ført hvem
+som gikk ut, men ikke minuttet. Ingen mål mangler minutt. Sesongen stemmer med tabellen:
+10 seire, 4 uavgjorte og 12 tap, 26–41 og 34 poeng.
+
+- `1998-05-13-aalesunds-fk-clausenengen` (NM): Sunnmørsposten har 2–0 i 14. og 4–1 i 78.
+  minutt, Tidens Krav samme dag 13. og 77. Målscorerne er de samme. Mål og kort er holdt
+  tilbake, og arkivets målrekke fra Tidens Krav står. AaFKs tre bytter med minutt er ført for
+  hånd fra børsen, fordi kommandoen ikke fører hendelser inn i en kamp som har hendelser.
+- `1998-10-03-byasen-aalesunds-fk`: arkivet har dommeren bare som «Stig Arne». Boksen har «Stig
+  Arne Sørensen, Ulfstind». Feltet er ikke rettet. Kampen ble spilt lørdag, som avisa sier.
+- `1998-05-28-ullern-aalesunds-fk`: referatet nevner ikke dagen. Kjelsås–Skeid fra samme runde
+  står som torsdagskamp på samme side, og resultatlista fører de to kampene sammen. Datoen står.
+- `1998-06-04-stabaek-aalesunds-fk` (NM): dommeren Jon E. Skjervold, Fet, ble byttet ut med Erik
+  Ræstad, Molde, fra 38. minutt. Arkivet har Skjervold. Boksen har banen «Ullernbanen».
+- `1998-06-14-kjelsas-aalesunds-fk`: boksen merker ikke straffe, men referatet sier at Ytterlands
+  mål i 60. minutt kom på straffespark. Det er ført som straffemål.
+- `1998-04-22-velledalen-ringen-aalesunds-fk` (NM): boksen har ikke tilskuertall eller lag.
+- `1998-05-21-eik-tonsberg-aalesunds-fk`: boksen har ikke pausestilling.
+- Ti innbyttere i åtte kamper står på egen rad med minutt, uten parentes. Da er det uklart hvem
+  de erstattet, og bare minuttet er ført. Ti innbyttere i fem kamper står med spilletid.
+- Navn: «Arnt V. Fiskerstrand», «Hermann Ekeberg» og «Frank Mathisen» er ført som i 1997.
+  «Kenneth Sunde», «Christian Buset», «Ola Svenson», «Ola Svendsson» og «Bjørn Brundgot» er
+  ført som Kenneth Ove Sunde, Christian Busæt, Ola Svensson og Bjørn Brungot, slik børsene
+  skriver ellers. Reservekeeperen «Rune Alnes Dyb» er ført som Rune Dyb, slik børsen mot Start
+  1997 skriver ham.
+- Dommere: «Børje Kristensen» er ført som Børre Kristensen, «Ivar A. Fredriksen» som Ivar A.
+  Eriksen og «Stig-Rune Krokdal» som Stig Rune Krokdal, slik arkivet og de andre boksene har dem.
+- `data/seasons/1998/season.yaml` har `competitionId: nm` og `relegated: false`, men 1998 var
+  en sesong i 1. divisjon, og tabellen har AaFK som nedrykket. Fila er ikke rettet.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -593,9 +627,11 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
   (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
   «Gressbanen» (KFK) til. Fra 1991 kom «Volda stadion», «Fana stadion», «Nedre Eiker stadion»
-  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til.
-  «Gressbanen» (KFK) til. Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
-  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til.
+  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til. Fra 1997 kom
+  «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark» (Runar), «Harstad stadion» og «Seiersten
+  stadion» (Drøbak/Frogn) til, og fra 1998 «Ullernbanen» (Ullern, og Stabæk i NM), «Grefsen
+  stadion» (Kjelsås), «Voldsløkka» (Skeid), «Dalgård Gressbane» (Byåsen), «Odd Stadion» og
+  «Dalemyra stadion» (Velledalen/Ringen).
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -647,7 +683,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1991 og 2000–2009 er lest. Køen i
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990, 1997, 1998 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
