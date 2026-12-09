@@ -9,14 +9,14 @@ competition:
   round: 1
 home:
   clubId: hodd
-  score: 2
+  score: 0
   halfTimeScore: null
 away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
 extraTime:
-  home: 0
+  home: 2
   away: 0
 neutralVenue: false
 attendance: 420
@@ -64,6 +64,8 @@ providers:
       - referee
       - events
       - externalReports
+      - home.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 1999-05-06, side 28, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
@@ -80,9 +82,39 @@ sources:
       - home.score
       - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 2–0 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 6. mai 1999, side 28, lest i faksimile. Boksen gir «2–0 EEO (0–0 ord. tid)».
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime. Boksen gir 0–0 etter ordinær tid, og begge målene kom i 105. og 107. minutt.
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 6. mai 1999, side 28, lest i faksimile. Selvmålet i 105. og Georg Aursnes' mål i 107. minutt.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Boksen gir 0–0 etter ordinær tid og 2–0 etter ekstraomganger, så Hødd vant ekstraomgangene 2–0.
+    locked: false
 tags: []
 aliases:
   rsssf: 1999-cup-1999-05-05-hodd-aalesunds-fk
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: Avgjort etter ekstraomganger. Stillingen var 0–0 etter ordinær tid, og Hødd vant ekstraomgangene 2–0 på et selvmål i 105. og Georg Aursnes' mål i 107. minutt, etter faktaboksen i Sunnmørsposten 6. mai 1999.
