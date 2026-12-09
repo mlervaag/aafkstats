@@ -460,8 +460,8 @@ Nasjonalbiblioteket.
 | 1955-05-19 | AaFK–Sykkylven | 3–0 | «på Aksla stadion i går» | SMP fredag 20.5.1955 s. 2 | #392 |
 | 1955-08-20 | Langevåg–AaFK | 3–1 | «lørdagens serieoppgjør» | SMP 22.8.1955 s. 2 | #392 |
 | 1955-08-28 | Hødd–AaFK | 4–0 | «i Ulsteinvik i går» | SMP 29.8.1955 s. 2 | #392 |
-| 1956-08-03 | AaFK–Rollon | 0–0 | «på Aksla stadion i går» | SMP lørdag 4.8.1956 s. 5 | #PR1956 |
-| 1956-08-26 | Hødd–AaFK | 6–1 | «på Høddvoll i går» | SMP 27.8.1956 s. 2 og TK 27.8.1956 s. 2 | #PR1956 |
+| 1956-08-03 | AaFK–Rollon | 0–0 | «på Aksla stadion i går» | SMP lørdag 4.8.1956 s. 5 | #395 |
+| 1956-08-26 | Hødd–AaFK | 6–1 | «på Høddvoll i går» | SMP 27.8.1956 s. 2 og TK 27.8.1956 s. 2 | #395 |
 | 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #383 |
 | 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #383 |
 | 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
