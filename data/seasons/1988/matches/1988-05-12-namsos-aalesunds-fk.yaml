@@ -1,0 +1,95 @@
+id: 1988-05-12-namsos-aalesunds-fk
+date: 1988-05-12
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: namsos
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 1103
+referee: Kåre Erlandsen
+events:
+  - minute: 42
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 65
+    type: goal
+    team: away
+    player: Arild Holm
+  - minute: 79
+    type: substitution
+    team: away
+    player: Per Arne Aase
+    playerOff: Morten Kristiansen
+  - minute: 83
+    type: penalty_goal
+    team: home
+    player: Jan Ove Gulstad
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Tore Brogstad
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Arild Holm
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+    subs:
+      - Per Arne Aase
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2c2816794db80daf4b41e1b38bc50bba?page=8
+    date: 1988-05-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fafd28bdf2429b08a45c1a6a1862689a?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten onsdag 11.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Namsos–ÅFK i 2. divisjon avdeling B «Torsdag» kl. 18.00, torsdag 12. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2c2816794db80daf4b41e1b38bc50bba?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 13.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Namsos–AaFK 1–2 sier at kampen ble spilt «i går», torsdag 12. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2c2816794db80daf4b41e1b38bc50bba?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-05-13, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

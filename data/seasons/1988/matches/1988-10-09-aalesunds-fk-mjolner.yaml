@@ -1,0 +1,93 @@
+id: 1988-10-09-aalesunds-fk-mjolner
+date: 1988-10-09
+dateConfidence: exact
+kickoff: 14:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: mjolner
+  score: 1
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 4146
+referee: Kjell Spanne
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Ivar Morten Normark
+  - minute: 46
+    type: goal
+    team: home
+    player: Morten Kristiansen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Lars Johan Bjerknes
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Axel Martinussen
+      - Tore Brogstad
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Ernie Rekdal
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs:
+      - Flemming Dyrkorn
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1963c5179f9cffcdc4261c44f24c63c1?page=8
+    date: 1988-10-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a63f89ea58aeea68687f2c45ae9653c?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 8.10.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Mjølner i 2. divisjon avdeling B «Søndag» kl. 14.00, søndag 9. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1963c5179f9cffcdc4261c44f24c63c1?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 10.10.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Mjølner 1–1 sier at kampen ble spilt «i går», søndag 9. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1963c5179f9cffcdc4261c44f24c63c1?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-10-10, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

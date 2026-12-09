@@ -19,45 +19,45 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1957
-  withSmpMention: 999
-  matchReports: 906
-  postMatchEvidence: 917
-  canonicalLinked: 940
-  ocrCorrelated: 912
-  facsimileReviewed: 610
+  canonicalMatchesInScope: 1979
+  withSmpMention: 1021
+  matchReports: 928
+  postMatchEvidence: 939
+  canonicalLinked: 962
+  ocrCorrelated: 934
+  facsimileReviewed: 632
   noOcrCandidate: 117
   notFound: 0
   pending: 898
   residualQueue: 1079
-  enrichmentComplete: 878
+  enrichmentComplete: 900
   residualNoOcrCandidate: 117
   residualConflictCandidate: 28
   residualPreviewOnly: 21
   residualFixtureOnly: 0
   residualWeakCandidate: 13
-  lineups: 1052
-  goalscorers: 1242
-  arenas: 1181
-  attendances: 1145
-  referees: 1179
-  halfTimeScores: 1452
+  lineups: 1073
+  goalscorers: 1264
+  arenas: 1195
+  attendances: 1166
+  referees: 1201
+  halfTimeScores: 1474
   conflictCandidates: 28
   newLineups: 0
-  newPlayers: 10304
+  newPlayers: 10563
   newGoalscorers: 0
-  newEvents: 1758
-  newArenas: 280
-  newAttendances: 364
-  newReferees: 395
-  newHalfTimeScores: 393
+  newEvents: 1876
+  newArenas: 294
+  newAttendances: 385
+  newReferees: 417
+  newHalfTimeScores: 415
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2283
-  ocrCandidates: 2225
-  visuallyReviewedPages: 610
-  averageCandidatesPerReviewedMatch: 2.1
+  searchedIssues: 2305
+  ocrCandidates: 2247
+  visuallyReviewedPages: 632
+  averageCandidatesPerReviewedMatch: 2.08
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2700,44 +2700,44 @@ seasons:
     visuallyReviewedPages: 22
     averageCandidatesPerReviewedMatch: 1
   "1988":
-    canonicalMatchesInScope: 2
-    withSmpMention: 2
-    matchReports: 2
-    postMatchEvidence: 2
-    canonicalLinked: 2
-    ocrCorrelated: 2
-    facsimileReviewed: 2
+    canonicalMatchesInScope: 24
+    withSmpMention: 24
+    matchReports: 24
+    postMatchEvidence: 24
+    canonicalLinked: 24
+    ocrCorrelated: 24
+    facsimileReviewed: 24
     noOcrCandidate: 0
     notFound: 0
     pending: 0
     residualQueue: 0
-    enrichmentComplete: 2
+    enrichmentComplete: 24
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 2
-    arenas: 2
-    attendances: 2
-    referees: 2
-    halfTimeScores: 2
+    lineups: 21
+    goalscorers: 24
+    arenas: 16
+    attendances: 23
+    referees: 24
+    halfTimeScores: 24
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 259
     newGoalscorers: 0
-    newEvents: 3
-    newArenas: 1
-    newAttendances: 2
-    newReferees: 1
-    newHalfTimeScores: 2
+    newEvents: 121
+    newArenas: 15
+    newAttendances: 23
+    newReferees: 23
+    newHalfTimeScores: 24
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 2
+    searchedIssues: 24
+    ocrCandidates: 24
+    visuallyReviewedPages: 24
     averageCandidatesPerReviewedMatch: 1
   "1989":
     canonicalMatchesInScope: 22
@@ -32731,6 +32731,225 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1987-10-12, side 10, bekrefter Aalesunds FK–Lyn 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-05-01-aalesunds-fk-stromsgodset
+    date: 1988-05-01
+    season: 1988
+    opponent: Strømsgodset
+    opponentClubId: stromsgodset
+    competition: forstedivisjon
+    homeAway: home
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 91f7dad94ba2d9435aceb2964f1d0632
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880502_106_100_1
+      url: https://www.nb.no/items/91f7dad94ba2d9435aceb2964f1d0632?page=8
+      issued: 1988-05-02
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-02, side 9, bekrefter Aalesunds FK–Strømsgodset 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-05-08-aalesunds-fk-faaberg
+    date: 1988-05-08
+    season: 1988
+    opponent: Faaberg
+    opponentClubId: faaberg
+    competition: forstedivisjon
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7a09d7da01aef8a8b883040017aae9dc
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880509_106_106_1
+      url: https://www.nb.no/items/7a09d7da01aef8a8b883040017aae9dc?page=8
+      issued: 1988-05-09
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-09, side 9, bekrefter Aalesunds FK–Faaberg 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-05-12-namsos-aalesunds-fk
+    date: 1988-05-12
+    season: 1988
+    opponent: Namsos
+    opponentClubId: namsos
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 2c2816794db80daf4b41e1b38bc50bba
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880513_106_109_1
+      url: https://www.nb.no/items/2c2816794db80daf4b41e1b38bc50bba?page=8
+      issued: 1988-05-13
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-13, side 9, bekrefter Namsos–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-05-15-aalesunds-fk-strindheim
+    date: 1988-05-15
+    season: 1988
+    opponent: Strindheim
+    opponentClubId: strindheim
+    competition: forstedivisjon
+    homeAway: home
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 9c51fd36c8478ea52466feb4d0ecfba3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880516_106_111_1
+      url: https://www.nb.no/items/9c51fd36c8478ea52466feb4d0ecfba3?page=8
+      issued: 1988-05-16
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-16, side 9, bekrefter Aalesunds FK–Strindheim 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1988-05-18-aalesunds-fk-hareid
     date: 1988-05-18
     season: 1988
@@ -32784,6 +33003,170 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1988-05-19, side 9, bekrefter Aalesunds FK–Hareid 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-05-23-aalesunds-fk-alvdal
+    date: 1988-05-23
+    season: 1988
+    opponent: Alvdal
+    opponentClubId: alvdal
+    competition: forstedivisjon
+    homeAway: home
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 2bf4ae5f82650ca34cea9b3c6e3a010e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880524_106_116_1
+      url: https://www.nb.no/items/2bf4ae5f82650ca34cea9b3c6e3a010e?page=8
+      issued: 1988-05-24
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-24, side 9, bekrefter Aalesunds FK–Alvdal 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-05-29-skarp-aalesunds-fk
+    date: 1988-05-29
+    season: 1988
+    opponent: Skarp
+    opponentClubId: skarp
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: dc8737e817f423d911ff1a473ed33880
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880530_106_121_1
+      url: https://www.nb.no/items/dc8737e817f423d911ff1a473ed33880?page=8
+      issued: 1988-05-30
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-05-30, side 9, bekrefter Skarp–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-06-05-aalesunds-fk-mjondalen
+    date: 1988-06-05
+    season: 1988
+    opponent: Mjøndalen
+    opponentClubId: mjondalen
+    competition: forstedivisjon
+    homeAway: home
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7398b5a6f85dffac8a74b286ec1fd43f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880606_106_127_1
+      url: https://www.nb.no/items/7398b5a6f85dffac8a74b286ec1fd43f?page=8
+      issued: 1988-06-06
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 11
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-06-06, side 9, bekrefter Aalesunds FK–Mjøndalen 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1988-06-11-aalesunds-fk-clausenengen
     date: 1988-06-11
     season: 1988
@@ -32834,6 +33217,823 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1988-06-13, side 14, bekrefter Aalesunds FK–Clausenengen 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-06-19-hamarkameratene-aalesunds-fk
+    date: 1988-06-19
+    season: 1988
+    opponent: Hamarkameratene
+    opponentClubId: hamarkameratene
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d3cfd240d5bc54e615f611dd560d8e53
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880620_106_139_1
+      url: https://www.nb.no/items/d3cfd240d5bc54e615f611dd560d8e53?page=8
+      issued: 1988-06-20
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-06-20, side 9, bekrefter Hamarkameratene–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-06-26-bodo-glimt-aalesunds-fk
+    date: 1988-06-26
+    season: 1988
+    opponent: Bodø/Glimt
+    opponentClubId: bodo-glimt
+    competition: forstedivisjon
+    homeAway: away
+    score: 6-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: fc2e149aa21139f0270fe35025652ad9
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880627_106_145_1
+      url: https://www.nb.no/items/fc2e149aa21139f0270fe35025652ad9?page=8
+      issued: 1988-06-27
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-06-27, side 9, bekrefter Bodø/Glimt–Aalesunds FK 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-07-03-aalesunds-fk-sunndal
+    date: 1988-07-03
+    season: 1988
+    opponent: Sunndal
+    opponentClubId: sunndal
+    competition: forstedivisjon
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d9359079704c17c105b3ac3c625153e7
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880704_106_151_1
+      url: https://www.nb.no/items/d9359079704c17c105b3ac3c625153e7?page=10
+      issued: 1988-07-04
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-07-04, side 11, bekrefter Aalesunds FK–Sunndal 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-07-10-mjolner-aalesunds-fk
+    date: 1988-07-10
+    season: 1988
+    opponent: Mjølner
+    opponentClubId: mjolner
+    competition: forstedivisjon
+    homeAway: away
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8776270b4be151798c42e1601af80063
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880711_106_157_1
+      url: https://www.nb.no/items/8776270b4be151798c42e1601af80063?page=8
+      issued: 1988-07-11
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-07-11, side 9, bekrefter Mjølner–Aalesunds FK 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-07-17-stromsgodset-aalesunds-fk
+    date: 1988-07-17
+    season: 1988
+    opponent: Strømsgodset
+    opponentClubId: stromsgodset
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 594590045b32abb4c71e31fc45597f01
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880718_106_163_1
+      url: https://www.nb.no/items/594590045b32abb4c71e31fc45597f01?page=8
+      issued: 1988-07-18
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 11
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-07-18, side 9, bekrefter Strømsgodset–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-07-31-faaberg-aalesunds-fk
+    date: 1988-07-31
+    season: 1988
+    opponent: Faaberg
+    opponentClubId: faaberg
+    competition: forstedivisjon
+    homeAway: away
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 415c17731d3198479dcdbc0ac1593672
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880801_106_175_1
+      url: https://www.nb.no/items/415c17731d3198479dcdbc0ac1593672?page=8
+      issued: 1988-08-01
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-08-01, side 9, bekrefter Faaberg–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-08-07-strindheim-aalesunds-fk
+    date: 1988-08-07
+    season: 1988
+    opponent: Strindheim
+    opponentClubId: strindheim
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 42de390b779206afbb2cee85fa71a9c1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880808_106_181_1
+      url: https://www.nb.no/items/42de390b779206afbb2cee85fa71a9c1?page=9
+      issued: 1988-08-08
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-08-08, side 10, bekrefter Strindheim–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-08-14-aalesunds-fk-namsos
+    date: 1988-08-14
+    season: 1988
+    opponent: Namsos
+    opponentClubId: namsos
+    competition: forstedivisjon
+    homeAway: home
+    score: 7-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8f8c67d0c70d78de83b854ef88f852f5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880815_106_187_1
+      url: https://www.nb.no/items/8f8c67d0c70d78de83b854ef88f852f5?page=10
+      issued: 1988-08-15
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 10
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-08-15, side 11, bekrefter Aalesunds FK–Namsos 7–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-08-21-alvdal-aalesunds-fk
+    date: 1988-08-21
+    season: 1988
+    opponent: Alvdal
+    opponentClubId: alvdal
+    competition: forstedivisjon
+    homeAway: away
+    score: 0-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 22182b0a02fcf5f6ad1a70765bd557b1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880822_106_193_1
+      url: https://www.nb.no/items/22182b0a02fcf5f6ad1a70765bd557b1?page=8
+      issued: 1988-08-22
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-08-22, side 9, bekrefter Alvdal–Aalesunds FK 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-08-28-aalesunds-fk-skarp
+    date: 1988-08-28
+    season: 1988
+    opponent: Skarp
+    opponentClubId: skarp
+    competition: forstedivisjon
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 205ef7011a54155a564d187676ca940b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880829_106_199_1
+      url: https://www.nb.no/items/205ef7011a54155a564d187676ca940b?page=8
+      issued: 1988-08-29
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-08-29, side 9, bekrefter Aalesunds FK–Skarp 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-09-04-mjondalen-aalesunds-fk
+    date: 1988-09-04
+    season: 1988
+    opponent: Mjøndalen
+    opponentClubId: mjondalen
+    competition: forstedivisjon
+    homeAway: away
+    score: 1-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 48cbca578be1f68244cb6d7c07fddddd
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880905_106_205_1
+      url: https://www.nb.no/items/48cbca578be1f68244cb6d7c07fddddd?page=8
+      issued: 1988-09-05
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-09-05, side 9, bekrefter Mjøndalen–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-09-11-aalesunds-fk-hamarkameratene
+    date: 1988-09-11
+    season: 1988
+    opponent: Hamarkameratene
+    opponentClubId: hamarkameratene
+    competition: forstedivisjon
+    homeAway: home
+    score: 5-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ac984e7f6b358b4adf9ae3a5024b9c55
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880912_106_211_1
+      url: https://www.nb.no/items/ac984e7f6b358b4adf9ae3a5024b9c55?page=8
+      issued: 1988-09-12
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-09-12, side 9, bekrefter Aalesunds FK–Hamarkameratene 5–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-09-25-aalesunds-fk-bodo-glimt
+    date: 1988-09-25
+    season: 1988
+    opponent: Bodø/Glimt
+    opponentClubId: bodo-glimt
+    competition: forstedivisjon
+    homeAway: home
+    score: 5-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 5d64a9d95fa17a9d19178fddc8c1c51f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880926_106_223_1
+      url: https://www.nb.no/items/5d64a9d95fa17a9d19178fddc8c1c51f?page=12
+      issued: 1988-09-26
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-09-26, side 13, bekrefter Aalesunds FK–Bodø/Glimt 5–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-10-02-sunndal-aalesunds-fk
+    date: 1988-10-02
+    season: 1988
+    opponent: Sunndal
+    opponentClubId: sunndal
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a14b945b0519ef21e1e6102e7038717c
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19881003_106_229_1
+      url: https://www.nb.no/items/a14b945b0519ef21e1e6102e7038717c?page=8
+      issued: 1988-10-03
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-10-03, side 9, bekrefter Sunndal–Aalesunds FK 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1988-10-09-aalesunds-fk-mjolner
+    date: 1988-10-09
+    season: 1988
+    opponent: Mjølner
+    opponentClubId: mjolner
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 1963c5179f9cffcdc4261c44f24c63c1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19881010_106_235_1
+      url: https://www.nb.no/items/1963c5179f9cffcdc4261c44f24c63c1?page=8
+      issued: 1988-10-10
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1988-10-10, side 9, bekrefter Aalesunds FK–Mjølner 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-04-30-stord-aalesunds-fk
     date: 1989-04-30
     season: 1989

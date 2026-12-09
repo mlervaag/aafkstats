@@ -18,6 +18,15 @@ const opprettetFraSunnmorsposten = new Set([
   "1984-08-25-halsnoy-aalesunds-fk", "1984-09-02-aalesunds-fk-os", "1984-09-09-fyllingen-aalesunds-fk",
   "1984-09-16-aalesunds-fk-jotun", "1984-09-23-aalesunds-fk-sandviken", "1984-09-30-langevag-aalesunds-fk",
   "1984-10-07-aalesunds-fk-hareid",
+  // 2. divisjon avdeling B 1988.
+  "1988-05-01-aalesunds-fk-stromsgodset", "1988-05-08-aalesunds-fk-faaberg", "1988-05-12-namsos-aalesunds-fk",
+  "1988-05-15-aalesunds-fk-strindheim", "1988-05-23-aalesunds-fk-alvdal", "1988-05-29-skarp-aalesunds-fk",
+  "1988-06-05-aalesunds-fk-mjondalen", "1988-06-19-hamarkameratene-aalesunds-fk", "1988-06-26-bodo-glimt-aalesunds-fk",
+  "1988-07-03-aalesunds-fk-sunndal", "1988-07-10-mjolner-aalesunds-fk", "1988-07-17-stromsgodset-aalesunds-fk",
+  "1988-07-31-faaberg-aalesunds-fk", "1988-08-07-strindheim-aalesunds-fk", "1988-08-14-aalesunds-fk-namsos",
+  "1988-08-21-alvdal-aalesunds-fk", "1988-08-28-aalesunds-fk-skarp", "1988-09-04-mjondalen-aalesunds-fk",
+  "1988-09-11-aalesunds-fk-hamarkameratene", "1988-09-25-aalesunds-fk-bodo-glimt", "1988-10-02-sunndal-aalesunds-fk",
+  "1988-10-09-aalesunds-fk-mjolner",
 ]);
 
 // Kampene som Tidens Krav daterte sesong for sesong i desember 2026

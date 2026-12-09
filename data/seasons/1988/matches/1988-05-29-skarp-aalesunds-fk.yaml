@@ -1,0 +1,97 @@
+id: 1988-05-29-skarp-aalesunds-fk
+date: 1988-05-29
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: skarp
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 523
+referee: Stig Eriksen
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Ståle Killie
+  - minute: 65
+    type: substitution
+    team: away
+    player: Arild Holm
+    playerOff: Lars Johan Bjerknes
+  - minute: 76
+    type: substitution
+    team: away
+    player: Per Arne Aase
+    playerOff: Flemming Dyrkorn
+  - minute: 77
+    type: goal
+    team: away
+    player: Arild Holm
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+    subs:
+      - Arild Holm
+      - Per Arne Aase
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dc8737e817f423d911ff1a473ed33880?page=8
+    date: 1988-05-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c2708c548533881fcadf0af7d77f5fea?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 28.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Skarp–ÅFK i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 29. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc8737e817f423d911ff1a473ed33880?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 30.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Skarp–AaFK 1–1 kaller den «gårsdagens» kamp, søndag 29. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc8737e817f423d911ff1a473ed33880?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-05-30, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
