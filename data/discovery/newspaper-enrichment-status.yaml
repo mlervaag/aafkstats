@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2120
-  withSmpMention: 1198
-  matchReports: 1096
-  postMatchEvidence: 1105
-  canonicalLinked: 1126
-  ocrCorrelated: 1111
-  facsimileReviewed: 930
+  canonicalMatchesInScope: 2126
+  withSmpMention: 1204
+  matchReports: 1102
+  postMatchEvidence: 1111
+  canonicalLinked: 1132
+  ocrCorrelated: 1117
+  facsimileReviewed: 936
   noOcrCandidate: 92
   notFound: 0
   pending: 900
   residualQueue: 1039
-  enrichmentComplete: 1081
+  enrichmentComplete: 1087
   residualNoOcrCandidate: 92
   residualConflictCandidate: 15
   residualPreviewOnly: 18
   residualFixtureOnly: 0
   residualWeakCandidate: 12
-  lineups: 1197
-  goalscorers: 1603
-  arenas: 1552
-  attendances: 1288
-  referees: 1495
-  halfTimeScores: 1794
+  lineups: 1199
+  goalscorers: 1608
+  arenas: 1556
+  attendances: 1289
+  referees: 1498
+  halfTimeScores: 1798
   conflictCandidates: 15
   newLineups: 0
-  newPlayers: 12105
+  newPlayers: 12151
   newGoalscorers: 0
-  newEvents: 2885
-  newArenas: 553
-  newAttendances: 486
-  newReferees: 650
-  newHalfTimeScores: 640
+  newEvents: 2902
+  newArenas: 556
+  newAttendances: 487
+  newReferees: 653
+  newHalfTimeScores: 644
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1974
-  ocrCandidates: 1932
-  visuallyReviewedPages: 931
+  searchedIssues: 1980
+  ocrCandidates: 1938
+  visuallyReviewedPages: 937
   averageCandidatesPerReviewedMatch: 1.58
 seasons:
   "1915":
@@ -1740,45 +1740,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3.67
   "1963":
-    canonicalMatchesInScope: 23
-    withSmpMention: 22
-    matchReports: 22
-    postMatchEvidence: 22
-    canonicalLinked: 22
-    ocrCorrelated: 20
-    facsimileReviewed: 12
+    canonicalMatchesInScope: 29
+    withSmpMention: 28
+    matchReports: 28
+    postMatchEvidence: 28
+    canonicalLinked: 28
+    ocrCorrelated: 26
+    facsimileReviewed: 18
     noOcrCandidate: 0
     notFound: 0
     pending: 1
     residualQueue: 3
-    enrichmentComplete: 20
+    enrichmentComplete: 26
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 5
-    goalscorers: 9
-    arenas: 13
-    attendances: 2
-    referees: 10
-    halfTimeScores: 13
+    lineups: 7
+    goalscorers: 14
+    arenas: 17
+    attendances: 3
+    referees: 13
+    halfTimeScores: 17
     conflictCandidates: 2
     newLineups: 0
-    newPlayers: 66
+    newPlayers: 112
     newGoalscorers: 0
-    newEvents: 13
-    newArenas: 1
-    newAttendances: 2
-    newReferees: 8
-    newHalfTimeScores: 11
+    newEvents: 30
+    newArenas: 4
+    newAttendances: 3
+    newReferees: 11
+    newHalfTimeScores: 15
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 49
-    ocrCandidates: 48
-    visuallyReviewedPages: 12
-    averageCandidatesPerReviewedMatch: 2.18
+    searchedIssues: 55
+    ocrCandidates: 54
+    visuallyReviewedPages: 18
+    averageCandidatesPerReviewedMatch: 1.93
   "1964":
     canonicalMatchesInScope: 31
     withSmpMention: 25
@@ -18458,6 +18458,57 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1963-04-08, side 7, bekrefter Aalesunds FK–Rollon 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-04-15-stryn-aalesunds-fk
+    date: 1963-04-15
+    season: 1963
+    opponent: Stryn
+    opponentClubId: stryn
+    competition: treningskamp
+    homeAway: away
+    score: 0-5
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0dfdb9a7bda150c4c74bc3f1f01ce913
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630416_81_87_1
+      url: https://www.nb.no/items/0dfdb9a7bda150c4c74bc3f1f01ce913?page=1
+      issued: 1963-04-16
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-04-16, side 2, bekrefter Stryn–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-04-21-clausenengen-aalesunds-fk
     date: 1963-04-21
     season: 1963
@@ -18509,6 +18560,62 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1963-04-22, side 3, bekrefter Clausenengen–Aalesunds FK 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-04-28-aalesunds-fk-langevag
+    date: 1963-04-28
+    season: 1963
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: treningskamp
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: c610e0869e2348cb0def050220e58bb2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630429_81_98_1
+      url: https://www.nb.no/items/c610e0869e2348cb0def050220e58bb2?page=2
+      issued: 1963-04-29
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 23
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-04-29, side 3, bekrefter Aalesunds FK–Langevåg 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-05-05-kvik-aalesunds-fk
     date: 1963-05-05
     season: 1963
@@ -18557,6 +18664,55 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-05-09-aalesunds-fk-valder
+    date: 1963-05-09
+    season: 1963
+    opponent: Valder
+    opponentClubId: valder
+    competition: treningskamp
+    homeAway: home
+    score: 4-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 5a52cfbe9d8f978764c060da314aab05
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630510_81_107_1
+      url: https://www.nb.no/items/5a52cfbe9d8f978764c060da314aab05?page=7
+      issued: 1963-05-10
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-05-10, side 8, bekrefter Aalesunds FK–Valder 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-05-12-aalesunds-fk-lillestrom
     date: 1963-05-12
     season: 1963
@@ -18844,6 +19000,58 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1963-06-10, side 3, bekrefter Greåker–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-06-12-aalesunds-fk-sunnmore-juniorkretslag
+    date: 1963-06-12
+    season: 1963
+    opponent: Sunnmøre juniorkretslag
+    opponentClubId: sunnmore-juniorkretslag
+    competition: treningskamp
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 334857b7202a90781c05f8fe10d340ac
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630613_81_133_1
+      url: https://www.nb.no/items/334857b7202a90781c05f8fe10d340ac?page=10
+      issued: 1963-06-13
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 23
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-06-13, side 11, bekrefter Aalesunds FK–Sunnmøre juniorkretslag 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-06-16-raufoss-il-aalesunds-fk
     date: 1963-06-16
     season: 1963
@@ -18999,6 +19207,59 @@ entries:
         canonical: 1-6
         newspaper: 7-1
       note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+  - matchId: 1963-07-10-aalesunds-fk-horsens
+    date: 1963-07-10
+    season: 1963
+    opponent: Horsens
+    opponentClubId: horsens
+    competition: treningskamp
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: c8d225c13d1cf216d1ee7b4f23f6fd77
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630711_81_157_1
+      url: https://www.nb.no/items/c8d225c13d1cf216d1ee7b4f23f6fd77?page=5
+      issued: 1963-07-11
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-07-11, side 6, bekrefter Aalesunds FK–Horsens 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-07-21-aalesunds-fk-arstad-il
     date: 1963-07-21
     season: 1963
@@ -19457,6 +19718,57 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-11-03-aalesunds-fk-herd
+    date: 1963-11-03
+    season: 1963
+    opponent: Herd
+    opponentClubId: herd
+    competition: treningskamp
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b562ad2142fb9aa510f7d469dc33e378
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19631104_81_256_1
+      url: https://www.nb.no/items/b562ad2142fb9aa510f7d469dc33e378?page=2
+      issued: 1963-11-04
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-11-04, side 3, bekrefter Aalesunds FK–Herd 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-03-22-spjelkavik-aalesunds-fk
     date: 1964-03-22
     season: 1964

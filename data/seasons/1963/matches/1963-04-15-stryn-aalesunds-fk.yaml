@@ -1,0 +1,73 @@
+id: 1963-04-15-stryn-aalesunds-fk
+date: 1963-04-15
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: stryn
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 1
+neutralVenue: false
+events:
+  - type: goal
+    team: away
+    player: Bror Johansen
+  - type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - type: goal
+    team: away
+    player: Steinar Nedregård
+  - type: goal
+    team: away
+    player: Bror Johansen
+  - type: goal
+    team: away
+    player: Kjell Iversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0dfdb9a7bda150c4c74bc3f1f01ce913?page=1
+    date: 1963-04-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0dfdb9a7bda150c4c74bc3f1f01ce913?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 16.4.1963 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Stryn 5–0 i en privatkamp etter påskeleiren i Stryn, og at publikum var der «i går», 2. påskedag 15. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0dfdb9a7bda150c4c74bc3f1f01ce913?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-04-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Stryn* 5—0» blant privatkampene, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

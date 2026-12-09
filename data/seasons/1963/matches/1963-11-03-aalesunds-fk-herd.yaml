@@ -1,0 +1,67 @@
+id: 1963-11-03-aalesunds-fk-herd
+date: 1963-11-03
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Jansen
+  - type: goal
+    team: home
+    player: Jansen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b562ad2142fb9aa510f7d469dc33e378?page=2
+    date: 1963-11-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b562ad2142fb9aa510f7d469dc33e378?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 4.11.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Herd 3–0 i en treningskamp, og omtaler «gårsdagens» Herd, 3. november. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b562ad2142fb9aa510f7d469dc33e378?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-11-04, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Herd 3—0» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
