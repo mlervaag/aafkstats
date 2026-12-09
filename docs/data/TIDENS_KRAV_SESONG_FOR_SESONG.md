@@ -459,14 +459,14 @@ Nasjonalbiblioteket.
 | 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
 | 1961-08-20 | AaFK–Skarbøvik | 4–1 | «i morgen» | SMP lørdag 19.8.1961 s. 6; referatet SMP 21.8.1961 s. 7 | #383 |
 | 1961-09-24 | KFK–AaFK | 1–2 | «Søndag kl. 16.00» | TK lørdag 23.9.1961 s. 11, annonsen; referatet SMP 25.9.1961 s. 6 | #383 |
-| 1963-05-19 | Lisleby–AaFK | 0–1 | «i går» | SMP 20.5.1963 s. 2 | #PR1963 |
-| 1963-05-23 | AaFK–Østsiden | 1–2 | «i går» | SMP fredag 24.5.1963 s. 2 | #PR1963 |
-| 1963-05-26 | AaFK–Rosenborg | 0–2 | «i går» | SMP 27.5.1963 s. 3 | #PR1963 |
-| 1963-06-09 | Greåker–AaFK | 2–0 | «Moa Stadion søndag» | SMP 10.6.1963 s. 3 | #PR1963 |
-| 1963-06-16 | Raufoss–AaFK | 0–1 | «Raufoss, søndag» | SMP 17.6.1963 s. 3 | #PR1963 |
-| 1963-08-25 | AaFK–Raufoss | 0–2 | «i går» | SMP 26.8.1963 s. 3 | #PR1963 |
-| 1963-09-22 | AaFK–Lisleby | 1–1 | «i går» | SMP 23.9.1963 s. 3 og Fredriksstad Blad 23.9.1963 s. 8 | #PR1963 |
-| 1963-10-06 | AaFK–Greåker | 2–0 | «i går» | SMP 7.10.1963 s. 3 og 6 | #PR1963 |
+| 1963-05-19 | Lisleby–AaFK | 0–1 | «i går» | SMP 20.5.1963 s. 2 | #407 |
+| 1963-05-23 | AaFK–Østsiden | 1–2 | «i går» | SMP fredag 24.5.1963 s. 2 | #407 |
+| 1963-05-26 | AaFK–Rosenborg | 0–2 | «i går» | SMP 27.5.1963 s. 3 | #407 |
+| 1963-06-09 | Greåker–AaFK | 2–0 | «Moa Stadion søndag» | SMP 10.6.1963 s. 3 | #407 |
+| 1963-06-16 | Raufoss–AaFK | 0–1 | «Raufoss, søndag» | SMP 17.6.1963 s. 3 | #407 |
+| 1963-08-25 | AaFK–Raufoss | 0–2 | «i går» | SMP 26.8.1963 s. 3 | #407 |
+| 1963-09-22 | AaFK–Lisleby | 1–1 | «i går» | SMP 23.9.1963 s. 3 og Fredriksstad Blad 23.9.1963 s. 8 | #407 |
+| 1963-10-06 | AaFK–Greåker | 2–0 | «i går» | SMP 7.10.1963 s. 3 og 6 | #407 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
