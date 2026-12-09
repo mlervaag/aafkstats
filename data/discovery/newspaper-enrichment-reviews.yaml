@@ -21341,6 +21341,7 @@ entries:
       - away.halfTimeScore
       - referee
       - events
+      - venueId
     newPlayers: 0
     newEvents: 7
     newHistoricalObservations: 0
@@ -21588,6 +21589,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 2
     newHistoricalObservations: 0
@@ -21753,6 +21755,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 5
     newHistoricalObservations: 0
@@ -22167,8 +22170,10 @@ entries:
       - attendance
       - referee
       - externalReports
+      - venueId
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 13
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -23261,9 +23266,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1995-10-02, side 17, bekrefter Aalesunds FK–Moss FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-04-28-fk-haugesund-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 1783c21c9b8ea856c6eb7d4985fdfa76
@@ -23271,77 +23276,83 @@ entries:
         url: https://www.nb.no/items/1783c21c9b8ea856c6eb7d4985fdfa76?page=16
         issued: 1996-04-29
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a459
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 1783c21c9b8ea856c6eb7d4985fdfa76
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960429_114_98_1
     url: https://www.nb.no/items/1783c21c9b8ea856c6eb7d4985fdfa76?page=16
     issued: 1996-04-29
     page: "17"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a459
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-04-29, side 17, bekrefter FK Haugesund–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-05-05-aalesunds-fk-fyllingen
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 1113b459b2eea8b25edb59055381e440
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960506_114_103_1
-        url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=0
+        url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=16
         issued: 1996-05-06
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a460
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: 1113b459b2eea8b25edb59055381e440
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960506_114_103_1
-    url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=0
+    url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=16
     issued: 1996-05-06
-    page: "1"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a460
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 1-1
-      newspaper: 0-7
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1996-05-06, side 17, bekrefter Aalesunds FK–Fyllingen 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-05-12-vidar-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -23350,111 +23361,126 @@ entries:
         url: https://www.nb.no/items/1eb844bc114b595b5403a5c5d2568c6b?page=18
         issued: 1996-05-13
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a461
+        genres:
           - match_report
-          - results_board
-          - unknown
-          - fixture_list
     issueId: 1eb844bc114b595b5403a5c5d2568c6b
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960513_114_109_1
     url: https://www.nb.no/items/1eb844bc114b595b5403a5c5d2568c6b?page=18
     issued: 1996-05-13
     page: "19"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a461
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-05-13, side 19, bekrefter Vidar–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-05-16-aalesunds-fk-hodd
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 9d4d42b2eba8048da19a5abf4e2af27c
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960518_114_112_1
-        url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=0
+        url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=25
         issued: 1996-05-18
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "26"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a462
+        genres:
           - match_report
-          - fixture_list
-          - results_board
     issueId: 9d4d42b2eba8048da19a5abf4e2af27c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960518_114_112_1
-    url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=0
+    url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=25
     issued: 1996-05-18
-    page: "1"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a462
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "26"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 28
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-05-18, side 26, bekrefter Aalesunds FK–Hødd 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-05-19-fana-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: edfb955de1bfc93ab18b876b7aa46d02
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960520_114_113_1
-        url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=0
+        url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=16
         issued: 1996-05-20
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a463
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: edfb955de1bfc93ab18b876b7aa46d02
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960520_114_113_1
-    url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=0
+    url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=16
     issued: 1996-05-20
-    page: "1"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a463
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-05-20, side 17, bekrefter Fana–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-05-23-skarbovik-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: eb269a040aff2992d164569c9761a22b
@@ -23462,35 +23488,39 @@ entries:
         url: https://www.nb.no/items/eb269a040aff2992d164569c9761a22b?page=20
         issued: 1996-05-24
         page: "21"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a464
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: eb269a040aff2992d164569c9761a22b
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960524_114_117_1
     url: https://www.nb.no/items/eb269a040aff2992d164569c9761a22b?page=20
     issued: 1996-05-24
     page: "21"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a464
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - venueId
     newPlayers: 0
-    newEvents: 0
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-05-24, side 21, bekrefter Skarbøvik–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-05-27-aalesunds-fk-strindheim
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 512e6d0c5a507d2e951e2e13b0468a52
@@ -23498,122 +23528,127 @@ entries:
         url: https://www.nb.no/items/512e6d0c5a507d2e951e2e13b0468a52?page=18
         issued: 1996-05-28
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a465
-          - unknown
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - standings
     issueId: 512e6d0c5a507d2e951e2e13b0468a52
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960528_114_119_1
     url: https://www.nb.no/items/512e6d0c5a507d2e951e2e13b0468a52?page=18
     issued: 1996-05-28
     page: "19"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a465
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-05-28, side 19, bekrefter Aalesunds FK–Strindheim 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-06-02-asane-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: ba40c12812f145b4a45d67ef5346bce1
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960603_114_124_1
-        url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=20
+        url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=18
         issued: 1996-06-03
-        page: "21"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a466
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - standings
-          - unknown
-          - fixture_list
     issueId: ba40c12812f145b4a45d67ef5346bce1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960603_114_124_1
-    url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=20
+    url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=18
     issued: 1996-06-03
-    page: "21"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a466
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+      - venueId
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-06-03, side 19, bekrefter Åsane–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-06-16-aalesunds-fk-bryne
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 8ca4e8bc064184bba10741c1bbfe8bd5
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960617_114_136_1
-        url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=0
+        url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=18
         issued: 1996-06-17
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a467
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: 8ca4e8bc064184bba10741c1bbfe8bd5
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960617_114_136_1
-    url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=0
+    url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=18
     issued: 1996-06-17
-    page: "1"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a467
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 14
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 2-2
-      newspaper: 1-6
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1996-06-17, side 19, bekrefter Aalesunds FK–Bryne 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-06-23-sogndal-aalesunds-fk
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e739831b9d5b95a121590efc53c33133
@@ -23621,39 +23656,41 @@ entries:
         url: https://www.nb.no/items/e739831b9d5b95a121590efc53c33133?page=16
         issued: 1996-06-24
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a468
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: e739831b9d5b95a121590efc53c33133
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960624_114_142_1
     url: https://www.nb.no/items/e739831b9d5b95a121590efc53c33133?page=16
     issued: 1996-06-24
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a468
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 3-2
-      newspaper: 2-0
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1996-06-24, side 17, bekrefter Sogndal–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-06-29-byasen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 7ec8e8365a2bd26a24f378cf2fb5e934
@@ -23661,57 +23698,84 @@ entries:
         url: https://www.nb.no/items/7ec8e8365a2bd26a24f378cf2fb5e934?page=16
         issued: 1996-07-01
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a469
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: 7ec8e8365a2bd26a24f378cf2fb5e934
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960701_114_148_1
     url: https://www.nb.no/items/7ec8e8365a2bd26a24f378cf2fb5e934?page=16
     issued: 1996-07-01
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a469
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+      - venueId
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-07-01, side 17, bekrefter Byåsen–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-07-07-aalesunds-fk-nardo-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: e8070418ec5efa9d1d0b98000793c488
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960708_114_154_1
+        url: https://www.nb.no/items/e8070418ec5efa9d1d0b98000793c488?page=14
+        issued: 1996-07-08
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: e8070418ec5efa9d1d0b98000793c488
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960708_114_154_1
+    url: https://www.nb.no/items/e8070418ec5efa9d1d0b98000793c488?page=14
+    issued: 1996-07-08
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 14
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1996-07-08, side 15, bekrefter Aalesunds FK–Nardo FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-07-24-aalesunds-fk-fk-haugesund
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 26dc6e50b4110a534dab855234a5f0df
@@ -23719,37 +23783,40 @@ entries:
         url: https://www.nb.no/items/26dc6e50b4110a534dab855234a5f0df?page=17
         issued: 1996-07-25
         page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a470
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 26dc6e50b4110a534dab855234a5f0df
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960725_114_169_1
     url: https://www.nb.no/items/26dc6e50b4110a534dab855234a5f0df?page=17
     issued: 1996-07-25
     page: "18"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a470
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
-    newPlayers: 0
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.home
+    newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-07-25, side 18, bekrefter Aalesunds FK–FK Haugesund 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-07-28-fyllingen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 54d36698d0a1c9dc49735a889bd1edb0
@@ -23757,39 +23824,39 @@ entries:
         url: https://www.nb.no/items/54d36698d0a1c9dc49735a889bd1edb0?page=17
         issued: 1996-07-29
         page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a471
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - unknown
-          - fixture_list
-          - standings
     issueId: 54d36698d0a1c9dc49735a889bd1edb0
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960729_114_172_1
     url: https://www.nb.no/items/54d36698d0a1c9dc49735a889bd1edb0?page=17
     issued: 1996-07-29
     page: "18"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a471
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
-    newPlayers: 0
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+    newPlayers: 14
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-07-29, side 18, bekrefter Fyllingen–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-08-04-aalesunds-fk-vidar
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 509fbb5500998e95e0a31f768349269c
@@ -23797,117 +23864,128 @@ entries:
         url: https://www.nb.no/items/509fbb5500998e95e0a31f768349269c?page=16
         issued: 1996-08-05
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a472
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
     issueId: 509fbb5500998e95e0a31f768349269c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960805_114_178_1
     url: https://www.nb.no/items/509fbb5500998e95e0a31f768349269c?page=16
     issued: 1996-08-05
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a472
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-08-05, side 17, bekrefter Aalesunds FK–Vidar 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-08-11-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 8b9d3dce72749c18ef145bb83ac4146c
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960812_114_184_1
-        url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=18
+        url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=14
         issued: 1996-08-12
-        page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a473
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 8b9d3dce72749c18ef145bb83ac4146c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960812_114_184_1
-    url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=18
+    url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=14
     issued: 1996-08-12
-    page: "19"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a473
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 28
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-08-12, side 15, bekrefter Hødd–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-08-18-aalesunds-fk-fana
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 163f01e120f9977c570c753171a08255
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960819_114_189_1
-        url: https://www.nb.no/items/163f01e120f9977c570c753171a08255?page=0
+        url: https://www.nb.no/items/163f01e120f9977c570c753171a08255?page=16
         issued: 1996-08-19
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a474
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 163f01e120f9977c570c753171a08255
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960819_114_189_1
-    url: https://www.nb.no/items/163f01e120f9977c570c753171a08255?page=0
+    url: https://www.nb.no/items/163f01e120f9977c570c753171a08255?page=16
     issued: 1996-08-19
-    page: "1"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a474
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
-    newPlayers: 0
-    newEvents: 0
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-08-19, side 17, bekrefter Aalesunds FK–Fana 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-08-24-strindheim-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: b62f385dfdd079dcd86463d1e6dffca7
@@ -23915,36 +23993,42 @@ entries:
         url: https://www.nb.no/items/b62f385dfdd079dcd86463d1e6dffca7?page=15
         issued: 1996-08-26
         page: "16"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a475
-          - results_board
-          - fixture_list
-          - unknown
+        confidence: medium
+        genres:
           - match_report
     issueId: b62f385dfdd079dcd86463d1e6dffca7
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960826_114_195_1
     url: https://www.nb.no/items/b62f385dfdd079dcd86463d1e6dffca7?page=15
     issued: 1996-08-26
     page: "16"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a475
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 14
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-08-26, side 16, bekrefter Strindheim–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-09-01-aalesunds-fk-asane
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: dcda312bb06b7a6fd806ad4487636793
@@ -23952,77 +24036,84 @@ entries:
         url: https://www.nb.no/items/dcda312bb06b7a6fd806ad4487636793?page=14
         issued: 1996-09-02
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a476
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - standings
     issueId: dcda312bb06b7a6fd806ad4487636793
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960902_114_202_1
     url: https://www.nb.no/items/dcda312bb06b7a6fd806ad4487636793?page=14
     issued: 1996-09-02
     page: "15"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a476
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-09-02, side 15, bekrefter Aalesunds FK–Åsane 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-09-08-bryne-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: ad9ab9b801e41245e1d482f3b1bfa873
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960909_114_208_1
-        url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=0
+        url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=16
         issued: 1996-09-09
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a477
+        genres:
           - match_report
-          - results_board
-          - unknown
-          - fixture_list
     issueId: ad9ab9b801e41245e1d482f3b1bfa873
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960909_114_208_1
-    url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=0
+    url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=16
     issued: 1996-09-09
-    page: "1"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a477
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 14
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-09-09, side 17, bekrefter Bryne–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-09-15-aalesunds-fk-sogndal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 13e545860bcd6b0fe279b7250c59e032
@@ -24030,39 +24121,41 @@ entries:
         url: https://www.nb.no/items/13e545860bcd6b0fe279b7250c59e032?page=16
         issued: 1996-09-16
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a478
-          - unknown
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: 13e545860bcd6b0fe279b7250c59e032
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960916_114_214_1
     url: https://www.nb.no/items/13e545860bcd6b0fe279b7250c59e032?page=16
     issued: 1996-09-16
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a478
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-09-16, side 17, bekrefter Aalesunds FK–Sogndal 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-09-22-aalesunds-fk-byasen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 6f8b7c45fcb5eecb2b792674902223be
@@ -24070,54 +24163,78 @@ entries:
         url: https://www.nb.no/items/6f8b7c45fcb5eecb2b792674902223be?page=17
         issued: 1996-09-23
         page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a479
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: 6f8b7c45fcb5eecb2b792674902223be
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960923_114_220_1
     url: https://www.nb.no/items/6f8b7c45fcb5eecb2b792674902223be?page=17
     issued: 1996-09-23
     page: "18"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a479
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1996-09-23, side 18, bekrefter Aalesunds FK–Byåsen 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-09-28-nardo-fk-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d20a5523e189e2bba2302fa909f22ee0
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960930_114_226_1
+        url: https://www.nb.no/items/d20a5523e189e2bba2302fa909f22ee0?page=18
+        issued: 1996-09-30
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d20a5523e189e2bba2302fa909f22ee0
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960930_114_226_1
+    url: https://www.nb.no/items/d20a5523e189e2bba2302fa909f22ee0?page=18
+    issued: 1996-09-30
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 12
+    newEvents: 1
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1996-09-30, side 19, bekrefter Nardo FK–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-04-20-aalesunds-fk-hodd
     status: ocr_correlated
     reviewMethod: facsimile

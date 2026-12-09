@@ -10,13 +10,34 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: fk-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
+attendance: 771
+referee: Terje Singsaas
 events: []
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Erik Birkevold
+      - Roy Magne Sunde
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/26dc6e50b4110a534dab855234a5f0df?page=17
@@ -43,13 +64,14 @@ providers:
       - attendance
       - referee
       - venueId
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99068"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/26dc6e50b4110a534dab855234a5f0df?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1996-07-25, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960725-26dc6e50b4110a534dab855234a5f0df
     page: "18"
@@ -59,6 +81,10 @@ sources:
       - referee
       - venueId
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 771
-referee: Terje Singsaas
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99068"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

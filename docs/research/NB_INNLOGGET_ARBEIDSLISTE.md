@@ -22,6 +22,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1992 | Sunnmørsposten | 24 av 24 | |
 | 1994 | Sunnmørsposten | 24 av 24 | |
 | 1995 | Sunnmørsposten | 25 av 25 | |
+| 1996 | Sunnmørsposten | 23 av 23 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
@@ -484,8 +485,9 @@ kl. 15.00. Avsparket er ført i kampfila.
 
 - `1994-05-04-brattvag-aalesunds-fk`: boksen sier «Rundt 200 tilskuere». Arkivet har 200
   som eksakt tall fra en tidligere lesing. Tallet er ikke endret.
-- `1994-09-24-volda-aalesunds-fk` (1–12): boksen gir ikke minutt for de to siste målene, så
-  hendelsene er ikke ført. Målene står i lesefila med navn og lag i avisas rekkefølge. Mandagsavisa 3. oktober skriver at Kristian Klausen ville ha
+- `1994-09-24-volda-aalesunds-fk` (1–12): boksen gir ikke minutt for de to siste målene. Etter
+  #377 godtar kampfila mål uten minutt, så hele målrekka er ført, de to siste i avisas
+  rekkefølge. Det er den eneste kampen fra 1994 med målscorere uten minutt. Mandagsavisa 3. oktober skriver at Kristian Klausen ville ha
   selvmålet i 10. minutt godskrevet, fordi han skjøt i mål via en Volda-spiller. Lesingen
   fører det som boksen, som selvmål uten navn.
 - Selvmål uten navn står også i AaFK–Clausenengen 1. mai (6. minutt) og Kolstad–AaFK
@@ -530,6 +532,36 @@ stemmer med tabellen: 8–8–6, 43–33 og 32 poeng. Ingen kamp har målscorere
   målscorer står som «Nomerstad» i mai og «Nomestad» i juli, ført som trykt.
 - Trykt form som er beholdt: dommeren «Sjut Tollefsen», Jarl, i AaFK–Åndalsnes 2. juli. Erik
   Ræstads klubb er trykt «MFK» og ført som Molde.
+
+### 1996
+
+Alle 23 kampene i 1. divisjon og NM er lest. Boksen heter «fakta» og gir resultat med pause,
+bane, tilskuere, målrekka med minutt, dommer med klubb og kortene uten minutt. AaFKs lag står i
+«AaFK-børsen». Mot Hødd hjemme og borte står begge lagene. I NM mot Skarbøvik er det ingen
+børs. AaFKs kamper stemmer med tabellen: 9–6–7, 32–24 og 33 poeng. Ingen kamp har målscorere
+uten minutt, og lesingen fant ingen avvik fra arkivet.
+
+- Datoer som ikke er kontrollert, fordi siden ikke har noe dagsord: `1996-05-19` Fana og
+  `1996-08-11` Hødd.
+- `1996-07-28-fyllingen-aalesunds-fk`: boksen setter Aalesund først, men kampen gikk på Varden
+  amfi, Fyllingens bane. Arkivets hjemmelag står.
+- `1996-06-29-byasen-aalesunds-fk`: boksen mangler stillingen foran Austrheims mål i 65.
+  minutt. Målet er ført for AaFK, slik summen 1–4 krever.
+- Pausen står ikke i fire kamper som endte 0–0, og er ført som 0–0: AaFK–Haugesund 24. juli,
+  Fyllingen–AaFK, AaFK–Fana 18. august og Nardo–AaFK.
+- `1996-05-23-skarbovik-aalesunds-fk` (NM): boksen gir et omtrentlig tilskuertall, 500, og ikke laget.
+  `1996-09-28-nardo-fk-aalesunds-fk`: boksen har ikke tilskuertall.
+- Mot Haugesund 24. juli og Fyllingen 28. juli oppgir børsen hvor lenge innbytterne spilte,
+  ikke når de kom inn. Hvem de erstattet, er ført, men ikke minuttet.
+- Innbyttere uten «erstattet»: Strømsholm og Tanem mot Hødd 16. mai (og Hødds Georg Aursnes),
+  Roy Magne Sunde, Remi Hanssen og Rune Sunde mot Fana 19. mai, Torve mot Nardo 7. juli og
+  Engvik og Birkevold mot Vidar 4. august.
+- Navn: «Arnt V. Fiskerstrand», «Arnt J. Tanem» og «Tarje N. Jacobsen» er ført med fulle navn.
+  Hødd-børsen 12. august skriver «Jakobsen», ført som Jacobsen slik arkivet har det. Usikkert:
+  boksene skriver dels «Remi Hansen», dels «Hanssen». Navnet er ført som Hanssen uten at det er
+  kontrollert.
+- Dommerne «Ansgar Ophus» i Sogndal–AaFK og «Kjell Ahlseth» i Hødd–AaFK er ført som Ophuus og
+  Alseth, slik de andre boksene og arkivet skriver dem.
 
 ### 1997
 
@@ -699,10 +731,12 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane» (Rosenborg 2), «Langevåg
   stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane» (Kolstad). Med de nye
   banefilene gir en ny kjøring av `sunnmorsposten-1991.yaml` bane til to kamper og
-  `sunnmorsposten-1994.yaml` til fire. De er ikke kjørt her, fordi 1991–1999 er lest i egne
-  PR-er. Fra 1995 mangler «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion»,
+  `sunnmorsposten-1994.yaml` til fire. 1994 er kjørt på nytt sammen med lesingen av 1996, og
+  Brattvåg, Melhus, Sunndal og Volda har fått bane. 1991 er ikke kjørt her. Fra 1995 mangler «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion»,
   «Nesttun idrettsplass» (Fana) og «Øran stadion» (Åndalsnes), og 1995 gir ingen ny bane
-  med banefilene herfra.
+  med banefilene herfra. Fra 1996 mangler «Lassa stadion» (Vidar), «Varden Amfi» (Fyllingen)
+  og «Nesttun Idrettsplass» (Fana). «SIF stadion» (Skarbøvik), «Krohnsminde stadion» (Åsane)
+  og «Dalgård stadion» (Byåsen) treffer banefilene.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -753,7 +787,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994–1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
