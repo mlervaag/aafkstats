@@ -14,9 +14,17 @@ away:
   clubId: braatt
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+events:
+  - minute: 69
+    type: goal
+    team: away
+    player: Terje Kleive
+  - minute: 83
+    type: goal
+    team: home
+    player: Steinar Nedregård
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/cb8dbd70fa21c6c69576a8c01ac03134?page=5
@@ -36,9 +44,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 5.9.1966 s. 6 av en assistent 8. desember 2026. Notisen sier at Ålesund og Braatt spilte 1–1 «på Aksla stadion søndag», altså 4. september, etter 0–0 ved pause. Resultatspalten på samme side fører Ålesund–Braatt 1–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb8dbd70fa21c6c69576a8c01ac03134?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1966-09-05, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

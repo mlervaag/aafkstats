@@ -9,20 +9,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: spjelkavik
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
 events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/d80c739d00efc153613ff4fd7a2d7492?page=0
+    date: 1967-06-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d80c739d00efc153613ff4fd7a2d7492?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1967-06-12, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -31,11 +39,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «11/6 AFK—Spjelkavik»."
+    note: Terminlisten (s. 3) oppgir «11/6 AFK—Spjelkavik».
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot Spjelkavik hjemme med 5–0 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot Spjelkavik hjemme med 5–0 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

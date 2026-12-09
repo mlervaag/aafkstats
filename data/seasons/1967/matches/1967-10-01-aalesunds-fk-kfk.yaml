@@ -9,24 +9,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: kfk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: aksla-stadion
 neutralVenue: false
 events: []
-externalReports: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/a411e07a18d62490a2d4142e2f30f948?page=7
+    date: 1967-10-02
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/7a86ad63afa4f1de06f4ec55d0ffa55d?page=5
     retrievedAt: 2026-08-23
     fields: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a411e07a18d62490a2d4142e2f30f948?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1967-10-02, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -47,3 +55,8 @@ sources:
     page: "6"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
