@@ -14,9 +14,10 @@ away:
   clubId: clausenengen
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
 attendance: 5000
+referee: Alf Moen
 events: []
 externalReports:
   - publisher: Tidens Krav
@@ -38,11 +39,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 23.5.1949 s. 3 av en assistent 8. desember 2026. Referatet sier at Ålesund slo Clausenengen 3–1 på Aksla «i går», søndag 22. mai, etter 1–0 ved pause, foran 5000 tilskuere. Det var første kamp på gresset på Aksla det året. Tipperaden på s. 1 fører Ålesund–Clausenengen 3–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/68b0346d4cddbfd85d79e5ad2e4a7140?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+    note: Lest i faksimile av Tidens Krav 1949-05-23, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "12"
@@ -52,3 +54,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1949 (s. 12) fører ÅFK–Clausenengen 3–1 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

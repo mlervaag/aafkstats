@@ -15,7 +15,21 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Jarl Larsen
+  - type: goal
+    team: home
+    player: Overå
+  - minute: 57
+    type: goal
+    team: away
+    player: Karsten Nedregård
+  - type: goal
+    team: home
+    player: Bergmann
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/565d2a60408b7e2e0cfcbe159221b896?page=1
@@ -34,11 +48,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 2.8.1954 s. 2 av en assistent 8. desember 2026. Referatet sier at Sykkylven spilte uavgjort mot Ålesund «i går», søndag 1. august, i sin åpningskamp i landsdelsserien, og at det endte 2–2 etter 1–1 i første omgang. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/565d2a60408b7e2e0cfcbe159221b896?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1954-08-02, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -48,3 +63,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–Sykkylven 2–2 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

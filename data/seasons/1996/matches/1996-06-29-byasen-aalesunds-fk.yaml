@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 2
+venueId: dalgard
 neutralVenue: false
 attendance: 165
 referee: Tor Arne Fiskum
@@ -99,6 +100,12 @@ providers:
       - referee
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1996-07-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ec8e8365a2bd26a24f378cf2fb5e934?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1996-07-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960701-7ec8e8365a2bd26a24f378cf2fb5e934

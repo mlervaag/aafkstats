@@ -18,6 +18,7 @@ away:
 extraTime:
   home: 1
   away: 3
+venueId: volda-stadion
 neutralVenue: false
 attendance: 972
 referee: Helge Roar Åndal
@@ -109,6 +110,12 @@ providers:
       - home.score
       - away.score
       - extraTime
+    note: Lest i faksimile av Sunnmørsposten 2007-06-14, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0207effc7587463944a40c05503462d?page=24
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2007-06-14, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007

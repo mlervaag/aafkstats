@@ -14,9 +14,27 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: idrettsplassen-kristiansund
 neutralVenue: false
 attendance: 1500
-events: []
+referee: Rolf Naess
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Harstad
+  - minute: 32
+    type: missed_penalty
+    team: away
+    player: Løvold
+  - minute: 38
+    type: goal
+    team: home
+    player: Gaupseth
+  - minute: 63
+    type: goal
+    team: home
+    player: Gaupseth
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/b3196221593d333710ffa2d8438ca117?page=1
@@ -36,9 +54,17 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Tidens Krav 13.9.1948 s. 2 av en assistent 8. desember 2026. Referatet sier at Clausenengen vant 1. divisjonskampen mot Ålesund 3–0 på idrettsplassen i Kristiansund «igår middag», søndag 12. september. Clausenengen scoret to ganger i første omgang og én gang i andre, og 1500 tilskuere så kampen. Resultatspalten på s. 5 fører C.F.K.–Ålesund 3–0. Kampen hører til sesongen 1948–49, som Tidens Krav fører som én 1. divisjon fra august 1948 til mai 1949. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b3196221593d333710ffa2d8438ca117?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1948-09-13, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

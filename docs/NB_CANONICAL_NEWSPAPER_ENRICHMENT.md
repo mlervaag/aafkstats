@@ -63,6 +63,13 @@ i NTB-boksen i Tidens Krav og AaFK–Ham-Kam 1990 i Hamar Arbeiderblad. Namsos�
 lest i både Sunnmørsposten og Namdal Arbeiderblad. Lokalavisa bekrefter boksen, men har ikke
 Namsos' startellever.
 
+Referatene i Tidens Krav fra 1948–1954 har ingen boks. Målscorere, minutter og dommer står i
+løpende tekst, og spillerne kalles ofte bare ved plassen på laget («i.h.», «c.l.»). Lesingene
+står i `tidens-krav-1948-1954.yaml`. Minutt i andre omgang er regnet fra pause og ført med 45
+lagt til, og «åtte minutter før slutt» er ført som 82. Mangler navnet på én målscorer, er
+hele mållista holdt tilbake med `eventsWithheld`. Kampene der avisa bare har resultatet i en
+spalte, er ikke lest.
+
 Laguttaket føres bare når boksen gir elleve fra start. Et innbytte blir en hendelse i
 kampfila bare når avisa sier både minuttet og hvem som gikk ut. Karakterene i
 «Spillerbørsen» er en vurdering og føres aldri. Fra 2001 gir Sunnmørsposten AaFKs lag i
