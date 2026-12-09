@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1930
-  withSmpMention: 968
-  matchReports: 872
-  postMatchEvidence: 885
-  canonicalLinked: 909
-  ocrCorrelated: 877
-  facsimileReviewed: 535
-  noOcrCandidate: 121
+  withSmpMention: 969
+  matchReports: 874
+  postMatchEvidence: 887
+  canonicalLinked: 910
+  ocrCorrelated: 880
+  facsimileReviewed: 560
+  noOcrCandidate: 120
   notFound: 0
   pending: 898
-  residualQueue: 1090
-  enrichmentComplete: 840
-  residualNoOcrCandidate: 121
-  residualConflictCandidate: 32
-  residualPreviewOnly: 21
+  residualQueue: 1086
+  enrichmentComplete: 844
+  residualNoOcrCandidate: 120
+  residualConflictCandidate: 30
+  residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 16
-  lineups: 984
-  goalscorers: 1179
-  arenas: 1141
-  attendances: 1108
-  referees: 1117
-  halfTimeScores: 1405
-  conflictCandidates: 32
+  lineups: 1006
+  goalscorers: 1201
+  arenas: 1151
+  attendances: 1121
+  referees: 1137
+  halfTimeScores: 1418
+  conflictCandidates: 30
   newLineups: 0
-  newPlayers: 9243
+  newPlayers: 9556
   newGoalscorers: 0
-  newEvents: 1418
-  newArenas: 242
-  newAttendances: 327
-  newReferees: 333
-  newHalfTimeScores: 346
+  newEvents: 1553
+  newArenas: 252
+  newAttendances: 340
+  newReferees: 353
+  newHalfTimeScores: 359
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2388
-  ocrCandidates: 2327
-  visuallyReviewedPages: 535
-  averageCandidatesPerReviewedMatch: 2.25
+  searchedIssues: 2309
+  ocrCandidates: 2252
+  visuallyReviewedPages: 560
+  averageCandidatesPerReviewedMatch: 2.18
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2981,44 +2981,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1
   "1995":
     canonicalMatchesInScope: 25
-    withSmpMention: 24
-    matchReports: 23
-    postMatchEvidence: 23
-    canonicalLinked: 24
-    ocrCorrelated: 22
-    facsimileReviewed: 0
-    noOcrCandidate: 1
+    withSmpMention: 25
+    matchReports: 25
+    postMatchEvidence: 25
+    canonicalLinked: 25
+    ocrCorrelated: 25
+    facsimileReviewed: 25
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 4
-    enrichmentComplete: 21
-    residualNoOcrCandidate: 1
-    residualConflictCandidate: 2
-    residualPreviewOnly: 1
+    residualQueue: 0
+    enrichmentComplete: 25
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
+    residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 2
-    arenas: 8
-    attendances: 11
-    referees: 5
-    halfTimeScores: 12
-    conflictCandidates: 2
+    lineups: 22
+    goalscorers: 24
+    arenas: 18
+    attendances: 24
+    referees: 25
+    halfTimeScores: 25
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 313
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 8
-    newAttendances: 11
-    newReferees: 5
-    newHalfTimeScores: 11
+    newEvents: 135
+    newArenas: 18
+    newAttendances: 24
+    newReferees: 25
+    newHalfTimeScores: 24
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 104
-    ocrCandidates: 100
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 4
+    searchedIssues: 25
+    ocrCandidates: 25
+    visuallyReviewedPages: 25
+    averageCandidatesPerReviewedMatch: 1
   "1996":
     canonicalMatchesInScope: 23
     withSmpMention: 21
@@ -4655,10 +4655,6 @@ queue:
   - 1993-07-11-aalesunds-fk-vard-haugesund
   - 1993-09-26-vard-haugesund-aalesunds-fk
   - 1993-10-03-aalesunds-fk-ski
-  - 1995-05-14-aalesunds-fk-vard-haugesund
-  - 1995-09-03-aalesunds-fk-fyllingen
-  - 1995-09-10-fk-haugesund-aalesunds-fk
-  - 1995-09-16-aalesunds-fk-fana
   - 1996-05-05-aalesunds-fk-fyllingen
   - 1996-06-16-aalesunds-fk-bryne
   - 1996-06-23-sogndal-aalesunds-fk
@@ -39008,22 +39004,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 38b1a575da5f5b47dd2b8086017f17c4
@@ -39031,21 +39027,25 @@ entries:
       url: https://www.nb.no/items/38b1a575da5f5b47dd2b8086017f17c4?page=18
       issued: 1995-05-02
       page: "19"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - results_board
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-05-02, side 19, bekrefter Aalesunds FK–Drøbak/Frogn 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-05-06-asane-aalesunds-fk
     date: 1995-05-06
     season: 1995
@@ -39058,45 +39058,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: bafda5250b0505f25adfbba01e455eb0
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950508_113_104_1
-      url: https://www.nb.no/items/bafda5250b0505f25adfbba01e455eb0?page=20
+      url: https://www.nb.no/items/bafda5250b0505f25adfbba01e455eb0?page=18
       issued: 1995-05-08
-      page: "21"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "19"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-05-08, side 19, bekrefter Åsane–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-05-10-langevag-aalesunds-fk
     date: 1995-05-10
     season: 1995
@@ -39109,45 +39112,45 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 03f3e3a753b3554d38028cd644d5a1b9
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950511_113_107_1
       url: https://www.nb.no/items/03f3e3a753b3554d38028cd644d5a1b9?page=22
       issued: 1995-05-11
       page: "23"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
+        - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-05-11, side 23, bekrefter Langevåg–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-05-14-aalesunds-fk-vard-haugesund
     date: 1995-05-14
     season: 1995
@@ -39157,47 +39160,52 @@ entries:
     homeAway: home
     score: 2-0
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 8f0425010eb8ae398549a129cfd56e0a
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950512_113_108_1
-      url: https://www.nb.no/items/8f0425010eb8ae398549a129cfd56e0a?page=10
-      issued: 1995-05-12
-      page: "11"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: 02ec67eb44b89b82577f27a1392f0c93
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950515_113_110_1
+      url: https://www.nb.no/items/02ec67eb44b89b82577f27a1392f0c93?page=19
+      issued: 1995-05-15
+      page: "20"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - preview
-        - unknown
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 14
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-05-15, side 20, bekrefter Aalesunds FK–Vard Haugesund 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-05-21-bryne-aalesunds-fk
     date: 1995-05-21
     season: 1995
@@ -39210,12 +39218,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -39224,8 +39232,8 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: f62665abcd18780180e3f78a9924499a
@@ -39233,26 +39241,25 @@ entries:
       url: https://www.nb.no/items/f62665abcd18780180e3f78a9924499a?page=18
       issued: 1995-05-22
       page: "19"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-05-22, side 19, bekrefter Bryne–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-05-28-sogndal-aalesunds-fk
     date: 1995-05-28
     season: 1995
@@ -39265,46 +39272,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c869596cb653625d34c1b338281fae95
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950529_113_120_1
       url: https://www.nb.no/items/c869596cb653625d34c1b338281fae95?page=16
       issued: 1995-05-29
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-05-29, side 17, bekrefter Sogndal–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-05-31-aalesunds-fk-andalsnes
     date: 1995-05-31
     season: 1995
@@ -39317,22 +39325,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 9dd017b1e79a884ea38fd5e0f6a36c69
@@ -39340,21 +39348,25 @@ entries:
       url: https://www.nb.no/items/9dd017b1e79a884ea38fd5e0f6a36c69?page=20
       issued: 1995-06-01
       page: "21"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - unknown
         - match_report
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-06-01, side 21, bekrefter Aalesunds FK–Åndalsnes 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-06-05-aalesunds-fk-sarpsborg
     date: 1995-06-05
     season: 1995
@@ -39367,47 +39379,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: dc46f43897b6662871ffb3796aadc1db
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950606_113_126_1
       url: https://www.nb.no/items/dc46f43897b6662871ffb3796aadc1db?page=16
       issued: 1995-06-06
       page: "17"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - fixture_list
-        - results_board
       fieldsAdded:
         - attendance
         - referee
         - venueId
-      newPlayers: 0
-      newEvents: 0
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-06-06, side 17, bekrefter Aalesunds FK–Sarpsborg FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-06-10-fyllingen-aalesunds-fk
     date: 1995-06-10
     season: 1995
@@ -39420,46 +39433,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: ed1e05391ff2306986266636a3edfa99
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950612_113_131_1
       url: https://www.nb.no/items/ed1e05391ff2306986266636a3edfa99?page=18
       issued: 1995-06-12
       page: "19"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-06-12, side 19, bekrefter Fyllingen–Aalesunds FK 3–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-06-18-aalesunds-fk-fk-haugesund
     date: 1995-06-18
     season: 1995
@@ -39472,49 +39486,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 46c5c64ee727dc92ec2cecc06fae4112
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950619_113_137_1
       url: https://www.nb.no/items/46c5c64ee727dc92ec2cecc06fae4112?page=22
       issued: 1995-06-19
       page: "23"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - standings
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-06-19, side 23, bekrefter Aalesunds FK–FK Haugesund 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-06-21-molde-fk-aalesunds-fk
     date: 1995-06-21
     season: 1995
@@ -39527,47 +39540,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 1bf990481218bd116b80ff86bd403a66
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950622_113_140_1
       url: https://www.nb.no/items/1bf990481218bd116b80ff86bd403a66?page=22
       issued: 1995-06-22
       page: "23"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - unknown
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 27
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-06-22, side 23, bekrefter Molde FK–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-06-25-fana-aalesunds-fk
     date: 1995-06-25
     season: 1995
@@ -39580,22 +39594,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 91d03675825f9e57cfa7bd830e10f42a
@@ -39603,23 +39617,24 @@ entries:
       url: https://www.nb.no/items/91d03675825f9e57cfa7bd830e10f42a?page=17
       issued: 1995-06-26
       page: "18"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-06-26, side 18, bekrefter Fana–Aalesunds FK 5–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-07-02-aalesunds-fk-andalsnes
     date: 1995-07-02
     season: 1995
@@ -39632,22 +39647,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 4882e4e0ceb7d7fae021afe945540c22
@@ -39655,22 +39670,26 @@ entries:
       url: https://www.nb.no/items/4882e4e0ceb7d7fae021afe945540c22?page=16
       issued: 1995-07-03
       page: "17"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - unknown
         - match_report
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 14
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-07-03, side 17, bekrefter Aalesunds FK–Åndalsnes 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-07-09-moss-aalesunds-fk
     date: 1995-07-09
     season: 1995
@@ -39683,11 +39702,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -39697,34 +39716,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c5b10b9dd03261226994853ab6ed598b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950710_113_155_1
       url: https://www.nb.no/items/c5b10b9dd03261226994853ab6ed598b?page=14
       issued: 1995-07-10
       page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
+        - lineups.away
+      newPlayers: 12
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-07-10, side 15, bekrefter Moss FK–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-07-23-drobak-frogn-aalesunds-fk
     date: 1995-07-23
     season: 1995
@@ -39737,22 +39755,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 3cc9eddac9e7f07cad1fd35066681946
@@ -39760,21 +39778,24 @@ entries:
       url: https://www.nb.no/items/3cc9eddac9e7f07cad1fd35066681946?page=16
       issued: 1995-07-24
       page: "17"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 14
+      newEvents: 8
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-07-24, side 17, bekrefter Drøbak/Frogn–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-07-30-aalesunds-fk-asane
     date: 1995-07-30
     season: 1995
@@ -39787,45 +39808,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 577403d9c28c01e09911bea784d60dba
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950731_113_173_1
-      url: https://www.nb.no/items/577403d9c28c01e09911bea784d60dba?page=6
+      url: https://www.nb.no/items/577403d9c28c01e09911bea784d60dba?page=14
       issued: 1995-07-31
-      page: "7"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
-        - standings
         - match_report
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 12
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-07-31, side 15, bekrefter Aalesunds FK–Åsane 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-08-06-vard-haugesund-aalesunds-fk
     date: 1995-08-06
     season: 1995
@@ -39838,43 +39863,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 3a5a30f383018dfe131929e98bc9d273
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950807_113_179_1
       url: https://www.nb.no/items/3a5a30f383018dfe131929e98bc9d273?page=19
       issued: 1995-08-07
       page: "20"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-08-07, side 20, bekrefter Vard Haugesund–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-08-11-aalesunds-fk-bryne
     date: 1995-08-11
     season: 1995
@@ -39887,12 +39918,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -39901,36 +39932,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: e50434b22f8c3dd5940b233a2c921e0b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950812_113_183_1
       url: https://www.nb.no/items/e50434b22f8c3dd5940b233a2c921e0b?page=22
       issued: 1995-08-12
       page: "23"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - standings
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-08-12, side 23, bekrefter Aalesunds FK–Bryne 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-08-20-aalesunds-fk-sogndal
     date: 1995-08-20
     season: 1995
@@ -39943,22 +39972,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 409badd0597778b6e314107467738046
@@ -39966,25 +39995,25 @@ entries:
       url: https://www.nb.no/items/409badd0597778b6e314107467738046?page=16
       issued: 1995-08-21
       page: "17"
-      searchedIssues: 7
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-08-21, side 17, bekrefter Aalesunds FK–Sogndal 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-08-27-sarpsborg-aalesunds-fk
     date: 1995-08-27
     season: 1995
@@ -39997,48 +40026,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 3a1cf74f80a567475d488142ab53c1f7
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950828_113_196_1
       url: https://www.nb.no/items/3a1cf74f80a567475d488142ab53c1f7?page=17
       issued: 1995-08-28
       page: "18"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-08-28, side 18, bekrefter Sarpsborg FK–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-09-03-aalesunds-fk-fyllingen
     date: 1995-09-03
     season: 1995
@@ -40051,47 +40080,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 4adea18990f42011088b68b69103728b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950904_113_202_1
       url: https://www.nb.no/items/4adea18990f42011088b68b69103728b?page=16
       issued: 1995-09-04
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 4-2
-        newspaper: 3-3
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1995-09-04, side 17, bekrefter Aalesunds FK–Fyllingen 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-09-10-fk-haugesund-aalesunds-fk
     date: 1995-09-10
     season: 1995
@@ -40100,39 +40130,53 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 4-3
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e32bd2529f82e3fdc348bb1a7db3ed0d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950911_113_209_1
+      url: https://www.nb.no/items/e32bd2529f82e3fdc348bb1a7db3ed0d?page=16
+      issued: 1995-09-11
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1995-09-11, side 17, bekrefter FK Haugesund–Aalesunds FK 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-09-16-aalesunds-fk-fana
     date: 1995-09-16
     season: 1995
@@ -40145,48 +40189,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 03fbe6c80cbef62ca97c46d7e8b0bcef
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950918_113_215_1
       url: https://www.nb.no/items/03fbe6c80cbef62ca97c46d7e8b0bcef?page=18
       issued: 1995-09-18
       page: "19"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 14
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 5-0
-        newspaper: 5-3
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1995-09-18, side 19, bekrefter Aalesunds FK–Fana 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-09-24-andalsnes-aalesunds-fk
     date: 1995-09-24
     season: 1995
@@ -40199,45 +40243,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 2df168625ba5df7688558e8dc74d3577
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950925_113_221_1
-      url: https://www.nb.no/items/2df168625ba5df7688558e8dc74d3577?page=21
+      url: https://www.nb.no/items/2df168625ba5df7688558e8dc74d3577?page=18
       issued: 1995-09-25
-      page: "22"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "19"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
         - match_report
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 14
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-09-25, side 19, bekrefter Åndalsnes–Aalesunds FK 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1995-10-01-aalesunds-fk-moss
     date: 1995-10-01
     season: 1995
@@ -40250,11 +40297,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -40264,33 +40311,31 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: af077092985e4874d28596893a6620c9
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19951002_113_227_1
       url: https://www.nb.no/items/af077092985e4874d28596893a6620c9?page=16
       issued: 1995-10-02
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-        - results_board
       fieldsAdded:
         - attendance
         - referee
         - venueId
-      newPlayers: 0
+        - lineups.home
+      newPlayers: 14
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1995-10-02, side 17, bekrefter Aalesunds FK–Moss FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1996-04-28-fk-haugesund-aalesunds-fk
     date: 1996-04-28
     season: 1996
