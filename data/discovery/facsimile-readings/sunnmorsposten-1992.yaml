@@ -1,0 +1,637 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1992.
+# Bare fakta fra faktaboksene, poengbørsen og referatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «kampfakta» og står ved referatet. Den gir divisjon, resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb og gule kort uten minutt. Fra 1992
+# har boksen ikke laguttak. AaFKs lag står i «Poengbørs for ÅFK og Hødd», med innbytterne i
+# parentes under spilleren de erstattet («(Petter Hagen 58. min.)»). Poengene er en vurdering
+# og føres ikke.
+#
+# Dagen er kontrollert mot referatet etter tabellen «Hva som teller som sikker dag» i
+# docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md. Dagordet står som kommentar over hver lesing.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1992.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  # Dag: «gårsdagens serieåpning» i mandagsavisa 27. april.
+  - matchId: 1992-04-26-stjordals-blink-aalesunds-fk
+    issueId: "fd52cbcf4709fe00ddecb34d94cfeaae"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920427_110_96_1
+    issued: 1992-04-27
+    page: 15
+    printed: { home: 0, away: 0 }
+    venue: Øverlands Minde
+    attendance: 735
+    referee: Thorbjørn Aass
+    refereeClub: Rosenborg
+    events:
+      - { type: yellow_card, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Bjarne Sønstebø }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Terje Skauvik, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Petter Hagen, minute: 58, replaced: Ingolf Røren }
+    note: >-
+      Boksen gir ikke pausestilling og ikke laguttak. AaFKs lag er lest av poengbørsen på samme
+      side, der keeperen står som «Andre Ulla». Blinks lag står ikke i avisa.
+  # Dag: «mellom erkerivalene ÅFK og Hødd i går» i mandagsavisa 4. mai.
+  - matchId: 1992-05-03-aalesunds-fk-hodd
+    issueId: "435e9275a37e44f27836b10f8ef2528f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920504_110_101_1
+    issued: 1992-05-04
+    page: 15
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2500
+    referee: Lars Kåre Rogne
+    refereeClub: Brattvåg
+    events:
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: André Nevstad }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Christian Busæt, Dag Petter Breivik, Bjarte Skuseth, Frank Austdal, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Ingolf Røren, minute: 78, replaced: Dag Petter Breivik }
+      - team: away
+        starters: [Arve Løseth, Thor Hasund, Even Blakstad, Per Ivar Roald, Egil Ulfstein, Tommy Sylte, André Nevstad, Geir Holstad, Einar Magne Skeide, Geir Hasund, Bjørge Worren]
+        substitutes:
+          - { player: Kenneth Trones, minute: 72, replaced: Tommy Sylte }
+          - { player: Tor Arild Haddal, minute: 83, replaced: Einar Magne Skeide }
+    note: >-
+      Boksen gir ikke pausestilling. Lagene er lest av poengbørsen på samme side.
+  # Dag: ikke nevnt i referatet i mandagsavisa 18. mai. Datoen (lørdag 16. mai) står fra NFF.
+  - matchId: 1992-05-16-bryne-aalesunds-fk
+    issueId: "0035f108262f8ca45aa7f8de3c45b143"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920518_110_113_1
+    issued: 1992-05-18
+    page: 15
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Bryne stadion
+    attendance: 2140
+    referee: Erling Haugen
+    refereeClub: Just
+    events:
+      - { minute: 6, type: goal, team: home, player: Sjur Jarle Hauge }
+      - { minute: 8, type: goal, team: home, player: Stig Norheim }
+      - { minute: 16, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 33, type: goal, team: home, player: Tommy Bergersen }
+      - { minute: 85, type: goal, team: home, player: Geir Atle Undheim }
+      - { type: yellow_card, team: away, player: Erik Fosse }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Petter Hagen, Frank Austdal, Bjarte Skuseth, Dag Petter Breivik, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Ingolf Røren, minute: 15, replaced: Petter Hagen }
+          - { player: Johnny Vattøy, minute: 84, replaced: Bjarte Skuseth }
+    note: >-
+      AaFKs lag er lest av poengbørsen på samme side. Brynes lag står ikke i avisa. Referatet sier
+      at kampen ble stoppet i ti minutter etter flaskekasting.
+  # Dag: «Gårsdagens oppgjør» i torsdagsavisa 21. mai.
+  - matchId: 1992-05-20-aalesunds-fk-strindheim
+    issueId: "3aa28b02c29bb14227f19a83b07d6d8c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920521_110_116_1
+    issued: 1992-05-21
+    page: 19
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 950
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 80, type: goal, team: away, player: Odd Inge Olsen }
+      - { type: yellow_card, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: away, player: Per Morten Haugen }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 80, replaced: Frank Austdal }
+          - { player: Bjørn Brungot, minute: 24, replaced: Ingolf Røren }
+    note: AaFKs lag er lest av poengbørsen på samme side. Strindheims lag står ikke i avisa.
+  # Dag: «på Kråmyra i går ettermiddag» i mandagsavisa 25. mai.
+  - matchId: 1992-05-24-aalesunds-fk-haugar
+    issueId: "921c58d24802e990d0f7803a9086aa43"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920525_110_119_1
+    issued: 1992-05-25
+    page: 15
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 5, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1200
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 4, type: goal, team: home, player: Ingolf Røren }
+      - { minute: 17, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 19, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 26, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 33, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 64, type: goal, team: home, player: Erik Fosse }
+      - { minute: 89, type: goal, team: home, player: Johnny Vattøy }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Terje Skauvik, minute: 65, replaced: Christian Busæt }
+          - { player: Johnny Vattøy, minute: 81, replaced: Kristian Klausen }
+    note: >-
+      Målrekka gir Breiviks andre mål bare med etternavn. Boksen har ingen gule kort. AaFKs lag er
+      lest av «Børs ÅFK» på samme side. Haugars lag står ikke i avisa.
+  # Dag: «I går spilte Austdal spiss» i fredagsavisa 29. mai.
+  - matchId: 1992-05-28-skarbovik-aalesunds-fk
+    issueId: "a64dac2af620968fa6cea803b79b7f37"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920529_110_122_1
+    issued: 1992-05-29
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: SIF stadion
+    attendanceApprox: 700
+    referee: Øyvind Kringstad
+    refereeClub: Valder
+    events:
+      - { minute: 49, type: goal, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Bjørn Solvåg }
+    note: >-
+      1. runde i NM. Boksen fører hjemmelaget som «SIF» og har «Ca. 700 tilskuere». Ingen
+      laguttak i boksen eller referatet.
+  # Dag: «I går kunne han blitt det igjen» i tirsdagsavisa 9. juni, etter 2. pinsedag.
+  - matchId: 1992-06-08-aalesunds-fk-fana
+    issueId: "54facd7b38785920b9826dfb9348e383"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920609_110_130_1
+    issued: 1992-06-09
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1150
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 26, type: goal, team: home, player: Frank Austdal }
+      - { minute: 74, type: goal, team: away, player: Lars Moldestad }
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Jan Eivind Brudvik }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Petter Hagen, minute: 67, replaced: Ingolf Røren }
+          - { player: Johnny Vattøy, minute: 72, replaced: Kristian Klausen }
+    note: AaFKs lag er lest av poengbørsen på samme side. Fanas lag står ikke i avisa.
+  # Dag: «I går manglet ÅFK Klausen og Røren» i fredagsavisa 12. juni.
+  - matchId: 1992-06-11-aalesunds-fk-melhus
+    issueId: "b48862ab4c22a33f79243924d1375dc4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920612_110_133_1
+    issued: 1992-06-12
+    page: 17
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 300
+    referee: Oddbjørn Aam
+    refereeClub: Åmdal
+    events:
+      - { minute: 9, type: goal, team: away, player: Geir Olav Bøgseth }
+      - { minute: 46, type: goal, team: home, player: Frank Austdal }
+      - { minute: 62, type: goal, team: away, player: Dag Berg }
+      - { minute: 86, type: goal, team: away, player: Tom Kjeldsberg }
+      - { type: yellow_card, team: home, player: Bjarte Skuseth }
+      - { type: yellow_card, team: away, player: Bjarne Berg }
+      - { type: yellow_card, team: away, player: Stein Haugbjørg }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Terje Skauvik, Bjørn Brungot, Bjarte Skuseth, Frank Austdal, Johnny Vattøy, Flemming Dyrkorn, Einar Arne Roth]
+        substitutes:
+          - { player: Tor Ola Pracy, minute: 61, replaced: Johnny Vattøy }
+          - { player: Arnt Vidar Fiskerstrand, minute: 52, replaced: Flemming Dyrkorn }
+    note: >-
+      2. runde i NM. AaFKs lag står i boksen bare med etternavn. Fornavnene er tatt fra de andre
+      boksene og poengbørsene fra 1992. Melhus' lag står ikke i avisa.
+  # Dag: ikke nevnt i referatet. Mandagsavisa 22. juni; datoen 21. juni er fra arkivet.
+  - matchId: 1992-06-21-aalesunds-fk-strommen
+    issueId: "cb498f629915277a5f49bf67da9aac63"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920622_110_141_1
+    issued: 1992-06-22
+    page: 15
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 650
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 20, type: penalty_goal, team: home, player: Einar Arne Roth }
+      - { minute: 34, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 38, type: goal, team: away, player: Ole Martin Rundtom }
+      - { minute: 51, type: goal, team: away, player: Espen Haug }
+      - { minute: 72, type: goal, team: away, player: Kjetil Rydje }
+      - { type: yellow_card, team: away, player: Lars Andre Rustad }
+      - { type: yellow_card, team: home, player: Erik Fosse }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Bjørn Brungot, minute: 75, replaced: Bjarte Skuseth }
+    note: >-
+      Referatet nevner ikke dagen. AaFKs lag er lest av poengbørsen på samme side, der keeperen
+      står som «Andre Ulla». Strømmens lag står ikke i avisa.
+  # Dag: ikke nevnt i referatet. Torsdagsavisa 25. juni; datoen 24. juni er fra arkivet.
+  - matchId: 1992-06-24-vard-haugesund-aalesunds-fk
+    issueId: "a0a697324aea0826a695cccaf4760187"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920625_110_144_1
+    issued: 1992-06-25
+    page: 16
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Haugesund stadion
+    attendance: 381
+    referee: Ole Petter Songve
+    refereeClub: Årstad
+    events:
+      - { minute: 28, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 70, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Petter Hagen }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Terje Skauvik, Dag Petter Breivik, Frank Austdal, Bjørn Brungot, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 87, replaced: Einar Arne Roth }
+          - { player: Bjarte Skuseth, minute: 77, replaced: Kristian Klausen }
+    note: >-
+      Referatet nevner ikke dagen. AaFKs lag er lest av «Spillerbørs ÅFK» i referatet, der
+      innbytteren står som «Arnt Fiskerstrand» og keeperen som «Andre Ulla». Vards lag står ikke
+      i avisa.
+  # Dag: «laget i går tapte 0-1 mot Os» og «søndag» i boksen, mandagsavisa 13. juli.
+  - matchId: 1992-07-12-os-aalesunds-fk
+    issueId: "8f9daade9efeaf822d6b2a37b0ae41a8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920713_110_159_1
+    issued: 1992-07-13
+    page: 13
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kuventræ
+    attendance: 245
+    referee: Rune Tollefsen
+    refereeClub: Jarl
+    events:
+      - { minute: 3, type: goal, team: home, player: Jon Norvald Kuven }
+      - { type: yellow_card, team: home, player: Kjell Ove Lunde }
+      - { type: yellow_card, team: home, player: Tommy Hjelle }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Terje Skauvik, Dag Petter Breivik, Frank Austdal, Bjørn Brungot, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Bjarte Skuseth, minute: 60, replaced: Bjørn Brungot }
+          - { player: Arnt Vidar Fiskerstrand, minute: 70, replaced: Ingolf Røren }
+    note: AaFKs lag er lest av poengbørsen på samme side. Os' lag står ikke i avisa.
+  # Dag: ikke nevnt i referatet. Torsdagsavisa 16. juli; datoen 15. juli er fra arkivet.
+  - matchId: 1992-07-15-fyllingen-aalesunds-fk
+    issueId: "6c8d37e716da2149378e20e7eaa0ad5a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920716_110_162_1
+    issued: 1992-07-16
+    page: 17
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Varden Amfi
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 18, type: penalty_goal, team: home, player: Håkon Knudsen }
+      - { minute: 42, type: penalty_goal, team: away, player: Einar Arne Roth }
+      - { minute: 83, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 90, type: penalty_goal, team: home, player: Håkon Knudsen }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Terje Skauvik, Dag Petter Breivik, Bjarte Skuseth, Brian Strømsholm, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Kai Birger Myrold, replaced: Einar Arne Roth }
+          - { player: Christian Busæt, minute: 86, replaced: Kristian Klausen }
+    note: >-
+      Referatet nevner ikke dagen, og boksen gir ikke tilskuertall. Boksen og poengbørsen skriver
+      «Eyvind Syversen». Myrold kom inn i 78. minutt etter boksen og i 75. etter poengbørsen, så
+      minuttet holdes tilbake. Fyllingens lag står ikke i avisa.
+  # Dag: «enn heimelaget i går» i mandagsavisa 20. juli.
+  - matchId: 1992-07-19-aalesunds-fk-djerv-1919
+    issueId: "49cd2ae5258b46580d92128c7134ea8a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920720_110_165_1
+    issued: 1992-07-20
+    page: 13
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 650
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 31, type: goal, team: away, player: Jostein Grindhaug }
+      - { minute: 57, type: goal, team: away, player: Kåre Langesæter }
+      - { minute: 60, type: goal, team: home, player: Petter Hagen }
+      - { minute: 66, type: goal, team: away, player: Thomas Fransson }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Brian Strømsholm, Terje Skauvik, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 81, replaced: Dag Petter Breivik }
+          - { player: Kai Birger Myrold, minute: 46, replaced: Bjarte Skuseth }
+    note: >-
+      Boksen har 650 tilskuere, arkivet 350 fra en ukontrollert OCR-lesing. Tallet står i
+      arbeidslista. Kort: ingen. AaFKs lag er lest av poengbørsen, der Myrold står under Skuseth
+      med «(46. min.)». Djervs lag står ikke i avisa.
+  # Dag: «gårsdagens viktige kamp mot Stjørdals/Blink på Kråmyra» i mandagsavisa 27. juli.
+  - matchId: 1992-07-26-aalesunds-fk-stjordals-blink
+    issueId: "5059cbe9def4ab38a04fdf96ae786123"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920727_110_171_1
+    issued: 1992-07-27
+    page: 14
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 450
+    referee: Terje Klungerbo
+    refereeClub: Rosenborg
+    events:
+      - { minute: 7, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 13, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 35, type: goal, team: away, player: Svein Ove Raaen }
+      - { minute: 87, type: goal, team: away, player: Svein Ove Raaen }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Terje Skauvik, Dag Petter Breivik, Kai Birger Myrold, Frank Austdal, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Christian Busæt, minute: 56, replaced: Erik Fosse }
+          - { player: Bjarte Skuseth, minute: 78, replaced: Kai Birger Myrold }
+    note: >-
+      Boksen har «Ingen kort». Målrekka gir Klausens andre mål og Raaens andre mål bare med
+      etternavn. AaFKs lag er lest av «Spillerpoeng ÅFK» under boksen. Blinks lag står ikke i
+      avisa.
+  # Dag: «skulle gå Hødds veg i går» i mandagsavisa 3. august.
+  - matchId: 1992-08-02-hodd-aalesunds-fk
+    issueId: "282ff5ccd2ce1098c31f44fa081b7a59"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920803_110_177_1
+    issued: 1992-08-03
+    page: 15
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 1300
+    referee: Terje Berentzen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 20, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 58, type: goal, team: away, player: Bjørn Brungot }
+      - { minute: 60, type: goal, team: home, player: Geir Hasund }
+      - { minute: 84, type: goal, team: home, player: Geir Hasund }
+      - { minute: 88, type: goal, team: home, player: Geir Hasund }
+      - { type: yellow_card, team: away, player: Kai Birger Myrold }
+    lineups:
+      - team: home
+        starters: [Ronny Øvergård, Egil Ulfstein, Even Blakstad, Per Ivar Roald, Thor Hasund, Kenneth Trones, André Nevstad, Geir Holstad, Tommy Sylte, Geir Hasund, Bjørge Worren]
+      - team: away
+        starters: [André Ulla, Christian Busæt, Jan Erik Halkjelsvik, Eivind Syversen, Terje Skauvik, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 80, replaced: Christian Busæt }
+          - { player: Bjørn Brungot, minute: 55, replaced: Dag Petter Breivik }
+    note: >-
+      Målrekka gir Hasunds andre og tredje mål bare med etternavn. Lagene er lest av poengbørsen
+      på samme side, som skriver «Kennet Trones» og «Andre Nevstad». Poengbørsen gir ingen
+      innbyttere for Hødd.
+  # Dag: «den uhyre viktige seieren i går» i mandagsavisa 10. august.
+  - matchId: 1992-08-09-strindheim-aalesunds-fk
+    issueId: "117e663c804d5756ae7a4704b6f25eb3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920810_110_183_1
+    issued: 1992-08-10
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal stadion
+    attendance: 89
+    referee: Geir Paulsen
+    refereeClub: Tromsø
+    events:
+      - { minute: 17, type: goal, team: away, player: Bjarte Skuseth }
+      - { type: yellow_card, team: home, player: Espen Søraa }
+      - { type: yellow_card, team: away, player: Bjarte Skuseth }
+      - { type: yellow_card, team: away, player: Arnt Vidar Fiskerstrand }
+    lineups:
+      - team: away
+        starters: [André Ulla, Johnny Vattøy, Jan Erik Halkjelsvik, Eivind Syversen, Terje Skauvik, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Kai Birger Myrold, Petter Hagen, Einar Arne Roth]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 80, replaced: Dag Petter Breivik }
+          - { player: Tor Ola Pracy, minute: 68, replaced: Petter Hagen }
+    note: >-
+      AaFKs lag er lest av poengbørsen for Hødd og ÅFK på samme side. Strindheims lag står ikke i
+      avisa.
+  # Dag: «Alle som var på Kråmyra i går» i mandagsavisa 17. august.
+  - matchId: 1992-08-16-aalesunds-fk-bryne
+    issueId: "122a8f93b87e5881c045015925389ba8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920817_110_189_1
+    issued: 1992-08-17
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 700
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 33, type: goal, team: away, player: Jo Laland }
+      - { minute: 49, type: goal, team: home, player: Frank Austdal }
+      - { minute: 82, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Ståle Oldeide }
+      - { type: yellow_card, team: away, player: Jan Harald Forsmo }
+      - { type: yellow_card, team: away, player: Geir Atle Undheim }
+      - { type: red_card, team: away, player: Geir Atle Undheim }
+    lineups:
+      - team: home
+        starters: [André Ulla, Johnny Vattøy, Eivind Syversen, Jan Erik Halkjelsvik, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Bjarte Skuseth, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Petter Hagen, minute: 46, replaced: Bjarte Skuseth }
+          - { player: Brian Strømsholm, minute: 85, replaced: Kristian Klausen }
+    note: >-
+      Boksen fører Undheim både under gule kort og under rødt kort, uten minutt. AaFKs lag er
+      lest av poengbørsen på samme side. Brynes lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 24. august; lørdag 22. august er fra arkivet.
+  - matchId: 1992-08-22-haugar-aalesunds-fk
+    issueId: "3608324aee30a0963eef889eb299366b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920824_110_195_1
+    issued: 1992-08-24
+    page: 15
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 4 }
+    venue: Haugesund stadion
+    attendance: 136
+    referee: Jarle Tollefsen
+    refereeClub: Jarl
+    events:
+      - { minute: 4, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 13, type: goal, team: away, player: Eivind Syversen }
+      - { minute: 30, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 33, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 75, type: goal, team: home, player: Bjørn H. Olsen }
+      - { type: yellow_card, team: home, player: Stig Håland }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Bjørn Brungot, minute: 75, replaced: Frank Austdal }
+          - { player: Ingolf Røren, minute: 62, replaced: Kai Birger Myrold }
+    note: >-
+      Ingressen nevner ikke dagen. Målrekka gir Klausens andre og tredje mål bare med etternavn.
+      AaFKs lag er lest av poengbørsen under boksen. Haugars lag står ikke i avisa.
+  # Dag: «skuffet over resultatet i går» i mandagsavisa 31. august.
+  - matchId: 1992-08-30-aalesunds-fk-fyllingen
+    issueId: "52233326edb637bc9f0f4a512e3997f7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920831_110_201_1
+    issued: 1992-08-31
+    page: 17
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra
+    attendance: 1156
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 7, type: goal, team: away, player: Håkon Knudsen }
+      - { minute: 29, type: goal, team: away, player: Tor Vikenes }
+      - { type: yellow_card, team: away, player: Arild Andersen }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Ingolf Røren, minute: 74, replaced: Petter Hagen }
+          - { player: Arnt Vidar Fiskerstrand, minute: 88, replaced: Kristian Klausen }
+    note: AaFKs lag er lest av poengbørsen på samme side. Fyllingens lag står ikke i avisa.
+  # Dag: «1. divisjon fotball søndag» i NTB-boksen, mandagsavisa 7. september.
+  - matchId: 1992-09-06-fana-aalesunds-fk
+    issueId: "4338ea7da24a102d1ccdbc47adf4aa10"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920907_110_207_1
+    issued: 1992-09-07
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Fana stadion
+    attendance: 300
+    referee: Erling Haugen
+    refereeClub: Just
+    events:
+      - { minute: 53, type: goal, team: home, player: Arild Fluge Nilsen }
+      - { minute: 72, type: goal, team: home, player: Eirik Høisæther }
+      - { minute: 81, type: goal, team: away, player: Dag Petter Breivik }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 57, replaced: Kristian Klausen }
+    note: >-
+      Boksen er fra NTB og har «Ingen kort.» AaFKs lag er lest av poengbørsen under boksen.
+      Fanas lag står ikke i avisa.
+  # Dag: «I går var det imidlertid lite» i mandagsavisa 14. september.
+  - matchId: 1992-09-13-aalesunds-fk-vard-haugesund
+    issueId: "659731ee386f89346997664ac4621ec4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920914_110_213_1
+    issued: 1992-09-14
+    page: 17
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 620
+    referee: Tor Sunde
+    refereeClub: Kristiansund
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Petter Hagen, Einar Arne Roth, Kristian Klausen]
+        substitutes:
+          - { player: Ingolf Røren, minute: 76, replaced: Petter Hagen }
+          - { player: Arnt Vidar Fiskerstrand, minute: 64, replaced: Kristian Klausen }
+    note: >-
+      Boksen gir ikke pausestilling og har «Ingen kort». AaFKs lag er lest av «Spillerbørs ÅFK»
+      på samme side. Vards lag står ikke i avisa.
+  # Dag: «hans stopperkollega lørdag, Johnny Vattøy» i mandagsavisa 21. september.
+  - matchId: 1992-09-19-strommen-aalesunds-fk
+    issueId: "1ce8ca86f927164dd2201c9b562545db"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920921_110_219_1
+    issued: 1992-09-21
+    page: 17
+    printed: { home: 0, away: 0 }
+    venue: Strømmen stadion
+    attendance: 253
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { type: yellow_card, team: away, player: Frank Austdal }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Johnny Vattøy, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Ola Engvik, Petter Hagen, Einar Arne Roth]
+        substitutes:
+          - { player: Brian Strømsholm, minute: 68, replaced: Kai Birger Myrold }
+          - { player: Kristian Klausen, minute: 55, replaced: Petter Hagen }
+    note: >-
+      Boksen gir ikke pausestilling. AaFKs lag er lest av poengbørsen for Hødd og ÅFK på samme
+      side, der «Kristian Klausen (55. min.)» står på linja under Petter Hagen. Strømmens lag står
+      ikke i avisa.
+  # Dag: «på Haugesund stadion lørdag» i mandagsavisa 28. september.
+  - matchId: 1992-09-26-djerv-1919-aalesunds-fk
+    issueId: "ff53692b3dd2bc084ab35e62a77aeeea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920928_110_225_1
+    issued: 1992-09-28
+    page: 15
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 293
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 90, stoppage: 1, printedMinute: "91", type: goal, team: away, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Vidar Mikkelsen }
+    lineups:
+      - team: away
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Johnny Vattøy, Christian Busæt, Dag Petter Breivik, Ola Engvik, Kai Birger Myrold, Petter Hagen, Einar Arne Roth, Tor Ola Pracy]
+        substitutes:
+          - { player: Terje Skauvik, minute: 25, replaced: Petter Hagen }
+          - { player: Ingolf Røren, minute: 29, replaced: Tor Ola Pracy }
+    note: >-
+      AaFKs lag er lest av poengbørsen på samme side, som skriver «Johny Vattøy». Djervs lag står
+      ikke i avisa.
+  # Dag: «Og det kom i går» i mandagsavisa 5. oktober.
+  - matchId: 1992-10-04-aalesunds-fk-os
+    issueId: "e2f192b8ef32f8b3eb24ab20b84fc2b5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19921005_110_231_1
+    issued: 1992-10-05
+    page: 15
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1350
+    referee: Bjørn Krohnborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 25, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 41, type: goal, team: away, player: Frode Steffensen }
+      - { minute: 67, type: goal, team: away, player: Øyvind Steffensen }
+      - { minute: 88, type: goal, team: home, player: Terje Skauvik }
+      - { type: yellow_card, team: away, player: Dag Tore Skjelde }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Johnny Vattøy, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Ola Engvik, Petter Hagen, Einar Arne Roth]
+        substitutes:
+          - { player: Kristian Klausen, minute: 74, replaced: Ola Engvik }
+          - { player: Terje Skauvik, minute: 63, replaced: Petter Hagen }
+    note: >-
+      AaFKs lag er lest av spillerbørsen på samme side. Os' lag står ikke i avisa.

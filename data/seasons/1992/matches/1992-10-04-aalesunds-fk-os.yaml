@@ -10,13 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: os
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1350
+referee: Bjørn Krohnborg
+events:
+  - minute: 25
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+  - minute: 41
+    type: goal
+    team: away
+    player: Frode Steffensen
+  - minute: 63
+    type: substitution
+    team: home
+    player: Terje Skauvik
+    playerOff: Petter Hagen
+  - minute: 67
+    type: goal
+    team: away
+    player: Øyvind Steffensen
+  - minute: 74
+    type: substitution
+    team: home
+    player: Kristian Klausen
+    playerOff: Ola Engvik
+  - minute: 88
+    type: goal
+    team: home
+    player: Terje Skauvik
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Johnny Vattøy
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Ola Engvik
+      - Petter Hagen
+      - Einar Arne Roth
+    subs:
+      - Kristian Klausen
+      - Terje Skauvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e2f192b8ef32f8b3eb24ab20b84fc2b5?page=14
@@ -40,6 +86,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2f192b8ef32f8b3eb24ab20b84fc2b5?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1992-10-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19921005-e2f192b8ef32f8b3eb24ab20b84fc2b5
+    page: "15"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +111,3 @@ aliases:
   fotball-no: "99132"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19921005-e2f192b8ef32f8b3eb24ab20b84fc2b5
-    page: "15"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

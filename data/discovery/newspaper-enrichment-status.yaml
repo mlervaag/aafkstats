@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 1957
-  withSmpMention: 998
-  matchReports: 904
-  postMatchEvidence: 916
-  canonicalLinked: 939
-  ocrCorrelated: 910
-  facsimileReviewed: 611
-  noOcrCandidate: 118
+  withSmpMention: 1000
+  matchReports: 908
+  postMatchEvidence: 919
+  canonicalLinked: 941
+  ocrCorrelated: 915
+  facsimileReviewed: 635
+  noOcrCandidate: 116
   notFound: 0
   pending: 898
-  residualQueue: 1082
-  enrichmentComplete: 875
-  residualNoOcrCandidate: 118
-  residualConflictCandidate: 29
+  residualQueue: 1075
+  enrichmentComplete: 882
+  residualNoOcrCandidate: 116
+  residualConflictCandidate: 26
   residualPreviewOnly: 20
   residualFixtureOnly: 0
-  residualWeakCandidate: 15
-  lineups: 1051
-  goalscorers: 1244
-  arenas: 1177
-  attendances: 1145
-  referees: 1178
-  halfTimeScores: 1453
-  conflictCandidates: 29
+  residualWeakCandidate: 13
+  lineups: 1074
+  goalscorers: 1264
+  arenas: 1191
+  attendances: 1158
+  referees: 1199
+  halfTimeScores: 1465
+  conflictCandidates: 26
   newLineups: 0
-  newPlayers: 10298
+  newPlayers: 10617
   newGoalscorers: 0
-  newEvents: 1786
-  newArenas: 276
-  newAttendances: 364
-  newReferees: 394
-  newHalfTimeScores: 394
+  newEvents: 1893
+  newArenas: 290
+  newAttendances: 377
+  newReferees: 415
+  newHalfTimeScores: 406
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2271
-  ocrCandidates: 2216
-  visuallyReviewedPages: 611
-  averageCandidatesPerReviewedMatch: 2.09
+  searchedIssues: 2204
+  ocrCandidates: 2150
+  visuallyReviewedPages: 635
+  averageCandidatesPerReviewedMatch: 2.03
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2861,44 +2861,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.16
   "1992":
     canonicalMatchesInScope: 24
-    withSmpMention: 22
-    matchReports: 20
-    postMatchEvidence: 21
-    canonicalLinked: 22
-    ocrCorrelated: 19
-    facsimileReviewed: 0
-    noOcrCandidate: 2
+    withSmpMention: 24
+    matchReports: 24
+    postMatchEvidence: 24
+    canonicalLinked: 24
+    ocrCorrelated: 24
+    facsimileReviewed: 24
+    noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 7
-    enrichmentComplete: 17
-    residualNoOcrCandidate: 2
-    residualConflictCandidate: 3
+    residualQueue: 0
+    enrichmentComplete: 24
+    residualNoOcrCandidate: 0
+    residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
-    residualWeakCandidate: 2
-    lineups: 0
-    goalscorers: 0
-    arenas: 5
-    attendances: 9
-    referees: 3
-    halfTimeScores: 8
-    conflictCandidates: 3
+    residualWeakCandidate: 0
+    lineups: 23
+    goalscorers: 20
+    arenas: 19
+    attendances: 22
+    referees: 24
+    halfTimeScores: 20
+    conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 319
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 5
-    newAttendances: 9
-    newReferees: 3
-    newHalfTimeScores: 8
+    newEvents: 107
+    newArenas: 19
+    newAttendances: 22
+    newReferees: 24
+    newHalfTimeScores: 20
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 91
-    ocrCandidates: 90
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3.75
+    searchedIssues: 24
+    ocrCandidates: 24
+    visuallyReviewedPages: 24
+    averageCandidatesPerReviewedMatch: 1
   "1993":
     canonicalMatchesInScope: 25
     withSmpMention: 22
@@ -4637,13 +4637,6 @@ queue:
   - 1982-09-12-aalesunds-fk-kfk
   - 1990-06-10-aalesunds-fk-hamarkameratene
   - 1991-05-29-stranda-aalesunds-fk
-  - 1992-05-24-aalesunds-fk-haugar
-  - 1992-05-28-skarbovik-aalesunds-fk
-  - 1992-06-08-aalesunds-fk-fana
-  - 1992-06-24-vard-haugesund-aalesunds-fk
-  - 1992-09-13-aalesunds-fk-vard-haugesund
-  - 1992-09-26-djerv-1919-aalesunds-fk
-  - 1992-10-04-aalesunds-fk-os
   - 1993-05-12-aalesunds-fk-kfk
   - 1993-05-16-aalesunds-fk-asane
   - 1993-06-12-fana-aalesunds-fk
@@ -36777,43 +36770,46 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: false
-    attendance: false
-    referee: false
+    attendance: true
+    referee: true
     halfTimeScore: false
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: fd52cbcf4709fe00ddecb34d94cfeaae
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920427_110_96_1
-      url: https://www.nb.no/items/fd52cbcf4709fe00ddecb34d94cfeaae?page=0
+      url: https://www.nb.no/items/fd52cbcf4709fe00ddecb34d94cfeaae?page=14
       issued: 1992-04-27
-      page: "1"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 12
+      newEvents: 1
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-04-27, side 15, bekrefter Stjørdals Blink–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-05-03-aalesunds-fk-hodd
     date: 1992-05-03
     season: 1992
@@ -36826,13 +36822,13 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: false
@@ -36840,31 +36836,33 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 435e9275a37e44f27836b10f8ef2528f
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920504_110_101_1
       url: https://www.nb.no/items/435e9275a37e44f27836b10f8ef2528f?page=14
       issued: 1992-05-04
       page: "15"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
         - match_report
-        - fixture_list
       fieldsAdded:
         - attendance
         - referee
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 25
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-05-04, side 15, bekrefter Aalesunds FK–Hødd 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-05-16-bryne-aalesunds-fk
     date: 1992-05-16
     season: 1992
@@ -36877,48 +36875,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 0035f108262f8ca45aa7f8de3c45b143
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920518_110_113_1
       url: https://www.nb.no/items/0035f108262f8ca45aa7f8de3c45b143?page=14
       issued: 1992-05-18
       page: "15"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-05-18, side 15, bekrefter Bryne–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-05-20-aalesunds-fk-strindheim
     date: 1992-05-20
     season: 1992
@@ -36931,12 +36929,12 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -36945,35 +36943,34 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 3aa28b02c29bb14227f19a83b07d6d8c
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920521_110_116_1
       url: https://www.nb.no/items/3aa28b02c29bb14227f19a83b07d6d8c?page=18
       issued: 1992-05-21
       page: "19"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - referee
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-05-21, side 19, bekrefter Aalesunds FK–Strindheim 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-05-24-aalesunds-fk-haugar
     date: 1992-05-24
     season: 1992
@@ -36986,47 +36983,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 921c58d24802e990d0f7803a9086aa43
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920525_110_119_1
-      url: https://www.nb.no/items/921c58d24802e990d0f7803a9086aa43?page=0
+      url: https://www.nb.no/items/921c58d24802e990d0f7803a9086aa43?page=14
       issued: 1992-05-25
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 7-0
-        newspaper: 5-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1992-05-25, side 15, bekrefter Aalesunds FK–Haugar 7–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-05-28-skarbovik-aalesunds-fk
     date: 1992-05-28
     season: 1992
@@ -37036,46 +37035,49 @@ entries:
     homeAway: away
     score: 0-1
     hasSmpMention: true
-    hasMatchReport: false
+    hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: weak_candidate
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: a64dac2af620968fa6cea803b79b7f37
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920529_110_122_1
-      url: https://www.nb.no/items/a64dac2af620968fa6cea803b79b7f37?page=17
+      url: https://www.nb.no/items/a64dac2af620968fa6cea803b79b7f37?page=16
       issued: 1992-05-29
-      page: "18"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
-      fieldsAdded: []
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 1
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-05-29, side 17, bekrefter Skarbøvik–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-06-08-aalesunds-fk-fana
     date: 1992-06-08
     season: 1992
@@ -37088,48 +37090,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 54facd7b38785920b9826dfb9348e383
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920609_110_130_1
-      url: https://www.nb.no/items/54facd7b38785920b9826dfb9348e383?page=20
+      url: https://www.nb.no/items/54facd7b38785920b9826dfb9348e383?page=16
       issued: 1992-06-09
-      page: "21"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
         - match_report
-        - fixture_list
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 1-1
-        newspaper: 6-0
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1992-06-09, side 17, bekrefter Aalesunds FK–Fana 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-06-11-aalesunds-fk-melhus
     date: 1992-06-11
     season: 1992
@@ -37142,43 +37145,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: b48862ab4c22a33f79243924d1375dc4
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920612_110_133_1
-      url: https://www.nb.no/items/b48862ab4c22a33f79243924d1375dc4?page=17
+      url: https://www.nb.no/items/b48862ab4c22a33f79243924d1375dc4?page=16
       issued: 1992-06-12
-      page: "18"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - results_board
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-06-12, side 17, bekrefter Aalesunds FK–Melhus 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-06-21-aalesunds-fk-strommen
     date: 1992-06-21
     season: 1992
@@ -37191,49 +37200,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: cb498f629915277a5f49bf67da9aac63
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920622_110_141_1
       url: https://www.nb.no/items/cb498f629915277a5f49bf67da9aac63?page=14
       issued: 1992-06-22
       page: "15"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - results_board
-        - fixture_list
-        - standings
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 12
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-06-22, side 15, bekrefter Aalesunds FK–Strømmen 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-06-24-vard-haugesund-aalesunds-fk
     date: 1992-06-24
     season: 1992
@@ -37242,39 +37250,53 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 0-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a0a697324aea0826a695cccaf4760187
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920625_110_144_1
+      url: https://www.nb.no/items/a0a697324aea0826a695cccaf4760187?page=15
+      issued: 1992-06-25
+      page: "16"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1992-06-25, side 16, bekrefter Vard Haugesund–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-07-12-os-aalesunds-fk
     date: 1992-07-12
     season: 1992
@@ -37287,44 +37309,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 8f9daade9efeaf822d6b2a37b0ae41a8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920713_110_159_1
       url: https://www.nb.no/items/8f9daade9efeaf822d6b2a37b0ae41a8?page=12
       issued: 1992-07-13
       page: "13"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
         - match_report
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-07-13, side 13, bekrefter Os–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-07-15-fyllingen-aalesunds-fk
     date: 1992-07-15
     season: 1992
@@ -37337,22 +37362,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 6c8d37e716da2149378e20e7eaa0ad5a
@@ -37360,22 +37385,23 @@ entries:
       url: https://www.nb.no/items/6c8d37e716da2149378e20e7eaa0ad5a?page=16
       issued: 1992-07-16
       page: "17"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - results_board
         - match_report
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-07-16, side 17, bekrefter Fyllingen–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-07-19-aalesunds-fk-djerv-1919
     date: 1992-07-19
     season: 1992
@@ -37388,47 +37414,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 49cd2ae5258b46580d92128c7134ea8a
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920720_110_165_1
       url: https://www.nb.no/items/49cd2ae5258b46580d92128c7134ea8a?page=12
       issued: 1992-07-20
       page: "13"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
       fieldsAdded:
         - attendance
         - venueId
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-07-20, side 13, bekrefter Aalesunds FK–Djerv 1919 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-07-26-aalesunds-fk-stjordals-blink
     date: 1992-07-26
     season: 1992
@@ -37441,44 +37468,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 5059cbe9def4ab38a04fdf96ae786123
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920727_110_171_1
-      url: https://www.nb.no/items/5059cbe9def4ab38a04fdf96ae786123?page=0
+      url: https://www.nb.no/items/5059cbe9def4ab38a04fdf96ae786123?page=13
       issued: 1992-07-27
-      page: "1"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "14"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-07-27, side 14, bekrefter Aalesunds FK–Stjørdals Blink 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-08-02-hodd-aalesunds-fk
     date: 1992-08-02
     season: 1992
@@ -37491,47 +37523,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 282ff5ccd2ce1098c31f44fa081b7a59
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920803_110_177_1
       url: https://www.nb.no/items/282ff5ccd2ce1098c31f44fa081b7a59?page=14
       issued: 1992-08-03
       page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+      newPlayers: 24
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-08-03, side 15, bekrefter Hødd–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-08-09-strindheim-aalesunds-fk
     date: 1992-08-09
     season: 1992
@@ -37544,45 +37578,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 117e663c804d5756ae7a4704b6f25eb3
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920810_110_183_1
-      url: https://www.nb.no/items/117e663c804d5756ae7a4704b6f25eb3?page=0
+      url: https://www.nb.no/items/117e663c804d5756ae7a4704b6f25eb3?page=16
       issued: 1992-08-10
-      page: "1"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-08-10, side 17, bekrefter Strindheim–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-08-16-aalesunds-fk-bryne
     date: 1992-08-16
     season: 1992
@@ -37595,43 +37633,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 122a8f93b87e5881c045015925389ba8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920817_110_189_1
-      url: https://www.nb.no/items/122a8f93b87e5881c045015925389ba8?page=0
+      url: https://www.nb.no/items/122a8f93b87e5881c045015925389ba8?page=14
       issued: 1992-08-17
-      page: "1"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-08-17, side 15, bekrefter Aalesunds FK–Bryne 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-08-22-haugar-aalesunds-fk
     date: 1992-08-22
     season: 1992
@@ -37644,45 +37688,49 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 3608324aee30a0963eef889eb299366b
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920824_110_195_1
-      url: https://www.nb.no/items/3608324aee30a0963eef889eb299366b?page=16
+      url: https://www.nb.no/items/3608324aee30a0963eef889eb299366b?page=14
       issued: 1992-08-24
-      page: "17"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - unknown
-        - standings
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 7
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-08-24, side 15, bekrefter Haugar–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-08-30-aalesunds-fk-fyllingen
     date: 1992-08-30
     season: 1992
@@ -37695,22 +37743,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
+    lineup: true
+    goalscorers: true
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 52233326edb637bc9f0f4a512e3997f7
@@ -37718,24 +37766,25 @@ entries:
       url: https://www.nb.no/items/52233326edb637bc9f0f4a512e3997f7?page=16
       issued: 1992-08-31
       page: "17"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
-        - standings
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - venueId
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-08-31, side 17, bekrefter Aalesunds FK–Fyllingen 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-09-06-fana-aalesunds-fk
     date: 1992-09-06
     season: 1992
@@ -37748,22 +37797,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 4338ea7da24a102d1ccdbc47adf4aa10
@@ -37771,23 +37820,24 @@ entries:
       url: https://www.nb.no/items/4338ea7da24a102d1ccdbc47adf4aa10?page=16
       issued: 1992-09-07
       page: "17"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - results_board
       fieldsAdded:
         - attendance
         - home.halfTimeScore
         - away.halfTimeScore
-      newPlayers: 0
-      newEvents: 0
+        - referee
+        - events
+        - lineups.away
+      newPlayers: 12
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-09-07, side 17, bekrefter Fana–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-09-13-aalesunds-fk-vard-haugesund
     date: 1992-09-13
     season: 1992
@@ -37796,39 +37846,51 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
+    arena: true
+    attendance: true
+    referee: true
     halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 659731ee386f89346997664ac4621ec4
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920914_110_213_1
+      url: https://www.nb.no/items/659731ee386f89346997664ac4621ec4?page=16
+      issued: 1992-09-14
+      page: "17"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1992-09-14, side 17, bekrefter Aalesunds FK–Vard Haugesund 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-09-19-strommen-aalesunds-fk
     date: 1992-09-19
     season: 1992
@@ -37841,11 +37903,11 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: false
     arena: true
     attendance: true
@@ -37855,33 +37917,32 @@ entries:
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 1ce8ca86f927164dd2201c9b562545db
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920921_110_219_1
       url: https://www.nb.no/items/1ce8ca86f927164dd2201c9b562545db?page=16
       issued: 1992-09-21
       page: "17"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-        - standings
       fieldsAdded:
         - attendance
         - referee
         - venueId
-      newPlayers: 0
-      newEvents: 0
+        - events
+        - lineups.away
+      newPlayers: 13
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-09-21, side 17, bekrefter Strømmen–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-09-26-djerv-1919-aalesunds-fk
     date: 1992-09-26
     season: 1992
@@ -37891,47 +37952,52 @@ entries:
     homeAway: away
     score: 0-1
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: weak_candidate
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 02c044d75c4c52ef438b988095f542d1
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920925_110_223_1
-      url: https://www.nb.no/items/02c044d75c4c52ef438b988095f542d1?page=20
-      issued: 1992-09-25
-      page: "21"
-      searchedIssues: 5
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: ff53692b3dd2bc084ab35e62a77aeeea
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19920928_110_225_1
+      url: https://www.nb.no/items/ff53692b3dd2bc084ab35e62a77aeeea?page=14
+      issued: 1992-09-28
+      page: "15"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
         - match_report
-        - standings
-        - unknown
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1992-09-28, side 15, bekrefter Djerv 1919–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1992-10-04-aalesunds-fk-os
     date: 1992-10-04
     season: 1992
@@ -37944,48 +38010,48 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
-    conflictCandidate: true
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: conflict_candidate
-    enrichmentStatus: residual
-    residualReason: conflict_candidate
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: e2f192b8ef32f8b3eb24ab20b84fc2b5
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19921005_110_231_1
       url: https://www.nb.no/items/e2f192b8ef32f8b3eb24ab20b84fc2b5?page=14
       issued: 1992-10-05
       page: "15"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
         - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+      newPlayers: 13
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      conflict:
-        field: score
-        canonical: 2-2
-        newspaper: 1-2
-      note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+      note: Faktaboksen i Sunnmørsposten 1992-10-05, side 15, bekrefter Aalesunds FK–Os 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-02-aalesunds-fk-hodd
     date: 1993-05-02
     season: 1993

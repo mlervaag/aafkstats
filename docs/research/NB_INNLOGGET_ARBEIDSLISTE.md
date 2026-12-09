@@ -19,6 +19,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1989 | Sunnmørsposten | 22 av 22 | |
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
+| 1992 | Sunnmørsposten | 24 av 24 | |
 | 1994 | Sunnmørsposten | 24 av 24 | |
 | 1995 | Sunnmørsposten | 25 av 25 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
@@ -425,6 +426,38 @@ som i 1989.
 - Trykte former som er beholdt: dommer «Terje Berentzen» (Lyngbø) i juni og «Terje Berentsen»
   i juli, og «Ivar A. Eriksen» (Vikersund), ført som Ivar Eriksen.
 
+### 1992
+
+Alle 24 kampene i 1. divisjon og NM er lest. Boksen heter «kampfakta» og står ved referatet,
+men har ikke laguttak fra 1992. AaFKs lag står i poengbørsen på samme side, med innbytterne i
+parentes under spilleren de erstattet. Mot Hødd har børsen begge lagene, ellers bare AaFKs.
+Resultatet stemmer med tabellen (6–8–8, 31–28). Ingen kamper har målscorere uten minutt.
+
+- `1992-07-19-aalesunds-fk-djerv-1919`: boksen har 650 tilskuere. Arkivet har 350 fra en
+  OCR-lesing av samme utgave som ikke ble kontrollert mot faksimilen. Tallet er ikke endret
+  her. Det rettes i en egen PR med et `--consume`-unntak som eieren godkjenner.
+- Referatet nevner ikke dagen for Bryne–AaFK 16. mai, AaFK–Strømmen 21. juni, Vard–AaFK
+  onsdag 24. juni, Fyllingen–AaFK 15. juli og Haugar–AaFK 22. august. Datoene står fra
+  arkivet, og avisa dagen etter eller mandagsavisa har referatet, så kampene er lest. Dagen er
+  ikke bekreftet av avisa.
+- `1992-07-15-fyllingen-aalesunds-fk`: boksen har ikke tilskuertall. Boksen gir Kai Birger
+  Myrolds innbytte i 78. minutt, poengbørsen i 75. Minuttet er holdt tilbake.
+- `1992-05-28-skarbovik-aalesunds-fk` (NM): boksen har «Ca. 700 tilskuere», som står som
+  `attendanceApprox` i lesingen og ikke i kampfila. Laget står verken i boksen eller referatet.
+- `1992-06-11-aalesunds-fk-melhus` (NM): AaFKs lag står i boksen bare med etternavn.
+  Fornavnene er tatt fra de andre boksene og børsene fra 1992.
+- Boksen gir ikke pausestilling for Stjørdals/Blink–AaFK 26. april, AaFK–Hødd 3. mai,
+  AaFK–Vard 13. september og Strømmen–AaFK 19. september.
+- Banene «Øverlands Minde» (Stjørdals/Blink), «SIF stadion» (Skarbøvik), «Kuventræ» (Os),
+  «Varden Amfi» (Fyllingen) og «Fana stadion» finnes ikke i arkivet. Kommandoen lister dem, og
+  banen er ikke ført. De kan få alias eller opprettes for hånd i en egen PR.
+- Navn: «Andre Ulla», «Eyvind Syversen», «Arnt Fiskerstrand» og «Johny Vattøy» er ført som
+  André Ulla, Eivind Syversen, Arnt Vidar Fiskerstrand og Johnny Vattøy, slik de andre børsene
+  og arkivet skriver. Hødd-børsen 3. august har «Kennet Trones» og «Andre Nevstad», ført som
+  Kenneth Trones, slik børsen 3. mai skriver, og André Nevstad.
+- Trykt form som er beholdt: dommer «Thorbjørn Aass» (Rosenborg). Arkivet har en Torbjørn Aas
+  fra Brage i 1982, og navnene er ikke slått sammen.
+
 ### 1994
 
 Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke laguttak, og
@@ -725,7 +758,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1991, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
