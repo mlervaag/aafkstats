@@ -61,6 +61,9 @@ externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
     date: 1986-08-14
+  - publisher: Namdal Arbeiderblad
+    url: https://www.nb.no/items/28299201cfc537adedfa94344bee55cc?page=8
+    date: 1986-08-14
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -96,6 +99,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1986-08-14, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/28299201cfc537adedfa94344bee55cc?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Namdal Arbeiderblad 1986-08-14, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19860524-b6bfd16b8dbc29df72e71cb8a3919331
     page: "9"
