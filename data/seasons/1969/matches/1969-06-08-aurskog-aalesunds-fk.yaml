@@ -1,0 +1,74 @@
+id: 1969-06-08-aurskog-aalesunds-fk
+date: 1969-06-08
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: aurskog
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+referee: Edgar Larsen
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - minute: 50
+    type: goal
+    team: home
+    player: Jan Solberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4368cb2e91119c47e4ea2ec74701ec88?page=2
+    date: 1969-06-09
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/7f2fee4197a946b0297f896d42d8b84b?page=13
+    date: 1969-06-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4368cb2e91119c47e4ea2ec74701ec88?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 9.6.1969 s. 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. En bildetekst ved referatet fra Aurskog sier «i går», søndag 8. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f2fee4197a946b0297f896d42d8b84b?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 9.6.1969 s. 14 har eget referat fra en medarbeider, datert Aurskog «søndag», og s. 15 har Aurskog–Ålesund 1–1. Tidens Krav har ikke resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4368cb2e91119c47e4ea2ec74701ec88?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-06-09, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f2fee4197a946b0297f896d42d8b84b?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1969-06-09, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

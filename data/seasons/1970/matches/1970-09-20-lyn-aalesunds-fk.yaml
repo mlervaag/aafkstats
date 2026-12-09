@@ -1,0 +1,75 @@
+id: 1970-09-20-lyn-aalesunds-fk
+date: 1970-09-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: lyn
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: ullevaal
+neutralVenue: false
+events:
+  - minute: 44
+    type: goal
+    team: home
+    player: Sven Otto Birkeland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5b5bf1707b9de686f4733534fd27e483?page=1
+    date: 1970-09-21
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/704753092fe5b737492a036527109ea6?page=15
+    date: 1970-09-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b5bf1707b9de686f4733534fd27e483?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 21.9.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/704753092fe5b737492a036527109ea6?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Arbeiderbladet 21.9.1970 s. 16 har eget referat som sier at Lyn vant 1–0 over Aalesund på Ullevaal «søndag», 20. september, og s. 14 har Lyn–Aalesund 1–0. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b39324ca3dad940ab5ab52e28ebb9b8?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 21.9.1970 s. 3 har Lyn–Ålesund 1–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b5bf1707b9de686f4733534fd27e483?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-09-21, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/704753092fe5b737492a036527109ea6?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-09-21, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -225,7 +225,8 @@ describe("newspaper enrichment status", () => {
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
     // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
     // gjelder de sju privatkampene og to NM-kampene fra 1964 som ble lest senere. VRF–AaFK
-    // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni.
+    // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni. De 49 seriekampene fra
+    // 2. divisjon 1968–1971 i sunnmorsposten-1968.yaml til -1971.yaml hører heller ikke til låsen.
     const lestILesefil = new Set([
       "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
       "1963-06-09-greaker-aalesunds-fk", "1963-06-16-raufoss-il-aalesunds-fk", "1963-08-25-aalesunds-fk-raufoss-il",
@@ -235,9 +236,26 @@ describe("newspaper enrichment status", () => {
       "1964-03-22-spjelkavik-aalesunds-fk", "1964-04-04-aalesunds-fk-spjelkavik", "1964-04-07-valder-aalesunds-fk",
       "1964-04-11-aalesunds-fk-skarbovik", "1964-04-18-aalesunds-fk-velledalen-ringen", "1964-04-25-molde-fk-aalesunds-fk",
       "1964-06-06-velledalen-ringen-aalesunds-fk", "1964-06-28-aalesunds-fk-zeljeznicar", "1964-07-01-aalesunds-fk-rollon",
+      "1968-05-05-aalesunds-fk-raufoss-il", "1968-05-12-mjondalen-aalesunds-fk", "1968-05-19-aalesunds-fk-hodd",
+      "1968-05-26-aalesunds-fk-hamarkameratene", "1968-06-03-steinkjer-aalesunds-fk", "1968-06-09-aalesunds-fk-gjovik-lyn",
+      "1968-06-16-aurskog-aalesunds-fk", "1968-08-11-raufoss-il-aalesunds-fk", "1968-08-25-aalesunds-fk-mjondalen",
+      "1968-09-01-hodd-aalesunds-fk", "1968-09-08-hamarkameratene-aalesunds-fk", "1968-09-22-aalesunds-fk-steinkjer",
+      "1968-09-29-gjovik-lyn-aalesunds-fk", "1968-10-06-aalesunds-fk-aurskog", "1969-05-04-hamarkameratene-aalesunds-fk",
+      "1969-05-11-aalesunds-fk-orn", "1969-05-15-falken-aalesunds-fk", "1969-06-08-aurskog-aalesunds-fk",
+      "1969-06-15-aalesunds-fk-frigg", "1969-06-21-raufoss-il-aalesunds-fk", "1969-08-10-aalesunds-fk-hamarkameratene",
+      "1969-08-17-orn-aalesunds-fk", "1969-08-31-aalesunds-fk-falken", "1969-09-07-aalesunds-fk-aurskog",
+      "1969-09-14-stabaek-aalesunds-fk", "1969-09-28-aalesunds-fk-raufoss-il", "1969-10-05-frigg-aalesunds-fk",
+      "1970-05-09-valerenga-aalesunds-fk", "1970-05-15-aalesunds-fk-steinkjer", "1970-05-24-eik-tonsberg-aalesunds-fk",
+      "1970-05-31-aalesunds-fk-lyn", "1970-06-14-raufoss-il-aalesunds-fk", "1970-06-21-aalesunds-fk-drafn",
+      "1970-08-02-aurskog-aalesunds-fk", "1970-08-16-aalesunds-fk-valerenga", "1970-08-23-steinkjer-aalesunds-fk",
+      "1970-09-06-aalesunds-fk-eik-tonsberg", "1970-09-20-lyn-aalesunds-fk", "1970-09-27-aalesunds-fk-raufoss-il",
+      "1970-10-11-drafn-aalesunds-fk", "1971-05-09-aalesunds-fk-aurskog", "1971-06-11-skeid-aalesunds-fk",
+      "1971-06-20-aalesunds-fk-steinkjer", "1971-08-08-aalesunds-fk-molde-fk", "1971-08-22-aurskog-aalesunds-fk",
+      "1971-08-29-aalesunds-fk-raufoss-il", "1971-09-05-stabaek-aalesunds-fk", "1971-09-12-aalesunds-fk-eidsvold-turn",
+      "1971-10-03-steinkjer-aalesunds-fk",
     ]);
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(23).fill("complete"));
+      .toEqual(Array(72).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
       && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
 

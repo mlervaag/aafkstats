@@ -55,16 +55,25 @@ describe("Avisartikler i webarkivet", () => {
     // ble slettet med sin artikkel. Lesingen av Tidens Krav 1965–1967 og
     // 1972–1979 lenket 32 referater som manglet, tretten av dem til kamper som ikke hadde noe
     // referat fra før. Faksimilen av Sunnmørsposten 1999 ga atten referater til, og tretten av
-    // kampene hadde ingen artikkel fra før.
-    expect(articles).toHaveLength(1384);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1250);
+    // kampene hadde ingen artikkel fra før. De 49 seriekampene fra 2. divisjon 1968–1971 kom til
+    // med referatet i Sunnmørsposten og 44 referater i åpne aviser: 30 i Arbeiderbladet, tre i
+    // Tidens Krav, fire i Oppland Arbeiderblad og sju i fem andre aviser.
+    expect(articles).toHaveLength(1477);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1299);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
     // er også motstanderens aviser, med atten faktabokser fra kampene mot Bodø-klubbene,
     // Fredrikstad og Moss 1976–1997. Bergens Arbeiderblad, Hamar Arbeiderblad og Namdal Arbeiderblad
-    // har én boks hver, fra AaFK–Varegg 1982, AaFK–Ham-Kam 1990 og Namsos–AaFK 1986.
-    const publishers = ["Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis", "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad"];
+    // har én boks hver, fra AaFK–Varegg 1982, AaFK–Ham-Kam 1990 og Namsos–AaFK 1986. De sju
+    // siste har referater fra seriekampene 1968–1971, der Sunnmørsposten mangler dagen eller
+    // minuttene, eller der referatet viser et avvik.
+    const publishers = [
+      "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
+      "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
+      "Arbeiderbladet", "Oppland Arbeiderblad", "Indre Akershus Blad", "Asker og Bærums Budstikke", "Drammens Tidende",
+      "Glåmdalen", "Nationen",
+    ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
   });

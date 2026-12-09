@@ -1,0 +1,60 @@
+id: 1968-06-09-aalesunds-fk-gjovik-lyn
+date: 1968-06-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: gjovik-lyn
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 3200
+referee: Asbjørn Talsethagen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f38f1e49e620574fcaffdc09945da821?page=2
+    date: 1968-06-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f38f1e49e620574fcaffdc09945da821?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 10.6.1968 s. 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla stadion sier «i går», søndag 9. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5d6505fa3b2e41cea2ec8bb370fdb23?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 10.6.1968 s. 6 har Aalesund–Gj./Lyn 1–1 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f38f1e49e620574fcaffdc09945da821?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-06-10, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

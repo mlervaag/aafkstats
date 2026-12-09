@@ -1,0 +1,36 @@
+# Lesing fra faksimilen av Nationen, Aalesund–Lyn 31. mai 1970.
+# Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Arbeiderbladet har ikke kampen. Nationen trykte NTB-referatet, som er datert
+# Ålesund og sier at kampen gikk søndag. Oppland Arbeiderblad trykte samme NTB-tekst
+# og regnes ikke som en egen kilde. Lest fra faksimilen og OCR-teksten, som er åpen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/nationen-1970.yaml
+contract: nb-facsimile-readings@1
+newspaper: Nationen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Nationen er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved lesingen,
+  så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte den ut.
+reviewLog: false
+readings:
+  - matchId: 1970-05-31-aalesunds-fk-lyn
+    issueId: "fd534c4436df5b9527845bb6e7af5413"
+    urn: URN:NBN:no-nb_digavis_nationen_null_null_19700601_53_123_1
+    issued: 1970-06-01
+    page: 8
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 3 }
+    venue: Aksla stadion
+    events:
+      - { minute: 10, type: goal, team: away, player: Trygve Christophersen }
+      - { minute: 20, type: goal, team: away, player: Sven Otto Birkeland }
+      - { minute: 26, type: goal, team: away, player: Sven Otto Birkeland }
+      - { printedMinute: "et par minutter ut i 2. omgang", type: goal, team: away, player: Trygve Christophersen }
+    note: NTB-referat. Sunnmørsposten har 30 minutter for det tredje målet. Resultatspalten på samme side har 0–4. Ingen laguttak, dommer eller tilskuertall.

@@ -1,0 +1,72 @@
+id: 1970-05-09-valerenga-aalesunds-fk
+date: 1970-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: valerenga
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+venueId: bislett-stadion
+neutralVenue: false
+attendance: 2833
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7fe520df6e2252db72ba56930560673b?page=1
+    date: 1970-05-11
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/b21835f5c7b525d5fd1ce3dd9911e11f?page=20
+    date: 1970-05-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7fe520df6e2252db72ba56930560673b?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 11.5.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant på Bislett «lørdag» ettermiddag, 9. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b21835f5c7b525d5fd1ce3dd9911e11f?page=20
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 11.5.1970 s. 21 har et referat som sier at Aalesund vant 3–0 på Bislett «lørdag», og s. 20 har Vålerengen–Aalesund 0–3. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5e844989522350ec66ba480399f686c4?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 11.5.1970 s. 8 har Vålerengen–Aales. 0–3 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7fe520df6e2252db72ba56930560673b?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+    note: Lest i faksimile av Sunnmørsposten 1970-05-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b21835f5c7b525d5fd1ce3dd9911e11f?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-05-11, side 21, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

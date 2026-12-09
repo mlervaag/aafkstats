@@ -1,0 +1,225 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1970.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Avisa hadde ingen faktaboks i 1970. Resultat, pause, bane, tilskuere, dommer og
+# målrekke er lest ut av selve referatet. Minuttet står bare når referatet sier det;
+# «etter 11 min.» i andre omgang føres som 56 med det trykte minuttet ved siden av.
+# Et mål uten minutt står her i rekkefølgen referatet gir, men føres ikke i kampfila.
+# Bare referatet fra Aurskog 3. august har laguttak, og det gir bare etternavn.
+# Fornavnene står i navnelista under, og er de samme som i resten av sesongen.
+#
+# Banene på Raufoss, i Tønsberg, på Aurskog og i Steinkjer står ikke i baneregisteret.
+#
+# Dommeren i kampene på Raufoss 14. juni og i Drammen 11. oktober var Eriksen fra Rygge,
+# men fornavnet varierer mellom avisene (Jan, John, Jon Erik og Johnny). Han er derfor
+# ikke ført med navn.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1970.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Referatet om Lyn 1. juni gir bare etternavn på målscorerne. NTB gir fornavnene.
+  Christophersen: Trygve Christophersen
+  Birkeland: Sven Otto Birkeland
+  # Laguttaket fra Aurskog 3. august.
+  Huus: Anton Huus
+  Loe: Nils Petter Loe
+  Viddal: Svein Viddal
+  Engvik: Odd Arne Engvik
+  Farstad: Anders Farstad
+  Havnevik: Kjell Havnevik
+  Slinning: Arnstein Slinning
+  Refsnes: Jan Refsnes
+  Klausen: Arnulf Klausen
+  Nedregaard: Steinar Nedregård
+  Tøgersen: Svein Tøgersen
+readings:
+  - matchId: 1970-05-09-valerenga-aalesunds-fk
+    issueId: "7fe520df6e2252db72ba56930560673b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700511_88_106_1
+    issued: 1970-05-11
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Bislett stadion
+    attendance: 2833
+    events:
+      - { minute: 20, printedMinute: "20. min.", type: goal, team: away, player: Svein Viddal }
+      - { printedMinute: "kort før pause", type: goal, team: away, player: Per Skotte }
+      - { printedMinute: "mot slutten", type: goal, team: away, player: Olav Rebbestad }
+    note: Skuddet fra Rebbestad ble styrt av en Vålerengen-spiller. ÅFK manglet Anders Farstad. Ingen laguttak eller dommer.
+  - matchId: 1970-05-15-aalesunds-fk-steinkjer
+    issueId: "610cf08304b284ef7fa0f65a9409d086"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700516_88_111_1
+    issued: 1970-05-16
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 2000
+    referee: Frank Skadal
+    refereeClub: Brann
+    events: []
+    note: Kampen gikk fredag. Linjedommere var Robert Iversen og Bjarne Hoff. Banen er ikke navngitt. Ingen laguttak.
+  - matchId: 1970-05-24-eik-tonsberg-aalesunds-fk
+    issueId: "cd035883c73324e6b5ea130733178955"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700525_88_117_1
+    issued: 1970-05-25
+    page: 2
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 2800
+    referee: Sverre Nordhaug
+    refereeClub: Eidsvoll Turn
+    events: []
+    note: Referatet er datert Tønsberg. Arbeiderbladet sier at kampen gikk på Tønsberg gressbane, som ikke står i baneregisteret. Ingen laguttak.
+  - matchId: 1970-05-31-aalesunds-fk-lyn
+    issueId: "40563ea08b7d612dcea49def41e11502"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700601_88_123_1
+    issued: 1970-06-01
+    page: 3
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 3 }
+    attendanceApprox: 2500
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 10, printedMinute: "etter 10 min.", type: goal, team: away, player: Christophersen }
+      - { minute: 20, printedMinute: "ti min. seinere", type: goal, team: away, player: Birkeland }
+      - { minute: 30, printedMinute: "etter 30 min.", type: goal, team: away, player: Birkeland }
+      - { printedMinute: "rett etter pause", type: goal, team: away, player: Christophersen }
+    note: Linjedommere var Hoff og Godø. NTB har 26 minutter for det tredje målet. Ingen laguttak.
+  - matchId: 1970-06-14-raufoss-il-aalesunds-fk
+    issueId: "33eb187c3e5508612bf75154055cfd23"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700615_88_135_1
+    issued: 1970-06-15
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    attendanceApprox: 600
+    events:
+      - { minute: 5, printedMinute: "etter fem min.", type: goal, team: away, player: Olav Rebbestad }
+      - { minute: 10, printedMinute: "fem min. senere", type: goal, team: home, player: John Mair }
+      - { printedMinute: "knapt en halvtime", type: goal, team: home, player: John Mair }
+    note: Kjell Havnevik erstattet Arnstein Slinning i siste kvarter, uten minutt. Oppland Arbeiderblad og Arbeiderbladet har 20 minutter for utligningen. Ingen laguttak eller dommer.
+  - matchId: 1970-06-21-aalesunds-fk-drafn
+    issueId: "6ce837618293f22cb156a224483d8bbc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700622_88_141_1
+    issued: 1970-06-22
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 664
+    referee: Arthur Johnsen
+    refereeClub: Nymark
+    events:
+      - { minute: 72, printedMinute: "18 minutter før slutt", type: goal, team: home, player: Per Skotte }
+      - { minute: 79, printedMinute: "sju min. senere", type: goal, team: home, player: Olav Rebbestad }
+      - { minute: 89, printedMinute: "et minutt igjen", type: goal, team: home, player: Per Skotte }
+      - { printedMinute: "rett fra avspark", type: goal, team: away, player: Roar Løwer Nilsen }
+    note: 664 betalende tilskuere. Drafns mål kom rett fra avspark, uten minutt. Linjedommere var Hoff og Godø. Ingen laguttak.
+  - matchId: 1970-08-02-aurskog-aalesunds-fk
+    issueId: "22ed828e9bd9df451449203be474fd55"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700803_88_177_1
+    issued: 1970-08-03
+    page: 2
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aurskog stadion
+    events:
+      - { minute: 30, printedMinute: "30 min.", type: goal, team: away, player: Klausen }
+      - { printedMinute: "et par min igjen av omgangen", type: goal, team: away, player: Nedregaard }
+      - { minute: 56, printedMinute: "etter 11 min. av 2. omg.", type: goal, team: away, player: Refsnes }
+      - { minute: 84, printedMinute: "6 min. igjen", type: goal, team: away, player: Refsnes }
+    lineups:
+      - team: away
+        starters: [Bjørn Nilsen, Huus, Loe, Viddal, Engvik, Farstad, Havnevik, Slinning, Refsnes, Klausen, Nedregaard]
+        substitutes:
+          - { player: Tøgersen, minute: 60, replaced: Klausen }
+    note: Tøgersen kom inn da en halvtime gjensto. Indre Akershus Blad har 35 og 42 minutter for de to første målene. Ingen dommer eller tilskuertall.
+  - matchId: 1970-08-16-aalesunds-fk-valerenga
+    issueId: "80c4cdffa4a65e812471dce7dd33db84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700817_88_189_1
+    issued: 1970-08-17
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 2000
+    referee: Einar Nervik
+    refereeClub: Falken
+    events:
+      - { minute: 33, printedMinute: "etter 33 min.", type: missed_penalty, team: away, player: Harry Karlsen }
+      - { printedMinute: "midt i 2. omgang", type: goal, team: away, player: Odd Syversen }
+      - { printedMinute: "halvtimen såvidt passert i 2. omgang", type: goal, team: home, player: Per Skotte }
+    note: Referatet fortsetter på s. 6. Straffesparket traff stolpen etter at Svein Viddal stoppet en heading med hånda. Linjedommere var Johnny Valle og Bjarne Hoff. Ingen laguttak.
+  - matchId: 1970-08-23-steinkjer-aalesunds-fk
+    issueId: "3b781e6e6084d7cf260cc6cab75be7f6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700824_88_195_1
+    issued: 1970-08-24
+    page: 2
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Guldbergaunet
+    attendanceApprox: 2000
+    referee: Odd Løseth
+    refereeClub: Ranheim
+    events: []
+    note: Ingen laguttak eller mål.
+  - matchId: 1970-09-06-aalesunds-fk-eik-tonsberg
+    issueId: "c4f95ce8de8cf4c6f49d0f41e981081a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700907_88_207_1
+    issued: 1970-09-07
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendance: 811
+    referee: Trygve Storjord
+    events:
+      - { minute: 10, printedMinute: "etter 10 min.", type: goal, team: home, player: Per Skotte }
+      - { printedMinute: "to min. etter ny start", type: goal, team: away, player: Robert Jamieson }
+    note: 811 betalende. Kampen sto i seks minutter for hagl, og Eik utlignet to minutter etter ny start. Slinning erstattet Tøgersen i siste kvarter. Linjedommere Åsmund Godø og Jacob Foss.
+  - matchId: 1970-09-20-lyn-aalesunds-fk
+    issueId: "5b5bf1707b9de686f4733534fd27e483"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700921_88_219_1
+    issued: 1970-09-21
+    page: 2
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ullevaal
+    events:
+      - { minute: 44, printedMinute: "44. minutt", type: goal, team: home, player: Sven Otto Birkeland }
+    note: Referatet sier ikke dagen. Tilskuertallet er bare «et par tusen». Dommeren er ikke navngitt. Ingen laguttak.
+  - matchId: 1970-09-27-aalesunds-fk-raufoss-il
+    issueId: "3babb19fe4112ac6c0f2b77378c64273"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700928_88_225_1
+    issued: 1970-09-28
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 1200
+    referee: Bjørn Eriksen
+    refereeClub: Brage
+    events:
+      - { printedMinute: "til et kvarter gjensto", type: goal, team: home, player: Steinar Nedregård }
+      - { printedMinute: "langt inn i tilleggsminuttet", type: goal, team: home, player: Steinar Nedregård }
+    note: Banen er ikke navngitt. Arbeiderbladet gir 75 minutter og tilleggstid for målene. Ingen laguttak.
+  - matchId: 1970-10-11-drafn-aalesunds-fk
+    issueId: "6b9d8e7ae95a6c8eb6ce97d81b5d8220"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19701012_88_237_1
+    issued: 1970-10-12
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendanceApprox: 1500
+    events:
+      - { minute: 30, printedMinute: "etter 30 minutter", type: goal, team: away, player: Steinar Nedregård }
+    note: Kampen gikk i Drammen. Dommeren var Eriksen fra Rygge, men fornavnet varierer mellom avisene. Ingen laguttak.

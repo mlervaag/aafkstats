@@ -1,0 +1,65 @@
+id: 1970-05-15-aalesunds-fk-steinkjer
+date: 1970-05-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: steinkjer
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Frank Skadal
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/610cf08304b284ef7fa0f65a9409d086?page=5
+    date: 1970-05-16
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/ab29a73b6fc04fdbcdebf935123cf81f?page=17
+    date: 1970-05-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/610cf08304b284ef7fa0f65a9409d086?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 16.5.1970 s. 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra kampen med ÅFK som heimelag sier «i går», fredag 15. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab29a73b6fc04fdbcdebf935123cf81f?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 19.5.1970 s. 18 har Aalesund–Steinkjer 0–0 i resultatspalten, uten dag. Tidens Krav har ikke resultatet, og resultatspalten i Sunnmørsposten 19.5.1970 s. 2 har kampen som spilt 15. mai. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/610cf08304b284ef7fa0f65a9409d086?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1970-05-16, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab29a73b6fc04fdbcdebf935123cf81f?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-05-19, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

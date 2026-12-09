@@ -1,0 +1,67 @@
+id: 1968-05-19-aalesunds-fk-hodd
+date: 1968-05-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Ole Venås
+events:
+  - minute: 33
+    type: goal
+    team: away
+    player: Jon Gjerde
+  - minute: 44
+    type: goal
+    team: home
+    player: Olav Rebbestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c1f74c99572b18765ce598d5ee7f5dd7?page=2
+    date: 1968-05-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c1f74c99572b18765ce598d5ee7f5dd7?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 20.5.1968 s. 3 og 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla sier «i går», søndag 19. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d60171783b704f2be92946f13d7a6544?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 20.5.1968 s. 7 har Ålesund–Hødd 1–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c1f74c99572b18765ce598d5ee7f5dd7?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-05-20, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
