@@ -1,0 +1,88 @@
+id: 1964-04-07-valder-aalesunds-fk
+date: 1964-04-07
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: valder
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 8
+  halfTimeScore: 6
+neutralVenue: false
+events:
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+  - type: goal
+    team: away
+    player: Arnulf Klausen
+  - type: goal
+    team: away
+    player: Arnulf Klausen
+  - type: goal
+    team: away
+    player: Terje Nilsen
+  - type: goal
+    team: away
+    player: Arthur Kornberg
+  - type: goal
+    team: away
+    player: Oskar Pedersen
+  - type: goal
+    team: home
+    player: Ronald Aarseth
+  - type: goal
+    team: home
+    player: Birger Aarseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e2945a0c383a4f5a800393027019dbf4?page=5
+    date: 1964-04-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2945a0c383a4f5a800393027019dbf4?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 8.4.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 8–2 over Valder på Valdervoll «i går», tirsdag 7. april. Valdervoll er ikke i arkivet som bane. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2945a0c383a4f5a800393027019dbf4?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-04-08, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Valder* 8—2» blant A-lagets resultater, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

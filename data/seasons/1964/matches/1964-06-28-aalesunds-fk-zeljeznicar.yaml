@@ -1,0 +1,84 @@
+id: 1964-06-28-aalesunds-fk-zeljeznicar
+date: 1964-06-28
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: zeljeznicar
+  score: 5
+  halfTimeScore: 3
+venueId: aksla-stadion
+neutralVenue: false
+referee: Øyvind Haagensen
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Osim
+  - minute: 6
+    type: goal
+    team: home
+    player: Kjetil Hasund
+  - type: goal
+    team: away
+    player: Dizdrevic
+  - type: goal
+    team: away
+    player: Osim
+  - minute: 75
+    type: goal
+    team: away
+    player: Osim
+  - minute: 75
+    type: goal
+    team: away
+    player: Smajlovic
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cd26a200c291065b985aef9358da5d9e?page=2
+    date: 1964-06-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd26a200c291065b985aef9358da5d9e?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 29.6.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Željezničar vant 5–1 over ÅFK i jubileumskampen på Aksla stadion «i går», søndag 28. juni. ÅFK stilte et forsterket lag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd26a200c291065b985aef9358da5d9e?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-06-29, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Zelj, Zarajevo 1—5» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
