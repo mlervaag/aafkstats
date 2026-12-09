@@ -257,8 +257,13 @@ describe("newspaper enrichment status", () => {
     ]);
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(lestILesefil.size).fill("complete"));
+    // AaFK–Stabæk og AaFK–Skeid 1971 er datert fra Arbeiderbladet fordi SMP mangler referatene.
+    // Uten en SMP-gjennomgang står de som rest, og de hører ikke til låsen.
+    const utenSmp = new Set(["1971-05-23-aalesunds-fk-stabaek", "1971-09-19-aalesunds-fk-skeid"]);
+    expect(inRange.filter((entry) => utenSmp.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(["residual", "residual"]);
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
-      && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
+      && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !utenSmp.has(entry.matchId));
 
     expect([1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971].map((year) => scaled.filter((entry) => entry.season === year).length))
       .toEqual([10, 4, 7, 1, 13, 1, 0, 0, 2]);
