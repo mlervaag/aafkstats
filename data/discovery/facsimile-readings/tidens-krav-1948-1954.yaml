@@ -1,0 +1,662 @@
+# Lesinger fra faksimilen av Tidens Krav, AaFKs kamper i 1948–1954 som Tidens Krav har referat
+# fra. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Referatene har ingen faktaboks. Målscorere, minutter og dommer står i løpende tekst, og
+# laguttak står sjelden. OCR-teksten er brukt til å finne referatet, og navn og minutter er
+# lest i utsnitt av faksimilen der OCR-en var uklar.
+#
+# Referatene teller som regel minuttene i andre omgang fra pause: «I det 10. min.» etter
+# «I andre omgang» føres som 55. Et minutt føres bare der referatet oppgir det. «Straks
+# etter pause» og «midt i omgangen» gir ikke minutt.
+#
+# Referatene kaller spillerne ved etternavnet og plassen på laget (i.h., c.l., y.v.).
+# Navnene står slik avisa trykte dem. Mangler navnet på en målscorer, står `eventsWithheld`,
+# og mål og kort føres ikke i kampfila.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1948-1954.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Ålesunds indreløper og senterløper Nedregård. Referatet 9.6.1952 sier at Karsten Nedregård
+  # spilte sin 200. kamp for førstelaget, og 15.9.1952 skriver «K. Nedregård». Referatene 1949
+  # kaller ham også «Kakken» og «Klakken».
+  Nedregård: Karsten Nedregård
+  K. Nedregård: Karsten Nedregård
+  Needregård: Karsten Nedregård
+  # Referatene 1954 skriver også «Nedregaard».
+  K. Nedregaard: Karsten Nedregård
+  Karsten Nedregaard: Karsten Nedregård
+  # Lagkapteinen Bernt Sulebust, ifølge referatet 9.6.1952.
+  Sulebust: Bernt Sulebust
+  B. Sulebust: Bernt Sulebust
+  # Ålesunds ytre venstre. Laguttaket 18.10.1954 skriver «Trygve Olsen», og referatet
+  # 28.5.1954 skriver «yv. T. Olsen» med «T. Olsen» på samme plass i laguttaket.
+  T. Olsen: Trygve Olsen
+  # Referatet 10.5.1954 skriver «Karsten Vadset», laguttakene 28.5. og 18.10.1954 «K. Vadseth».
+  Karsten Vadset: Karsten Vadseth
+  K. Vadseth: Karsten Vadseth
+  # Laguttakene 28.5. og 18.10.1954 skriver «P. Mogstad», og referatet 18.10.1954 kaller ham
+  # Per Mogstad i teksten.
+  P. Mogstad: Per Mogstad
+  # Første mann i laguttaket 11.5.1953. Personfila har stavemåten Thorbjørn Hansen og en
+  # AaFK-periode fra 1951.
+  Torbjørn Hansen: Thorbjørn Hansen
+readings:
+  - matchId: 1948-09-12-clausenengen-aalesunds-fk
+    issueId: "b3196221593d333710ffa2d8438ca117"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19480913_39_212_1
+    issued: 1948-09-13
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Idrettsplassen
+    attendance: 1500
+    referee: Rolf Naess
+    refereeClub: KFK
+    events:
+      - { minute: 3, type: goal, team: home, player: Harstad }
+      - { minute: 32, type: missed_penalty, team: away, player: Løvold }
+      - { minute: 38, type: goal, team: home, player: Gaupseth }
+      - { minute: 63, type: goal, team: home, player: Gaupseth }
+    note: >-
+      Løvold satte straffesparket i stangen. Gaupseths 3–0 kom «i det 18. min.» i andre omgang.
+      Referatet gir ikke laguttak.
+  - matchId: 1949-05-15-aalesunds-fk-molde-fk
+    issueId: "52e44380667636d46f75951eec19171f"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19490516_40_111_1
+    issued: 1949-05-16
+    page: 1
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Nørvebanen
+    attendanceApprox: 3000
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen målscorer, og rekkefølgen etter pause er ikke kjent.
+    note: Kort referat uten målscorere, dommer og laguttak. Ålesund spilte med tre reserver.
+  - matchId: 1949-05-22-aalesunds-fk-clausenengen
+    issueId: "68b0346d4cddbfd85d79e5ad2e4a7140"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19490523_40_117_1
+    issued: 1949-05-23
+    page: 3
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla
+    attendance: 5000
+    referee: Alf Moen
+    refereeClub: Braatt
+    events:
+      - { minute: 34, type: goal, team: home, player: Valderhaug }
+      - { type: goal, team: home, player: Nedregård }
+      - { minute: 55, type: goal, team: away }
+      - { type: goal, team: home, player: Trygve Olsen }
+    eventsWithheld: Referatet navngir ikke Clausenengens målscorer, bare plassen hans på laget (c.l.).
+    note: >-
+      Nedregårds 2–0 kom straks etter pause, Trygve Olsens 3–1 midt i andre omgang. Referatet gir
+      ikke laguttak.
+  - matchId: 1949-05-29-kfk-aalesunds-fk
+    issueId: "1d02fffa348946b6484488adc7fafb2c"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19490530_40_122_1
+    issued: 1949-05-30
+    page: 4
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Idrettsplassen
+    attendanceApprox: 1800
+    referee: Caspar Smidt
+    refereeClub: Molde
+    events:
+      - { minute: 55, type: goal, team: home, player: Brun }
+      - { minute: 79, type: goal, team: away, player: Nedregård }
+    note: >-
+      Utligningen er gitt Ålesunds i.h. «Kakken», som samme referat kaller i.h. Nedregård.
+      Målene kom i 10. og 34. minutt av andre omgang. Referatet gir ikke laguttak.
+  - matchId: 1949-08-21-kfk-aalesunds-fk
+    issueId: "0b202ac28392adc5e0edb1995d99c1cc"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19490822_40_193_1
+    issued: 1949-08-22
+    page: 4
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    referee: M. Hoem
+    refereeClub: Nordlandet
+    events:
+      - { minute: 28, type: goal, team: away }
+      - { minute: 31, type: goal, team: home }
+      - { minute: 42, type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Referatet navngir ingen målscorer. Ålesunds mål kom fra y.v. og i.v. KFKs 1–1 var et skudd
+      fra i.h. Brun som en Ålesund-forsvarer styrte i mål, og 2–2 kom da Skarbøvik slapp ballen.
+    note: Ingen bane, tilskuertall eller laguttak i referatet. 2–2 kom etter omtrent en halv time av andre omgang.
+  - matchId: 1949-09-04-aalesunds-fk-braatt
+    issueId: "52fe8accbb6b82f8d0c4137b418fbf75"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19490905_40_206_1
+    issued: 1949-09-05
+    page: 5
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla
+    attendance: 1800
+    referee: Sv. Myklebust
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away, player: Holmeide }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Per Løbergli }
+    eventsWithheld: Referatet navngir ikke Ålesunds målscorere.
+    note: >-
+      Holmeides 0–1 kom etter et kvarters spill. Referatet gir ikke laguttak. Det kaller Ålesunds
+      indreløper «Klakken» Nedregård og nevner K. Nedregård, T. Olsen og L. Gaaseide.
+  - matchId: 1949-09-18-aalesunds-fk-clausenengen
+    issueId: "b3cada2a9d54293e48cd277298b5c8fc"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19490919_40_218_1
+    issued: 1949-09-19
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 1200
+    referee: Olav Bigset
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: home, player: Edvard Løvold }
+    note: >-
+      Kampens eneste mål kom i første omgang, uten minutt. Navnet står «Edvard Løvold» i avisa.
+      Medlemsbladet 1950–51 har en Edvin Løvold. Referatet gir ikke laguttak.
+  - matchId: 1950-05-07-clausenengen-aalesunds-fk
+    issueId: "00c942270d26eaac041125222e512d7e"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19500508_41_105_1
+    issued: 1950-05-08
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Idrettsplassen
+    attendanceApprox: 1400
+    events:
+      - { type: goal, team: home, player: Børresen }
+      - { minute: 62, type: goal, team: away, player: Nedregård }
+    note: >-
+      Børresens mål kom i siste kvarter av første omgang, Nedregårds «i omgangens 17 minutt».
+      Ingen dommer eller laguttak i referatet.
+  - matchId: 1950-05-21-aalesunds-fk-kfk
+    issueId: "85b83835901d39259f30a6bbdf4d41ee"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19500522_41_115_1
+    issued: 1950-05-22
+    page: 4
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla
+    events:
+      - { minute: 6, type: goal, team: home }
+      - { type: goal, team: home, player: Trygve Olsen }
+      - { minute: 49, type: goal, team: away }
+      - { minute: 50, type: goal, team: away }
+      - { type: goal, team: home }
+      - { minute: 87, type: penalty_goal, team: away, player: Mokkelbost }
+    eventsWithheld: >-
+      Referatet navngir bare Trygve Olsen (2–0, nær 30 minutter) og Mokkelbost (3–3 på straffe i
+      42. minutt av andre omgang). 1–0 kom fra i.h., 3–2 etter en corner vel 20 minutter etter pause.
+    note: Ingen dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1950-05-28-braatt-aalesunds-fk
+    issueId: "aec169584f9eb596a48233b5189e3556"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19500530_41_121_1
+    issued: 1950-05-30
+    page: 6
+    printed: { home: 2, away: 5 }
+    halfTime: { home: 1, away: 3 }
+    referee: Rolf Naess
+    refereeClub: KFK
+    events:
+      - { minute: 20, type: goal, team: home, player: Chruischank }
+      - { minute: 22, type: penalty_goal, team: away, player: Needregård }
+      - { minute: 28, type: goal, team: away, player: Needregård }
+      - { minute: 33, type: penalty_goal, team: away, player: Needregård }
+      - { minute: 67, type: goal, team: away, player: Trygve Olsen }
+      - { minute: 83, type: goal, team: away }
+      - { minute: 87, type: goal, team: home, player: Chruischank }
+    eventsWithheld: Referatet navngir ikke Ålesunds 5–1-scorer, bare plassen hans på laget (y.h.).
+    note: Minuttene i andre omgang er regnet fra pause. Ingen bane, tilskuertall eller laguttak i referatet.
+  - matchId: 1950-08-06-clausenengen-aalesunds-fk
+    issueId: "61f036258d8faf9b222ff77c7f3c1c89"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19500807_41_180_1
+    issued: 1950-08-07
+    page: 2
+    printed: { home: 0, away: 7 }
+    halfTime: { home: 0, away: 4 }
+    venue: Idrettsplassen
+    referee: Gundersen
+    refereeClub: Dale
+    events:
+      - { minute: 5, type: goal, team: away }
+      - { minute: 10, type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen målscorer.
+    note: >-
+      Referatet navngir ingen målscorer, bare at 1–0 kom i 5. og 2–0 i 10. minutt. Dommeren står
+      som «Gundersen på Dale». Ingen tilskuertall eller laguttak.
+  - matchId: 1950-09-17-braatt-aalesunds-fk
+    issueId: "a13088a5fab9cd9b2f583ddef4903c6b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19500918_41_216_1
+    issued: 1950-09-18
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    attendanceApprox: 1300
+    referee: Oskar Kvendseth
+    refereeClub: CFK
+    events:
+      - { minute: 41, type: goal, team: away, player: O. Walderhaug }
+      - { type: goal, team: away, player: O. Walderhaug }
+      - { type: missed_penalty, team: home }
+    note: >-
+      Walderhaugs 2–0 kom etter en corner straks før pause. Braatts straffespark i andre omgang ble
+      reddet av keeper Torbjørn Hansen. Ingen bane eller laguttak i referatet.
+  - matchId: 1951-04-29-aalesunds-fk-clausenengen
+    issueId: "e03659efdfa9e58a08f5f2073dfed93b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19510430_42_98_1
+    issued: 1951-04-30
+    page: 5
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørve
+    events:
+      - { minute: 18, type: goal, team: home, player: Nedregård }
+      - { minute: 51, type: goal, team: away, player: Hasselø }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet navngir ikke Ålesunds to siste målscorere.
+    note: >-
+      Clausenengens c.l. Harstad gikk ut straks før pause, og Claus Roll kom inn. Ingen dommer,
+      tilskuertall eller laguttak i referatet.
+  - matchId: 1951-05-13-aalesunds-fk-braatt
+    issueId: "c1e956b651c69290665dadce73b72550"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19510515_42_108_1
+    issued: 1951-05-15
+    page: 3
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 600
+    referee: Sverre Myklebust
+    refereeClub: Rollon
+    events:
+      - { minute: 31, type: goal, team: home, player: Korsnes }
+      - { type: goal, team: home, player: Tor Refsnes }
+      - { type: goal, team: home, player: Tor Refsnes }
+      - { type: goal, team: home, player: Valderhaug }
+      - { type: goal, team: home, player: Nedregård }
+    note: >-
+      Refsnes satte 2–0 kort før pause og 3–0 i andre omgang. Valderhaug og Nedregård laget 4–0 og
+      5–0. Ingen bane eller laguttak i referatet.
+  - matchId: 1952-06-08-aalesunds-fk-kfk
+    issueId: "b248924bf21a2d0c27c6aa04640d88c8"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19520609_43_129_1
+    issued: 1952-06-09
+    page: 4
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 2000
+    events:
+      - { minute: 3, type: own_goal, team: home, player: Mokkelbost }
+      - { minute: 14, type: missed_penalty, team: away, player: Mokkelbost }
+      - { minute: 48, type: goal, team: away, player: Larsen }
+      - { minute: 64, type: goal, team: away, player: Frank Aspen }
+      - { minute: 66, type: goal, team: home, player: Sulebust }
+      - { minute: 74, type: goal, team: home, player: Ringdal }
+    note: >-
+      Referatet gir 2–1 både «i det 19. min.» og «15 min.» etter 1–1 i 3. minutt av andre omgang.
+      Ført som 64. Sulebust var lagkaptein. Ingen bane, dommer eller laguttak i referatet.
+  - matchId: 1952-08-10-clausenengen-aalesunds-fk
+    issueId: "bc6388bee78afcc8e1734ba7e71564f5"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19520811_43_184_1
+    issued: 1952-08-11
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    referee: Rolf Naess
+    refereeClub: KFK
+    events:
+      - { minute: 20, type: goal, team: home, player: Bugge }
+      - { minute: 65, type: goal, team: home, player: Gimnæs }
+      - { minute: 70, type: goal, team: away, player: B. Sulebust }
+      - { minute: 72, type: goal, team: home, player: Gimnæs }
+    note: Minuttene i andre omgang er regnet fra pause. Ingen bane, tilskuertall eller laguttak i referatet.
+  - matchId: 1952-09-14-aalesunds-fk-kfk
+    issueId: "c496a31fc4ea270452b3a2629c823f53"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19520915_43_214_1
+    issued: 1952-09-15
+    page: 1
+    printed: { home: 3, away: 4 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    referee: Birger Lie
+    refereeClub: Rollon
+    events:
+      - { minute: 27, type: goal, team: home, player: Korsnes }
+      - { minute: 36, type: goal, team: away, player: Per Olaf Røe }
+      - { minute: 46, type: goal, team: away, player: Per Olaf Røe }
+      - { minute: 56, type: goal, team: home, player: K. Nedregård }
+      - { minute: 61, type: goal, team: home, player: K. Nedregård }
+      - { minute: 82, type: penalty_goal, team: away, player: Wirum }
+      - { minute: 87, type: goal, team: away, player: Jarl Brun }
+    note: >-
+      3–3 kom «åtte min. før slutt» og 3–4 «tre min. før full tid». Ingen tilskuertall eller
+      laguttak i referatet.
+  - matchId: 1952-10-12-kfk-aalesunds-fk
+    issueId: "133338b6e203f4cfcf137e1c75310fb8"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19521013_43_238_1
+    issued: 1952-10-13
+    page: 2
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    referee: Edvard Roven
+    refereeClub: CFK
+    events:
+      - { minute: 8, type: goal, team: home, player: Tømmervåg }
+      - { minute: 84, type: penalty_goal, team: away, player: Nedregård }
+    note: Utligningen kom på straffe i 39. minutt av andre omgang. Ingen bane, tilskuertall eller laguttak i referatet.
+  - matchId: 1953-05-03-aalesunds-fk-molde-fk
+    issueId: "60a78ec1499cabfeba60cc66106c2619"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19530504_44_99_1
+    issued: 1953-05-04
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet navngir ingen målscorer.
+    note: Kort referat uten målscorere, dommer og laguttak.
+  - matchId: 1953-05-10-aalesunds-fk-clausenengen
+    issueId: "9ccac8c4d6ac06fcb683cd4aab588786"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19530511_44_105_1
+    issued: 1953-05-11
+    page: 2
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Rolf Bjerknes
+    refereeClub: Skarbøvik i.f.
+    events:
+      - { minute: 35, type: goal, team: away, player: Harstad }
+      - { minute: 36, type: goal, team: home, player: E. Øye }
+      - { minute: 38, type: goal, team: away, player: Martin Brevik }
+      - { minute: 75, type: goal, team: home, player: Trygve Olsen }
+      - { minute: 80, type: goal, team: home, player: Trygve Olsen }
+      - { minute: 85, type: goal, team: home, player: E. Øye }
+    lineups:
+      - team: home
+        starters:
+          - Torbjørn Hansen
+          - L. Gåseide
+          - H. Svinning
+          - Asbjørn Korsnes
+          - Bernt Sulebust
+          - S. Grimstad
+          - Mindor Sunde
+          - Helge Ødegård
+          - Trygve Olsen
+          - K. Nedregård
+          - E. Øye
+      - team: away
+        starters:
+          - J. Ingeborgvik
+          - P. Hansen
+          - Egil Børresen
+          - Odd Smistad
+          - Øivind Mikalsen
+          - N. Brevik
+          - Karsten Hasselø
+          - P. Bugge
+          - A. Harstad
+          - Ø. Gussiås
+          - J. Gimnes
+    note: >-
+      Trygve Olsens 3–2 kom på frispark. Etter 4–2 reddet Enga-keeperen et straffespark fra
+      Ålesund, og en Enga-spiller ble utvist i siste minutt. Ingen av dem er navngitt. Referatet
+      skriver «N. Brevik» i laguttaket og «vh. Martin Brevik» ved målet.
+  - matchId: 1953-08-16-molde-fk-aalesunds-fk
+    issueId: "a3afb52d0fcadc6f646729005b8542b1"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19530817_44_187_1
+    issued: 1953-08-17
+    page: 2
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Rivals gressbane
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen målscorer.
+    note: Begge målene kom i andre omgang. Ingen dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1954-05-02-aalesunds-fk-molde-fk
+    issueId: "87b8b713565cf404cda4e3c4060a3993"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540503_45_99_1
+    issued: 1954-05-03
+    page: 2
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendance: 1600
+    events:
+      - { type: goal, team: away, player: Hemnes }
+      - { minute: 73, type: goal, team: home, player: T. Olsen }
+    note: >-
+      Hemnes scoret i første omgang uten minutt. T. Olsen utlignet direkte på hjørnespark «i det
+      28. minutt» av andre omgang. Ingen dommer eller laguttak i referatet.
+  - matchId: 1954-05-09-hodd-aalesunds-fk
+    issueId: "dce1b373022c4d9723f8c04bd2d95972"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540510_45_105_1
+    issued: 1954-05-10
+    page: 6
+    printed: { home: 1, away: 2 }
+    events:
+      - { minute: 25, type: goal, team: away, player: Karsten Nedregaard }
+      - { minute: 65, type: goal, team: away, player: Karsten Vadset }
+      - { minute: 89, type: goal, team: home }
+    eventsWithheld: Referatet navngir ikke Hødds målscorer.
+    note: >-
+      Kampen ble spilt i Ulsteinvik. 2–0 kom i 20. minutt av andre omgang og 1–2 «i det 44.
+      minutt», ført som 89. Ingen bane, dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1954-05-23-aalesunds-fk-rollon
+    issueId: "bdbe89a504276972dfc3063ea4adaa28"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540524_45_116_1
+    issued: 1954-05-24
+    page: 2
+    printed: { home: 3, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { minute: 4, type: goal, team: away, player: Ørvar Tollås }
+      - { type: goal, team: home }
+      - { type: goal, team: home, player: Gunvald Thomassen }
+      - { type: goal, team: home, player: Jan Larsen }
+    eventsWithheld: Referatet navngir ikke Ålesunds utligner.
+    note: >-
+      Ålesund utlignet «etter et par minutter». Thomassen og Larsen scoret i andre omgang uten
+      minutt. Ingen dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1954-05-27-kfk-aalesunds-fk
+    issueId: "4b1e15bdb03aefe4169db1ec6c0c0267"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540528_45_119_1
+    issued: 1954-05-28
+    page: 2
+    printed: { home: 2, away: 0 }
+    referee: Guldal
+    refereeClub: CFK
+    events:
+      - { minute: 8, type: goal, team: home, player: Larsen }
+      - { minute: 34, type: goal, team: home, player: Aspen }
+    lineups:
+      - team: home
+        starters:
+          - R. Olsen
+          - P. O. Rød
+          - P. Solem
+          - H. Dyrnes
+          - P. Hansen
+          - Claus Andersen
+          - Ø. Gaupseth
+          - O. Larsen
+          - O. Wiik
+          - F. Aspen
+          - A. Tømmervåg
+      - team: away
+        starters:
+          - E. Aas
+          - L. Gåseide
+          - T. Aarø
+          - M. Sunde
+          - S. Grimstad
+          - E. Gåseide
+          - K. Vadseth
+          - J. Larsen
+          - B. Sulebust
+          - K. Nedregård
+          - T. Olsen
+        substitutes:
+          - { player: P. Mogstad, replaced: E. Gåseide }
+    note: >-
+      Laguttaket er trykt fra mål til ytre venstre. Mogstad kom inn for E. Gåseide uten minutt.
+      Referatet skriver «P. O. Rød» i laguttaket og «Per Olav Røe» i teksten. Ingen bane eller
+      tilskuertall i referatet.
+  - matchId: 1954-08-01-fk-sykkylven-aalesunds-fk
+    issueId: "565d2a60408b7e2e0cfcbe159221b896"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540802_45_174_1
+    issued: 1954-08-02
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { minute: 2, type: goal, team: away, player: Jarl Larsen }
+      - { type: goal, team: home, player: Overå }
+      - { minute: 57, type: goal, team: away, player: K. Nedregård }
+      - { type: goal, team: home, player: Bergmann }
+    note: >-
+      Overå utlignet mot slutten av første omgang, og Bergmann scoret «om lag to minutter» før
+      slutt. Referatet skriver «Jarl Larsen». Ingen bane, dommer, tilskuertall eller laguttak.
+  - matchId: 1954-08-15-langevag-aalesunds-fk
+    issueId: "d93f2ea78716667b71398e91ad07a1fc"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540816_45_186_1
+    issued: 1954-08-16
+    page: 2
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { minute: 30, type: goal, team: home, player: Salen }
+      - { minute: 57, type: goal, team: home, player: Hauknes }
+    note: Salen var c.l. og Hauknes h.h. Ingen bane, dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1954-08-22-aalesunds-fk-clausenengen
+    issueId: "af40cf12f2cf1c444d07027c71c7a10c"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540823_45_192_1
+    issued: 1954-08-23
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 700
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { minute: 5, type: goal, team: home, player: Trygve Olsen }
+      - { minute: 10, type: penalty_goal, team: away, player: Egil Børresen }
+      - { minute: 32, type: goal, team: home, player: Thomassen }
+    note: >-
+      Referatet mener Trygve Olsen tok ballen med hånden før 1–0. Thomassen satte inn returen
+      etter et frispark fra Mogstad. Ingen laguttak i referatet.
+  - matchId: 1954-09-05-molde-fk-aalesunds-fk
+    issueId: "4673dca68107e8b33222457f068beef2"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540906_45_204_1
+    issued: 1954-09-06
+    page: 2
+    printed: { home: 1, away: 1 }
+    venue: Rivalbanen
+    referee: Olai Moe
+    refereeClub: Træff
+    events:
+      - { minute: 25, type: goal, team: away }
+      - { minute: 90, type: goal, team: home, player: Magnar Aarøe }
+    eventsWithheld: Referatet navngir ikke Ålesunds målscorer.
+    note: >-
+      Ålesunds mål kom etter corner, og Aarøe headet inn et frispark «i kampens aller siste
+      minutt». Ingen tilskuertall eller laguttak i referatet.
+  - matchId: 1954-09-12-aalesunds-fk-kfk
+    issueId: "6c84b7d747351cd94d882b05284f367a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19540913_45_210_1
+    issued: 1954-09-13
+    page: 2
+    printed: { home: 2, away: 3 }
+    venue: Aksla stadion
+    referee: Rolf Bjerknes
+    refereeClub: SIF
+    events:
+      - { minute: 33, type: goal, team: away }
+      - { minute: 39, type: goal, team: away }
+      - { minute: 43, type: goal, team: home }
+      - { minute: 51, type: goal, team: away }
+      - { minute: 88, type: goal, team: home, player: Trygve Olsen }
+    eventsWithheld: Referatet navngir bare Trygve Olsen blant målscorerne. De andre er gitt ved plassen på laget.
+    note: Minuttene i andre omgang er regnet fra pause. Ingen tilskuertall eller laguttak i referatet.
+  - matchId: 1954-10-17-kfk-aalesunds-fk
+    issueId: "2d218ef3374d5a771a0f06c63c94f23a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19541018_45_240_1
+    issued: 1954-10-18
+    page: 2
+    printed: { home: 2, away: 0 }
+    referee: Nils Henriksen
+    refereeClub: Goma
+    events:
+      - { minute: 20, type: own_goal, team: home }
+      - { minute: 75, type: goal, team: home, player: Dahle }
+    eventsWithheld: Referatet navngir ikke Ålesund-backen som satte ballen i eget mål.
+    lineups:
+      - team: home
+        starters:
+          - B. Mokkelbost
+          - P. Solem
+          - A. Ohr
+          - Ø. Larsen
+          - P. Hansen
+          - C. Andersen
+          - J. Sigbjørnsen
+          - O. Larsen
+          - A. Tømmervåg
+          - F. Aspen
+          - A. Dahle
+      - team: away
+        starters:
+          - Einar Aas
+          - K. Vadseth
+          - A. Korsnes
+          - P. Mogstad
+          - B. Sulebust
+          - K. Myhre
+          - R. Aarø
+          - J. Larsen
+          - G. Tomassen
+          - K. Nedregaard
+          - Trygve Olsen
+    note: >-
+      Dahles 2–0 kom i 30. minutt av andre omgang. Tømmervåg og Sigbjørnsen byttet plass i andre
+      omgang. Ingen bane eller tilskuertall i referatet.
