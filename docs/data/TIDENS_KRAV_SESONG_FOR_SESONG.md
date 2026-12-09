@@ -455,13 +455,13 @@ Nasjonalbiblioteket.
 | 1957-06-02 | AaFK–Langevåg | 2–2 | «på Aksla Stadion i går» | SMP 3.6.1957 s. 2 | #400 |
 | 1957-08-11 | Langevåg–AaFK | 2–0 | «på Langevågbanen i går» | SMP 12.8.1957 s. 2 | #400 |
 | 1957-09-08 | AaFK–Spjelkavik | 1–0 | «på Aksla Stadion i går» | SMP 9.9.1957 s. 2 | #400 |
-| 1958-05-15 | Hødd–AaFK | 0–1 | «i går» | SMP fredag 16.5.1958 s. 6 | #PR |
-| 1958-05-18 | Spjelkavik–AaFK | 0–2 | «på Spjelkavik-banen i går» | SMP 19.5.1958 s. 2 | #PR |
-| 1958-08-03 | AaFK–Hødd | 0–5 | «på Aksla stadion i går» | SMP 4.8.1958 s. 7 | #PR |
-| 1958-08-17 | KFK–AaFK | 0–0 | «på Gressbanen i Kristiansund i går» | SMP 18.8.1958 s. 2 | #PR |
-| 1958-08-24 | AaFK–Langevåg | 3–0 | «på Aksla Stadion i går» | SMP 25.8.1958 s. 2 | #PR |
-| 1958-08-31 | AaFK–Dahle | 2–1 | «Søndag 31. august kl. 16,15» | SMP lørdag 30.8.1958 s. 3, annonsen; referatet SMP 1.9.1958 s. 2 | #PR |
-| 1958-09-28 | CFK–AaFK | 1–2 | «i Kristiansund i går» | SMP 29.9.1958 s. 2 | #PR |
+| 1958-05-15 | Hødd–AaFK | 0–1 | «i går» | SMP fredag 16.5.1958 s. 6 | #406 |
+| 1958-05-18 | Spjelkavik–AaFK | 0–2 | «på Spjelkavik-banen i går» | SMP 19.5.1958 s. 2 | #406 |
+| 1958-08-03 | AaFK–Hødd | 0–5 | «på Aksla stadion i går» | SMP 4.8.1958 s. 7 | #406 |
+| 1958-08-17 | KFK–AaFK | 0–0 | «på Gressbanen i Kristiansund i går» | SMP 18.8.1958 s. 2 | #406 |
+| 1958-08-24 | AaFK–Langevåg | 3–0 | «på Aksla Stadion i går» | SMP 25.8.1958 s. 2 | #406 |
+| 1958-08-31 | AaFK–Dahle | 2–1 | «Søndag 31. august kl. 16,15» | SMP lørdag 30.8.1958 s. 3, annonsen; referatet SMP 1.9.1958 s. 2 | #406 |
+| 1958-09-28 | CFK–AaFK | 1–2 | «i Kristiansund i går» | SMP 29.9.1958 s. 2 | #406 |
 | 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #383 |
 | 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #383 |
 | 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
