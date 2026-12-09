@@ -64,7 +64,9 @@ describe("Avisartikler i webarkivet", () => {
     // AaFK–Skeid 1971 kom til med referatene i Arbeiderbladet, og Stabæk-kampen også med
     // referatet i Asker og Bærums Budstikke. Fire turneringskamper fra 1964 kom til med to
     // referater hver: Sunnmørsposten og Romsdals Budstikke eller Sunnmøre Arbeideravis.
-    expect(articles).toHaveLength(1552);
+    // Laguttakene fra 1994 ga 25 faktabokser i kamper som alt hadde referat, fordi
+    // Sunnmørsposten ikke trykte lagene det året: tolv i Adresseavisen og tretten i lokalavisene.
+    expect(articles).toHaveLength(1577);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1352);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
@@ -75,11 +77,14 @@ describe("Avisartikler i webarkivet", () => {
     // siste har referater fra seriekampene 1968–1971, der Sunnmørsposten mangler dagen eller
     // minuttene, eller der referatet viser et avvik. Romsdals Budstikke og Sunnmøre Arbeideravis
     // har egne referater fra turneringskampene i 1964, der Sunnmørsposten ikke nevner målscorerne.
+    // Adresseavisen og lokalavisene på siste linje har laguttakene fra 1994.
     const publishers = [
       "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
       "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
       "Arbeiderbladet", "Oppland Arbeiderblad", "Indre Akershus Blad", "Asker og Bærums Budstikke", "Drammens Tidende",
       "Glåmdalen", "Nationen", "Romsdalsposten", "Romsdals Budstikke", "Sunnmøre Arbeideravis",
+      "Adresseavisen", "Avisa Trondheim", "Aura Avis", "Driva", "Firda", "Møre", "Møre-Nytt", "Trønderbladet",
+      "Vikebladet Vestposten",
     ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
