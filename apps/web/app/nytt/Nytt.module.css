@@ -1,0 +1,47 @@
+.month + .month { margin-top: clamp(2.5rem, 6vw, 4rem); }
+
+.month h2 {
+  padding-bottom: 0.5rem;
+  border-bottom: 3px double var(--border);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Datoen i en egen kolonne, så øyet kan gå nedover dagene og hoppe over
+   teksten. «29. september» er den lengste datoen og bestemmer bredden. */
+.entry {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.date {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.1rem;
+}
+
+.text {
+  margin: 0;
+  max-width: var(--measure);
+}
+
+.source {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 36rem) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15rem;
+  }
+}
