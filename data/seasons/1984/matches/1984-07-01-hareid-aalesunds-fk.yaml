@@ -1,0 +1,121 @@
+id: 1984-07-01-hareid-aalesunds-fk
+date: 1984-07-01
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: hareid
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 300
+referee: Robert Iversen
+events:
+  - minute: 28
+    type: goal
+    team: home
+    player: Harald Rise
+  - minute: 42
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 46
+    type: substitution
+    team: away
+    player: Stig Kavli
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 77
+    type: substitution
+    team: away
+    player: Jens Skarbø
+    playerOff: Bjørn Hatlø
+  - minute: 79
+    type: substitution
+    team: home
+    player: Roar Riise
+    playerOff: Idar Vattøy
+  - minute: 84
+    type: substitution
+    team: home
+    player: Anders Mork
+    playerOff: Jon Olav Slettebakk
+  - minute: 87
+    type: goal
+    team: away
+    player: Stig Kavli
+lineups:
+  home:
+    starters:
+      - Lasse Flø
+      - Erling Hareide
+      - Dag Eliassen
+      - Geir Holstad
+      - Magnus Holstad
+      - Bjørn Roppen
+      - Jon Olav Slettebakk
+      - Harald Rise
+      - Idar Vattøy
+      - Knut Strande
+      - Arve Holstad
+    subs:
+      - Anders Mork
+      - Roar Riise
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Steinar Krøvel
+      - John Helge Aam
+      - Frode Furseth
+      - Bjørn Hatlø
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Jens Skarbø
+      - Stig Kavli
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/99927c8c2beab733646cc59db322f260?page=10
+    date: 1984-07-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/99927c8c2beab733646cc59db322f260?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 2.7.1984 s. 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Hareid–AaFK 1–2 sier at kampen ble spilt «i går», søndag 1. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/99927c8c2beab733646cc59db322f260?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-07-02, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
