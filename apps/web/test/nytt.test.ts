@@ -1,0 +1,105 @@
+import { mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { nowInOslo } from "../lib/date.js";
+import { INTERNAL_TERMS, groupByMonth, loadNews, sortNews, type NewsEntry } from "../lib/nytt.js";
+
+/**
+ * «Nytt i arkivet» er skrevet for hånd i hver PR. Testene her er det som holder
+ * linjene i samme form og stil når mange økter skriver dem uten å se hverandres.
+ */
+
+function dirWith(files: Record<string, string>): string {
+  const dir = mkdtempSync(join(tmpdir(), "nytt-"));
+  for (const [name, text] of Object.entries(files)) writeFileSync(join(dir, name), text);
+  return dir;
+}
+
+describe("linjene i content/nytt", () => {
+  const entries = loadNews();
+
+  it("leses uten feil og er ikke tomme", () => {
+    expect(entries.length).toBeGreaterThan(100);
+  });
+
+  it("holder seg unna interne ord", () => {
+    const offending = entries.filter((entry) =>
+      INTERNAL_TERMS.some((term) => entry.text.toLowerCase().includes(term)),
+    );
+    expect(offending.map((entry) => entry.text)).toEqual([]);
+  });
+
+  it("har gyldige kalenderdatoer, ingen fram i tid", () => {
+    // Norsk dato, ikke UTC: en linje skrevet like over midnatt skal ikke
+    // regnes som fram i tid den første timen.
+    const today = nowInOslo().date;
+    for (const entry of entries) {
+      expect(Number.isNaN(Date.parse(entry.date)), entry.date).toBe(false);
+      expect(entry.date <= today, `${entry.date} ligger fram i tid`).toBe(true);
+    }
+  });
+
+  it("bruker hvert PR-nummer bare én gang", () => {
+    const numbers = entries.flatMap((entry) => (entry.pr ? [entry.pr] : []));
+    const repeated = numbers.filter((n, i) => numbers.indexOf(n) !== i);
+    expect(repeated).toEqual([]);
+  });
+});
+
+describe("loadNews", () => {
+  it("leser alle yaml-filene og hopper over resten", () => {
+    const dir = dirWith({
+      "a.yaml": "- date: 2026-12-01\n  text: Første linje lagt inn.\n",
+      "b.yaml": "- date: 2026-12-02\n  pr: 12\n  text: Andre linje lagt inn.\n",
+      "README.md": "# ikke en linje",
+    });
+    expect(loadNews(dir).map((entry) => entry.text)).toEqual([
+      "Andre linje lagt inn.",
+      "Første linje lagt inn.",
+    ]);
+  });
+
+  it("stopper med filnavnet når en linje mangler punktum", () => {
+    const dir = dirWith({ "feil.yaml": "- date: 2026-12-01\n  text: Uten punktum til slutt\n" });
+    expect(() => loadNews(dir)).toThrow(/feil\.yaml.*punktum/);
+  });
+
+  it("stopper på felt som ikke hører hjemme", () => {
+    const dir = dirWith({ "feil.yaml": "- date: 2026-12-01\n  tekst: Feil feltnavn.\n" });
+    expect(() => loadNews(dir)).toThrow(/feil\.yaml/);
+  });
+
+  it("stopper på en dato i feil form", () => {
+    const dir = dirWith({ "feil.yaml": "- date: 1.12.2026\n  text: Dato på feil form.\n" });
+    expect(() => loadNews(dir)).toThrow(/ÅÅÅÅ-MM-DD/);
+  });
+});
+
+describe("sortNews", () => {
+  const line = (date: string, text: string, pr?: number): NewsEntry => ({ date, text, pr });
+
+  it("setter nyeste dato først, og høyeste PR-nummer først samme dag", () => {
+    const sorted = sortNews([
+      line("2026-12-01", "a.", 10),
+      line("2026-12-02", "b.", 11),
+      line("2026-12-02", "c.", 14),
+      line("2026-12-02", "d."),
+    ]);
+    expect(sorted.map((entry) => entry.text)).toEqual(["d.", "c.", "b.", "a."]);
+  });
+});
+
+describe("groupByMonth", () => {
+  it("deler opp per måned med norsk overskrift", () => {
+    const months = groupByMonth([
+      { date: "2026-12-02", text: "b." },
+      { date: "2026-12-01", text: "a." },
+      { date: "2026-11-30", text: "c." },
+    ]);
+    expect(months.map((month) => [month.label, month.entries.length])).toEqual([
+      ["Desember 2026", 2],
+      ["November 2026", 1],
+    ]);
+  });
+});

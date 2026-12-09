@@ -1,0 +1,126 @@
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { z } from "zod";
+import { parseArchiveYaml } from "@aafkstats/schema/yaml";
+import { formatMonthYear } from "@/lib/date";
+
+/**
+ * «Nytt i arkivet»: én kort linje for hver endring i det arkivet inneholder.
+ *
+ * Linjene skrives for hånd, i samme PR som endrer dataene, og ligger i
+ * `content/nytt/`. De utledes ikke fra git av to grunner. Vercel bygger fra en
+ * grunn klone uten historikken, så den finnes ikke der siden bygges. Og en
+ * PR-tittel er skrevet for den som skal vurdere endringen, ikke for den som vil
+ * se hva som har kommet til i arkivet.
+ *
+ * Hver PR skriver sin egen fil. Parallelle PR-er havner da aldri i samme fil,
+ * og det blir ingen flettekonflikter å rydde opp i.
+ */
+
+/** Lengre enn dette er ikke lenger en linje, men et avsnitt. */
+export const MAX_TEXT_LENGTH = 180;
+
+/**
+ * Ord som hører hjemme i PR-en, ikke i en logg for lesere.
+ *
+ * Testen holder linjene unna dem, slik at stilen er den samme fra linje til
+ * linje uten at noen må huske det. Se `content/nytt/README.md`.
+ */
+export const INTERNAL_TERMS = ["manifest", "innlogget", "kanoniser", "pilot", "batch", "fixture", "recall"];
+
+const entrySchema = z
+  .object({
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Datoen skal stå som ÅÅÅÅ-MM-DD."),
+    text: z
+      .string()
+      .trim()
+      .min(10, "Linja er for kort til å si noe.")
+      .max(MAX_TEXT_LENGTH, `Linja skal være på høyst ${MAX_TEXT_LENGTH} tegn.`)
+      .refine((text) => text.endsWith("."), "Linja skal slutte med punktum."),
+    pr: z.number().int().positive().optional(),
+  })
+  .strict();
+
+const fileSchema = z.array(entrySchema).min(1, "Fila skal ha minst én linje.");
+
+export type NewsEntry = z.infer<typeof entrySchema>;
+
+export interface NewsMonth {
+  /** «2026-12». */
+  key: string;
+  /** «Desember 2026». */
+  label: string;
+  entries: NewsEntry[];
+}
+
+/**
+ * Mappa med linjene.
+ *
+ * Bare cwd-baserte kandidater, av samme grunn som `archivePath()`: koden kjører
+ * både inne i Next-bunten, der cwd er `apps/web`, og under Vitest fra roten.
+ */
+export function newsDir(): string {
+  const candidates = [
+    resolve(process.cwd(), "content/nytt"),
+    resolve(process.cwd(), "apps/web/content/nytt"),
+  ];
+  return candidates.find((p) => existsSync(p)) ?? candidates[0]!;
+}
+
+/**
+ * Alle linjene, nyeste først.
+ *
+ * En fil som ikke følger formatet stopper bygget med filnavnet i feilen. En
+ * linje som stille forsvant fra siden, ville ingen oppdaget.
+ */
+export function loadNews(dir = newsDir()): NewsEntry[] {
+  const files = readdirSync(dir)
+    .filter((file) => file.endsWith(".yaml"))
+    .sort();
+  const entries: NewsEntry[] = [];
+  for (const file of files) {
+    const result = fileSchema.safeParse(parseArchiveYaml(readFileSync(join(dir, file), "utf8")));
+    if (!result.success) {
+      const issue = result.error.issues[0]!;
+      const where = issue.path.length ? ` (${issue.path.join(".")})` : "";
+      throw new Error(`content/nytt/${file}${where}: ${issue.message}`);
+    }
+    entries.push(...result.data);
+  }
+  return sortNews(entries);
+}
+
+/**
+ * Nyeste dato først.
+ *
+ * Samme dag går det høyeste PR-nummeret først, fordi det ble flettet sist. En
+ * linje uten nummer er som regel skrevet før PR-en fikk et, og er dermed den
+ * nyeste. Ellers står det sist skrevne øverst.
+ */
+export function sortNews(entries: NewsEntry[]): NewsEntry[] {
+  return entries
+    .map((entry, index) => ({ entry, index }))
+    .sort(
+      (a, b) =>
+        b.entry.date.localeCompare(a.entry.date) ||
+        (b.entry.pr ?? Infinity) - (a.entry.pr ?? Infinity) ||
+        b.index - a.index,
+    )
+    .map(({ entry }) => entry);
+}
+
+/** Linjene delt opp per måned, i den rekkefølgen de kommer inn. */
+export function groupByMonth(entries: NewsEntry[]): NewsMonth[] {
+  const months: NewsMonth[] = [];
+  for (const entry of entries) {
+    const key = entry.date.slice(0, 7);
+    let month = months.at(-1);
+    if (!month || month.key !== key) {
+      const label = formatMonthYear(entry.date);
+      month = { key, label: label.charAt(0).toUpperCase() + label.slice(1), entries: [] };
+      months.push(month);
+    }
+    month.entries.push(entry);
+  }
+  return months;
+}

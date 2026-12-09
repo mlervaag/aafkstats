@@ -81,6 +81,34 @@ jobs:
           echo "Manifest funnet:"
           echo "$MANIFESTS"
 
+      # «Nytt i arkivet» (/nytt) skrives for hånd i hver PR som endrer det
+      # arkivet inneholder. Uten denne sjekken ville lista stille sluttet å
+      # følge med, og ingen ville merket det før noen lurte på hvorfor.
+      - name: Krev en linje i «Nytt i arkivet» for innholdsendringer
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          CHANGED=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- \
+            data/seasons data/standings data/people data/clubs data/venues \
+            data/sources data/observations data/competitions data/organization)
+          if [ -z "$CHANGED" ]; then
+            echo "Ingen endringer i arkivinnholdet — ingen linje påkrevd."
+            exit 0
+          fi
+          NEWS=$(git diff --name-only --diff-filter=AM "$BASE_SHA" "$HEAD_SHA" -- 'apps/web/content/nytt/*.yaml')
+          if [ -z "$NEWS" ]; then
+            echo "::error::PR-en endrer arkivinnholdet uten å legge til en linje i apps/web/content/nytt/."
+            echo "Legg til én fil, for eksempel apps/web/content/nytt/$(date +%F)-tema.yaml, med:"
+            echo "- date: $(date +%F)"
+            echo "  text: Laguttak og kampfakta for 24 kamper i 1996 lest i Sunnmørsposten."
+            echo "Stilen står i apps/web/content/nytt/README.md."
+            exit 1
+          fi
+          echo "Linje funnet:"
+          echo "$NEWS"
+
       # Kontrollerer at eventuelle innhøstingsbatcher i data/harvests/ validerer og
       # at fullførte batcher oppfyller samtlige krav.
       - name: Kontroller historiske innhøstingsbatcher
