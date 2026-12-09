@@ -14,9 +14,16 @@ away:
   clubId: kfk
   score: 1
   halfTimeScore: null
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+events:
+  - type: goal
+    team: away
+    player: Havnerås
+  - minute: 73
+    type: goal
+    team: home
+    player: Steinar Nedregård
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a6245b1900f9d49b4fff8b49c685fc3b?page=9
@@ -34,11 +41,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 6.9.1965 s. 10 av en assistent 8. desember 2026. Referatet omtaler seriekampen mellom Ålesund og KFK «på Aksla stadion i går», søndag 5. september, og sier at Ålesund kan være fornøyd med 1–1. Resultatspalten på samme side fører kampen med KFK først. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a6245b1900f9d49b4fff8b49c685fc3b?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1965-09-06, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -48,3 +56,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–KFK 1–1 som hjemmekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

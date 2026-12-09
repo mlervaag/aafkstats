@@ -14,9 +14,44 @@ away:
   clubId: aalesunds-fk
   score: 7
   halfTimeScore: 4
+venueId: kristiansund-stadion
 neutralVenue: false
 referee: Karl Gundersen
-events: []
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Harald Aarøe
+  - minute: 29
+    type: goal
+    team: away
+    player: Magne Fylling
+  - minute: 36
+    type: goal
+    team: away
+    player: Svein Rødland
+  - minute: 38
+    type: goal
+    team: away
+    player: Svein Rødland
+  - minute: 58
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 59
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 75
+    type: goal
+    team: away
+    player: Svein Rødland
+  - type: goal
+    team: home
+    player: Aasprong
+  - type: goal
+    team: home
+    player: Lyngvær
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/bc0f7f7d600be43ac21a1d9ebdb15237?page=0
@@ -36,9 +71,16 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 26.6.1967 s. 1 og s. 8 av en assistent 8. desember 2026. Overskriften på s. 1 sier at Ålesund vant en klar seier over KFK «i går», og referatet sier at lagene møttes på KFKs gressbane til seriekamp «søndag», 25. juni. Seieren ble 7–2 etter 4–0 ved pause. Fortsettelsen på s. 8 oppgir Karl Gundersen fra Dahle som dommer. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc0f7f7d600be43ac21a1d9ebdb15237?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1967-06-26, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

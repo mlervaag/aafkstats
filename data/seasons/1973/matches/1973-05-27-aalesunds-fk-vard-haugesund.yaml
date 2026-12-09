@@ -9,20 +9,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+attendance: 1400
+events:
+  - minute: 72
+    type: penalty_goal
+    team: home
+    player: Kjell Havnevik
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/7db4c50d84c407e8e25989a35fd426b5?page=5
+    date: 1973-05-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7db4c50d84c407e8e25989a35fd426b5?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1973-05-29, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
     page: "4"
@@ -38,4 +53,9 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 2) fører kampen mot Vard hjemme med 1–0 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 2) fører kampen mot Vard hjemme med 1–0 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

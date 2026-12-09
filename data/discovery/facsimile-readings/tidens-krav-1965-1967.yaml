@@ -1,0 +1,506 @@
+# Lesinger fra faksimilen av Tidens Krav, AaFKs kamper i 1965–1967 som Tidens Krav har referat
+# fra. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Referatene har ingen faktaboks. Målscorere, minutter og dommer står i løpende tekst, og
+# laguttak står ikke. OCR-teksten er brukt til å finne referatet, og navn og minutter er lest i
+# utsnitt av faksimilen der OCR-en var uklar. Noen referater er NTB-meldinger, og det står i
+# merknaden.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 10. min.» etter «I andre
+# omgang» føres som 55. «x minutter før full tid» føres som 90 − x. Et minutt føres bare der
+# referatet oppgir det. «Straks etter pause», «etter en halv times spill» og «like før pause»
+# gir ikke minutt. Pauseresultatet føres når referatet oppgir det, eller når det sier hvilken
+# omgang målene kom i.
+#
+# Navnene står slik avisa trykte dem, og `names` samler skrivemåtene for samme spiller.
+# Mangler navnet på en målscorer, eller oppgir referatet scorerne uten rekkefølgen målene kom
+# i, står `eventsWithheld`, og mål og kort føres ikke i kampfila.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1965-1967.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Ålesunds indreløper og senterløper. Referatene skriver «Leif Bugge Aarøe» (30.8.1965 og
+  # 16.10.1967), «Leif Bugge Årø», «Leif Bugge Årøe», «Bugge Aarø», «Bugge-Aarø» og «Leif
+  # Bugge». Medlemsbladet bruker Leif Bugge Aarøe.
+  Bugge Årøe: Leif Bugge Aarøe
+  Bugge Aarø: Leif Bugge Aarøe
+  Bugge-Aarø: Leif Bugge Aarøe
+  L. Bugge-Aarø: Leif Bugge Aarøe
+  Leif Bugge: Leif Bugge Aarøe
+  Leif Bugge Årø: Leif Bugge Aarøe
+  Leif Bugge Årøe: Leif Bugge Aarøe
+  # Broren, Ålesunds winghalf. Referatet 31.5.1966 skriver «vh Harald Aarøe», og 26.6.1967
+  # «y.h. H. Aarø».
+  H. Aarø: Harald Aarøe
+  # Ålesunds løper. Referatene 1967 skriver også «S. Rødland» og «Rødland».
+  S. Rødland: Svein Rødland
+  Rødland: Svein Rødland
+  M. Fylling: Magne Fylling
+  # Ålesunds ytre venstre i 1965–1966. Referatet 21.6.1965 skriver bare etternavnet.
+  Nedregård: Steinar Nedregård
+  Gjerde: Arnfinn Gjerde
+  # Ålesunds centerløper. Referatet 14.6.1965 skriver «cl. Odd Inge Jansen», de andre
+  # referatene våren 1965 bare «Jansen».
+  Jansen: Odd Inge Jansen
+  # Herds venstre half. Referatet 3.5.1965 skriver «Jon Johnsen».
+  Johnsen: Jon Johnsen
+  # Moldes løper. Referatet 30.8.1965 skriver «Jan Fuglseth», referatene 1966 og 1967 «Fuglset».
+  Jan Fuglseth: Jan Fuglset
+readings:
+  - matchId: 1965-05-02-aalesunds-fk-herd
+    issueId: "9f6a99d642d437eef8edc25185f27730"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650503_56_99_1
+    issued: 1965-05-03
+    page: 12
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 52, type: goal, team: home, player: Jon Johnsen }
+      - { type: goal, team: away, player: Arnfinn Espeseth }
+    note: >-
+      Johnsen var v.h. og scoret i 7. minutt av andre omgang. Espeseth utlignet like før full
+      tid, uten minutt. Ingen dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1965-05-09-nord-gossen-aalesunds-fk
+    issueId: "472a9e4a4d5747dc716acf740255bd44"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650510_56_105_1
+    issued: 1965-05-10
+    page: 6
+    printed: { home: 0, away: 8 }
+    halfTime: { home: 0, away: 5 }
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde FK
+    events:
+      - { minute: 10, type: goal, team: away, player: Pedersen }
+      - { minute: 11, type: goal, team: away, player: Pedersen }
+      - { minute: 16, type: goal, team: away, player: Jansen }
+      - { minute: 22, type: goal, team: away, player: Johnsen }
+      - { minute: 43, type: own_goal, team: away }
+      - { minute: 63, type: goal, team: away, player: Jansen }
+      - { type: goal, team: away, player: Jansen }
+      - { minute: 86, type: goal, team: away, player: Gjerde }
+    note: >-
+      Spilt på Sør-Gossen-banen på Aukra for «et par hundre tilskuere». Referatet gir Jansens
+      7–0 «i det 3. min.», etter 6–0 i 18. minutt av andre omgang, så målet står uten minutt.
+      Ingen laguttak.
+  - matchId: 1965-05-23-kfk-aalesunds-fk
+    issueId: "30be618467a96b7a810e0bbddd3b138f"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650524_56_116_1
+    issued: 1965-05-24
+    page: 6
+    printed: { home: 4, away: 5 }
+    halfTime: { home: 2, away: 2 }
+    venue: gressbanen
+    referee: Leif Røsand
+    refereeClub: Braatt
+    events:
+      - { minute: 12, type: goal, team: home, player: Åsprong }
+      - { minute: 26, type: goal, team: away, player: Bugge Årøe }
+      - { type: goal, team: home, player: Sørli }
+      - { type: goal, team: away, player: Jansen }
+      - { minute: 46, type: goal, team: away }
+      - { minute: 57, type: penalty_goal, team: away, player: H. Johansen }
+      - { minute: 59, type: goal, team: home, player: Åsprong }
+      - { minute: 62, type: goal, team: away }
+      - { type: goal, team: home, player: Aandahl }
+    eventsWithheld: Referatet navngir ikke Ålesunds scorere til 2–3 og 3–5.
+    note: >-
+      Jansens 2–2 kom to minutter etter Sørlis 2–1. 3–5 kom fra en spiller referatet gir med
+      plassen på laget, og Aandahl satte 4–5 uten minutt. Ingen tilskuertall eller laguttak.
+  - matchId: 1965-05-30-aalesunds-fk-molde-fk
+    issueId: "b9bee550e90649e358191d6b7bb3b981"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650531_56_121_1
+    issued: 1965-05-31
+    page: 7
+    printed: { home: 0, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Per Weiseth
+    refereeClub: Nordlandet
+    events:
+      - { minute: 14, type: goal, team: away, player: Jarl Fugelseth }
+      - { minute: 37, type: goal, team: away, player: Otto Trønningsdal }
+    note: Publikum var «nær på 1000». Ingen laguttak i referatet.
+  - matchId: 1965-06-13-aalesunds-fk-clausenengen
+    issueId: "e518825e40af9d1e242e87a3bbdf0360"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650614_56_132_1
+    issued: 1965-06-14
+    page: 1
+    printed: { home: 6, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home, player: Odd Inge Jansen }
+      - { type: goal, team: home, player: Leif Bugge Årø }
+      - { type: goal, team: away, player: Harald Vågsbø }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet navngir ikke scorerne til Ålesunds fire mål etter pause.
+    note: >-
+      Jansen og Bugge Årø scoret i det første kvarteret, og Vågsbø reduserte etter en halv
+      time. Ingen dommer, pauseresultat, tilskuertall eller laguttak i referatet.
+  - matchId: 1965-06-20-andalsnes-aalesunds-fk
+    issueId: "56c0208a3b65d66866eca5b42c37c8af"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650621_56_138_1
+    issued: 1965-06-21
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    referee: Anderson
+    refereeClub: Sunndalsøra
+    events:
+      - { minute: 30, type: goal, team: home, player: Torgeir Ness }
+      - { type: goal, team: away, player: Stakkeng }
+      - { minute: 75, type: goal, team: away, player: Nedregård }
+    note: >-
+      Stakkeng utlignet like før pause, uten minutt. Nedregårds 1–2 kom i 30. minutt av andre
+      omgang. Spilt på Åndalsnes. Ingen bane, tilskuertall eller laguttak i referatet.
+  - matchId: 1965-08-01-aalesunds-fk-rosenborg-bk
+    issueId: "0fea6edbf021d5eba710ee234fd28360"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650802_56_174_1
+    issued: 1965-08-02
+    page: 8
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    attendance: 2500
+    events:
+      - { minute: 18, type: goal, team: away, player: Paul Forsnes }
+      - { minute: 22, type: goal, team: home, player: Steinar Nedregård }
+      - { minute: 42, type: goal, team: home }
+      - { type: goal, team: away, player: Paul Forsnes }
+      - { type: goal, team: home, player: Bjarde }
+    eventsWithheld: Referatet navngir ikke Ålesunds scorer til 2–1 tre minutter før pause.
+    note: >-
+      NTB-melding fra cupkampen i 3. runde. Forsnes utlignet til 2–2 rett etter avspark i andre
+      omgang, og Bjarde avgjorde to minutter senere med et langskudd. Ingen dommer eller laguttak.
+  - matchId: 1965-08-29-molde-fk-aalesunds-fk
+    issueId: "297b4a12c2cba6ef8c813afae742d45a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650830_56_198_1
+    issued: 1965-08-30
+    page: 10
+    printed: { home: 1, away: 4 }
+    attendanceApprox: 1500
+    referee: Nils Henriksen
+    refereeClub: Goma
+    events:
+      - { minute: 9, type: goal, team: away, player: Jarle Kleive }
+      - { minute: 30, type: goal, team: away, player: Arnfinn Gjerde }
+      - { minute: 41, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { type: goal, team: away, player: Arnfinn Gjerde }
+      - { type: goal, team: home, player: Jan Fuglseth }
+    note: >-
+      «Vel 1500 tilskuere». Gjerdes 0–4 kom halvveis i andre omgang, og Fuglseth scoret like før
+      slutt. Spilt i Molde. Ingen bane eller laguttak i referatet.
+  - matchId: 1965-09-05-aalesunds-fk-kfk
+    issueId: "a6245b1900f9d49b4fff8b49c685fc3b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19650906_56_204_1
+    issued: 1965-09-06
+    page: 10
+    printed: { home: 1, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: away, player: Havnerås }
+      - { minute: 73, type: goal, team: home, player: Steinar Nedregård }
+    note: >-
+      Havnerås scoret tidlig i andre omgang, uten minutt. Nedregård utlignet i 28. minutt av
+      andre omgang. Ingen dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1965-10-03-aalesunds-fk-andalsnes
+    issueId: "4c919c4a7192315151aa3c342ab48fa5"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19651004_56_228_1
+    issued: 1965-10-04
+    page: 7
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { minute: 8, type: goal, team: home, player: Svein Holand }
+      - { type: goal, team: home, player: Arnfinn Gjerde }
+      - { type: goal, team: home, player: Leif Bugge }
+      - { type: goal, team: home, player: Leif Bugge }
+      - { type: penalty_goal, team: home, player: Tor Johansen }
+      - { type: goal, team: home, player: Arnfinn Mikalsen }
+    eventsWithheld: >-
+      Referatet ramser opp de fem målscorerne etter pause uten minutt og uten å si at det er
+      rekkefølgen målene kom i.
+    note: Begge lag stilte med reserver. Ingen bane, dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1966-05-07-molde-fk-aalesunds-fk
+    issueId: "e48ba0123e0e14dd9db51b8266a81e5b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660509_57_105_1
+    issued: 1966-05-09
+    page: 7
+    printed: { home: 2, away: 0 }
+    venue: Molde stadion
+    events:
+      - { minute: 1, type: goal, team: home, player: Jan Palmer Austnes }
+      - { type: goal, team: home, player: Harry Hestad }
+    note: >-
+      Austnes scoret etter «15—20 sekunder». Hestads 2–0 kom etter pause, uten minutt. Ingen
+      dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1966-05-30-aalesunds-fk-velledalen-ringen
+    issueId: "ec2d139e235e708ec9f207c32d967b7c"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660531_57_121_1
+    issued: 1966-05-31
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: penalty_goal, team: home, player: Arild Bjørge }
+      - { minute: 65, type: goal, team: home, player: Harald Aarøe }
+      - { minute: 85, type: goal, team: away, player: Einar Fet }
+    note: >-
+      Bjørge satte straffesparket like før pause, uten minutt. Fem minutter før hadde Ålesund
+      skutt et straffespark utenfor, uten navn på skytteren. Ingen dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1966-06-12-aalesunds-fk-clausenengen
+    issueId: "eb9e6d5d95a14cf1123fd939a0a86358"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660613_57_132_1
+    issued: 1966-06-13
+    page: 7
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Johan Haukeberg
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 21, type: goal, team: home, player: Leif Bugge Årø }
+      - { minute: 47, type: goal, team: home, player: Kjell Havnevik }
+      - { minute: 65, type: goal, team: home, player: Leif Bugge Årø }
+      - { type: goal, team: away, player: Jan Nerland }
+      - { minute: 88, type: goal, team: home }
+    eventsWithheld: Referatet navngir ikke Ålesunds scorer til 4–1 to minutter før slutt.
+    note: >-
+      Havnevik scoret etter to minutter og Bugge Årø i 20. minutt av andre omgang. Nerland
+      reduserte uten minutt. Ingen tilskuertall eller laguttak.
+  - matchId: 1966-06-18-andalsnes-aalesunds-fk
+    issueId: "d81f998a8682e045f593a7db4dc99c7f"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660620_57_138_1
+    issued: 1966-06-20
+    page: 7
+    printed: { home: 2, away: 5 }
+    halfTime: { home: 2, away: 1 }
+    events:
+      - { minute: 20, type: goal, team: home, player: Torgeir Ness }
+      - { minute: 25, type: goal, team: away, player: Bugge Aarø }
+      - { minute: 40, type: goal, team: home, player: Roger Staurset }
+      - { minute: 70, type: goal, team: away, player: Steinar Nedregård }
+      - { minute: 74, type: goal, team: away, player: Bugge Aarø }
+      - { minute: 78, type: goal, team: away, player: Arnfinn Gjerde }
+      - { minute: 87, type: goal, team: away, player: Rud-Olsen }
+    note: >-
+      Spilt på Åndalsnes lørdag. Gjerdes 4–2 kom på frispark. Ingen bane, dommer, tilskuertall
+      eller laguttak i referatet.
+  - matchId: 1966-07-31-frigg-aalesunds-fk
+    issueId: "2c6d77c54fb332002211b6adc1bf7ab6"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660801_57_174_1
+    issued: 1966-08-01
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Ullevål
+    events:
+      - { minute: 24, type: goal, team: home, player: Eivind Ballangrud }
+      - { minute: 29, type: goal, team: away, player: Arnfinn Gjerde }
+      - { minute: 43, type: penalty_goal, team: home, player: Tore Børrehaug }
+    note: >-
+      NTB-melding fra cupkampen i 4. runde. Avisa sier at kampen gikk lørdag kveld, mens
+      arkivet har søndag 31.7. Datoen er ikke endret her. Ingen dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1966-08-28-aalesunds-fk-herd
+    issueId: "9a29695feb69f3ec9f239cc87929c8ba"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660829_57_198_1
+    issued: 1966-08-29
+    page: 1
+    printed: { home: 0, away: 6 }
+    halfTime: { home: 0, away: 2 }
+    referee: Per Kvendset
+    refereeClub: Goma
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { minute: 46, type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen av Herds målscorere.
+    note: >-
+      Herd scoret to ganger i de to siste minuttene før pause og 3–0 i første minutt av andre
+      omgang. Ingen tilskuertall eller laguttak.
+  - matchId: 1966-09-04-aalesunds-fk-braatt
+    issueId: "cb8dbd70fa21c6c69576a8c01ac03134"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19660905_57_204_1
+    issued: 1966-09-05
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 69, type: goal, team: away, player: Terje Kleive }
+      - { minute: 83, type: goal, team: home, player: Steinar Nedregård }
+    note: Ingen dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1967-05-07-aalesunds-fk-clausenengen
+    issueId: "59795571e953006115265fc0ae016c86"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670508_58_103_1
+    issued: 1967-05-08
+    page: 10
+    printed: { home: 1, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home, player: Svein Rødland }
+    note: >-
+      Rødland scoret «etter en halv times spill i første omgang», uten eksakt minutt. Ingen
+      dommer, tilskuertall eller laguttak i referatet.
+  - matchId: 1967-06-11-aalesunds-fk-spjelkavik
+    issueId: "d80c739d00efc153613ff4fd7a2d7492"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670612_58_131_1
+    issued: 1967-06-12
+    page: 1
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Det korte referatet navngir ingen målscorere.
+    note: >-
+      Ålesund ledet 2–0 ved pause og scoret tre ganger i andre omgang. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1967-06-18-aalesunds-fk-molde-fk
+    issueId: "2ba0c3e77eb339a40ccf427a1384c354"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670619_58_137_1
+    issued: 1967-06-19
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Jan Fuglset }
+      - { minute: 89, type: own_goal, team: home, player: Otto Trønningsdal }
+    eventsWithheld: Referatet navngir ikke Ålesunds scorer til 1–0 straks etter pause.
+    note: >-
+      Fuglset utlignet på frispark midt i andre omgang. Seiersmålet kom minuttet før slutt, da
+      Moldes Otto Trønningsdal fikk ballen over støvelen og i eget mål. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1967-06-25-kfk-aalesunds-fk
+    issueId: "bc0f7f7d600be43ac21a1d9ebdb15237"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670626_58_143_1
+    issued: 1967-06-26
+    page: 1
+    printed: { home: 2, away: 7 }
+    halfTime: { home: 0, away: 4 }
+    venue: Gressbanen
+    referee: Karl Gundersen
+    refereeClub: Dahle
+    events:
+      - { minute: 22, type: goal, team: away, player: H. Aarø }
+      - { minute: 29, type: goal, team: away, player: M. Fylling }
+      - { minute: 36, type: goal, team: away, player: S. Rødland }
+      - { minute: 38, type: goal, team: away, player: S. Rødland }
+      - { minute: 58, type: goal, team: away, player: Bugge-Aarø }
+      - { minute: 59, type: goal, team: away, player: Bugge-Aarø }
+      - { minute: 75, type: goal, team: away, player: Rødland }
+      - { type: goal, team: home, player: Aasprong }
+      - { type: goal, team: home, player: Lyngvær }
+    note: >-
+      Referatet fortsetter på s. 8. «KFK's gressbane». KFK reduserte «to ganger, ved Aasprong og
+      Lyngvær» etter 7–0, uten minutt, og står i avisas rekkefølge. Ingen tilskuertall eller
+      laguttak.
+  - matchId: 1967-08-06-clausenengen-aalesunds-fk
+    issueId: "835f712707fa42cf05c43c27042fecbb"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670807_58_179_1
+    issued: 1967-08-07
+    page: 1
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Atlanten
+    referee: Olaf Kvendseth
+    refereeClub: Goma
+    events:
+      - { minute: 14, type: goal, team: home, player: Ole Stavrum }
+      - { minute: 15, type: goal, team: away, player: Kjell Havnevik }
+      - { type: penalty_goal, team: away, player: L. Bugge-Aarø }
+      - { type: goal, team: away, player: Terje Refsnes }
+    note: >-
+      Referatet fortsetter på s. 8. Straffesparket i andre omgang ble satt inn av L. Bugge-Aarø,
+      og Refsnes satte 3–1. Begge uten minutt. Ingen tilskuertall eller laguttak.
+  - matchId: 1967-08-13-aalesunds-fk-langevag
+    issueId: "6c9e2d6c9981899998ccd3df9f4fb28a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670814_58_185_1
+    issued: 1967-08-14
+    page: 1
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home, player: Magne Fylling }
+      - { type: goal, team: home, player: Magne Fylling }
+      - { type: goal, team: home, player: Leif Bugge }
+      - { type: goal, team: home, player: Leif Bugge }
+      - { type: goal, team: away, player: Arnt Nyhaug }
+    eventsWithheld: Referatet sier hvem som scoret, men ikke i hvilken rekkefølge målene kom.
+    note: Nyhaug, Langevågs ytre venstre, scoret trøstemålet. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1967-08-20-herd-aalesunds-fk
+    issueId: "f0cc20d1f889409059d4156a06e67d9a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19670821_58_191_1
+    issued: 1967-08-21
+    page: 10
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Det korte referatet navngir ingen målscorere.
+    note: Alle tre målene kom sent i andre omgang. Ingen bane, dommer, tilskuertall eller laguttak.
+  - matchId: 1967-10-01-aalesunds-fk-kfk
+    issueId: "a411e07a18d62490a2d4142e2f30f948"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19671002_58_227_1
+    issued: 1967-10-02
+    page: 8
+    printed: { home: 8, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home, player: Leif Bugge Årøe }
+      - { type: goal, team: home, player: Leif Bugge Årøe }
+      - { type: goal, team: home, player: Leif Bugge Årøe }
+      - { type: goal, team: away, player: John Hammerås }
+      - { type: goal, team: home, player: Kjell Havnevik }
+      - { type: goal, team: home, player: Kjell Havnevik }
+      - { type: goal, team: home, player: Kjell Havnevik }
+      - { type: goal, team: home, player: Kjell Havnevik }
+      - { type: goal, team: home, player: Svein Rødland }
+    eventsWithheld: Referatet gir de fire målene etter pause, tre av Havnevik og ett av Rødland, uten rekkefølge.
+    note: >-
+      Bugge Årøe scoret 3–0 i løpet av det første kvarteret, og Hammerås og Havnevik scoret før
+      pause. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1967-10-15-falken-aalesunds-fk
+    issueId: "62708b1195e68d7f23490d81abc5fccc"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19671016_58_239_1
+    issued: 1967-10-16
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lerkendal Stadion
+    events:
+      - { minute: 85, type: goal, team: away, player: Leif Bugge Aarøe }
+    note: >-
+      Kvalifiseringskamp. Seiersmålet kom fem minutter før full tid, på heading. Ingen dommer,
+      tilskuertall eller laguttak.

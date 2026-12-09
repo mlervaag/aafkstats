@@ -14,8 +14,16 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: sande-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 79
+    type: goal
+    team: home
+    player: Willy Nikolaisen
+  - type: goal
+    team: home
+    player: Gunnar Furu
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/341ea78a944dbca599ee493a7fa09417?page=6
@@ -34,9 +42,16 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 2.10.1978 s. 7 av en assistent 8. desember 2026. Referatet sier at avslutningen av 3. divisjon var «i går», søndag 1. oktober, og at Sunndal slo serievinner Aalesund på Sande stadion. Sunndal scoret først etter 34 minutter av andre omgang og la på til 2–0 like før slutt, så det sto 0–0 ved pause. Arkivet har ingen banefil for Sande stadion, så banen er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/341ea78a944dbca599ee493a7fa09417?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1978-10-02, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -14,9 +14,17 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: kristiansund-stadion
 neutralVenue: false
 referee: Per Bjørn Aspehaug
-events: []
+events:
+  - type: goal
+    team: home
+    player: Asbjørn Brendskag
+  - minute: 55
+    type: goal
+    team: home
+    player: Ralf Hoseth
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0763288b5c8879203acaf1a1dcbf33d1?page=6
@@ -36,9 +44,16 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 29.8.1977 s. 7 av en assistent 8. desember 2026. Referatet sier at KFK slo Aalesund 2–0 i seriekampen på Gressbanen i Kristiansund «lørdag», 27. august. KFK ledet 1–0 ved pause. Dommer var Per Bjørn Aspehaug. Arkivet har ingen banefil for Gressbanen, så banen er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0763288b5c8879203acaf1a1dcbf33d1?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1977-08-29, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

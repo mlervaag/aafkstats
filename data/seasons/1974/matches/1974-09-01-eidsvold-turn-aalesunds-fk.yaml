@@ -14,8 +14,25 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: myhrer-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 25
+    type: goal
+    team: home
+    player: Rolf Nordberg
+  - minute: 37
+    type: goal
+    team: home
+    player: Per Brogeland
+  - minute: 40
+    type: goal
+    team: home
+    player: Per Bakke
+  - minute: 46
+    type: goal
+    team: home
+    player: Per Brogeland
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/8556d8fe29aa63044c0176e1c42acaf9?page=5
@@ -34,9 +51,16 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 2.9.1974 s. 6 av en assistent 8. desember 2026. Referatet sier at Eidsvold Turn vant 4–0 over Aalesund «hjemme på Myhrer stadion søndag», 1. september, etter 3–0 ved pause. Rolf Nordberg, Per Brogeland (2) og Per Bakke scoret. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8556d8fe29aa63044c0176e1c42acaf9?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1974-09-02, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

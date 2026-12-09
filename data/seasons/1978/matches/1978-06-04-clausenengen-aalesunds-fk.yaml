@@ -14,10 +14,18 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
-neutralVenue: false
 venueId: atlanten
+neutralVenue: false
 referee: Arild Ødegård
-events: []
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Helge Nøstdahl
+  - minute: 70
+    type: goal
+    team: home
+    player: Kjell Otto Hoel
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/68c5da4cad93c77849f79a74b5dd78d2?page=6
@@ -38,9 +46,15 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 5.6.1978 s. 7 av en assistent 8. desember 2026. Referatet sier at CFK og serieleder Aalesund spilte 1–1 på Atlanten «i går», søndag 4. juni. Aalesund scoret etter fem minutter, og CFK utlignet på corner i andre omgang, så det sto 0–1 ved pause. Dommer var Arild Ødegård, Malmefjorden. Tilskuertallet er oppgitt omtrentlig og er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/68c5da4cad93c77849f79a74b5dd78d2?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1978-06-05, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

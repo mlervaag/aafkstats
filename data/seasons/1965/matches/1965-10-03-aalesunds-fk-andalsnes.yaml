@@ -9,11 +9,11 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: andalsnes
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
 events: []
 externalReports:
@@ -32,11 +32,13 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 4.10.1965 s. 7 av en assistent 8. desember 2026. Overskriften sier «6—0 seier til Ålesund over Åndalsnes i går», altså søndag 3. oktober, og referatet omtaler 3. divisjonskampen mellom Ålesund og Åndalsnes. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c919c4a7192315151aa3c342ab48fa5?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Tidens Krav 1965-10-04, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -46,3 +48,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–Åndalsnes 6–0 som hjemmekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

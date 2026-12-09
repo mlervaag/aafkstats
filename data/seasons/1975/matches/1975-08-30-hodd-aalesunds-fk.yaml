@@ -14,9 +14,17 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
-neutralVenue: false
 venueId: hoddvoll-stadion
-events: []
+neutralVenue: false
+events:
+  - minute: 11
+    type: goal
+    team: home
+    player: Svein Inge Urke
+  - minute: 25
+    type: goal
+    team: home
+    player: Roar Breivik
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/08e55c39e36fe30e12b8b996fa73ca1f?page=7
@@ -36,9 +44,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 1.9.1975 s. 8 av en assistent 8. desember 2026. NTB-referatet sier at det ble 2–0 til Hødd «på Høddvoll lørdag», 30. august. Svein Inge Urke scoret i det 11. minutt og Roar Breivik etter 25 minutter, og det ble ikke flere mål. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/08e55c39e36fe30e12b8b996fa73ca1f?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1975-09-01, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []
