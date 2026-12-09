@@ -10,16 +10,53 @@ competition:
 home:
   clubId: strindheim
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
+attendance: 89
+referee: Geir Paulsen
+events:
+  - minute: 17
+    type: goal
+    team: away
+    player: Bjarte Skuseth
+  - minute: 68
+    type: substitution
+    team: away
+    player: Tor Ola Pracy
+    playerOff: Petter Hagen
+  - minute: 80
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Dag Petter Breivik
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Terje Skauvik
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Kai Birger Myrold
+      - Petter Hagen
+      - Einar Arne Roth
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Tor Ola Pracy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/117e663c804d5756ae7a4704b6f25eb3?page=0
+    date: 1992-08-10
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/117e663c804d5756ae7a4704b6f25eb3?page=16
     date: 1992-08-10
 providers:
   - providerId: fotball-no
@@ -40,6 +77,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/117e663c804d5756ae7a4704b6f25eb3?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-08-10, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920810-117e663c804d5756ae7a4704b6f25eb3
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +103,3 @@ aliases:
   fotball-no: "99084"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920810-117e663c804d5756ae7a4704b6f25eb3
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
