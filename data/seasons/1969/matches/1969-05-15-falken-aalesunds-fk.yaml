@@ -1,0 +1,80 @@
+id: 1969-05-15-falken-aalesunds-fk
+date: 1969-05-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: falken
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+venueId: lerkendal-stadion
+neutralVenue: false
+referee: Trygve Storjord
+events:
+  - minute: 19
+    type: goal
+    team: away
+    player: Per Skotte
+  - minute: 53
+    type: goal
+    team: away
+    player: Jan Refsnes
+  - minute: 62
+    type: goal
+    team: away
+    player: Olav Rebbestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ba6709bb2dc5dd0ab81f31ea07853c29?page=1
+    date: 1969-05-16
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/e887803412f1757ddd61ebbabef80ca6?page=0
+    date: 1969-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba6709bb2dc5dd0ab81f31ea07853c29?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 16.5.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant «på Lerkendal i går», Kristi himmelfartsdag torsdag 15. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e887803412f1757ddd61ebbabef80ca6?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 16.5.1969 s. 1 har eget referat som sier at Ålesund vant «på Lerkendal torsdag», og s. 6 har Falken–Ålesund 0–3 i resultatspalten. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba6709bb2dc5dd0ab81f31ea07853c29?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1969-05-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e887803412f1757ddd61ebbabef80ca6?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1969-05-16, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

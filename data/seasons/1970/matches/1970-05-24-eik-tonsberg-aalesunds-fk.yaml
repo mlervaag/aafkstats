@@ -1,0 +1,70 @@
+id: 1970-05-24-eik-tonsberg-aalesunds-fk
+date: 1970-05-24
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: eik-tonsberg
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Sverre Nordhaug
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cd035883c73324e6b5ea130733178955?page=1
+    date: 1970-05-25
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/c364c67ffb3997112e2ee0df87c93d27?page=18
+    date: 1970-05-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd035883c73324e6b5ea130733178955?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 25.5.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Tønsberg sier at Eik og Ålesund spilte uavgjort «i går», søndag 24. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c364c67ffb3997112e2ee0df87c93d27?page=18
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 25.5.1970 s. 19 har eget referat datert Tønsberg «søndag», og s. 20 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b40d4ff395579b57b1713b0ee41cc2aa?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 25.5.1970 s. 6 har Eik–Ålesund 0–0 i resultatspalten og s. 8 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd035883c73324e6b5ea130733178955?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1970-05-25, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c364c67ffb3997112e2ee0df87c93d27?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-05-25, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

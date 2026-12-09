@@ -1,0 +1,74 @@
+id: 1971-05-09-aalesunds-fk-aurskog
+date: 1971-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aurskog
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1800
+referee: Odd Løseth
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/509536d3ed7907006b1014dc3c1120eb?page=5
+    date: 1971-05-10
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/0f20ad9f27d61e2333b661f3443015b1?page=15
+    date: 1971-05-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/509536d3ed7907006b1014dc3c1120eb?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 10.5.1971 s. 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK skuffet tilskuerne i Aksla-premieren i 2. divisjon «i går», søndag 9. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0f20ad9f27d61e2333b661f3443015b1?page=15
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 10.5.1971 s. 16 har eget referat datert Ålesund «søndag», fra kampen på Aksla stadion, og resultatet på samme side. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/da2c062b8d9c2fc1572f8e0c35ace7e1?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 10.5.1971 s. 7 har Aalesund–Aurskog 0–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/509536d3ed7907006b1014dc3c1120eb?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1971-05-10, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0f20ad9f27d61e2333b661f3443015b1?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1971-05-10, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

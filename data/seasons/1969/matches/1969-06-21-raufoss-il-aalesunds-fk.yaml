@@ -1,0 +1,81 @@
+id: 1969-06-21-raufoss-il-aalesunds-fk
+date: 1969-06-21
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: raufoss-il
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 953
+referee: Rolf Hennum Andersen
+events:
+  - minute: 61
+    type: goal
+    team: away
+    player: Per Skotte
+  - minute: 70
+    type: goal
+    team: home
+    player: Johnny Bekkelien
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/288d857e1d835b077f8a98194c6416cb?page=1
+    date: 1969-06-23
+  - publisher: Oppland Arbeiderblad
+    url: https://www.nb.no/items/364bac245dcbd6157aec970dbbaeefda?page=9
+    date: 1969-06-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/288d857e1d835b077f8a98194c6416cb?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 23.6.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/364bac245dcbd6157aec970dbbaeefda?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Oppland Arbeiderblad 23.6.1969 s. 10 har eget referat som sier at Raufoss og Ålesund delte poengene «lørdag», 21. juni, på Raufoss, og s. 11 har Raufoss–Aalesund 1–1. Arbeiderbladet 23.6.1969 s. 13 sier også «lørdag». Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/42014c426229a6c069d6f0b2a86c321e?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 23.6.1969 s. 1 har Raufoss–Ålesund 1–1 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/288d857e1d835b077f8a98194c6416cb?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1969-06-23, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/364bac245dcbd6157aec970dbbaeefda?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Oppland Arbeiderblad 1969-06-23, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

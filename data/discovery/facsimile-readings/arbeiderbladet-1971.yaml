@@ -1,0 +1,77 @@
+# Lesinger fra faksimilen av Arbeiderbladet (Oslo), Aalesunds kamper i 2. divisjon
+# avdeling B 1971. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Arbeiderbladet er brukt der Sunnmørsposten ikke sier dagen (Eidsvold Turn
+# 12. september), og som andre kilde for referatene i Sunnmørsposten, som er lest
+# først. Lest fra faksimilen og OCR-teksten, som er åpen.
+#
+# Der målscorer eller minutt skiller seg fra Sunnmørsposten, holdes målene tilbake
+# med `eventsWithheld`.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/arbeiderbladet-1971.yaml
+contract: nb-facsimile-readings@1
+newspaper: Arbeiderbladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1971-05-09-aalesunds-fk-aurskog
+    issueId: "0f20ad9f27d61e2333b661f3443015b1"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19710510_1_105_1
+    issued: 1971-05-10
+    page: 16
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1500
+    referee: Odd Løseth
+    refereeClub: Ranheim
+    events: []
+    note: Eget referat datert Ålesund. Sunnmørsposten har 1800 tilskuere. Ingen laguttak.
+  - matchId: 1971-08-29-aalesunds-fk-raufoss-il
+    issueId: "a7c6a9eeea5c71735070c5322bcc0403"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19710830_1_198_1
+    issued: 1971-08-30
+    page: 16
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 3 }
+    events:
+      - { type: goal, team: away, player: Johnny Bekkelien }
+      - { type: penalty_goal, team: away, player: Johnny Bekkelien }
+      - { type: goal, team: away, player: John Mair }
+      - { minute: 45, printedMinute: "på overtid i første omgang", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 60, printedMinute: "et kvarter ute i annen omgang", type: goal, team: home, player: Svein Rødland }
+    eventsWithheld: Arbeiderbladet har John Mair som scorer av 0–3. Sunnmørsposten og Tidens Krav har Rolf Nereng.
+    note: Eget referat. Straffesparket kom etter at Rolf Nereng ble felt; Sunnmørsposten sier Tom Løkken. Resultatspalten på s. 14 har 2–3. Ingen laguttak, dommer eller tilskuertall.
+  - matchId: 1971-09-12-aalesunds-fk-eidsvold-turn
+    issueId: "9881292c1936d89bf2f7beef331b03dc"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19710913_1_210_1
+    issued: 1971-09-13
+    page: 14
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1700
+    events: []
+    note: NTB-referat datert Ålesund, som sier at kampen gikk søndag. Resultatspalten på s. 17 har 0–0. Ingen laguttak eller dommer.
+  - matchId: 1971-10-03-steinkjer-aalesunds-fk
+    issueId: "ab2a4c0e53570b073433b09ecb21a6f6"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19711004_1_228_1
+    issued: 1971-10-04
+    page: 16
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Guldbergaunet
+    attendanceApprox: 1000
+    events:
+      - { minute: 37, printedMinute: "etter 37 minutter", type: goal, team: home, player: Torbjørn Skjerve }
+    eventsWithheld: Sunnmørsposten har 36 minutter for målet.
+    note: NTB-referat datert Steinkjer. Resultatspalten på s. 19 har 1–0. Ingen laguttak eller dommer.

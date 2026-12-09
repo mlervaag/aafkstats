@@ -1,0 +1,83 @@
+id: 1968-08-11-raufoss-il-aalesunds-fk
+date: 1968-08-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: raufoss-il
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+referee: Arne Eilertsen
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Per Skotte
+  - minute: 18
+    type: goal
+    team: away
+    player: Svein Rødland
+  - minute: 54
+    type: goal
+    team: away
+    player: Per Skotte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0c0be879f86cf3bdef8d482605ac235f?page=1
+    date: 1968-08-12
+  - publisher: Oppland Arbeiderblad
+    url: https://www.nb.no/items/c9d0669301e7a38751f765378e2cfa38?page=11
+    date: 1968-08-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0c0be879f86cf3bdef8d482605ac235f?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 12.8.1968 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c9d0669301e7a38751f765378e2cfa38?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Oppland Arbeiderblad 12.8.1968 s. 12 har eget referat som sier at Raufoss tapte 0–3 for Aalesund på Raufoss «i går», søndag 11. august. Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/beb74d2df1555fcdf2e5c97aa78c0131?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 12.8.1968 s. 8 har Raufoss–Aalesund 0–3 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0c0be879f86cf3bdef8d482605ac235f?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-08-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c9d0669301e7a38751f765378e2cfa38?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Oppland Arbeiderblad 1968-08-12, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
