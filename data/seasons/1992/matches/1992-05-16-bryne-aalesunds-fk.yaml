@@ -15,8 +15,58 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: bryne-stadion
 neutralVenue: false
-events: []
+attendance: 2140
+referee: Erling Haugen
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Sjur Jarle Hauge
+  - minute: 8
+    type: goal
+    team: home
+    player: Stig Norheim
+  - minute: 15
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Petter Hagen
+  - minute: 16
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 33
+    type: goal
+    team: home
+    player: Tommy Bergersen
+  - minute: 84
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Bjarte Skuseth
+  - minute: 85
+    type: goal
+    team: home
+    player: Geir Atle Undheim
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Christian Busæt
+      - Petter Hagen
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Dag Petter Breivik
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Ingolf Røren
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0035f108262f8ca45aa7f8de3c45b143?page=14
@@ -44,13 +94,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99024"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0035f108262f8ca45aa7f8de3c45b143?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1992-05-18, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19920518-0035f108262f8ca45aa7f8de3c45b143
     page: "15"
@@ -61,5 +112,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2140
-venueId: bryne-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99024"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

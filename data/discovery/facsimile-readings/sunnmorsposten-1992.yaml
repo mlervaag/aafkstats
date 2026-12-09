@@ -38,12 +38,12 @@ readings:
       - { type: yellow_card, team: home, player: Bjarne Sønstebø }
     lineups:
       - team: away
-        starters: [Andre Ulla, Erik Fosse, Eivind Syversen, Terje Skauvik, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Terje Skauvik, Christian Busæt, Dag Petter Breivik, Frank Austdal, Bjarte Skuseth, Ingolf Røren, Einar Arne Roth, Kristian Klausen]
         substitutes:
           - { player: Petter Hagen, minute: 58, replaced: Ingolf Røren }
     note: >-
       Boksen gir ikke pausestilling og ikke laguttak. AaFKs lag er lest av poengbørsen på samme
-      side. Blinks lag står ikke i avisa.
+      side, der keeperen står som «Andre Ulla». Blinks lag står ikke i avisa.
   # Dag: «mellom erkerivalene ÅFK og Hødd i går» i mandagsavisa 4. mai.
   - matchId: 1992-05-03-aalesunds-fk-hodd
     issueId: "435e9275a37e44f27836b10f8ef2528f"
@@ -219,7 +219,6 @@ readings:
         substitutes:
           - { player: Tor Ola Pracy, minute: 61, replaced: Johnny Vattøy }
           - { player: Arnt Vidar Fiskerstrand, minute: 52, replaced: Flemming Dyrkorn }
-    # SJEKK: fornavnene til Pracy og Fiskerstrand må finnes i en annen boks fra 1992.
     note: >-
       2. runde i NM. AaFKs lag står i boksen bare med etternavn. Fornavnene er tatt fra de andre
       boksene og poengbørsene fra 1992. Melhus' lag står ikke i avisa.
@@ -351,8 +350,9 @@ readings:
           - { player: Arnt Vidar Fiskerstrand, minute: 81, replaced: Dag Petter Breivik }
           - { player: Kai Birger Myrold, minute: 46, replaced: Bjarte Skuseth }
     note: >-
-      Boksen har «Kort: Ingen.» AaFKs lag er lest av poengbørsen på samme side. Myrold står på
-      linja under Skuseth med «(46. min.)». Djervs lag står ikke i avisa.
+      Boksen har 650 tilskuere, arkivet 350 fra en ukontrollert OCR-lesing. Tallet står i
+      arbeidslista. Kort: ingen. AaFKs lag er lest av poengbørsen, der Myrold står under Skuseth
+      med «(46. min.)». Djervs lag står ikke i avisa.
   # Dag: «gårsdagens viktige kamp mot Stjørdals/Blink på Kråmyra» i mandagsavisa 27. juli.
   - matchId: 1992-07-26-aalesunds-fk-stjordals-blink
     issueId: "5059cbe9def4ab38a04fdf96ae786123"
@@ -609,3 +609,29 @@ readings:
     note: >-
       AaFKs lag er lest av poengbørsen på samme side, som skriver «Johny Vattøy». Djervs lag står
       ikke i avisa.
+  # Dag: «Og det kom i går» i mandagsavisa 5. oktober.
+  - matchId: 1992-10-04-aalesunds-fk-os
+    issueId: "e2f192b8ef32f8b3eb24ab20b84fc2b5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19921005_110_231_1
+    issued: 1992-10-05
+    page: 15
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1350
+    referee: Bjørn Krohnborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 25, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 41, type: goal, team: away, player: Frode Steffensen }
+      - { minute: 67, type: goal, team: away, player: Øyvind Steffensen }
+      - { minute: 88, type: goal, team: home, player: Terje Skauvik }
+      - { type: yellow_card, team: away, player: Dag Tore Skjelde }
+    lineups:
+      - team: home
+        starters: [André Ulla, Erik Fosse, Eivind Syversen, Johnny Vattøy, Christian Busæt, Dag Petter Breivik, Frank Austdal, Kai Birger Myrold, Ola Engvik, Petter Hagen, Einar Arne Roth]
+        substitutes:
+          - { player: Kristian Klausen, minute: 74, replaced: Ola Engvik }
+          - { player: Terje Skauvik, minute: 63, replaced: Petter Hagen }
+    note: >-
+      AaFKs lag er lest av spillerbørsen på samme side. Os' lag står ikke i avisa.

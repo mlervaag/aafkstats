@@ -10,16 +10,77 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 5
 away:
   clubId: haugar
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1200
+referee: Kjell Alseth
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Ingolf Røren
+  - minute: 17
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 19
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+  - minute: 26
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 33
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+  - minute: 64
+    type: goal
+    team: home
+    player: Erik Fosse
+  - minute: 65
+    type: substitution
+    team: home
+    player: Terje Skauvik
+    playerOff: Christian Busæt
+  - minute: 81
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Kristian Klausen
+  - minute: 89
+    type: goal
+    team: home
+    player: Johnny Vattøy
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Ingolf Røren
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Terje Skauvik
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/921c58d24802e990d0f7803a9086aa43?page=0
+    date: 1992-05-25
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/921c58d24802e990d0f7803a9086aa43?page=14
     date: 1992-05-25
 providers:
   - providerId: fotball-no
@@ -40,6 +101,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/921c58d24802e990d0f7803a9086aa43?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-05-25, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920525-921c58d24802e990d0f7803a9086aa43
+    page: "1"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +127,3 @@ aliases:
   fotball-no: "99030"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920525-921c58d24802e990d0f7803a9086aa43
-    page: "1"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

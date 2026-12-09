@@ -10,16 +10,61 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: bryne
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 700
+referee: Frode Kvam
+events:
+  - minute: 33
+    type: goal
+    team: away
+    player: Jo Laland
+  - minute: 46
+    type: substitution
+    team: home
+    player: Petter Hagen
+    playerOff: Bjarte Skuseth
+  - minute: 49
+    type: goal
+    team: home
+    player: Frank Austdal
+  - minute: 82
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 85
+    type: substitution
+    team: home
+    player: Brian Strømsholm
+    playerOff: Kristian Klausen
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Johnny Vattøy
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Bjarte Skuseth
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Petter Hagen
+      - Brian Strømsholm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/122a8f93b87e5881c045015925389ba8?page=0
+    date: 1992-08-17
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/122a8f93b87e5881c045015925389ba8?page=14
     date: 1992-08-17
 providers:
   - providerId: fotball-no
@@ -40,6 +85,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/122a8f93b87e5881c045015925389ba8?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-08-17, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920817-122a8f93b87e5881c045015925389ba8
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +111,3 @@ aliases:
   fotball-no: "99090"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920817-122a8f93b87e5881c045015925389ba8
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
