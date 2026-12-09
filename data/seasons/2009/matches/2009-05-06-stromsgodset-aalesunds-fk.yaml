@@ -28,6 +28,21 @@ events:
     type: goal
     team: home
     player: Steffen Nystrøm
+  - minute: 46
+    type: substitution
+    team: away
+    player: Fredrik Carlsen
+    playerOff: Jonatan Tollås Nation
+  - minute: 46
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Jonathan Parr
+  - minute: 70
+    type: substitution
+    team: away
+    player: Didrik Fløtre
+    playerOff: Alexander Mathisen
 lineups:
   away:
     starters:
@@ -81,6 +96,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-05-07, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/266801/aalesund-stromsgodset
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

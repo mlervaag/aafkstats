@@ -28,6 +28,27 @@ events:
     type: goal
     team: home
     player: Edwin Eziyodawe
+  - minute: 56
+    type: substitution
+    team: home
+    player: Oliver Occean
+    playerOff: Kristoffer Tokstad
+  - minute: 90
+    stoppage: 3
+    type: substitution
+    team: home
+    player: John Anders Bjørkøy
+    playerOff: Khaled Mouelhi
+  - minute: 60
+    type: substitution
+    team: away
+    player: Khari Stephenson
+    playerOff: Alexander Mathisen
+  - minute: 83
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Fredrik Carlsen
 lineups:
   home:
     formation: 4-4-2
@@ -98,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-07-13, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/272859/aalesund-lillestrom
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

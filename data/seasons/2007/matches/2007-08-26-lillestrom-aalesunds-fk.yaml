@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: arasen-stadion
 neutralVenue: false
 attendance: 9232
 referee: Espen Berntsen
@@ -110,6 +111,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+  - providerId: rsssf
+    url: http://www.rsssf.no/2007/18s
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Rundestatistikken oppgir «Åråsen stadion». Feltet var tomt fordi parseren ikke koblet banen.
 sources: []
 confidence: probable
 conflicts:

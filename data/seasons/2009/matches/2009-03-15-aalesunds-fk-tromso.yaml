@@ -28,6 +28,26 @@ events:
     type: goal
     team: away
     player: Sigurd Rushfeldt
+  - minute: 71
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Fredrik Carlsen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Jonathan Parr
+    playerOff: Alexander Mathisen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Martin Knudsen
+    playerOff: Ruben Yttergård Jenssen
+  - minute: 66
+    type: substitution
+    team: away
+    player: Kevin Larsen
+    playerOff: Hans Åge Yndestad
 lineups:
   home:
     starters:
@@ -98,6 +118,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-03-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/264864/tromso-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

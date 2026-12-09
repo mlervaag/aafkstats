@@ -28,6 +28,27 @@ events:
     type: goal
     team: away
     player: Peter Kopteff
+  - minute: 80
+    type: substitution
+    team: home
+    player: Bojan Zajic
+    playerOff: Daniel Fredheim Holm
+  - minute: 61
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Fredrik Carlsen
+  - minute: 90
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Peter Kopteff
+  - minute: 90
+    stoppage: 3
+    type: substitution
+    team: away
+    player: Diego Silva
+    playerOff: Jonathan Parr
 lineups:
   home:
     formation: 4-2-3-1
@@ -99,6 +120,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-03-23, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/264991/aalesund-valerenga
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

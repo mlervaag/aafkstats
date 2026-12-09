@@ -28,6 +28,36 @@ events:
     type: goal
     team: away
     player: Christian Bolanos
+  - minute: 57
+    type: substitution
+    team: home
+    player: Peter Orry Larsen
+    playerOff: Glenn Roberts
+  - minute: 78
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Fredrik Carlsen
+  - minute: 88
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Jonathan Parr
+  - minute: 8
+    type: substitution
+    team: away
+    player: Morten Hæstad
+    playerOff: Hunter Freeman
+  - minute: 62
+    type: substitution
+    team: away
+    player: Christer Kleiven
+    playerOff: Solomon James Owello
+  - minute: 78
+    type: substitution
+    team: away
+    player: Mads Stokkelien
+    playerOff: Espen Børufsen
 lineups:
   home:
     starters:
@@ -100,6 +130,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-04-20, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/266390/ik-start-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

@@ -32,6 +32,36 @@ events:
     type: goal
     team: home
     player: Didrik Fløtre
+  - minute: 70
+    type: substitution
+    team: home
+    player: Didrik Fløtre
+    playerOff: Diego Silva
+  - minute: 79
+    type: substitution
+    team: home
+    player: Reinieri Mayorquin
+    playerOff: Peter Orry Larsen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Glenn Roberts
+    playerOff: Khari Stephenson
+  - minute: 46
+    type: substitution
+    team: away
+    player: Jacob Sørensen
+    playerOff: Alex Valencia
+  - minute: 73
+    type: substitution
+    team: away
+    player: Håvard Storbæk
+    playerOff: Simen Brenne
+  - minute: 86
+    type: substitution
+    team: away
+    player: Kenneth Dokken
+    playerOff: Tommy Svindal Larsen
 lineups:
   home:
     starters:
@@ -104,6 +134,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-08-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279221/odds-bk-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []
