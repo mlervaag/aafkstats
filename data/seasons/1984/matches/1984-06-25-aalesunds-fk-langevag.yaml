@@ -1,0 +1,111 @@
+id: 1984-06-25-aalesunds-fk-langevag
+date: 1984-06-25
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Helge Uggedal
+events:
+  - minute: 28
+    type: goal
+    team: home
+    player: Bjørn Hatlø
+  - minute: 37
+    type: substitution
+    team: away
+    player: Bill Jensen
+    playerOff: Ronald Båtnes
+  - minute: 77
+    type: substitution
+    team: home
+    player: Frode Furseth
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 84
+    type: penalty_goal
+    team: away
+    player: Reidar Vågnes
+  - minute: 85
+    type: substitution
+    team: away
+    player: Roy Vasseth
+    playerOff: Ronny Fiskerstrand
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Geir Sandal
+      - Steinar Krøvel
+      - John Helge Aam
+      - Bjørn Hatlø
+      - Olav Aarø
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Frode Furseth
+  away:
+    starters:
+      - Kjell Sandvik
+      - Nils Helge Brandal
+      - Roy Fylling
+      - Roar A. Juliebø
+      - Otto Sagdal
+      - Reidar Vågnes
+      - Ronald Båtnes
+      - Ronny Fiskerstrand
+      - Arne Nordal
+      - Trond Fylling
+      - Per Kåre Erstad
+    subs:
+      - Bill Jensen
+      - Roy Vasseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/042a801ac1bccee9bcd4aff5434efb66?page=8
+    date: 1984-06-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/042a801ac1bccee9bcd4aff5434efb66?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 26.6.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Langevåg 1–1 sier at kampen ble spilt «i går», mandag 25. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/042a801ac1bccee9bcd4aff5434efb66?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-06-26, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

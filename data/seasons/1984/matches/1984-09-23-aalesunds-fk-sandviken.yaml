@@ -1,0 +1,99 @@
+id: 1984-09-23-aalesunds-fk-sandviken
+date: 1984-09-23
+dateConfidence: exact
+kickoff: 15:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: sandviken
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 800
+referee: Bernhard Riksfjord
+events:
+  - minute: 57
+    type: penalty_goal
+    team: home
+    player: Jan Erik Sørnes
+  - minute: 58
+    type: substitution
+    team: home
+    player: Odd-Egil Nøstdahl
+    playerOff: Stig Kavli
+  - minute: 59
+    type: penalty_goal
+    team: away
+    player: Bjarte Gripnar
+  - minute: 78
+    type: substitution
+    team: home
+    player: Frode Furseth
+    playerOff: Jan Erik Sørnes
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Geir Sandal
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Grønningsæter
+      - Harald Thorsen
+      - Stig Kavli
+      - Tore Brogstad
+    subs:
+      - Frode Furseth
+      - Odd-Egil Nøstdahl
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/16b5c0b77381b7fa65c2aa4796aa0c47?page=8
+    date: 1984-09-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/95e0dee4d1dc9bcaedbbcc3b33f12c19?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 22.9.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører ÅFK–Sandviken i 3. divisjon avdeling D «søndag» kl. 15.00, søndag 23. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/16b5c0b77381b7fa65c2aa4796aa0c47?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 24.9.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Sandviken 1–1 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 22.9.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/16b5c0b77381b7fa65c2aa4796aa0c47?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-09-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

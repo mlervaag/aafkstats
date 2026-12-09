@@ -39,6 +39,10 @@ menneske har ikke kontrollert lesingen.
 - **Fire privatkamper fra 1960 er nye,** datert fra Sunnmørsposten. To til,
   Aksla 3–1 og kampen mot juniorkretslaget, er ikke funnet. Se
   [Fire privatkamper fra 1960 datert fra Sunnmørsposten](#fire-privatkamper-fra-1960-datert-fra-sunnmørsposten).
+- **Fem seriekamper fra 1961 er nye,** datert fra Sunnmørsposten der Tidens
+  Krav bare hadde resultatet. De er koblet til seks påstander i 1961- og
+  1965-bladet. Se «Datert senere» i
+  [Tidens Krav sesong for sesong](TIDENS_KRAV_SESONG_FOR_SESONG.md#datert-senere).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -683,8 +687,9 @@ cupkampene.
   og 2. divisjon 1963. 1965-bladet kaller motstanderen i 1962 «Kvik, Tr.heim».
   Det er ikke avklart hvilken Kvik det er.
 - Sunnmørsposten etter 1935 er bare lest for de trettitre kampene fra 1959 og
-  1960 som er nevnt her.
-- Referatene i Sunnmørsposten nevner målscorere for kampene. De er ikke ført.
+  1960 som er nevnt her, og for de fem seriekampene fra 1961.
+- Referatene i Sunnmørsposten nevner målscorere for kampene fra 1959 og 1960.
+  De er ikke ført. For de fem kampene fra 1961 står de i lesefila.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
   avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har
   vært forskjøvet før, se

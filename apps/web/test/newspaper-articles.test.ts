@@ -29,18 +29,24 @@ describe("Avisartikler i webarkivet", () => {
     // i 1965 mistet samtidig et OCR-treff i Sunnmørsposten som gjaldt en annen kamp. Femten
     // seriekamper fra sesongene 1948–49 til 1950–51 kom til med referatet i Tidens Krav,
     // fjorten fra 3. divisjon 1977 og 1978 og fem fra 1980 og 1981. Sunnmørsposten ga elleve cupkamper
-    // og fire privatkamper fra 1960. Tre kamper der Sunnmørsposten ikke har boksen, er lest i
-    // Bergens Arbeiderblad, Tidens Krav og Hamar Arbeiderblad. Faksimilen av Sunnmørsposten 1997
-    // ga tretten referater til, og åtte av kampene hadde ingen artikkel fra før.
-    expect(articles).toHaveLength(1138);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1065);
+    // og fire privatkamper fra 1960, og de 22 seriekampene fra 3. divisjon 1984. Tre kamper der
+    // Sunnmørsposten ikke har boksen, er lest i Bergens Arbeiderblad, Tidens Krav og Hamar
+    // Arbeiderblad. Lesingen av 1991 lenket ni
+    // referater som manglet, fire av dem til kamper som ikke hadde noe referat fra før.
+    // Faksimilen av Sunnmørsposten 1997 ga tretten referater til, og åtte av kampene hadde
+    // ingen artikkel fra før. Namsos–AaFK 1986 fikk referatet da kampen ble flyttet fra
+    // 24. mai til 13. august, der Sunnmørsposten har boksen, og referatet i Namdal Arbeiderblad
+    // samme dag. Fem seriekamper fra 1961 kom til med referatet i Sunnmørsposten, og
+    // Hødd-kampen også med referatet i Tidens Krav.
+    expect(articles).toHaveLength(1177);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1097);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
     // er også motstanderens aviser, med atten faktabokser fra kampene mot Bodø-klubbene,
-    // Fredrikstad og Moss 1976–1997. Bergens Arbeiderblad og Hamar Arbeiderblad har én boks hver,
-    // fra AaFK–Varegg 1982 og AaFK–Ham-Kam 1990.
-    const publishers = ["Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis", "Bergens Arbeiderblad", "Hamar Arbeiderblad"];
+    // Fredrikstad og Moss 1976–1997. Bergens Arbeiderblad, Hamar Arbeiderblad og Namdal Arbeiderblad
+    // har én boks hver, fra AaFK–Varegg 1982, AaFK–Ham-Kam 1990 og Namsos–AaFK 1986.
+    const publishers = ["Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis", "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad"];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
   });
