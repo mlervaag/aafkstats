@@ -10,13 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: asane
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1472
+referee: Thorbjørn Aass
+events:
+  - minute: 4
+    type: goal
+    team: away
+    player: Dag Bergset
+  - minute: 42
+    type: goal
+    team: away
+    player: Åge Lie
+  - minute: 51
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Ernie Rekdal
+  - minute: 58
+    type: substitution
+    team: home
+    player: Ole André Fet
+    playerOff: Kristian Klausen
+  - minute: 77
+    type: goal
+    team: away
+    player: Roar Fredriksen
+  - minute: 86
+    type: goal
+    team: away
+    player: Dag Bergset
+lineups:
+  home:
+    starters:
+      - Martin Davies
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Petter Hagen
+      - Dag Petter Breivik
+      - Jan Ove Lange
+      - Kai Birger Myrold
+      - Ernie Rekdal
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Johnny Vattøy
+      - Ole André Fet
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2be40bf7d4756b067bca7e014faa5eef?page=17
@@ -40,6 +86,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2be40bf7d4756b067bca7e014faa5eef?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1993-05-18, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19930518-2be40bf7d4756b067bca7e014faa5eef
+    page: "18"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +111,3 @@ aliases:
   fotball-no: "99016"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19930518-2be40bf7d4756b067bca7e014faa5eef
-    page: "18"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

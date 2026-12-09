@@ -10,14 +10,66 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: valerenga
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 412
+referee: Arild Ødegård
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Rune Gjertsen
+  - minute: 43
+    type: goal
+    team: away
+    player: Terje Joelsen
+  - minute: 56
+    type: goal
+    team: away
+    player: Anders Solheim
+  - minute: 58
+    type: own_goal
+    team: home
+  - minute: 59
+    type: substitution
+    team: home
+    player: Brian Strømsholm
+    playerOff: Petter Hagen
+  - minute: 70
+    type: substitution
+    team: home
+    player: Kai Birger Myrold
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 75
+    type: goal
+    team: away
+    player: Anders Solheim
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Petter Hagen
+      - Dag Petter Breivik
+      - Jan Ove Lange
+      - Arnt Vidar Fiskerstrand
+      - Bjarte Skuseth
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Brian Strømsholm
+      - Kai Birger Myrold
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a2354b728da0001b99102c8f22518adb?page=19
+    date: 1993-06-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1993/Cup.html
@@ -35,18 +87,35 @@ providers:
     url: https://www.nb.no/items/a79e8a0b8aef957e324c4148fdb9b2df?page=16
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a2354b728da0001b99102c8f22518adb?page=19
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-06-23, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1993
+    page: "19"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
+  - sourceId: sunnmorsposten-19930624-a79e8a0b8aef957e324c4148fdb9b2df
+    page: "17"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1993-cup-1993-06-22-aalesunds-fk-vif-fotball
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1993
-    page: "19"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.
-  - sourceId: sunnmorsposten-19930624-a79e8a0b8aef957e324c4148fdb9b2df
-    page: "17"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

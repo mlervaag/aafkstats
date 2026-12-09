@@ -10,14 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kfk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 100
+referee: Arild Ødegård
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 79
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/202e780938f381547b91daf5991a2ba0?page=20
+    date: 1993-05-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1993/Cup.html
@@ -31,14 +45,30 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/202e780938f381547b91daf5991a2ba0?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-05-13, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1993
+    page: "19"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1993-cup-1993-05-12-aalesunds-fk-kristiansund
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1993
-    page: "19"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.
