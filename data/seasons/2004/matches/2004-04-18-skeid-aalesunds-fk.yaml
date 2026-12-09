@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: vallhall-arena
 neutralVenue: false
 attendance: 1299
 referee: Svein Oddvar Moen
@@ -115,6 +116,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Varden 2004-04-19, side 55, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ad685a68941452ce17765dec4de7eca0?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2004-04-19, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

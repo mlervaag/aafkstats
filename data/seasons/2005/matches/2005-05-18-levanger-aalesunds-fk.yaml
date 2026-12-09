@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: moan-gressbane
 neutralVenue: false
 attendance: 826
 referee: Kjetil Thorsø Hansen
@@ -78,6 +79,12 @@ providers:
       - away.halfTimeScore
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2005-05-19, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ec907c17b9833904f7d99a2feb2b1f3?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2005-05-19, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
