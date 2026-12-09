@@ -1,0 +1,596 @@
+# Lesinger fra faksimilen av Tidens Krav, AaFKs kamper i 1972–1978 som Tidens Krav har referat
+# fra. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Referatene har sjelden faktaboks. Målscorere, minutter og dommer står i løpende tekst, og
+# laguttak står ikke. OCR-teksten er brukt til å finne referatet, og navn og minutter er lest i
+# utsnitt av faksimilen der OCR-en var uklar. Mange referater er NTB-meldinger, og det står i
+# merknaden.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 10. min.» etter «I andre
+# omgang» føres som 55. «x minutter før slutt» føres som 90 − x, og «i siste minutt» som 90.
+# Et minutt føres bare der referatet oppgir det. «Etter en halv times spill», «etter halvtimen»,
+# «13–14 minutter» og «et par minutter før slutt» gir ikke minutt. Pauseresultatet føres når
+# referatet oppgir det, eller når det sier hvilken omgang målene kom i. Et tilskuertall gitt
+# som et spenn («500–600», «6–700») føres ikke.
+#
+# Navnene står slik avisa trykte dem, og `names` samler skrivemåtene for samme spiller.
+# Oppgir referatet scorerne uten rekkefølgen målene kom i, står `eventsWithheld`, og mål og
+# kort føres ikke i kampfila.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1972-1979.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Ålesunds venstre ving. Referatene 3.9.1973, 10.9.1973 og 25.10.1976 skriver «Steinar
+  # Nedregaard», referatet 30.7.1973 «Steinar Nedregård».
+  Steinar Nedregaard: Steinar Nedregård
+  # Ålesunds løper. NTB-referatet 8.9.1975 skriver «Helge Nøstdahl», referatene 29.9.1975 og
+  # 31.5.1977 «Helge Nøstdal». Referatet 5.6.1978 har trykkfeilen «Helge Høstdal» om Ålesunds
+  # scorer.
+  Helge Nøstdal: Helge Nøstdahl
+  Helge Høstdal: Helge Nøstdahl
+  # Ålesunds midtbanespiller. Referatet 5.8.1974 skriver «Kallen Johannesen».
+  Kallen Johannesen: Kallen Johannessen
+  # NTB-referatet 29.9.1975 skriver «Bjarte Steinbu», referatet 8.9.1975 «Bjarte Steinsbu».
+  Bjarte Steinbu: Bjarte Steinsbu
+  # Ålesunds engelske spiller. Referatet 13.6.1977 skriver «Stanley Williams», 12.9.1977 «Stan
+  # Williams».
+  Stanley Williams: Stan Williams
+  # KFKs løper. Referatet 31.5.1977 skriver både «Ralf Hoseth» og «Ralf Hoset».
+  Ralf Hoset: Ralf Hoseth
+readings:
+  - matchId: 1972-04-29-aalesunds-fk-frigg
+    issueId: "54279551426934b2f3cdb4c75a42b99a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720502_63_99_1
+    issued: 1972-05-02
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1500
+    events:
+      - { minute: 39, type: goal, team: away, player: Willy Olsen }
+      - { minute: 46, type: goal, team: away, player: Terje Rørby }
+    note: >-
+      Referatet sier «snautt 1500 tilskuere». Rørbys 2–0 kom i første minutt av andre omgang.
+      Ingen dommer eller laguttak i referatet.
+  - matchId: 1972-06-04-raufoss-il-aalesunds-fk
+    issueId: "52f4de6eeb63f66bfb0bde02c1320ab8"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720605_63_125_1
+    issued: 1972-06-05
+    page: 8
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    events:
+      - { minute: 19, type: goal, team: home, player: Erik Høsteng }
+      - { minute: 34, type: goal, team: home, player: Johnny Bekkelien }
+      - { minute: 46, type: goal, team: home, player: Johnny Bekkelien }
+      - { minute: 54, type: goal, team: home, player: Johnny Bekkelien }
+    note: >-
+      Kort referat i en samlespalte. Kampen gikk «på Raufoss» uten at banen er navngitt, og
+      referatet gir «500–600 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1972-07-02-verdal-aalesunds-fk
+    issueId: "7c81f8b999e335faf2692a7d8d01e2c2"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720703_63_149_1
+    issued: 1972-07-03
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    events:
+      - { minute: 8, type: goal, team: away, player: Arnulf Klausen }
+      - { minute: 20, type: goal, team: away, player: Svein Løvold }
+    note: >-
+      Kort referat. Kampen gikk «i Verdal» uten at banen er navngitt. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1972-08-05-aalesunds-fk-steinkjer
+    issueId: "5799626ed14e0a81b9e605411080a382"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720808_63_180_1
+    issued: 1972-08-08
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: penalty_goal, team: away, player: Per Hjalmar Rendum }
+    note: >-
+      Første omgang var målløs. Rendum scoret på straffespark etter pause, uten minutt. Ingen
+      dommer, tilskuertall eller laguttak.
+  - matchId: 1972-08-13-aalesunds-fk-clausenengen
+    issueId: "279d754569056ddcca8596f60dd212fc"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720814_63_185_1
+    issued: 1972-08-14
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: home, player: Ottar Berild }
+      - { minute: 43, type: goal, team: home, player: Arnulf Klausen }
+    note: >-
+      Berild headet inn 1–0 «etter en halvtimes spill», uten minutt. Klausens 2–0 kom to
+      minutter før pause. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1972-08-27-molde-fk-aalesunds-fk
+    issueId: "afc17305ff50fd7a202ee1d68bfdb071"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720828_63_197_1
+    issued: 1972-08-28
+    page: 7
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Molde stadion
+    attendance: 2500
+    events:
+      - { type: goal, team: home, player: Bjørner Oshaug }
+    note: >-
+      Oshaug scoret i første omgang, uten minutt. Referatet nevner bytter på begge lag, men har
+      ikke laguttak. Ingen dommer.
+  - matchId: 1972-09-10-valerenga-aalesunds-fk
+    issueId: "a9585a8771c16a4d5de3d86158a5cf30"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720912_63_209_1
+    issued: 1972-09-12
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Bislett
+    events:
+      - { minute: 45, type: goal, team: away, player: Ottar Berild }
+      - { minute: 90, type: goal, team: away, player: Atle Klausen }
+    note: >-
+      Berild scoret på overtid i første omgang. Innbytteren Atle Klausen la på til 2–0 da det
+      «bare var sekunder igjen». Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1972-09-23-aalesunds-fk-verdal
+    issueId: "2aafa15f17f7d5542103391ebbacc700"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720925_63_220_1
+    issued: 1972-09-25
+    page: 6
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 56, type: goal, team: home, player: Per Skotte }
+      - { minute: 60, type: goal, team: home, player: Svein Rødland }
+    note: >-
+      Skotte scoret 11 minutter etter pause, Rødland fire minutter senere. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1973-06-23-molde-fk-aalesunds-fk
+    issueId: "bc242a4a9cbab43307d1a679fe38c551"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730625_64_142_1
+    issued: 1973-06-25
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Molde stadion
+    events:
+      - { minute: 44, type: goal, team: home, player: Odd Berg }
+    note: >-
+      Referatet sier at Molde vant «St. Hansaften på Molde stadion». Bergs mål kom i det 44.
+      minutt, fem sekunder før pause, etter innlegg fra Bjørner Oshaug. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1973-07-29-aalesunds-fk-bryne
+    issueId: "35cc4db750eb94deb440700b016ea2a7"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730730_64_172_1
+    issued: 1973-07-30
+    page: 12
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 73, type: goal, team: home, player: Steinar Nedregård }
+    note: >-
+      NTB-referat. Nedregård scoret etter 28 minutter av andre omgang, etter forarbeid av Svein
+      Rødland. Referatet gir «6–700 tilskuere», og det føres ikke. Ingen dommer eller laguttak.
+  - matchId: 1973-09-02-vard-haugesund-aalesunds-fk
+    issueId: "90b6a3fb284fb89fd6dfbabecacf48d3"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730903_64_202_1
+    issued: 1973-09-03
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    events:
+      - { minute: 9, type: goal, team: away, player: Steinar Nedregaard }
+      - { minute: 90, type: goal, team: away, player: Kjell Havnevik }
+    note: >-
+      Ett mål i hver omgang. Havnevik scoret etter corner «i siste minutt». Kampen gikk «i
+      Haugesund» uten at banen er navngitt. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1973-09-09-clausenengen-aalesunds-fk
+    issueId: "23bbee8faba621b9045f6ca599eefc87"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730910_64_208_1
+    issued: 1973-09-10
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Atlanten stadion
+    events:
+      - { type: goal, team: home, player: Ole Nilsen }
+      - { type: own_goal, team: away, player: Finn Andersen }
+      - { minute: 88, type: goal, team: away, player: Steinar Nedregaard }
+    note: >-
+      Etter en halv times spill feilberegnet CFK-keeper Finn Andersen et skudd fra Svein Rødland
+      og slo ballen i eget nett. Det føres som selvmål, slik referatet beskriver det. Ingen
+      dommer, tilskuertall eller laguttak.
+  - matchId: 1973-09-30-steinkjer-aalesunds-fk
+    issueId: "7bbca64f36b471453c42e91a700d2221"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19731001_64_226_1
+    issued: 1973-10-01
+    page: 14
+    printed: { home: 0, away: 0 }
+    venue: Guldbergaunet
+    events: []
+    note: Kort referat. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1974-06-08-henning-aalesunds-fk
+    issueId: "98d818f4d5b9b8b6af554fdeaea81370"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740610_65_129_1
+    issued: 1974-06-10
+    page: 14
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Guldbergaunet
+    events:
+      - { minute: 80, type: goal, team: home, player: Dag Roar Austmo }
+    note: >-
+      NTB-referat. Austmo scoret ti minutter før full tid etter forarbeid av Kjell Fiske. Ingen
+      dommer, tilskuertall eller laguttak.
+  - matchId: 1974-06-16-aalesunds-fk-lillestrom
+    issueId: "dddb35282a8787d8f6e6e4de169bb791"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740617_65_135_1
+    issued: 1974-06-17
+    page: 6
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 1300
+    events:
+      - { minute: 50, type: goal, team: away, player: Tom Lund }
+      - { minute: 82, type: goal, team: away, player: Trond Johansen }
+      - { minute: 87, type: penalty_goal, team: away, player: Per Berg }
+    note: >-
+      Alle målene kom etter pause, i 5. og 37. minutt av andre omgang og på straffespark tre
+      minutter før slutt. Ingen dommer eller laguttak.
+  - matchId: 1974-08-04-clausenengen-aalesunds-fk
+    issueId: "bbba75850be90e19368c80d5258b2492"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740805_65_177_1
+    issued: 1974-08-05
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Atlanten
+    events:
+      - { minute: 9, type: goal, team: away, player: Svein Rødland }
+    note: >-
+      Rødland scoret etter gjennomspill fra Kallen Johannesen. Clausenengen byttet Hallgeir
+      Berget med Åge Olsen i pausen. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1974-08-25-moss-aalesunds-fk
+    issueId: "7ddc877f9d1bdd35f2aa6db193597f33"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740826_65_195_1
+    issued: 1974-08-26
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Melløs stadion
+    events:
+      - { minute: 63, type: goal, team: home, player: Freddy Lund }
+      - { minute: 82, type: missed_penalty, team: home }
+    note: >-
+      Lund headet inn 18 minutter ut i andre omgang. Åtte minutter før slutt reddet Ålesunds
+      keeper Bjørn Nilssen et straffespark. Referatet sier ikke hvem som tok det. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1974-09-01-eidsvold-turn-aalesunds-fk
+    issueId: "8556d8fe29aa63044c0176e1c42acaf9"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740902_65_201_1
+    issued: 1974-09-02
+    page: 6
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Myhrer stadion
+    events:
+      - { minute: 25, type: goal, team: home, player: Rolf Nordberg }
+      - { minute: 37, type: goal, team: home, player: Per Brogeland }
+      - { minute: 40, type: goal, team: home, player: Per Bakke }
+      - { minute: 46, type: goal, team: home, player: Per Brogeland }
+    note: >-
+      Brogelands andre mål kom etter ett minutt av andre omgang. Ingen dommer, tilskuertall
+      eller laguttak.
+  - matchId: 1974-09-29-lillestrom-aalesunds-fk
+    issueId: "c2f62fe89d5183f9dd4ea367af1da8f6"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740930_65_225_1
+    issued: 1974-09-30
+    page: 7
+    printed: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home, player: Tom Lund }
+    note: >-
+      Referatet sier at Tom Lund avgjorde, uten minutt og uten pauseresultat. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1975-05-25-varegg-fotball-men-aalesunds-fk
+    issueId: "121b186029936c81e0ff9477161ce791"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750526_66_116_1
+    issued: 1975-05-26
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Krohnsminde
+    attendance: 1800
+    events:
+      - { minute: 40, type: penalty_goal, team: home, player: Rolf Hagen }
+      - { minute: 57, type: penalty_goal, team: away, player: Kallen Johannessen }
+    note: >-
+      NTB-referat. Begge målene kom på straffespark, Hagens fem minutter før sidebytte og
+      Johannessens 12 minutter ut i andre omgang. Ingen dommer eller laguttak.
+  - matchId: 1975-08-03-aalesunds-fk-bryne
+    issueId: "90649aecbc3b70f92f4ca9530e1a60ce"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750805_66_177_1
+    issued: 1975-08-05
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { minute: 18, type: own_goal, team: away }
+    note: >-
+      NTB-referat. Målet var et selvmål av en Aalesund-forsvarer som referatet ikke navngir,
+      etter innlegg fra Gabriel Høyland. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1975-08-30-hodd-aalesunds-fk
+    issueId: "08e55c39e36fe30e12b8b996fa73ca1f"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750901_66_200_1
+    issued: 1975-09-01
+    page: 8
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Høddvoll
+    events:
+      - { minute: 11, type: goal, team: home, player: Svein Inge Urke }
+      - { minute: 25, type: goal, team: home, player: Roar Breivik }
+    note: NTB-referat. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1975-09-07-aalesunds-fk-varegg-fotball-men
+    issueId: "69f927808da599911278323cfeac44d4"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750908_66_206_1
+    issued: 1975-09-08
+    page: 7
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 600
+    events:
+      - { minute: 13, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 34, type: goal, team: home, player: Bjarte Steinsbu }
+      - { minute: 76, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 83, type: goal, team: home, player: Kallen Johannessen }
+    note: >-
+      NTB-referat. Nøstdahls 3–0 kom i det 31. minutt av andre omgang, Johannessens frispark
+      sju minutter før slutt. Ingen dommer eller laguttak.
+  - matchId: 1975-09-28-florvag-aalesunds-fk
+    issueId: "97a9e4c778c516c0759ef2bc7efe3131"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750929_66_224_1
+    issued: 1975-09-29
+    page: 9
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Bergheim
+    attendanceApprox: 100
+    events:
+      - { minute: 2, type: goal, team: away, player: Helge Nøstdal }
+      - { minute: 38, type: goal, team: away, player: Bjørn Hatlø }
+      - { type: goal, team: away, player: Bjarte Steinbu }
+      - { minute: 69, type: goal, team: away, player: Geir Eidskem }
+    note: >-
+      NTB-referat. Steinbus 3–0 kom i andre omgang uten minutt, Eidskems 4–0 i det 24. minutt
+      av omgangen. Referatet sier «ca 100 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1976-10-23-nessegutten-aalesunds-fk
+    issueId: "9ea94886d128854e822c771328e35398"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19761025_67_247_1
+    issued: 1976-10-25
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { minute: 21, type: goal, team: away, player: Steinar Nedregaard }
+      - { minute: 33, type: goal, team: home, player: Atle Sundal }
+      - { minute: 49, type: goal, team: away, player: Bjørn Hatlø }
+      - { minute: 53, type: goal, team: home, player: Atle Sundal }
+    note: >-
+      Andre kvalifiseringskamp om plassen i 2. divisjon. Målene står med minutt over referatet.
+      Banen er ikke navngitt. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1977-05-28-aalesunds-fk-kfk
+    issueId: "461a3b6d052d67b6a489391cbc0a2cd4"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19770531_68_121_1
+    issued: 1977-05-31
+    page: 6
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 900
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 4, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 7, type: goal, team: away, player: Karl Harald Olsen }
+      - { minute: 55, type: penalty_goal, team: away, player: Karl Harald Olsen }
+      - { type: goal, team: home, player: Helge Nøstdal }
+      - { type: goal, team: home, player: Leif Nærø }
+      - { minute: 87, type: goal, team: away, player: Ralf Hoset }
+    note: >-
+      Åpningskampen på Kråmyra stadion. Olsens straffespark kom etter ti minutter av andre
+      omgang. Nøstdal utlignet til 2–2 «etter halvtimen» i andre omgang og Nærø ga Ålesund
+      ledelsen fem minutter senere, uten minutt. Hoset utlignet tre minutter før slutt. Ingen
+      laguttak.
+  - matchId: 1977-06-11-traeff-aalesunds-fk
+    issueId: "f0a0fa6a130ffacaa01fb5e65a9b5646"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19770613_68_132_1
+    issued: 1977-06-13
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Molde stadion
+    events:
+      - { minute: 43, type: penalty_goal, team: away, player: Stanley Williams }
+      - { minute: 68, type: goal, team: away, player: Arne Grønvik }
+    note: >-
+      Williams' straffespark kom da to minutter gjensto av første omgang, Grønviks mål etter 23
+      minutter av andre. Referatet nevner dommeren bare som «Halle, Rival». Ingen tilskuertall
+      eller laguttak.
+  - matchId: 1977-06-26-clausenengen-aalesunds-fk
+    issueId: "6354b5fe5b9d11d0ebbc0bac2adc0b2b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19770627_68_144_1
+    issued: 1977-06-27
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Atlanten
+    events:
+      - { type: goal, team: home, player: Tore Strand }
+    note: >-
+      Strand headet inn corner fra Ole Nilsen «etter 13–14 minutter», uten minutt. Ingen
+      dommer, tilskuertall eller laguttak.
+  - matchId: 1977-08-27-kfk-aalesunds-fk
+    issueId: "0763288b5c8879203acaf1a1dcbf33d1"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19770829_68_198_1
+    issued: 1977-08-29
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Gressbanen
+    events:
+      - { type: goal, team: home, player: Asbjørn Brendskag }
+      - { minute: 55, type: goal, team: home, player: Ralf Hoseth }
+    note: >-
+      Brendskag headet inn corner fra Henry Johansen i første omgang, uten minutt. Hoseths 2–0
+      kom etter ti minutter av andre omgang. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1977-09-10-aalesunds-fk-traeff
+    issueId: "a5633a5566aabc20d43d7d49bc4e8b65"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19770912_68_210_1
+    issued: 1977-09-12
+    page: 7
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    referee: Kåre Erlandsen
+    refereeClub: Isfjorden
+    events:
+      - { minute: 24, type: goal, team: home, player: Kjell Tynes }
+      - { minute: 72, type: goal, team: away, player: Frank Lien }
+      - { minute: 82, type: goal, team: away, player: Jon Olav Ormbostad }
+      - { minute: 90, stoppage: 2, type: penalty_goal, team: home, player: Stan Williams }
+      - { type: yellow_card, team: away, player: Erik Brakstad }
+      - { type: yellow_card, team: away, player: Frank Lien }
+    note: >-
+      Lien utlignet etter 27 minutter av andre omgang, Ormbostad ti minutter senere. Williams'
+      straffespark kom med sekunder igjen av to minutters tilleggstid. Brakstad og Lien fikk gult
+      kort for protester etter straffesparket, uten minutt. Ingen tilskuertall eller laguttak.
+  - matchId: 1978-05-15-aalesunds-fk-skarbovik
+    issueId: "44dd2a0f8e3430033e7d77e61fc6ddab"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780516_69_109_1
+    issued: 1978-05-16
+    page: 7
+    printed: { home: 7, away: 1 }
+    halfTime: { home: 5, away: 0 }
+    referee: Per Berge
+    refereeClub: Goma
+    eventsWithheld: Referatet ramser opp Ålesunds scorere uten rekkefølgen målene kom i.
+    events:
+      - { type: goal, team: home, player: Helge Nøstdahl }
+      - { type: goal, team: home, player: Helge Nøstdahl }
+      - { type: goal, team: home, player: Reidar Vågnes }
+      - { type: goal, team: home, player: Kjell Tyness }
+      - { type: goal, team: home, player: Arne Grønnvik }
+      - { type: goal, team: home, player: Svein Viddal }
+      - { type: own_goal, team: home }
+      - { type: goal, team: away, player: Steinar Larsen }
+    note: >-
+      Referatet fortsetter på side 16 og gir Ålesunds scorere som Nøstdahl 2, Vågnes, Tyness,
+      Grønnvik, Viddal og et selvmål. Larsen reduserte på stillingen 6–0. Ingen tilskuertall
+      eller laguttak.
+  - matchId: 1978-05-20-aalesunds-fk-kfk
+    issueId: "11c4962889ce9c8154f22e98ff5bebf4"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780522_69_113_1
+    issued: 1978-05-22
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    events:
+      - { minute: 18, type: goal, team: home, player: Ottar Berild }
+      - { minute: 37, type: goal, team: away, player: Rune Gregersen }
+      - { minute: 90, type: goal, team: home, player: Reidar Vågnes }
+    note: >-
+      Berild headet inn corner etter 18 minutter. Vågnes lobbet inn 2–1 da et halvt minutt
+      gjensto. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1978-05-27-valder-aalesunds-fk
+    issueId: "96dfb7fa2ed6f1abe11031c4c60e6053"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780529_69_119_1
+    issued: 1978-05-29
+    page: 9
+    printed: { home: 1, away: 2 }
+    events:
+      - { minute: 5, type: own_goal, team: away }
+      - { type: goal, team: away, player: Helge Nøstdahl }
+      - { type: goal, team: home, player: Øivind Kringstad }
+    note: >-
+      Kort referat. Valder åpnet med selvmål av en forsvarer som referatet ikke navngir. Kampen
+      gikk «på Vigra» uten at banen er navngitt. Ingen pauseresultat, dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1978-06-04-clausenengen-aalesunds-fk
+    issueId: "68c5da4cad93c77849f79a74b5dd78d2"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780605_69_125_1
+    issued: 1978-06-05
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Atlanten
+    attendanceApprox: 2000
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 5, type: goal, team: away, player: Helge Høstdal }
+      - { minute: 70, type: goal, team: home, player: Kjell Otto Hoel }
+    note: >-
+      Referatet sier «de vel 2000 tilskuerne». Hoel scoret direkte på corner etter 25 minutter av
+      andre omgang. Ingen laguttak.
+  - matchId: 1978-06-25-aalesunds-fk-sunndal
+    issueId: "0020d2796906899ae2b81b4ecfacd168"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780626_69_143_1
+    issued: 1978-06-26
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    events:
+      - { minute: 47, type: goal, team: away, player: Olav Thorvaldsen }
+    note: >-
+      Thorvaldsen scoret da knapt to minutter av andre omgang var spilt. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1978-08-19-kfk-aalesunds-fk
+    issueId: "22905317cfbdf5012573392e4ec37461"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780821_69_191_1
+    issued: 1978-08-21
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Gressbanen
+    events:
+      - { minute: 80, type: own_goal, team: away, player: Kurt Strømsvåg }
+    note: >-
+      KFKs Kurt Strømsvåg headet ballen i eget nett ti minutter før slutt. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1978-10-01-sunndal-aalesunds-fk
+    issueId: "341ea78a944dbca599ee493a7fa09417"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19781002_69_227_1
+    issued: 1978-10-02
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Sande stadion
+    events:
+      - { minute: 79, type: goal, team: home, player: Willy Nikolaisen }
+      - { type: goal, team: home, player: Gunnar Furu }
+    note: >-
+      Nikolaisen scoret etter 34 minutter av andre omgang, Furu fra 40 meter «bare et par minutter
+      før slutt», uten minutt. Ingen dommer, tilskuertall eller laguttak.

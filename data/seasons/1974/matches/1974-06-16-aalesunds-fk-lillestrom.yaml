@@ -14,10 +14,22 @@ away:
   clubId: lillestrom
   score: 3
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
 attendance: 1300
-events: []
+events:
+  - minute: 50
+    type: goal
+    team: away
+    player: Tom Lund
+  - minute: 82
+    type: goal
+    team: away
+    player: Trond Johansen
+  - minute: 87
+    type: penalty_goal
+    team: away
+    player: Per Berg
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/dddb35282a8787d8f6e6e4de169bb791?page=5
@@ -38,9 +50,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 17.6.1974 s. 6 av en assistent 8. desember 2026. Referatet sier at serieleder Lillestrøm vant 3–0 over Aalesund «på Aksla stadion søndag», 16. juni, for 1300 tilskuere. Første omgang var målløs; Tom Lund, Trond Johansen og Per Berg (straffe) scoret etter pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dddb35282a8787d8f6e6e4de169bb791?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1974-06-17, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []
