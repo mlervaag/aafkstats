@@ -1,0 +1,123 @@
+id: 1984-05-15-skarbovik-aalesunds-fk
+date: 1984-05-15
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: skarbovik
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 1
+neutralVenue: false
+referee: Kåre Erlandsen
+events:
+  - minute: 38
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 49
+    type: goal
+    team: away
+    player: Olav Aarø
+  - minute: 51
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 62
+    type: substitution
+    team: home
+    player: Bjørn Bjerknes
+    playerOff: Jan Kåre Bjerknes
+  - minute: 66
+    type: substitution
+    team: home
+    player: Arve Ødegård
+    playerOff: Nils Inge Bjerknes
+  - minute: 75
+    type: substitution
+    team: away
+    player: Bjørn Hatlø
+    playerOff: Tore Brogstad
+  - minute: 80
+    type: substitution
+    team: away
+    player: Geir Rønning
+    playerOff: John Helge Aam
+  - minute: 88
+    type: goal
+    team: away
+    player: Jan Erik Sørnes
+lineups:
+  home:
+    starters:
+      - Sindre Ryssevik
+      - Nils Inge Bjerknes
+      - Robert Vestre
+      - Bjørn Solvåg
+      - Rolf Bolsø
+      - Frank Austdal
+      - Eivind Syversen
+      - Jan Kåre Bjerknes
+      - Sindre Holand
+      - Roger Holand
+      - Lasse Bjerknes
+    subs:
+      - Arve Ødegård
+      - Bjørn Bjerknes
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Geir Sandal
+      - Bjørn Andersen
+      - Jens Skarbø
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Tore Brogstad
+      - Harald Thorsen
+      - Stig Kavli
+    subs:
+      - Geir Rønning
+      - Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e45fc84969e3da7a0c3c97f4898075e1?page=8
+    date: 1984-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e45fc84969e3da7a0c3c97f4898075e1?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 16.5.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Skarbøvik–AaFK 0–4 sier at kampen ble spilt «i går», tirsdag 15. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e45fc84969e3da7a0c3c97f4898075e1?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-05-16, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

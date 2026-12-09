@@ -5,6 +5,21 @@ import { parseArchiveYaml as parseYaml } from "../src/yaml.js";
 import { repoRoot } from "../src/load.js";
 import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enrichment-status.js";
 
+// Seriekampene som Sunnmørsposten daterte sesong for sesong i desember 2026, etter
+// batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
+// til låsen for batchen.
+const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling D 1984.
+  "1984-04-29-aalesunds-fk-bergsoy", "1984-05-13-aalesunds-fk-ny-krohnborg", "1984-05-15-skarbovik-aalesunds-fk",
+  "1984-05-20-aalesunds-fk-halsnoy", "1984-05-23-orsta-aalesunds-fk", "1984-05-27-os-aalesunds-fk",
+  "1984-06-03-aalesunds-fk-fyllingen", "1984-06-11-jotun-aalesunds-fk", "1984-06-17-sandviken-aalesunds-fk",
+  "1984-06-25-aalesunds-fk-langevag", "1984-07-01-hareid-aalesunds-fk", "1984-08-05-bergsoy-aalesunds-fk",
+  "1984-08-11-aalesunds-fk-orsta", "1984-08-19-ny-krohnborg-aalesunds-fk", "1984-08-22-aalesunds-fk-skarbovik",
+  "1984-08-25-halsnoy-aalesunds-fk", "1984-09-02-aalesunds-fk-os", "1984-09-09-fyllingen-aalesunds-fk",
+  "1984-09-16-aalesunds-fk-jotun", "1984-09-23-aalesunds-fk-sandviken", "1984-09-30-langevag-aalesunds-fk",
+  "1984-10-07-aalesunds-fk-hareid",
+]);
+
 // Kampene som Tidens Krav daterte sesong for sesong i desember 2026
 // (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md) kom etter batchene for 1915–1999.
 // De står i kø og hører ikke til låsene.
@@ -233,12 +248,25 @@ describe("newspaper enrichment status", () => {
       "1960-04-03-langevag-aalesunds-fk", "1960-04-10-aalesunds-fk-aksla", "1960-04-24-aalesunds-fk-langevag",
       "1960-07-02-orsta-aalesunds-fk",
     ]);
+    // De fem seriekampene fra 1961 som Sunnmørsposten daterte, ble lest gjennom lesefila
+    // sunnmorsposten-1961.yaml og har fått sin egen gjennomgang. De hører heller ikke til låsen.
+    // Det samme gjelder de fem kampene fra 1955 i sunnmorsposten-1955.yaml. Tre av dem erstatter
+    // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
+    const lestILesefil = new Set([
+      "1961-04-28-aalesunds-fk-herd", "1961-05-07-kfk-aalesunds-fk", "1961-06-04-hodd-aalesunds-fk",
+      "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
+      "1955-05-15-rollon-aalesunds-fk", "1955-05-19-aalesunds-fk-fk-sykkylven", "1955-08-20-langevag-aalesunds-fk",
+      "1955-08-28-hodd-aalesunds-fk", "1955-11-06-aalesunds-fk-aksla",
+    ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(47).fill("pending"));
+    expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(10).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
-    const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));
+    const scaled = inRange.filter((entry) =>
+      !datertSenere.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{
       matchId: string;
@@ -249,21 +277,22 @@ describe("newspaper enrichment status", () => {
       url?: string;
     }> }).entries;
     const reviews = allReviews
-      .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962);
+      .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962)
+      .filter((entry) => !lestILesefil.has(entry.matchId));
 
     expect([[1915, 1924], [1925, 1934], [1935, 1944], [1945, 1951], [1952, 1962]].map(([from, to]) =>
-      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 73]);
+      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 70]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
-    expect(scaled).toHaveLength(189);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(149);
-    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(130);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
+    expect(scaled).toHaveLength(186);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(146);
+    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(129);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(117);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(9);
     expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(56);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(111);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(117);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(117);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(108);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(78);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(1);
@@ -296,26 +325,35 @@ describe("newspaper enrichment status", () => {
     // ikke til låsen.
     expect(alle.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(5).fill("pending"));
-    const inRange = alle.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId));
+    expect(alle.filter((entry) => opprettetFraSunnmorsposten.has(entry.matchId))
+      .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
+      .toEqual(Array(opprettetFraSunnmorsposten.size).fill("ocr_correlated/complete"));
+    const inRange = alle.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
+      && !opprettetFraSunnmorsposten.has(entry.matchId));
     // Batchen er de 378 kampene som fantes da den ble kjørt. De 22 seriekampene
-    // fra 1994 kom inn fra RSSSF etterpå og står i kø; de hører ikke til låsen.
+    // fra 1994 kom inn fra RSSSF etterpå og hører ikke til låsen. De er lest i
+    // faksimilen av Sunnmørsposten og låses for seg her.
     // Tallene under har flyttet seg der faksimilen er lest etterpå: 20 kamper fra
     // 1982 og 24 fra 1983 fikk referat og gjennomgang fra Sunnmørsposten, og de fire
     // NM-kampene fra 1984, alle 22 kampene fra 1985, alle 22 fra 1986, alle 22 fra 1987,
-    // de to NM-kampene fra 1988, alle 22 fra 1989, 25 av 26 fra 1990 og alle 27 fra 1997 fikk
-    // gjennomgang.
-    const scaled = inRange.filter((entry) => entry.reviewStatus !== "pending");
-    expect(inRange.filter((entry) => entry.reviewStatus === "pending").map((entry) => entry.season)).toEqual(Array(22).fill(1994));
+    // de to NM-kampene fra 1988, alle 22 fra 1989, 25 av 26 fra 1990, 24 av 25 fra 1991, alle
+    // 24 fra 1992, alle 24 fra 1994 og alle 27 fra 1997 fikk gjennomgang.
+    const seriekamper1994 = inRange.filter((entry) => entry.season === 1994 && entry.competition === "andredivisjon");
+    expect(seriekamper1994).toHaveLength(22);
+    expect(seriekamper1994.filter((entry) => entry.facsimileReviewed && entry.enrichmentStatus === "complete")).toHaveLength(22);
+    const batch = inRange.filter((entry) => !seriekamper1994.includes(entry));
+    const scaled = batch.filter((entry) => entry.reviewStatus !== "pending");
+    expect(batch.filter((entry) => entry.reviewStatus === "pending")).toEqual([]);
 
     expect(scaled).toHaveLength(378);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(348);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(331);
-    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(17);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(30);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(340);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(323);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(55);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(352);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(339);
+    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(13);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(26);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(347);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(334);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(44);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
-    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(190);
+    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(240);
   });
 });

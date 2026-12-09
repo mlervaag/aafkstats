@@ -10,14 +10,38 @@ competition:
 home:
   clubId: sunndal
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+referee: Roe Vidar Lien
+events:
+  - minute: 34
+    type: penalty_goal
+    team: away
+    player: Bjarte Skuseth
+  - minute: 51
+    type: penalty_goal
+    team: away
+    player: Bjarte Skuseth
+  - minute: 58
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 67
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 90
+    type: goal
+    team: away
+    player: Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1bc2e1fd3e84aec8a2870a90749d49be?page=16
+    date: 1994-07-04
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +55,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1bc2e1fd3e84aec8a2870a90749d49be?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-07-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -11,13 +11,16 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | --- | --- | --- | --- |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
-| 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
+| 1984 | Sunnmørsposten | 26 av 26 | |
 | 1985 | Sunnmørsposten | 22 av 22 | |
 | 1986 | Sunnmørsposten | 22 av 22 | Namsos–AaFK sto 24. mai, men ble avlyst og spilt 13. august. Kampen er flyttet (#382) og lest i utgaven 14. august |
 | 1987 | Sunnmørsposten | 22 av 22 | |
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 1989 | Sunnmørsposten | 22 av 22 | |
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
+| 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
+| 1992 | Sunnmørsposten | 24 av 24 | |
+| 1994 | Sunnmørsposten | 24 av 24 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
@@ -212,8 +215,34 @@ parentes. Stjernene etter laget er en vurdering og føres ikke.
 
 ### 1984
 
-Arkivet har bare AaFKs fire NM-kamper fra 1984. Boksen har ikke laguttak.
+Arkivet hadde bare AaFKs fire NM-kamper fra 1984. De 22 seriekampene i 3. divisjon avdeling D
+er nå opprettet fra Sunnmørsposten. Datoen står med dagordet fra referatet. Sju referater
+nevner ikke dagen, og der er datoen fra Fotballrunden i lørdagsavisa, som også gir
+avsparkstiden for 14 kamper. De 22 kampene gir 12-7-3 og 48–26, som sluttabellen. Ingen kamp
+er holdt tilbake.
 
+NM-boksen har ikke laguttak. Serieboksen har AaFKs lag med innbytterne, og i ti kamper også
+motstanderens. Boksene 14. og 28. mai gir bare etternavn. Fornavnene er tatt fra de andre
+boksene samme år, der hvert etternavn hører til én spiller. Kortene står uten minutt og er
+bare i lesefila.
+
+- Ørsta–AaFK var satt opp søndag 6. mai og ble avlyst på grunn av snø. Den ble spilt onsdag
+  23. mai.
+- Ny-Krohnborgs målscorer heter «Roar Hjørnevik» i boksen 14. mai og «Roald Hjørnevik» i
+  boksen 20. august. Begge står som trykt.
+- `1984-06-11-jotun-aalesunds-fk`: Olav Aarøs gule kort står med klubben «KFK», en
+  trykkfeil. Boksen har ikke bane, tilskuere eller pause.
+- `1984-09-30-langevag-aalesunds-fk`: dommeren er trykt «Ernst Trulsen». Boksen fra Ørsta
+  23. mai og arkivet har Trulssen, og det er ført.
+- Dommer Myklebust fra Eid er trykt «Jon Myklebust» 28. mai og «John Myklebust jr.»
+  3. september. Robert Iversen fra Rollon er trykt «Robert V. Iversen» 6. august. Alle står
+  som trykt.
+- Geir Sandal er trykt både Sandahl og Sandal, Olav Grønningsæter både Grønningsæther,
+  Grønningsæter og Grønningseter, og Sture Fladmark både Fladmark og Flatmark. Arkivet
+  beholder Sandal, Grønningsæter og Fladmark.
+- Ni bortebaner finnes ikke i arkivet: SIF stadion, Ørsta stadion, Kuventre stadion, Nymark
+  gressbane, Hareid stadion, Huldalen, Fana stadion, Halsnøy stadion og Langevåg stadion. De
+  står i lesingene og er ikke ført i kampfilene.
 - `1984-06-20-aalesunds-fk-clausenengen`: Sunnmørsposten har 22. og 76. minutt for John Helge
   Aams mål og Harald Thorsens andre mål. Arkivet har 21. og 77. fra Tidens Krav. Minuttene er
   ikke endret.
@@ -268,7 +297,9 @@ andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
   ble avlyst den helga (utgaven 24. mai, side 9) og spilt onsdag 13. august, og er flyttet med
   unntaket fra #380. Faktaboksen står i utgaven 14. august, side 9, og er ført. Den har bare
   ÅFKs lag, ingen gule kort og ikke navn på selvmålet. Namdal Arbeiderblad 26. mai har ikke
-  kampen.
+  kampen. Namdal Arbeiderblad 14. august, side 9, er lest for å finne Namsos' lag, men boksen
+  har bare innbytterne. Den bekrefter resultat, pause, målminutter, dommer og 1250 betalende
+  tilskuere, og referatet er lenket. Namsos' startellever er ikke funnet.
 - `1986-05-08-aalesunds-fk-hodd`: Hødds lag er ikke ført. Flø og Haugland står ikke med
   fornavn i noen boks fra 1986.
 - AaFK–Vidar 16. mai står i utgaven 20. mai. Det kom ingen avis 17. mai eller 2. pinsedag.
@@ -360,6 +391,113 @@ som i 1989.
   Halkjelsvik» er ført som Jan Erik Halkjelsvik. KFKs «Rolf Erik Wirum» er ført som Rolv Erik
   Wirum, slik arkivet har ham fra 1991.
 - Trykt form som er beholdt: dommerklubben «Malmefjorden» for Arild Ødegård.
+
+### 1991
+
+24 av 25 kamper i 1. divisjon og NM er lest. Nivå 2 heter 1. divisjon fra 1991. Boksen heter
+«kampfakta», står ved referatet og er ellers som i 1990. Resultatet stemmer med tabellen
+(9–6–7, 31–24).
+
+- `1991-05-29-stranda-aalesunds-fk` (NM): avisa 30. mai har bare NTBs resultatliste
+  («Stranda–Aalesund 0-1 e.o.»), og utgavene 31. mai og 1. juni har ikke referat. Kampen har
+  ingen lesing.
+- Referatet nevner ikke dagen for Haugar–AaFK 1. juni, Djerv 1919–AaFK 21. juli, Fana–AaFK
+  lørdag 10. august og Frigg–AaFK 6. oktober. Datoene står fra NFF, og mandagsavisa har
+  referatet, så kampene er lest. Dagen er ikke bekreftet av avisa.
+- `1991-09-08-kfk-aalesunds-fk`: boksen gir målene i 62., 77. og 78. minutt (Ivar Pedersen,
+  Ronald Wenaas, Tor Ola Pracy) og 693 tilskuere. Arkivet har 63, 77 og 77 og 692 tilskuere
+  fra Tidens Krav. Målene og tallet er holdt tilbake, og ingenting er endret. Bare AaFKs lag er
+  ført herfra.
+- `1991-09-22-surnadal-aalesunds-fk`: boksen gir Kai Birger Myrolds mål i 50. minutt og Steinar
+  Sæters straffe i 75. Tidens Krav gir Myrolds mål i 48. Målene og kortene er holdt tilbake, så
+  kampen har fortsatt ingen målrekke. En tredje kilde, for eksempel Arbeiderbladet, må avgjøre
+  minuttet.
+- `1991-06-23-strommen-aalesunds-fk`: boksen har ikke målrekke. Referatet gir målene til Tore
+  Kallstad, Espen Hoff og Tom Selmer uten minutter, så hendelsene er ikke ført.
+- `1991-06-12-volda-aalesunds-fk` (NM): boksen har ikke laguttak. Referatet nevner to innbyttere
+  uten å si hvem de erstattet. Laget er ikke ført.
+- `1991-06-26-aalesunds-fk-molde-fk` (NM): begge lagene står bare med etternavn. AaFKs fornavn
+  er tatt fra de andre boksene fra 1991, Moldes fra boksen Molde–Lyn 22. juli, der de samme
+  elleve står med fullt navn.
+- Navn: «Frank Mathisen» og «Kai Birger Myrvold» fra Haugesund 1. juni og «John Harjo» fra
+  Strømmen 23. juni er ført som Frank Mathiesen, Kai Birger Myrold og Jon Harjo, slik de andre
+  boksene og arkivet skriver.
+- Trykte former som er beholdt: dommer «Terje Berentzen» (Lyngbø) i juni og «Terje Berentsen»
+  i juli, og «Ivar A. Eriksen» (Vikersund), ført som Ivar Eriksen.
+
+### 1992
+
+Alle 24 kampene i 1. divisjon og NM er lest. Boksen heter «kampfakta» og står ved referatet,
+men har ikke laguttak fra 1992. AaFKs lag står i poengbørsen på samme side, med innbytterne i
+parentes under spilleren de erstattet. Mot Hødd har børsen begge lagene, ellers bare AaFKs.
+Resultatet stemmer med tabellen (6–8–8, 31–28). Ingen kamper har målscorere uten minutt.
+
+- `1992-07-19-aalesunds-fk-djerv-1919`: boksen har 650 tilskuere. Arkivet har 350 fra en
+  OCR-lesing av samme utgave som ikke ble kontrollert mot faksimilen. Tallet er ikke endret
+  her. Det rettes i en egen PR med et `--consume`-unntak som eieren godkjenner.
+- Referatet nevner ikke dagen for Bryne–AaFK 16. mai, AaFK–Strømmen 21. juni, Vard–AaFK
+  onsdag 24. juni, Fyllingen–AaFK 15. juli og Haugar–AaFK 22. august. Datoene står fra
+  arkivet, og avisa dagen etter eller mandagsavisa har referatet, så kampene er lest. Dagen er
+  ikke bekreftet av avisa.
+- `1992-07-15-fyllingen-aalesunds-fk`: boksen har ikke tilskuertall. Boksen gir Kai Birger
+  Myrolds innbytte i 78. minutt, poengbørsen i 75. Minuttet er holdt tilbake.
+- `1992-05-28-skarbovik-aalesunds-fk` (NM): boksen har «Ca. 700 tilskuere», som står som
+  `attendanceApprox` i lesingen og ikke i kampfila. Laget står verken i boksen eller referatet.
+- `1992-06-11-aalesunds-fk-melhus` (NM): AaFKs lag står i boksen bare med etternavn.
+  Fornavnene er tatt fra de andre boksene og børsene fra 1992.
+- Boksen gir ikke pausestilling for Stjørdals/Blink–AaFK 26. april, AaFK–Hødd 3. mai,
+  AaFK–Vard 13. september og Strømmen–AaFK 19. september.
+- Banene «Øverlands Minde» (Stjørdals/Blink), «SIF stadion» (Skarbøvik), «Kuventræ» (Os),
+  «Varden Amfi» (Fyllingen) og «Fana stadion» finnes ikke i arkivet. Kommandoen lister dem, og
+  banen er ikke ført. De kan få alias eller opprettes for hånd i en egen PR.
+- Navn: «Andre Ulla», «Eyvind Syversen», «Arnt Fiskerstrand» og «Johny Vattøy» er ført som
+  André Ulla, Eivind Syversen, Arnt Vidar Fiskerstrand og Johnny Vattøy, slik de andre børsene
+  og arkivet skriver. Hødd-børsen 3. august har «Kennet Trones» og «Andre Nevstad», ført som
+  Kenneth Trones, slik børsen 3. mai skriver, og André Nevstad.
+- Trykt form som er beholdt: dommer «Thorbjørn Aass» (Rosenborg). Arkivet har en Torbjørn Aas
+  fra Brage i 1982, og navnene er ikke slått sammen.
+
+### 1994
+
+Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke laguttak, og
+avisa har ingen spillerbørs for AaFK. Kampene kom fra RSSSF, og datoene er holdt mot
+dagsordet i referatet, ingressen eller bildeteksten.
+
+Disse må rettes i en egen PR, med unntak først, som AaFK–Stranda fra 1990:
+
+- `1994-05-04-brattvag-aalesunds-fk` (NM): boksen trykker «2–5 e.e.o. 2–2 (1–1)», og
+  målrekka har AaFKs tre siste mål i 104., 116. og 118. minutt. Det sto altså 2–2 etter
+  ordinær tid og 0–3 i ekstraomgangene. Arkivet har 2–5 som score og ingen `extraTime`.
+- `1994-05-19-aalesunds-fk-hodd` (NM): boksen trykker 1–2 etter ekstraomganger og 1–1 etter
+  ordinær tid, med Tommy Syltes vinnermål i 100. minutt. Arkivet har 1–2 som score og
+  `extraTime` 0–0. Arkivet har også dommeren som «Ole Bjorn» fra en tidligere OCR-lesing.
+  Boksen skriver Ole Bjørn Moen, Malmefjorden, som i to seriekamper samme år.
+- `1994-07-23-aalesunds-fk-byasen`: referatet står i lørdagsavisa 23. juli og kaller kampen
+  «gårsdagens toppoppgjør», altså fredag 22. juli. Arkivet har 23. juli. Mandagsavisa
+  25. juli har bare resultatet. Datoen er ikke endret.
+
+Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1994-04-24` Florø,
+`1994-08-14` Langevåg og `1994-09-10` Kolstad. For `1994-10-01` Sunndal gir heller ikke
+referatet dagen, men en annonse i lørdagsavisa 1. oktober sier at kampen går «i dag lørdag»
+kl. 15.00. Avsparket er ført i kampfila.
+
+- `1994-05-04-brattvag-aalesunds-fk`: boksen sier «Rundt 200 tilskuere». Arkivet har 200
+  som eksakt tall fra en tidligere lesing. Tallet er ikke endret.
+- `1994-09-24-volda-aalesunds-fk` (1–12): boksen gir ikke minutt for de to siste målene, så
+  hendelsene er ikke ført. Målene står i lesefila med navn og lag i avisas rekkefølge. Mandagsavisa 3. oktober skriver at Kristian Klausen ville ha
+  selvmålet i 10. minutt godskrevet, fordi han skjøt i mål via en Volda-spiller. Lesingen
+  fører det som boksen, som selvmål uten navn.
+- Selvmål uten navn står også i AaFK–Clausenengen 1. mai (6. minutt) og Kolstad–AaFK
+  10. september (61. minutt).
+- Brente straffespark uten minutt står bare i lesingens `note`: AaFK–Hødd i NM, kort før
+  slutt på ordinær tid, og Terje Halvorsens to i AaFK–Volda 26. juni.
+- `1994-06-18-rosenborg-2-aalesunds-fk`: kampen ble flyttet fra gressbanen til grusbanen på
+  Ranheim like før avspark. Klausens røde kort står uten minutt.
+- `1994-07-17-clausenengen-aalesunds-fk`: Heiki Bakken står med både gult og rødt kort, uten
+  at boksen sier om det røde kom etter to gule.
+- Trykte former som er beholdt: dommer «Roe Vidar Lie» i AaFK–Volda 26. juni og «Roe Vidar
+  Lien» i Sunndal–AaFK 3. juli. Arkivet skriver Lien i 2000 og 2003. Magne Tøsses klubb er
+  trykt «Stordal IL» i AaFK–Ørsta og er ført som Stordal, som i de tre andre boksene.
 
 ### 1997
 
@@ -524,6 +662,13 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   Fra 1997 kom «Haukerød Idrettspark» (Runar), «Harstad stadion» og «Seiersten stadion»
   (Drøbak/Frogn) til. «Tønsberg Gressbane» fra 1997 treffer nå `tonsberg-gressbane`. Tidens
   Krav har «Syltøran» (Surnadal 1991) og «Bruhagen stadion» (Averøykameratene 1999).
+  Fra 1991 mangler «Fana stadion», «Nedre Eiker stadion» (Mjøndalen), «Kristiansund
+  Gressbane» og «Syltøran stadion» (Surnadal), og fra 1994 «Florø stadion», «Strindheim
+  kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane» (Rosenborg 2), «Langevåg
+  stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane» (Kolstad). Med de nye
+  banefilene gir en ny kjøring av `sunnmorsposten-1991.yaml` bane til to kamper og
+  `sunnmorsposten-1994.yaml` til fire. De er ikke kjørt her, fordi 1991–1999 er lest i egne
+  PR-er.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -574,7 +719,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

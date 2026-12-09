@@ -15,8 +15,64 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 2212
+referee: Terje Klungerbo
+events:
+  - minute: 46
+    type: substitution
+    team: away
+    player: Jon Harjo
+    playerOff: Ingolf Røren
+  - minute: 77
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Terje Johnsen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Roger Hauknes
+    playerOff: Einar Magne Skeide
+  - minute: 84
+    type: substitution
+    team: home
+    player: Magnus Holstad
+    playerOff: Tommy Sylte
+lineups:
+  home:
+    starters:
+      - Arve Løseth
+      - Geir Sundal
+      - Einar Pieroth
+      - Per Ivar Roald
+      - Thor Hasund
+      - Einar Magne Skeide
+      - André Nevstad
+      - Geir Holstad
+      - Geir Hasund
+      - Tor Arild Haddal
+      - Tommy Sylte
+    subs:
+      - Roger Hauknes
+      - Magnus Holstad
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Ingolf Røren
+      - Kai Birger Myrold
+      - Dag Petter Breivik
+      - Frode Myklebust
+      - Terje Johnsen
+    subs:
+      - Jon Harjo
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6ecdc2938374e91ac7449111e3f19037?page=18
@@ -42,13 +98,15 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99009"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ecdc2938374e91ac7449111e3f19037?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-05-06, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910506-6ecdc2938374e91ac7449111e3f19037
     page: "19"
@@ -57,5 +115,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2212
-referee: Terje Klungerbo
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99009"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

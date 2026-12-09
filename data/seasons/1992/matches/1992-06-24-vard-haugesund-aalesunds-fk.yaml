@@ -10,14 +10,55 @@ competition:
 home:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 381
+referee: Ole Petter Songve
+events:
+  - minute: 28
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 70
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 77
+    type: substitution
+    team: away
+    player: Bjarte Skuseth
+    playerOff: Kristian Klausen
+  - minute: 87
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Einar Arne Roth
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Terje Skauvik
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Bjørn Brungot
+      - Petter Hagen
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Bjarte Skuseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a0a697324aea0826a695cccaf4760187?page=15
+    date: 1992-06-25
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83061&underside=kamper
@@ -32,6 +73,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99048.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a0a697324aea0826a695cccaf4760187?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-06-25, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

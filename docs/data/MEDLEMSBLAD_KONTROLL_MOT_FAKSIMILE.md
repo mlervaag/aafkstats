@@ -39,6 +39,17 @@ menneske har ikke kontrollert lesingen.
 - **Fire privatkamper fra 1960 er nye,** datert fra Sunnmørsposten. To til,
   Aksla 3–1 og kampen mot juniorkretslaget, er ikke funnet. Se
   [Fire privatkamper fra 1960 datert fra Sunnmørsposten](#fire-privatkamper-fra-1960-datert-fra-sunnmørsposten).
+- **Fem seriekamper fra 1961 er nye,** datert fra Sunnmørsposten der Tidens
+  Krav bare hadde resultatet. De er koblet til seks påstander i 1961- og
+  1965-bladet. Se «Datert senere» i
+  [Tidens Krav sesong for sesong](TIDENS_KRAV_SESONG_FOR_SESONG.md#datert-senere).
+- **Tre kamper til fra avisinnhøstingen for 1955 var ført feil,** og to
+  seriekamper manglet. Treningskampene mot Rollon 15. og 19. mai var
+  seriekampene Rollon–AaFK 2–1 og AaFK–Sykkylven 3–0, og Hødd–AaFK 6. november
+  var finalen ÅFK–Aksla 2–1 i Vikingkameratenes jubileumsturnering.
+  Langevåg–AaFK 3–1 og Hødd–AaFK 4–0 i august er nye. Fire påstander i
+  1965-bladet er koblet. Se «Datert senere» i
+  [Tidens Krav sesong for sesong](TIDENS_KRAV_SESONG_FOR_SESONG.md#datert-senere).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -96,7 +107,7 @@ lesing utenfor Norge etter 1935 og er ikke lest.
 |---|---|
 | `aafk-sverre-resultat-1918-09-08` | Arkivet har 0–5 etter RSSSF. Søndmørsposten, jubileumsskriftet fra 1939 og medlemsbladet 1965 har 1–5, NFF-årboka 0–9. |
 | `aafk-rollon-resultat-1920-09-12` | Arkivet og to senere oversikter har 2–1. Søndmørsposten dagen etter har 2–0. |
-| `hodd-aafk-kamp-1955-11-06` | Kampen bygger på OCR alene, fra samme innhøsting som de tre feilførte kampene fra 1955. Medlemsbladet 1965 har ingen 2–1-seier over Hødd det året. |
+| `hodd-aafk-kamp-1955-11-06` | Løst: kampen ble ikke spilt. Faksimilen av Sunnmørsposten 7.11.1955 s. 2 har finalen ÅFK–Aksla 2–1 i Vikingkameratenes jubileumsturnering. |
 | `aafk-westbahn-linz-dato-1957` | Arkivet har 28. juli. Medlemsbladet sier bare «i sommer». Laget spilte i Bodø 17. juli og i Harstad 19. juli, og Ålesund-avisene nevner det 24. juli. |
 | `aafk-braatt-avbrutt-1964-06-14` | Tidens Krav sier kampen ble avbrutt i tåke på 0–0. Arkivets 2–0 er trolig fra omkampen, som ikke er datert. |
 
@@ -131,7 +142,10 @@ seks høstkamper. Riktige er Hødd 0–0 og Langevåg 0–2.
 
 **Avisinnhøstingen for 1955.** De tre kampene er bygd på OCR-tekst fra
 Sunnmørsposten uten at faksimilen er lest. To fikk feil hjemmelag, og én fikk
-et resultat fra en annen kamp på samme side.
+et resultat fra en annen kamp på samme side. Tre til fra samme innhøsting er
+senere lest i faksimile. To seriekamper var ført som treningskamper mot Rollon,
+den ene med feil resultat og den andre med feil motstander, og en turneringsfinale
+mot Aksla var ført som en seriekamp mot Hødd.
 
 Felles for alle: påstanden ble aldri holdt opp mot siden den viser til. De
 fire innhøstingene av medlemsbladene 1957–1962 har resultater, datoer og navn
@@ -683,8 +697,9 @@ cupkampene.
   og 2. divisjon 1963. 1965-bladet kaller motstanderen i 1962 «Kvik, Tr.heim».
   Det er ikke avklart hvilken Kvik det er.
 - Sunnmørsposten etter 1935 er bare lest for de trettitre kampene fra 1959 og
-  1960 som er nevnt her.
-- Referatene i Sunnmørsposten nevner målscorere for kampene. De er ikke ført.
+  1960 som er nevnt her, og for de fem seriekampene fra 1961.
+- Referatene i Sunnmørsposten nevner målscorere for kampene fra 1959 og 1960.
+  De er ikke ført. For de fem kampene fra 1961 står de i lesefila.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955
   avviker fra medlemsbladet for 1965, men bladets rader for 1954 og 1955 har
   vært forskjøvet før, se

@@ -16,7 +16,49 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1371
+referee: Roy Nedrud
+events:
+  - minute: 39
+    type: goal
+    team: home
+    player: Yngve Helmersen
+  - minute: 54
+    type: goal
+    team: home
+    player: Per Terje Markussen
+  - minute: 65
+    type: substitution
+    team: away
+    player: Jon Harjo
+    playerOff: Bjarte Skuseth
+  - minute: 65
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Flemming Dyrkorn
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: home
+    player: Pål Skistad
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Kai Birger Myrold
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+      - Frode Myklebust
+    subs:
+      - Jon Harjo
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/333dcae56f35d19a5a1793e6a45d3cb1?page=10
@@ -43,13 +85,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99093"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/333dcae56f35d19a5a1793e6a45d3cb1?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-08-26, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910826-333dcae56f35d19a5a1793e6a45d3cb1
     page: "11"
@@ -59,4 +102,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1371
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99093"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

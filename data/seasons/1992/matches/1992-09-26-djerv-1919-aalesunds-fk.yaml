@@ -10,14 +10,52 @@ competition:
 home:
   clubId: djerv-1919
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 293
+referee: Terje Hauge
+events:
+  - minute: 25
+    type: substitution
+    team: away
+    player: Terje Skauvik
+    playerOff: Petter Hagen
+  - minute: 29
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Tor Ola Pracy
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Johnny Vattøy
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Ola Engvik
+      - Kai Birger Myrold
+      - Petter Hagen
+      - Einar Arne Roth
+      - Tor Ola Pracy
+    subs:
+      - Terje Skauvik
+      - Ingolf Røren
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ff53692b3dd2bc084ab35e62a77aeeea?page=14
+    date: 1992-09-28
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83061&underside=kamper
@@ -36,6 +74,24 @@ providers:
     url: https://www.nb.no/items/02c044d75c4c52ef438b988095f542d1?page=20
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ff53692b3dd2bc084ab35e62a77aeeea?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-09-28, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920925-02c044d75c4c52ef438b988095f542d1
+    page: "21"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +99,3 @@ aliases:
   fotball-no: "99126"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920925-02c044d75c4c52ef438b988095f542d1
-    page: "21"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
