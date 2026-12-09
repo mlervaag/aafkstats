@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: narvik-stadion
 neutralVenue: false
 attendance: 890
 referee: Eirik Heim
@@ -77,6 +78,12 @@ providers:
     fields:
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-05-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acdf1fc6f971fe1e386be9a67327d91e?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1983-05-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830516-acdf1fc6f971fe1e386be9a67327d91e

@@ -14,9 +14,14 @@ away:
   clubId: clausenengen
   score: 0
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+attendance: 1200
+referee: Olav Bigset
+events:
+  - type: goal
+    team: home
+    player: Edvard Løvold
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/b3cada2a9d54293e48cd277298b5c8fc?page=2
@@ -36,11 +41,14 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 19.9.1949 s. 3 av en assistent 8. desember 2026. Referatet sier at Å.F.K. slo C.F.K. 1–0 på Aksla stadion «i går», søndag 18. september. Kampens eneste mål kom i første omgang. Tipperaden på s. 1 fører Ålesund–CFK 1–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b3cada2a9d54293e48cd277298b5c8fc?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1949-09-19, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "12"
@@ -50,3 +58,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1949 (s. 12) fører ÅFK–Clausenengen 1–0 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

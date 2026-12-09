@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: jorekstad-stadion
 neutralVenue: false
 attendance: 903
 referee: Svein Mathisen
@@ -94,6 +95,12 @@ providers:
       - events
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-08-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/415c17731d3198479dcdbc0ac1593672?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1988-08-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

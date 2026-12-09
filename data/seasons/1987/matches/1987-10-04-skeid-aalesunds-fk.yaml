@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: voldslokka
 neutralVenue: false
 attendance: 194
 referee: Bjørn Krohnborg
@@ -95,6 +96,12 @@ providers:
       - referee
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1987-10-05, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d44e64fabd53d0e3737bbf952c39bef?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1987-10-05, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19871005-2d44e64fabd53d0e3737bbf952c39bef

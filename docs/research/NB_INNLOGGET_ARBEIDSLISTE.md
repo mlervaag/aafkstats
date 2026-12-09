@@ -367,9 +367,9 @@ står uten minutt og er bare i lesefila.
   Roth i ett. Mjølners målscorer 9. oktober er trykt Nordmark i mållista og Normark under gule
   kort, og føres som Ivar Morten Normark, som arkivet har. Innbytteren Tor Knudsen mot
   Strindheim 7. august føres som Tor Knutsen, slik boksene fra 1986 skriver ham.
-- Åtte bortebaner finnes ikke i arkivet: Kleppen stadion, Valhall stadion, Briskeby
-  gressbane, Narvik stadion, Jorekstad, Steimoegga stadion, Nedre Eiker stadion og Sande
-  stadion. De står i lesingene og er ikke ført i kampfilene.
+- To bortebaner finnes ikke i arkivet: Steimoegga stadion (Alvdal) og Nedre Eiker stadion
+  (Mjøndalen). De står i lesingene og er ikke ført i kampfilene. De andre seks bortebanene er
+  ført med banene som kom inn med #388.
 - Skarp er lagt inn som klubb og koblet i tabellen.
 
 ### 1989
@@ -703,36 +703,31 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   Personfilene for Herman Ekeberg, Bjørn Erik Melland og Sverre Økland bygger på verv i
   klubben, ikke på en spillerprofil. De har ikke fått Wikidata-ID, fordi ID-en ville påstått at
   spilleren og den ansatte er samme person uten at en kilde sier det.
-- Banene som ikke finnes i arkivet, er listet av kommandoen. Flere av dem er trolig andre
-  navn på baner arkivet har, for eksempel «Alfheim stadion», «Molde Stadion» og «Lerkendal
-  Idrettspark». De kan få alias. Baner som virkelig mangler, opprettes for hånd. Fra 2003
-  kom «Nordøy stadion», «Stryn stadion», «Åråsen stadion», «Tromsø stadion», «Stavanger
-  stadion» og «Odd stadion» til. Fra 2004 kom «Vallhall», «Pors stadion», «Gruva stadion»,
-  «Raufoss stadion», «Storstadion» (Sandefjord), «Kristiansand stadion», «Idrettsparken»,
-  «Tromsdalen kunstgress» og «Hønefoss stadion» til, fra 2005 «Hareid stadion» og «Moan
-  gressbane», fra 2006 «Tromsdalen Idrettspark», «SIF stadion», «Krohnsminde stadion» og
-  «Krohnsminde Idrettsplass», «Hønefoss Idrettspark» og «Ski stadion», fra 2007
-  «Sykkylven kunstgras» og «Volda Stadion». 2008 ga ingen nye. «Åråsen stadion» var
-  tvetydig så lenge arkivet hadde banen under flere ID-er. Etter sammenslåingen fikk
-  `2008-06-08-lillestrom-aalesunds-fk` bane fra avisa. Fra 2009 kom «Telenor Arena» og
-  «Brattvåg stadion». Telenor Arena er trolig `fornebu-arena`. Fra 1982 kom «Sagbakken stadion» (Mo),
-  «Guldbergaunet stadion» (Steinkjer), «Krohnsminde» og «Åsebøen» (Kopervik) til, og fra 1983
-  «Narvik stadion», «Valhalla stadion» (Tromsø), «Øverlands Minde» (Stjørdal), «Molde
-  stadion» og «Ullevål stadion». Fra 1985 kom «Aspmyra kunstgras» (Bodø), «Steinmoegga
-  stadion» (Alvdal), «Kunstgressbanen» (Harstad), «Sande stadion» (Sunndal), «Gulbergaunet»
-  (Steinkjer) og «Alvheim stadion» (Tromsø) til, og fra 1986 «Stavanger stadion» (Vidar). Fra
-  1987 kom «Tønsberg grasbane» (Eik), «Lystlunden» (Ørn), «Kleppen stadion» (Namsos) og
-  «Voldsløkka matchbane» (Skeid) til, og fra 1989 «Stord stadion», «Varden kunstgress»
-  (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
-  (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
-  «Gressbanen» (KFK) til. Fra 1991 kom «Volda stadion», «Fana stadion», «Nedre Eiker stadion»
-  (Mjøndalen), «Kristiansund Gressbane» og «Syltøran stadion» (Surnadal) til, og fra 1994
-  «Florø stadion», «Strindheim kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane»
-  (Rosenborg 2), «Langevåg stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane»
-  (Kolstad). Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
-  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til. Fra 1995 kom
-  «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion», «Nesttun idrettsplass» (Fana)
-  og «Øran stadion» (Åndalsnes) til.
+- Banene som ikke fantes i arkivet, ble listet av kommandoen. I desember 2026 er de lagt inn
+  for 1982–1990 og 2003–2009, og 70 kamper har fått bane. 38 nye banefiler har navnet slik
+  avisa trykte det og byen til hjemmelaget. Seks baner som fantes, har fått eldre navn eller
+  skrivemåter i `names`: Gressbanen (Kristiansund stadion til og med 2014), Odd stadion
+  (Skagerak Arena til november 2006), Telenor Arena (Fornebu Arena 2009–2024), Tromsdalen
+  kunstgress (TUIL Arena til april 2010), Alvheim stadion (Alfheim) og Briskeby gressbane
+  (Briskeby). En skrivemåte avisa brukte én dag, har den dagen som både `from` og `to`, så
+  andre kamper på banen ikke vises med den. Valhall (Tromsø), Vallhall Arena (Skeid 2004),
+  Raufoss stadion, Storstadion (Sandefjord), Idrettsparken (Mandal), Hønefoss stadion og
+  Skarbøvik stadion er egne baner. Raufoss stadion er ikke NAMMO Stadion, som er ny fra 2015.
+- Fortsatt uten bane: «Molde stadion» er den gamle banen i 1983 (i dag Molde idrettspark), men
+  Aker stadion i 2003, og navneoppslaget i berikelsen ser verken på dato eller by. «Tromsø
+  stadion» (2003) og «Kunstgressbanen» (Harstad 1985) er for generelle til å bli egne baner.
+  Fra 1997 kom «Haukerød Idrettspark» (Runar), «Harstad stadion» og «Seiersten stadion»
+  (Drøbak/Frogn) til. «Tønsberg Gressbane» fra 1997 treffer nå `tonsberg-gressbane`. Tidens
+  Krav har «Syltøran» (Surnadal 1991) og «Bruhagen stadion» (Averøykameratene 1999).
+  Fra 1991 mangler «Fana stadion», «Nedre Eiker stadion» (Mjøndalen), «Kristiansund
+  Gressbane» og «Syltøran stadion» (Surnadal), og fra 1994 «Florø stadion», «Strindheim
+  kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane» (Rosenborg 2), «Langevåg
+  stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane» (Kolstad). Med de nye
+  banefilene gir en ny kjøring av `sunnmorsposten-1991.yaml` bane til to kamper og
+  `sunnmorsposten-1994.yaml` til fire. De er ikke kjørt her, fordi 1991–1999 er lest i egne
+  PR-er. Fra 1995 mangler «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion»,
+  «Nesttun idrettsplass» (Fana) og «Øran stadion» (Åndalsnes), og 1995 gir ingen ny bane
+  med banefilene herfra.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
