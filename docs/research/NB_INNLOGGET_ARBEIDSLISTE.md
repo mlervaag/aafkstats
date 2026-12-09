@@ -906,9 +906,12 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   stadion og Raufoss stadion. Fra 1998 mangler «Ullernbanen» (Ullern, og Stabæk i NM),
   «Grefsen stadion» (Kjelsås), «Dalgård Gressbane» (Byåsen) og «Dalemyra stadion»
   (Velledalen/Ringen). Fra 1999 mangler «Abrahallen» (Kolstad), «Høddvoll bane 2» (Hødd i NM),
-  «Molde Idrettspark» (Træff), «Orkanger gressbane» (Orkla), «Ranheim stadion», «Molde stadion»
-  (Molde 2), «Rosenborg gressbane» (Nardo), «Ørsta stadion» og «Bruhagen stadion»
-  (Averøykameratene).
+  «Orkanger gressbane» (Orkla), «Ranheim stadion», «Rosenborg gressbane» (Nardo), «Ørsta
+  stadion» og «Bruhagen stadion» (Averøykameratene). «Molde Idrettspark» (Træff) treffer
+  `molde-idrettspark`. «Molde stadion» (Molde 2–AaFK 13. august 1999) er ikke ført, fordi navnet
+  da kan gjelde både Molde idrettspark og Aker stadion, som åpnet i 1998, og navnet i
+  `molde-idrettspark.yaml` har ingen dato. En ny kjøring av `sunnmorsposten-1997.yaml` gir nå
+  bane til fire kamper (Eik-Tønsberg, Odd, Start og HamKam). Den kjøres med neste endring for 1997.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.

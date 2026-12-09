@@ -9,23 +9,43 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Trygve Storjord
+events:
+  - minute: 48
+    type: goal
+    team: away
+    player: Rune Ulvestad
+  - minute: 75
+    type: goal
+    team: home
+    player: Torgeir Skauvik
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/de58babbbf908ea36022511a50261ea6?page=5
+    date: 1979-05-28
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/bcdd1050e987adcaa7413b0de068212f?page=0
     retrievedAt: 2026-08-23
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+    fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/de58babbbf908ea36022511a50261ea6?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1979-05-28, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -41,3 +61,8 @@ sources:
     page: "1"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

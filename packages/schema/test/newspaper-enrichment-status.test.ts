@@ -172,10 +172,21 @@ describe("newspaper enrichment status", () => {
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(22);
     // OCR-løypa for Sunnmørsposten skrev tre pauseresultater og ingen andre fakta. De to
     // kampene mot Moss i 1976 har siden fått pause, bane, dommer og mer fra faktaboksene i
-    // Moss Dagblad, lest i faksimile. De er de eneste med slike fakta i batchen.
+    // Moss Dagblad, lest i faksimile. Lesingen av Tidens Krav i faksimile
+    // (tidens-krav-1972-1979.yaml) ga 22 kamper til i batchen målscorere, bane, tilskuertall
+    // eller dommer, og 16 av dem pauseresultatet.
     const withFacts = scaled.filter((entry) => entry.lineup || entry.goalscorers || entry.arena || entry.attendance || entry.referee);
-    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(5);
-    expect(withFacts.map((entry) => entry.matchId).sort()).toEqual(["1976-05-16-aalesunds-fk-moss", "1976-08-21-moss-aalesunds-fk"]);
+    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(21);
+    expect(withFacts.map((entry) => entry.matchId).sort()).toEqual([
+      "1972-04-29-aalesunds-fk-frigg", "1972-05-07-steinkjer-aalesunds-fk", "1972-05-14-clausenengen-aalesunds-fk",
+      "1972-05-22-aalesunds-fk-molde-fk", "1972-06-11-aalesunds-fk-valerenga", "1972-06-25-aalesunds-fk-brumunddal",
+      "1973-05-27-aalesunds-fk-vard-haugesund", "1973-06-03-aalesunds-fk-clausenengen", "1973-06-23-molde-fk-aalesunds-fk",
+      "1974-04-28-aalesunds-fk-clausenengen", "1974-05-19-aalesunds-fk-eidsvold-turn", "1974-05-26-frigg-aalesunds-fk",
+      "1974-06-03-aalesunds-fk-hodd", "1975-04-27-bryne-aalesunds-fk", "1975-05-08-steinkjer-aalesunds-fk",
+      "1975-05-25-varegg-fotball-men-aalesunds-fk", "1975-06-15-sunndal-aalesunds-fk", "1975-06-25-aalesunds-fk-molde-fk",
+      "1976-05-16-aalesunds-fk-moss", "1976-07-25-folldal-aalesunds-fk", "1976-08-15-aalesunds-fk-sk-brann",
+      "1976-08-21-moss-aalesunds-fk", "1977-09-17-bergsoy-aalesunds-fk", "1978-10-15-aalesunds-fk-neset",
+    ]);
 
     expect(status.seasons["1979"]).toMatchObject({
       canonicalMatchesInScope: 39,

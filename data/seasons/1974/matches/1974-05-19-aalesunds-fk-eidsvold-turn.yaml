@@ -9,16 +9,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: eidsvold-turn
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 72
+    type: goal
+    team: away
+    player: Per Brogeland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bf7a1d8933c42fc527df9c00bbd07635?page=5
+    date: 1974-05-20
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/da210a9d05e751e969407362650cb61c?page=6
     date: 1974-05-20
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +34,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/da210a9d05e751e969407362650cb61c?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1974-05-20, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
     page: "9"
@@ -52,3 +65,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

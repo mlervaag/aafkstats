@@ -14,10 +14,20 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
-neutralVenue: false
 venueId: atlanten
+neutralVenue: false
 referee: Ole Venås
-events: []
+events:
+  - type: goal
+    team: home
+    player: Ole Nilsen
+  - type: own_goal
+    team: away
+    player: Finn Andersen
+  - minute: 88
+    type: goal
+    team: away
+    player: Steinar Nedregård
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/23bbee8faba621b9045f6ca599eefc87?page=5
@@ -38,9 +48,15 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 10.9.1973 s. 6 av en assistent 8. desember 2026. Referatet om «Gårsdagens oppgjør», 9. september, sier at Ole Nilsen ga Clausenengen ledelsen og at Aalesund utliknet etter en halv time ved et selvmål. Det sto 1–1 til pause, og Steinar Nedregaard avgjorde i andre omgang. Dommer var Ole Venås fra Leinstrand. En egen spalte på siden sier at kampen gikk på Atlanten stadion «i går». Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23bbee8faba621b9045f6ca599eefc87?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1973-09-10, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -9,20 +9,36 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+events:
+  - minute: 75
+    type: goal
+    team: away
+    player: Odd Berg
+  - type: goal
+    team: away
+    player: Asle Arntsen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/9210c01c24cf13816546f7e2532c1d5c?page=6
+    date: 1972-05-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9210c01c24cf13816546f7e2532c1d5c?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1972-05-23, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"
@@ -38,4 +54,9 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 2) fører kampen mot Molde hjemme med 0–2 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 2) fører kampen mot Molde hjemme med 0–2 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

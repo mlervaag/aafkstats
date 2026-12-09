@@ -9,20 +9,41 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: molde-idrettspark
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+attendance: 2600
+referee: Roar Jørgensen
+events:
+  - minute: 45
+    type: goal
+    team: home
+    player: Åge Hareide
+  - minute: 69
+    type: goal
+    team: home
+    player: Åge Hareide
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/2a6e597a4d40853d07c5b439592a6002?page=5
+    date: 1979-09-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2a6e597a4d40853d07c5b439592a6002?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1979-09-03, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -33,4 +54,9 @@ sources:
       - away.clubId
       - home.score
       - away.score
-    note: "Årsberetningens statistikk for A-laget 1979 (s. 3) fører kampen med dato, motstander og resultat. Stjerne betyr bortekamp."
+    note: Årsberetningens statistikk for A-laget 1979 (s. 3) fører kampen med dato, motstander og resultat. Stjerne betyr bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

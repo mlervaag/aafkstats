@@ -9,23 +9,54 @@ competition:
 home:
   clubId: molde-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: reknesbanen
 neutralVenue: false
-events: []
-externalReports: []
+events:
+  - type: goal
+    team: home
+    player: Tor Fuglset
+  - type: goal
+    team: home
+    player: Knut Bjørnå
+  - type: own_goal
+    team: away
+    player: Inge Bratteteig
+  - type: goal
+    team: home
+    player: Åge Hareide
+  - type: goal
+    team: home
+    player: Åge Hareide
+  - type: goal
+    team: home
+    player: Tor Gunnar Hagbø
+  - type: goal
+    team: home
+    player: Tor Fuglset
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/624cac8ec6e49abf2d4e623a83c7b9a0?page=5
+    date: 1979-02-26
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/b69711619e7850f7bb74642354d724e8?page=6
     retrievedAt: 2026-08-23
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+    fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/624cac8ec6e49abf2d4e623a83c7b9a0?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1979-02-26, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -41,3 +72,8 @@ sources:
     page: "7"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

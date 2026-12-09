@@ -9,12 +9,14 @@ competition:
 home:
   clubId: kfk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kristiansund-stadion
 neutralVenue: false
+referee: Leif Røsand
 events: []
 externalReports:
   - publisher: Tidens Krav
@@ -32,11 +34,15 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 24.5.1965 s. 6 av en assistent 8. desember 2026. Referatet omtaler seriekampen mellom K.F.K. og Å.F.K. «på gressbanen i går», søndag 23. mai, og sier at sluttresultatet ble 4–5. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/30be618467a96b7a810e0bbddd3b138f?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Tidens Krav 1965-05-24, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -46,3 +52,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–KFK 5–4 som bortekamp i 3. divisjon avd. Møre, som fjerde kamp i rekken.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

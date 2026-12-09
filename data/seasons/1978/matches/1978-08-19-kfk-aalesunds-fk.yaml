@@ -14,9 +14,14 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: kristiansund-stadion
 neutralVenue: false
 referee: Einar Jahn Torvik
-events: []
+events:
+  - minute: 80
+    type: own_goal
+    team: away
+    player: Kurt Strømsvåg
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/22905317cfbdf5012573392e4ec37461?page=5
@@ -36,9 +41,16 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 21.8.1978 s. 6 av en assistent 8. desember 2026. Referatet sier at Aalesund Fotballklubb vant på Gressbanen i Kristiansund «lørdag», 19. august, da en KFK-forsvarer headet ballen i eget mål ti minutter før slutt. Aalesund-treneren sier at laget slapp med 0–0 til pausen. Dommer var Einar Jahn Torvik, Nordlandet. Arkivet har ingen banefil for Gressbanen, så banen er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22905317cfbdf5012573392e4ec37461?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1978-08-21, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -10,16 +10,25 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: molde-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+referee: Karl Gundersen
+events:
+  - minute: 40
+    type: goal
+    team: home
+    player: Helge Nøstdahl
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4b291efe8351de0dd201b380cc90a80b?page=0
+    date: 1975-06-26
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/7f4bfdd6d3756abd0193903fb99a6b18?page=15
     date: 1975-06-26
 providers:
   - providerId: rsssf
@@ -39,6 +48,17 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f4bfdd6d3756abd0193903fb99a6b18?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1975-06-26, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1975
     page: "22"

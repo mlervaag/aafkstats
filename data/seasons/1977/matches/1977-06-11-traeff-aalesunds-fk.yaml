@@ -14,9 +14,18 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: molde-idrettspark
 neutralVenue: false
 referee: Einar Halle
-events: []
+events:
+  - minute: 43
+    type: penalty_goal
+    team: away
+    player: Stan Williams
+  - minute: 68
+    type: goal
+    team: away
+    player: Arne Grønvik
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/f0a0fa6a130ffacaa01fb5e65a9b5646?page=5
@@ -36,9 +45,16 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 13.6.1977 s. 6 av en assistent 8. desember 2026. Referatet sier at Aalesund FK var på besøk hos Træff på Molde stadion «lørdag», 11. juni, og vant 2–0. Aalesund ledet 1–0 ved pause. Dommer var Einar Halle, Rival. Arkivet har ingen banefil for Molde stadion, så banen er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f0a0fa6a130ffacaa01fb5e65a9b5646?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1977-06-13, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

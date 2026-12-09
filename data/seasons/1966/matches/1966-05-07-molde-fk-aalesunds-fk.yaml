@@ -14,8 +14,16 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: molde-idrettspark
 neutralVenue: false
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Jan Palmer Austnes
+  - type: goal
+    team: home
+    player: Harry Hestad
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/e48ba0123e0e14dd9db51b8266a81e5b?page=6
@@ -32,9 +40,16 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 9.5.1966 s. 7 av en assistent 8. desember 2026. Referatet sier at Molde FK vant 2–0 over Ålesund i serieåpningen i 3. divisjon på Molde stadion, og omtaler målsjansene en Molde-spiller brente «lørdag», altså lørdag 7. mai. Tabellen i Tidens Krav 16.5.1966 s. 6 stemmer med resultatet. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e48ba0123e0e14dd9db51b8266a81e5b?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1966-05-09, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

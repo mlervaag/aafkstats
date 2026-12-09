@@ -9,16 +9,28 @@ competition:
 home:
   clubId: frigg
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: bislett-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Willy Olsen
+  - minute: 57
+    type: goal
+    team: away
+    player: Svein Løvold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bb55adf047e69bf6bfaac8cbaf2a3e07?page=5
+    date: 1974-05-27
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/47f87b0f7ae14a95c8041ab21c5d5d3d?page=13
     date: 1974-05-27
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +38,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/47f87b0f7ae14a95c8041ab21c5d5d3d?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1974-05-27, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
     page: "9"
@@ -52,3 +69,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
