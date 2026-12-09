@@ -1,0 +1,78 @@
+id: 1964-04-18-aalesunds-fk-velledalen-ringen
+date: 1964-04-18
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 3
+away:
+  clubId: velledalen-ringen
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Rødland
+  - type: goal
+    team: home
+    player: Arthur Kornberg
+  - type: goal
+    team: home
+    player: Arnulf Klausen
+  - type: penalty_goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0afe6b3e6664a05c703c5237acab2af9?page=2
+    date: 1964-04-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0afe6b3e6664a05c703c5237acab2af9?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 20.4.1964 s. 2 og 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet på s. 3 sier at ÅFK slo VRF 6–0 på Nørvebanen «lørdag ettermiddag», 18. april, og resultatlisten på s. 2 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0afe6b3e6664a05c703c5237acab2af9?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-04-20, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—VRF 6—0» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,379 @@
+# Lesinger fra faksimilen av Sunnmørsposten, AaFKs kamper i 1927–1935 som avisa har referat fra.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Referatene har ingen faktaboks. Resultat, målscorere og minutter står i løpende tekst.
+# OCR-teksten er brukt til å finne referatet, og navn, minutter og tall er lest i utsnitt av
+# faksimilen der OCR-en var uklar.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 10. min.» etter «2. omgang»
+# føres som 55. Et minutt føres bare der referatet oppgir det. «Etter kvarteret» og «etter en
+# halv time» gir ikke minutt. Mål i ekstraomgangene får minutt 91–120.
+#
+# Navnene står slik avisa trykte dem. Mangler navnet på en målscorer, står `eventsWithheld`,
+# og mål og kort føres ikke i kampfila. Gir referatet bare hvor mange mål hver spiller laget,
+# står målene i den rekkefølgen referatet nevner dem, og noten sier det.
+#
+# «Nørve» i referatene er Nørvebana og føres slik. Et omtrentlig tilskuertall («ca. 2500»)
+# føres i `attendanceApprox`. Står det «over» eller «henimot», føres det bare i noten.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1927-1935.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Sunnmørsposten til og med 1935 er åpen for alle hos Nasjonalbiblioteket. Utgave og side står
+  ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1927-08-21-aalesunds-fk-sk-hardy
+    issueId: "4f1b628c77e8cf9425eca19ebd8e9f41"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19270822_45_194_1
+    issued: 1927-08-22
+    page: 5
+    printed: { home: 8, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    eventsWithheld: Referatet navngir ingen av målscorerne.
+    events:
+      - { minute: 2, type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: penalty_goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    note: >-
+      2. runde i norgesmesterskapet. AaFK scoret etter to minutter. Hardys mål var et
+      straffespark etter hands av Ringdal i første omgang. Ingen dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1927-09-11-aalesunds-fk-odds-ballklubb
+    issueId: "b69faa7f6db895bc25dbb27a0a2e2530"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19270912_45_212_1
+    issued: 1927-09-12
+    page: 3
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 4500
+    referee: Trygve Høgbergh
+    events:
+      - { minute: 67, type: goal, team: away, player: Jeja }
+    note: >-
+      4. runde i norgesmesterskapet. Odds mål kom etter 22 minutter av andre omgang, en heading
+      av «Jeja» etter langt skudd fra Gundersen. Avisa bruker bare kallenavnet. «Ca. 4,500
+      mennesker», kalt publikumsrekord. Dommeren var fra Oslo. Ingen laguttak.
+  - matchId: 1928-08-26-aalesunds-fk-national
+    issueId: "f4997dd07e6d1b8196898be8b6c96fa1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19280827_46_201_1
+    issued: 1928-08-27
+    page: 5
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    attendanceApprox: 900
+    events:
+      - { type: penalty_goal, team: home, player: Hanne }
+      - { type: goal, team: away, player: Mortensen }
+      - { type: goal, team: home, player: Langva }
+    note: >-
+      Hanne satte inn et straffespark tidlig i kampen. Nationals venstre indre Mortensen
+      utlignet. AaFK satte et nytt straffespark over, uten at skytteren er nevnt. Langva scoret
+      2–1 på retur like før pause. «Ca. 900 tilskuere». Dommeren er ikke navngitt.
+  - matchId: 1928-09-02-sk-brann-aalesunds-fk
+    issueId: "11b615eaa4739f5f0417ac5856de7ba4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19280903_46_207_1
+    issued: 1928-09-03
+    page: 3
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    eventsWithheld: Referatet navngir ikke Branns tredje målscorer.
+    events:
+      - { minute: 10, type: goal, team: home, player: Berstad }
+      - { minute: 25, type: goal, team: home, player: Kongvik }
+      - { type: goal, team: home }
+      - { type: goal, team: home, player: Finn Berstad }
+    note: >-
+      Kvartfinale i norgesmesterskapet i Bergen. Branns venstre indre scoret 3–0 tidlig i andre
+      omgang, og Finn Berstad headet inn 4–0. «Mellem 5—6000 tilskuere». Flem fikk ikke spille
+      etter protest fra Brann. Ingen dommer eller laguttak.
+  - matchId: 1929-05-19-aalesunds-fk-brage
+    issueId: "a1e0dfcd8b68d032cc5c22568510b153"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19290521_47_114_1
+    issued: 1929-05-21
+    page: 3
+    printed: { home: 3, away: 4 }
+    halfTime: { home: 1, away: 3 }
+    eventsWithheld: Referatet navngir ikke Brages målscorere.
+    events:
+      - { minute: 6, type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Ingebrigtsen }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Langva }
+      - { type: goal, team: home, player: Langva }
+      - { type: goal, team: away }
+    note: >-
+      Første pinsedag i jubileumsturneringen. Brages venstre indre scoret etter seks minutter.
+      «Klakken» (Ingebrigtsen) scoret like før pause, og Langva begge målene etter pause. Brages
+      vinnermål kom i de siste minuttene. Tilskuertallene står bare per dag. Ingen dommer eller
+      laguttak.
+  - matchId: 1929-08-04-langevag-aalesunds-fk
+    issueId: "59cbd92ee3b6f4fe7bb494c9ea463608"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19290805_47_179_1
+    issued: 1929-08-05
+    page: 3
+    printed: { home: 0, away: 7 }
+    events:
+      - { type: goal, team: away, player: Ingebrigtsen }
+      - { type: goal, team: away, player: Ingebrigtsen }
+      - { type: goal, team: away, player: Langva }
+      - { type: goal, team: away, player: Langva }
+      - { type: goal, team: away, player: Hanne }
+      - { type: goal, team: away, player: Hanne }
+      - { type: goal, team: away, player: Hanne }
+    note: >-
+      Runde i norgesmesterskapet på den lille banen i Langevåg. Referatet sier bare at
+      Ingebrigtsen og Langva laget to mål hver og Hanne tre. Målene står i den rekkefølgen
+      referatet nevner dem, som ikke trenger å være rekkefølgen de kom i. AaFK scoret først
+      etter nesten en halvtime.
+  - matchId: 1929-08-25-stromsgodset-aalesunds-fk
+    issueId: "9f189431a9c2c39b1b431353dde089e0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19290826_47_197_1
+    issued: 1929-08-26
+    page: 5
+    printed: { home: 2, away: 3 }
+    attendanceApprox: 1000
+    eventsWithheld: Referatet navngir ikke Strømsgodsets målscorere.
+    events:
+      - { type: goal, team: away, player: Hollevik }
+      - { type: goal, team: home }
+      - { type: penalty_goal, team: home }
+      - { type: goal, team: away, player: Skarbøvik }
+      - { type: goal, team: away, player: Skarbøvik }
+    note: >-
+      3. runde i norgesmesterskapet i Drammen, referat fra en sportsjournalist der. Ytre venstre
+      Hollevik scoret etter «ca. 10 minutter», og senterløperen utlignet med hodet et minutt
+      etter. Strømsgodset tok ledelsen på straffespark, før Skarbøvik scoret to ganger. «Ca. 1000
+      mennesker».
+  - matchId: 1929-09-01-aalesunds-fk-kvik-halden
+    issueId: "6e78d1499671a18b409a3a7f02275fd2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19290902_47_193_1
+    issued: 1929-09-02
+    page: 3
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    referee: Ottesen
+    events:
+      - { minute: 38, type: goal, team: away, player: Bakke }
+      - { minute: 70, type: goal, team: away, player: Helgesen }
+      - { minute: 81, type: own_goal, team: home }
+      - { minute: 90, type: goal, team: home, player: Skarbøvik }
+      - { type: goal, team: away, player: Helgesen }
+    note: >-
+      4. runde i norgesmesterskapet. Kviks høyre back headet en corner fra Helseth i eget mål,
+      og Skarbøvik utlignet til 2–2 i siste minutt. Helgesen avgjorde mot slutten av andre
+      ekstraomgang. «Over 3000 mennesker». Ingen bane eller laguttak.
+  - matchId: 1930-08-31-aalesunds-fk-selbak
+    issueId: "d414002cccb9f5a807736ed6f6b2c115"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19300901_48_202_1
+    issued: 1930-09-01
+    page: 7
+    printed: { home: 6, away: 3 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 2500
+    venue: Nørvebana
+    referee: Sogge
+    eventsWithheld: Referatet navngir ikke alle målscorerne.
+    events:
+      - { minute: 7, type: goal, team: home }
+      - { minute: 20, type: goal, team: home, player: Langva }
+      - { type: goal, team: away }
+      - { minute: 47, type: goal, team: home, player: Skarbøvik }
+      - { minute: 50, type: goal, team: home }
+      - { minute: 58, type: goal, team: away, player: Halvorsen }
+      - { minute: 66, type: goal, team: away }
+      - { minute: 73, type: goal, team: home }
+      - { type: goal, team: home }
+    note: >-
+      3. runde i norgesmesterskapet. Selbak reduserte til 2–1 etter noen sekunder av andre
+      omgang, og ytre venstre Halvorsen scoret 4–2. Flere av målene kom etter mølje uten navn
+      på målscoreren. «Ca. 2500 tilskuere». Selbak la ned protest mot dommeren.
+  - matchId: 1930-09-14-orn-aalesunds-fk
+    issueId: "849901f8d846d7aa2931f39f3a4b6bf9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19300915_48_214_1
+    issued: 1930-09-15
+    page: 1
+    printed: { home: 6, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    eventsWithheld: Referatet navngir ikke målscorerne.
+    events:
+      - { minute: 30, type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    note: >-
+      4. runde i norgesmesterskapet, spilt på gressbane i Drammen. Ørns 1–0 var et
+      «møljemål» etter 30 minutter. «Henimot 3000 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1933-07-08-moss-aalesunds-fk
+    issueId: "bb2b6b86523e44a6dafdd2f41b495408"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19330711_51_158_1
+    issued: 1933-07-11
+    page: 3
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    eventsWithheld: Referatet navngir ikke Moss' målscorer.
+    events:
+      - { minute: 20, type: goal, team: away, player: Skarbøvik }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Klakken }
+      - { type: goal, team: away, player: Skarbøvik }
+    note: >-
+      Siste kamp på turneen, spilt lørdag på Moss' lille grusbane. Moss' centerhalf utlignet
+      med et skudd fra 20 meter. Klakken og Skarbøvik scoret etter pause. Minuttene trykt for de
+      to målene er uklare. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1933-08-13-aalesunds-fk-nydalen
+    issueId: "fb7e017f67ae6769862d37bc937c2183"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19330814_51_187_1
+    issued: 1933-08-14
+    page: 6
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    eventsWithheld: Referatet navngir ikke Nydalens målscorere.
+    events:
+      - { minute: 14, type: goal, team: home, player: Skarbøvik }
+      - { minute: 27, type: goal, team: away }
+      - { minute: 50, type: goal, team: away }
+      - { type: goal, team: home, player: Skarbøvik }
+      - { type: goal, team: home, player: Ingebrigtsen }
+      - { type: goal, team: home, player: Skarbøvik }
+    note: >-
+      Nydalens høyre indre utlignet etter 27 minutter, og høyre ving ga Nydalen ledelsen fem
+      minutter inn i andre omgang. Skarbøvik utlignet etter et kvarter, Ingebrigtsen scoret
+      3–2 etter halvtimen, og Skarbøvik 4–2. «Over 2000 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1933-08-27-aalesunds-fk-fremad
+    issueId: "c33a056e51c4e4b03a14b1d4cd107036"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19330828_51_199_1
+    issued: 1933-08-28
+    page: 8
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 2400
+    referee: Schielderop
+    eventsWithheld: Referatet navngir ikke Fremads andre målscorer.
+    events:
+      - { minute: 45, stoppage: 1, type: goal, team: away, player: Gustafson }
+      - { minute: 57, type: goal, team: away }
+    note: >-
+      Runde i norgesmesterskapet. Høyre ving Gustafson scoret nesten et minutt over ordinær tid
+      i første omgang. Dommeren, som var fra Bergen, sa i pausen at han hadde lagt til tid.
+      Fremads andre mål kom etter 12 minutter av andre omgang. «De 2400 tilskuere».
+  - matchId: 1934-06-10-brage-aalesunds-fk
+    issueId: "5aabdbf0ab2e2ab7c747eb14b6a27a8a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19340611_52_132_1
+    issued: 1934-06-11
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    eventsWithheld: Meldingen navngir ikke Brages straffesparkskytter.
+    events:
+      - { minute: 39, type: goal, team: away, player: Sperre }
+      - { minute: 75, type: penalty_goal, team: home }
+    note: >-
+      Melding fra Trondheim med utdrag av byavisene. Sperre scoret seks minutter før pause etter
+      innlegg fra Jørgen Hollevik. Brage utlignet på straffespark etter 30 minutter av andre
+      omgang. «700 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1934-08-26-sarpsborg-aalesunds-fk
+    issueId: "8f387f00c1f1e59ce19bc43495baba3d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19340828_52_199_1
+    issued: 1934-08-28
+    page: 6
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { minute: 8, type: penalty_goal, team: away, player: Hollevik }
+      - { type: goal, team: home, player: Torolf Hansen }
+      - { minute: 55, type: goal, team: home, player: Gundersen }
+      - { type: goal, team: home, player: T. Hansen }
+      - { type: goal, team: home, player: Jamissen }
+    note: >-
+      Referat gjengitt etter Sportsmannen. Hollevik satte inn straffesparket etter hands av
+      Lindberg, og Torolf Hansen utlignet med hodet. Hauge brente et straffespark etter 2–1,
+      uten at laget hans er nevnt. 3–1 og 4–1 kom de siste fire minuttene. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1935-08-18-aalesunds-fk-brage
+    issueId: "1790becdcaafd9da217c760b94e947b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19350819_53_192_1
+    issued: 1935-08-19
+    page: 5
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    referee: Kåre Grytting
+    eventsWithheld: Referatet navngir ikke Brages målscorere.
+    events:
+      - { minute: 9, type: goal, team: home, player: Klakken }
+      - { minute: 24, type: goal, team: away }
+      - { minute: 40, type: goal, team: away }
+      - { minute: 55, type: missed_penalty, team: away }
+      - { minute: 57, type: missed_penalty, team: away }
+      - { minute: 61, type: goal, team: home, player: E. Løvold }
+      - { minute: 70, type: goal, team: home, player: Olav Skarbøvig }
+      - { minute: 83, type: goal, team: away }
+      - { minute: 85, type: missed_penalty, team: away }
+      - { minute: 94, type: goal, team: home, player: Klakken }
+      - { minute: 105, type: goal, team: home, player: Karl Løvold }
+    note: >-
+      2. runde i norgesmesterskapet, 3–3 etter ordinær tid. Brages mål ble scoret av ytre høyre,
+      ytre venstre og indre venstre. Keeper Skarbøvig reddet to av Brages tre straffespark, og
+      det første gikk utenfor. Dommeren var fra Orkanger. Ingen tilskuertall eller laguttak.
+  - matchId: 1935-09-01-aalesunds-fk-gjovik-lyn
+    issueId: "fad17415341d1347ba2c22141c0bde5f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19350902_53_205_1
+    issued: 1935-09-02
+    page: 8
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 3500
+    eventsWithheld: Referatet navngir ikke Lyns målscorer.
+    events:
+      - { type: goal, team: home, player: Løvold }
+      - { type: goal, team: home, player: Skarbøvik }
+      - { minute: 65, type: goal, team: home, player: K. Løvold }
+      - { type: goal, team: home, player: Klakken }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Ingebrigtsen }
+    note: >-
+      3. runde i norgesmesterskapet. Ytre venstre Løvold scoret «etter kvarteret», og Skarbøvik
+      ti minutter senere. Lyns mål var en heading fra indre høyre «etter en halv time» i andre
+      omgang. «Ca. 3500 tilskuere», kontrollert i faksimilen. Ingen dommer eller laguttak.
+  - matchId: 1935-09-15-lisleby-aalesunds-fk
+    issueId: "40efa9681a1cb3b2d3a7929b7028d882"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19350916_53_217_1
+    issued: 1935-09-16
+    page: 1
+    printed: { home: 5, away: 4 }
+    halfTime: { home: 2, away: 4 }
+    referee: Eyvind Johansen
+    eventsWithheld: Referatet navngir ikke Lislebys to første målscorere.
+    events:
+      - { minute: 9, type: goal, team: home }
+      - { minute: 17, type: goal, team: away, player: Ingebrigtsen }
+      - { minute: 27, type: goal, team: home }
+      - { minute: 32, type: goal, team: away, player: Skarbøvik }
+      - { minute: 42, type: goal, team: away, player: Løvold }
+      - { minute: 43, type: goal, team: away, player: Klakken }
+      - { minute: 55, type: goal, team: home, player: Syvertsen }
+      - { minute: 64, type: goal, team: home, player: Helgesen }
+      - { minute: 90, type: goal, team: home, player: Helgesen }
+    note: >-
+      4. runde i norgesmesterskapet, referat fra avisas utsendte medarbeider. 2–1 kom fra kloss
+      hold etter at forsvaret lot Syvertsen få for god tid, uten at målscoreren er nevnt.
+      Helgesens vinnermål kom 15 sekunder før slutt. Dommeren var fra Larvik. Ingen laguttak.

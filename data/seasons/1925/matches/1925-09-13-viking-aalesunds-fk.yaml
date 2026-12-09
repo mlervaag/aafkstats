@@ -10,21 +10,33 @@ competition:
 home:
   clubId: viking
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
+venueId: stavanger-stadion
 neutralVenue: false
-events: []
+referee: Arnold Larsen
+events:
+  - type: goal
+    team: away
+    player: Helseth
+  - type: penalty_goal
+    team: home
+    player: Kvammen
+  - minute: 115
+    type: goal
+    team: home
+    player: Brodahl
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1925-09-16 s. 3
-    date: 1925-09-16
     url: https://www.nb.no/items/f1b68d1de44b904a1c0e7ed8d8010a4e?page=2
+    date: 1925-09-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1925/Cup.html
@@ -50,6 +62,35 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1b68d1de44b904a1c0e7ed8d8010a4e?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Søndmørsposten 1925-09-16, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
+  - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
+    page: "3"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - sourceId: nff-arbok-1925
+    page: 68 (NB-visning; trykt 62)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+    note: NM-diagrammet er visuelt kontrollert; fotnoten dokumenterer forlenget spilletid.
 confidence: probable
 conflicts: []
 tags: []
@@ -57,14 +98,3 @@ aliases:
   rsssf: 1925-cup-1925-09-13-viking-aalesunds-fk
 manual: []
 note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
-sources:
-  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
-  - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
-    page: "3"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - sourceId: nff-arbok-1925
-    page: "68 (NB-visning; trykt 62)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
-    note: NM-diagrammet er visuelt kontrollert; fotnoten dokumenterer forlenget spilletid.

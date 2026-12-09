@@ -1,0 +1,71 @@
+id: 1969-08-31-aalesunds-fk-falken
+date: 1969-08-31
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: falken
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Per Weiseth
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Per Skotte
+  - minute: 12
+    type: own_goal
+    team: away
+    player: Steinar Nedregård
+  - minute: 88
+    type: goal
+    team: home
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/170158d11d6fb5e29b1f9a19cdb0346f?page=1
+    date: 1969-09-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/170158d11d6fb5e29b1f9a19cdb0346f?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1.9.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant «på Aksla i går», søndag 31. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/608e1a0f01e79ecf802a8a1b9fdb5a85?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 1.9.1969 s. 16 har Aalesund–Falken 2–1 i resultatspalten, uten dag, og tabellen ved siden av går opp. Tidens Krav har ikke resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/170158d11d6fb5e29b1f9a19cdb0346f?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-09-01, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

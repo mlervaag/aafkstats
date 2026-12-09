@@ -1,4 +1,5 @@
 import { z } from "zod";
+import type { Match } from "./match.js";
 import { isoDate, seasonYear, slug } from "./primitives.js";
 
 /** Et kompakt, menneskelesbart resultat i én årsgruppe. */
@@ -310,14 +311,7 @@ export function findPossibleDuplicateSourceResults(
  */
 export function findPossibleCanonicalMatchLinks(
   collections: SourceResultCollection[],
-  matches: Array<{
-    id: string;
-    file: string;
-    date: string;
-    competition: { id: string; season: number; round?: number | null };
-    home: { clubId: string; goals?: number | null };
-    away: { clubId: string; goals?: number | null };
-  }>,
+  matches: Array<Pick<Match, "id" | "date" | "status" | "competition" | "home" | "away" | "extraTime"> & { file: string }>,
   aafkClubId = "aalesunds-fk",
 ): PossibleCanonicalMatchLink[] {
   const all = collections.flatMap(flattenSourceResults);
@@ -331,22 +325,26 @@ export function findPossibleCanonicalMatchLinks(
       if (match.competition.season !== res.season) continue;
       if (res.date && match.date !== res.date) continue;
 
-      const isHome = match.home.clubId === aafkClubId;
-      const oppClubId = isHome ? match.away.clubId : match.home.clubId;
+      const aafkSide = match.home.clubId === aafkClubId ? "home" : "away";
+      const opponentSide = aafkSide === "home" ? "away" : "home";
+      if (match[aafkSide].clubId !== aafkClubId) continue;
+      const oppClubId = match[opponentSide].clubId;
       if (oppClubId !== res.opponentClubId) continue;
 
+      const aafkScore = match[aafkSide].score;
+      const opponentScore = match[opponentSide].score;
+      const totalAafk = aafkScore === null ? null : aafkScore + (match.extraTime?.[aafkSide] ?? 0);
+      const totalOpponent = opponentScore === null ? null : opponentScore + (match.extraTime?.[opponentSide] ?? 0);
       if (res.status === "played") {
-        if (res.aafkGoals === null || res.opponentGoals === null) continue;
-        const matchAafkGoals = isHome ? match.home.goals : match.away.goals;
-        const matchOppGoals = isHome ? match.away.goals : match.home.goals;
-        if (matchAafkGoals !== res.aafkGoals || matchOppGoals !== res.opponentGoals) continue;
+        if (match.status !== "played" || totalAafk !== res.aafkGoals || totalOpponent !== res.opponentGoals) continue;
+      } else if (match.status !== "awarded") {
+        continue;
       }
 
       if (res.competitionId && match.competition.id && res.competitionId !== match.competition.id) continue;
       if (res.round !== null && match.competition.round !== undefined && match.competition.round !== null && res.round !== match.competition.round) continue;
 
-      const isAafkHome = match.home.clubId === aafkClubId;
-      const scoreText = `${isAafkHome ? match.home.goals : match.away.goals}–${isAafkHome ? match.away.goals : match.home.goals}`;
+      const scoreText = res.status === "walkover" ? "walkover" : `${totalAafk}–${totalOpponent}`;
 
       links.push({
         season: res.season,

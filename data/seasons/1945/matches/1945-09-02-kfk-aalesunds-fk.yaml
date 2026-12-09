@@ -10,17 +10,33 @@ competition:
 home:
   clubId: kfk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Rossvold
+events:
+  - minute: 55
+    type: goal
+    team: home
+    player: Jarl Brun
+  - minute: 62
+    type: goal
+    team: home
+    player: Jarl Brun
+  - minute: 90
+    type: penalty_goal
+    team: away
+    player: Hågensen
+externalReports:
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/ba820a895b4560256c9bf840738c4732?page=1
+    date: 1945-09-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1945/Cup.html
@@ -39,6 +55,21 @@ providers:
     url: https://www.nb.no/items/e379c545feff7b09b6b5b9f68b03cb4e?page=1
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba820a895b4560256c9bf840738c4732?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1945-09-03, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19450831-e379c545feff7b09b6b5b9f68b03cb4e
+    page: "2"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
@@ -46,8 +77,3 @@ aliases:
   rsssf: 1945-cup-1945-09-02-kristiansund-aalesunds-fk
 manual: []
 note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
-sources:
-  - sourceId: sunnmorsposten-19450831-e379c545feff7b09b6b5b9f68b03cb4e
-    page: "2"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -1,0 +1,72 @@
+id: 1968-08-25-aalesunds-fk-mjondalen
+date: 1968-08-25
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: mjondalen
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Paul B. Brandzæg
+events:
+  - minute: 63
+    type: goal
+    team: away
+    player: Jan Erik Holmen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4ec37b117ec8c46cbf21922345f3f456?page=2
+    date: 1968-08-26
+  - publisher: Drammens Tidende
+    url: https://www.nb.no/items/8a0f80e3d3ff2f24bb4f0d0e99491d49?page=4
+    date: 1968-08-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4ec37b117ec8c46cbf21922345f3f456?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 26.8.1968 s. 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla sier at ÅFK tapte «i går», søndag 25. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a0f80e3d3ff2f24bb4f0d0e99491d49?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Drammens Tidende 26.8.1968 s. 5 har eget referat som sier at Mjøndalen tok begge poengene i Ålesund «igår», og s. 6 har 0–1. Tidens Krav har ikke resultatet, bare tabellen. Drammens Tidende er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4ec37b117ec8c46cbf21922345f3f456?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-08-26, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a0f80e3d3ff2f24bb4f0d0e99491d49?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Drammens Tidende 1968-08-26, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

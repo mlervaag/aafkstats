@@ -9,18 +9,22 @@ competition:
 home:
   clubId: kfk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
+referee: Alf Moen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1946-05-27 s. 2
-    date: 1946-05-27
     url: https://www.nb.no/items/9bd2e67d47eb15e7a525b64565e6e9e3?page=2
+    date: 1946-05-27
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/ea8ab87dc842016e1e42fc65fc23368e?page=1
+    date: 1946-05-27
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/9bd2e67d47eb15e7a525b64565e6e9e3?page=2
@@ -33,8 +37,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ea8ab87dc842016e1e42fc65fc23368e?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1946-05-27, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19460527-9bd2e67d47eb15e7a525b64565e6e9e3
     page: "2"
     fields:

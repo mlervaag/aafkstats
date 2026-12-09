@@ -9,18 +9,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: kfk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 3
 neutralVenue: false
+attendance: 2500
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-05-13 s. 2
-    date: 1947-05-13
     url: https://www.nb.no/items/40cfa2eaed29bfd2d3fbf079d35fb813?page=2
+    date: 1947-05-13
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/3b1c669c349dbce9322ea3ce0005ea55?page=2
+    date: 1947-05-12
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/40cfa2eaed29bfd2d3fbf079d35fb813?page=2
@@ -33,8 +37,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b1c669c349dbce9322ea3ce0005ea55?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1947-05-12, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19470513-40cfa2eaed29bfd2d3fbf079d35fb813
     page: "2"
     fields:

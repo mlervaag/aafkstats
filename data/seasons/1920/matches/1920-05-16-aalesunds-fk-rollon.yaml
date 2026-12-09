@@ -1,10 +1,76 @@
 id: 1920-05-16-aalesunds-fk-rollon
 date: 1920-05-16
+dateConfidence: exact
 status: played
-competition: { id: treningskamp, season: 1920, stage: friendly }
-home: { clubId: aalesunds-fk, score: 5 }
-away: { clubId: rollon, score: 1 }
+competition:
+  id: treningskamp
+  season: 1920
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 3
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Røste
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Ringdal
+  - minute: 25
+    type: goal
+    team: home
+    player: Helseth
+  - minute: 30
+    type: goal
+    team: home
+    player: K. Hollevik
+  - type: goal
+    team: away
+    player: Loe
+  - type: goal
+    team: home
+    player: Seljesæther
+  - type: penalty_goal
+    team: home
+    player: Ringdal
+externalReports:
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/69d9401268202de5865a6a3d722e7fad?page=3
+    date: 1920-05-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69d9401268202de5865a6a3d722e7fad?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Søndmørsposten 1920-05-18, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
-  - { sourceId: nff-arbok-1920, page: "99", fields: [date, competition, home.clubId, away.clubId, home.score, away.score] }
+  - sourceId: nff-arbok-1920
+    page: "99"
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: confirmed
-manual: [date, competition, home.clubId, away.clubId, home.score, away.score]
+conflicts: []
+tags: []
+aliases: {}
+manual:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score

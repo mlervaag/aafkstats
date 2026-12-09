@@ -9,20 +9,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: clausenengen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: Bjordal
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-10-07 s. 2
-    date: 1947-10-07
     url: https://www.nb.no/items/9d85cccdb561bff9502b52fc81e9ae86?page=2
+    date: 1947-10-07
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/263f3a579ba0ea66eb4ee13948e22293?page=1
+    date: 1947-10-06
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/a740f82ded8a7deee5d0e870c1974dc2?page=1
     date: 1947-10-06
 providers:
   - providerId: nasjonalbiblioteket
@@ -41,8 +45,18 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a740f82ded8a7deee5d0e870c1974dc2?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1947-10-06, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19471006-263f3a579ba0ea66eb4ee13948e22293
     page: "2"
     fields:

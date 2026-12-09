@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 12
   halfTimeScore: 4
+venueId: orkanger-idrettspark
 neutralVenue: false
 attendance: 93
 referee: Jan Arvid Kleven
@@ -99,6 +100,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-08-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/37bdb6ef183f0b87b51499f41f104bb3?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-08-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
