@@ -15,9 +15,27 @@ away:
   clubId: tromsdalen
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: kramyra-stadion
-events: []
+neutralVenue: false
+attendance: 2000
+referee: Stig Rune Krokdal
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Glenn Hartmann
+  - minute: 8
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 65
+    type: goal
+    team: away
+    player: Tommy Hansen
+  - minute: 72
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/84e26db039f8730da122cc6b22d659fe?page=16
@@ -45,12 +63,13 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
-note: Første kamp i kvalifiseringen til 1. divisjon etter at AaFK vant 2. divisjon 1999. Kampnummeret hos NFF er ikke lest av, så kampen har ingen fotball-no-alias.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/84e26db039f8730da122cc6b22d659fe?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1999-10-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19991004-84e26db039f8730da122cc6b22d659fe
     page: "17"
@@ -60,4 +79,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2000
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Første kamp i kvalifiseringen til 1. divisjon etter at AaFK vant 2. divisjon 1999. Kampnummeret hos NFF er ikke lest av, så kampen har ingen fotball-no-alias.

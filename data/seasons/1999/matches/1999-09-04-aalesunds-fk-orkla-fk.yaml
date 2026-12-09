@@ -10,14 +10,44 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: orkla-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 238
+referee: Ole Bjørn Moen
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Glenn Hartmann
+  - minute: 31
+    type: goal
+    team: away
+    player: Arnt Johny Tanem
+  - minute: 33
+    type: goal
+    team: home
+    player: Geir Televik
+  - minute: 64
+    type: goal
+    team: home
+    player: Joachim Torp
+  - minute: 73
+    type: goal
+    team: home
+    player: Roy Magne Sunde
+  - minute: 74
+    type: goal
+    team: home
+    player: Ole Johnny Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/01f1121a4a77fd49811a0f3cb3c32025?page=17
+    date: 1999-09-06
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=113181&underside=kamper
@@ -32,6 +62,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 15120206114.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/01f1121a4a77fd49811a0f3cb3c32025?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-09-06, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
