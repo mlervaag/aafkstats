@@ -16,10 +16,60 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1438
+referee: Svein Haugom
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Stian Berget
+  - minute: 65
+    type: goal
+    team: home
+    player: Atle Maurud
+  - minute: 66
+    type: substitution
+    team: away
+    player: Bjørn Tore Hansen
+    playerOff: Johnny Vattøy
+  - minute: 68
+    type: substitution
+    team: away
+    player: Brian Strømsholm
+    playerOff: Herman Ekeberg
+  - minute: 80
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 90
+    type: goal
+    team: home
+    player: Atle Maurud
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Joachim Torp
+      - Herman Ekeberg
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Bjørn Brungot
+      - Glenn Hartmann
+      - Johnny Vattøy
+      - Erling Ytterland
+      - John Arne Riise
+    subs:
+      - Brian Strømsholm
+      - Kenneth Ove Sunde
+      - Bjørn Tore Hansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8eb436f50230307c23a93167e3232ded?page=20
+    date: 1998-04-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8eb436f50230307c23a93167e3232ded?page=16
     date: 1998-04-20
 providers:
   - providerId: rsssf
@@ -42,12 +92,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-04-19-hamarkameratene-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8eb436f50230307c23a93167e3232ded?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-04-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980420-8eb436f50230307c23a93167e3232ded
     page: "21"
@@ -57,4 +110,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1438
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-04-19-hamarkameratene-aalesunds-fk
+manual: []

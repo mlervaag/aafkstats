@@ -15,8 +15,56 @@ away:
   clubId: kjelsas
   score: 3
   halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 598
+referee: Steinar Roland
+events:
+  - minute: 33
+    type: goal
+    team: away
+    player: Knut Erik Brændvang
+  - minute: 41
+    type: goal
+    team: away
+    player: Øyvind Berre
+  - minute: 59
+    type: goal
+    team: away
+    player: Knut Erik Brændvang
+  - minute: 64
+    type: substitution
+    team: home
+    player: Per Olav Sætre
+    playerOff: Amund Skiri
+  - minute: 64
+    type: substitution
+    team: home
+    player: Kenneth Ove Sunde
+    playerOff: Kristian Klausen
+  - minute: 72
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Pål Stadsnes
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Joachim Torp
+      - Arnt Vidar Fiskerstrand
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Pål Stadsnes
+    subs:
+      - Per Olav Sætre
+      - Kenneth Ove Sunde
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/015e52f597aae84aa296c14d83bbc3b1?page=16
@@ -43,12 +91,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-09-27-aalesunds-fk-kjelsas
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/015e52f597aae84aa296c14d83bbc3b1?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-09-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980928-015e52f597aae84aa296c14d83bbc3b1
     page: "17"
@@ -59,5 +109,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 598
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-09-27-aalesunds-fk-kjelsas
+manual: []

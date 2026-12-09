@@ -16,7 +16,58 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 458
+referee: Steinar Roland
+events:
+  - minute: 22
+    type: goal
+    team: home
+    player: Peter Sørensen
+  - minute: 50
+    type: goal
+    team: home
+    player: Ole Petter Skonnord
+  - minute: 56
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 60
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 63
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Johnny Vattøy
+  - minute: 80
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Ola Svensson
+  - minute: 83
+    type: substitution
+    team: away
+    player: Bjørn Tore Hansen
+    playerOff: Dag Petter Breivik
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - John Arne Riise
+      - Ola Svensson
+      - Glenn Hartmann
+      - Amund Skiri
+      - Dag Petter Breivik
+      - Erling Ytterland
+    subs:
+      - Christian Busæt
+      - Kenneth Ove Sunde
+      - Bjørn Tore Hansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/34268fd70ab397f5be99a55034ec597f?page=23
@@ -42,12 +93,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-06-14-kjelsas-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/34268fd70ab397f5be99a55034ec597f?page=23
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-06-15, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980615-34268fd70ab397f5be99a55034ec597f
     page: "24"
@@ -57,4 +110,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 458
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-06-14-kjelsas-aalesunds-fk
+manual: []

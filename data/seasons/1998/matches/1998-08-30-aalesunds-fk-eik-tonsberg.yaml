@@ -10,14 +10,60 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: eik-tonsberg
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 620
+referee: Thor Håversen
+events:
+  - minute: 18
+    type: goal
+    team: home
+    player: Kenneth Ove Sunde
+  - minute: 54
+    type: goal
+    team: away
+    player: Robert Pedersen
+  - minute: 66
+    type: substitution
+    team: home
+    player: Joachim Torp
+    playerOff: Glenn Hartmann
+  - minute: 78
+    type: substitution
+    team: home
+    player: Amund Skiri
+    playerOff: Kenneth Ove Sunde
+  - minute: 86
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Herman Ekeberg
+      - Per Olav Sætre
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Bjørn Brungot
+      - Glenn Hartmann
+      - Dag Petter Breivik
+      - Erling Ytterland
+      - Kenneth Ove Sunde
+    subs:
+      - Brian Strømsholm
+      - Joachim Torp
+      - Amund Skiri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d060f73dd701981576d7752993ab737d?page=16
+    date: 1998-08-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1998/First.html
@@ -31,6 +77,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d060f73dd701981576d7752993ab737d?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-08-31, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

@@ -15,8 +15,47 @@ away:
   clubId: skeid
   score: 2
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 578
+referee: Bjarne Hansen
+events:
+  - minute: 59
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Johnny Vattøy
+  - minute: 64
+    type: goal
+    team: away
+    player: Ole-Martin Johansen
+  - minute: 77
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Roy Magne Sunde
+  - minute: 83
+    type: penalty_goal
+    team: away
+    player: Jan Fjeller
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Per Olav Sætre
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Dag Petter Breivik
+      - Glenn Hartmann
+      - Bjørn Brungot
+      - Amund Skiri
+      - Erling Ytterland
+      - Johnny Vattøy
+    subs:
+      - Christian Busæt
+      - John Arne Riise
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c19d3f6291b8fec9932d62fd5533375d?page=14
@@ -43,12 +82,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-08-16-aalesunds-fk-skeid
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c19d3f6291b8fec9932d62fd5533375d?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-08-17, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980817-c19d3f6291b8fec9932d62fd5533375d
     page: "15"
@@ -59,5 +100,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 578
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-08-16-aalesunds-fk-skeid
+manual: []

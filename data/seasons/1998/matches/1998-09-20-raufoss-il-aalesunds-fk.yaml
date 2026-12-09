@@ -16,7 +16,45 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 430
+referee: Erik Sannerholt
+events:
+  - minute: 55
+    type: goal
+    team: home
+    player: Lars Bergh
+  - minute: 65
+    type: substitution
+    team: away
+    player: Dag Petter Breivik
+    playerOff: Kenneth Ove Sunde
+  - minute: 66
+    type: goal
+    team: home
+    player: Ronny Børthus
+  - minute: 75
+    type: substitution
+    team: away
+    player: Kristian Klausen
+    playerOff: Amund Skiri
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Per Olav Sætre
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Joachim Torp
+      - Arnt Vidar Fiskerstrand
+      - Kenneth Ove Sunde
+      - Amund Skiri
+      - Glenn Hartmann
+      - Johnny Vattøy
+      - Erling Ytterland
+    subs:
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Kristian Klausen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a970fd32fd62864199c167402789995b?page=16
@@ -42,12 +80,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-09-20-raufoss-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a970fd32fd62864199c167402789995b?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-09-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980921-a970fd32fd62864199c167402789995b
     page: "17"
@@ -57,4 +97,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 430
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-09-20-raufoss-aalesunds-fk
+manual: []

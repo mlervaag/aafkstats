@@ -16,7 +16,44 @@ away:
   score: 2
   halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 943
+referee: Jarle Nilsen
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Johnny Vattøy
+  - minute: 27
+    type: goal
+    team: away
+    player: John Arne Riise
+  - minute: 86
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: John Arne Riise
+  - minute: 89
+    type: substitution
+    team: away
+    player: Ola Svensson
+    playerOff: Arnt Vidar Fiskerstrand
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Dag Petter Breivik
+      - Amund Skiri
+      - Bjørn Brungot
+      - Arnt Vidar Fiskerstrand
+      - John Arne Riise
+      - Erling Ytterland
+    subs:
+      - Ola Svensson
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/dd16580df74ceb74837d08dacd85f107?page=16
@@ -43,12 +80,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-07-12-start-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd16580df74ceb74837d08dacd85f107?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-07-13, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980713-dd16580df74ceb74837d08dacd85f107
     page: "17"
@@ -59,5 +97,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 943
-referee: Jarle Nilsen
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-07-12-start-aalesunds-fk
+manual: []

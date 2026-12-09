@@ -10,13 +10,56 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: bryne
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 655
+referee: Frode Kvam
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: John Arne Riise
+  - minute: 58
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 84
+    type: substitution
+    team: home
+    player: Bjørn Brungot
+    playerOff: Joachim Torp
+  - minute: 86
+    type: substitution
+    team: home
+    player: Bjørn Tore Hansen
+    playerOff: Johnny Vattøy
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Petter Hagen
+      - Glenn Hartmann
+      - Joachim Torp
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Johnny Vattøy
+      - John Arne Riise
+    subs:
+      - Bjørn Brungot
+      - Bjørn Tore Hansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1290e77ffaa4706638b7f48e3b3a0d84?page=16
@@ -39,15 +82,27 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-05-03-aalesunds-fk-bryne
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1290e77ffaa4706638b7f48e3b3a0d84?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-05-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980504-1290e77ffaa4706638b7f48e3b3a0d84
     page: "17"
     fields:
       - externalReports
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-05-03-aalesunds-fk-bryne
+manual: []

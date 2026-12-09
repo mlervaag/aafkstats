@@ -16,7 +16,54 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 621
+referee: Børre Kristensen
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Iver Sletten
+  - minute: 21
+    type: goal
+    team: home
+    player: Dagfinn Enerly
+  - minute: 49
+    type: goal
+    team: home
+    player: Knut Helge Hagen
+  - minute: 61
+    type: substitution
+    team: away
+    player: Dag Petter Breivik
+    playerOff: Johnny Vattøy
+  - minute: 66
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Joachim Torp
+  - minute: 75
+    type: substitution
+    team: away
+    player: Bjørn Tore Hansen
+    playerOff: John Arne Riise
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Petter Hagen
+      - Arnt Vidar Fiskerstrand
+      - Joachim Torp
+      - Glenn Hartmann
+      - Erling Ytterland
+      - Johnny Vattøy
+      - John Arne Riise
+    subs:
+      - Kenneth Ove Sunde
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/68d9f846b40253d4345f3f3a8d995051?page=16
@@ -42,12 +89,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-05-10-skeid-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/68d9f846b40253d4345f3f3a8d995051?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-05-11, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980511-68d9f846b40253d4345f3f3a8d995051
     page: "17"
@@ -57,4 +106,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 621
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-05-10-skeid-aalesunds-fk
+manual: []

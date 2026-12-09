@@ -15,8 +15,52 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: bislett-stadion
 neutralVenue: false
-events: []
+attendance: 434
+referee: Rune Pedersen
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Per Egil Swift
+  - minute: 46
+    type: substitution
+    team: away
+    player: Ola Svensson
+    playerOff: Bjørn Tore Hansen
+  - minute: 79
+    type: substitution
+    team: away
+    player: Amund Skiri
+    playerOff: Christian Busæt
+  - minute: 85
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Trond Fredriksen
+  - minute: 87
+    type: red_card
+    team: away
+    player: Frank Mathiesen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - John Arne Riise
+      - Dag Petter Breivik
+      - Erling Ytterland
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Pål Stadsnes
+      - Bjørn Tore Hansen
+    subs:
+      - Amund Skiri
+      - Roy Magne Sunde
+      - Ola Svensson
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/fba39abb2cd38a7de1ec890168783aea?page=16
@@ -44,12 +88,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-06-01-lyn-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fba39abb2cd38a7de1ec890168783aea?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1998-06-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980602-fba39abb2cd38a7de1ec890168783aea
     page: "17"
@@ -61,6 +106,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 434
-referee: Rune Pedersen
-venueId: bislett-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-06-01-lyn-aalesunds-fk
+manual: []
