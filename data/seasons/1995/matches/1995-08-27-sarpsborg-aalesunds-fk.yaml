@@ -15,8 +15,48 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: sarpsborg-stadion
 neutralVenue: false
-events: []
+attendance: 953
+referee: Thor Håversen
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Ola Engvik
+  - minute: 53
+    type: goal
+    team: home
+    player: Steven Pereira
+  - minute: 57
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Erik Birkevold
+  - minute: 60
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+  - minute: 85
+    type: goal
+    team: home
+    player: Øistein Drillestad
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Jan Erik Halkjelsvik
+      - Christian Busæt
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Ola Engvik
+      - Erling Ytterland
+      - Arnt Vidar Fiskerstrand
+      - Erik Birkevold
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Roy Magne Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3a1cf74f80a567475d488142ab53c1f7?page=17
@@ -44,13 +84,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99102"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3a1cf74f80a567475d488142ab53c1f7?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1995-08-28, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19950828-3a1cf74f80a567475d488142ab53c1f7
     page: "18"
@@ -61,5 +102,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 953
-venueId: sarpsborg-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99102"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

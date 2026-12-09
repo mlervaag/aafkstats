@@ -10,13 +10,64 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: fana
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 344
+referee: Terje Singsaas
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 45
+    type: goal
+    team: home
+    player: Jan Erik Halkjelsvik
+  - minute: 63
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 67
+    type: substitution
+    team: home
+    player: Roy Magne Sunde
+    playerOff: Jan Erik Halkjelsvik
+  - minute: 68
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 76
+    type: substitution
+    team: home
+    player: Ingolf Røren
+    playerOff: Rune Sunde
+  - minute: 81
+    type: goal
+    team: home
+    player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Roy Magne Sunde
+      - Kai Birger Myrold
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/03fbe6c80cbef62ca97c46d7e8b0bcef?page=18
@@ -40,6 +91,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/03fbe6c80cbef62ca97c46d7e8b0bcef?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-09-18, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950918-03fbe6c80cbef62ca97c46d7e8b0bcef
+    page: "19"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +116,3 @@ aliases:
   fotball-no: "99116"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950918-03fbe6c80cbef62ca97c46d7e8b0bcef
-    page: "19"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
