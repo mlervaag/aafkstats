@@ -14,9 +14,22 @@ away:
   clubId: clausenengen
   score: 1
   halfTimeScore: 1
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+referee: Arthur Johannessen
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 10
+    type: penalty_goal
+    team: away
+    player: Egil Børresen
+  - minute: 32
+    type: goal
+    team: home
+    player: Thomassen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/af40cf12f2cf1c444d07027c71c7a10c?page=1
@@ -36,11 +49,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 23.8.1954 s. 2 av en assistent 8. desember 2026. Referatet sier at C.F.K. og Ålesund spilte på Aksla stadion «i går», søndag 22. august, at Ålesund vant 2–1, og at samtlige mål kom i første omgang. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/af40cf12f2cf1c444d07027c71c7a10c?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1954-08-23, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -50,3 +65,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–Clausenengen 2–1 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

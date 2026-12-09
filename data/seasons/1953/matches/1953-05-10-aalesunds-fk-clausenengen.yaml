@@ -14,10 +14,63 @@ away:
   clubId: clausenengen
   score: 2
   halfTimeScore: 2
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
 referee: Rolf Bjerknes
-events: []
+events:
+  - minute: 35
+    type: goal
+    team: away
+    player: Harstad
+  - minute: 36
+    type: goal
+    team: home
+    player: E. Øye
+  - minute: 38
+    type: goal
+    team: away
+    player: Martin Brevik
+  - minute: 75
+    type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 80
+    type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 85
+    type: goal
+    team: home
+    player: E. Øye
+lineups:
+  home:
+    starters:
+      - Torbjørn Hansen
+      - L. Gåseide
+      - H. Svinning
+      - Asbjørn Korsnes
+      - Bernt Sulebust
+      - S. Grimstad
+      - Mindor Sunde
+      - Helge Ødegård
+      - Trygve Olsen
+      - Karsten Nedregård
+      - E. Øye
+    subs: []
+  away:
+    starters:
+      - J. Ingeborgvik
+      - P. Hansen
+      - Egil Børresen
+      - Odd Smistad
+      - Øivind Mikalsen
+      - N. Brevik
+      - Karsten Hasselø
+      - P. Bugge
+      - A. Harstad
+      - Ø. Gussiås
+      - J. Gimnes
+    subs: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/9ccac8c4d6ac06fcb683cd4aab588786?page=1
@@ -38,11 +91,14 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 11.5.1953 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund vant landsdelsseriekampen mot C.F.K. på Aksla stadion «i går», søndag 10. mai, med 4–2 etter 1–2 ved pause, foran om lag 1000 tilskuere. Dommer var Rolf Bjerknes fra Skarbøvik. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ccac8c4d6ac06fcb683cd4aab588786?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Tidens Krav 1953-05-11, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -52,3 +108,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1953 (s. 13) fører ÅFK–Clausenengen 4–2 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
