@@ -462,11 +462,11 @@ Nasjonalbiblioteket.
 | 1963-08-25 | AaFK–Raufoss | 0–2 | «i går» | SMP 26.8.1963 s. 3 | #407 |
 | 1963-09-22 | AaFK–Lisleby | 1–1 | «i går» | SMP 23.9.1963 s. 3 og Fredriksstad Blad 23.9.1963 s. 8 | #407 |
 | 1963-10-06 | AaFK–Greåker | 2–0 | «i går» | SMP 7.10.1963 s. 3 og 6 | #407 |
-| 1964-05-16 | Herd–AaFK | 1–1 | «pinseaften» | SMP tirsdag 19.5.1964 s. 3 | #PRNR |
-| 1964-07-04 | AaFK–Braatt | 2–0 | «Lørdag» | SMP 6.7.1964 s. 7 | #PRNR |
-| 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #PRNR |
-| 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #PRNR |
-| 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #PRNR |
+| 1964-05-16 | Herd–AaFK | 1–1 | «pinseaften» | SMP tirsdag 19.5.1964 s. 3 | #410 |
+| 1964-07-04 | AaFK–Braatt | 2–0 | «Lørdag» | SMP 6.7.1964 s. 7 | #410 |
+| 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #410 |
+| 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #410 |
+| 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #410 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
