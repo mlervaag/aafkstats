@@ -263,9 +263,10 @@ andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
   Referatet står i utgaven 1. september, side 11.
 - `1986-09-07-aalesunds-fk-namsos` og `1986-09-28-djerv-1919-aalesunds-fk`: arkivet lenker
   til side 11 og side 1. Referatene står på side 10 og side 11.
-- `1986-05-24-namsos-aalesunds-fk`: utgavene 26. og 27. mai har bare resultatlista, uten
-  faktaboks eller referat. Namdal Arbeiderblad og Nordtrønderen og Namdalen 26. mai har kampen,
-  men begge er lukket hos NB og er ikke lest.
+- `1986-08-13-namsos-aalesunds-fk`: kampen sto 24. mai etter terminlisten hos fotball.no. Den
+  ble avlyst den helga (utgaven 24. mai, side 9) og spilt onsdag 13. august, og er flyttet med
+  unntaket fra #380. Faktaboksen står i utgaven 14. august, side 9. Namdal Arbeiderblad
+  26. mai har ikke kampen.
 - `1986-05-08-aalesunds-fk-hodd`: Hødds lag er ikke ført. Flø og Haugland står ikke med
   fornavn i noen boks fra 1986.
 - AaFK–Vidar 16. mai står i utgaven 20. mai. Det kom ingen avis 17. mai eller 2. pinsedag.
