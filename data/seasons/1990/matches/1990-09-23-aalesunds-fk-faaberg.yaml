@@ -15,8 +15,48 @@ away:
   clubId: faaberg
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Egil Nervik
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Frank Austdal
+  - minute: 32
+    type: goal
+    team: away
+    player: Sjur Lindby
+  - minute: 46
+    type: substitution
+    team: home
+    player: Ernie Rekdal
+    playerOff: Jon Harjo
+  - minute: 48
+    type: goal
+    team: home
+    player: Frode Myklebust
+  - minute: 70
+    type: goal
+    team: home
+    player: Frode Myklebust
+lineups:
+  home:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Thomas Mala
+      - Eivind Syversen
+      - Helge Bortne
+      - Jon Harjo
+      - Frank Austdal
+      - Mark Quamina
+      - Ingolf Røren
+      - Rune Sunde
+      - Frode Myklebust
+    subs:
+      - Ernie Rekdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d78fae0793932d346b39bdd59ce0237c?page=12
@@ -44,13 +84,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99121"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d78fae0793932d346b39bdd59ce0237c?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1990-09-24, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19900924-d78fae0793932d346b39bdd59ce0237c
     page: "13"
@@ -61,5 +102,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1000
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99121"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

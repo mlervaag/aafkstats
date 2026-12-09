@@ -16,7 +16,48 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 339
+referee: Roy Helge Olsen
+events:
+  - minute: 17
+    type: penalty_goal
+    team: away
+    player: Rune Sunde
+  - minute: 28
+    type: goal
+    team: home
+    player: Lars Gullikstad
+  - minute: 46
+    type: substitution
+    team: away
+    player: Thomas Mala
+    playerOff: Jan Erik Halkjelsvik
+  - minute: 46
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Terje Johnsen
+  - minute: 57
+    type: penalty_goal
+    team: away
+    player: Rune Sunde
+lineups:
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Terje Johnsen
+      - Frank Austdal
+      - Mark Quamina
+      - Jon Harjo
+      - Rune Sunde
+      - Frode Myklebust
+    subs:
+      - Thomas Mala
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c2cecbfbd516aad566a02f5a38ad7d01?page=12
@@ -43,13 +84,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99055"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c2cecbfbd516aad566a02f5a38ad7d01?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-06-25, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19900625-c2cecbfbd516aad566a02f5a38ad7d01
     page: "13"
@@ -59,4 +101,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 339
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99055"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

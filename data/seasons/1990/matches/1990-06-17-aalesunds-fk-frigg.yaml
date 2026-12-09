@@ -10,16 +10,34 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: frigg
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1200
+referee: Einar Halle
+events:
+  - minute: 32
+    type: goal
+    team: home
+    player: Jon Harjo
+  - minute: 63
+    type: goal
+    team: home
+    player: Frode Myklebust
+  - minute: 84
+    type: goal
+    team: away
+    player: Alexander Sveen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=16
+    date: 1990-06-18
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=14
     date: 1990-06-18
 providers:
   - providerId: fotball-no
@@ -40,6 +58,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-06-18, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900618-3ee5e8d99f1386bf9baf74335c236bf9
+    page: "17"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +83,3 @@ aliases:
   fotball-no: "99053"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900618-3ee5e8d99f1386bf9baf74335c236bf9
-    page: "17"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

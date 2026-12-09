@@ -10,17 +10,62 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: strommen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 650
+referee: Rune Tollefsen
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Frank Austdal
+  - minute: 37
+    type: goal
+    team: away
+    player: Espen Haug
+  - minute: 38
+    type: substitution
+    team: home
+    player: Stein Arve Skoge
+    playerOff: Frank Mathiesen
+  - minute: 85
+    type: substitution
+    team: home
+    player: Ernie Rekdal
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 88
+    type: goal
+    team: home
+    player: Rune Sunde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Ingolf Røren
+      - Mark Quamina
+      - Rune Sunde
+      - Arnt Vidar Fiskerstrand
+      - Jon Harjo
+    subs:
+      - Stein Arve Skoge
+      - Ernie Rekdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/101ec7be5cccc09fed1d5bd3a16cbaa7?page=15
     date: 1990-08-07
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b23c5811cc9d0df15bb94b81ad430ea8?page=12
+    date: 1990-08-06
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83051&underside=kamper
@@ -40,6 +85,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b23c5811cc9d0df15bb94b81ad430ea8?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-08-06, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900807-101ec7be5cccc09fed1d5bd3a16cbaa7
+    page: "16"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +111,3 @@ aliases:
   fotball-no: "99080"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900807-101ec7be5cccc09fed1d5bd3a16cbaa7
-    page: "16"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

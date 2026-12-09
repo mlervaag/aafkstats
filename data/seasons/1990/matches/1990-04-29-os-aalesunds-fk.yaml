@@ -16,10 +16,44 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 596
+referee: Ola Aarheim
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Frode Myklebust
+  - minute: 25
+    type: substitution
+    team: away
+    player: Jon Harjo
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 57
+    type: goal
+    team: home
+    player: Jonn M. Kuven
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Arnt Vidar Fiskerstrand
+      - Frank Austdal
+      - Roger Hauknes
+      - Ingolf Røren
+      - Rune Sunde
+      - Frode Myklebust
+    subs:
+      - Jon Harjo
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=0
+    date: 1990-04-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=10
     date: 1990-04-30
 providers:
   - providerId: fotball-no
@@ -44,13 +78,14 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99003"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-04-30, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19900430-fcf48771047d8e498cd8465335a140be
     page: "1"
@@ -61,5 +96,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 596
-referee: Ola Aarheim
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99003"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
