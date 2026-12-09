@@ -1,0 +1,40 @@
+# Lesing fra faksimilen av Bergens Arbeiderblad, AaFK–Varegg 16. mai 1982.
+# Bare fakta fra faktaboksen ved kampreferatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten har bare referatet, uten minutter. Bergens Arbeiderblad 18. mai, dagen etter
+# 17. mai, har en boks med mål og minutt, kort, dommer og tilskuere, men ikke bane eller lag.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/bergens-arbeiderblad-1982.yaml
+contract: nb-facsimile-readings@1
+newspaper: Bergens Arbeiderblad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Bergens Arbeiderblad er åpen for alle hos Nasjonalbiblioteket for denne årgangen. Utgave og
+  side står ved lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names: {}
+readings:
+  - matchId: 1982-05-16-aalesunds-fk-varegg-fotball-men
+    issueId: "b86e3c49f31b3fa899f303610878f9a2"
+    urn: URN:NBN:no-nb_digavis_bergensarbeiderblad_null_null_19820518_56_111_1
+    issued: 1982-05-18
+    page: 14
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 1500
+    referee: Bjørn Kronborg
+    refereeClub: Lillehammer
+    events:
+      - { minute: 21, type: penalty_goal, team: home, player: Harald Thorsen }
+      - { minute: 38, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 46, type: goal, team: home, player: Roger Holand }
+      - { minute: 49, type: goal, team: away, player: Bjørn Frantzen }
+      - { minute: 62, type: goal, team: home, player: Arild Holm }
+      - { minute: 83, type: goal, team: home, player: Arild Holm }
+      - { type: yellow_card, team: home, player: John Helge Aam }

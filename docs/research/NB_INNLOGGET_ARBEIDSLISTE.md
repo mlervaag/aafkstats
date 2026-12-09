@@ -9,15 +9,15 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
-| 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter). KFK-kampene står fra Tidens Krav og er ikke lest |
+| 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
 | 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
 | 1985 | Sunnmørsposten | 22 av 22 | |
-| 1986 | Sunnmørsposten | 21 av 22 | Namsos–AaFK 24. mai (bare resultatlista) |
+| 1986 | Sunnmørsposten | 21 av 22 | Namsos–AaFK 24. mai (bare resultatlista). Namdal Arbeiderblad og Nordtrønderen og Namdalen har kampen, men er ikke lest |
 | 1987 | Sunnmørsposten | 22 av 22 | |
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 1989 | Sunnmørsposten | 22 av 22 | |
-| 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave) |
+| 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -168,6 +168,15 @@ forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde a
 Sunnmørsposten i 1982 har en kort faktaboks under tittelen, uten laguttak. Tilskuertall
 som «ca. 2000» er ikke ført som tilskuertall, bare i lesingen.
 
+- `1982-05-16-aalesunds-fk-varegg-fotball-men`: Sunnmørsposten har bare referatet, uten
+  minutter. Bergens Arbeiderblad 18. mai, s. 14, har en boks med mål og minutt, kort, dommer og
+  tilskuere, men ikke bane eller lag. Den er lest i `bergens-arbeiderblad-1982.yaml`. Harald
+  Thorsens første mål var på straffe.
+- `1982-08-01-aalesunds-fk-hodd`: Sunnmørsposten har bare referatet, uten minutter. Tidens
+  Krav 2. august, s. 8, trykker NTBs boks fra Kråmyra med bane, tilskuere, mål med minutt, kort
+  og dommer. Den er lest i `tidens-krav-ntb-1982.yaml`. «Nils J. Skuggen» er ført som Nils
+  Skuggen, slik arkivet har ham fra 1970-tallet.
+
 - `1982-08-08-steinkjer-aalesunds-fk`: referatet sier at kampen ble spilt lørdag, altså
   7. august. Arkivet har 8. august. Datoen er ikke endret.
 - `1982-05-27-hareid-aalesunds-fk` (NM): boksen trykker pause 0–2, men målrekka har bare
@@ -253,7 +262,8 @@ andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
 - `1986-09-07-aalesunds-fk-namsos` og `1986-09-28-djerv-1919-aalesunds-fk`: arkivet lenker
   til side 11 og side 1. Referatene står på side 10 og side 11.
 - `1986-05-24-namsos-aalesunds-fk`: utgavene 26. og 27. mai har bare resultatlista, uten
-  faktaboks eller referat.
+  faktaboks eller referat. Namdal Arbeiderblad og Nordtrønderen og Namdalen 26. mai har kampen,
+  men begge er lukket hos NB og er ikke lest.
 - `1986-05-08-aalesunds-fk-hodd`: Hødds lag er ikke ført. Flø og Haugland står ikke med
   fornavn i noen boks fra 1986.
 - AaFK–Vidar 16. mai står i utgaven 20. mai. Det kom ingen avis 17. mai eller 2. pinsedag.
@@ -326,7 +336,10 @@ som i 1989.
 
 - `1990-06-10-aalesunds-fk-hamarkameratene`: avisa 11. juni var en nødutgave under en konflikt
   i 65 aviser. Den har bare resultatet i resultatlista, og utgaven 12. juni har heller ikke noe
-  om kampen. Kampen har ingen lesing.
+  om kampen. Hamar Arbeiderblad 11. juni, s. 9, har «Kampfakta» med bane, mål med minutt, begge
+  lagene, dommer og «ca. 800» tilskuere. Den er lest i `hamar-arbeiderblad-1990.yaml`. Byttene
+  står med «13 min.» og «8 min.», som kan være minuttet eller tiden innbytteren spilte, og er
+  ført uten minutt.
 - `1990-06-06-aalesunds-fk-stranda`: boksen sier 5–3 etter ekstraomganger og 3–3 (0–2) etter
   ordinær tid, så ekstraomgangene endte 2–0. Arkivet hadde 5–3 som score og 0–0 i
   ekstraomgangene fra RSSSF. Kampen er rettet til 3–3 og 2–0 i ekstraomgangene med unntakene fra
@@ -534,7 +547,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.
 2. Motstandernes lokalaviser for kamper der Sunnmørsposten ikke har referat, eller der
-   kildene er uenige. Det gjelder blant annet de to kampene fra 2002 som ikke er funnet.
+   kildene er uenige. Det gjelder blant annet de to kampene fra 2002 som ikke er funnet, og
+   Namsos–AaFK 1986, der lokalavisene er lukket. AaFK–Varegg og AaFK–Hødd 1982 og AaFK–Ham-Kam
+   1990 er lest i Bergens Arbeiderblad, Tidens Krav og Hamar Arbeiderblad.
 3. Medlemsbladet for Aalesunds fotballklubb 1950–1979, som er lagt ut hos NB. Det er
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).
