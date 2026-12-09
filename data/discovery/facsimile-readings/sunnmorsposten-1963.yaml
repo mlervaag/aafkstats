@@ -17,9 +17,9 @@
 # Arbeideravis og Tidens Krav har egne referater av dem. Der avisene er uenige om en
 # målscorer, eller der Sunnmøre Arbeideravis har minuttene, holdes målene tilbake her.
 #
-# Seks privatkamper til fra samme liste er bare lest i Sunnmørsposten: Stryn 2. påskedag,
+# Sju privatkamper til fra samme liste er bare lest i Sunnmørsposten: Stryn 2. påskedag,
 # Langevåg 28. april, Valder 9. mai, Sunnmøres juniorkretslag 12. juni, danske Horsens
-# 10. juli og Herd 3. november.
+# 10. juli, Os 27. juli og Herd 3. november.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1963.yaml
@@ -396,6 +396,23 @@ readings:
     note: >-
       Det danske 2. divisjonslaget avsluttet Norges-turneen sin her. Alle målene falt i 1. omgang.
       Referatet har ingen laguttak og intet tilskuertall.
+  - matchId: 1963-07-27-os-aalesunds-fk
+    issueId: "6ff658e131ae3973e5a47aa896cf202c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630729_81_172_1
+    issued: 1963-07-29
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Håkon Lund
+    refereeClub: Fana
+    events:
+      - { minute: 50, type: goal, team: home, player: K. Bjørø }
+      - { minute: 51, type: goal, team: home, player: Hagen }
+      - { minute: 63, type: goal, team: away, player: Rødland }
+    note: >-
+      Referatet fortsetter på s. 6. Os' mål kom etter 5 og knapt 6 minutter av 2. omgang, og
+      Rødlands i det 18. Medlemsbladet fører kampen under Tippe-cupen. Banen er ikke nevnt, og
+      referatet har intet laguttak.
   - matchId: 1963-11-03-aalesunds-fk-herd
     issueId: "b562ad2142fb9aa510f7d469dc33e378"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19631104_81_256_1

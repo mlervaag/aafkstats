@@ -7600,6 +7600,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-07-27-os-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 6ff658e131ae3973e5a47aa896cf202c
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630729_81_172_1
+        url: https://www.nb.no/items/6ff658e131ae3973e5a47aa896cf202c?page=2
+        issued: 1963-07-29
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 6ff658e131ae3973e5a47aa896cf202c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630729_81_172_1
+    url: https://www.nb.no/items/6ff658e131ae3973e5a47aa896cf202c?page=2
+    issued: 1963-07-29
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-07-29, side 3, bekrefter Os–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-08-04-aalesunds-fk-kvik
     status: ocr_correlated
     reviewMethod: ocr_api
