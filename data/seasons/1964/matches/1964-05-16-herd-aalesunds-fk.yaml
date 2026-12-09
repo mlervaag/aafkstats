@@ -1,0 +1,79 @@
+id: 1964-05-16-herd-aalesunds-fk
+date: 1964-05-16
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: herd
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1400
+referee: Bjarne Hoff
+events:
+  - minute: 27
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 76
+    type: goal
+    team: home
+    player: Olaf Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c6a478732909ef5bce6469c22f752505?page=2
+    date: 1964-05-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c6a478732909ef5bce6469c22f752505?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 19.5.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd og ÅFK spilte 1–1 i seriekampen på Aksla «pinseaften», lørdag 16. mai, og setter Herd først. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c6a478732909ef5bce6469c22f752505?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-05-19, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+    page: "48"
+    fields:
+      - status
+      - home.score
+      - away.score
+    note: Sesongoversiktens seriekamper (s. 48) fører 1–1 mot Herd som hjemmekamp. Begge byoppgjørene ble spilt på Aksla, og det andre, AaFK–Herd 27. august, sto som AaFKs hjemmekamp i terminlisten.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Herd 1—1» blant seriekampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
