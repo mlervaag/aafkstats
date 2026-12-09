@@ -1,0 +1,67 @@
+id: 1958-08-31-aalesunds-fk-dahle
+date: 1958-08-31
+dateConfidence: exact
+kickoff: 16:15
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: dahle
+  score: 1
+  halfTimeScore: null
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannessen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b50220b842ddec6053169226712b3af1?page=1
+    date: 1958-09-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b470db46b26634e846f4f9403f278d4?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 30.8.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for landsdelsseriekampen Aa.F.K.–Dahle sier «Søndag 31. august kl. 16,15» på Aksla stadion. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b50220b842ddec6053169226712b3af1?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 1.9.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–1 over Dahle i landsdelsseriekampen på Aksla stadion, men har ingen dag og ingen målscorere. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b50220b842ddec6053169226712b3af1?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-09-01, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 14) fører «ÅFK—Dahle 2—1» blant høstkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

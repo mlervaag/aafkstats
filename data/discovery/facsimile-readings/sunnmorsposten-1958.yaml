@@ -1,0 +1,137 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1958.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1958 har ingen faktaboks. Resultat, målscorere og dommer står i løpende
+# tekst, og minuttet står bare ved noen av målene. Et mål «to minutter før pause» føres som
+# minutt 43, «5 minutter før pause» som 40, «etter en halv time» som 30 og «12 minutter»
+# etter pause som 57. Referatene gir ikke laguttak.
+#
+# Kampene er sju av de åtte seriekampene fra 1958 som manglet i landsdelsserien 1957/58 og
+# 1958/59 (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1958-05-15-hodd-aalesunds-fk
+    issueId: "c0f5fe5576f852fb0945305fa2593cb2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580516_76_111_1
+    issued: 1958-05-16
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away, player: Arne Finsnes }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Pausen er ikke trykt, men målet kom omtrent
+      midt i 1. omgang. Finsnes headet inn returen etter at Jan Larsen skjøt i stanga.
+  - matchId: 1958-05-18-spjelkavik-aalesunds-fk
+    issueId: "f105aaa718b018a2652a86d99687e16e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580519_76_112_1
+    issued: 1958-05-19
+    page: 2
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    referee: Olav Bigseth
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away, player: Kjell Iversen }
+      - { type: goal, team: away, player: Arne Finsnes }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Banen er trykt «Spjelkavik-banen» og finnes
+      ikke i arkivet. Iversens mål var det eneste i 1. omgang, og Finsnes scoret i 2. omgang.
+  - matchId: 1958-08-03-aalesunds-fk-hodd
+    issueId: "90ff08634d90f8641a4c7b8eedf71e16"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580804_76_177_1
+    issued: 1958-08-04
+    page: 7
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 4 }
+    venue: Aksla stadion
+    attendance: 150
+    referee: Olav Bigseth
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away, player: Ove Ringstad }
+      - { type: goal, team: away, player: Magnar Vik }
+      - { type: goal, team: away, player: Leif Dimmen }
+      - { type: goal, team: away, player: Øivind Ertresvåg }
+      - { type: goal, team: away, player: Magnar Vik }
+    note: >-
+      Ingen laguttak i referatet. Hødd scoret fire mål i 1. omgang, først Ringstad. De tre andre
+      står i den rekkefølgen referatet nevner dem, som ikke trenger å være rekkefølgen de kom i.
+      Vik scoret det eneste målet etter pause.
+  - matchId: 1958-08-17-kfk-aalesunds-fk
+    issueId: "6d15c10fa1c9fedc370819ea9d70243d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580818_76_189_1
+    issued: 1958-08-18
+    page: 2
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Gressbanen
+    referee: Karl Kristiansen
+    refereeClub: Braatt
+    events: []
+    note: Ingen laguttak eller tilskuertall i referatet.
+  - matchId: 1958-08-24-aalesunds-fk-langevag
+    issueId: "e953afbaa2a9735f6028e282b03a4cb0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580825_76_195_1
+    issued: 1958-08-25
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla Stadion
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { minute: 30, type: goal, team: home, player: Tori Fladmark }
+      - { type: goal, team: home, player: Johan Pedersen }
+      - { type: goal, team: home, player: Sverre Strømsheim }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Pausen er ikke trykt, men Pedersen scoret på
+      frispark fra 18 meter før pause, og Strømsheim i 2. omgang.
+  - matchId: 1958-08-31-aalesunds-fk-dahle
+    issueId: "b50220b842ddec6053169226712b3af1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580901_76_201_1
+    issued: 1958-09-01
+    page: 2
+    printed: { home: 2, away: 1 }
+    venue: Aksla stadion
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ingen målscorere og ikke rekkefølgen på målene.
+    note: >-
+      Ingen laguttak, tilskuertall eller pause i referatet. Dagen og avsparket kl. 16.15 står i
+      annonsen i SMP lørdag 30.8.1958 s. 3. Et utligningsmål for Dahle like før slutt ble
+      annullert.
+  - matchId: 1958-09-28-clausenengen-aalesunds-fk
+    issueId: "d1550a5335b59f3f66d4c2eb514200b8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580929_76_225_1
+    issued: 1958-09-29
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    referee: Karl Kristiansen
+    refereeClub: Braatt
+    events:
+      - { type: goal, team: away, player: Mindor Sunde }
+      - { minute: 34, type: goal, team: home, player: Jan Gimnes }
+      - { minute: 43, type: goal, team: away, player: Arne Finsnes }
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Banen er ikke nevnt. Sunde headet inn
+      ÅFKs første mål noen minutter etter en sjanse i 12. minutt. Ingen mål etter pause.
