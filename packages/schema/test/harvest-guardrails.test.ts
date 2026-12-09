@@ -8,7 +8,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { loadHarvestExceptions } from "../src/cli/historical-harvest-check.js";
+import { checksSinceHarvest, loadHarvestExceptions } from "../src/cli/historical-harvest-check.js";
 import {
   appendToExceptionArchive,
   parsePreservationExceptions,
@@ -634,6 +634,72 @@ describe("Batch-sjekken leser unntakene slik bevaringskontrollen gjør", () => {
   it("leser HEAD fra arbeidstreet når sjekken kjøres lokalt", async () => {
     const exceptions = await loadHarvestExceptions(base, "working-tree", dir);
     expect(exceptions.map((ex) => ex.id)).toEqual(["lauritz-giske"]);
+  });
+});
+
+describe("Batch-sjekken etter push ser bakover fra høstingen", () => {
+  // Tre commits på main, slik det går til: batchen høstes, et unntak godkjennes i en egen
+  // PR, og endringen som bruker det, flytter det til arkivfila med --consume. Etter push
+  // sjekker CI batchen mot revisjonen den ble høstet fra, og da står unntaket verken der
+  // eller i unntaksfila. Fra #327 til denne rettelsen ble main rød av det.
+  const unntak = (id: string) =>
+    `  - entity: match\n    id: ${id}\n    path: referee\n    change: mutate\n    reason: Dommeren var feil skrevet i kilden.\n`;
+  let dir: string;
+  let hosting: string;
+  let godkjent: string;
+  let brukt: string;
+
+  beforeAll(() => {
+    dir = mkdtempSync(join(tmpdir(), "aafk-harvest-push-"));
+    const tomConfig = join(dir, "tom.gitconfig");
+    writeFileSync(tomConfig, "");
+    const git = (...args: string[]) =>
+      execFileSync("git", ["-c", "user.name=Test", "-c", "user.email=test@example.invalid", ...args], {
+        cwd: dir,
+        env: { ...process.env, GIT_CONFIG_GLOBAL: tomConfig, GIT_CONFIG_NOSYSTEM: "1" },
+        encoding: "utf8",
+      }).trim();
+    const commit = (message: string) => {
+      git("add", "data");
+      git("commit", "-q", "-m", message);
+      return git("rev-parse", "HEAD");
+    };
+    git("init", "-q");
+    mkdirSync(join(dir, "data"));
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), "exceptions: []\n");
+    hosting = commit("høsting");
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), `exceptions:\n${unntak("2017-05-06-molde-fk-aalesunds-fk")}`);
+    godkjent = commit("unntak");
+    writeFileSync(join(dir, "data", "preservation-exceptions.yaml"), "exceptions: []\n");
+    writeFileSync(
+      join(dir, "data", "preservation-exceptions-archive.yaml"),
+      `exceptions:\n${unntak("2017-05-06-molde-fk-aalesunds-fk")}`,
+    );
+    brukt = commit("endring");
+  });
+
+  afterAll(() => rmSync(dir, { recursive: true, force: true }));
+
+  it("godtar et unntak som er godkjent og brukt etter høstingen", async () => {
+    const exceptions = await loadHarvestExceptions(hosting, brukt, dir, { sinceHarvest: true });
+    expect(exceptions.map((ex) => ex.id)).toEqual(["2017-05-06-molde-fk-aalesunds-fk"]);
+  });
+
+  it("godtar også et unntak som er godkjent, men ennå ikke brukt", async () => {
+    const exceptions = await loadHarvestExceptions(hosting, godkjent, dir, { sinceHarvest: true });
+    expect(exceptions.map((ex) => ex.id)).toEqual(["2017-05-06-molde-fk-aalesunds-fk"]);
+  });
+
+  it("leser bare BASE når sjekken avgjør en ny endring", async () => {
+    expect(await loadHarvestExceptions(hosting, brukt, dir)).toEqual([]);
+    const pr = await loadHarvestExceptions(godkjent, brukt, dir);
+    expect(pr.map((ex) => ex.id)).toEqual(["2017-05-06-molde-fk-aalesunds-fk"]);
+  });
+
+  it("ser bakover bare når --base mangler og batchen har en høsterevisjon", () => {
+    expect(checksSinceHarvest({}, hosting)).toBe(true);
+    expect(checksSinceHarvest({ base: "origin/main" }, hosting)).toBe(false);
+    expect(checksSinceHarvest({}, undefined)).toBe(false);
   });
 });
 

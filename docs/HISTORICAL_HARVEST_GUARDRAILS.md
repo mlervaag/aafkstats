@@ -225,9 +225,11 @@ Godkjenningen ligger i BASE. Endringen som bruker unntaket, kan derfor ta det ut
 pnpm data:historical-preservation -- --base origin/main --consume
 ```
 
-Kommandoen kjører kontrollen, og går den gjennom, flytter den unntakene endringen brukte, til `data/preservation-exceptions-archive.yaml`. Vernet leser ikke arkivfila. Den finnes fordi begrunnelsene sier hvorfor en verdi ble endret.
+Kommandoen kjører kontrollen, og går den gjennom, flytter den unntakene endringen brukte, til `data/preservation-exceptions-archive.yaml`. Vernet leser ikke arkivfila når det avgjør en ny endring. Den finnes fordi begrunnelsene sier hvorfor en verdi ble endret.
 
-Batch-sjekken (`pnpm data:historical-harvest:check`) leser unntakene på samme måte: bare det som sto i BASE, gjelder. Den kjører når en PR endrer en fil i `data/harvests/`, for eksempel når en kamp-id i en batch byttes ut. Fram til desember 2026 leste den bare HEAD. Da godtok den ikke unntak som endringen hadde brukt og flyttet, og den godtok unntak som ble lagt inn i samme endring.
+Batch-sjekken (`pnpm data:historical-harvest:check`) leser unntakene på samme måte når den får `--base`: bare det som sto i BASE, gjelder. Slik kjører den når en PR endrer en fil i `data/harvests/`, for eksempel når en kamp-id i en batch byttes ut. Fram til desember 2026 leste den bare HEAD. Da godtok den ikke unntak som endringen hadde brukt og flyttet, og den godtok unntak som ble lagt inn i samme endring.
+
+Etter hver push til main kjører CI batch-sjekken for alle batchene uten `--base`. Da sammenlignes hver batch med revisjonen den ble høstet fra (`baseRevision`), og spennet dekker alt som er slått sammen siden. Her gjelder også unntakene i arkivfila og de som venter i unntaksfila, for hvert av dem kom inn i en egen PR og ble godkjent der. Fra #327 til rettelsen i desember 2026 leste sjekken ikke arkivfila, og main ble rød etter hver godkjent endring som en eldre batch berører. PR-sjekkene var grønne hele tiden, så det ble ikke oppdaget før evalueringen 9. desember.
 
 Før desember 2026 ble unntakene stående etter bruk. Da lå det 318 unntak i fila, alle brukt, og hvert av dem ville godkjent en ny endring på samme sti uten at noen hadde sett på den. `data/preservation-exceptions.yaml` skal være tom når ingen endring venter.
 
