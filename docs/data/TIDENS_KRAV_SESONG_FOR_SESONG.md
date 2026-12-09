@@ -530,6 +530,35 @@ Nasjonalbiblioteket.
   andre står ett mål uten målscorer i referatet, så målene er holdt tilbake.
   Ingen av referatene har laguttak.
 
+## Direkte kildekoblinger for 1956 og 1957
+
+Tolv rader i medlemsbladene er knyttet til eksisterende landsdelsseriekamper.
+Sesonghalvdel, motstander, resultat og hjemme/borte er avstemt mot kampfilene
+og de dokumenterte faksimilelesingene i Tidens Krav for 1956 og Sunnmørsposten
+for 1957.
+
+| Medlemsblad, side og rad | Kamp | Resultat |
+|---|---|---|
+| 1965, s. 14, rad 20 (1956) | 19.08.1956 AaFK–Braatt | 2–2 |
+| 1965, s. 14, rad 22 (1956) | 02.09.1956 AaFK–Framtid | 4–0 |
+| 1965, s. 14, rad 23 (1956) | 09.09.1956 Molde–AaFK | 3–2 |
+| 1965, s. 14, rad 24 (1956) | 23.09.1956 AaFK–KFK | 2–2 |
+| 1965, s. 14, rad 25 (1956) | 07.10.1956 AaFK–Rollon | 4–1 |
+| 1965, s. 14, rad 26 (1956) | 14.10.1956 Braatt–AaFK | 2–0 |
+| 1965, s. 14, rad 27 (1956) | 30.09.1956 Langevåg–AaFK | 1–2 |
+| 1957, s. 44, rad 17 | 19.05.1957 AaFK–Molde | 1–3 |
+| 1957, s. 44, rad 18 | 26.05.1957 KFK–AaFK | 2–0 |
+| 1957, s. 44, rad 19 | 02.06.1957 AaFK–Langevåg | 2–2 |
+| 1957, s. 44, rad 21 | 11.08.1957 Langevåg–AaFK | 2–0 |
+| 1957, s. 44, rad 25 | 08.09.1957 AaFK–Spjelkavik | 1–0 |
+
+KFK vant 2–0 både i Kristiansund i mai og i Ålesund i juli 1957. Rad 18
+står under vårsesongen 1956/57 og fører KFK hjemme. Rad 20 står under
+høstsesongen 1957/58 og er allerede koblet til julikampen. Rad 17, 21 og 25
+hadde fra før en kobling gjennom 1965-bladets rader i samme resultatgruppe.
+1957-bladets rad 25 stemmer med Sunnmørsposten om at AaFK var hjemmelaget
+mot Spjelkavik. 1965-bladets opplysning om bortekamp er bevart på den raden.
+
 ## Der Tidens Krav sier noe annet enn arkivet
 
 Datoavvikene fra første runde er rettet. Avvikene fra høsten 1948 og 1977 og
