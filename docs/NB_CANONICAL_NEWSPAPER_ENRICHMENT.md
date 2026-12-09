@@ -178,7 +178,9 @@ spillerbørsen og motstanderens i boksen:
   resultater og tabeller. Dagsordet står i ingressen, i bildeteksten eller i referatet, ikke
   i boksen. Boksene fra Ørsta er på nynorsk. I NM gir boksen sluttresultatet etter
   ekstraomgangene, og målrekka viser med minutt over 90 hvordan målene fordelte seg. Et mål
-  uten minutt («1–11 Klausen») gjør at hendelsene ikke føres.
+  uten minutt («1–11 Klausen») gjør at hendelsene ikke føres. Lagene er lest i andre aviser:
+  Adresseavisen trykker begge lagene for kampene mot lag fra Trøndelag og Sunndal, og
+  lokalavisene trykker laget til sin egen klubb.
 - 1995: boksen heter «fakta» og gir resultat med pause, bane, tilskuere, målrekka med stilling
   og minutt, dommer med klubb og kortene. AaFKs lag står i spillerbørsen («AaFK-børsen»,
   «Poengbørs AaFK» eller «Spillerbørs AaFK»), med innbytteren i parentes under spilleren han

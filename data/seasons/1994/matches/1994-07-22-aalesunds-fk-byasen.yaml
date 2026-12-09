@@ -32,9 +32,47 @@ events:
     type: goal
     team: away
     player: Arve Svorkmo
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Jan Erik Halkjelsvik
+      - Christian Busæt
+      - Arnt Vidar Fiskerstrand
+      - Bjarte Skuseth
+      - Jan Ove Lange
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Terje Halvorsen
+      - Kai Birger Myrold
+  away:
+    formation: 4-5-1
+    starters:
+      - Espen Juel
+      - Malvin Husby
+      - Jørn Stave
+      - Kjetil Eggan
+      - Knut Kløvvik
+      - Tom Erik Sørum
+      - Rune Ydstie
+      - Dag Christian Sørum
+      - Jan Terje Heimstad
+      - Børt Erik Fuglem
+      - Arve Svorkmo
+    subs:
+      - Jens P. Gresseth
+      - Arild Brovold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/24d0f4aec755de99e9ac007132f4824c?page=18
+    date: 1994-07-23
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/bc567cc3f4de51349ace9f6c7519be3f?page=18
     date: 1994-07-23
 providers:
   - providerId: rsssf
@@ -62,6 +100,14 @@ providers:
       - externalReports
       - date
     note: Lest i faksimile av Sunnmørsposten 1994-07-23, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc567cc3f4de51349ace9f6c7519be3f?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-07-23, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

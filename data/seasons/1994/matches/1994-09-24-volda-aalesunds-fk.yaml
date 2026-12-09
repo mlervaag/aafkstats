@@ -69,10 +69,30 @@ events:
   - type: goal
     team: away
     player: Kai Birger Myrold
+lineups:
+  home:
+    starters:
+      - T. Sørheim
+      - T. Sundgot
+      - S. Gjersdal
+      - H. Nydal
+      - K. Haddal
+      - J. Folkestad
+      - V. Egset
+      - B. Christensen
+      - B. O. Vassbotn
+      - R. Rotevatn
+      - B. R. Rønnestad
+    subs:
+      - Ø. Halkjelsvik
+      - A. Driveklepp
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/921d38361cc63bf755058fad23c18714?page=14
     date: 1994-09-26
+  - publisher: Møre
+    url: https://www.nb.no/items/e055f29adae103e5ff5109520fb88ee7?page=4
+    date: 1994-09-27
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -103,6 +123,13 @@ providers:
       - venueId
       - events
     note: Lest i faksimile av Sunnmørsposten 1994-09-26, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e055f29adae103e5ff5109520fb88ee7?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Møre 1994-09-27, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

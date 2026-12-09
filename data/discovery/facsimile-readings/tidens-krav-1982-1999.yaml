@@ -5,7 +5,8 @@
 # (bare Aalesunds målscorere), og av assistenten fra utsnitt av faksimilen. Det som står
 # her, er lesingen fra faksimilen. Der Jev ikke navnga de samme målscorerne for Aalesund
 # som boksen, står `eventsWithheld`, og mål og kort føres ikke i kampfila.
-# Ingen lesing er kontrollert av et menneske.
+# Ingen lesing er kontrollert av et menneske. Boksen fra 18. juli 1994 er lagt til senere,
+# for laget til Clausenengen, og er bare lest av assistenten fra faksimilen.
 #
 # Tidens Krav trykker laget til klubben fra Nordmøre, ikke Aalesunds. «(Navn i 20 min.)»
 # betyr at innbytteren spilte 20 minutter, og føres uten minutt. «(Navn 34. min.)» er
@@ -35,6 +36,12 @@ names:
   Glen Hartmann: Glenn Hartmann
   Roy M. Sunde: Roy Magne Sunde
   Ole Johnny Ødegård: Ole Johnny Ødegaard
+  # Boksen 18. juli 1994 skriver «Clausen» første gang og «Klausen» to ganger etter.
+  Kristian Clausen: Kristian Klausen
+  Arnt Ove Fiskestrand: Arnt Vidar Fiskerstrand
+  Bjarte Skuset: Bjarte Skuseth
+  # Laget i samme boks har «Tryge», kortlista «Trygve». Boksen i 1998 har også «Trygve».
+  Jan Tryge Pedersen: Jan Trygve Pedersen
 readings:
   - matchId: 1982-05-31-kfk-aalesunds-fk
     issueId: "d2d901c7d41ef04ab1c465f57f95d423"
@@ -281,6 +288,50 @@ readings:
     note: >-
       Boksen skriver «500 betalende tilskuere». Laget til Surnadal er trykt med ti navn
       og er ikke ført.
+  - matchId: 1994-07-17-clausenengen-aalesunds-fk
+    issueId: "d20da660ad3417a34d2edbfe7e6c4a9e"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19940718_85_162_1
+    issued: 1994-07-18
+    page: 10
+    printed: { home: 0, away: 7 }
+    halfTime: { home: 0, away: 2 }
+    venue: Atlanten stadion
+    attendance: 200
+    referee: Stig Rune Krokdal
+    refereeClub: Melhus
+    events:
+      - { minute: 1, type: goal, team: away, player: Kristian Clausen }
+      - { minute: 19, type: goal, team: away, player: Arnt Ove Fiskestrand }
+      - { minute: 55, type: penalty_goal, team: away, player: Bjarte Skuset }
+      - { minute: 60, type: goal, team: away, player: Jan Ove Lange }
+      - { minute: 65, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 66, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 75, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Heiki Bakken }
+      - { type: yellow_card, team: home, player: Ludvik Lien }
+      - { type: yellow_card, team: home, player: Christian Michelsen }
+      - { type: yellow_card, team: home, player: Jan Trygve Pedersen }
+      - { type: red_card, team: home, player: Heiki Bakken }
+    lineups:
+      - team: home
+        starters:
+          - Terje Sjøasæther
+          - Kennet Olsen
+          - Heiki Bakken
+          - Meier Brevik
+          - Jan Tryge Pedersen
+          - Trond Andersen
+          - Kjetil Andersen
+          - Bjørn Enaasen
+          - Ludvik Lien
+          - Ole Gunnar Solskjær
+          - Christian Michelsen
+        substitutes:
+          - { player: Per Terje Naalsund, replaced: Bjørn Enaasen }
+          - { player: Terje Hermundsli, replaced: Ludvik Lien }
+    note: >-
+      Byttene er trykt «i 23 min.» og «i 15 min.», altså tida på banen, og er ført uten
+      minutt. Boksen etter 8-3 på Kråmyra 1. mai har ti navn i laget og er ikke ført.
   - matchId: 1998-05-13-aalesunds-fk-clausenengen
     issueId: "0e3b9b42f934b9e28551df485b396854"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19980514_89_109_1

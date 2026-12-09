@@ -52,9 +52,46 @@ events:
     type: goal
     team: home
     player: Kristian Klausen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Jan Ove Lange
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Rolf Solnørdal
+      - Arnt Vidar Fiskerstrand
+      - Bjarte Skuseth
+      - Kai Birger Myrold
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Terje Halvorsen
+  away:
+    formation: 4-5-1
+    starters:
+      - Clas Andre Guttulsrud
+      - Ståle Våg
+      - Terje Mogseth
+      - Lars Vattengård
+      - Knut A. Bakke
+      - Jan S. Berg
+      - Arnt J. Thanem
+      - Hugo Staveli
+      - Jon B. Ustad
+      - Vegard Heggem
+      - Einar Stenshaug
+    subs:
+      - Raymond Gimse
+      - Brage Meistad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6eff08783e1a15fd2c6e6f9cc953f3ec?page=16
+    date: 1994-05-30
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/ae53e62a7832d262b2d54d28b4bbd2ff?page=13
     date: 1994-05-30
 providers:
   - providerId: rsssf
@@ -81,6 +118,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-05-30, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae53e62a7832d262b2d54d28b4bbd2ff?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-05-30, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

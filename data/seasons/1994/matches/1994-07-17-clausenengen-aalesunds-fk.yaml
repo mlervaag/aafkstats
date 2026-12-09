@@ -48,9 +48,29 @@ events:
     type: goal
     team: away
     player: Kristian Klausen
+lineups:
+  home:
+    starters:
+      - Terje Sjøasæther
+      - Kennet Olsen
+      - Heiki Bakken
+      - Meier Brevik
+      - Jan Trygve Pedersen
+      - Trond Andersen
+      - Kjetil Andersen
+      - Bjørn Enaasen
+      - Ludvik Lien
+      - Ole Gunnar Solskjær
+      - Christian Michelsen
+    subs:
+      - Per Terje Naalsund
+      - Terje Hermundsli
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a4738e3be08ad691d66776288cf046b3?page=14
+    date: 1994-07-18
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/d20da660ad3417a34d2edbfe7e6c4a9e?page=9
     date: 1994-07-18
 providers:
   - providerId: rsssf
@@ -77,6 +97,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-07-18, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d20da660ad3417a34d2edbfe7e6c4a9e?page=9
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1994-07-18, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

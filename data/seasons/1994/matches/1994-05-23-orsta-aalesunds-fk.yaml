@@ -35,10 +35,30 @@ events:
     type: goal
     team: away
     player: Bjarte Skuseth
+lineups:
+  home:
+    starters:
+      - Sindre Halkjelsvik
+      - Svein Åge Tømmerbakk
+      - Bjarne Austrheim
+      - Stig Osdal
+      - Arve Halkjelsvik
+      - Richard Olsen
+      - Jetmund Vartdal
+      - Jan Magne Leira
+      - Svein Erik Grevsnes
+      - Jan Petter Simonnes
+      - Frode Digernes
+    subs:
+      - Rolf Fiksdal
+      - Frode Tømmerbakk
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2b30ee610708dc2239dc28e2f160a87a?page=19
     date: 1994-05-24
+  - publisher: Møre-Nytt
+    url: https://www.nb.no/items/26890b057639f9b6666146e3a6fe0730?page=5
+    date: 1994-05-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -63,6 +83,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-05-24, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/26890b057639f9b6666146e3a6fe0730?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Møre-Nytt 1994-05-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

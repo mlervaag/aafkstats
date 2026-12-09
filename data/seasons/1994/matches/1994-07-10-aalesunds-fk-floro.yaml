@@ -44,9 +44,29 @@ events:
     type: goal
     team: home
     player: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Bjørn Henrik Knapstad
+      - Stig Strømsøy
+      - Frode Byttingsvik
+      - Jan Hallstensen
+      - Per Øyvind Helle
+      - Frode Nybø
+      - Dag Rune Nygård
+      - Terje Rognsøy
+      - Halvor Lidal
+      - Edvin Førde
+      - Steinar Hopen
+    subs:
+      - Hans Erik Hansen
+      - Frank Ove Giil
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14
+    date: 1994-07-11
+  - publisher: Firda
+    url: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13
     date: 1994-07-11
 providers:
   - providerId: rsssf
@@ -73,9 +93,40 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-07-11, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Firda 1994-07-11, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 450
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: "Firda: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: events
+    values:
+      - value: 12 Erling Ytterland (h), 35 Erling Ytterland (h), 48 Brian Strømsholm (h), 60 Halvor Lidal (b), 63 Jan Ove Lange (h), 65 Erling Ytterland (h)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14
+      - value: 12 Erling Ytterland (h), 34 Erling Ytterland (h), 48 Jan Ove Lange (h), 61 Steinar Hopen (b), 62 Brian Strømsholm (h), 65 Erling Ytterland (h)
+        providerId: nasjonalbiblioteket
+        note: "Firda: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1994-second5-1994-07-10-aalesunds-fk-floro
