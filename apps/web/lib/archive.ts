@@ -530,6 +530,7 @@ const regionalTournaments = new Set([
   "sunnmorscupen",
   "sommercupen",
   "langevag-jubileumsturnering",
+  "vikingkameratenes-jubileumsturnering",
 ]);
 
 function competitionPriority(s: SeasonSummary): number {
