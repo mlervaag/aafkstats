@@ -16,7 +16,48 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 565
+referee: Svein Haugom
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Jørn Sætervik
+  - minute: 25
+    type: goal
+    team: home
+    player: Fredrik Thorsen
+  - minute: 70
+    type: goal
+    team: home
+    player: Jan Erik Stenersen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Amund Skiri
+  - minute: 90
+    type: goal
+    team: away
+    player: Johnny Vattøy
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Christian Busæt
+      - Roy Magne Sunde
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Kenneth Ove Sunde
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
+      - Pål Stadsnes
+    subs:
+      - Johnny Vattøy
+      - Erik Birkevold
+      - Kristian Klausen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c91170e8d901956291228d114aae731f?page=15
@@ -42,12 +83,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-06-08-runar-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c91170e8d901956291228d114aae731f?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1997-06-09, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970609-c91170e8d901956291228d114aae731f
     page: "16"
@@ -57,4 +100,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 565
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-06-08-runar-aalesunds-fk
+manual: []

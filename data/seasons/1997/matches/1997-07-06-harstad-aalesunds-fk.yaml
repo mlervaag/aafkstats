@@ -16,7 +16,43 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 400
+referee: Trond Magne Hansen
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Bjørn Tore Hansen
+  - minute: 38
+    type: goal
+    team: home
+    player: Kjell Arne Eriksen
+  - minute: 78
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 80
+    type: substitution
+    team: away
+    player: Kai Birger Myrold
+    playerOff: Dag Petter Breivik
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Glenn Hartmann
+      - Sture Fladmark
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
+      - Erling Ytterland
+    subs:
+      - Johnny Vattøy
+      - Kai Birger Myrold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9a593fab267aec8d5445b5089411d63d?page=14
@@ -42,12 +78,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-07-06-harstad-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a593fab267aec8d5445b5089411d63d?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1997-07-07, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970707-9a593fab267aec8d5445b5089411d63d
     page: "15"
@@ -57,4 +95,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 400
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-07-06-harstad-aalesunds-fk
+manual: []

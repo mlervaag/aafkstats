@@ -15,8 +15,48 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: bryne-stadion
 neutralVenue: false
-events: []
+attendance: 754
+referee: Håkon Bondal
+events:
+  - minute: 65
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 69
+    type: substitution
+    team: away
+    player: Dag Petter Breivik
+    playerOff: Ole Hermann Gjerskaug
+  - minute: 86
+    type: substitution
+    team: away
+    player: Petter Hagen
+    playerOff: Pål Stadsnes
+  - minute: 88
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Johnny Vattøy
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Johnny Vattøy
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Pål Stadsnes
+      - Erling Ytterland
+      - Ole Hermann Gjerskaug
+    subs:
+      - Kenneth Ove Sunde
+      - Petter Hagen
+      - Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/34a0c6540a9f00b6f62ca00a150b2848?page=16
@@ -42,12 +82,15 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-08-17-bryne-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/34a0c6540a9f00b6f62ca00a150b2848?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - attendance
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1997-08-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970818-34a0c6540a9f00b6f62ca00a150b2848
     page: "17"
@@ -57,4 +100,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-referee: Håkon Bondal
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-08-17-bryne-aalesunds-fk
+manual: []

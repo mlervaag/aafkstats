@@ -24,6 +24,23 @@ events:
     type: goal
     team: home
     player: Thomas Pereira
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Dag Petter Breivik
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Kenneth Ove Sunde
+      - Kristian Klausen
+      - Bjørn Tore Hansen
+    subs:
+      - Erik Birkevold
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e546051cadec9bade890309a951ef97a?page=18
@@ -61,6 +78,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Moss Avis 1997-05-09, side 24, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e546051cadec9bade890309a951ef97a?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1997-05-09, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970509-e546051cadec9bade890309a951ef97a
     page: "19"
