@@ -60,9 +60,11 @@ describe("Avisartikler i webarkivet", () => {
     // Tidens Krav, fire i Oppland Arbeiderblad og sju i fem andre aviser.
     // De åpne avisene 1917–1947 ga 36 nye artikler, der 19 kamper manglet en artikkel.
     // Fire NM-kamper fra 1930–1931 kom til med hvert sitt kampreferat.
-    // Tre privatkamper fra juli 1964 kom til med hvert sitt kampreferat.
-    expect(articles).toHaveLength(1541);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1346);
+    // Tre privatkamper fra juli 1964 kom til med hvert sitt kampreferat. AaFK–Stabæk og
+    // AaFK–Skeid 1971 kom til med referatene i Arbeiderbladet, og Stabæk-kampen også med
+    // referatet i Asker og Bærums Budstikke.
+    expect(articles).toHaveLength(1544);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1348);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

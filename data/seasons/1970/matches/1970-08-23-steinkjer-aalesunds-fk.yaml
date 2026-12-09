@@ -14,6 +14,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: guldbergaunet-stadion
 neutralVenue: false
 referee: Odd Løseth
 events: []
@@ -62,6 +63,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Arbeiderbladet 1970-08-24, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3b781e6e6084d7cf260cc6cab75be7f6?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1970-08-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

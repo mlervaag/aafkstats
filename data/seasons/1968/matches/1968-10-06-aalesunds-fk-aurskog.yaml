@@ -18,7 +18,13 @@ venueId: aksla-stadion
 neutralVenue: false
 attendance: 1500
 referee: Per Isdahl
-events: []
+events:
+  - type: goal
+    team: home
+    player: Kjell Havnevik
+  - type: goal
+    team: home
+    player: Per Skotte
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
@@ -67,6 +73,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Arbeiderbladet 1968-10-07, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a17979806de251e99b0ab19f3405dbad?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-10-07, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts:

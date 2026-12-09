@@ -18,7 +18,14 @@ venueId: aksla-stadion
 neutralVenue: false
 attendance: 3200
 referee: Asbjørn Talsethagen
-events: []
+events:
+  - minute: 49
+    type: goal
+    team: away
+    player: Nilsen
+  - type: penalty_goal
+    team: home
+    player: Leif Bugge Aarøe
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f38f1e49e620574fcaffdc09945da821?page=2
@@ -51,6 +58,12 @@ providers:
       - venueId
       - attendance
       - referee
+    note: Lest i faksimile av Sunnmørsposten 1968-06-10, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f38f1e49e620574fcaffdc09945da821?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 1968-06-10, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
