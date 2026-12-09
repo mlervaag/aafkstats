@@ -10,13 +10,59 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: haugar
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Tor Sunde
+events:
+  - minute: 32
+    type: goal
+    team: away
+    player: Frode Sandvik
+  - minute: 46
+    type: substitution
+    team: home
+    player: Tor Ola Pracy
+    playerOff: Bjarte Skuseth
+  - minute: 52
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 57
+    type: goal
+    team: home
+    player: Kai Birger Myrold
+  - minute: 62
+    type: substitution
+    team: home
+    player: Jon Harjo
+    playerOff: Frode Myklebust
+  - minute: 64
+    type: goal
+    team: home
+    player: Kai Birger Myrold
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Erik Fosse
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Kai Birger Myrold
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+      - Frode Myklebust
+    subs:
+      - Tor Ola Pracy
+      - Jon Harjo
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5182d3581d1ce171efcad31149ff2062?page=14
@@ -40,6 +86,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5182d3581d1ce171efcad31149ff2062?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1991-09-02, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19910902-5182d3581d1ce171efcad31149ff2062
+    page: "15"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +111,3 @@ aliases:
   fotball-no: "99097"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19910902-5182d3581d1ce171efcad31149ff2062
-    page: "15"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
