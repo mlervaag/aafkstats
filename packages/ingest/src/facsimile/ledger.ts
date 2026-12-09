@@ -23,6 +23,27 @@ const firstHalf = (event: FacsimileLedgerReading["events"][number]) => event.min
 
 const goalsOf = (reading: FacsimileLedgerReading) => reading.events.filter((event) => GOALS.has(event.type));
 
+type ScoredMatch = {
+  home: { score: number | null };
+  away: { score: number | null };
+  extraTime?: { home: number | null; away: number | null };
+};
+
+/**
+ * Avviket mellom resultatet avisa trykker og resultatet arkivet har, eller null når de stemmer.
+ *
+ * Avisa trykker sluttresultatet. Arkivet fører stillingen etter ordinær tid i `score` og målene
+ * i ekstraomgangene i `extraTime`, så det er summen som skal sammenlignes. Ellers ville en
+ * cupkamp som er ført riktig, med 3–3 og 2–0 i ekstraomgangene, se ut som et avvik mot 5–3.
+ */
+export function printedScoreMismatch(reading: Pick<FacsimileLedgerReading, "printed">, match: ScoredMatch): string | null {
+  const home = match.home.score === null ? null : match.home.score + (match.extraTime?.home ?? 0);
+  const away = match.away.score === null ? null : match.away.score + (match.extraTime?.away ?? 0);
+  if (home === reading.printed.home && away === reading.printed.away) return null;
+  const after = match.extraTime ? " etter ekstraomganger" : "";
+  return `arkivet har ${home}-${away}${after}, avisa ${reading.printed.home}-${reading.printed.away}`;
+}
+
 /** Har hvert mål et minutt? Uten det kan ikke hendelsene føres. */
 export function goalsHaveMinutes(reading: FacsimileLedgerReading): boolean {
   return goalsOf(reading).every((event) => event.minute !== undefined);

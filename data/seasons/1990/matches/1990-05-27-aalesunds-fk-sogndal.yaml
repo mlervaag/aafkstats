@@ -10,16 +10,73 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: sogndal
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1800
+referee: Terje Singsaas
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Lasse Opseth
+  - minute: 17
+    type: goal
+    team: home
+    player: Frank Austdal
+  - minute: 39
+    type: goal
+    team: away
+    player: Trond Helgesen
+  - minute: 65
+    type: penalty_goal
+    team: home
+    player: Rune Sunde
+  - minute: 69
+    type: penalty_goal
+    team: away
+    player: Asle Hillestad
+  - minute: 71
+    type: substitution
+    team: home
+    player: Terje Johnsen
+    playerOff: Ingolf Røren
+  - minute: 78
+    type: substitution
+    team: home
+    player: Thomas Mala
+    playerOff: Frank Austdal
+  - minute: 89
+    type: penalty_goal
+    team: away
+    player: Asle Hillestad
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Helge Bortne
+      - Arnt Vidar Fiskerstrand
+      - Jon Harjo
+      - Frank Austdal
+      - Mark Quamina
+      - Ingolf Røren
+      - Rune Sunde
+    subs:
+      - Thomas Mala
+      - Terje Johnsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=0
+    date: 1990-05-28
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=12
     date: 1990-05-28
 providers:
   - providerId: fotball-no
@@ -40,6 +97,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-05-28, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900528-4cb441a9a829ec857c3024081ff29399
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +123,3 @@ aliases:
   fotball-no: "99031"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900528-4cb441a9a829ec857c3024081ff29399
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

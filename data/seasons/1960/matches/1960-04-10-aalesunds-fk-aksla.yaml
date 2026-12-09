@@ -1,0 +1,56 @@
+id: 1960-04-10-aalesunds-fk-aksla
+date: 1960-04-10
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1960
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b7d5c4c7ab7d9eb90b86d58d466c40ec?page=5
+    date: 1960-04-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b7d5c4c7ab7d9eb90b86d58d466c40ec?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 11.4.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «Over 1000 så Aksla true ÅFK» omtaler en «privatkamp» og «motstanderen i går», søndag 10. april. Kampen endte 1–1. Første omgang var målløs; ÅFK tok ledelsen et kvarter før slutt, og Aksla utlignet. Dommeren er bare oppgitt med etternavn og klubb og er ikke ført. Tilskuertallet er bare oppgitt omtrentlig og er ikke ført. Referatet sier ikke hvor kampen gikk. ÅFK står først som i medlemsbladene, som ikke merker kampen som bortekamp. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields: &a1
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører «ÅFK—Aksla 1—1».
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields: *a1
+    note: 50-årsoversikten (s. 15) fører «ÅFK—Aksla 1—1».

@@ -36,6 +36,9 @@ menneske har ikke kontrollert lesingen.
 - **Elleve cupkamper fra 1960 er nye,** datert fra Sunnmørsposten: seks i
   Sunnmørscupen, tre i Sommercupen og to i Langevågs jubileumsturnering. Se
   [Elleve cupkamper fra 1960 datert fra Sunnmørsposten](#elleve-cupkamper-fra-1960-datert-fra-sunnmørsposten).
+- **Fire privatkamper fra 1960 er nye,** datert fra Sunnmørsposten. To til,
+  Aksla 3–1 og kampen mot juniorkretslaget, er ikke funnet. Se
+  [Fire privatkamper fra 1960 datert fra Sunnmørsposten](#fire-privatkamper-fra-1960-datert-fra-sunnmørsposten).
 - **To lagoppstillinger står ikke i kilden de viser til:** Westbahn Linz 1957
   og Tatran Presov 1959. Seks og fem av de elleve navnene var feil. Begge
   lagene er rettet etter referatene.
@@ -606,9 +609,43 @@ kampene er funnet i Sunnmørsposten for april–juli 1960, lest i faksimile
   og VRF og 1965-bladets rad for VRF var lagt ut med utgaver fra juli og
   september som kandidater. Én av dem var åpen. Alle tre er trukket som
   `already_canonicalized`.
-- **Den første 1960-raden i 1965-bladet, Langevåg 4–1, er ikke koblet.** Den
-  står der 1960-bladet har privatkampen Langevåg 1–4 borte, og hører trolig
-  til den, ikke til cupkampen 21. april.
+- **Den første 1960-raden i 1965-bladet, Langevåg 4–1, er ikke koblet hit.**
+  Den står der 1960-bladet har privatkampen Langevåg 1–4 borte, og er koblet
+  til den, ikke til cupkampen 21. april. Se avsnittet under.
+
+## Fire privatkamper fra 1960 datert fra Sunnmørsposten
+
+Resultatlisten i 1960-bladet begynner med seks privatkamper uten overskrift,
+før Vigra 13–1 24. juli. 1965-bladet har de samme radene i samme rekkefølge.
+Tidens Krav skriver ikke om dem. Fire er funnet i Sunnmørsposten for
+april–juli 1960, lest i faksimile 9. desember 2026 på samme måte som
+cupkampene.
+
+| Dato | Kamp | Resultat | Dagen fra | Mer fra avisa |
+|---|---|---|---|---|
+| 1960-04-03 | Langevåg–AaFK | 4–1 | Referatet 4.4, «i Langevåg i går» | Årets første privatkamp, 3–0 ved pause |
+| 1960-04-10 | AaFK–Aksla | 1–1 | Referatet 11.4, «motstanderen i går» | 0–0 ved pause |
+| 1960-04-24 | AaFK–Langevåg | 3–3 | Fotballspalten 23.4, «i søndagens kamp», og referatet 25.4 | 1–0 ved pause, AaFK utlignet på straffespark i siste minutt |
+| 1960-07-02 | Ørsta–AaFK | 2–7 | Notisen 4.7, «lørdag» | 1–4 ved pause, dommer Per Velle |
+
+- **1965-bladet har snudd resultatet i den første kampen.** Det fører
+  «ÅFK—Langevåg 4—1», mens referatet og 1960-bladet er enige om at Langevåg
+  vant 4–1 hjemme. Uenigheten står som løst konflikt i kampfila.
+- **Bare én dommer er ført:** Per Velle fra Ørsta. Referatet fra Aksla-kampen
+  nevner dommeren bare med etternavn og klubb.
+- **Tilskuertallet mot Aksla er ikke ført.** Referatet sier bare at over tusen
+  så kampen.
+- **Ingen bane er ført.** Arkivet har ingen bane i Langevåg, og de tre andre
+  referatene sier ikke hvor kampene gikk.
+- **Åtte kildepåstander er koblet:** fire fra 1960-bladet og fire fra
+  1965-bladet. I statusrapporten for avisløypa venter nå 447 påstander på
+  visuell kontroll, mot 451 før. For 1955–1964 er tallet 181, mot 185.
+- **To kamper er ikke funnet:** Aksla 3–1 og Juniorkretslaget 5–1. Rekkefølgen
+  i bladet plasserer dem mellom 24. april og 2. juli. Sunnmørsposten skrev
+  13. juni at en kamp mellom juniorkretslaget og AaFK var under planlegging
+  hvis juniorene klarte uavgjort mot Nordmøre. Utgavene 2. og 9. mai, 7., 11.,
+  13., 18., 20., 24., 27., 29. og 30. juni og 2. juli er lest på sidene der
+  Aksla, kretslaget eller «privatkamp» står sammen med AaFK, uten treff.
 
 ## Det som ikke er gjort
 
@@ -616,10 +653,9 @@ kampene er funnet i Sunnmørsposten for april–juli 1960, lest i faksimile
   Rekkefølgen i bladet plasserer Rollon-kampen mellom 9. og 26. april og
   Aksla-kampen mellom 7. juni og 12. juli. Utgavene der Rollon og AaFK står på
   samme side i april, er lest uten treff.
-- **Seks privatkamper fra 1960 er ikke søkt opp:** Langevåg 1–4 borte,
-  Aksla 1–1, Langevåg 3–3, Aksla 3–1, Juniorkretslaget 5–1 og Ørsta 7–2
-  borte. Tidens Krav skriver ikke om dem. Arkivet har ingen klubb for
-  juniorkretslaget.
+- **To privatkamper fra 1960 er ikke funnet:** Aksla 3–1 og Juniorkretslaget
+  5–1. Se [Fire privatkamper fra 1960 datert fra Sunnmørsposten](#fire-privatkamper-fra-1960-datert-fra-sunnmørsposten).
+  Arkivet har ingen klubb for juniorkretslaget.
 - Radene for Spjelkavik 3–2 og Framtid 5–0 i 1965-bladet er feil og ikke
   rettet. De trenger godkjente unntak.
 - Kampen mot Westbahn Linz viser til side 44 for både referatet og
@@ -646,7 +682,7 @@ kampene er funnet i Sunnmørsposten for april–juli 1960, lest i faksimile
 - Klubben `kvik` kommer fra RSSSF og brukes om kvalifiseringskampene i 1962
   og 2. divisjon 1963. 1965-bladet kaller motstanderen i 1962 «Kvik, Tr.heim».
   Det er ikke avklart hvilken Kvik det er.
-- Sunnmørsposten etter 1935 er bare lest for de tjueni kampene fra 1959 og
+- Sunnmørsposten etter 1935 er bare lest for de trettitre kampene fra 1959 og
   1960 som er nevnt her.
 - Referatene i Sunnmørsposten nevner målscorere for kampene. De er ikke ført.
 - Privatkampene mot Rollon våren 1955 og cupkampen mot Hødd 11. juli 1955

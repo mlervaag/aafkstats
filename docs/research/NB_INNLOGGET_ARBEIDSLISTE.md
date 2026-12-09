@@ -17,6 +17,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1987 | Sunnmørsposten | 22 av 22 | |
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 1989 | Sunnmørsposten | 22 av 22 | |
+| 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave) |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -318,6 +319,30 @@ ellers er den som i 1988.
   «Bjørn Krohnborg» i juli og «Bjørn Kronborg» i august, og Djervs målscorer «Joe Blotchell»
   i mai og «Joe Blochel» i august.
 
+### 1990
+
+25 av 26 kamper i 2. divisjon og NM er lest. Boksen heter «kampfakta» hele året og er ellers
+som i 1989.
+
+- `1990-06-10-aalesunds-fk-hamarkameratene`: avisa 11. juni var en nødutgave under en konflikt
+  i 65 aviser. Den har bare resultatet i resultatlista, og utgaven 12. juni har heller ikke noe
+  om kampen. Kampen har ingen lesing.
+- `1990-06-06-aalesunds-fk-stranda`: boksen sier 5–3 etter ekstraomganger og 3–3 (0–2) etter
+  ordinær tid, så ekstraomgangene endte 2–0. Arkivet hadde 5–3 som score og 0–0 i
+  ekstraomgangene fra RSSSF. Kampen er rettet til 3–3 og 2–0 i ekstraomgangene med unntakene fra
+  #370. Boksen har ikke lagene.
+- `1990-06-17-aalesunds-fk-frigg`: dommeren er trykt «Einar Halie, Molde» og er ført som Einar
+  Halle. AaFKs lag har bare ti navn, og målscoreren Jon Harjo mangler, så laget er ikke ført.
+- `1990-07-01-hodd-aalesunds-fk` (NM): begge lagene står bare med etternavn. Fornavnene i AaFKs
+  lag er tatt fra de andre boksene fra 1990. Hødds lag er ikke ført, fordi ingen boks fra 1990
+  gir fornavnet til Roppen.
+- `1990-05-13-strommen-aalesunds-fk`: laget står bare med etternavn, og keeperen er trykt
+  «Mathisen». Fornavnene er tatt fra de andre boksene fra 1990.
+- Navn: «John Harjo» fra fire bokser er ført som Jon Harjo, slik atten bokser skriver. «Jan E.
+  Halkjelsvik» er ført som Jan Erik Halkjelsvik. KFKs «Rolf Erik Wirum» er ført som Rolv Erik
+  Wirum, slik arkivet har ham fra 1991.
+- Trykt form som er beholdt: dommerklubben «Malmefjorden» for Arild Ødegård.
+
 ### 2004
 
 Målminuttene i arkivet for 2004 er for det meste lest av resultatboksene i Dagsavisen.
@@ -450,7 +475,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   (Steinkjer) og «Alvheim stadion» (Tromsø) til, og fra 1986 «Stavanger stadion» (Vidar). Fra
   1987 kom «Tønsberg grasbane» (Eik), «Lystlunden» (Ørn), «Kleppen stadion» (Namsos) og
   «Voldsløkka matchbane» (Skeid) til, og fra 1989 «Stord stadion», «Varden kunstgress»
-  (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark».
+  (Fyllingen), «Dalgård» (Strindheim) og «Råde Idrettspark». Fra 1990 kom «Kuventræ stadion»
+  (Os), «Brattvåg stadion», «Jorekstad stadion» (Faaberg), «Briskeby gressbane» (Ham-Kam) og
+  «Gressbanen» (KFK) til.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -501,7 +528,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1989 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1990 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

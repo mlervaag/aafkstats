@@ -10,14 +10,67 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kfk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 900
+referee: Ola Aarheim
+events:
+  - minute: 29
+    type: goal
+    team: away
+    player: Kjell Wiig
+  - minute: 31
+    type: goal
+    team: away
+    player: Pål Forsnes
+  - minute: 34
+    type: goal
+    team: home
+    player: Jan Erik Halkjelsvik
+  - minute: 73
+    type: substitution
+    team: home
+    player: Roger Hauknes
+    playerOff: Frode Myklebust
+  - minute: 73
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Jon Harjo
+  - minute: 78
+    type: goal
+    team: away
+    player: Rolv Erik Wirum
+  - minute: 85
+    type: penalty_goal
+    team: home
+    player: Rune Sunde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Ingolf Røren
+      - Mark Quamina
+      - Rune Sunde
+      - Frode Myklebust
+      - Jon Harjo
+    subs:
+      - Roger Hauknes
+      - Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ede5734dd6929514cad1b892d79b4b20?page=12
+    date: 1990-07-09
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83051&underside=kamper
@@ -32,6 +85,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99064.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ede5734dd6929514cad1b892d79b4b20?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-07-09, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

@@ -10,14 +10,66 @@ competition:
 home:
   clubId: hamarkameratene
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1235
+referee: Jan Erik Olsen
+events:
+  - minute: 66
+    type: goal
+    team: home
+    player: Stein Kollshaugen
+  - minute: 66
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Frode Myklebust
+  - minute: 70
+    type: goal
+    team: home
+    player: Stein Kollshaugen
+  - minute: 74
+    type: goal
+    team: home
+    player: Stein Kollshaugen
+  - minute: 78
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Ingolf Røren
+  - minute: 82
+    type: goal
+    team: home
+    player: Ståle Solbakken
+  - minute: 90
+    type: goal
+    team: away
+    player: Rune Sunde
+lineups:
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Ingolf Røren
+      - Mark Quamina
+      - Rune Sunde
+      - Frode Myklebust
+      - Jon Harjo
+    subs:
+      - Ernie Rekdal
+      - Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/00f2f2f52e2dfb3ab55907874f14dc8a?page=14
+    date: 1990-09-10
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83051&underside=kamper
@@ -36,6 +88,23 @@ providers:
     url: https://www.nb.no/items/6b7b9a4804e890c71ecb3a973533037c?page=17
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00f2f2f52e2dfb3ab55907874f14dc8a?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-09-10, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900908-6b7b9a4804e890c71ecb3a973533037c
+    page: "18"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +112,3 @@ aliases:
   fotball-no: "99114"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900908-6b7b9a4804e890c71ecb3a973533037c
-    page: "18"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

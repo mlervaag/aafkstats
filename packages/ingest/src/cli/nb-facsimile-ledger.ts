@@ -10,6 +10,7 @@ import type { ArchiveMatch, PlannedEnrichment } from "../enrich.js";
 import {
   accessPhrase,
   goalsHaveMinutes,
+  printedScoreMismatch,
   readingFacts,
   readingLineups,
   readingProblems,
@@ -74,9 +75,8 @@ for (const reading of ledger.readings) {
     continue;
   }
   const problems = readingProblems(reading);
-  if (target.home.score !== reading.printed.home || target.away.score !== reading.printed.away) {
-    problems.push(`arkivet har ${target.home.score}-${target.away.score}, avisa ${reading.printed.home}-${reading.printed.away}`);
-  }
+  const mismatch = printedScoreMismatch(reading, target);
+  if (mismatch) problems.push(mismatch);
   if (problems.length > 0) {
     report.skipped.push(`${reading.matchId}: ${problems.join("; ")}`);
     continue;

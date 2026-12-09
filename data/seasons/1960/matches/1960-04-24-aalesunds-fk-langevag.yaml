@@ -1,0 +1,63 @@
+id: 1960-04-24-aalesunds-fk-langevag
+date: 1960-04-24
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1960
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 3
+  halfTimeScore: 0
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0cbfcaaa7d02f8628922f9852cd0134b?page=7
+    date: 1960-04-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4513fcfc4bf34d6f262b9930dbfeaef2?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten lørdag 23.4.1960 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballspalten omtaler Langevåg og ÅFK «i søndagens kamp», søndag 24. april, etter «4—1 og 1—4 i sine to seineste oppgjør». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0cbfcaaa7d02f8628922f9852cd0134b?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 25.4.1960 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «ÅFK—Langevåg 3—3» kaller Langevåg «gjestene». ÅFK ledet 1–0 ved pause og utlignet til 3–3 på straffespark i siste minutt. Kampen ble spilt i dårlig vær og startet forsinket. Referatet nevner ingen dommer. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields: &a1
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører «ÅFK—Langevåg 3—3».
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields: *a1
+    note: 50-årsoversikten (s. 15) fører «ÅFK—Langevåg 3—3».

@@ -1,0 +1,615 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1990.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «kampfakta» hele året. Den gir resultat og pause, bane, tilskuere, mål med
+# stilling og minutt, dommer med klubb, kort uten minutt og AaFKs lag med innbytterne i
+# parentes. Stjernene etter laget er en vurdering og føres ikke. Målrekka gir ofte en spiller
+# som scorer igjen bare med etternavn; lesingen fører hele navnet fra samme boks.
+#
+# AaFK–Ham-Kam 10. juni har ingen lesing. Avisa 11. juni var en nødutgave under en konflikt i
+# 65 aviser og har bare resultatet, og utgaven 12. juni har heller ikke noe om kampen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1990.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Fire bokser skriver John Harjo, atten skriver Jon Harjo.
+  John Harjo: Jon Harjo
+  # Boksene fra Os og Fyllingen i juli forkorter fornavnet.
+  Jan E. Halkjelsvik: Jan Erik Halkjelsvik
+  # Arkivet har KFK-spilleren som Rolv Erik Wirum fra 1991, og navnet holdes likt så
+  # spilleren ikke deles i to.
+  Rolf Erik Wirum: Rolv Erik Wirum
+readings:
+  - matchId: 1990-04-29-os-aalesunds-fk
+    issueId: "fcf48771047d8e498cd8465335a140be"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900430_108_98_1
+    issued: 1990-04-30
+    page: 11
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kuventræ stadion
+    attendance: 596
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 16, type: goal, team: away, player: Frode Myklebust }
+      - { minute: 57, type: goal, team: home, player: Jonn M. Kuven }
+      - { type: yellow_card, team: home, player: Jonn M. Kuven }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Arnt Vidar Fiskerstrand, Frank Austdal, Roger Hauknes, Ingolf Røren, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Jon Harjo, minute: 25, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Målrekka er trykt «1-0 Frode Myklebust (16), 1-1 Jonn M. Kuven (57)», med AaFKs mål først
+      selv om AaFK var bortelag. Pausestillingen (0-1) og laget viser at Myklebust scoret for AaFK.
+  - matchId: 1990-05-06-aalesunds-fk-bryne
+    issueId: "39848fa743ade67b859d45567d903f7d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900507_108_103_1
+    issued: 1990-05-07
+    page: 11
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 1500
+    referee: Terje Klungerbo
+    refereeClub: Rosenborg
+    events:
+      - { minute: 14, type: goal, team: away, player: Børre Meinseth }
+      - { minute: 34, type: goal, team: away, player: Livar Eide }
+      - { minute: 44, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Kjetil Sigurdsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Roger Hauknes, Ingolf Røren, Rune Sunde, Frode Myklebust, Arnt Vidar Fiskerstrand]
+        substitutes:
+          - { player: John Harjo, minute: 76, replaced: Ingolf Røren }
+          - { player: Terje Johnsen, minute: 81, replaced: Arnt Vidar Fiskerstrand }
+  - matchId: 1990-05-13-strommen-aalesunds-fk
+    issueId: "752c2ff580f5d326638b2436387a076a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900514_108_109_1
+    issued: 1990-05-14
+    page: 14
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Strømmen stadion
+    attendance: 650
+    referee: Håkon Bondal
+    refereeClub: Eik
+    events:
+      - { minute: 70, type: goal, team: home, player: Espen Haug }
+      - { minute: 88, type: penalty_goal, team: away, player: Rune Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Roger Hauknes, Ingolf Røren, Rune Sunde, Arnt Vidar Fiskerstrand, Jon Harjo]
+        substitutes:
+          - { player: Mark Quamina, minute: 75, replaced: Roger Hauknes }
+          - { player: Terje Johnsen, minute: 85, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Laget står bare med etternavn, og keeperen er trykt «Mathisen». Fornavnene er tatt fra de
+      andre boksene i 1990.
+  - matchId: 1990-05-16-aalesunds-fk-hodd
+    issueId: "31cdb0cb3e2156a0b261a493c9e7d696"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900518_108_112_1
+    issued: 1990-05-18
+    page: 17
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 4500
+    referee: Einar Halle
+    refereeClub: Molde
+    events:
+      - { minute: 32, type: goal, team: home, player: Ingolf Røren }
+      - { minute: 49, type: goal, team: home, player: Mark Quamina }
+      - { minute: 77, type: goal, team: home, player: Rune Sunde }
+      - { minute: 87, type: goal, team: away, player: Ole Bjørn Sundgot }
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, John Harjo, Roger Hauknes, Mark Quamina, Frank Austdal, Ingolf Røren, Rune Sunde]
+        substitutes:
+          - { player: Wegard Fladmark, minute: 90, replaced: John Harjo }
+      - team: away
+        starters: [Bård Ringstad, Egil Ulfstein, Geir Sundal, Einar Pieroth, Thor Hasund, Oddvin Kragset, Geir Holstad, Frank Otto Meinseth, Per Ivar Roald, Ole Bjørn Sundgot, Geir Hasund]
+        substitutes:
+          - { player: Tor Arild Haddal, minute: 68, replaced: Oddvin Kragset }
+          - { player: Einar Magne Skeide, minute: 46, replaced: Per Ivar Roald }
+    note: Kampen ble spilt onsdag 16. mai, og referatet står fredag 18. mai. Dommerklubben er trykt «Molde – 6».
+  - matchId: 1990-05-20-stord-aalesunds-fk
+    issueId: "0e2247873e571212dcac2afb7cffd884"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900521_108_114_1
+    issued: 1990-05-21
+    page: 14
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Stord stadion
+    attendance: 1307
+    referee: Terje Berentsen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 90, type: goal, team: away, player: Rune Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Jon Harjo, Roger Hauknes, Frank Austdal, Mark Quamina, Ingolf Røren, Rune Sunde]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 52, replaced: Roger Hauknes }
+          - { player: Frode Myklebust, minute: 89, replaced: Ingolf Røren }
+  - matchId: 1990-05-24-brattvag-aalesunds-fk
+    issueId: "a37a7afb4917e83d254a9cbb28407196"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900525_108_117_1
+    issued: 1990-05-25
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Brattvåg stadion
+    attendance: 550
+    referee: Bernhard Riksfjord
+    refereeClub: Gossen
+    events:
+      - { minute: 16, type: goal, team: away, player: Jon Harjo }
+      - { minute: 33, type: goal, team: home, player: Jan Petter Hagen }
+      - { minute: 68, type: goal, team: away, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Mark Quamina }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: home, player: Rolf Eldevik }
+    note: Boksen gir ikke lagene.
+  - matchId: 1990-05-27-aalesunds-fk-sogndal
+    issueId: "4cb441a9a829ec857c3024081ff29399"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900528_108_119_1
+    issued: 1990-05-28
+    page: 13
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 1800
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 6, type: goal, team: away, player: Lasse Opseth }
+      - { minute: 17, type: goal, team: home, player: Frank Austdal }
+      - { minute: 39, type: goal, team: away, player: Trond Helgesen }
+      - { minute: 65, type: penalty_goal, team: home, player: Rune Sunde }
+      - { minute: 69, type: penalty_goal, team: away, player: Asle Hillestad }
+      - { minute: 89, type: penalty_goal, team: away, player: Asle Hillestad }
+      - { type: yellow_card, team: home, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Kåre Jan Mjellelid }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Arnt Vidar Fiskerstrand, Jon Harjo, Frank Austdal, Mark Quamina, Ingolf Røren, Rune Sunde]
+        substitutes:
+          - { player: Thomas Mala, minute: 78, replaced: Frank Austdal }
+          - { player: Terje Johnsen, minute: 71, replaced: Ingolf Røren }
+    note: Målrekka gir Hillestads andre mål bare med etternavn.
+  - matchId: 1990-06-04-djerv-1919-aalesunds-fk
+    issueId: "0d21a03339d2129ac950561309e21ac1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900605_108_125_1
+    issued: 1990-06-05
+    page: 16
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 1325
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 70, type: goal, team: home, player: Joe Blochel }
+      - { type: yellow_card, team: home, player: Trond Ove Gundersen }
+      - { type: yellow_card, team: home, player: Alf Magne Melkevik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Thomas Mala, Jan Erik Halkjelsvik, Eivind Syversen, Erik Fosse, Jon Harjo, Frank Austdal, Mark Quamina, Arnt Vidar Fiskerstrand, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Wegard Fladmark, minute: 73, replaced: Jon Harjo }
+          - { player: Terje Johnsen, minute: 78, replaced: Frode Myklebust }
+  - matchId: 1990-06-06-aalesunds-fk-stranda
+    issueId: "71c9456f3fe5f0eb7f1d89967a957ae5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900607_108_127_1
+    issued: 1990-06-07
+    page: 22
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 400
+    referee: Einar Halle
+    refereeClub: Molde
+    events:
+      - { minute: 12, type: goal, team: away, player: Jens Arve Forbord }
+      - { minute: 20, type: goal, team: away, player: Kalle Hjelle }
+      - { minute: 73, type: penalty_goal, team: home, player: Rune Sunde }
+      - { minute: 85, type: goal, team: home, player: Rune Sunde }
+      - { minute: 88, type: goal, team: home, player: Rune Sunde }
+      - { minute: 89, type: goal, team: away, player: Kalle Hjelle }
+      - { minute: 94, type: goal, team: home, player: Frank Austdal }
+      - { minute: 104, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Tor Inge Hjelle }
+    note: >-
+      Boksen sier 5–3 etter ekstraomganger og 3–3 (0–2) etter ordinær tid, så ekstraomgangene endte
+      2–0. Arkivet hadde ekstraomgangene 0–0 og er rettet. Målrekka gir Sundes tre siste mål og
+      Hjelles andre bare med etternavn. Boksen har ikke lagene.
+  - matchId: 1990-06-17-aalesunds-fk-frigg
+    issueId: "3ee5e8d99f1386bf9baf74335c236bf9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900618_108_136_1
+    issued: 1990-06-18
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1200
+    referee: Einar Halle
+    refereeClub: Molde
+    events:
+      - { minute: 32, type: goal, team: home, player: Jon Harjo }
+      - { minute: 63, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 84, type: goal, team: away, player: Alexander Sveen }
+      - { type: yellow_card, team: home, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Rune Temte }
+      - { type: yellow_card, team: away, player: Gaute Larsen }
+      - { type: yellow_card, team: away, player: Ingvar Gjedrem }
+    note: >-
+      Boksen trykker dommeren «Einar Halie, Molde», trykkfeil for Einar Halle. Laget har bare ti
+      navn: Mathiesen, Fosse, Syversen, Halkjelsvik, Bortne, Johnsen (Røren 73.), Austdal, Quamina,
+      Sunde og Myklebust (Hauknes 89.). Målscoreren Harjo mangler, så laget er ikke ført.
+  - matchId: 1990-06-24-faaberg-aalesunds-fk
+    issueId: "c2cecbfbd516aad566a02f5a38ad7d01"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900625_108_142_1
+    issued: 1990-06-25
+    page: 13
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Jorekstad stadion
+    attendance: 339
+    referee: Roy Helge Olsen
+    refereeClub: Frigg
+    events:
+      - { minute: 17, type: penalty_goal, team: away, player: Rune Sunde }
+      - { minute: 28, type: goal, team: home, player: Lars Gullikstad }
+      - { minute: 57, type: penalty_goal, team: away, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Jan Madsen }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Terje Johnsen, Frank Austdal, Mark Quamina, Jon Harjo, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Thomas Mala, minute: 46, replaced: Jan Erik Halkjelsvik }
+          - { player: Ingolf Røren, minute: 46, replaced: Terje Johnsen }
+  - matchId: 1990-07-01-hodd-aalesunds-fk
+    issueId: "3a44a75d4f17f237ec4163e7cb7b8f98"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900702_108_148_1
+    issued: 1990-07-02
+    page: 13
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 3 }
+    venue: Høddvoll
+    attendance: 920
+    referee: Lars Kåre Rogne
+    refereeClub: Brattvåg
+    events:
+      - { minute: 1, type: goal, team: home, player: Einar Magne Skeide }
+      - { minute: 14, type: goal, team: away, player: Rune Sunde }
+      - { minute: 22, type: goal, team: away, player: Ingolf Røren }
+      - { minute: 29, type: goal, team: away, player: Rune Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Helge Bortne, Jon Harjo, Frank Austdal, Mark Quamina, Ingolf Røren, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Roger Hauknes, minute: 50, replaced: Frank Austdal }
+          - { player: Arnt Vidar Fiskerstrand, minute: 83, replaced: Ingolf Røren }
+    note: >-
+      Skeides mål kom etter «15 sekunder» og står i 1. minutt. Lagene står bare med etternavn, og
+      fornavnene i AaFKs lag er tatt fra de andre boksene fra 1990. Hødds lag er ikke ført, fordi
+      ingen boks fra 1990 gir fornavnet til Roppen (Kragset 65.).
+  - matchId: 1990-07-08-aalesunds-fk-kfk
+    issueId: "ede5734dd6929514cad1b892d79b4b20"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900709_108_154_1
+    issued: 1990-07-09
+    page: 13
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra
+    attendance: 900
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 29, type: goal, team: away, player: Kjell Wiig }
+      - { minute: 31, type: goal, team: away, player: Pål Forsnes }
+      - { minute: 34, type: goal, team: home, player: Jan Erik Halkjelsvik }
+      - { minute: 78, type: goal, team: away, player: Rolf Erik Wirum }
+      - { minute: 85, type: penalty_goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Pål Forsnes }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, Jon Harjo]
+        substitutes:
+          - { player: Roger Hauknes, minute: 73, replaced: Frode Myklebust }
+          - { player: Arnt Vidar Fiskerstrand, minute: 73, replaced: Jon Harjo }
+  - matchId: 1990-07-22-aalesunds-fk-os
+    issueId: "5724abe81d53210c2448c4e5617ad074"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900723_108_166_1
+    issued: 1990-07-23
+    page: 11
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 500
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 55, type: goal, team: home, player: John Harjo }
+      - { minute: 72, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 80, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Jostein Hansen }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Jan E. Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, John Harjo]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 83, replaced: Frode Myklebust }
+          - { player: Terje Johnsen, minute: 76, replaced: John Harjo }
+  - matchId: 1990-07-25-aalesunds-fk-fyllingen
+    issueId: "79cc00e70bf692f1d51e275f5f6af398"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900726_108_167_1
+    issued: 1990-07-26
+    page: 15
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1800
+    referee: Thorodd Presberg
+    refereeClub: Åssiden
+    events:
+      - { minute: 10, type: goal, team: away, player: Kjell Rune Pedersen }
+      - { type: yellow_card, team: away, player: Rolf Barmen }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Jan E. Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, John Harjo]
+        substitutes:
+          - { player: Terje Johnsen, minute: 80, replaced: Ingolf Røren }
+          - { player: Arnt Vidar Fiskerstrand, minute: 60, replaced: Frode Myklebust }
+  - matchId: 1990-07-29-bryne-aalesunds-fk
+    issueId: "98909c2e8898884fb79a89eb999f147d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900730_108_172_1
+    issued: 1990-07-30
+    page: 12
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Bryne stadion
+    attendance: 1616
+    referee: Ivar A. Eriksen
+    refereeClub: Vikersund
+    events:
+      - { minute: 75, type: goal, team: home, player: Kjetil Sigurdsen }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Mark Quamina, Ingolf Røren, Rune Sunde, Arnt Vidar Fiskerstrand, Jon Harjo]
+        substitutes:
+          - { player: Roger Hauknes, minute: 75, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Terje Johnsen, minute: 79, replaced: Jon Harjo }
+  - matchId: 1990-08-05-aalesunds-fk-strommen
+    issueId: "b23c5811cc9d0df15bb94b81ad430ea8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900806_108_178_1
+    issued: 1990-08-06
+    page: 13
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 650
+    referee: Rune Tollefsen
+    refereeClub: Jarl
+    events:
+      - { minute: 29, type: goal, team: home, player: Frank Austdal }
+      - { minute: 37, type: goal, team: away, player: Espen Haug }
+      - { minute: 88, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Bjørn Viljugren }
+      - { type: yellow_card, team: away, player: Terje Olsen }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Arnt Vidar Fiskerstrand, Jon Harjo]
+        substitutes:
+          - { player: Stein Arve Skoge, minute: 38, replaced: Frank Mathiesen }
+          - { player: Ernie Rekdal, minute: 85, replaced: Arnt Vidar Fiskerstrand }
+  - matchId: 1990-08-12-hodd-aalesunds-fk
+    issueId: "4266f2753545d777d3847cb77a095df2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900813_108_184_1
+    issued: 1990-08-13
+    page: 11
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    attendance: 1928
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 9, type: goal, team: away, player: Ingolf Røren }
+      - { minute: 63, type: goal, team: home, player: Geir Holstad }
+      - { type: yellow_card, team: home, player: Oddvin Kragset }
+      - { type: yellow_card, team: home, player: Geir Sundal }
+      - { type: yellow_card, team: home, player: Geir Holstad }
+    lineups:
+      - team: home
+        starters: [Arve Løseth, Oddvin Kragset, Einar Pieroth, Per Ivar Roald, Thor Hasund, Geir Sundal, Geir Holstad, Einar Magne Skeide, Frank Otto Meinseth, Geir Hasund, Ole Bjørn Sundgot]
+        substitutes:
+          - { player: Tor Arild Haddal, minute: 75, replaced: Geir Sundal }
+          - { player: Bent Erik Flø, minute: 85, replaced: Frank Otto Meinseth }
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Thomas Mala, Eivind Syversen, Helge Bortne, Jon Harjo, Frank Austdal, Mark Quamina, Ingolf Røren, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Terje Johnsen, minute: 80, replaced: Jon Harjo }
+  - matchId: 1990-08-19-aalesunds-fk-stord
+    issueId: "91cdc51f78609baffd5093997c494bc6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900820_108_190_1
+    issued: 1990-08-20
+    page: 13
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 1300
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 80, type: goal, team: home, player: Terje Johnsen }
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: Børre Pedersen }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, Jon Harjo]
+        substitutes:
+          - { player: Terje Johnsen, minute: 57, replaced: Ingolf Røren }
+          - { player: Roger Hauknes, minute: 77, replaced: Frode Myklebust }
+  - matchId: 1990-08-26-sogndal-aalesunds-fk
+    issueId: "339b9b9c66469e1b0a0ca151cfdda5c2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900827_108_196_1
+    issued: 1990-08-27
+    page: 13
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Fosshaugane stadion
+    attendance: 1102
+    referee: Roger Enger
+    refereeClub: Sirius
+    events:
+      - { minute: 5, type: goal, team: home, player: Harald Riisnæs }
+      - { minute: 18, type: goal, team: away, player: Rune Sunde }
+      - { minute: 39, type: goal, team: away, player: Ingolf Røren }
+      - { minute: 57, type: goal, team: home, player: Steinar Hopen }
+      - { minute: 78, type: goal, team: home, player: Steinar Hopen }
+      - { minute: 80, type: goal, team: home, player: Steinar Hopen }
+      - { type: yellow_card, team: home, player: Asle Hillestad }
+      - { type: yellow_card, team: away, player: Mark Quamina }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, Jon Harjo]
+        substitutes:
+          - { player: Terje Johnsen, minute: 80, replaced: Frode Myklebust }
+          - { player: Roger Hauknes, minute: 80, replaced: Jon Harjo }
+    note: Målrekka gir Hopens to siste mål bare med etternavn.
+  - matchId: 1990-09-02-aalesunds-fk-djerv-1919
+    issueId: "02d1cdbcacdeb856f2078e29300a5a69"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900903_108_202_1
+    issued: 1990-09-03
+    page: 13
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 1500
+    referee: Svein G. Hermandsen
+    refereeClub: Viking
+    events:
+      - { minute: 83, type: goal, team: home, player: Ingolf Røren }
+      - { minute: 86, type: own_goal, team: away }
+      - { type: yellow_card, team: home, player: Ingolf Røren }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, Jon Harjo]
+    note: Utligningen er trykt «1–1 selvmål (86)» uten navn. Boksen gir ingen innbyttere.
+  - matchId: 1990-09-09-hamarkameratene-aalesunds-fk
+    issueId: "00f2f2f52e2dfb3ab55907874f14dc8a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900910_108_208_1
+    issued: 1990-09-10
+    page: 15
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Briskeby gressbane
+    attendance: 1235
+    referee: Jan Erik Olsen
+    refereeClub: Drammens BK
+    events:
+      - { minute: 66, type: goal, team: home, player: Stein Kollshaugen }
+      - { minute: 70, type: goal, team: home, player: Stein Kollshaugen }
+      - { minute: 74, type: goal, team: home, player: Stein Kollshaugen }
+      - { minute: 82, type: goal, team: home, player: Ståle Solbakken }
+      - { minute: 90, type: goal, team: away, player: Rune Sunde }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Mark Quamina, Rune Sunde, Frode Myklebust, Jon Harjo]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 78, replaced: Ingolf Røren }
+          - { player: Arnt Vidar Fiskerstrand, minute: 66, replaced: Frode Myklebust }
+    note: Målrekka gir Kollshaugens to siste mål bare med etternavn.
+  - matchId: 1990-09-16-frigg-aalesunds-fk
+    issueId: "1d2b3456c11ae48df052d5370d5c4e31"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900917_108_214_1
+    issued: 1990-09-17
+    page: 14
+    printed: { home: 0, away: 6 }
+    halfTime: { home: 0, away: 2 }
+    venue: Bislett stadion
+    attendance: 300
+    referee: Lars O. Rogstad
+    refereeClub: Gjerdrum
+    events:
+      - { minute: 34, type: goal, team: away, player: Frode Myklebust }
+      - { minute: 45, type: penalty_goal, team: away, player: Rune Sunde }
+      - { minute: 58, type: goal, team: away, player: Rune Sunde }
+      - { minute: 66, type: goal, team: away, player: Frode Myklebust }
+      - { minute: 71, type: goal, team: away, player: Mark Quamina }
+      - { minute: 72, type: goal, team: away, player: Jon Harjo }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Thomas Mala, Helge Bortne, Jon Harjo, Roger Hauknes, Mark Quamina, Ingolf Røren, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Terje Johnsen, minute: 73, replaced: Jon Harjo }
+          - { player: Ernie Rekdal, minute: 81, replaced: Ingolf Røren }
+    note: Målrekka gir Sundes og Myklebusts andre mål bare med etternavn.
+  - matchId: 1990-09-23-aalesunds-fk-faaberg
+    issueId: "d78fae0793932d346b39bdd59ce0237c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900924_108_220_1
+    issued: 1990-09-24
+    page: 13
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1000
+    referee: Egil Nervik
+    refereeClub: Freidig
+    events:
+      - { minute: 24, type: goal, team: home, player: Frank Austdal }
+      - { minute: 32, type: goal, team: away, player: Sjur Lindby }
+      - { minute: 48, type: goal, team: home, player: Frode Myklebust }
+      - { minute: 70, type: goal, team: home, player: Frode Myklebust }
+    lineups:
+      - team: home
+        starters: [Stein Arve Skoge, Erik Fosse, Thomas Mala, Eivind Syversen, Helge Bortne, Jon Harjo, Frank Austdal, Mark Quamina, Ingolf Røren, Rune Sunde, Frode Myklebust]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 46, replaced: Jon Harjo }
+    note: Målrekka gir Myklebusts andre mål bare med etternavn. Ingen kort i boksen.
+  - matchId: 1990-09-30-kfk-aalesunds-fk
+    issueId: "55ce406c3ba4fe022bd30737c54d3454"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19901001_108_226_1
+    issued: 1990-10-01
+    page: 15
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Gressbanen
+    attendance: 679
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 21, type: goal, team: away, player: Rune Sunde }
+      - { minute: 71, type: penalty_goal, team: away, player: Rune Sunde }
+      - { minute: 83, type: goal, team: home, player: Geir Soleim }
+      - { type: yellow_card, team: home, player: Pål Forsnes }
+      - { type: yellow_card, team: home, player: Halvor Lidal }
+    lineups:
+      - team: away
+        starters: [Stein Arve Skoge, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Helge Bortne, Frank Austdal, Ingolf Røren, Roger Hauknes, Rune Sunde, Frode Myklebust, Ernie Rekdal]
+        substitutes:
+          - { player: Jon Harjo, minute: 75, replaced: Ingolf Røren }
+          - { player: Arnt Vidar Fiskerstrand, minute: 55, replaced: Roger Hauknes }
+    note: Målrekka gir Sundes andre mål bare med etternavn.

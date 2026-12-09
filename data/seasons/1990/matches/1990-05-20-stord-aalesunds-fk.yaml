@@ -10,13 +10,46 @@ competition:
 home:
   clubId: stord
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 1307
+referee: Terje Berentsen
+events:
+  - minute: 52
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Roger Hauknes
+  - minute: 89
+    type: substitution
+    team: away
+    player: Frode Myklebust
+    playerOff: Ingolf Røren
+  - minute: 90
+    type: goal
+    team: away
+    player: Rune Sunde
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Jon Harjo
+      - Roger Hauknes
+      - Frank Austdal
+      - Mark Quamina
+      - Ingolf Røren
+      - Rune Sunde
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Frode Myklebust
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0e2247873e571212dcac2afb7cffd884?page=13
@@ -40,6 +73,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e2247873e571212dcac2afb7cffd884?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-05-21, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900521-0e2247873e571212dcac2afb7cffd884
+    page: "14"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +97,3 @@ aliases:
   fotball-no: "99026"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900521-0e2247873e571212dcac2afb7cffd884
-    page: "14"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

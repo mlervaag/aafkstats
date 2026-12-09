@@ -10,16 +10,53 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: stord
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1300
+referee: Arild Ødegård
+events:
+  - minute: 57
+    type: substitution
+    team: home
+    player: Terje Johnsen
+    playerOff: Ingolf Røren
+  - minute: 77
+    type: substitution
+    team: home
+    player: Roger Hauknes
+    playerOff: Frode Myklebust
+  - minute: 80
+    type: goal
+    team: home
+    player: Terje Johnsen
+lineups:
+  home:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Ingolf Røren
+      - Mark Quamina
+      - Rune Sunde
+      - Frode Myklebust
+      - Jon Harjo
+    subs:
+      - Terje Johnsen
+      - Roger Hauknes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=13
+    date: 1990-08-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=12
     date: 1990-08-20
 providers:
   - providerId: fotball-no
@@ -40,6 +77,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-08-20, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900820-91cdc51f78609baffd5093997c494bc6
+    page: "14"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +103,3 @@ aliases:
   fotball-no: "99092"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900820-91cdc51f78609baffd5093997c494bc6
-    page: "14"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

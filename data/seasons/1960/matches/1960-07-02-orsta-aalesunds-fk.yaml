@@ -1,0 +1,58 @@
+id: 1960-07-02-orsta-aalesunds-fk
+date: 1960-07-02
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1960
+  stage: regular_season
+home:
+  clubId: orsta
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 7
+  halfTimeScore: 4
+neutralVenue: false
+referee: Per Velle
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/29e24a876ff32cae3f9c81855ce5f77a?page=6
+    date: 1960-07-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29e24a876ff32cae3f9c81855ce5f77a?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 4.7.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisen «ÅFK—Ørsta 7—2» sier at «Privatkampen mellom Ørsta IL og ÅFK lørdag», 2. juli, endte med «7—2-seier for gjestene». Ledelsen vekslet i første omgang, og det sto 4–1 til ÅFK ved pause; andre omgang fortsatte i samme stil. Dommer var Per Velle fra Ørsta. Notisen sier ikke hvilken bane kampen gikk på. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields: &a1
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører «ÅFK—Ørsta * 7—2» og merker den som bortekamp.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields: *a1
+    note: 50-årsoversikten (s. 15) fører «ÅFK—Ørsta* 7—2» og merker den som bortekamp.

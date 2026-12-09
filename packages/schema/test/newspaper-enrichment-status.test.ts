@@ -211,8 +211,8 @@ describe("newspaper enrichment status", () => {
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
     // og 1960 som Tidens Krav daterte etterpå, de åtte som Sunnmørsposten daterte etter dem, og de ti
-    // privat- og turneringskampene fra 1959 og de elleve cupkampene fra 1960 som Sunnmørsposten
-    // daterte deretter, står i kø; de hører ikke til låsen.
+    // privat- og turneringskampene fra 1959, de elleve cupkampene fra 1960 og de fire privatkampene
+    // fra 1960 som Sunnmørsposten daterte deretter, står i kø; de hører ikke til låsen.
     const datertSenere = new Set([
       "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
       "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
@@ -230,10 +230,12 @@ describe("newspaper enrichment status", () => {
       "1960-04-27-aalesunds-fk-spjelkavik", "1960-06-12-velledalen-ringen-aalesunds-fk", "1960-06-25-aalesunds-fk-hodd",
       "1960-07-06-aalesunds-fk-langevag", "1960-07-09-aalesunds-fk-spjelkavik", "1960-07-10-aalesunds-fk-hodd",
       "1960-07-15-aalesunds-fk-rollon", "1960-07-20-aalesunds-fk-herd",
+      "1960-04-03-langevag-aalesunds-fk", "1960-04-10-aalesunds-fk-aksla", "1960-04-24-aalesunds-fk-langevag",
+      "1960-07-02-orsta-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(43).fill("pending"));
+      .toEqual(Array(47).fill("pending"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
     const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));
@@ -300,19 +302,19 @@ describe("newspaper enrichment status", () => {
     // Tallene under har flyttet seg der faksimilen er lest etterpå: 20 kamper fra
     // 1982 og 24 fra 1983 fikk referat og gjennomgang fra Sunnmørsposten, og de fire
     // NM-kampene fra 1984, alle 22 kampene fra 1985, 21 av 22 fra 1986, alle 22 fra 1987,
-    // de to NM-kampene fra 1988 og alle 22 fra 1989 fikk gjennomgang.
+    // de to NM-kampene fra 1988, alle 22 fra 1989 og 25 av 26 fra 1990 fikk gjennomgang.
     const scaled = inRange.filter((entry) => entry.reviewStatus !== "pending");
     expect(inRange.filter((entry) => entry.reviewStatus === "pending").map((entry) => entry.season)).toEqual(Array(22).fill(1994));
 
     expect(scaled).toHaveLength(378);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(344);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(326);
-    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(18);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(34);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(333);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(315);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(63);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(345);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(328);
+    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(17);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(33);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(335);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(318);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(60);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
-    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(137);
+    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(162);
   });
 });
