@@ -16,7 +16,37 @@ away:
   score: 4
   halfTimeScore: 3
 neutralVenue: false
-events: []
+attendance: 300
+referee: Tor Sannes
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Marius Aam
+  - minute: 23
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 39
+    type: goal
+    team: away
+    player: Roy Magne Sunde
+  - minute: 50
+    type: goal
+    team: home
+    player: Kai Røberg
+  - minute: 58
+    type: penalty_goal
+    team: home
+    player: Geir Fjørtoft
+  - minute: 68
+    type: goal
+    team: home
+    player: Bernt Hulsker
+  - minute: 81
+    type: goal
+    team: away
+    player: Erling Ytterland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/37cec61c0683346b58d667de9ce1233c?page=20
@@ -43,13 +73,13 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "15120206036"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/37cec61c0683346b58d667de9ce1233c?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1999-05-25, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990525-37cec61c0683346b58d667de9ce1233c
     page: "21"
@@ -59,4 +89,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 300
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "15120206036"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
