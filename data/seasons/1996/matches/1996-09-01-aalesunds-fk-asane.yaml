@@ -15,8 +15,56 @@ away:
   clubId: asane
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 672
+referee: Roy Nedrud
+events:
+  - minute: 26
+    type: goal
+    team: away
+    player: Christian Ekanger
+  - minute: 46
+    type: substitution
+    team: home
+    player: Ola Engvik
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 46
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Rune Sunde
+  - minute: 56
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 80
+    type: substitution
+    team: home
+    player: Tor Oddvar Torve
+    playerOff: Christian Busæt
+  - minute: 86
+    type: goal
+    team: home
+    player: Tor Oddvar Torve
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Bjarne Austrheim
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Erik Birkevold
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Tor Oddvar Torve
+      - Ola Engvik
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/dcda312bb06b7a6fd806ad4487636793?page=14
@@ -44,13 +92,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99105"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dcda312bb06b7a6fd806ad4487636793?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1996-09-02, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960902-dcda312bb06b7a6fd806ad4487636793
     page: "15"
@@ -61,5 +110,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 672
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99105"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

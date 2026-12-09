@@ -15,8 +15,48 @@ away:
   clubId: byasen
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 850
+referee: Rune Tollefsen
+events:
+  - minute: 54
+    type: substitution
+    team: home
+    player: Tor Oddvar Torve
+    playerOff: Johnny Vattøy
+  - minute: 78
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Erik Birkevold
+  - minute: 83
+    type: substitution
+    team: home
+    player: Rune Sunde
+    playerOff: Brian Strømsholm
+  - minute: 89
+    type: goal
+    team: away
+    player: Tom Erik Sørum
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Bjarne Austrheim
+      - Roy Magne Sunde
+      - Erik Birkevold
+      - Ola Engvik
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Rune Sunde
+      - Arnt Vidar Fiskerstrand
+      - Tor Oddvar Torve
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6f8b7c45fcb5eecb2b792674902223be?page=17
@@ -45,13 +85,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99126"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f8b7c45fcb5eecb2b792674902223be?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1996-09-23, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960923-6f8b7c45fcb5eecb2b792674902223be
     page: "18"
@@ -63,6 +103,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 850
-referee: Rune Tollefsen
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99126"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
