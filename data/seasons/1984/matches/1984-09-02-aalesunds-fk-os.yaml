@@ -1,0 +1,103 @@
+id: 1984-09-02-aalesunds-fk-os
+date: 1984-09-02
+dateConfidence: exact
+kickoff: 15:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: os
+  score: 1
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1000
+referee: John Myklebust jr.
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Kjell Ove Lunde
+  - minute: 16
+    type: substitution
+    team: home
+    player: Tore Brogstad
+    playerOff: John Helge Aam
+  - minute: 30
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 63
+    type: substitution
+    team: home
+    player: Stig Kavli
+    playerOff: Frode Furseth
+  - minute: 78
+    type: goal
+    team: home
+    player: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Geir Sandal
+      - John Helge Aam
+      - Frode Furseth
+      - Olav Grønningsæter
+      - Jan Erik Sørnes
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+    subs:
+      - Tore Brogstad
+      - Stig Kavli
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fcc8ddec9a2321387c39551273b63165?page=6
+    date: 1984-09-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b5a747212565882f1c15221d7b633bde?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 1.9.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører ÅFK–Os i 3. divisjon avdeling D «søndag» kl. 15.00, søndag 2. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fcc8ddec9a2321387c39551273b63165?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 3.9.1984 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Os 2–1 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 1.9.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fcc8ddec9a2321387c39551273b63165?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-09-03, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

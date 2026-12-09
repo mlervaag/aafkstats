@@ -8,6 +8,21 @@ import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enri
 // Kampene som Tidens Krav daterte sesong for sesong i desember 2026
 // (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md) kom etter batchene for 1915–1999.
 // De står i kø og hører ikke til låsene.
+// Seriekampene som Sunnmørsposten daterte sesong for sesong i desember 2026, etter
+// batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
+// til låsen for batchen.
+const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling D 1984.
+  "1984-04-29-aalesunds-fk-bergsoy", "1984-05-13-aalesunds-fk-ny-krohnborg", "1984-05-15-skarbovik-aalesunds-fk",
+  "1984-05-20-aalesunds-fk-halsnoy", "1984-05-23-orsta-aalesunds-fk", "1984-05-27-os-aalesunds-fk",
+  "1984-06-03-aalesunds-fk-fyllingen", "1984-06-11-jotun-aalesunds-fk", "1984-06-17-sandviken-aalesunds-fk",
+  "1984-06-25-aalesunds-fk-langevag", "1984-07-01-hareid-aalesunds-fk", "1984-08-05-bergsoy-aalesunds-fk",
+  "1984-08-11-aalesunds-fk-orsta", "1984-08-19-ny-krohnborg-aalesunds-fk", "1984-08-22-aalesunds-fk-skarbovik",
+  "1984-08-25-halsnoy-aalesunds-fk", "1984-09-02-aalesunds-fk-os", "1984-09-09-fyllingen-aalesunds-fk",
+  "1984-09-16-aalesunds-fk-jotun", "1984-09-23-aalesunds-fk-sandviken", "1984-09-30-langevag-aalesunds-fk",
+  "1984-10-07-aalesunds-fk-hareid",
+]);
+
 const tidensKravSesongForSesong = new Set([
   // Sesongene 1948–49, 1949–50 og 1950–51, lest etter de første 108.
   "1948-09-12-clausenengen-aalesunds-fk", "1949-05-15-aalesunds-fk-molde-fk", "1949-05-22-aalesunds-fk-clausenengen",
@@ -296,7 +311,11 @@ describe("newspaper enrichment status", () => {
     // ikke til låsen.
     expect(alle.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(5).fill("pending"));
-    const inRange = alle.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId));
+    expect(alle.filter((entry) => opprettetFraSunnmorsposten.has(entry.matchId))
+      .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
+      .toEqual(Array(opprettetFraSunnmorsposten.size).fill("ocr_correlated/complete"));
+    const inRange = alle.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
+      && !opprettetFraSunnmorsposten.has(entry.matchId));
     // Batchen er de 378 kampene som fantes da den ble kjørt. De 22 seriekampene
     // fra 1994 kom inn fra RSSSF etterpå og står i kø; de hører ikke til låsen.
     // Tallene under har flyttet seg der faksimilen er lest etterpå: 20 kamper fra

@@ -19,45 +19,45 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1930
-  withSmpMention: 943
-  matchReports: 845
-  postMatchEvidence: 858
-  canonicalLinked: 884
-  ocrCorrelated: 852
-  facsimileReviewed: 483
+  canonicalMatchesInScope: 1952
+  withSmpMention: 965
+  matchReports: 867
+  postMatchEvidence: 880
+  canonicalLinked: 906
+  ocrCorrelated: 874
+  facsimileReviewed: 505
   noOcrCandidate: 124
   notFound: 0
   pending: 920
   residualQueue: 1117
-  enrichmentComplete: 813
+  enrichmentComplete: 835
   residualNoOcrCandidate: 124
   residualConflictCandidate: 32
   residualPreviewOnly: 22
   residualFixtureOnly: 0
   residualWeakCandidate: 17
-  lineups: 957
-  goalscorers: 1131
-  arenas: 1114
-  attendances: 1074
-  referees: 1070
-  halfTimeScores: 1366
+  lineups: 979
+  goalscorers: 1152
+  arenas: 1125
+  attendances: 1088
+  referees: 1092
+  halfTimeScores: 1387
   conflictCandidates: 32
   newLineups: 0
-  newPlayers: 8850
+  newPlayers: 9260
   newGoalscorers: 0
-  newEvents: 1176
-  newArenas: 215
-  newAttendances: 293
-  newReferees: 286
-  newHalfTimeScores: 307
+  newEvents: 1305
+  newArenas: 226
+  newAttendances: 307
+  newReferees: 308
+  newHalfTimeScores: 328
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2454
-  ocrCandidates: 2390
-  visuallyReviewedPages: 483
-  averageCandidatesPerReviewedMatch: 2.37
+  searchedIssues: 2476
+  ocrCandidates: 2412
+  visuallyReviewedPages: 505
+  averageCandidatesPerReviewedMatch: 2.34
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2540,44 +2540,44 @@ seasons:
     visuallyReviewedPages: 24
     averageCandidatesPerReviewedMatch: 1
   "1984":
-    canonicalMatchesInScope: 4
-    withSmpMention: 4
-    matchReports: 4
-    postMatchEvidence: 4
-    canonicalLinked: 4
-    ocrCorrelated: 4
-    facsimileReviewed: 4
+    canonicalMatchesInScope: 26
+    withSmpMention: 26
+    matchReports: 26
+    postMatchEvidence: 26
+    canonicalLinked: 26
+    ocrCorrelated: 26
+    facsimileReviewed: 26
     noOcrCandidate: 0
     notFound: 0
     pending: 0
     residualQueue: 0
-    enrichmentComplete: 4
+    enrichmentComplete: 26
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 0
-    goalscorers: 4
-    arenas: 4
-    attendances: 4
-    referees: 3
-    halfTimeScores: 4
+    lineups: 22
+    goalscorers: 25
+    arenas: 15
+    attendances: 18
+    referees: 25
+    halfTimeScores: 25
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 410
     newGoalscorers: 0
-    newEvents: 11
-    newArenas: 3
-    newAttendances: 4
-    newReferees: 2
-    newHalfTimeScores: 4
+    newEvents: 140
+    newArenas: 14
+    newAttendances: 18
+    newReferees: 24
+    newHalfTimeScores: 25
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 4
+    searchedIssues: 26
+    ocrCandidates: 26
+    visuallyReviewedPages: 26
     averageCandidatesPerReviewedMatch: 1
   "1985":
     canonicalMatchesInScope: 22
@@ -27584,6 +27584,332 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1983-10-10, side 10, bekrefter Aalesunds FK–Bodø/Glimt 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-04-29-aalesunds-fk-bergsoy
+    date: 1984-04-29
+    season: 1984
+    opponent: Bergsøy
+    opponentClubId: bergsoy
+    competition: andredivisjon
+    homeAway: home
+    score: 5-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8a2d6ea18471070681a6972fb8264c39
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840430_102_99_1
+      url: https://www.nb.no/items/8a2d6ea18471070681a6972fb8264c39?page=10
+      issued: 1984-04-30
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 26
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-04-30, side 11, bekrefter Aalesunds FK–Bergsøy 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-05-13-aalesunds-fk-ny-krohnborg
+    date: 1984-05-13
+    season: 1984
+    opponent: Ny-Krohnborg
+    opponentClubId: ny-krohnborg
+    competition: andredivisjon
+    homeAway: home
+    score: 2-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f75e2ffeb228baa91eebf6dfa94b380d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840514_102_110_1
+      url: https://www.nb.no/items/f75e2ffeb228baa91eebf6dfa94b380d?page=12
+      issued: 1984-05-14
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-05-14, side 13, bekrefter Aalesunds FK–Ny-Krohnborg 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-05-15-skarbovik-aalesunds-fk
+    date: 1984-05-15
+    season: 1984
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: away
+    score: 0-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e45fc84969e3da7a0c3c97f4898075e1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840516_102_112_1
+      url: https://www.nb.no/items/e45fc84969e3da7a0c3c97f4898075e1?page=8
+      issued: 1984-05-16
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 26
+      newEvents: 8
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-05-16, side 9, bekrefter Skarbøvik–Aalesunds FK 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-05-20-aalesunds-fk-halsnoy
+    date: 1984-05-20
+    season: 1984
+    opponent: Halsnøy
+    opponentClubId: halsnoy
+    competition: andredivisjon
+    homeAway: home
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 76130ced0df59b463190b2b087fadfd5
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840521_102_115_1
+      url: https://www.nb.no/items/76130ced0df59b463190b2b087fadfd5?page=11
+      issued: 1984-05-21
+      page: "12"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-05-21, side 12, bekrefter Aalesunds FK–Halsnøy 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-05-23-orsta-aalesunds-fk
+    date: 1984-05-23
+    season: 1984
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: andredivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8b8629fa522203613a252501b4953001
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840524_102_118_1
+      url: https://www.nb.no/items/8b8629fa522203613a252501b4953001?page=8
+      issued: 1984-05-24
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-05-24, side 9, bekrefter Ørsta–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-05-27-os-aalesunds-fk
+    date: 1984-05-27
+    season: 1984
+    opponent: Os
+    opponentClubId: os
+    competition: andredivisjon
+    homeAway: away
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 6dbebb720bc4ab4341c6f9e32b6acd84
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840528_102_121_1
+      url: https://www.nb.no/items/6dbebb720bc4ab4341c6f9e32b6acd84?page=11
+      issued: 1984-05-28
+      page: "12"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-05-28, side 12, bekrefter Os–Aalesunds FK 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-05-31-aalesunds-fk-bergsoy
     date: 1984-05-31
     season: 1984
@@ -27637,6 +27963,112 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1984-06-01, side 9, bekrefter Aalesunds FK–Bergsøy 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-06-03-aalesunds-fk-fyllingen
+    date: 1984-06-03
+    season: 1984
+    opponent: Fyllingen
+    opponentClubId: fyllingen
+    competition: andredivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a12ff79fed2a67559e1022de19918832
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840604_102_126_1
+      url: https://www.nb.no/items/a12ff79fed2a67559e1022de19918832?page=9
+      issued: 1984-06-04
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-06-04, side 10, bekrefter Aalesunds FK–Fyllingen 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-06-11-jotun-aalesunds-fk
+    date: 1984-06-11
+    season: 1984
+    opponent: Jotun
+    opponentClubId: jotun
+    competition: andredivisjon
+    homeAway: away
+    score: 0-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ebcdb7ee9e90c82114a5028addd52adc
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840612_102_132_1
+      url: https://www.nb.no/items/ebcdb7ee9e90c82114a5028addd52adc?page=12
+      issued: 1984-06-12
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-06-12, side 13, bekrefter Jotun–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-06-14-clausenengen-aalesunds-fk
     date: 1984-06-14
     season: 1984
@@ -27689,6 +28121,59 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1984-06-15, side 9, bekrefter Clausenengen–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-06-17-sandviken-aalesunds-fk
+    date: 1984-06-17
+    season: 1984
+    opponent: Sandviken
+    opponentClubId: sandviken
+    competition: andredivisjon
+    homeAway: away
+    score: 2-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 2d5684b4eb69da53e4a41f413197eb5d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840618_102_137_1
+      url: https://www.nb.no/items/2d5684b4eb69da53e4a41f413197eb5d?page=8
+      issued: 1984-06-18
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-06-18, side 9, bekrefter Sandviken–Aalesunds FK 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-06-20-aalesunds-fk-clausenengen
     date: 1984-06-20
     season: 1984
@@ -27739,6 +28224,61 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1984-06-21, side 10, bekrefter Aalesunds FK–Clausenengen 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-06-25-aalesunds-fk-langevag
+    date: 1984-06-25
+    season: 1984
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 042a801ac1bccee9bcd4aff5434efb66
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840626_102_144_1
+      url: https://www.nb.no/items/042a801ac1bccee9bcd4aff5434efb66?page=8
+      issued: 1984-06-26
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-06-26, side 9, bekrefter Aalesunds FK–Langevåg 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1984-06-28-aalesunds-fk-lillestrom
     date: 1984-06-28
     season: 1984
@@ -27792,6 +28332,665 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1984-06-29, side 9, bekrefter Aalesunds FK–Lillestrøm 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-07-01-hareid-aalesunds-fk
+    date: 1984-07-01
+    season: 1984
+    opponent: Hareid
+    opponentClubId: hareid
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 99927c8c2beab733646cc59db322f260
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840702_102_149_1
+      url: https://www.nb.no/items/99927c8c2beab733646cc59db322f260?page=10
+      issued: 1984-07-02
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 26
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-07-02, side 11, bekrefter Hareid–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-08-05-bergsoy-aalesunds-fk
+    date: 1984-08-05
+    season: 1984
+    opponent: Bergsøy
+    opponentClubId: bergsoy
+    competition: andredivisjon
+    homeAway: away
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d974fe68a0171dede6d945ffae7adc08
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840806_102_179_1
+      url: https://www.nb.no/items/d974fe68a0171dede6d945ffae7adc08?page=12
+      issued: 1984-08-06
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-08-06, side 13, bekrefter Bergsøy–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-08-11-aalesunds-fk-orsta
+    date: 1984-08-11
+    season: 1984
+    opponent: Ørsta
+    opponentClubId: orsta
+    competition: andredivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: efcdc0a8037882148b8b533731bf2959
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840813_102_185_1
+      url: https://www.nb.no/items/efcdc0a8037882148b8b533731bf2959?page=9
+      issued: 1984-08-13
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 26
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-08-13, side 10, bekrefter Aalesunds FK–Ørsta 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-08-19-ny-krohnborg-aalesunds-fk
+    date: 1984-08-19
+    season: 1984
+    opponent: Ny-Krohnborg
+    opponentClubId: ny-krohnborg
+    competition: andredivisjon
+    homeAway: away
+    score: 2-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7ea433fecfc8eab3bab2e76399983d58
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840820_102_191_1
+      url: https://www.nb.no/items/7ea433fecfc8eab3bab2e76399983d58?page=9
+      issued: 1984-08-20
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-08-20, side 10, bekrefter Ny-Krohnborg–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-08-22-aalesunds-fk-skarbovik
+    date: 1984-08-22
+    season: 1984
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: andredivisjon
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 69bb2df26ef6c3b1c5e9d4f111e0d853
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840823_102_194_1
+      url: https://www.nb.no/items/69bb2df26ef6c3b1c5e9d4f111e0d853?page=8
+      issued: 1984-08-23
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 8
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-08-23, side 9, bekrefter Aalesunds FK–Skarbøvik 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-08-25-halsnoy-aalesunds-fk
+    date: 1984-08-25
+    season: 1984
+    opponent: Halsnøy
+    opponentClubId: halsnoy
+    competition: andredivisjon
+    homeAway: away
+    score: 2-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a87387cbad3b89b77b660f3705b6893e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840827_102_197_1
+      url: https://www.nb.no/items/a87387cbad3b89b77b660f3705b6893e?page=8
+      issued: 1984-08-27
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-08-27, side 9, bekrefter Halsnøy–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-09-02-aalesunds-fk-os
+    date: 1984-09-02
+    season: 1984
+    opponent: Os
+    opponentClubId: os
+    competition: andredivisjon
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: fcc8ddec9a2321387c39551273b63165
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840903_102_203_1
+      url: https://www.nb.no/items/fcc8ddec9a2321387c39551273b63165?page=6
+      issued: 1984-09-03
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-09-03, side 7, bekrefter Aalesunds FK–Os 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-09-09-fyllingen-aalesunds-fk
+    date: 1984-09-09
+    season: 1984
+    opponent: Fyllingen
+    opponentClubId: fyllingen
+    competition: andredivisjon
+    homeAway: away
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 76487e00f8d2cc1a2452ddc87463a19d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840910_102_209_1
+      url: https://www.nb.no/items/76487e00f8d2cc1a2452ddc87463a19d?page=10
+      issued: 1984-09-10
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-09-10, side 11, bekrefter Fyllingen–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-09-16-aalesunds-fk-jotun
+    date: 1984-09-16
+    season: 1984
+    opponent: Jotun
+    opponentClubId: jotun
+    competition: andredivisjon
+    homeAway: home
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7b1616e02707082d0244c0e0ab59636b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840917_102_215_1
+      url: https://www.nb.no/items/7b1616e02707082d0244c0e0ab59636b?page=6
+      issued: 1984-09-17
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-09-17, side 7, bekrefter Aalesunds FK–Jotun 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-09-23-aalesunds-fk-sandviken
+    date: 1984-09-23
+    season: 1984
+    opponent: Sandviken
+    opponentClubId: sandviken
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 16b5c0b77381b7fa65c2aa4796aa0c47
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840924_102_221_1
+      url: https://www.nb.no/items/16b5c0b77381b7fa65c2aa4796aa0c47?page=8
+      issued: 1984-09-24
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - externalReports
+      newPlayers: 13
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-09-24, side 9, bekrefter Aalesunds FK–Sandviken 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-09-30-langevag-aalesunds-fk
+    date: 1984-09-30
+    season: 1984
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: andredivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0a85b5946fa16dcafd097f176fe82570
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19841001_102_227_1
+      url: https://www.nb.no/items/0a85b5946fa16dcafd097f176fe82570?page=8
+      issued: 1984-10-01
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-10-01, side 9, bekrefter Langevåg–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1984-10-07-aalesunds-fk-hareid
+    date: 1984-10-07
+    season: 1984
+    opponent: Hareid
+    opponentClubId: hareid
+    competition: andredivisjon
+    homeAway: home
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 733b2b8243b7cb98cf6e627b12aa59be
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19841008_102_233_1
+      url: https://www.nb.no/items/733b2b8243b7cb98cf6e627b12aa59be?page=8
+      issued: 1984-10-08
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 25
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1984-10-08, side 9, bekrefter Aalesunds FK–Hareid 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-04-28-grand-bodo-aalesunds-fk
     date: 1985-04-28
     season: 1985

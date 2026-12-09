@@ -1,0 +1,118 @@
+id: 1984-09-30-langevag-aalesunds-fk
+date: 1984-09-30
+dateConfidence: exact
+kickoff: 15:30
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 1100
+referee: Ernst Trulssen
+events:
+  - minute: 59
+    type: goal
+    team: home
+    player: Hallgeir Austnes
+  - minute: 60
+    type: substitution
+    team: away
+    player: Stig Kavli
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 64
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 64
+    type: substitution
+    team: home
+    player: Arne Nordal
+    playerOff: Terje Salen
+  - minute: 65
+    type: substitution
+    team: away
+    player: Steinar Krøvel
+    playerOff: Geir Sandal
+lineups:
+  home:
+    starters:
+      - Kjell Sandvik
+      - Nils H. Brandal
+      - Harald Trengereid
+      - Roy Vadseth
+      - Otto Sagdal
+      - Reidar Vågnes
+      - Bill Jensen
+      - Hallgeir Austnes
+      - Terje Salen
+      - Trond Fylling
+      - Per K. Erstad
+    subs:
+      - Arne Nordal
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Geir Sandal
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Grønningsæter
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Steinar Krøvel
+      - Stig Kavli
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0a85b5946fa16dcafd097f176fe82570?page=8
+    date: 1984-10-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e76c24ac45b085990fe66c6aa1d6cc0e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 29.9.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Langevåg–ÅFK i 3. divisjon avdeling D «søndag» kl. 15.30, søndag 30. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a85b5946fa16dcafd097f176fe82570?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 1.10.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Langevåg–AaFK 1–1 sier at kampen ble spilt «gårsdagens», søndag 30. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a85b5946fa16dcafd097f176fe82570?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-10-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
