@@ -466,55 +466,55 @@ Nasjonalbiblioteket.
 | 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #410 |
 | 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #410 |
 | 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #410 |
-| 1968-05-05 | AaFK–Raufoss | 2–1 | «i går» | SMP 6.5.1968 s. 3 og 6 | #PRNR |
-| 1968-05-12 | Mjøndalen–AaFK | 3–1 | «i går» | SMP 13.5.1968 s. 3 | #PRNR |
-| 1968-05-19 | AaFK–Hødd | 1–1 | «i går» | SMP 20.5.1968 s. 3 og 6 | #PRNR |
-| 1968-05-26 | AaFK–HamKam | 4–0 | «gårsdagens» | SMP 27.5.1968 s. 3 og 6 | #PRNR |
-| 1968-06-03 | Steinkjer–AaFK | 2–4 | «i går» | SMP tirsdag 4.6.1968 s. 3 og 6 | #PRNR |
-| 1968-06-09 | AaFK–Gjøvik-Lyn | 1–1 | «i går» | SMP 10.6.1968 s. 3 | #PRNR |
-| 1968-06-16 | Aurskog–AaFK | 1–2 | «søndag» | Arbeiderbladet 17.6.1968 s. 14; referatet SMP 17.6.1968 s. 2 | #PRNR |
-| 1968-08-11 | Raufoss–AaFK | 0–3 | «i går» | Oppland Arbeiderblad 12.8.1968 s. 12; referatet SMP 12.8.1968 s. 2 | #PRNR |
-| 1968-08-25 | AaFK–Mjøndalen | 0–1 | «i går» | SMP 26.8.1968 s. 3 | #PRNR |
-| 1968-09-01 | Hødd–AaFK | 1–0 | «i går» | SMP 2.9.1968 s. 3 og 6 | #PRNR |
-| 1968-09-08 | HamKam–AaFK | 2–1 | «i går» | SMP 9.9.1968 s. 2 | #PRNR |
-| 1968-09-22 | AaFK–Steinkjer | 3–0 | «gårsdagens» | SMP 23.9.1968 s. 3 | #PRNR |
-| 1968-09-29 | Gjøvik-Lyn–AaFK | 2–3 | «i går» | Oppland Arbeiderblad 30.9.1968 s. 9; referatet SMP 30.9.1968 s. 2 | #PRNR |
-| 1968-10-06 | AaFK–Aurskog | 2–0 | «i går» | SMP 7.10.1968 s. 3 og 6 | #PRNR |
-| 1969-05-04 | HamKam–AaFK | 0–0 | «i går» | SMP 5.5.1969 s. 2 | #PRNR |
-| 1969-05-11 | AaFK–Ørn | 1–2 | «gårsdagens» | SMP 12.5.1969 s. 2 og 3 | #PRNR |
-| 1969-05-15 | Falken–AaFK | 0–3 | «på Lerkendal i går» | SMP fredag 16.5.1969 s. 2 | #PRNR |
-| 1969-06-08 | Aurskog–AaFK | 1–1 | «i går» | SMP 9.6.1969 s. 3 | #PRNR |
-| 1969-06-15 | AaFK–Frigg | 0–3 | «søndag» | Arbeiderbladet 16.6.1969 s. 11; referatet SMP 16.6.1969 s. 3 og 6 | #PRNR |
-| 1969-06-21 | Raufoss–AaFK | 1–1 | «lørdag» | Oppland Arbeiderblad 23.6.1969 s. 10; referatet SMP 23.6.1969 s. 2 | #PRNR |
-| 1969-08-10 | AaFK–HamKam | 0–1 | «i går» | SMP 11.8.1969 s. 2 og 3 | #PRNR |
-| 1969-08-17 | Ørn–AaFK | 0–2 | «søndag» | SMP 18.8.1969 s. 2 | #PRNR |
-| 1969-08-31 | AaFK–Falken | 2–1 | «på Aksla i går» | SMP 1.9.1969 s. 2 | #PRNR |
-| 1969-09-07 | AaFK–Aurskog | 2–0 | «søndag» | Glåmdalen 8.9.1969 s. 7; referatet SMP 8.9.1969 s. 2 | #PRNR |
-| 1969-09-14 | Stabæk–AaFK | 5–1 | «i går» | Arbeiderbladet 15.9.1969 s. 17; referatet SMP 15.9.1969 s. 2 | #PRNR |
-| 1969-09-28 | AaFK–Raufoss | 6–1 | «i går» | SMP 29.9.1969 s. 3 | #PRNR |
-| 1969-10-05 | Frigg–AaFK | 0–3 | «på Bislett i går» | SMP 6.10.1969 s. 2 | #PRNR |
-| 1970-05-09 | Vålerengen–AaFK | 0–3 | «lørdag» | SMP 11.5.1970 s. 2 | #PRNR |
-| 1970-05-15 | AaFK–Steinkjer | 0–0 | «i går» | SMP lørdag 16.5.1970 s. 6 | #PRNR |
-| 1970-05-24 | Eik-Tønsberg–AaFK | 0–0 | «i går» | SMP 25.5.1970 s. 2 | #PRNR |
-| 1970-05-31 | AaFK–Lyn | 0–4 | «i går» | SMP 1.6.1970 s. 3 | #PRNR |
-| 1970-06-14 | Raufoss–AaFK | 2–1 | «i går» | SMP 15.6.1970 s. 2 | #PRNR |
-| 1970-06-21 | AaFK–Drafn | 3–1 | «i går» | SMP 22.6.1970 s. 2 | #PRNR |
-| 1970-08-02 | Aurskog–AaFK | 0–4 | «i går» | SMP 3.8.1970 s. 2 | #PRNR |
-| 1970-08-16 | AaFK–Vålerengen | 1–1 | «gårsdagens» | SMP 17.8.1970 s. 3 og 6 | #PRNR |
-| 1970-08-23 | Steinkjer–AaFK | 0–0 | «gårsdagens» | SMP 24.8.1970 s. 2 | #PRNR |
-| 1970-09-06 | AaFK–Eik-Tønsberg | 1–1 | «i går» | SMP 7.9.1970 s. 3 og 6 | #PRNR |
-| 1970-09-20 | Lyn–AaFK | 1–0 | «søndag» | Arbeiderbladet 21.9.1970 s. 16; referatet SMP 21.9.1970 s. 2 | #PRNR |
-| 1970-09-27 | AaFK–Raufoss | 2–0 | «i går» | SMP 28.9.1970 s. 7 | #PRNR |
-| 1970-10-11 | Drafn–AaFK | 0–1 | «i går» | SMP 12.10.1970 s. 6 | #PRNR |
-| 1971-05-09 | AaFK–Aurskog | 0–0 | «i går» | SMP 10.5.1971 s. 6 | #PRNR |
-| 1971-06-11 | Skeid–AaFK | 1–0 | «i går» | SMP lørdag 12.6.1971 s. 6 | #PRNR |
-| 1971-06-20 | AaFK–Steinkjer | 4–0 | «i går» | SMP 21.6.1971 s. 7 | #PRNR |
-| 1971-08-08 | AaFK–Molde | 2–1 | «i går» | SMP 9.8.1971 s. 3 | #PRNR |
-| 1971-08-22 | Aurskog–AaFK | 0–0 | «søndag» | SMP 23.8.1971 s. 6 | #PRNR |
-| 1971-08-29 | AaFK–Raufoss | 2–3 | «i går» | SMP 30.8.1971 s. 7 og 8 | #PRNR |
-| 1971-09-05 | Stabæk–AaFK | 2–1 | «i går» | SMP 6.9.1971 s. 6 | #PRNR |
-| 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #PRNR |
-| 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #PRNR |
+| 1968-05-05 | AaFK–Raufoss | 2–1 | «i går» | SMP 6.5.1968 s. 3 og 6 | #417 |
+| 1968-05-12 | Mjøndalen–AaFK | 3–1 | «i går» | SMP 13.5.1968 s. 3 | #417 |
+| 1968-05-19 | AaFK–Hødd | 1–1 | «i går» | SMP 20.5.1968 s. 3 og 6 | #417 |
+| 1968-05-26 | AaFK–HamKam | 4–0 | «gårsdagens» | SMP 27.5.1968 s. 3 og 6 | #417 |
+| 1968-06-03 | Steinkjer–AaFK | 2–4 | «i går» | SMP tirsdag 4.6.1968 s. 3 og 6 | #417 |
+| 1968-06-09 | AaFK–Gjøvik-Lyn | 1–1 | «i går» | SMP 10.6.1968 s. 3 | #417 |
+| 1968-06-16 | Aurskog–AaFK | 1–2 | «søndag» | Arbeiderbladet 17.6.1968 s. 14; referatet SMP 17.6.1968 s. 2 | #417 |
+| 1968-08-11 | Raufoss–AaFK | 0–3 | «i går» | Oppland Arbeiderblad 12.8.1968 s. 12; referatet SMP 12.8.1968 s. 2 | #417 |
+| 1968-08-25 | AaFK–Mjøndalen | 0–1 | «i går» | SMP 26.8.1968 s. 3 | #417 |
+| 1968-09-01 | Hødd–AaFK | 1–0 | «i går» | SMP 2.9.1968 s. 3 og 6 | #417 |
+| 1968-09-08 | HamKam–AaFK | 2–1 | «i går» | SMP 9.9.1968 s. 2 | #417 |
+| 1968-09-22 | AaFK–Steinkjer | 3–0 | «gårsdagens» | SMP 23.9.1968 s. 3 | #417 |
+| 1968-09-29 | Gjøvik-Lyn–AaFK | 2–3 | «i går» | Oppland Arbeiderblad 30.9.1968 s. 9; referatet SMP 30.9.1968 s. 2 | #417 |
+| 1968-10-06 | AaFK–Aurskog | 2–0 | «i går» | SMP 7.10.1968 s. 3 og 6 | #417 |
+| 1969-05-04 | HamKam–AaFK | 0–0 | «i går» | SMP 5.5.1969 s. 2 | #417 |
+| 1969-05-11 | AaFK–Ørn | 1–2 | «gårsdagens» | SMP 12.5.1969 s. 2 og 3 | #417 |
+| 1969-05-15 | Falken–AaFK | 0–3 | «på Lerkendal i går» | SMP fredag 16.5.1969 s. 2 | #417 |
+| 1969-06-08 | Aurskog–AaFK | 1–1 | «i går» | SMP 9.6.1969 s. 3 | #417 |
+| 1969-06-15 | AaFK–Frigg | 0–3 | «søndag» | Arbeiderbladet 16.6.1969 s. 11; referatet SMP 16.6.1969 s. 3 og 6 | #417 |
+| 1969-06-21 | Raufoss–AaFK | 1–1 | «lørdag» | Oppland Arbeiderblad 23.6.1969 s. 10; referatet SMP 23.6.1969 s. 2 | #417 |
+| 1969-08-10 | AaFK–HamKam | 0–1 | «i går» | SMP 11.8.1969 s. 2 og 3 | #417 |
+| 1969-08-17 | Ørn–AaFK | 0–2 | «søndag» | SMP 18.8.1969 s. 2 | #417 |
+| 1969-08-31 | AaFK–Falken | 2–1 | «på Aksla i går» | SMP 1.9.1969 s. 2 | #417 |
+| 1969-09-07 | AaFK–Aurskog | 2–0 | «søndag» | Glåmdalen 8.9.1969 s. 7; referatet SMP 8.9.1969 s. 2 | #417 |
+| 1969-09-14 | Stabæk–AaFK | 5–1 | «i går» | Arbeiderbladet 15.9.1969 s. 17; referatet SMP 15.9.1969 s. 2 | #417 |
+| 1969-09-28 | AaFK–Raufoss | 6–1 | «i går» | SMP 29.9.1969 s. 3 | #417 |
+| 1969-10-05 | Frigg–AaFK | 0–3 | «på Bislett i går» | SMP 6.10.1969 s. 2 | #417 |
+| 1970-05-09 | Vålerengen–AaFK | 0–3 | «lørdag» | SMP 11.5.1970 s. 2 | #417 |
+| 1970-05-15 | AaFK–Steinkjer | 0–0 | «i går» | SMP lørdag 16.5.1970 s. 6 | #417 |
+| 1970-05-24 | Eik-Tønsberg–AaFK | 0–0 | «i går» | SMP 25.5.1970 s. 2 | #417 |
+| 1970-05-31 | AaFK–Lyn | 0–4 | «i går» | SMP 1.6.1970 s. 3 | #417 |
+| 1970-06-14 | Raufoss–AaFK | 2–1 | «i går» | SMP 15.6.1970 s. 2 | #417 |
+| 1970-06-21 | AaFK–Drafn | 3–1 | «i går» | SMP 22.6.1970 s. 2 | #417 |
+| 1970-08-02 | Aurskog–AaFK | 0–4 | «i går» | SMP 3.8.1970 s. 2 | #417 |
+| 1970-08-16 | AaFK–Vålerengen | 1–1 | «gårsdagens» | SMP 17.8.1970 s. 3 og 6 | #417 |
+| 1970-08-23 | Steinkjer–AaFK | 0–0 | «gårsdagens» | SMP 24.8.1970 s. 2 | #417 |
+| 1970-09-06 | AaFK–Eik-Tønsberg | 1–1 | «i går» | SMP 7.9.1970 s. 3 og 6 | #417 |
+| 1970-09-20 | Lyn–AaFK | 1–0 | «søndag» | Arbeiderbladet 21.9.1970 s. 16; referatet SMP 21.9.1970 s. 2 | #417 |
+| 1970-09-27 | AaFK–Raufoss | 2–0 | «i går» | SMP 28.9.1970 s. 7 | #417 |
+| 1970-10-11 | Drafn–AaFK | 0–1 | «i går» | SMP 12.10.1970 s. 6 | #417 |
+| 1971-05-09 | AaFK–Aurskog | 0–0 | «i går» | SMP 10.5.1971 s. 6 | #417 |
+| 1971-06-11 | Skeid–AaFK | 1–0 | «i går» | SMP lørdag 12.6.1971 s. 6 | #417 |
+| 1971-06-20 | AaFK–Steinkjer | 4–0 | «i går» | SMP 21.6.1971 s. 7 | #417 |
+| 1971-08-08 | AaFK–Molde | 2–1 | «i går» | SMP 9.8.1971 s. 3 | #417 |
+| 1971-08-22 | Aurskog–AaFK | 0–0 | «søndag» | SMP 23.8.1971 s. 6 | #417 |
+| 1971-08-29 | AaFK–Raufoss | 2–3 | «i går» | SMP 30.8.1971 s. 7 og 8 | #417 |
+| 1971-09-05 | Stabæk–AaFK | 2–1 | «i går» | SMP 6.9.1971 s. 6 | #417 |
+| 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #417 |
+| 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #417 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
