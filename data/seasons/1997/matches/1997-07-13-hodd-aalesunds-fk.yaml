@@ -10,17 +10,90 @@ competition:
 home:
   clubId: hodd
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1973
+referee: Kjell Alseth
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Harald Aasland Riise
+  - minute: 76
+    type: goal
+    team: home
+    player: Frode Tømmerbakk
+  - minute: 77
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 81
+    type: substitution
+    team: home
+    player: Lee Hughes
+    playerOff: Stein Holsvik
+  - minute: 81
+    type: substitution
+    team: away
+    player: Kenneth Ove Sunde
+    playerOff: Sture Fladmark
+  - minute: 89
+    type: substitution
+    team: home
+    player: Olav Haug Vikebakk
+    playerOff: Frode Tømmerbakk
+  - minute: 90
+    type: goal
+    team: home
+    player: André Nevstad
+lineups:
+  home:
+    starters:
+      - Trond Hjelle
+      - Trond Helgesen
+      - Even Blakstad
+      - Sindre Eid
+      - Bjørn Bakken
+      - Tor Arild Haddal
+      - André Nevstad
+      - Kenneth Giske
+      - Tarje Nordstrand Jacobsen
+      - Frode Tømmerbakk
+      - Harald Aasland Riise
+    subs:
+      - Stein Holsvik
+      - Lee Hughes
+      - Olav Haug Vikebakk
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Sture Fladmark
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
+      - Kristian Klausen
+    subs:
+      - Kenneth Ove Sunde
+      - Christian Busæt
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c643bdf883231f1b34798018e8324f73?page=17
     date: 1997-07-15
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/94ece659fa94abe91400ed0f338c415f?page=14
+    date: 1997-07-14
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1997/First.html
@@ -39,15 +112,29 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-07-13-hodd-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/94ece659fa94abe91400ed0f338c415f?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1997-07-14, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970715-c643bdf883231f1b34798018e8324f73
     page: "18"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-07-13-hodd-aalesunds-fk
+manual: []

@@ -86,6 +86,8 @@ Lesemåtene står i `NB_CANONICAL_NEWSPAPER_ENRICHMENT.md`. De viktigste:
 - «Spilte NN minutter» gir minutt 90 − NN. «Etter pause» gir 46.
 - Innbytte på overtid eller i tilleggstid føres uten minutt.
 - Mål i tilleggstid føres som `{ minute: 90, stoppage: N, printedMinute: "90+N" }`.
+- Mål uten minutt føres med navn og lag, i den rekkefølgen de falt. Kampfila tar dem
+  inn i den rekkefølgen. Kort uten minutt blir stående i lesefila.
 - En pausestilling som ikke går opp med målrekka, føres ikke. Det forklares i `note`.
 - Uklare bytter står i `note`. De gjettes ikke.
 
