@@ -1,0 +1,56 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1956.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1956 har ingen faktaboks. Resultat, målscorere og dommer står i løpende
+# tekst, og minuttet står bare ved noen av målene. Referatene gir ikke laguttak.
+#
+# Kampene er de to seriekampene som manglet i landsdelsserien 1956/57
+# (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1956.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1956-08-03-aalesunds-fk-rollon
+    issueId: "3eca019297cf1ae20ba6a1509e9b26f5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560804_74_179_1
+    issued: 1956-08-04
+    page: 5
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    referee: Johnny Walle
+    refereeClub: Aksla
+    events: []
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Pausen er ikke trykt, men kampen endte 0–0.
+  - matchId: 1956-08-26-hodd-aalesunds-fk
+    issueId: "8d0dc294d91886582964b377ccdb6506"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560827_74_198_1
+    issued: 1956-08-27
+    page: 2
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Høddvoll Stadion
+    referee: Jakob Foss
+    refereeClub: Spjelkavik
+    events:
+      - { minute: 15, type: goal, team: home, player: Olav K. Saunes }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Bare Hødds første mål har målscorer i referatet.
+    note: >-
+      Ingen laguttak eller tilskuertall i referatet. Hødd scoret to ganger i løpet av de første fem
+      minuttene etter pause, ÅFK reduserte til 1–3, og Hødd scoret tre til. Banen er trykt «Høddvoll».

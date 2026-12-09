@@ -1,22 +1,45 @@
 # Lesinger fra faksimilen av Sunnmørsposten, sesongen 1988.
 # Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
 #
-# Arkivet har bare de to NM-kampene fra 1988. Boksen er som i 1987: resultat og pause, bane,
-# tilskuere, mål med stilling og minutt, dommer med klubb og gule kort uten minutt.
-# Boksen fra Hareid har ikke laget. Boksen fra Clausenengen gir AaFKs lag bare med etternavn,
-# og ingen annen boks fra 1988 gir fornavnene, så laget er ikke ført.
+# NM-kampene: boksen er som i 1987: resultat og pause, bane, tilskuere, mål med stilling og
+# minutt, dommer med klubb og gule kort uten minutt. Boksen fra Hareid har ikke laget. Boksen
+# fra Clausenengen gir AaFKs lag bare med etternavn, så laget er ikke ført der.
+#
+# Seriekampene i 2. divisjon avdeling B: boksen gir i tillegg AaFKs lag med innbytterne i
+# parentes, med minutt, og kort uten minutt. Kortene blir derfor stående her, ikke i kampfila.
+# Stjernene etter laget er en vurdering og føres ikke. Datoen står i kampfila med dagordet
+# fra referatet, og avsparkstiden er fra kampprogrammet i avisa dagen før eller lørdagen før.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1988.yaml
 contract: nb-facsimile-readings@1
 newspaper: Sunnmørsposten
 providerId: nasjonalbiblioteket
-readAt: 2026-12-08
+readAt: 2026-12-09
 reader: assistant
 access: >-
   Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
   dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
   så den kan etterprøves av andre med samme tilgang.
+names:
+  # Som i 1987: arkivet har Lars Johan Bjerknes. Boksene skriver oftest Lasse Bjerknes,
+  # noen ganger Lars J. Bjerknes eller hele navnet. Laget har bare én Bjerknes.
+  Lasse Bjerknes: Lars Johan Bjerknes
+  Lars J. Bjerknes: Lars Johan Bjerknes
+  # De fleste boksene skriver Axel Martinussen. Boksene 23. mai og 14. august skriver
+  # Marthinussen, boksen 7. august Marthinussem.
+  Axel Marthinussen: Axel Martinussen
+  Axel Marthinussem: Axel Martinussen
+  # Boksen 5. juni. Stjernelista i samme boks skriver Frank Austdal.
+  Frank Ausdal: Frank Austdal
+  Einar Roth: Einar Arne Roth
+  # Boksene 1. mai og 31. juli. Arkivet og de andre boksene har Frank Mathiesen.
+  Frank Mathisen: Frank Mathiesen
+  # Mjølner-spilleren som senere trente AaFK. Boksen 9. oktober skriver Nordmark i mållista
+  # og Normark under gule kort.
+  Ivar Morten Nordmark: Ivar Morten Normark
+  # Innbytteren mot Strindheim 7. august. Boksene fra 1986 skriver Tor Knutsen, som arkivet har.
+  Tor Knudsen: Tor Knutsen
 readings:
   - matchId: 1988-05-18-aalesunds-fk-hareid
     issueId: "2a0e1650e2c38e1e64e772c5b8a13642"
@@ -55,3 +78,518 @@ readings:
       Ødegård, Syversen, Fladmark, Hagen (Dyrkorn 65.), Kristiansen, Ytterland, Bjerknes
       (Martinussen 46.), Roth og Holm. Ingen annen boks fra 1988 gir fornavnene, så laget er
       ikke ført.
+  - matchId: 1988-05-01-aalesunds-fk-stromsgodset
+    issueId: "91f7dad94ba2d9435aceb2964f1d0632"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880502_106_100_1
+    issued: 1988-05-02
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1528
+    referee: Torbjørn Aass
+    refereeClub: Rosenborg
+    events:
+      - { minute: 80, type: goal, team: home, player: Flemming Dyrkorn }
+      - { minute: 89, type: goal, team: home, player: Einar Arne Roth }
+      - { type: yellow_card, team: home, player: Axel Martinussen }
+      - { type: yellow_card, team: away, player: Frode Johannessen }
+    lineups:
+      - team: home
+        starters: [Frank Mathisen, Frank Austdal, Eivind Syversen, Axel Martinussen, Sture Fladmark, Erling Ytterland, Morten Kristiansen, Lasse Bjerknes, Tore Brogstad, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Jarle Ødegård, minute: 7, replaced: Eivind Syversen }
+          - { player: Per Arne Aase, minute: 89, replaced: Erling Ytterland }
+    note: Laget skriver Frank Mathisen.
+  - matchId: 1988-05-08-aalesunds-fk-faaberg
+    issueId: "7a09d7da01aef8a8b883040017aae9dc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880509_106_106_1
+    issued: 1988-05-09
+    page: 9
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 1820
+    referee: Rolf Madsen
+    refereeClub: Clausenengen
+    events:
+      - { minute: 35, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 67, type: penalty_goal, team: home, player: Einar Arne Roth }
+      - { minute: 76, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 84, type: goal, team: away, player: Knut Befring }
+      - { type: yellow_card, team: home, player: Flemming Dyrkorn }
+      - { type: yellow_card, team: home, player: Axel Martinussen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Axel Martinussen, Sture Fladmark, Lasse Bjerknes, Morten Kristiansen, Tore Brogstad, Eivind Syversen, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Erling Ytterland, minute: 86, replaced: Flemming Dyrkorn }
+    note: Ingen kort i boksen.
+  - matchId: 1988-05-12-namsos-aalesunds-fk
+    issueId: "2c2816794db80daf4b41e1b38bc50bba"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880513_106_109_1
+    issued: 1988-05-13
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kleppen stadion
+    attendance: 1103
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 42, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 65, type: goal, team: away, player: Arild Holm }
+      - { minute: 83, type: penalty_goal, team: home, player: Jan Ove Gulstad }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Eivind Syversen, Jarle Ødegård, Tore Brogstad, Lasse Bjerknes, Morten Kristiansen, Arild Holm, Erling Ytterland, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Per Arne Aase, minute: 79, replaced: Morten Kristiansen }
+  - matchId: 1988-05-15-aalesunds-fk-strindheim
+    issueId: "9c51fd36c8478ea52466feb4d0ecfba3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880516_106_111_1
+    issued: 1988-05-16
+    page: 9
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 2520
+    referee: Kjell Spanne
+    refereeClub: Vard
+    events:
+      - { minute: 75, type: goal, team: away, player: Håkon Jørgensen }
+      - { type: yellow_card, team: away, player: Håkon Jørgensen }
+      - { type: red_card, team: away, player: Torgeir Vatten }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Eivind Syversen, Jarle Ødegård, Tore Brogstad, Lasse Bjerknes, Morten Kristiansen, Arild Holm, Erling Ytterland, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Axel Martinussen, minute: 81, replaced: Tore Brogstad }
+    note: Referatet nevner ikke dagen. Den er fra kampprogrammet 14.5.1988, og forhåndsintervjuet med Arild Holm på samme side sier at han debuterer på Kråmyra «søndag» mot Strindheim.
+  - matchId: 1988-05-23-aalesunds-fk-alvdal
+    issueId: "2bf4ae5f82650ca34cea9b3c6e3a010e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880524_106_116_1
+    issued: 1988-05-24
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1800
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 7, type: goal, team: home, player: Flemming Dyrkorn }
+      - { minute: 62, type: goal, team: home, player: Einar Arne Roth }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Axel Marthinussen, Sture Fladmark, Erling Ytterland, Morten Kristiansen, Eivind Syversen, Tore Brogstad, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Arild Holm, minute: 46, replaced: Erling Ytterland }
+          - { player: Per Arne Aase, minute: 80, replaced: Flemming Dyrkorn }
+    note: Ingen kort i boksen. Laget skriver Axel Marthinussen.
+  - matchId: 1988-05-29-skarp-aalesunds-fk
+    issueId: "dc8737e817f423d911ff1a473ed33880"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880530_106_121_1
+    issued: 1988-05-30
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Valhall stadion
+    attendance: 523
+    referee: Stig Eriksen
+    refereeClub: Steinkjer
+    events:
+      - { minute: 7, type: goal, team: home, player: Ståle Killie }
+      - { minute: 77, type: goal, team: away, player: Arild Holm }
+      - { type: yellow_card, team: home, player: Trond Nilsen }
+      - { type: yellow_card, team: home, player: Arnfinn Soleng }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Eivind Syversen, Sture Fladmark, Erling Ytterland, Lasse Bjerknes, Morten Kristiansen, Tore Brogstad, Einar Arne Roth, Flemming Dyrkorn]
+        substitutes:
+          - { player: Arild Holm, minute: 65, replaced: Lasse Bjerknes }
+          - { player: Per Arne Aase, minute: 76, replaced: Flemming Dyrkorn }
+  - matchId: 1988-06-05-aalesunds-fk-mjondalen
+    issueId: "7398b5a6f85dffac8a74b286ec1fd43f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880606_106_127_1
+    issued: 1988-06-06
+    page: 9
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2310
+    referee: Tor Sunde
+    refereeClub: KFK
+    events:
+      - { minute: 13, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 42, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 49, type: goal, team: away, player: Rune Engan }
+      - { minute: 65, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 85, type: goal, team: home, player: Arild Holm }
+      - { type: yellow_card, team: away, player: Jørn Gruer }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Ausdal, Eivind Syversen, Jarle Ødegård, Sture Fladmark, Erling Ytterland, Lasse Bjerknes, Morten Kristiansen, Tore Brogstad, Einar Roth, Arild Holm]
+    note: Ingen innbyttere i boksen. Laget skriver Frank Ausdal og Einar Roth; stjernelista i samme boks har Frank Austdal.
+  - matchId: 1988-06-19-hamarkameratene-aalesunds-fk
+    issueId: "d3cfd240d5bc54e615f611dd560d8e53"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880620_106_139_1
+    issued: 1988-06-20
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Briskeby gressbane
+    attendance: 2015
+    referee: Roger Enger
+    refereeClub: Sirius
+    events:
+      - { minute: 30, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 56, type: goal, team: home, player: Cato Erstad }
+      - { type: yellow_card, team: away, player: Jarle Ødegård }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Eivind Syversen, Sture Fladmark, Erling Ytterland, Morten Kristiansen, Lars J. Bjerknes, Tore Brogstad, Arild Holm, Ernie Rekdal]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 83, replaced: Lars J. Bjerknes }
+          - { player: Petter Hagen, minute: 79, replaced: Tore Brogstad }
+    note: Laget skriver Lars J. Bjerknes.
+  - matchId: 1988-06-26-bodo-glimt-aalesunds-fk
+    issueId: "fc2e149aa21139f0270fe35025652ad9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880627_106_145_1
+    issued: 1988-06-27
+    page: 9
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    venue: Aspmyra stadion
+    attendance: 1170
+    referee: Terje Singsaas
+    refereeClub: Steinkjer
+    events:
+      - { minute: 2, printedMinute: "1.30", type: penalty_goal, team: home, player: Bjørn Nilsen }
+      - { minute: 31, type: goal, team: home, player: Steinar Nordvik }
+      - { minute: 40, type: goal, team: home, player: Bjørn Nilsen }
+      - { minute: 58, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 70, type: goal, team: home, player: Bjørn Nilsen }
+      - { minute: 86, type: goal, team: home, player: Steinar Nordvik }
+      - { minute: 88, type: penalty_goal, team: home, player: Steinar Nordvik }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Morten Kristiansen }
+      - { type: yellow_card, team: home, player: Dag T. Berntsen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Eivind Syversen, Sture Fladmark, Erling Ytterland, Morten Kristiansen, Lasse Bjerknes, Tore Brogstad, Einar Arne Roth, Arild Holm]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 67, replaced: Lasse Bjerknes }
+          - { player: Petter Hagen, minute: 75, replaced: Einar Arne Roth }
+  - matchId: 1988-07-03-aalesunds-fk-sunndal
+    issueId: "d9359079704c17c105b3ac3c625153e7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880704_106_151_1
+    issued: 1988-07-04
+    page: 11
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    referee: Arne Grindstuen
+    refereeClub: Sel
+    events:
+      - { minute: 16, type: goal, team: home, player: Morten Kristiansen }
+      - { minute: 70, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 82, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Edmund Kammen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Eivind Syversen, Sture Fladmark, Erling Ytterland, Lasse Bjerknes, Morten Kristiansen, Tore Brogstad, Einar Arne Roth, Ernie Rekdal]
+        substitutes:
+          - { player: Arild Holm, minute: 70, replaced: Ernie Rekdal }
+    note: Boksen har ikke tilskuertall.
+  - matchId: 1988-07-10-mjolner-aalesunds-fk
+    issueId: "8776270b4be151798c42e1601af80063"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880711_106_157_1
+    issued: 1988-07-11
+    page: 9
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Narvik stadion
+    attendance: 1115
+    referee: Ole Sørdal
+    refereeClub: Fauske/Sprint
+    events:
+      - { minute: 40, type: penalty_goal, team: home, player: Elling Berntsen }
+      - { minute: 48, type: goal, team: home, player: Jan Viktor Nilsen }
+      - { minute: 60, type: goal, team: home, player: Svein Arne Henriksen }
+      - { minute: 64, type: goal, team: home, player: Roy Holm }
+      - { minute: 80, type: goal, team: home, player: Svein Arne Henriksen }
+      - { minute: 87, type: goal, team: away, player: Einar Arne Roth }
+    note: Boksen gir bare ti spillere i AaFKs lag, så laget er ikke ført. Innbytterne var Petter Hagen for Sture Fladmark (70.) og Arild Holm for Ernie Rekdal (50.). En brett går gjennom boksen; Roy Holm er lest i referatet.
+  - matchId: 1988-07-17-stromsgodset-aalesunds-fk
+    issueId: "594590045b32abb4c71e31fc45597f01"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880718_106_163_1
+    issued: 1988-07-18
+    page: 9
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Marienlyst stadion
+    attendance: 1720
+    referee: Arild Haugstad
+    refereeClub: Faaberg
+    events:
+      - { minute: 61, type: goal, team: away, player: Morten Kristiansen }
+      - { type: yellow_card, team: home, player: Roger Knutsen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Axel Martinussen, Eivind Syversen, Tore Brogstad, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Petter Hagen, Einar Arne Roth, Erling Ytterland]
+  - matchId: 1988-07-31-faaberg-aalesunds-fk
+    issueId: "415c17731d3198479dcdbc0ac1593672"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880801_106_175_1
+    issued: 1988-08-01
+    page: 9
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Jorekstad
+    attendance: 903
+    referee: Svein Mathisen
+    refereeClub: Østsiden
+    events:
+      - { minute: 9, type: penalty_goal, team: away, player: Einar Arne Roth }
+      - { minute: 21, type: goal, team: home, player: Kai O. Haugstad }
+      - { minute: 27, type: goal, team: home, player: Ulf Tore Johansen }
+      - { minute: 36, type: penalty_goal, team: home, player: Jørn Skjærvik }
+      - { minute: 66, type: goal, team: home, player: Kai O. Haugstad }
+      - { type: yellow_card, team: home, player: Jørn Skjærvik }
+      - { type: yellow_card, team: home, player: Geir Fonstad }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [Frank Mathisen, Frode Hessen, Eivind Syversen, Axel Martinussen, Tore Brogstad, Erling Ytterland, Morten Kristiansen, Sture Fladmark, Lasse Bjerknes, Einar Arne Roth, Petter Hagen]
+        substitutes:
+          - { player: Jarle Ødegård, minute: 46, replaced: Frode Hessen }
+    note: Laget skriver Frank Mathisen, kortlista Frank Mathiesen.
+  - matchId: 1988-08-07-strindheim-aalesunds-fk
+    issueId: "42de390b779206afbb2cee85fa71a9c1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880808_106_181_1
+    issued: 1988-08-08
+    page: 10
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Lerkendal
+    attendance: 204
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 38, type: goal, team: home, player: Tor Leirstein }
+      - { minute: 63, type: goal, team: home, player: Bjørn Augdal }
+      - { minute: 65, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 69, type: penalty_goal, team: away, player: Morten Kristiansen }
+      - { minute: 79, type: goal, team: home, player: Ivar Sommervold }
+      - { type: yellow_card, team: home, player: Øistein Benjaminsen }
+      - { type: yellow_card, team: home, player: Torgeir Vatten }
+      - { type: red_card, team: home, player: Øistein Benjaminsen }
+    lineups:
+      - team: away
+        starters: [Finn Saltskår, Sture Fladmark, Jarle Ødegård, Axel Marthinussem, Tore Brogstad, Lars Johan Bjerknes, Eivind Syversen, Morten Kristiansen, Petter Hagen, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Tor Knudsen, minute: 83, replaced: Jarle Ødegård }
+    note: Laget skriver Lars Johan Bjerknes og Axel Marthinussem.
+  - matchId: 1988-08-14-aalesunds-fk-namsos
+    issueId: "8f8c67d0c70d78de83b854ef88f852f5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880815_106_187_1
+    issued: 1988-08-15
+    page: 11
+    printed: { home: 7, away: 2 }
+    halfTime: { home: 4, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1085
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 1, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 12, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 18, type: goal, team: away, player: Per Ivar Fornes }
+      - { minute: 20, type: penalty_goal, team: home, player: Einar Arne Roth }
+      - { minute: 29, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 50, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 55, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 62, type: penalty_goal, team: away, player: Jan Ove Gulstad }
+      - { minute: 66, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Ernie Rekdal }
+      - { type: yellow_card, team: away, player: Jan Laugen }
+      - { type: red_card, team: home, player: Tore Brogstad }
+      - { type: red_card, team: away, player: Jan Laugen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Eivind Syversen, Axel Marthinussen, Tore Brogstad, Lars Johan Bjerknes, Morten Kristiansen, Sture Fladmark, Petter Hagen, Erling Ytterland, Einar Arne Roth]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 46, replaced: Petter Hagen }
+    note: Laget skriver Lars Johan Bjerknes og Axel Marthinussen. Tore Brogstad og Jan Laugen står med både gult og rødt kort, uten minutt.
+  - matchId: 1988-08-21-alvdal-aalesunds-fk
+    issueId: "22182b0a02fcf5f6ad1a70765bd557b1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880822_106_193_1
+    issued: 1988-08-22
+    page: 9
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Steimoegga stadion
+    attendance: 822
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 16, type: goal, team: away, player: Morten Kristiansen }
+      - { minute: 40, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 50, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 77, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Sture Fladmark }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Axel Martinussen, Eivind Syversen, Per Arne Aase, Lasse Bjerknes, Sture Fladmark, Morten Kristiansen, Petter Hagen, Erling Ytterland, Einar Arne Roth]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 72, replaced: Petter Hagen }
+          - { player: Jarle Ødegård, minute: 78, replaced: Sture Fladmark }
+  - matchId: 1988-08-28-aalesunds-fk-skarp
+    issueId: "205ef7011a54155a564d187676ca940b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880829_106_199_1
+    issued: 1988-08-29
+    page: 9
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 1206
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 10, type: goal, team: away, player: Bjørn Tore Haugen }
+      - { minute: 35, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 84, type: goal, team: home, player: Eivind Syversen }
+      - { minute: 90, type: goal, team: home, player: Einar Arne Roth }
+      - { type: red_card, team: away, player: Bjørn Tore Haugen }
+      - { type: yellow_card, team: away, player: Trond Hansen }
+      - { type: yellow_card, team: away, player: Thorleif Braathen }
+      - { type: yellow_card, team: away, player: Roy Ludviksen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Axel Martinussen, Eivind Syversen, Per Arne Aase, Erling Ytterland, Morten Kristiansen, Sture Fladmark, Lars J. Bjerknes, Einar Arne Roth, Frode Hessen]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 62, replaced: Frode Hessen }
+    note: Laget skriver Lars J. Bjerknes.
+  - matchId: 1988-09-04-mjondalen-aalesunds-fk
+    issueId: "48cbca578be1f68244cb6d7c07fddddd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880905_106_205_1
+    issued: 1988-09-05
+    page: 9
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nedre Eiker stadion
+    attendance: 1139
+    referee: Knut Inge Johannessen
+    refereeClub: Abildsø
+    events:
+      - { minute: 14, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 65, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 77, type: goal, team: home, player: Per Terje Markussen }
+      - { minute: 89, type: goal, team: away, player: Flemming Dyrkorn }
+      - { type: yellow_card, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Axel Martinussen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Axel Martinussen, Eivind Syversen, Per Arne Aase, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Tore Brogstad, Erling Ytterland, Einar Arne Roth]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 83, replaced: Einar Arne Roth }
+          - { player: Jarle Ødegård, minute: 87, replaced: Erling Ytterland }
+  - matchId: 1988-09-11-aalesunds-fk-hamarkameratene
+    issueId: "ac984e7f6b358b4adf9ae3a5024b9c55"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880912_106_211_1
+    issued: 1988-09-12
+    page: 9
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 3224
+    referee: Geir Ch. Grindheim
+    refereeClub: Djerv 1919
+    events:
+      - { minute: 12, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 33, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 49, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 53, type: goal, team: home, player: Lasse Bjerknes }
+      - { minute: 61, type: goal, team: away, player: Espen Eikebråten }
+      - { minute: 79, type: goal, team: away, player: Hallgeir Finbråten }
+      - { minute: 84, type: goal, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: away, player: Hallgeir Finbråten }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Jarle Ødegård, Axel Martinussen, Eivind Syversen, Per Arne Aase, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Erling Ytterland, Einar Arne Roth, Tore Brogstad]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 83, replaced: Lasse Bjerknes }
+          - { player: Flemming Dyrkorn, minute: 88, replaced: Per Arne Aase }
+  - matchId: 1988-09-25-aalesunds-fk-bodo-glimt
+    issueId: "5d64a9d95fa17a9d19178fddc8c1c51f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880926_106_223_1
+    issued: 1988-09-26
+    page: 13
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 4, away: 1 }
+    venue: Kråmyra
+    attendance: 1300
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 20, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 22, type: goal, team: home, player: Lasse Bjerknes }
+      - { minute: 25, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 29, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 43, type: goal, team: away, player: Tommy Hansen }
+      - { minute: 81, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 83, type: goal, team: away, player: Petter Sollie }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Axel Martinussen, Eivind Syversen, Per Arne Aase, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Einar Arne Roth, Erling Ytterland, Tore Brogstad]
+        substitutes:
+          - { player: Frode Hessen, minute: 72, replaced: Per Arne Aase }
+          - { player: Flemming Dyrkorn, minute: 82, replaced: Erling Ytterland }
+  - matchId: 1988-10-02-sunndal-aalesunds-fk
+    issueId: "a14b945b0519ef21e1e6102e7038717c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19881003_106_229_1
+    issued: 1988-10-03
+    page: 9
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sande stadion
+    attendance: 872
+    referee: Bjørn Krohnborg
+    refereeClub: Faaberg
+    events:
+      - { minute: 7, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 51, type: goal, team: home, player: Gunnar Furu }
+      - { minute: 68, type: goal, team: away, player: Morten Kristiansen }
+      - { minute: 75, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 81, type: goal, team: home, player: Gunnar Furu }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Frank Austdal, Axel Martinussen, Eivind Syversen, Per Arne Aase, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Tore Brogstad, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 85, replaced: Erling Ytterland }
+  - matchId: 1988-10-09-aalesunds-fk-mjolner
+    issueId: "1963c5179f9cffcdc4261c44f24c63c1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19881010_106_235_1
+    issued: 1988-10-10
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    attendance: 4146
+    referee: Kjell Spanne
+    refereeClub: Vard
+    events:
+      - { minute: 6, type: goal, team: away, player: Ivar Morten Nordmark }
+      - { minute: 46, type: goal, team: home, player: Morten Kristiansen }
+      - { type: yellow_card, team: away, player: Ivar Morten Normark }
+      - { type: yellow_card, team: away, player: Svein Arne Henriksen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Axel Martinussen, Tore Brogstad, Lasse Bjerknes, Morten Kristiansen, Sture Fladmark, Ernie Rekdal, Einar Arne Roth, Erling Ytterland]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 84, replaced: Lasse Bjerknes }
+    note: Målscoreren står som Ivar Morten Nordmark i mållista og Ivar Morten Normark under gule kort.

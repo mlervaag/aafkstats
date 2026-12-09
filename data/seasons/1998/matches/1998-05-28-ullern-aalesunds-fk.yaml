@@ -10,17 +10,59 @@ competition:
 home:
   clubId: ullern
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 150
+referee: Bjarne Hansen
+events:
+  - minute: 46
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Joachim Torp
+  - minute: 80
+    type: goal
+    team: home
+    player: Pål Flønes
+  - minute: 83
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Bjørn Tore Hansen
+  - minute: 83
+    type: substitution
+    team: away
+    player: Ola Svensson
+    playerOff: Trond Fredriksen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Johnny Vattøy
+      - Bjørn Tore Hansen
+      - John Arne Riise
+      - Trond Fredriksen
+      - Herman Ekeberg
+      - Amund Skiri
+      - Joachim Torp
+      - Dag Petter Breivik
+    subs:
+      - Roy Magne Sunde
+      - Ola Svensson
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e047c03eda7c43ff359f2569cf3e261e?page=32
     date: 1998-05-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3dbb47d217a708227519e5f52278d9a1?page=21
+    date: 1998-05-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1998/First.html
@@ -39,15 +81,27 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-05-28-ullern-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3dbb47d217a708227519e5f52278d9a1?page=21
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1998-05-29, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980530-e047c03eda7c43ff359f2569cf3e261e
     page: "33"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-05-28-ullern-aalesunds-fk
+manual: []

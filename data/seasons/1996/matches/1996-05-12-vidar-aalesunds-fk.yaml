@@ -16,7 +16,50 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 328
+referee: Ansgar Ophuus
+events:
+  - minute: 45
+    type: goal
+    team: away
+    player: Remi Hanssen
+  - minute: 57
+    type: substitution
+    team: away
+    player: Roy Magne Sunde
+    playerOff: Christian Busæt
+  - minute: 65
+    type: substitution
+    team: away
+    player: Rune Sunde
+    playerOff: Remi Hanssen
+  - minute: 80
+    type: substitution
+    team: away
+    player: Ola Engvik
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 90
+    type: goal
+    team: away
+    player: Kristian Klausen
+lineups:
+  away:
+    starters:
+      - Helge Kolseth
+      - Christian Busæt
+      - Tor Oddvar Torve
+      - Bjarne Austrheim
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Dag Petter Breivik
+      - Remi Hanssen
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Roy Magne Sunde
+      - Ola Engvik
+      - Rune Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1eb844bc114b595b5403a5c5d2568c6b?page=18
@@ -44,13 +87,13 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99016"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1eb844bc114b595b5403a5c5d2568c6b?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1996-05-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960513-1eb844bc114b595b5403a5c5d2568c6b
     page: "19"
@@ -61,5 +104,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 328
-referee: Ansgar Ophuus
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99016"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

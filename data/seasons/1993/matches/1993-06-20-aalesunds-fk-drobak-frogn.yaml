@@ -10,16 +10,61 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: drobak-frogn
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 500
+referee: Frode Kvam
+events:
+  - minute: 51
+    type: substitution
+    team: home
+    player: Kai Birger Myrold
+    playerOff: Roger Lervik
+  - minute: 63
+    type: goal
+    team: away
+    player: Tom Rune Fagernes
+  - minute: 66
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Ole André Fet
+  - minute: 74
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 88
+    type: goal
+    team: away
+    player: Sverre Huseby
+lineups:
+  home:
+    starters:
+      - Finn Saltskår
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Petter Hagen
+      - Dag Petter Breivik
+      - Ole André Fet
+      - Bjarte Skuseth
+      - Jan Ove Lange
+      - Roger Lervik
+      - Kristian Klausen
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=19
+    date: 1993-06-21
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=14
     date: 1993-06-21
 providers:
   - providerId: fotball-no
@@ -40,6 +85,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-06-21, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19930621-e2f7d0a08b940cd93374d6738b518444
+    page: "20"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +111,3 @@ aliases:
   fotball-no: "99048"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19930621-e2f7d0a08b940cd93374d6738b518444
-    page: "20"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

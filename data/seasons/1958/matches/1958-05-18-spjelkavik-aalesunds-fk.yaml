@@ -1,0 +1,66 @@
+id: 1958-05-18-spjelkavik-aalesunds-fk
+date: 1958-05-18
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+home:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+referee: Olav Bigseth
+events:
+  - type: goal
+    team: away
+    player: Kjell Iversen
+  - type: goal
+    team: away
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f105aaa718b018a2652a86d99687e16e?page=1
+    date: 1958-05-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f105aaa718b018a2652a86d99687e16e?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 19.5.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at landsdelsseriekampen ble spilt «på Spjelkavik-banen i går», søndag 18. mai, og at ÅFK vant 2–0. Banen finnes ikke i arkivet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f105aaa718b018a2652a86d99687e16e?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-05-19, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 14) fører «ÅFK—Spjelkavik* 2—0» under Sommer-cupen, merket som bortekamp. Sunnmørsposten kaller kampen en landsdelsseriekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

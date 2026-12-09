@@ -15,8 +15,35 @@ away:
   clubId: byasen
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 509
+referee: Thor Håversen
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: John Arne Riise
+  - minute: 13
+    type: goal
+    team: away
+    player: Arne Winsnes
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Amund Skiri
+      - Glenn Hartmann
+      - Ola Svensson
+      - Dag Petter Breivik
+      - Erling Ytterland
+      - John Arne Riise
+    subs:
+      - Bjørn Brungot
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5ae2e8f00d918f0298db71731f12631b?page=16
@@ -42,12 +69,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-06-21-aalesunds-fk-byasen
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5ae2e8f00d918f0298db71731f12631b?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-06-22, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980622-5ae2e8f00d918f0298db71731f12631b
     page: "17"
@@ -57,4 +87,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 509
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-06-21-aalesunds-fk-byasen
+manual: []

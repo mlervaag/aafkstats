@@ -1,0 +1,110 @@
+id: 1988-10-02-sunndal-aalesunds-fk
+date: 1988-10-02
+dateConfidence: exact
+kickoff: 14:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: sunndal
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+venueId: sande-stadion
+neutralVenue: false
+attendance: 872
+referee: Bjørn Krohnborg
+events:
+  - minute: 7
+    type: goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 51
+    type: goal
+    team: home
+    player: Gunnar Furu
+  - minute: 68
+    type: goal
+    team: away
+    player: Morten Kristiansen
+  - minute: 75
+    type: goal
+    team: away
+    player: Tore Brogstad
+  - minute: 81
+    type: goal
+    team: home
+    player: Gunnar Furu
+  - minute: 85
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Axel Martinussen
+      - Eivind Syversen
+      - Per Arne Aase
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs:
+      - Flemming Dyrkorn
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a14b945b0519ef21e1e6102e7038717c?page=8
+    date: 1988-10-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/51659ab4ce45fb88769222db4860ded3?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 1.10.1988 s. 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Sunndal–ÅFK i 2. divisjon avdeling B «Søndag» kl. 14.00, søndag 2. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a14b945b0519ef21e1e6102e7038717c?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 3.10.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Sunndal–AaFK 2–3 sier at kampen ble spilt «i går», søndag 2. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a14b945b0519ef21e1e6102e7038717c?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-10-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a14b945b0519ef21e1e6102e7038717c?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1988-10-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

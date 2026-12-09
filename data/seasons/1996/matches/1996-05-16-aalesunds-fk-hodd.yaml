@@ -10,16 +10,84 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: hodd
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 3778
+referee: Tommy Skjerven
+events:
+  - minute: 10
+    type: penalty_goal
+    team: away
+    player: Geir Televik
+  - minute: 30
+    type: goal
+    team: away
+    player: Stein Holsvik
+  - minute: 37
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 70
+    type: substitution
+    team: home
+    player: Erik Birkevold
+    playerOff: Christian Busæt
+  - minute: 79
+    type: substitution
+    team: away
+    player: Hans J. Brandal
+    playerOff: Harald Aasland Riise
+  - minute: 86
+    type: substitution
+    team: away
+    player: Erik Rudi
+    playerOff: Stein Holsvik
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Tor Oddvar Torve
+      - Bjarne Austrheim
+      - Pål Stadsnes
+      - Ola Engvik
+      - Erling Ytterland
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Erik Birkevold
+      - Brian Strømsholm
+      - Arnt Johnny Tanem
+  away:
+    starters:
+      - Trond Hjelle
+      - Ole Petter Fjørtoft
+      - Even Blakstad
+      - Sindre Eid
+      - Petter Hagen
+      - Trond Helgesen
+      - Tarje Nordstrand Jacobsen
+      - André Nevstad
+      - Harald Aasland Riise
+      - Geir Televik
+      - Stein Holsvik
+    subs:
+      - Georg Aursnes
+      - Hans J. Brandal
+      - Erik Rudi
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=0
+    date: 1996-05-18
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=25
     date: 1996-05-18
 providers:
   - providerId: fotball-no
@@ -40,6 +108,26 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d4d42b2eba8048da19a5abf4e2af27c?page=25
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-05-18, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960518-9d4d42b2eba8048da19a5abf4e2af27c
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +135,3 @@ aliases:
   fotball-no: "99022"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19960518-9d4d42b2eba8048da19a5abf4e2af27c
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -10,16 +10,91 @@ competition:
 home:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1671
+referee: Kjell Alseth
+events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: André Skotheim
+    playerOff: Stein Holsvik
+  - minute: 60
+    type: substitution
+    team: away
+    player: Christian Busæt
+    playerOff: Roy Magne Sunde
+  - minute: 60
+    type: substitution
+    team: away
+    player: Tor Oddvar Torve
+    playerOff: Rune Sunde
+  - minute: 72
+    type: substitution
+    team: home
+    player: Petter Hagen
+    playerOff: Lee Hughes
+  - minute: 75
+    type: substitution
+    team: away
+    player: Remi Hanssen
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 78
+    type: goal
+    team: home
+    player: Arild Sundgot
+  - minute: 89
+    type: substitution
+    team: home
+    player: Jan Egil Tryggestad
+    playerOff: Tor Arild Haddal
+lineups:
+  home:
+    starters:
+      - Trond Hjelle
+      - Trond Helgesen
+      - Even Blakstad
+      - Sindre Eid
+      - Lee Hughes
+      - Tor Arild Haddal
+      - Tarje Nordstrand Jacobsen
+      - Arild Sundgot
+      - André Nevstad
+      - Stein Holsvik
+      - Geir Televik
+    subs:
+      - Petter Hagen
+      - Jan Egil Tryggestad
+      - André Skotheim
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Brian Strømsholm
+      - Bjarne Austrheim
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Erik Birkevold
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Christian Busæt
+      - Remi Hanssen
+      - Tor Oddvar Torve
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=18
+    date: 1996-08-12
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=14
     date: 1996-08-12
 providers:
   - providerId: fotball-no
@@ -40,6 +115,26 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b9d3dce72749c18ef145bb83ac4146c?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-08-12, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960812-8b9d3dce72749c18ef145bb83ac4146c
+    page: "19"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +142,3 @@ aliases:
   fotball-no: "99088"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19960812-8b9d3dce72749c18ef145bb83ac4146c
-    page: "19"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

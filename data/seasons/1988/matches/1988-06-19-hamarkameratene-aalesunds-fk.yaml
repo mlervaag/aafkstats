@@ -1,0 +1,104 @@
+id: 1988-06-19-hamarkameratene-aalesunds-fk
+date: 1988-06-19
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: hamarkameratene
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: briskeby
+neutralVenue: false
+attendance: 2015
+referee: Roger Enger
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 56
+    type: goal
+    team: home
+    player: Cato Erstad
+  - minute: 79
+    type: substitution
+    team: away
+    player: Petter Hagen
+    playerOff: Tore Brogstad
+  - minute: 83
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Lars Johan Bjerknes
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Morten Kristiansen
+      - Lars Johan Bjerknes
+      - Tore Brogstad
+      - Arild Holm
+      - Ernie Rekdal
+    subs:
+      - Flemming Dyrkorn
+      - Petter Hagen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d3cfd240d5bc54e615f611dd560d8e53?page=8
+    date: 1988-06-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1e9a5dd11770ecb5f49128d8d327dc25?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 18.6.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører HamKam–ÅFK i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 19. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3cfd240d5bc54e615f611dd560d8e53?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 20.6.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om HamKam–AaFK 1–1 sier at kampen ble spilt «i går», søndag 19. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3cfd240d5bc54e615f611dd560d8e53?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-06-20, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3cfd240d5bc54e615f611dd560d8e53?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1988-06-20, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -84,6 +84,13 @@ export function formatDayMonth(iso: string): string {
   return `${parts.day}. ${MONTHS[parts.month - 1]}`;
 }
 
+/** «april 2016». Til overskrifter over det som skjedde i en måned. */
+export function formatMonthYear(iso: string): string {
+  const parts = parseIso(iso);
+  if (!parts) return iso;
+  return `${MONTHS[parts.month - 1]} ${parts.year}`;
+}
+
 /**
  * «lørdag 9. april». Til datoer som ligger nær i tid.
  *

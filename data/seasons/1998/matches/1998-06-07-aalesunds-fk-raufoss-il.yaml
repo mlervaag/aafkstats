@@ -10,13 +10,61 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: raufoss-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 617
+referee: Jarle Nilsen
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 40
+    type: goal
+    team: home
+    player: Dag Petter Breivik
+  - minute: 75
+    type: substitution
+    team: home
+    player: Bjørn Brungot
+    playerOff: Trond Fredriksen
+  - minute: 79
+    type: substitution
+    team: home
+    player: Amund Skiri
+    playerOff: Ola Svensson
+  - minute: 88
+    type: substitution
+    team: home
+    player: Brian Strømsholm
+    playerOff: Glenn Hartmann
+  - minute: 89
+    type: goal
+    team: away
+    player: Arild Rebne
+lineups:
+  home:
+    starters:
+      - Rune Dyb
+      - Christian Busæt
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Pål Stadsnes
+      - Glenn Hartmann
+      - Trond Fredriksen
+      - Ola Svensson
+      - Dag Petter Breivik
+      - Erling Ytterland
+      - John Arne Riise
+    subs:
+      - Brian Strømsholm
+      - Bjørn Brungot
+      - Amund Skiri
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/41f73b0c8385002719c9c3352163b252?page=18
@@ -39,15 +87,27 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1998-first-1998-06-07-aalesunds-fk-raufoss
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/41f73b0c8385002719c9c3352163b252?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1998-06-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19980608-41f73b0c8385002719c9c3352163b252
     page: "19"
     fields:
       - externalReports
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1998-first-1998-06-07-aalesunds-fk-raufoss
+manual: []

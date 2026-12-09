@@ -1,0 +1,101 @@
+id: 1988-05-08-aalesunds-fk-faaberg
+date: 1988-05-08
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: faaberg
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1820
+referee: Rolf Madsen
+events:
+  - minute: 35
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 67
+    type: penalty_goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 76
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 84
+    type: goal
+    team: away
+    player: Knut Befring
+  - minute: 86
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Flemming Dyrkorn
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Axel Martinussen
+      - Sture Fladmark
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Tore Brogstad
+      - Eivind Syversen
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+    subs:
+      - Erling Ytterland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7a09d7da01aef8a8b883040017aae9dc?page=8
+    date: 1988-05-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/786165a719af9fe13446ebd3732903c4?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 7.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Faaberg i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 8. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a09d7da01aef8a8b883040017aae9dc?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 9.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Faaberg 3–1 sier at kampen ble spilt «i går», søndag 8. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a09d7da01aef8a8b883040017aae9dc?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-05-09, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
