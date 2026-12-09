@@ -1,0 +1,89 @@
+id: 1988-05-15-aalesunds-fk-strindheim
+date: 1988-05-15
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: strindheim
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 2520
+referee: Kjell Spanne
+events:
+  - minute: 75
+    type: goal
+    team: away
+    player: Håkon Jørgensen
+  - minute: 81
+    type: substitution
+    team: home
+    player: Axel Martinussen
+    playerOff: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Tore Brogstad
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Arild Holm
+      - Erling Ytterland
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+    subs:
+      - Axel Martinussen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9c51fd36c8478ea52466feb4d0ecfba3?page=8
+    date: 1988-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ca0632b5456bb18d3036d3b004eec1c9?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 14.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Strindheim i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 15. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c51fd36c8478ea52466feb4d0ecfba3?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 16.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Strindheim 0–1 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra kampprogrammet 14.5.1988. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c51fd36c8478ea52466feb4d0ecfba3?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-05-16, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

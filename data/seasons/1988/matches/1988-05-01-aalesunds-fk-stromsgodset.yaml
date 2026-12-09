@@ -1,0 +1,99 @@
+id: 1988-05-01-aalesunds-fk-stromsgodset
+date: 1988-05-01
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: stromsgodset
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1528
+referee: Torbjørn Aass
+events:
+  - minute: 7
+    type: substitution
+    team: home
+    player: Jarle Ødegård
+    playerOff: Eivind Syversen
+  - minute: 80
+    type: goal
+    team: home
+    player: Flemming Dyrkorn
+  - minute: 89
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 89
+    type: substitution
+    team: home
+    player: Per Arne Aase
+    playerOff: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Eivind Syversen
+      - Axel Martinussen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Morten Kristiansen
+      - Lars Johan Bjerknes
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+    subs:
+      - Jarle Ødegård
+      - Per Arne Aase
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/91f7dad94ba2d9435aceb2964f1d0632?page=8
+    date: 1988-05-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5b58972c50d0767a44525425644ec1e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 30.4.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Strømsgodset i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 1. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91f7dad94ba2d9435aceb2964f1d0632?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 2.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Strømsgodset 2–0 sier at kampen ble spilt «i går», søndag 1. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91f7dad94ba2d9435aceb2964f1d0632?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-05-02, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

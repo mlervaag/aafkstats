@@ -15,7 +15,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1985 | Sunnmørsposten | 22 av 22 | |
 | 1986 | Sunnmørsposten | 22 av 22 | Namsos–AaFK sto 24. mai, men ble avlyst og spilt 13. august. Kampen er flyttet (#382) og lest i utgaven 14. august |
 | 1987 | Sunnmørsposten | 22 av 22 | |
-| 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
+| 1988 | Sunnmørsposten | 24 av 24 | |
 | 1989 | Sunnmørsposten | 22 av 22 | |
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
@@ -342,12 +342,37 @@ er tatt fra de andre boksene samme år.
 
 ### 1988
 
-Arkivet har bare de to NM-kampene fra 1988. Boksen er som i 1987.
+Arkivet hadde bare de to NM-kampene fra 1988. De 22 seriekampene i 2. divisjon avdeling B er
+nå opprettet fra Sunnmørsposten. Datoen står med dagordet fra referatet. I fire kamper står
+dagordet ikke i selve referatet, men i bildeteksten (Bodø/Glimt 26. juni og HamKam
+11. september) eller i en sidesak på samme side (Sunndal 3. juli og Mjølner 10. juli), og
+kampprogrammet dagen før fører kampen «Søndag». Referatet fra AaFK–Strindheim 15. mai nevner
+ikke dagen. Der er datoen fra kampprogrammet og forhåndsintervjuet i lørdagsavisa.
+Kampprogrammet gir avsparkstiden for alle 22. Kampene gir 14-3-5 og 55–35, som sluttabellen.
+Ingen kamp er holdt tilbake.
+
+Boksen er som i 1987, med AaFKs lag og innbytterne i parentes. Alle mål har minutt. Kortene
+står uten minutt og er bare i lesefila.
 
 - `1988-05-18-aalesunds-fk-hareid`: boksen har ikke laget.
 - `1988-06-11-aalesunds-fk-clausenengen`: boksen sier «Ca. 300 tilskuere», mens arkivet har
-  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn, og ingen annen
-  boks fra 1988 gir fornavnene, så laget er ikke ført.
+  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn. Seriekampene
+  gir nå fornavnene til alle, så laget kan føres i en egen endring. Kampen er ikke rørt her.
+- `1988-07-10-mjolner-aalesunds-fk`: boksen gir bare ti spillere i AaFKs lag, og en brett går
+  gjennom boksen. Laget er ikke ført, og innbytterne står i lesingens note.
+- `1988-07-03-aalesunds-fk-sunndal`: boksen har ikke tilskuertall.
+- `1988-06-26-bodo-glimt-aalesunds-fk`: det første målet er trykt i minutt «1.30» og ført i
+  2. minutt.
+- Navn: Lars Johan Bjerknes er trykt Lasse Bjerknes, Lars J. Bjerknes og med fullt navn, og
+  føres som i 1987. Axel Martinussen er trykt Marthinussen to ganger og Marthinussem én gang.
+  Frank Mathiesen er trykt Mathisen i to lag, Frank Austdal Ausdal og Einar Arne Roth Einar
+  Roth i ett. Mjølners målscorer 9. oktober er trykt Nordmark i mållista og Normark under gule
+  kort, og føres som Ivar Morten Normark, som arkivet har. Innbytteren Tor Knudsen mot
+  Strindheim 7. august føres som Tor Knutsen, slik boksene fra 1986 skriver ham.
+- To bortebaner finnes ikke i arkivet: Steimoegga stadion (Alvdal) og Nedre Eiker stadion
+  (Mjøndalen). De står i lesingene og er ikke ført i kampfilene. De andre seks bortebanene er
+  ført med banene som kom inn med #388.
+- Skarp er lagt inn som klubb og koblet i tabellen.
 
 ### 1989
 

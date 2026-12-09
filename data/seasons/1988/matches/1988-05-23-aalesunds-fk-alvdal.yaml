@@ -1,0 +1,99 @@
+id: 1988-05-23-aalesunds-fk-alvdal
+date: 1988-05-23
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: alvdal
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1800
+referee: Kåre Lindboe
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Flemming Dyrkorn
+  - minute: 46
+    type: substitution
+    team: home
+    player: Arild Holm
+    playerOff: Erling Ytterland
+  - minute: 62
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 80
+    type: substitution
+    team: home
+    player: Per Arne Aase
+    playerOff: Flemming Dyrkorn
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Axel Martinussen
+      - Sture Fladmark
+      - Erling Ytterland
+      - Morten Kristiansen
+      - Eivind Syversen
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Flemming Dyrkorn
+    subs:
+      - Arild Holm
+      - Per Arne Aase
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2bf4ae5f82650ca34cea9b3c6e3a010e?page=8
+    date: 1988-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/873a447da2ff710b862773cccf7efc14?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 21.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Alvdal i 2. divisjon avdeling B «Mandag» kl. 18.00, mandag 23. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2bf4ae5f82650ca34cea9b3c6e3a010e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 24.5.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Alvdal 2–0 sier at kampen ble spilt «i går», mandag 23. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2bf4ae5f82650ca34cea9b3c6e3a010e?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-05-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
