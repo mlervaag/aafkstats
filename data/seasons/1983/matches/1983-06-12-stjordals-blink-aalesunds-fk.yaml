@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: overlands-minde
 neutralVenue: false
 referee: Sven Kjelbrott
 events:
@@ -85,6 +86,12 @@ providers:
       - events
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-06-13, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a0bc7adf63ac54539eb2eb14baa40cfe?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1983-06-13, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830613-a0bc7adf63ac54539eb2eb14baa40cfe

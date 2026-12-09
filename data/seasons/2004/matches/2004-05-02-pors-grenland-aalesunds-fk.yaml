@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: pors-stadion
 neutralVenue: false
 attendance: 654
 referee: Frank Vik
@@ -100,6 +101,12 @@ providers:
       - lineups.home
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2004-05-03, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/429ba561bd56c5bbab97fceab2a13ba3?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2004-05-03, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a

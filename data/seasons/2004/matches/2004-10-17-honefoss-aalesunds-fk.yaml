@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: honefoss-stadion
 neutralVenue: false
 attendance: 878
 referee: Øyvind Alapnes
@@ -103,6 +104,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Ringerikes Blad 2004-10-18, side 13, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee3d8c740b6f7c8f4ee2bc1e2becb520?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2004-10-18, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
