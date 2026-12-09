@@ -10,16 +10,65 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: melhus
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 300
+referee: Oddbjørn Aam
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Geir Olav Bøgseth
+  - minute: 46
+    type: goal
+    team: home
+    player: Frank Austdal
+  - minute: 52
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Flemming Dyrkorn
+  - minute: 61
+    type: substitution
+    team: home
+    player: Tor Ola Pracy
+    playerOff: Johnny Vattøy
+  - minute: 62
+    type: goal
+    team: away
+    player: Dag Berg
+  - minute: 86
+    type: goal
+    team: away
+    player: Tom Kjeldsberg
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Terje Skauvik
+      - Bjørn Brungot
+      - Bjarte Skuseth
+      - Frank Austdal
+      - Johnny Vattøy
+      - Flemming Dyrkorn
+      - Einar Arne Roth
+    subs:
+      - Tor Ola Pracy
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b48862ab4c22a33f79243924d1375dc4?page=17
+    date: 1992-06-12
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b48862ab4c22a33f79243924d1375dc4?page=16
     date: 1992-06-12
 providers:
   - providerId: rsssf
@@ -39,19 +88,36 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1992-cup-1992-06-11-aalesunds-fk-melhus
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b48862ab4c22a33f79243924d1375dc4?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-06-12, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1992
     page: "18"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19920612-b48862ab4c22a33f79243924d1375dc4
     page: "18"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1992-cup-1992-06-11-aalesunds-fk-melhus
+manual: []
