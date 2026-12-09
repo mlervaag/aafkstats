@@ -14,8 +14,10 @@ away:
   clubId: kfk
   score: 3
   halfTimeScore: 3
+venueId: norvebana
 neutralVenue: false
 attendance: 2500
+referee: Robert Hågensen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -24,6 +26,9 @@ externalReports:
     date: 1947-05-13
   - publisher: Romsdalsposten
     url: https://www.nb.no/items/3b1c669c349dbce9322ea3ce0005ea55?page=2
+    date: 1947-05-12
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/87522e2872c1b5d5c9db3fe05b45e91a?page=1
     date: 1947-05-12
 providers:
   - providerId: nasjonalbiblioteket
@@ -46,6 +51,14 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1947-05-12, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/87522e2872c1b5d5c9db3fe05b45e91a?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1947-05-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []

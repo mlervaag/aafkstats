@@ -15,6 +15,7 @@ away:
   clubId: freidig
   score: 3
   halfTimeScore: 3
+venueId: norvebana
 neutralVenue: false
 referee: Alf Moen
 events: []
@@ -25,6 +26,9 @@ externalReports:
     date: 1946-08-26
   - publisher: Romsdalsposten
     url: https://www.nb.no/items/c05f91fb3803b6ff83e8f182882fae3e?page=1
+    date: 1946-08-26
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2ffab381c3eeeb980689adba79b8dde4?page=1
     date: 1946-08-26
 providers:
   - providerId: rsssf
@@ -63,6 +67,13 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1946-08-26, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2ffab381c3eeeb980689adba79b8dde4?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1946-08-26, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "233"

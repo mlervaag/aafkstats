@@ -10,16 +10,31 @@ competition:
 home:
   clubId: drafn
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: marienlyst-stadion
 neutralVenue: false
-events: []
+attendance: 3000
+events:
+  - type: goal
+    team: home
+    player: R. Christensen
+  - type: goal
+    team: away
+    player: Trygve Olsen
+  - minute: 85
+    type: goal
+    team: away
+    player: Karl Løvold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1922fd4aab842ac0ba6a5adaebb517ef?page=4
+    date: 1940-09-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1922fd4aab842ac0ba6a5adaebb517ef?page=0
     date: 1940-09-09
 providers:
   - providerId: rsssf
@@ -39,6 +54,17 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1922fd4aab842ac0ba6a5adaebb517ef?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1940-09-09, side 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklubb-35-ar-e-1950-2e6c
     page: "10"
