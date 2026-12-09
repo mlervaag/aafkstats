@@ -1,0 +1,125 @@
+id: 1984-08-22-aalesunds-fk-skarbovik
+date: 1984-08-22
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 3
+away:
+  clubId: skarbovik
+  score: 2
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 800
+referee: Robert Iversen
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Odd-Egil Nøstdahl
+  - minute: 14
+    type: goal
+    team: away
+    player: Olav Thorvik
+  - minute: 20
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 43
+    type: substitution
+    team: away
+    player: Roger Holand
+    playerOff: Kjell E. Haugen
+  - minute: 45
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 51
+    type: goal
+    team: away
+    player: Frank Austdal
+  - minute: 61
+    type: substitution
+    team: home
+    player: Tore Brogstad
+    playerOff: Jan Erik Sørnes
+  - minute: 78
+    type: substitution
+    team: away
+    player: Rune Solvåg
+    playerOff: Olav Thorvik
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Geir Sandal
+      - Olav Aarø
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Olav Grønningsæter
+    subs:
+      - Tore Brogstad
+  away:
+    starters:
+      - Sindre Ryssevik
+      - Nils I. Bjerknes
+      - Robert S. Vestre
+      - Bjørn Solvåg
+      - Rolf Bolsø
+      - Eivind Syversen
+      - Frank Austdal
+      - Olav Thorvik
+      - Lars J. Bjerknes
+      - Kjell E. Haugen
+      - Sindre Holand
+    subs:
+      - Rune Solvåg
+      - Roger Holand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/69bb2df26ef6c3b1c5e9d4f111e0d853?page=8
+    date: 1984-08-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69bb2df26ef6c3b1c5e9d4f111e0d853?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 23.8.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Skarbøvik 3–2 sier at kampen ble spilt «i går kveld», onsdag 22. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69bb2df26ef6c3b1c5e9d4f111e0d853?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-08-23, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

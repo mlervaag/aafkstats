@@ -1,0 +1,102 @@
+id: 1984-06-17-sandviken-aalesunds-fk
+date: 1984-06-17
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: sandviken
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+referee: Birger Nilsen
+events:
+  - minute: 14
+    type: goal
+    team: away
+    player: Olav Aarø
+  - minute: 25
+    type: substitution
+    team: away
+    player: Jens Skarbø
+    playerOff: Tore Brogstad
+  - minute: 35
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 61
+    type: goal
+    team: home
+    player: Rune Nilsen
+  - minute: 63
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 67
+    type: goal
+    team: home
+    player: Helge Vetås
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Geir Sandal
+      - Steinar Krøvel
+      - John Helge Aam
+      - Olav Aarø
+      - Bjørn Hatlø
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Jens Skarbø
+      - Geir Rønning
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2d5684b4eb69da53e4a41f413197eb5d?page=8
+    date: 1984-06-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8f3540084dbfba6c691687cfd767e86?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 16.6.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Sandviken–ÅFK i 3. divisjon avdeling D «søndag» kl. 16.00, søndag 17. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d5684b4eb69da53e4a41f413197eb5d?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 18.6.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Sandviken–AaFK 2–3 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 16.6.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d5684b4eb69da53e4a41f413197eb5d?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-06-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

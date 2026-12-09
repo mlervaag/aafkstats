@@ -1,0 +1,103 @@
+id: 1984-05-27-os-aalesunds-fk
+date: 1984-05-27
+dateConfidence: exact
+kickoff: 17:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: os
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Jon Myklebust
+events:
+  - minute: 49
+    type: goal
+    team: home
+    player: Kjell Ove Lunde
+  - minute: 60
+    type: goal
+    team: home
+    player: Norvald Kinden
+  - minute: 67
+    type: goal
+    team: home
+    player: Jan Lund
+  - minute: 72
+    type: substitution
+    team: away
+    player: Frode Furseth
+    playerOff: Tore Brogstad
+  - minute: 77
+    type: substitution
+    team: away
+    player: Geir Rønning
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 87
+    type: goal
+    team: away
+    player: Geir Rønning
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Geir Sandal
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Geir Rønning
+      - Frode Furseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6dbebb720bc4ab4341c6f9e32b6acd84?page=11
+    date: 1984-05-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0f65d9222b52362575a5b19a597757ce?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 26.5.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Os–ÅFK i 3. divisjon avdeling D «søndag» kl. 17.00, søndag 27. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6dbebb720bc4ab4341c6f9e32b6acd84?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 28.5.1984 s. 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Os–AaFK 3–1 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 26.5.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6dbebb720bc4ab4341c6f9e32b6acd84?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-05-28, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

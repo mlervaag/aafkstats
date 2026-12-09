@@ -1,0 +1,109 @@
+id: 1984-05-23-orsta-aalesunds-fk
+date: 1984-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Ernst Trulssen
+events:
+  - minute: 37
+    type: goal
+    team: home
+    player: Per Rune Tødenes
+  - minute: 50
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 56
+    type: substitution
+    team: away
+    player: Steinar Skodje
+    playerOff: Jens Skarbø
+  - minute: 76
+    type: substitution
+    team: home
+    player: Trond Aam
+    playerOff: Per Rune Tødenes
+  - minute: 79
+    type: substitution
+    team: away
+    player: Geir Rønning
+    playerOff: Tore Brogstad
+lineups:
+  home:
+    starters:
+      - Robert Lianes
+      - Andor Osborg
+      - Ole Petter Bratteberg
+      - Kjell Einar Dagfinnrud
+      - Karl Alsaker
+      - Alvin Nupen
+      - Ove Krumsvik
+      - Roger Holen
+      - Hallgeir Austnes
+      - Per Rune Tødenes
+      - Einar Myrold
+    subs:
+      - Trond Aam
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Steinar Krøvel
+      - Jens Skarbø
+      - John Helge Aam
+      - Olav Aarø
+      - Frode Furseth
+      - Harald Thorsen
+      - Stig Kavli
+      - Tore Brogstad
+    subs:
+      - Steinar Skodje
+      - Geir Rønning
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8b8629fa522203613a252501b4953001?page=8
+    date: 1984-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b8629fa522203613a252501b4953001?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 24.5.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Ørsta–AaFK 1–1 sier at kampen ble spilt «i går», onsdag 23. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b8629fa522203613a252501b4953001?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-05-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

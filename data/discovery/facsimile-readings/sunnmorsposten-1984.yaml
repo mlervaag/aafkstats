@@ -1,18 +1,25 @@
 # Lesinger fra faksimilen av Sunnmørsposten, sesongen 1984.
 # Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
 #
-# Arkivet har bare AaFKs fire NM-kamper fra 1984. Boksen gir resultat og pause, bane,
-# tilskuere, mål med stilling og minutt, dommer med klubb og gule kort, men ikke laguttak.
-# Boksen fra Atlanten 15. juni har innbytterne i stedet for dommeren. Den har ikke
-# startelleveren, så innbytterne står i lesingens note. «Omkring 400» føres som omtrentlig
-# tall.
+# NM-kampene: boksen gir resultat og pause, bane, tilskuere, mål med stilling og minutt,
+# dommer med klubb og gule kort, men ikke laguttak. Boksen fra Atlanten 15. juni har
+# innbytterne i stedet for dommeren. Den har ikke startelleveren, så innbytterne står i
+# lesingens note. «Omkring 400» føres som omtrentlig tall.
+#
+# Seriekampene i 3. divisjon avdeling D: boksen gir i tillegg laguttaket, oftest bare
+# AaFKs, med innbyttere, minutt og hvem de erstattet. To bokser gir bare etternavn. Kort
+# står uten minutt og blir derfor stående her, ikke i kampfila. Spillerbørsen og
+# stjernene ved boksen er en vurdering og føres ikke.
+#
+# Datoen står i kampfila med dagordet fra referatet. Der referatet ikke nevner dagen, er
+# den fra Fotballrunden i lørdagsavisa, som også gir avsparkstiden.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1984.yaml
 contract: nb-facsimile-readings@1
 newspaper: Sunnmørsposten
 providerId: nasjonalbiblioteket
-readAt: 2026-12-08
+readAt: 2026-12-09
 reader: assistant
 access: >-
   Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
@@ -21,7 +28,196 @@ access: >-
 names:
   # Kallenavnet, som i 1983. Laget har bare én Aam, John Helge Aam.
   «Bobbo» Aam: John Helge Aam
+  John H. Aam: John Helge Aam
+  Jon Helge Aam: John Helge Aam
+  Jan E. Sørnes: Jan Erik Sørnes
+  # Boksene skriver både Sandahl og Sandal. Arkivet har Geir Sandal, som boksene i 1983.
+  Geir Sandahl: Geir Sandal
+  # Arkivet har Olav Grønningsæter, som 1985-boksene.
+  Olav Grønningsæther: Olav Grønningsæter
+  Olav Grønningseter: Olav Grønningsæter
+  Olav Årøe: Olav Aarø
+  Olav Årø: Olav Aarø
+  Odd Egil Nøstdal: Odd-Egil Nøstdahl
+  Odd Egil Nøstdahl: Odd-Egil Nøstdahl
+  Odd E. Nøstdahl: Odd-Egil Nøstdahl
+  Harald Thoresen: Harald Thorsen
+  Frode Furset: Frode Furseth
+  # Boksen 6. august skriver Fladmark, som arkivet. Boksene 10. og 17. september skriver Flatmark.
+  Sture Flatmark: Sture Fladmark
+  # Boksene 14. og 28. mai gir bare etternavn i AaFKs laguttak. Hvert etternavn hører til
+  # én spiller i AaFKs laguttak i de andre boksene denne sesongen. Rønning er Geir Rønning,
+  # som står med fullt navn i mållista 28. mai.
+  Engeskar: Sverre Engeskar
+  Dahl: Terje Dahl
+  Sandahl: Geir Sandal
+  Aarø: Olav Aarø
+  Andersen: Bjørn Andersen
+  Skarbø: Jens Skarbø
+  Krøvel: Steinar Krøvel
+  Aam: John Helge Aam
+  Sørnes: Jan Erik Sørnes
+  Furseth: Frode Furseth
+  Furset: Frode Furseth
+  Brogstad: Tore Brogstad
+  Thorsen: Harald Thorsen
+  Nøstdahl: Odd-Egil Nøstdahl
+  Hatlø: Bjørn Hatlø
+  Rønning: Geir Rønning
 readings:
+  - matchId: 1984-04-29-aalesunds-fk-bergsoy
+    issueId: "8a2d6ea18471070681a6972fb8264c39"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840430_102_99_1
+    issued: 1984-04-30
+    page: 11
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 1000
+    referee: Tor Sunde
+    refereeClub: KFK
+    events:
+      - { minute: 2, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 5, type: goal, team: home, player: Erik Fosse }
+      - { minute: 38, type: goal, team: home, player: Jan Erik Sørnes }
+      - { minute: 59, type: goal, team: home, player: Erik Fosse }
+      - { minute: 83, type: goal, team: home, player: Frode Furseth }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Geir Sandahl, Olav Aarø, Bjørn Andersen, Jens Skarbø, John Helge Aam, Harald Thorsen, Jan Erik Sørnes, Tore Brogstad, Erik Fosse, Odd-Egil Nøstdahl]
+        substitutes:
+          - { player: Steinar Skodje, minute: 88, replaced: Jens Skarbø }
+          - { player: Frode Furseth, minute: 24, replaced: Odd-Egil Nøstdahl }
+      - team: away
+        starters: [Jarl Remøy, Øyvind Møller, Lars Ove Almestad, Gullik Kjelstadli, Rolf Bakke, Trond Paulsen, Tonny Pettersen, Arthur Almestad, Frode Wilhelmsen, Henning Solem, Kåre Igesund]
+        substitutes:
+          - { player: Ivan Myklebust, minute: 46, replaced: Rolf Bakke }
+          - { player: Fred Frantzen, minute: 60, replaced: Kåre Igesund }
+  - matchId: 1984-05-13-aalesunds-fk-ny-krohnborg
+    issueId: "f75e2ffeb228baa91eebf6dfa94b380d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840514_102_110_1
+    issued: 1984-05-14
+    page: 13
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 500
+    referee: Gunnar Aakernes
+    refereeClub: Blindheim
+    events:
+      - { minute: 28, type: penalty_goal, team: home, player: Jan Erik Sørnes }
+      - { minute: 58, type: goal, team: away, player: Victor Hauge }
+      - { minute: 70, type: goal, team: away, player: Kjell Rune Pedersen }
+      - { minute: 76, type: goal, team: away, player: Roar Hjørnevik }
+      - { minute: 79, type: goal, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Victor Hauge }
+    lineups:
+      - team: home
+        starters: [Engeskar, Sandahl, Aarø, Andersen, Skarbø, Aam, Sørnes, Furseth, Brogstad, Thorsen, Nøstdahl]
+        substitutes:
+          - { player: Dahl, minute: 79, replaced: Skarbø }
+          - { player: Hatlø, minute: 17, replaced: Nøstdahl }
+    note: Boksen gir bare AaFKs laguttak, med etternavn. Målscoreren i 76. minutt står som «Roar Hjørnevik», mot «Roald Hjørnevik» i boksen fra returkampen 19. august.
+  - matchId: 1984-05-15-skarbovik-aalesunds-fk
+    issueId: "e45fc84969e3da7a0c3c97f4898075e1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840516_102_112_1
+    issued: 1984-05-16
+    page: 9
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: SIF stadion
+    attendanceApprox: 1000
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 38, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 49, type: goal, team: away, player: Olav Aarø }
+      - { minute: 51, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 88, type: goal, team: away, player: Jan Erik Sørnes }
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Sindre Ryssevik, Nils Inge Bjerknes, Robert Vestre, Bjørn Solvåg, Rolf Bolsø, Frank Austdal, Eivind Syversen, Jan Kåre Bjerknes, Sindre Holand, Roger Holand, Lasse Bjerknes]
+        substitutes:
+          - { player: Arve Ødegård, minute: 66, replaced: Nils Inge Bjerknes }
+          - { player: Bjørn Bjerknes, minute: 62, replaced: Jan Kåre Bjerknes }
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Geir Sandahl, Bjørn Andersen, Jens Skarbø, John Helge Aam, Jan Erik Sørnes, Olav Aarø, Tore Brogstad, Harald Thorsen, Stig Kavli]
+        substitutes:
+          - { player: Geir Rønning, minute: 80, replaced: John Helge Aam }
+          - { player: Bjørn Hatlø, minute: 75, replaced: Tore Brogstad }
+  - matchId: 1984-05-20-aalesunds-fk-halsnoy
+    issueId: "76130ced0df59b463190b2b087fadfd5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840521_102_115_1
+    issued: 1984-05-21
+    page: 12
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra Stadion
+    attendance: 700
+    referee: Bernhard Riksfjord
+    refereeClub: Gossen
+    events:
+      - { minute: 13, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 49, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 78, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 87, type: goal, team: away, player: Kjell Inge Hansen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Geir Sandal, John Helge Aam, Jan Erik Sørnes, Frode Furseth, Harald Thorsen, Stig Kavli, Tore Brogstad]
+        substitutes:
+          - { player: Gunnar Fugelsø, minute: 72, replaced: Geir Sandal }
+          - { player: Steinar Krøvel, minute: 67, replaced: Jan Erik Sørnes }
+    note: Boksen gir bare AaFKs laguttak.
+  - matchId: 1984-05-23-orsta-aalesunds-fk
+    issueId: "8b8629fa522203613a252501b4953001"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840524_102_118_1
+    issued: 1984-05-24
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ørsta stadion
+    attendanceApprox: 700
+    referee: Ernst Trulssen
+    refereeClub: Spjelkavik
+    events:
+      - { minute: 37, type: goal, team: home, player: Per Rune Tødenes }
+      - { minute: 50, type: goal, team: away, player: Harald Thorsen }
+    lineups:
+      - team: home
+        starters: [Robert Lianes, Andor Osborg, Ole Petter Bratteberg, Kjell Einar Dagfinnrud, Karl Alsaker, Alvin Nupen, Ove Krumsvik, Roger Holen, Hallgeir Austnes, Per Rune Tødenes, Einar Myrold]
+        substitutes:
+          - { player: Trond Aam, minute: 76, replaced: Per Rune Tødenes }
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Steinar Krøvel, Jens Skarbø, Jon Helge Aam, Olav Aarø, Frode Furseth, Harald Thorsen, Stig Kavli, Tore Brogstad]
+        substitutes:
+          - { player: Steinar Skodje, minute: 56, replaced: Jens Skarbø }
+          - { player: Geir Rønning, minute: 79, replaced: Tore Brogstad }
+    note: Kampen var satt opp søndag 6. mai, men ble avlyst på grunn av snø (Sunnmørsposten 7.5.1984 s. 10).
+  - matchId: 1984-05-27-os-aalesunds-fk
+    issueId: "6dbebb720bc4ab4341c6f9e32b6acd84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840528_102_121_1
+    issued: 1984-05-28
+    page: 12
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kuventre stadion
+    attendanceApprox: 1000
+    referee: Jon Myklebust
+    refereeClub: Eid
+    events:
+      - { minute: 49, type: goal, team: home, player: Kjell Ove Lunde }
+      - { minute: 60, type: goal, team: home, player: Norvald Kinden }
+      - { minute: 67, type: goal, team: home, player: Jan Lund }
+      - { minute: 87, type: goal, team: away, player: Geir Rønning }
+    lineups:
+      - team: away
+        starters: [Engeskar, Dahl, Andersen, Sandahl, Krøvel, Aam, Sørnes, Aarø, Thorsen, Nøstdahl, Brogstad]
+        substitutes:
+          - { player: Rønning, minute: 77, replaced: Nøstdahl }
+          - { player: Furset, minute: 72, replaced: Brogstad }
+    note: Boksen gir bare AaFKs laguttak, med etternavn.
   - matchId: 1984-05-31-aalesunds-fk-bergsoy
     issueId: "f4fc0c47441c1f79db051c0d32aca33c"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840601_102_124_1
@@ -42,6 +238,47 @@ readings:
       - { type: yellow_card, team: away, player: Trond Paulsen }
       - { type: yellow_card, team: away, player: Fred Frantzen }
     note: Boksen sier «Omkring 400 tilskuere». Arkivet har 400 som eksakt tall fra en tidligere lesing.
+  - matchId: 1984-06-03-aalesunds-fk-fyllingen
+    issueId: "a12ff79fed2a67559e1022de19918832"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840604_102_126_1
+    issued: 1984-06-04
+    page: 10
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 400
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 19, type: own_goal, team: home }
+      - { minute: 28, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { minute: 85, type: goal, team: away, player: Tore Sagstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Geir Sandahl, Steinar Krøvel, Bjørn Hatlø, Frode Furseth, Olav Aarø, Harald Thorsen, Odd-Egil Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Jens Skarbø, minute: 39, replaced: Steinar Krøvel }
+          - { player: Geir Rønning, minute: 72, replaced: Bjørn Hatlø }
+    note: Selvmålet står uten navn. Boksen gir bare AaFKs laguttak.
+  - matchId: 1984-06-11-jotun-aalesunds-fk
+    issueId: "ebcdb7ee9e90c82114a5028addd52adc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840612_102_132_1
+    issued: 1984-06-12
+    page: 13
+    printed: { home: 0, away: 0 }
+    referee: Jan Vallestad
+    refereeClub: Fyllingen
+    events:
+      - { type: yellow_card, team: home, player: Eilert Olsen }
+      - { type: yellow_card, team: home, player: Norvald Fedje }
+      - { type: yellow_card, team: away, player: Olav Aarø }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Steinar Krøvel, John Helge Aam, Jan Erik Sørnes, Frode Furset, Harald Thorsen, Odd-Egil Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Jens Skarbø, minute: 89, replaced: Bjørn Andersen }
+          - { player: Bjørn Hatlø, minute: 80, replaced: Tore Brogstad }
+    note: Boksen har ikke bane, tilskuere eller pause, og gir bare AaFKs laguttak. Kortet til Olav Aarø står med klubben KFK, en trykkfeil for ÅFK.
   - matchId: 1984-06-14-clausenengen-aalesunds-fk
     issueId: "3751cdafe11f728a5e15bade1f531f96"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840615_102_135_1
@@ -56,6 +293,32 @@ readings:
       - { minute: 30, type: goal, team: away, player: Tore Brogstad }
       - { type: yellow_card, team: away, player: Frode Furseth }
     note: «1–1 (1–1) etter ekstraomganger», altså 1–1 også etter ordinær tid. Ingen dommer i boksen. Innbyttere i CFK Per Ole Egstad for David Rasmussen (80) og Jan A. Nasvik for Per Sjøtrø (105), i AaFK Bjørn Hatlø for John H. Aam (75) og Jens Skarbø for Jan Erik Sørnes (90).
+  - matchId: 1984-06-17-sandviken-aalesunds-fk
+    issueId: "2d5684b4eb69da53e4a41f413197eb5d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840618_102_137_1
+    issued: 1984-06-18
+    page: 9
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Nymark gressbane
+    attendanceApprox: 100
+    referee: Birger Nilsen
+    refereeClub: Viking
+    events:
+      - { minute: 14, type: goal, team: away, player: Olav Aarø }
+      - { minute: 35, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 61, type: goal, team: home, player: Rune Nilsen }
+      - { minute: 63, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 67, type: goal, team: home, player: Helge Vetås }
+      - { type: yellow_card, team: away, player: Olav Aarø }
+      - { type: yellow_card, team: away, player: Jens Skarbø }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Geir Sandahl, Steinar Krøvel, John Helge Aam, Olav Aarø, Bjørn Hatlø, Harald Thorsen, Odd-Egil Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Jens Skarbø, minute: 25, replaced: Tore Brogstad }
+          - { player: Geir Rønning, replaced: Jens Skarbø }
+    note: Boksen gir bare AaFKs laguttak. Geir Rønning kom inn for innbytteren Jens Skarbø uten oppgitt minutt.
   - matchId: 1984-06-20-aalesunds-fk-clausenengen
     issueId: "482f1beb789a1fca2d835a3f8b6c83b3"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840621_102_140_1
@@ -76,6 +339,31 @@ readings:
       - { type: yellow_card, team: away, player: Terje Bergsnev }
       - { type: yellow_card, team: away, player: Håkon Løvik }
     note: Omkamp. Boksen skriver bare «Thorsen» ved 5–0. Arkivet har 21. og 77. minutt for Aams mål og Thorsens andre mål, fra Tidens Krav.
+  - matchId: 1984-06-25-aalesunds-fk-langevag
+    issueId: "042a801ac1bccee9bcd4aff5434efb66"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840626_102_144_1
+    issued: 1984-06-26
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 1200
+    referee: Helge Uggedal
+    refereeClub: Norborg
+    events:
+      - { minute: 28, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 84, type: penalty_goal, team: away, player: Reidar Vågnes }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Geir Sandahl, Steinar Krøvel, John Helge Aam, Bjørn Hatlø, Olav Aarø, Harald Thoresen, Odd Egil Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Frode Furseth, minute: 77, replaced: Odd Egil Nøstdahl }
+      - team: away
+        starters: [Kjell Sandvik, Nils Helge Brandal, Roy Fylling, Roar A. Juliebø, Otto Sagdal, Reidar Vågnes, Ronald Båtnes, Ronny Fiskerstrand, Arne Nordal, Trond Fylling, Per Kåre Erstad]
+        substitutes:
+          - { player: Bill Jensen, minute: 37, replaced: Ronald Båtnes }
+          - { player: Roy Vasseth, minute: 85, replaced: Ronny Fiskerstrand }
+    note: Jubileumskamp på AaFKs 70-årsdag, mandag 25. juni.
   - matchId: 1984-06-28-aalesunds-fk-lillestrom
     issueId: "5f88ae23eb65c1b51acf8926a2404399"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840629_102_147_1
@@ -93,3 +381,300 @@ readings:
       - { minute: 65, type: goal, team: away, player: André Krogsæther }
       - { minute: 90, type: goal, team: away, player: Joar Vaadal }
     note: Ingen kort i boksen.
+  - matchId: 1984-07-01-hareid-aalesunds-fk
+    issueId: "99927c8c2beab733646cc59db322f260"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840702_102_149_1
+    issued: 1984-07-02
+    page: 11
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Hareid stadion
+    attendance: 300
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 28, type: goal, team: home, player: Harald Rise }
+      - { minute: 42, type: goal, team: away, player: Tore Brogstad }
+      - { minute: 87, type: goal, team: away, player: Stig Kavli }
+    lineups:
+      - team: home
+        starters: [Lasse Flø, Erling Hareide, Dag Eliassen, Geir Holstad, Magnus Holstad, Bjørn Roppen, Jon Olav Slettebakk, Harald Rise, Idar Vattøy, Knut Strande, Arve Holstad]
+        substitutes:
+          - { player: Anders Mork, minute: 84, replaced: Jon Olav Slettebakk }
+          - { player: Roar Riise, minute: 79, replaced: Idar Vattøy }
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Steinar Krøvel, John Helge Aam, Frode Furseth, Bjørn Hatlø, Harald Thorsen, Odd-Egil Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Jens Skarbø, minute: 77, replaced: Bjørn Hatlø }
+          - { player: Stig Kavli, minute: 46, replaced: Odd-Egil Nøstdahl }
+  - matchId: 1984-08-05-bergsoy-aalesunds-fk
+    issueId: "d974fe68a0171dede6d945ffae7adc08"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840806_102_179_1
+    issued: 1984-08-06
+    page: 13
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Huldalen
+    attendanceApprox: 150
+    referee: Robert V. Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 14, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { minute: 69, type: goal, team: away, player: Olav Grønningsæther }
+    lineups:
+      - team: home
+        starters: [Johnny Pettersen, Loyd Kleppe, Ivan Myklebust, Gullik Kjelstadli, Rolv Bakke, Nils Roger Paulsen, Kurt Magne Berge, Marvin Arnesen, Frode Wilhelmsen, Trond Paulsen, Fred Frantzen]
+        substitutes:
+          - { player: Perry Kopperstad, minute: 80, replaced: Kurt Magne Berge }
+          - { player: Tonny Pettersen, minute: 58, replaced: Fred Frantzen }
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Geir Sandal, Steinar Krøvel, John Helge Aam, Olav Årøe, Olav Grønningsæther, Tore Brogstad, Odd Egil Nøstdal, Harald Thorsen]
+        substitutes:
+          - { player: Sture Fladmark, minute: 80, replaced: John Helge Aam }
+  - matchId: 1984-08-11-aalesunds-fk-orsta
+    issueId: "efcdc0a8037882148b8b533731bf2959"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840813_102_185_1
+    issued: 1984-08-13
+    page: 10
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 300
+    referee: Arne Reistadbakk
+    refereeClub: KFK
+    events:
+      - { minute: 32, type: penalty_goal, team: away, player: Per Rune Tødenes }
+      - { minute: 45, type: goal, team: home, player: Olav Aarø }
+      - { minute: 50, type: goal, team: home, player: John Helge Aam }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Geir Sandahl, Steinar Krøvel, John Helge Aam, Olav Aarø, Olav Grønningsæter, Harald Thorsen, Odd-Egil Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Jan Erik Sørnes, minute: 79, replaced: Olav Aarø }
+          - { player: Frode Furseth, minute: 55, replaced: Odd-Egil Nøstdahl }
+      - team: away
+        starters: [Webjørn Saur, Alvin Nupen, Kjell E. Dagfinnrud, Arnstein Sandvik, Karl Alsaker, Andor Osborg, Roger Holen, Einar Myrold, Ove Krumsvik, Per Rune Tødenes, Trond Aam]
+        substitutes:
+          - { player: Ole Petter Bratteberg, minute: 46, replaced: Karl Alsaker }
+          - { player: Ole P. Myklebust, minute: 75, replaced: Trond Aam }
+  - matchId: 1984-08-19-ny-krohnborg-aalesunds-fk
+    issueId: "7ea433fecfc8eab3bab2e76399983d58"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840820_102_191_1
+    issued: 1984-08-20
+    page: 10
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Fana stadion
+    attendance: 75
+    referee: Jan Vallestad
+    refereeClub: Fyllingen
+    events:
+      - { minute: 21, type: goal, team: home, player: Roald Hjørnevik }
+      - { minute: 46, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { minute: 71, type: goal, team: home, player: Kjell Rune Pedersen }
+      - { minute: 77, type: goal, team: away, player: Odd-Egil Nøstdahl }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Steinar Krøvel, John Helge Aam, Frode Furseth, Olav Grønningsæter, Tore Brogstad, Odd-Egil Nøstdahl, Harald Thorsen]
+        substitutes:
+          - { player: Sture Fladmark, replaced: John Helge Aam }
+          - { player: Geir Sandal, replaced: Tore Brogstad }
+    note: Boksen gir bare AaFKs laguttak, og innbytterne står uten minutt. Målscoreren i 21. minutt står som «Roald Hjørnevik», mot «Roar Hjørnevik» i boksen 14. mai.
+  - matchId: 1984-08-22-aalesunds-fk-skarbovik
+    issueId: "69bb2df26ef6c3b1c5e9d4f111e0d853"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840823_102_194_1
+    issued: 1984-08-23
+    page: 9
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 3, away: 1 }
+    venue: Kråmyra
+    attendance: 800
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 1, printedMinute: 30 sek., type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { minute: 14, type: goal, team: away, player: Olav Thorvik }
+      - { minute: 20, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 45, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 51, type: goal, team: away, player: Frank Austdal }
+      - { type: yellow_card, team: home, player: Olav Grønningsæther }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Geir Sandal, Olav Aarø, Steinar Krøvel, «Bobbo» Aam, Jan Erik Sørnes, Frode Furseth, Harald Thorsen, Odd-Egil Nøstdahl, Olav Grønningsæter]
+        substitutes:
+          - { player: Tore Brogstad, minute: 61, replaced: Jan Erik Sørnes }
+      - team: away
+        starters: [Sindre Ryssevik, Nils I. Bjerknes, Robert S. Vestre, Bjørn Solvåg, Rolf Bolsø, Eivind Syversen, Frank Austdal, Olav Thorvik, Lars J. Bjerknes, Kjell E. Haugen, Sindre Holand]
+        substitutes:
+          - { player: Rune Solvåg, minute: 78, replaced: Olav Thorvik }
+          - { player: Roger Holand, minute: 43, replaced: Kjell E. Haugen }
+  - matchId: 1984-08-25-halsnoy-aalesunds-fk
+    issueId: "a87387cbad3b89b77b660f3705b6893e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840827_102_197_1
+    issued: 1984-08-27
+    page: 9
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Halsnøy stadion
+    attendance: 700
+    referee: Carl Helge Hana
+    refereeClub: KFUM-Stavanger
+    events:
+      - { minute: 28, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { minute: 30, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { minute: 53, type: goal, team: home, player: Halvor Øvrevik }
+      - { minute: 62, type: goal, team: home, player: Halvor Øvrevik }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Geir Sandal, Olav Aarø, Steinar Krøvel, John H. Aam, Jan E. Sørnes, Olav Grønningsæter, Harald Thorsen, Odd-Egil Nøstdahl, Frode Furseth]
+        substitutes:
+          - { player: Steinar Skodje, minute: 65, replaced: Terje Dahl }
+          - { player: Tore Brogstad, minute: 60, replaced: Odd-Egil Nøstdahl }
+    note: Boksen gir bare AaFKs laguttak.
+  - matchId: 1984-09-02-aalesunds-fk-os
+    issueId: "fcc8ddec9a2321387c39551273b63165"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840903_102_203_1
+    issued: 1984-09-03
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 1000
+    referee: John Myklebust jr.
+    refereeClub: Eid
+    events:
+      - { minute: 6, type: goal, team: away, player: Kjell Ove Lunde }
+      - { minute: 30, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 78, type: goal, team: home, player: Tore Brogstad }
+      - { type: yellow_card, team: home, player: Harald Thorsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Geir Sandahl, John Helge Aam, Frode Furseth, Olav Grønningsæter, Jan Erik Sørnes, Harald Thorsen, Odd-Egil Nøstdahl]
+        substitutes:
+          - { player: Tore Brogstad, minute: 16, replaced: John Helge Aam }
+          - { player: Stig Kavli, minute: 63, replaced: Frode Furseth }
+    note: Boksen gir bare AaFKs laguttak.
+  - matchId: 1984-09-09-fyllingen-aalesunds-fk
+    issueId: "76487e00f8d2cc1a2452ddc87463a19d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840910_102_209_1
+    issued: 1984-09-10
+    page: 11
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Fana stadion
+    attendance: 300
+    referee: Jarle Grindhaug
+    refereeClub: Årdalstangen
+    events:
+      - { minute: 33, type: goal, team: home, player: Gunnar Ingebrigtsen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Geir Sandal, Steinar Krøvel, Olav Grønningsæter, Olav Aarø, Jan Erik Sørnes, Frode Furseth, Tore Brogstad, Harald Thorsen]
+        substitutes:
+          - { player: Sture Flatmark, minute: 75, replaced: Bjørn Andersen }
+          - { player: Stig Kavli, minute: 64, replaced: Frode Furseth }
+    note: Boksen gir bare AaFKs laguttak. Ingen kort i boksen.
+  - matchId: 1984-09-16-aalesunds-fk-jotun
+    issueId: "7b1616e02707082d0244c0e0ab59636b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840917_102_215_1
+    issued: 1984-09-17
+    page: 7
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 700
+    referee: Tor Sunde
+    refereeClub: KFK
+    events:
+      - { minute: 35, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 43, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 52, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 58, type: goal, team: away, player: Magne Brun }
+      - { minute: 74, type: goal, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Odd Allan Hestetun }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Geir Sandal, John Helge Aam, Jan Erik Sørnes, Olav Grønningseter, Harald Thorsen, Stig Kavli, Tore Brogstad]
+        substitutes:
+          - { player: Sture Flatmark, minute: 57, replaced: John Helge Aam }
+          - { player: Bjørn Hatlø, minute: 70, replaced: Olav Grønningseter }
+    note: Boksen gir bare AaFKs laguttak.
+  - matchId: 1984-09-23-aalesunds-fk-sandviken
+    issueId: "16b5c0b77381b7fa65c2aa4796aa0c47"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19840924_102_221_1
+    issued: 1984-09-24
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 800
+    referee: Bernhard Riksfjord
+    refereeClub: Gossen
+    events:
+      - { minute: 57, type: penalty_goal, team: home, player: Jan Erik Sørnes }
+      - { minute: 59, type: penalty_goal, team: away, player: Bjarte Gripnar }
+      - { type: yellow_card, team: away, player: Helge Vetås }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Geir Sandal, John H. Aam, Jan Erik Sørnes, Olav Grønningsæter, Harald Thorsen, Stig Kavli, Tore Brogstad]
+        substitutes:
+          - { player: Frode Furseth, minute: 78, replaced: Jan Erik Sørnes }
+          - { player: Odd-Egil Nøstdahl, minute: 58, replaced: Stig Kavli }
+    note: Boksen gir bare AaFKs laguttak.
+  - matchId: 1984-09-30-langevag-aalesunds-fk
+    issueId: "0a85b5946fa16dcafd097f176fe82570"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19841001_102_227_1
+    issued: 1984-10-01
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Langevåg stadion
+    attendance: 1100
+    referee: Ernst Trulssen
+    refereeClub: Spjelkavik
+    events:
+      - { minute: 59, type: goal, team: home, player: Hallgeir Austnes }
+      - { minute: 64, type: goal, team: away, player: Tore Brogstad }
+      - { type: yellow_card, team: away, player: Olav Grønningsæther }
+    lineups:
+      - team: home
+        starters: [Kjell Sandvik, Nils H. Brandal, Harald Trengereid, Roy Vadseth, Otto Sagdal, Reidar Vågnes, Bill Jensen, Hallgeir Austnes, Terje Salen, Trond Fylling, Per K. Erstad]
+        substitutes:
+          - { player: Arne Nordal, minute: 64, replaced: Terje Salen }
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Bjørn Andersen, Olav Aarø, Geir Sandal, John H. Aam, Jan E. Sørnes, Olav Grønningsæther, Harald Thorsen, Odd E. Nøstdahl, Tore Brogstad]
+        substitutes:
+          - { player: Steinar Krøvel, minute: 65, replaced: Geir Sandal }
+          - { player: Stig Kavli, minute: 60, replaced: Odd E. Nøstdahl }
+    note: Boksen skriver dommeren «Ernst Trulsen». Arkivet og boksen fra Ørsta 23. mai har Trulssen.
+  - matchId: 1984-10-07-aalesunds-fk-hareid
+    issueId: "733b2b8243b7cb98cf6e627b12aa59be"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19841008_102_233_1
+    issued: 1984-10-08
+    page: 9
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 5, away: 1 }
+    venue: Kråmyra
+    attendance: 1000
+    referee: Arne Reistadbakk
+    refereeClub: KFK
+    events:
+      - { minute: 2, type: goal, team: away, player: Harald Rise }
+      - { minute: 5, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 7, type: goal, team: home, player: Olav Årø }
+      - { minute: 17, type: goal, team: home, player: Stig Kavli }
+      - { minute: 25, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { minute: 36, type: goal, team: home, player: John Helge Aam }
+      - { type: yellow_card, team: home, player: Stig Kavli }
+      - { type: yellow_card, team: away, player: Arve Holstad }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Olav Grønningsæter, Bjørn Andersen, Olav Aarø, Steinar Krøvel, John Helge Aam, Jan Erik Sørnes, Harald Thorsen, Tore Brogstad, Stig Kavli, Odd-Egil Nøstdahl]
+        substitutes:
+          - { player: Bjørn Hatlø, minute: 73, replaced: John Helge Aam }
+      - team: away
+        starters: [Lasse Flø, Erling Hareide, Dag Eliassen, Arve Holstad, Magnus Holstad, Geir Holstad, Idar Vattøy, Jon Olav Slettebakk, Harald Rise, Einar Pieroth, Tom Fredriksson]
+        substitutes:
+          - { player: Einar Magne Skeide, minute: 46, replaced: Erling Hareide }
+          - { player: Anders Mork, minute: 73, replaced: Jon Olav Slettebakk }
+    note: Målet i 7. minutt står på «Olav Årø» i mållista og Olav Aarø i laguttaket.

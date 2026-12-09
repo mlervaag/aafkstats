@@ -1,0 +1,111 @@
+id: 1984-05-13-aalesunds-fk-ny-krohnborg
+date: 1984-05-13
+dateConfidence: exact
+kickoff: 15:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: ny-krohnborg
+  score: 3
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 500
+referee: Gunnar Aakernes
+events:
+  - minute: 17
+    type: substitution
+    team: home
+    player: Bjørn Hatlø
+    playerOff: Odd-Egil Nøstdahl
+  - minute: 28
+    type: penalty_goal
+    team: home
+    player: Jan Erik Sørnes
+  - minute: 58
+    type: goal
+    team: away
+    player: Victor Hauge
+  - minute: 70
+    type: goal
+    team: away
+    player: Kjell Rune Pedersen
+  - minute: 76
+    type: goal
+    team: away
+    player: Roar Hjørnevik
+  - minute: 79
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 79
+    type: substitution
+    team: home
+    player: Terje Dahl
+    playerOff: Jens Skarbø
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Geir Sandal
+      - Olav Aarø
+      - Bjørn Andersen
+      - Jens Skarbø
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Tore Brogstad
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+    subs:
+      - Terje Dahl
+      - Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f75e2ffeb228baa91eebf6dfa94b380d?page=12
+    date: 1984-05-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/43792b6618d81106015132e26090257f?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 12.5.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører ÅFK–Ny-Krohnborg i 3. divisjon avdeling D «søndag» kl. 15.00, søndag 13. mai. Forhåndsomtalen på s. 10 samme dag sier at Ny-Krohnborg kommer til Ålesund «i morgen». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f75e2ffeb228baa91eebf6dfa94b380d?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 14.5.1984 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Ny-Krohnborg 2–3 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 12.5.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f75e2ffeb228baa91eebf6dfa94b380d?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-05-14, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
