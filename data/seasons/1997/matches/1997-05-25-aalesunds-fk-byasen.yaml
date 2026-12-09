@@ -15,8 +15,57 @@ away:
   clubId: byasen
   score: 3
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 637
+referee: Terje Berentsen
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Geir Håvard Hjelde
+  - minute: 54
+    type: substitution
+    team: home
+    player: Glenn Hartmann
+    playerOff: Dag Petter Breivik
+  - minute: 66
+    type: substitution
+    team: home
+    player: Erik Birkevold
+    playerOff: Johnny Vattøy
+  - minute: 74
+    type: substitution
+    team: home
+    player: Kristian Klausen
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 87
+    type: goal
+    team: away
+    player: Ulf Nerland
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: away
+    player: John Eirik Ødegaard
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Petter Hagen
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Kenneth Ove Sunde
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
+      - Johnny Vattøy
+    subs:
+      - Kristian Klausen
+      - Glenn Hartmann
+      - Erik Birkevold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4425377f61a6a5d62b098369f5ea6bf1?page=16
@@ -43,12 +92,14 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-05-25-aalesunds-fk-byasen
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4425377f61a6a5d62b098369f5ea6bf1?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1997-05-26, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970526-4425377f61a6a5d62b098369f5ea6bf1
     page: "17"
@@ -59,5 +110,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 637
-venueId: kramyra-stadion
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-05-25-aalesunds-fk-byasen
+manual: []

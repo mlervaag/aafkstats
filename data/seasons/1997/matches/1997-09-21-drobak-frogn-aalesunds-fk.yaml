@@ -10,13 +10,52 @@ competition:
 home:
   clubId: drobak-frogn
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 338
+referee: Sven Kjellbrot
+events:
+  - minute: 45
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 62
+    type: substitution
+    team: away
+    player: Dag Petter Breivik
+    playerOff: Kai Birger Myrold
+  - minute: 83
+    type: substitution
+    team: away
+    player: Amund Skiri
+    playerOff: Roy Magne Sunde
+  - minute: 88
+    type: substitution
+    team: away
+    player: Petter Hagen
+    playerOff: Christian Busæt
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Glenn Hartmann
+      - Pål Stadsnes
+      - Johnny Vattøy
+      - Erling Ytterland
+    subs:
+      - Petter Hagen
+      - Amund Skiri
+      - Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3c9b4d11d28f631099dcd3d0795f7db4?page=16
@@ -39,15 +78,26 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-09-21-drobak-frogn-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3c9b4d11d28f631099dcd3d0795f7db4?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1997-09-22, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970922-3c9b4d11d28f631099dcd3d0795f7db4
     page: "17"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-09-21-drobak-frogn-aalesunds-fk
+manual: []
