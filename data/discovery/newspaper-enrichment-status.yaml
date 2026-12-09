@@ -21,43 +21,43 @@ searchPolicy:
 totals:
   canonicalMatchesInScope: 1930
   withSmpMention: 943
-  matchReports: 845
-  postMatchEvidence: 858
+  matchReports: 846
+  postMatchEvidence: 859
   canonicalLinked: 884
   ocrCorrelated: 852
-  facsimileReviewed: 483
+  facsimileReviewed: 484
   noOcrCandidate: 124
   notFound: 0
   pending: 920
-  residualQueue: 1117
-  enrichmentComplete: 813
+  residualQueue: 1116
+  enrichmentComplete: 814
   residualNoOcrCandidate: 124
   residualConflictCandidate: 32
-  residualPreviewOnly: 22
+  residualPreviewOnly: 21
   residualFixtureOnly: 0
   residualWeakCandidate: 17
-  lineups: 957
-  goalscorers: 1131
+  lineups: 958
+  goalscorers: 1132
   arenas: 1114
-  attendances: 1074
-  referees: 1070
-  halfTimeScores: 1366
+  attendances: 1075
+  referees: 1071
+  halfTimeScores: 1367
   conflictCandidates: 32
   newLineups: 0
-  newPlayers: 8850
+  newPlayers: 8863
   newGoalscorers: 0
-  newEvents: 1176
+  newEvents: 1181
   newArenas: 215
-  newAttendances: 293
-  newReferees: 286
-  newHalfTimeScores: 307
+  newAttendances: 294
+  newReferees: 287
+  newHalfTimeScores: 308
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2454
-  ocrCandidates: 2390
-  visuallyReviewedPages: 483
-  averageCandidatesPerReviewedMatch: 2.37
+  searchedIssues: 2451
+  ocrCandidates: 2387
+  visuallyReviewedPages: 484
+  averageCandidatesPerReviewedMatch: 2.36
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2622,43 +2622,43 @@ seasons:
   "1986":
     canonicalMatchesInScope: 22
     withSmpMention: 22
-    matchReports: 21
-    postMatchEvidence: 21
+    matchReports: 22
+    postMatchEvidence: 22
     canonicalLinked: 22
     ocrCorrelated: 22
-    facsimileReviewed: 21
+    facsimileReviewed: 22
     noOcrCandidate: 0
     notFound: 0
     pending: 0
-    residualQueue: 1
-    enrichmentComplete: 21
+    residualQueue: 0
+    enrichmentComplete: 22
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
-    residualPreviewOnly: 1
+    residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 20
-    goalscorers: 18
+    lineups: 21
+    goalscorers: 19
     arenas: 15
-    attendances: 21
-    referees: 21
-    halfTimeScores: 18
+    attendances: 22
+    referees: 22
+    halfTimeScores: 19
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 268
+    newPlayers: 281
     newGoalscorers: 0
-    newEvents: 93
+    newEvents: 98
     newArenas: 14
-    newAttendances: 18
-    newReferees: 18
-    newHalfTimeScores: 15
+    newAttendances: 19
+    newReferees: 19
+    newHalfTimeScores: 16
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 25
-    ocrCandidates: 25
-    visuallyReviewedPages: 21
-    averageCandidatesPerReviewedMatch: 1.14
+    searchedIssues: 22
+    ocrCandidates: 22
+    visuallyReviewedPages: 22
+    averageCandidatesPerReviewedMatch: 1
   "1987":
     canonicalMatchesInScope: 22
     withSmpMention: 22
@@ -4635,7 +4635,6 @@ queue:
   - 1982-05-31-kfk-aalesunds-fk
   - 1982-08-01-aalesunds-fk-hodd
   - 1982-09-12-aalesunds-fk-kfk
-  - 1986-08-13-namsos-aalesunds-fk
   - 1990-06-10-aalesunds-fk-hamarkameratene
   - 1991-05-29-stranda-aalesunds-fk
   - 1991-06-09-aalesunds-fk-kfk
@@ -29601,45 +29600,51 @@ entries:
     homeAway: away
     score: 3-0
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: b6bfd16b8dbc29df72e71cb8a3919331
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860524_104_115_1
-      url: https://www.nb.no/items/b6bfd16b8dbc29df72e71cb8a3919331?page=8
-      issued: 1986-05-24
+      issueId: 48d5164ca91c20933a4a3235c1896c4e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860814_104_185_1
+      url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+      issued: 1986-08-14
       page: "9"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - preview
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - lineups.away
+        - externalReports
+      newPlayers: 13
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1986-08-14, side 9, bekrefter Namsos–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-17-hodd-aalesunds-fk
     date: 1986-08-17
     season: 1986

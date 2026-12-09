@@ -13,7 +13,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1983 | Sunnmørsposten | 24 av 24 | |
 | 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
 | 1985 | Sunnmørsposten | 22 av 22 | |
-| 1986 | Sunnmørsposten | 21 av 22 | Namsos–AaFK 24. mai (bare resultatlista). Namdal Arbeiderblad og Nordtrønderen og Namdalen har kampen, men er ikke lest |
+| 1986 | Sunnmørsposten | 22 av 22 | Namsos–AaFK sto 24. mai, men ble avlyst og spilt 13. august. Kampen er flyttet (#382) og lest i utgaven 14. august |
 | 1987 | Sunnmørsposten | 22 av 22 | |
 | 1988 | Sunnmørsposten | 2 av 2 | Arkivet har bare NM-kampene fra 1988 |
 | 1989 | Sunnmørsposten | 22 av 22 | |
@@ -265,8 +265,9 @@ andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
   til side 11 og side 1. Referatene står på side 10 og side 11.
 - `1986-08-13-namsos-aalesunds-fk`: kampen sto 24. mai etter terminlisten hos fotball.no. Den
   ble avlyst den helga (utgaven 24. mai, side 9) og spilt onsdag 13. august, og er flyttet med
-  unntaket fra #380. Faktaboksen står i utgaven 14. august, side 9. Namdal Arbeiderblad
-  26. mai har ikke kampen.
+  unntaket fra #380. Faktaboksen står i utgaven 14. august, side 9, og er ført. Den har bare
+  ÅFKs lag, ingen gule kort og ikke navn på selvmålet. Namdal Arbeiderblad 26. mai har ikke
+  kampen.
 - `1986-05-08-aalesunds-fk-hodd`: Hødds lag er ikke ført. Flø og Haugland står ikke med
   fornavn i noen boks fra 1986.
 - AaFK–Vidar 16. mai står i utgaven 20. mai. Det kom ingen avis 17. mai eller 2. pinsedag.
@@ -551,9 +552,10 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
    og koordinater for faktaboksen. Hver kamp koster én målrettet titt.
 2. Motstandernes lokalaviser for kamper der Sunnmørsposten ikke har referat, eller der
-   kildene er uenige. Det gjelder blant annet de to kampene fra 2002 som ikke er funnet, og
-   Namsos–AaFK 1986, der lokalavisene er lukket. AaFK–Varegg og AaFK–Hødd 1982 og AaFK–Ham-Kam
-   1990 er lest i Bergens Arbeiderblad, Tidens Krav og Hamar Arbeiderblad.
+   kildene er uenige. Det gjelder blant annet de to kampene fra 2002 som ikke er funnet.
+   AaFK–Varegg og AaFK–Hødd 1982 og AaFK–Ham-Kam 1990 er lest i Bergens Arbeiderblad, Tidens
+   Krav og Hamar Arbeiderblad. Namsos–AaFK 1986 viste seg å være spilt 13. august og er lest i
+   Sunnmørsposten.
 3. Medlemsbladet for Aalesunds fotballklubb 1950–1979, som er lagt ut hos NB. Det er
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).
