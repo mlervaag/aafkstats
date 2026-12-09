@@ -32,6 +32,36 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 79
+    type: substitution
+    team: home
+    player: Samuel Isaksen
+    playerOff: Erik Mjelde
+  - minute: 79
+    type: substitution
+    team: home
+    player: Ørjan Røyrane
+    playerOff: Malick Mane
+  - minute: 85
+    type: substitution
+    team: home
+    player: Samir Saric
+    playerOff: Fenan Salcinovic
+  - minute: 64
+    type: substitution
+    team: away
+    player: Reinieri Mayorquin
+    playerOff: Peter Orry Larsen
+  - minute: 69
+    type: substitution
+    team: away
+    player: Ville Jalasto
+    playerOff: Alexander Mathisen
+  - minute: 69
+    type: substitution
+    team: away
+    player: Peter Kopteff
+    playerOff: Johan Arneng
 lineups:
   home:
     formation: 4-4-2
@@ -109,6 +139,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-06-02, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/267704/aalesund-sandefjord
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts:
@@ -118,10 +154,16 @@ conflicts:
         providerId: rsssf
       - value: Tommy Skjerven
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Tom Harald Hagen
+        providerId: espn
+        note: "ESPN, kampside: https://www.espn.co.uk/football/match/_/gameId/267704/aalesund-sandefjord"
+    resolved: true
+    chosen: Tom Harald Hagen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: ESPN oppgir Tom Harald Hagen, som RSSSF. Wikipedia har Tommy Skjerven.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-06-01-sandefjord-aalesunds-fk

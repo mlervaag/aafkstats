@@ -28,6 +28,36 @@ events:
     type: own_goal
     team: home
     player: Runar Berg
+  - minute: 69
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Pablo Herrera
+  - minute: 69
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Fredrik Carlsen
+  - minute: 85
+    type: substitution
+    team: home
+    player: Didrik Fløtre
+    playerOff: Khari Stephenson
+  - minute: 29
+    type: substitution
+    team: away
+    player: André Hanssen
+    playerOff: Christian Berg
+  - minute: 61
+    type: substitution
+    team: away
+    player: Jan Derek Sørensen
+    playerOff: Daniel Stensland
+  - minute: 80
+    type: substitution
+    team: away
+    player: Anders Konradsen
+    playerOff: Runar Berg
 lineups:
   home:
     starters:
@@ -100,6 +130,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-08-31, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279324/bodoglimt-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts:
@@ -109,10 +145,16 @@ conflicts:
         providerId: rsssf
       - value: 42 Johan Lædre Bjørdal (b), 44 selvmål Johan Lædre Bjørdal (h)
         providerId: nasjonalbiblioteket
-    resolved: false
-    decision: unresolved
+      - value: 42 Johan Lædre Bjørdal (b), 44 selvmål Runar Berg (h)
+        providerId: espn
+        note: "ESPN, kampside: https://www.espn.co.uk/football/match/_/gameId/279324/bodoglimt-aalesund"
+    resolved: true
+    chosen: 42 Johan Lædre Bjørdal (b), 44 selvmål Runar Berg (h)
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: ESPN fører målet i 44. minutt som selvmål av Runar Berg, som RSSSF. Sunnmørsposten har Johan Lædre Bjørdal.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-08-30-aalesunds-fk-bodo-glimt

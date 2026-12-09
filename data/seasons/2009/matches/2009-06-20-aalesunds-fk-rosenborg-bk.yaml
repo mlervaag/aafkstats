@@ -32,6 +32,36 @@ events:
     type: goal
     team: away
     player: Rade Prica
+  - minute: 31
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Alexander Mathisen
+  - minute: 62
+    type: substitution
+    team: home
+    player: Jonathan Parr
+    playerOff: Demar Phillips
+  - minute: 86
+    type: substitution
+    team: home
+    player: Sverre Økland
+    playerOff: Peter Orry Larsen
+  - minute: 45
+    type: substitution
+    team: away
+    player: Steffen Iversen
+    playerOff: Didier Ya Konan
+  - minute: 72
+    type: substitution
+    team: away
+    player: Kjell Rune Sellin
+    playerOff: Trond Olsen
+  - minute: 86
+    type: substitution
+    team: away
+    player: Pål André Helland
+    playerOff: Roar Strand
 lineups:
   home:
     starters:
@@ -104,6 +134,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-06-22, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/267993/rosenborg-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

@@ -36,6 +36,36 @@ events:
     type: goal
     team: away
     player: Sigurd Rushfeldt
+  - minute: 27
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Alexander Mathisen
+  - minute: 75
+    type: substitution
+    team: home
+    player: Thomas Pedersen
+    playerOff: Peter Orry Larsen
+  - minute: 81
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Erlend Holm
+  - minute: 62
+    type: substitution
+    team: away
+    player: Joel Lindpere
+    playerOff: Ruben Yttergård Jenssen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Adriano Munoz
+    playerOff: Tommy Knarvik
+  - minute: 90
+    type: substitution
+    team: away
+    player: Bjørn Lidin Hansen
+    playerOff: Morten Moldskred
 lineups:
   home:
     starters:
@@ -108,6 +138,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-07-14, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/258662/tromso-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

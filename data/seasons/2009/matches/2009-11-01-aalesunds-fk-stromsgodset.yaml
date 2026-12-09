@@ -28,6 +28,31 @@ events:
     type: goal
     team: home
     player: Diego Silva
+  - minute: 20
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Alexander Mathisen
+  - minute: 46
+    type: substitution
+    team: home
+    player: Pablo Herrera
+    playerOff: Ville Jalasto
+  - minute: 80
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Peter Orry Larsen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Stian Ohr
+    playerOff: Fredrik Nordkvelle
+  - minute: 70
+    type: substitution
+    team: away
+    player: Ousman Nyan
+    playerOff: Alfred Sankoh
 lineups:
   home:
     starters:
@@ -104,6 +129,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-11-02, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279660/stromsgodset-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts:
@@ -113,10 +144,17 @@ conflicts:
         providerId: rsssf
       - value: Svein-Erik Edvartsen
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Tommy Skjerven
+        providerId: espn
+        note: "ESPN, kampside: https://www.espn.co.uk/football/match/_/gameId/279660/stromsgodset-aalesund"
+    resolved: true
+    chosen: Tommy Skjerven
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: ESPN oppgir Tommy Skjerven, som RSSSF. Wikipedia har Svein-Erik Edvartsen.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+    note: ESPN trykker navnet «Tommy Fkjerven», som er lest som Tommy Skjerven.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-11-01-aalesunds-fk-stromsgodset

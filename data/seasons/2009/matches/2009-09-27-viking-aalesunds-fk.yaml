@@ -28,6 +28,32 @@ events:
     type: goal
     team: away
     player: Khari Stephenson
+  - minute: 85
+    type: substitution
+    team: home
+    player: Andreas Ulland Andersen
+    playerOff: Vidar Nisja
+  - minute: 85
+    type: substitution
+    team: home
+    player: Tommy Høiland
+    playerOff: Birkir Bjarnason
+  - minute: 85
+    type: substitution
+    team: home
+    player: Mame Niang
+    playerOff: Jørgen Horn
+  - minute: 86
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Khari Stephenson
+  - minute: 90
+    stoppage: 3
+    type: substitution
+    team: away
+    player: Jonatan Tollås Nation
+    playerOff: Peter Orry Larsen
 lineups:
   home:
     formation: 4-3-3
@@ -100,6 +126,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-09-28, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279472/aalesund-viking-fk
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

@@ -24,6 +24,31 @@ events:
     type: goal
     team: home
     player: Khari Stephenson
+  - minute: 66
+    type: substitution
+    team: home
+    player: Glenn Roberts
+    playerOff: Diego Silva
+  - minute: 77
+    type: substitution
+    team: home
+    player: Ville Jalasto
+    playerOff: Alexander Mathisen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Khari Stephenson
+  - minute: 66
+    type: substitution
+    team: away
+    player: Jørgen Skjelvik
+    playerOff: Espen Hoff
+  - minute: 75
+    type: substitution
+    team: away
+    player: Palmi Rafn Palmason
+    playerOff: Pontus Farnerud
 lineups:
   home:
     starters:
@@ -95,6 +120,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-05-26, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/267482/stabaek-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "192"

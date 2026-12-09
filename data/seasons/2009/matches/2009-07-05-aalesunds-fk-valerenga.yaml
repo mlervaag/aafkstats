@@ -40,6 +40,36 @@ events:
     type: goal
     team: away
     player: Mohamed Fellah
+  - minute: 58
+    type: substitution
+    team: home
+    player: Reinieri Mayorquin
+    playerOff: Fredrik Carlsen
+  - minute: 72
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Alexander Mathisen
+  - minute: 83
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Peter Orry Larsen
+  - minute: 61
+    type: substitution
+    team: away
+    player: Mohamed Fellah
+    playerOff: Harmeet Singh
+  - minute: 61
+    type: substitution
+    team: away
+    player: Bojan Zajic
+    playerOff: Mohammed Abdellaoue
+  - minute: 81
+    type: substitution
+    team: away
+    player: Juan Fuenmayor
+    playerOff: Erik Hagen
 lineups:
   home:
     starters:
@@ -117,6 +147,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-07-06, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/272325/valerenga-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts:
