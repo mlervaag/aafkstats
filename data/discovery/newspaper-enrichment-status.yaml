@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2095
-  withSmpMention: 1172
-  matchReports: 1068
-  postMatchEvidence: 1077
-  canonicalLinked: 1099
-  ocrCorrelated: 1083
-  facsimileReviewed: 879
+  canonicalMatchesInScope: 2099
+  withSmpMention: 1176
+  matchReports: 1072
+  postMatchEvidence: 1081
+  canonicalLinked: 1103
+  ocrCorrelated: 1087
+  facsimileReviewed: 883
   noOcrCandidate: 94
   notFound: 0
   pending: 900
   residualQueue: 1043
-  enrichmentComplete: 1052
+  enrichmentComplete: 1056
   residualNoOcrCandidate: 94
   residualConflictCandidate: 16
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 11
-  lineups: 1183
-  goalscorers: 1576
-  arenas: 1514
+  lineups: 1184
+  goalscorers: 1578
+  arenas: 1518
   attendances: 1276
-  referees: 1457
-  halfTimeScores: 1744
+  referees: 1460
+  halfTimeScores: 1748
   conflictCandidates: 16
   newLineups: 0
   newPlayers: 12105
   newGoalscorers: 0
   newEvents: 2798
-  newArenas: 520
+  newArenas: 521
   newAttendances: 477
-  newReferees: 613
-  newHalfTimeScores: 600
+  newReferees: 615
+  newHalfTimeScores: 603
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2017
-  ocrCandidates: 1975
-  visuallyReviewedPages: 880
+  searchedIssues: 2021
+  ocrCandidates: 1979
+  visuallyReviewedPages: 884
   averageCandidatesPerReviewedMatch: 1.65
 seasons:
   "1915":
@@ -1740,45 +1740,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3.67
   "1963":
-    canonicalMatchesInScope: 19
-    withSmpMention: 18
-    matchReports: 18
-    postMatchEvidence: 18
-    canonicalLinked: 18
-    ocrCorrelated: 16
-    facsimileReviewed: 8
+    canonicalMatchesInScope: 23
+    withSmpMention: 22
+    matchReports: 22
+    postMatchEvidence: 22
+    canonicalLinked: 22
+    ocrCorrelated: 20
+    facsimileReviewed: 12
     noOcrCandidate: 0
     notFound: 0
     pending: 1
     residualQueue: 3
-    enrichmentComplete: 16
+    enrichmentComplete: 20
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 4
-    goalscorers: 7
-    arenas: 9
+    lineups: 5
+    goalscorers: 9
+    arenas: 13
     attendances: 2
-    referees: 7
-    halfTimeScores: 9
+    referees: 10
+    halfTimeScores: 13
     conflictCandidates: 2
     newLineups: 0
     newPlayers: 66
     newGoalscorers: 0
     newEvents: 13
-    newArenas: 0
+    newArenas: 1
     newAttendances: 2
-    newReferees: 6
-    newHalfTimeScores: 8
+    newReferees: 8
+    newHalfTimeScores: 11
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 45
-    ocrCandidates: 44
-    visuallyReviewedPages: 8
-    averageCandidatesPerReviewedMatch: 2.44
+    searchedIssues: 49
+    ocrCandidates: 48
+    visuallyReviewedPages: 12
+    averageCandidatesPerReviewedMatch: 2.18
   "1964":
     canonicalMatchesInScope: 31
     withSmpMention: 25
@@ -18307,6 +18307,156 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-03-30-aalesunds-fk-herd
+    date: 1963-03-30
+    season: 1963
+    opponent: Herd
+    opponentClubId: herd
+    competition: treningskamp
+    homeAway: home
+    score: 0-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 982b0d8f5e3fa4f516cd02d78d022831
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630401_81_77_1
+      url: https://www.nb.no/items/982b0d8f5e3fa4f516cd02d78d022831?page=2
+      issued: 1963-04-01
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-04-01, side 3, bekrefter Aalesunds FK–Herd 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-04-07-aalesunds-fk-rollon
+    date: 1963-04-07
+    season: 1963
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 1944cb4c0440ffde4669e6b0c30a559e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630408_81_83_1
+      url: https://www.nb.no/items/1944cb4c0440ffde4669e6b0c30a559e?page=6
+      issued: 1963-04-08
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-04-08, side 7, bekrefter Aalesunds FK–Rollon 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-04-21-clausenengen-aalesunds-fk
+    date: 1963-04-21
+    season: 1963
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: treningskamp
+    homeAway: away
+    score: 1-5
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d49a595f89e9655b6ad0d47f274a39da
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630422_81_92_1
+      url: https://www.nb.no/items/d49a595f89e9655b6ad0d47f274a39da?page=2
+      issued: 1963-04-22
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-04-22, side 3, bekrefter Clausenengen–Aalesunds FK 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-05-05-kvik-aalesunds-fk
     date: 1963-05-05
     season: 1963
@@ -18539,6 +18689,57 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1963-05-27, side 3, bekrefter Aalesunds FK–Rosenborg BK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-06-03-aalesunds-fk-clausenengen
+    date: 1963-06-03
+    season: 1963
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: nm
+    homeAway: home
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0ab96f8bf724d9bdd81b6ed10069913d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630604_81_125_1
+      url: https://www.nb.no/items/0ab96f8bf724d9bdd81b6ed10069913d?page=2
+      issued: 1963-06-04
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-06-04, side 3, bekrefter Aalesunds FK–Clausenengen 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-06-09-greaker-aalesunds-fk
     date: 1963-06-09
     season: 1963

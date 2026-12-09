@@ -6792,6 +6792,120 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-03-30-aalesunds-fk-herd
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 982b0d8f5e3fa4f516cd02d78d022831
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630401_81_77_1
+        url: https://www.nb.no/items/982b0d8f5e3fa4f516cd02d78d022831?page=2
+        issued: 1963-04-01
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 982b0d8f5e3fa4f516cd02d78d022831
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630401_81_77_1
+    url: https://www.nb.no/items/982b0d8f5e3fa4f516cd02d78d022831?page=2
+    issued: 1963-04-01
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-04-01, side 3, bekrefter Aalesunds FK–Herd 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-04-07-aalesunds-fk-rollon
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 1944cb4c0440ffde4669e6b0c30a559e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630408_81_83_1
+        url: https://www.nb.no/items/1944cb4c0440ffde4669e6b0c30a559e?page=6
+        issued: 1963-04-08
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 1944cb4c0440ffde4669e6b0c30a559e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630408_81_83_1
+    url: https://www.nb.no/items/1944cb4c0440ffde4669e6b0c30a559e?page=6
+    issued: 1963-04-08
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - venueId
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-04-08, side 7, bekrefter Aalesunds FK–Rollon 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-04-21-clausenengen-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d49a595f89e9655b6ad0d47f274a39da
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630422_81_92_1
+        url: https://www.nb.no/items/d49a595f89e9655b6ad0d47f274a39da?page=2
+        issued: 1963-04-22
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d49a595f89e9655b6ad0d47f274a39da
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630422_81_92_1
+    url: https://www.nb.no/items/d49a595f89e9655b6ad0d47f274a39da?page=2
+    issued: 1963-04-22
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-04-22, side 3, bekrefter Clausenengen–Aalesunds FK 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-05-05-kvik-aalesunds-fk
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -6951,6 +7065,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1963-05-27, side 3, bekrefter Aalesunds FK–Rosenborg BK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1963-06-03-aalesunds-fk-clausenengen
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 0ab96f8bf724d9bdd81b6ed10069913d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630604_81_125_1
+        url: https://www.nb.no/items/0ab96f8bf724d9bdd81b6ed10069913d?page=2
+        issued: 1963-06-04
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 0ab96f8bf724d9bdd81b6ed10069913d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630604_81_125_1
+    url: https://www.nb.no/items/0ab96f8bf724d9bdd81b6ed10069913d?page=2
+    issued: 1963-06-04
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-06-04, side 3, bekrefter Aalesunds FK–Clausenengen 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-06-09-greaker-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile

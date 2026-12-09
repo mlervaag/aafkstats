@@ -1,0 +1,64 @@
+# Lesinger fra faksimilen av Tidens Krav, ÅFKs to kamper mot Clausenengen i 1963 som
+# medlemsbladet 1965 har uten dato. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten og Sunnmøre Arbeideravis er lest først. Tidens Krav har egne referater fra
+# Kristiansund-siden, og målene herfra holdes tilbake fordi de andre avisene har fornavnene
+# eller scoreren referatet her mangler. Minuttene i 2. omgang er regnet fra pause: «andre
+# omgangs 19. minutt» føres som 64, og «det 32. minutt» etter det som 77.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1963.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1963-04-21-clausenengen-aalesunds-fk
+    issueId: "1aaba341ca212e9c45bf9fbaee53ed84"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19630422_54_91_1
+    issued: 1963-04-22
+    page: 5
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 0, away: 0 }
+    venue: Atlanten
+    attendanceApprox: 600
+    referee: Leif Rødsand
+    events:
+      - { type: goal, team: away, player: Gjerde }
+      - { type: goal, team: away, player: H. Johansen }
+      - { type: goal, team: away, player: Finnsnes }
+      - { type: goal, team: away, player: Finnsnes }
+      - { type: goal, team: away, player: Johansen }
+      - { type: penalty_goal, team: home, player: Gussiås }
+    eventsWithheld: Målrekka er den samme som i Sunnmøre Arbeideravis, som har fornavnene og føres i stedet.
+    note: >-
+      Treningskamp. 2–0 kom etter 10 minutter av 2. omgang og 5–0 vel 40 minutter ut i omgangen.
+      Straffen kom like før slutt. Referatet skriver H. Johansen om scoreren til 2–0.
+  - matchId: 1963-06-03-aalesunds-fk-clausenengen
+    issueId: "16081dbbfd25150db720faeb5c396cbf"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19630604_54_124_1
+    issued: 1963-06-04
+    page: 8
+    printed: { home: 5, away: 1 }
+    attendanceApprox: 1800
+    events:
+      - { minute: 3, type: own_goal, team: home }
+      - { type: goal, team: home }
+      - { type: own_goal, team: home }
+      - { type: goal, team: home, player: Kristoffersen }
+      - { minute: 64, type: goal, team: away, player: Olav Bakken }
+      - { minute: 77, type: goal, team: home, player: Gjerde }
+    eventsWithheld: >-
+      Referatet navngir ikke scoreren til 2–0, som Sunnmørsposten og Sunnmøre Arbeideravis gir
+      Steinar Nedregård.
+    note: >-
+      NM 1. runde. Referatet skriver dommeren Arthur Johanson, Rollon, og føres ikke. Sunnmøre
+      Arbeideravis legger Gjerdes mål i det 36. minutt av 2. omgang.

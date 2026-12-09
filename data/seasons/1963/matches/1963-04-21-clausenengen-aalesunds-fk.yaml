@@ -1,0 +1,140 @@
+id: 1963-04-21-clausenengen-aalesunds-fk
+date: 1963-04-21
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: clausenengen
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 0
+venueId: atlanten
+neutralVenue: false
+referee: Leif Rødsand
+events:
+  - minute: 46
+    type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - minute: 55
+    type: goal
+    team: away
+    player: Bror Johansen
+  - type: goal
+    team: away
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    player: Arne Finsnes
+  - minute: 86
+    type: goal
+    team: away
+    player: Bror Johansen
+  - type: penalty_goal
+    team: home
+    player: Gussiås
+lineups:
+  away:
+    starters:
+      - Sigurd Tafjord
+      - Oddmund Pedersen
+      - Jarle Kleive
+      - Harald Johansen
+      - Torbjørn Aarø
+      - Johan Pedersen
+      - Steinar Nedregård
+      - Torid Fladmark
+      - Arnfinn Gjerde
+      - Arne Finsnes
+      - Kjell Iversen
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d49a595f89e9655b6ad0d47f274a39da?page=2
+    date: 1963-04-22
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/869c4fb29569abec2aa6b61989e10180?page=4
+    date: 1963-04-22
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/1aaba341ca212e9c45bf9fbaee53ed84?page=4
+    date: 1963-04-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d49a595f89e9655b6ad0d47f274a39da?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 22.4.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo CFK 5–1 etter 0–0 ved pause, men nevner ikke dagen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/869c4fb29569abec2aa6b61989e10180?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 22.4.1963 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant privatkampen mot Clausenengen 5–1 på Atlanten stadion «i går», 21. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1aaba341ca212e9c45bf9fbaee53ed84?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Tidens Krav mandag 22.4.1963 s. 5, åpent for alle hos Nasjonalbiblioteket. Referatet sier at CFK tapte 1–5 for Ålesund på Atlanten stadion i Kristiansund «søndag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d49a595f89e9655b6ad0d47f274a39da?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-04-22, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/869c4fb29569abec2aa6b61989e10180?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1963-04-22, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1aaba341ca212e9c45bf9fbaee53ed84?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1963-04-22, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—CFK* 5—1» blant privatkampene, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
