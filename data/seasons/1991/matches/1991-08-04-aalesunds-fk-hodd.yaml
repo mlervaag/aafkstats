@@ -15,8 +15,66 @@ away:
   clubId: hodd
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2100
+referee: Egil Nervik
+events:
+  - minute: 70
+    type: substitution
+    team: away
+    player: Thor Hasund
+    playerOff: André Nevstad
+  - minute: 71
+    type: goal
+    team: home
+    player: Kai Birger Myrold
+  - minute: 79
+    type: substitution
+    team: away
+    player: Tommy Sylte
+    playerOff: Magnus Holstad
+  - minute: 86
+    type: substitution
+    team: home
+    player: Frode Myklebust
+    playerOff: Flemming Dyrkorn
+  - minute: 87
+    type: goal
+    team: away
+    player: Geir Hasund
+lineups:
+  home:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Kai Birger Myrold
+      - Jon Harjo
+      - Flemming Dyrkorn
+      - Einar Arne Roth
+    subs:
+      - Frode Myklebust
+  away:
+    starters:
+      - Arve Løseth
+      - Geir Sundal
+      - Egil Ulfstein
+      - Per Ivar Roald
+      - André Gjerde
+      - Magnus Holstad
+      - André Nevstad
+      - Geir Holstad
+      - Einar Magne Skeide
+      - Geir Hasund
+      - Bjørge Worren
+    subs:
+      - Tommy Sylte
+      - Thor Hasund
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a61171a1e8673ffe3a3fd247f334b1c2?page=10
@@ -44,13 +102,15 @@ providers:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99075"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a61171a1e8673ffe3a3fd247f334b1c2?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-08-05, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910805-a61171a1e8673ffe3a3fd247f334b1c2
     page: "11"
@@ -61,5 +121,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2100
-referee: Egil Nervik
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99075"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
