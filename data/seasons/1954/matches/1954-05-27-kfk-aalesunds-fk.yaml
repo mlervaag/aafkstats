@@ -15,7 +15,46 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+referee: Guldal
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Larsen
+  - minute: 34
+    type: goal
+    team: home
+    player: Aspen
+lineups:
+  home:
+    starters:
+      - R. Olsen
+      - P. O. Rød
+      - P. Solem
+      - H. Dyrnes
+      - P. Hansen
+      - Claus Andersen
+      - Ø. Gaupseth
+      - O. Larsen
+      - O. Wiik
+      - F. Aspen
+      - A. Tømmervåg
+    subs: []
+  away:
+    starters:
+      - E. Aas
+      - L. Gåseide
+      - T. Aarø
+      - M. Sunde
+      - S. Grimstad
+      - E. Gåseide
+      - Karsten Vadseth
+      - J. Larsen
+      - Bernt Sulebust
+      - Karsten Nedregård
+      - Trygve Olsen
+    subs:
+      - Per Mogstad
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/4b1e15bdb03aefe4169db1ec6c0c0267?page=1
@@ -32,11 +71,15 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 28.5.1954 s. 2 av en assistent 8. desember 2026. Referatet, i fredagsavisa, omtaler det Ålesund presterte «i går» mot KFK, altså torsdag 27. mai (Kristi himmelfartsdag), og sier at KFK vant 2–0. Dommer var Guldal fra CFK. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b1e15bdb03aefe4169db1ec6c0c0267?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Tidens Krav 1954-05-28, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -46,3 +89,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–KFK 0–2 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

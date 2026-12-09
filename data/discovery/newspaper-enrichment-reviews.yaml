@@ -4738,6 +4738,84 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1956-08-03-aalesunds-fk-rollon
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 3eca019297cf1ae20ba6a1509e9b26f5
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560804_74_179_1
+        url: https://www.nb.no/items/3eca019297cf1ae20ba6a1509e9b26f5?page=4
+        issued: 1956-08-04
+        page: "5"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 3eca019297cf1ae20ba6a1509e9b26f5
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560804_74_179_1
+    url: https://www.nb.no/items/3eca019297cf1ae20ba6a1509e9b26f5?page=4
+    issued: 1956-08-04
+    page: "5"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1956-08-04, side 5, bekrefter Aalesunds FK–Rollon 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-08-26-hodd-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 8d0dc294d91886582964b377ccdb6506
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560827_74_198_1
+        url: https://www.nb.no/items/8d0dc294d91886582964b377ccdb6506?page=1
+        issued: 1956-08-27
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 8d0dc294d91886582964b377ccdb6506
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560827_74_198_1
+    url: https://www.nb.no/items/8d0dc294d91886582964b377ccdb6506?page=1
+    issued: 1956-08-27
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1956-08-27, side 2, bekrefter Hødd–Aalesunds FK 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-05-05-aalesunds-fk-hodd
     status: ocr_correlated
     reviewMethod: ocr_api
