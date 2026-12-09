@@ -3,6 +3,7 @@ import { parse } from "yaml";
 import { facsimileReadings } from "@aafkstats/schema";
 import type { FacsimileLedgerReading } from "@aafkstats/schema";
 import {
+  printedScoreMismatch,
   readingEvents,
   readingFacts,
   readingLineups,
@@ -78,6 +79,24 @@ describe("lesing holdt opp mot seg selv", () => {
     expect(readingProblems(sandefjord)).toEqual([]);
     expect(readingEvents(sandefjord, {})).toEqual([]);
     expect(readingFacts(sandefjord, {}).events).toBeUndefined();
+  });
+});
+
+describe("resultatet avisa trykker", () => {
+  it("godtar et likt resultat", () => {
+    expect(printedScoreMismatch(reading(), { home: { score: 2 }, away: { score: 1 } })).toBeNull();
+  });
+
+  it("sammenligner sluttresultatet med ordinær tid pluss ekstraomgangene", () => {
+    const cup = { home: { score: 3 }, away: { score: 3 }, extraTime: { home: 2, away: 0 } };
+    expect(printedScoreMismatch(reading({ printed: { home: 5, away: 3 } }), cup)).toBeNull();
+    expect(printedScoreMismatch(reading({ printed: { home: 3, away: 3 } }), cup)).toBe(
+      "arkivet har 5-3 etter ekstraomganger, avisa 3-3",
+    );
+  });
+
+  it("melder et resultat som ikke stemmer", () => {
+    expect(printedScoreMismatch(reading(), { home: { score: 1 }, away: { score: 1 } })).toBe("arkivet har 1-1, avisa 2-1");
   });
 });
 

@@ -328,8 +328,9 @@ som i 1989.
   i 65 aviser. Den har bare resultatet i resultatlista, og utgaven 12. juni har heller ikke noe
   om kampen. Kampen har ingen lesing.
 - `1990-06-06-aalesunds-fk-stranda`: boksen sier 5–3 etter ekstraomganger og 3–3 (0–2) etter
-  ordinær tid, så ekstraomgangene endte 2–0. Arkivet har ekstraomgangene 0–0 fra RSSSF. Det er
-  ikke endret her. Boksen har ikke lagene.
+  ordinær tid, så ekstraomgangene endte 2–0. Arkivet hadde 5–3 som score og 0–0 i
+  ekstraomgangene fra RSSSF. Kampen er rettet til 3–3 og 2–0 i ekstraomgangene med unntakene fra
+  #370. Boksen har ikke lagene.
 - `1990-06-17-aalesunds-fk-frigg`: dommeren er trykt «Einar Halie, Molde» og er ført som Einar
   Halle. AaFKs lag har bare ti navn, og målscoreren Jon Harjo mangler, så laget er ikke ført.
 - `1990-07-01-hodd-aalesunds-fk` (NM): begge lagene står bare med etternavn. Fornavnene i AaFKs
