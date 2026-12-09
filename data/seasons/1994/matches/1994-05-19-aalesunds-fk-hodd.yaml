@@ -35,10 +35,30 @@ events:
     type: goal
     team: away
     player: Tommy Sylte
+lineups:
+  away:
+    starters:
+      - Stig Engen
+      - Ole Petter Fjørtoft
+      - Even Blakstad
+      - Kenneth Trones
+      - Petter Hagen
+      - Tor Arild Haddal
+      - Karl Oskar Fjørtoft
+      - Kenneth Giske
+      - Stein Holsvik
+      - Tommy Sylte
+      - Geir Televik
+    subs:
+      - Andre Skotheim
+      - Harald Aasland Riise
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bc3a98c67088e9a143c3576ec410f0a9?page=16
     date: 1994-05-20
+  - publisher: Vikebladet Vestposten
+    url: https://www.nb.no/items/0a45fdca192b34775f6022f4fa725223?page=7
+    date: 1994-05-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Cup.html
@@ -72,6 +92,13 @@ providers:
       - extraTime
       - referee
     note: Lest i faksimile av Sunnmørsposten 1994-05-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a45fdca192b34775f6022f4fa725223?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Vikebladet Vestposten 1994-05-21, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1994
     page: "23"

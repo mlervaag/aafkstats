@@ -31,9 +31,47 @@ events:
     type: goal
     team: away
     player: Dag Petter Breivik
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Clas Andre Guttulsrød
+      - Lars Vattengård
+      - Terje Mogseth
+      - Terje Staveli
+      - Brage Meistad
+      - Hugo Staveli
+      - Arnt Jonny Tanem
+      - Einar Steinshaug
+      - Vegard Heggem
+      - Jon Birger Ustad
+      - Arnstein Røen
+    subs:
+      - Ståle Vaag
+      - Øivind Brostrøm
+  away:
+    formation: 4-3-3
+    starters:
+      - Øystein Ulla
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Rolf Solnørdal
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+      - Erling Ytterland
+    subs:
+      - Jan Ove Lange
+      - Bjørn Brungot
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5bad2deefdfd4fb0da3ad2a20ca9fd20?page=16
+    date: 1994-08-29
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/3e76a30e5ff0f6aa48a13ee1bcd85403?page=22
     date: 1994-08-29
 providers:
   - providerId: rsssf
@@ -59,9 +97,29 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-08-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3e76a30e5ff0f6aa48a13ee1bcd85403?page=22
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-08-29, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 150
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/5bad2deefdfd4fb0da3ad2a20ca9fd20?page=16
+      - value: 360
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/3e76a30e5ff0f6aa48a13ee1bcd85403?page=22"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1994-second5-1994-08-27-orkdal-aalesunds-fk

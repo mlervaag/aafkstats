@@ -16,6 +16,7 @@ away:
   score: 6
   halfTimeScore: 2
 neutralVenue: false
+attendance: 40
 referee: Bjarne Hansen
 events:
   - minute: 4
@@ -53,9 +54,47 @@ events:
     type: penalty_goal
     team: away
     player: Erling Ytterland
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Ivar Selnæs
+      - Nils Brå
+      - Torbjørn Lie
+      - Cato Sundberg
+      - Tor A. Stubbe
+      - Ketil von Düring
+      - Rune Berg
+      - Øyvind Lein
+      - Ole M. Holden
+      - Trond Winge
+      - Vegard Olsen
+    subs:
+      - Kai Grindskar
+      - Jan M. Bjerkan
+  away:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Johnny Vattøy
+      - Dag Petter Breivik
+      - Kai Birger Myrold
+      - Rune Sunde
+      - Arnt Vidar Fiskerstrand
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Bjørn Brungot
+      - Bjarte Skuseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8a00ba623d2814db5f03665c5b4bc613?page=17
+    date: 1994-09-12
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/5b5eebe1022e5ef8bafa728336789133?page=20
     date: 1994-09-12
 providers:
   - providerId: rsssf
@@ -80,9 +119,30 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-09-12, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b5eebe1022e5ef8bafa728336789133?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-09-12, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 4 Kristian Klausen (b), 16 Nils Brå (h), 39 Dag Petter Breivik (b), 54 Kristian Klausen (b), 61 selvmål ukjent (b), 69 Øyvind Lein (h), 73 Cato Sundberg (h), 81 Erling Ytterland (b), 87 str. Erling Ytterland (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/8a00ba623d2814db5f03665c5b4bc613?page=17
+      - value: 7 Kristian Klausen (b), 17 Nils Brå (h), 41 Dag Petter Breivik (b), 54 Kristian Klausen (b), 61 selvmål ukjent (b), 69 Øyvind Lein (h), 72 Kai Grindskar (h), 77 Erling Ytterland (b), 88 str. Erling Ytterland (b)
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/5b5eebe1022e5ef8bafa728336789133?page=20"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1994-second5-1994-09-10-kolstad-aalesunds-fk

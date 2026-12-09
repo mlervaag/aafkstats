@@ -1,0 +1,65 @@
+# Lesing fra faksimilen av Driva, AaFK–Sunndal 1. oktober 1994.
+# Bare fakta fra boksene ved kampreferatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Driva trykker Sunndals lag i «Børsen», med
+# innbytteren i parentes på linja under spilleren han erstattet, uten minutt. Tallet etter
+# hvert navn er en vurdering og føres ikke. For kampen 3. juli er Aura Avis ført, som har
+# begge innbytterne.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/driva-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Driva
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for denne utgaven. Utgave og side står ved lesingen,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+names:
+  # Mållista skriver fullt navn første gang og etternavnet etter det.
+  Klausen: Kristian Klausen
+  Ytterland: Erling Ytterland
+readings:
+  - matchId: 1994-10-01-aalesunds-fk-sunndal
+    issueId: "153523ca1c3141423a628c98b5e09dee"
+    urn: URN:NBN:no-nb_digavis_driva_null_null_19941003_24_115_1
+    issued: 1994-10-03
+    page: 16
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 4, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 368
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 4, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 13, type: goal, team: home, player: Rune Sunde }
+      - { minute: 21, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 27, type: goal, team: home, player: Ytterland }
+      - { minute: 69, type: goal, team: home, player: Klausen }
+      - { minute: 84, type: goal, team: home, player: Christian Busæt }
+      - { type: yellow_card, team: away, player: Geir Bråthen }
+      - { type: yellow_card, team: away, player: Øyvind Bråthen }
+    lineups:
+      - team: away
+        starters:
+          - Harald Johnsen
+          - Runar Sørvik
+          - Espen Bolstad
+          - Sigbjørn Svisdal
+          - Eddy Monsøy
+          - Pål Innvik
+          - Harald Ottem
+          - Rune Volden
+          - Geir Bråthen
+          - Øyvind Bråthen
+          - Per Egil Reiten
+        substitutes:
+          - { player: Johnny Lunde, replaced: Eddy Monsøy }
+          - { player: Ståle Rønningen, replaced: Geir Bråthen }

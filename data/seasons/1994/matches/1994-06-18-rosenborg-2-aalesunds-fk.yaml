@@ -32,9 +32,44 @@ events:
     type: goal
     team: home
     player: Kenneth Hopmo
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Jørn Jamtfall
+      - Ståle Bratseth
+      - Helge Aune
+      - John Olav Hjelde
+      - Stian Tømmerdal
+      - Johan Petter Winsnes
+      - Ronny Støbakk
+      - Trygve Vikdal
+      - Arne Winsnes
+      - Steffen Iversen
+      - Kenneth Hopmo
+    subs:
+      - Fredrik Winsnes
+  away:
+    formation: 4-5-1
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Jan Ove Lange
+      - Dag Petter Breivik
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Terje Halvorsen
+      - Rolf Solnørdal
+      - Kristian Klausen
+    subs: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/96ad0d75ff9f0c90214ce1f5415082ce?page=17
+    date: 1994-06-20
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/793490f550258b1e3709e46423b5977d?page=10
     date: 1994-06-20
 providers:
   - providerId: rsssf
@@ -60,6 +95,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-06-20, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/793490f550258b1e3709e46423b5977d?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-06-20, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

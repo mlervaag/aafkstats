@@ -7,7 +7,7 @@ endring i det arkivet inneholder, nyeste først.
 
 Når en PR endrer kamper, sesonger, tabeller, personer, klubber, baner, kilder,
 historiske observasjoner, konkurranser eller organisasjon i `data/`. CI stopper en slik
-PR hvis den ikke legger til eller endrer en fil her. Endringer som bare rører kode,
+PR hvis den ikke legger til en ny fil her. Endringer som bare rører kode,
 dokumentasjon eller interne arbeidsfiler (innhøsting, unntak, lesefiler) får ingen linje.
 
 ## Fila
@@ -17,11 +17,15 @@ og et kort tema: `2026-12-10-sunnmorsposten-1996.yaml`.
 
 ```yaml
 - date: 2026-12-10
+  pr: 431
   text: Laguttak og kampfakta for 24 kamper i 1996 lest i Sunnmørsposten.
 ```
 
 - `date` er dagen linja skrives, på formen `ÅÅÅÅ-MM-DD`.
-- `pr` er valgfri. Legg den til når PR-en har fått et nummer, så lenker siden til den.
+- `pr` er nummeret på PR-en, og det er påkrevd. Siden lenker til PR-en og bruker
+  nummeret til å ordne linjene innenfor en dag. Skriv fila, opprett PR-en, legg inn
+  nummeret og push på nytt. CI stopper PR-en til hver linje i fila har nummeret på
+  akkurat den PR-en.
 - Fila er en liste. Gjør PR-en to ting som ikke lar seg si i én setning, kan den ha to
   linjer, men det er unntaket.
 
