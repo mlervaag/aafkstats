@@ -1,0 +1,34 @@
+id: 1931-08-16-gjovik-lyn-aalesunds-fk
+date: 1931-08-16
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1931
+  stage: regular_season
+  round: 2
+home:
+  clubId: gjovik-lyn
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+attendance: 2000
+externalReports:
+  - publisher: Sunnmørsposten
+    date: 1931-08-17
+    url: https://www.nb.no/items/a94cf130198cf38db6d9b9f740b789bc?page=1
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a94cf130198cf38db6d9b9f740b789bc?page=1
+    retrievedAt: 2026-12-09
+    fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore, attendance]
+sources:
+  - { sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc, page: "2", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore, attendance], note: Samtidig kampreferat kontrollert i faksimilen. }
+  - { sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc, page: "3", fields: [home.score, away.score], note: Resultatoversikt for NM-runden. }
+  - { sourceId: nff-arbok-1931, page: "69", fields: [competition.id, competition.round, home.score, away.score] }
+  - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86", fields: [home.score, away.score] }
+  - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10", fields: [home.score, away.score] }
+confidence: confirmed

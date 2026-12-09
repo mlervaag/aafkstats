@@ -878,6 +878,36 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1930-08-10-kfk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: 9cc0c90a3d95221f22da63519be1b299
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19300811_48_184_1
+    url: https://www.nb.no/items/9cc0c90a3d95221f22da63519be1b299?page=4
+    issued: 1930-08-11
+    page: "5"
+    visuallyReviewedPages: 1
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
+  - matchId: 1930-08-17-aalesunds-fk-skeid
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: 9f3ae0683908845fc9a98f8e82b146e7
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19300818_48_190_1
+    url: https://www.nb.no/items/9f3ae0683908845fc9a98f8e82b146e7?page=4
+    issued: 1930-08-18
+    page: "5"
+    visuallyReviewedPages: 1
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, venueId]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
   - matchId: 1930-08-31-aalesunds-fk-selbak
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -931,6 +961,36 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1931-08-09-aalesunds-fk-ny-solheim
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: 0568e5cba9bac364abfb15c710a4bd99
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19310810_49_182_1
+    url: https://www.nb.no/items/0568e5cba9bac364abfb15c710a4bd99?page=1
+    issued: 1931-08-10
+    page: "2"
+    visuallyReviewedPages: 1
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
+  - matchId: 1931-08-16-gjovik-lyn-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: high
+    canonicalLinked: true
+    issueId: a94cf130198cf38db6d9b9f740b789bc
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19310817_49_188_1
+    url: https://www.nb.no/items/a94cf130198cf38db6d9b9f740b789bc?page=1
+    issued: 1931-08-17
+    page: "2"
+    visuallyReviewedPages: 2
+    genres: [match_report]
+    fieldsAdded: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, attendance, home.halfTimeScore, away.halfTimeScore]
+    note: Kampen er identifisert og datert etter visuell kontroll av kampreferatet.
   - matchId: 1932-08-28-aalesunds-fk-larvik-turn
     status: not_digitized
     reviewMethod: ocr_api

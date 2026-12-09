@@ -263,7 +263,10 @@ describe("newspaper enrichment status", () => {
     // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
     // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte, og
     // de fem fra 1957 i sunnmorsposten-1957.yaml.
+    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch.
     const lestILesefil = new Set([
+      "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
+      "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
       "1961-04-28-aalesunds-fk-herd", "1961-05-07-kfk-aalesunds-fk", "1961-06-04-hodd-aalesunds-fk",
       "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
       "1955-05-15-rollon-aalesunds-fk", "1955-05-19-aalesunds-fk-fk-sykkylven", "1955-08-20-langevag-aalesunds-fk",
@@ -276,7 +279,7 @@ describe("newspaper enrichment status", () => {
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(47).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(17).fill("complete"));
+      .toEqual(Array(lestILesefil.size).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
     const scaled = inRange.filter((entry) =>
