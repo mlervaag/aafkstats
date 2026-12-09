@@ -10,14 +10,57 @@ competition:
 home:
   clubId: namsos
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1250
+referee: Knut Skoglund
+events:
+  - minute: 35
+    type: own_goal
+    team: home
+  - minute: 63
+    type: goal
+    team: home
+    player: Håvard Moen
+  - minute: 65
+    type: substitution
+    team: away
+    player: Erling Ytterland
+    playerOff: Einar Arne Roth
+  - minute: 75
+    type: substitution
+    team: away
+    player: Erik Fosse
+    playerOff: Sture Fladmark
+  - minute: 89
+    type: goal
+    team: home
+    player: Håvard Moen
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Tor Knutsen
+      - Geir Eidskrem
+      - Per Arne Aase
+      - Sture Fladmark
+      - Stan Williams
+      - Eivind Syversen
+      - Einar Arne Roth
+      - Arild Holm
+      - Steinar Henden
+    subs:
+      - Erling Ytterland
+      - Erik Fosse
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+    date: 1986-08-14
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -41,18 +84,35 @@ providers:
     fields:
       - date
     note: Lest i faksimile av Sunnmørsposten 24.5.1986 s. 9, 26.5.1986 s. 10, 13.8.1986 s. 9 og 14.8.1986 s. 9 av en assistent 9. desember 2026, med innlogget tilgang hos Nasjonalbiblioteket for forsknings- og dokumentasjonsformål. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-08-14, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19860524-b6bfd16b8dbc29df72e71cb8a3919331
+    page: "9"
+    fields: []
+    note: Melder at ÅFKs kamp i Namsos er avlyst den helga. Lest i faksimile 9. desember 2026.
 confidence: confirmed
 conflicts:
   - field: date
     values:
-      - value: "1986-05-24"
+      - value: 1986-05-24
         providerId: fotball-no
         note: Arkivets verdi, fra terminlisten hos fotball.no. Den sier når kampen var satt opp, ikke når den ble spilt.
-      - value: "1986-08-13"
+      - value: 1986-08-13
         providerId: nasjonalbiblioteket
-        note: "Sunnmørsposten 24.5.1986 s. 9 melder at ÅFKs kamp i Namsos er avlyst den helga, og tippekupongen 26.5.1986 s. 10 fører Namsos–Aalesund som trukket. Sunnmørsposten 13.8.1986 s. 9 omtaler kampen som «onsdag kveld», og faktaboksen 14.8.1986 s. 9 gir 3–0 (1–0) på Kleppen stadion."
+        note: Sunnmørsposten 24.5.1986 s. 9 melder at ÅFKs kamp i Namsos er avlyst den helga, og tippekupongen 26.5.1986 s. 10 fører Namsos–Aalesund som trukket. Sunnmørsposten 13.8.1986 s. 9 omtaler kampen som «onsdag kveld», og faktaboksen 14.8.1986 s. 9 gir 3–0 (1–0) på Kleppen stadion.
     resolved: true
-    chosen: "1986-08-13"
+    chosen: 1986-08-13
     chosenProviderId: nasjonalbiblioteket
     decision: independent_source
     decidedAt: 2026-12-09
@@ -63,8 +123,3 @@ aliases:
   fotball-no: "99032"
 manual: []
 note: Satt opp til 24. mai 1986, men avlyst og spilt onsdag 13. august. Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19860524-b6bfd16b8dbc29df72e71cb8a3919331
-    page: "9"
-    fields: []
-    note: Melder at ÅFKs kamp i Namsos er avlyst den helga. Lest i faksimile 9. desember 2026.
