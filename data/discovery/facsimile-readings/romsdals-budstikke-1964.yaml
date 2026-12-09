@@ -1,0 +1,55 @@
+# Lesinger fra faksimilen av Romsdals Budstikke, ÅFKs kamper i Træffs jubileumsturnering i
+# Molde 19. og 20. september 1964. Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten 21.9.1964 s. 6 er lest først og nevner ingen målscorere. Romsdals Budstikke
+# er Molde-avisa og har eget referat. Den er også tredje kilde for finalen, der
+# Sunnmørsposten har 2–1 og medlemsbladet for 1965 har 1–0.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/romsdals-budstikke-1964.yaml
+contract: nb-facsimile-readings@1
+newspaper: Romsdals Budstikke
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Avisa skriver «Jon Johnsen» (ih). Sunnmørsposten 6.7 og 5.10.1964 skriver «John Johnsen»,
+  # og ÅFK hadde bare én Johnsen i 1964.
+  Jon Johnsen: John Johnsen
+readings:
+  - matchId: 1964-09-19-traeff-aalesunds-fk
+    issueId: "00955b2d9938a77ec2b57f5293296654"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19640921_122_220_1
+    issued: 1964-09-21
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    events:
+      - { type: goal, team: away, player: Jon Johnsen }
+    note: >-
+      Målet kom i 1. omgang. Ca. 100 betalende tilskuere lørdag, for begge kampene den dagen. Avisa
+      nevner tre dommere for turneringen uten å si hvem som dømte hvilken kamp. Ingen bane.
+  - matchId: 1964-09-20-molde-fk-aalesunds-fk
+    issueId: "00955b2d9938a77ec2b57f5293296654"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19640921_122_220_1
+    issued: 1964-09-21
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { minute: 3, type: goal, team: home, player: Kåre Elvsås }
+      - { type: goal, team: away, player: Odd Pedersen }
+      - { type: goal, team: away, player: Jon Johnsen }
+    eventsWithheld: >-
+      Avisa kaller utligneren «Odd Pedersen» (iv). Arkivet har ingen ÅFK-spiller med det navnet i
+      1964 og kan ikke knytte det sikkert til Oddmund Pedersen, så målene føres ikke.
+    note: >-
+      Kåre Elvsås ga Molde ledelsen etter tre minutter, ÅFK utlignet før pause, og John Johnsen
+      avgjorde i 2. omgang. Kanskje ca. 300 tilskuere søndag. Tre dommere uten fordeling. Ingen bane.

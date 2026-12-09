@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2089
-  withSmpMention: 1168
-  matchReports: 1064
-  postMatchEvidence: 1073
-  canonicalLinked: 1095
-  ocrCorrelated: 1079
-  facsimileReviewed: 875
+  canonicalMatchesInScope: 2093
+  withSmpMention: 1172
+  matchReports: 1068
+  postMatchEvidence: 1077
+  canonicalLinked: 1099
+  ocrCorrelated: 1083
+  facsimileReviewed: 879
   noOcrCandidate: 94
   notFound: 0
   pending: 898
   residualQueue: 1041
-  enrichmentComplete: 1048
+  enrichmentComplete: 1052
   residualNoOcrCandidate: 94
   residualConflictCandidate: 16
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 11
   lineups: 1183
-  goalscorers: 1557
+  goalscorers: 1560
   arenas: 1507
   attendances: 1276
-  referees: 1454
-  halfTimeScores: 1738
+  referees: 1456
+  halfTimeScores: 1742
   conflictCandidates: 16
   newLineups: 0
   newPlayers: 12105
   newGoalscorers: 0
-  newEvents: 2744
+  newEvents: 2745
   newArenas: 518
   newAttendances: 477
   newReferees: 613
-  newHalfTimeScores: 599
+  newHalfTimeScores: 600
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2013
-  ocrCandidates: 1971
-  visuallyReviewedPages: 876
+  searchedIssues: 2017
+  ocrCandidates: 1975
+  visuallyReviewedPages: 880
   averageCandidatesPerReviewedMatch: 1.65
 seasons:
   "1915":
@@ -1780,45 +1780,45 @@ seasons:
     visuallyReviewedPages: 8
     averageCandidatesPerReviewedMatch: 2.44
   "1964":
-    canonicalMatchesInScope: 27
-    withSmpMention: 21
-    matchReports: 19
-    postMatchEvidence: 20
-    canonicalLinked: 20
-    ocrCorrelated: 20
-    facsimileReviewed: 18
+    canonicalMatchesInScope: 31
+    withSmpMention: 25
+    matchReports: 23
+    postMatchEvidence: 24
+    canonicalLinked: 24
+    ocrCorrelated: 24
+    facsimileReviewed: 22
     noOcrCandidate: 2
     notFound: 0
     pending: 5
     residualQueue: 8
-    enrichmentComplete: 19
+    enrichmentComplete: 23
     residualNoOcrCandidate: 2
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 1
     lineups: 3
-    goalscorers: 15
+    goalscorers: 18
     arenas: 13
     attendances: 1
-    referees: 14
-    halfTimeScores: 20
+    referees: 16
+    halfTimeScores: 24
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 66
     newGoalscorers: 0
-    newEvents: 63
+    newEvents: 64
     newArenas: 0
     newAttendances: 1
     newReferees: 13
-    newHalfTimeScores: 17
+    newHalfTimeScores: 18
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 33
-    ocrCandidates: 32
-    visuallyReviewedPages: 18
-    averageCandidatesPerReviewedMatch: 1.45
+    searchedIssues: 37
+    ocrCandidates: 36
+    visuallyReviewedPages: 22
+    averageCandidatesPerReviewedMatch: 1.38
   "1965":
     canonicalMatchesInScope: 17
     withSmpMention: 5
@@ -4383,8 +4383,8 @@ queue:
   - 1948-06-13-traeff-aalesunds-fk
   - 1948-07-04-aalesunds-fk-bodo-glimt
   - 1948-08-22-kfk-aalesunds-fk
-  - 1948-09-12-aalesunds-fk-rollon
   - 1948-09-12-clausenengen-aalesunds-fk
+  - 1948-09-12-aalesunds-fk-rollon
   - 1948-10-17-orsta-aalesunds-fk
   - 1949-05-15-aalesunds-fk-molde-fk
   - 1949-05-22-aalesunds-fk-clausenengen
@@ -10311,6 +10311,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1948-09-12-clausenengen-aalesunds-fk
+    date: 1948-09-12
+    season: 1949
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1948-09-12-aalesunds-fk-rollon
     date: 1948-09-12
     season: 1948
@@ -10352,30 +10376,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1948-09-12-clausenengen-aalesunds-fk
-    date: 1948-09-12
-    season: 1949
-    opponent: Clausenengen
-    opponentClubId: clausenengen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: true
-    arena: true
-    attendance: true
-    referee: true
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1948-10-03-molde-fk-aalesunds-fk
     date: 1948-10-03
     season: 1948
@@ -20360,6 +20360,102 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1964-09-14, side 3, bekrefter Langevåg–Aalesunds FK 2–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-09-19-traeff-aalesunds-fk
+    date: 1964-09-19
+    season: 1964
+    opponent: Træff
+    opponentClubId: traeff
+    competition: traeff-jubileumsturnering
+    homeAway: away
+    score: 0-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 43737205b77ad2f2a75f1d284628188b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640921_82_220_1
+      url: https://www.nb.no/items/43737205b77ad2f2a75f1d284628188b?page=5
+      issued: 1964-09-21
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-09-21, side 6, bekrefter Træff–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-09-20-molde-fk-aalesunds-fk
+    date: 1964-09-20
+    season: 1964
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: traeff-jubileumsturnering
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 43737205b77ad2f2a75f1d284628188b
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640921_82_220_1
+      url: https://www.nb.no/items/43737205b77ad2f2a75f1d284628188b?page=5
+      issued: 1964-09-21
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-09-21, side 6, bekrefter Molde FK–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-09-27-braatt-aalesunds-fk
     date: 1964-09-27
     season: 1964
@@ -20436,6 +20532,105 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1964-10-05, side 3, bekrefter Aalesunds FK–Molde FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-10-17-aalesunds-fk-velledalen-ringen
+    date: 1964-10-17
+    season: 1964
+    opponent: Velledalen/Ringen
+    opponentClubId: velledalen-ringen
+    competition: stranda-jubileumsturnering
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 88086e5577f1c8dafc731378f04ac295
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641019_82_244_1
+      url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+      issued: 1964-10-19
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-10-19, side 6, bekrefter Aalesunds FK–Velledalen/Ringen 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-10-18-stranda-aalesunds-fk
+    date: 1964-10-18
+    season: 1964
+    opponent: Stranda
+    opponentClubId: stranda
+    competition: stranda-jubileumsturnering
+    homeAway: away
+    score: 1-5
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 88086e5577f1c8dafc731378f04ac295
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641019_82_244_1
+      url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+      issued: 1964-10-19
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-10-19, side 6, bekrefter Stranda–Aalesunds FK 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1965-05-02-aalesunds-fk-herd
     date: 1965-05-02
     season: 1965
@@ -20605,6 +20800,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1965-06-20-andalsnes-aalesunds-fk
+    date: 1965-06-20
+    season: 1965
+    opponent: Åndalsnes
+    opponentClubId: andalsnes
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1965-06-20-aalesunds-fk-herd
     date: 1965-06-20
     season: 1965
@@ -20656,30 +20875,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1965-06-20-andalsnes-aalesunds-fk
-    date: 1965-06-20
-    season: 1965
-    opponent: Åndalsnes
-    opponentClubId: andalsnes
-    competition: andredivisjon
-    homeAway: away
-    score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: true
-    arena: false
-    attendance: false
-    referee: true
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1965-06-27-aalesunds-fk-herd
     date: 1965-06-27
     season: 1965

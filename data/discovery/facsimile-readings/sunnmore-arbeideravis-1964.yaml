@@ -1,0 +1,62 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis, ÅFKs kamper i Strandas
+# jubileumsturnering 17. og 18. oktober 1964. Bare fakta fra referatet. Ingen avistekst,
+# ingen bilder.
+#
+# Sunnmørsposten 19.10.1964 s. 6 er lest først. Den nevner ikke målscorerne i finalen og har
+# både 5–1 og 5–2 i samme referat. Sunnmøre Arbeideravis har eget referat med pause og
+# målscorere.
+#
+# I finalen ramser avisa opp ÅFKs målscorere uten rekkefølge. De står slik avisa har dem,
+# og Strandas mål, som kom i 2. omgang, står sist.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1964.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Avisa skriver «Thorbjørn Aarøe», som står blant navneformene i personfila.
+  Thorbjørn Aarøe: Torbjørn Aarø
+readings:
+  - matchId: 1964-10-17-aalesunds-fk-velledalen-ringen
+    issueId: "307891959649e1d79020e434cf9b2ffd"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19641019_41_243_1
+    issued: 1964-10-19
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Gerhard Jørgensen
+    refereeClub: Stranda
+    events:
+      - { type: goal, team: home, player: Thorbjørn Aarøe }
+    note: >-
+      Seiersmålet kom noen få minutter før slutt. Avisa sier at Gerhard Jørgensen dømte kampene i
+      turneringen. Ringstadmoa stadion står ikke i arkivet. Ingen tilskuertall eller laguttak.
+  - matchId: 1964-10-18-stranda-aalesunds-fk
+    issueId: "307891959649e1d79020e434cf9b2ffd"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19641019_41_243_1
+    issued: 1964-10-19
+    page: 8
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 0, away: 4 }
+    referee: Gerhard Jørgensen
+    refereeClub: Stranda
+    events:
+      - { type: penalty_goal, team: away, player: Bror Johansen }
+      - { type: goal, team: away, player: Gunnar Stakkeng }
+      - { type: goal, team: away, player: Gunnar Stakkeng }
+      - { type: goal, team: away, player: Einar Magnussen }
+      - { type: goal, team: away, player: Håkon Garshol }
+      - { type: goal, team: home, player: Øivind Eide }
+    note: >-
+      ÅFK ledet 4–0 ved pause, og ett av ÅFKs mål kom i 2. omgang. Avisa sier ikke hvilket, så
+      målene står uten rekkefølge. Øivind Eide scoret for Stranda i 2. omgang. Ingen tilskuertall.
