@@ -5034,6 +5034,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1961-04-28-aalesunds-fk-herd
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 27612f30d89175790a1c36b10a0ea45e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610429_79_99_1
+        url: https://www.nb.no/items/27612f30d89175790a1c36b10a0ea45e?page=5
+        issued: 1961-04-29
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 27612f30d89175790a1c36b10a0ea45e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610429_79_99_1
+    url: https://www.nb.no/items/27612f30d89175790a1c36b10a0ea45e?page=5
+    issued: 1961-04-29
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+      - events
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-04-29, side 6, bekrefter Aalesunds FK–Herd 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-04-30-velledalen-ringen-aalesunds-fk
     status: no_ocr_candidate
     reviewMethod: ocr_api
@@ -5052,6 +5091,87 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1961-05-07-kfk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 89e7262c51715862f7183904afebefed
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610508_79_105_1
+        url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
+        issued: 1961-05-08
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 89e7262c51715862f7183904afebefed
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610508_79_105_1
+    url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
+    issued: 1961-05-08
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-05-08, side 6, bekrefter Kristiansund Fotballklubb–Aalesunds FK 3–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-06-04-hodd-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 97475ee537388b380bd26d0d29efbae0
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610605_79_126_1
+        url: https://www.nb.no/items/97475ee537388b380bd26d0d29efbae0?page=5
+        issued: 1961-06-05
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 97475ee537388b380bd26d0d29efbae0
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610605_79_126_1
+    url: https://www.nb.no/items/97475ee537388b380bd26d0d29efbae0?page=5
+    issued: 1961-06-05
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+      - events
+    newPlayers: 0
+    newEvents: 2
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-06-05, side 6, bekrefter Hødd–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-06-22-aalesunds-fk-koge-bk
     status: no_ocr_candidate
     reviewMethod: ocr_api
@@ -5106,6 +5226,85 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1961-08-20-aalesunds-fk-skarbovik
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: aab091e8242ff3ad9bd7134a3f23c48d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610821_79_192_1
+        url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+        issued: 1961-08-21
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: aab091e8242ff3ad9bd7134a3f23c48d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610821_79_192_1
+    url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+    issued: 1961-08-21
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-08-21, side 7, bekrefter Aalesunds FK–Skarbøvik 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-09-24-kfk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 4736f7e8742546e752a4a991189ee0d1
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610925_79_222_1
+        url: https://www.nb.no/items/4736f7e8742546e752a4a991189ee0d1?page=5
+        issued: 1961-09-25
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 4736f7e8742546e752a4a991189ee0d1
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610925_79_222_1
+    url: https://www.nb.no/items/4736f7e8742546e752a4a991189ee0d1?page=5
+    issued: 1961-09-25
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+      - events
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-09-25, side 6, bekrefter Kristiansund Fotballklubb–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-05-06-hodd-aalesunds-fk
     status: ocr_correlated
     reviewMethod: ocr_api

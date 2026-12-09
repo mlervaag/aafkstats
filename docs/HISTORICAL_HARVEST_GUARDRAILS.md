@@ -13,7 +13,7 @@ Prinsippet er:
 
 | Kommando | Formål | Kjøres i CI? | Exit-kode ved feil |
 |---|---|---|---|
-| `pnpm data:historical-preservation` | Semantisk regresjonsvern for `data/people/` **og** strukturelt additivitetsvern for `data/sources/`, `data/source-results/`, `data/seasons/**/matches/`, `data/observations/` og `data/organization/snapshots/` | **Ja** (hard gate på alle PR-er) | `1` (hvis uautoriserte destruktive endringer eller selvgodkjente unntak) |
+| `pnpm data:historical-preservation` | Semantisk regresjonsvern for `data/people/` **og** strukturelt additivitetsvern for `data/sources/`, `data/source-results/`, `data/seasons/**/matches/`, `data/observations/` og `data/organization/snapshots/` | **Ja** (hard gate på alle PR-er) | `1` (hvis uautoriserte destruktive endringer) |
 | `pnpm data:historical-harvest:check` | Cross-layer batch-audit mot `data/harvests/<id>.yaml`: inventar, sidedekning mot ekstraksjonene, funn ↔ arkiv i begge retninger, proveniens og bevaring | **Ja** (hard gate; PR-er som endrer kildedata må ha manifest) | `1` (hvis noen kontroll feiler) |
 | `pnpm data:historical-audit` | Scope-basert audit uten manifest: Source Inventory, preflight, extraction coverage og review-validering av et markdown-dokument | Manuelt | `1` (hvis preflight feiler, scope er tomt eller review har mangler) |
 
@@ -198,7 +198,9 @@ Et unntak virker **først når det finnes i BASE-commit**. Det betyr at en endri
 1. En egen PR som legger inn unntaket i `data/preservation-exceptions.yaml`, med begrunnelse og kildehenvisning. Filen er dekket av `CODEOWNERS`, så et menneske må se den.
 2. PR-en som utfører selve endringen. Den tar også unntaket ut av fila igjen, se «Et unntak brukes én gang» under.
 
-Legges unntaket og endringen inn samtidig, rapporteres unntaket som **selvgodkjent**, det gjelder ikke, og kjøringen feller.
+Legges unntaket og endringen inn samtidig, rapporteres unntaket som **selvgodkjent** og gjelder ikke. Endringen telles da som destruktiv, og kjøringen feller.
+
+PR-en i trinn 1 sletter ingenting og går gjennom. Unntaket står i rapporten under «NYE UNNTAK» som ventende på godkjenning, og i GitHub-sammendraget under «Nye unntak». Fram til desember 2026 feilet kjøringen på enhver PR som la inn et unntak, også når den ikke endret noe annet. Unntaks-PR-ene #370, #376 og #380 ble derfor slått sammen med rød CI, og stegene etter bevaringssjekken (typesjekk, lint, tester og bygg) ble aldri kjørt på dem.
 
 ```yaml
 exceptions:
