@@ -341,5 +341,11 @@ I pull requesten: si hva som er endret og hvordan det er kontrollert. Er det en 
 skal kilden være med. Er det kode, skal `pnpm validate`, `pnpm typecheck`, `pnpm lint` og
 `pnpm test` være grønne. CI kjører det samme, men det er raskere å oppdage selv.
 
+Endrer pull requesten det arkivet inneholder, altså kamper, tabeller, personer, klubber, baner,
+kilder eller organisasjon, skal den også legge til én linje for
+[Nytt i arkivet](https://aafkarkivet.no/nytt): en ny fil i `apps/web/content/nytt/`. Linja er
+skrevet for supportere, ikke for den som vurderer koden, og stilen står i
+[README-en der](apps/web/content/nytt/README.md). CI stopper en innholdsendring uten linje.
+
 Deltakelse i prosjektet skjer under [Code of Conduct](CODE_OF_CONDUCT.md).
 Sikkerhetsproblemer meldes etter [SECURITY.md](SECURITY.md), ikke som en vanlig issue.
