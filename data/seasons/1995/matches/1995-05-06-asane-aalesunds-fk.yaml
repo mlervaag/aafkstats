@@ -10,16 +10,70 @@ competition:
 home:
   clubId: asane
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 450
+referee: Tommy Skjerven
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Roy Magne Sunde
+  - minute: 9
+    type: goal
+    team: home
+    player: Trond Kolbeinshavn
+  - minute: 63
+    type: substitution
+    team: away
+    player: Kai Birger Myrold
+    playerOff: Pål Stadsnes
+  - minute: 73
+    type: goal
+    team: home
+    player: Thomas Lund
+  - minute: 83
+    type: substitution
+    team: away
+    player: Jan Erik Halkjelsvik
+    playerOff: Christian Busæt
+  - minute: 86
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 89
+    type: substitution
+    team: away
+    player: Ola Engvik
+    playerOff: Arnt Vidar Fiskerstrand
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Christian Busæt
+      - Erling Ytterland
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Kai Birger Myrold
+      - Ola Engvik
+      - Jan Erik Halkjelsvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bafda5250b0505f25adfbba01e455eb0?page=20
+    date: 1995-05-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bafda5250b0505f25adfbba01e455eb0?page=18
     date: 1995-05-08
 providers:
   - providerId: fotball-no
@@ -40,6 +94,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bafda5250b0505f25adfbba01e455eb0?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-05-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950508-bafda5250b0505f25adfbba01e455eb0
+    page: "21"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +119,3 @@ aliases:
   fotball-no: "99011"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950508-bafda5250b0505f25adfbba01e455eb0
-    page: "21"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

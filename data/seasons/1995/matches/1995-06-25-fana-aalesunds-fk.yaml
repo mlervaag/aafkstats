@@ -16,7 +16,64 @@ away:
   score: 3
   halfTimeScore: 2
 neutralVenue: false
-events: []
+attendance: 150
+referee: Jarle Nilsen
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Arne Konglevoll
+  - minute: 34
+    type: goal
+    team: away
+    player: Johnny Vattøy
+  - minute: 41
+    type: goal
+    team: home
+    player: Arne Konglevoll
+  - minute: 42
+    type: goal
+    team: home
+    player: Jan Eivind Brudvik
+  - minute: 43
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 71
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Johnny Vattøy
+  - minute: 73
+    type: goal
+    team: home
+    player: Eirik Kristoffersen
+  - minute: 75
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 89
+    type: goal
+    team: home
+    player: Morten Brattaule
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Pål Stadsnes
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Jan Erik Halkjelsvik
+      - Ola Engvik
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/91d03675825f9e57cfa7bd830e10f42a?page=17
@@ -43,13 +100,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99050"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91d03675825f9e57cfa7bd830e10f42a?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1995-06-26, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19950626-91d03675825f9e57cfa7bd830e10f42a
     page: "18"
@@ -59,4 +117,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 150
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99050"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

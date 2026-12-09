@@ -24,6 +24,24 @@ events:
     type: goal
     team: away
     player: Rune Tangen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Roy Magne Sunde
+      - Pål Stadsnes
+      - Ola Engvik
+      - Erling Ytterland
+      - Kai Birger Myrold
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Erik Birkevold
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/af077092985e4874d28596893a6620c9?page=16
@@ -62,6 +80,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Moss Dagblad 1995-10-02, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/af077092985e4874d28596893a6620c9?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-10-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19951002-af077092985e4874d28596893a6620c9
     page: "17"

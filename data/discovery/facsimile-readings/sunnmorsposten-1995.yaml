@@ -1,0 +1,711 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1995.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen gir resultat og pause, bane, tilskuere, mål med stilling og minutt, dommer med klubb og
+# kort. Under «BØRS AaFK» står AaFK-laget med innbyttere og byttetidspunkt. Tallene der er
+# karakterer, og de føres ikke, heller ikke tallet etter dommerens klubb.
+#
+# Moss-kampene er også lest i Moss Avis og Moss Dagblad. Der Sunnmørsposten avviker fra dem,
+# holdes feltet tilbake og avviket står i merknaden.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1995.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Boksen fra Åsane forkorter mellomnavnet. De andre boksene skriver det fullt ut.
+  Jan E. Halkjelsvik: Jan Erik Halkjelsvik
+  # Laguttaket fra Molde forkorter mellomnavnene. Målene og kortet i samme boks skriver dem fullt ut.
+  Ole G. Solskjær: Ole Gunnar Solskjær
+  Ole B. Sundgot: Ole Bjørn Sundgot
+  Arnt V. Fiskerstrand: Arnt Vidar Fiskerstrand
+  # Spillerbørsen 3. juli skriver keeperen uten e.
+  Frank Mathisen: Frank Mathiesen
+  # Boksen 24. juli skriver «Fjello» ved målet og «Fjeller» ved kortet, som boksen 2. mai.
+  Jan Fjello: Jan Fjeller
+  # Boksen fra Langevåg skriver «Viberg», boksene 15. og 22. mai «Wiberg». Hvilken som er riktig, er ikke kontrollert.
+  Morten Viberg: Morten Wiberg
+readings:
+  - matchId: 1995-04-30-aalesunds-fk-drobak-frogn
+    issueId: "38b1a575da5f5b47dd2b8086017f17c4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950502_113_99_1
+    issued: 1995-05-02
+    page: 19
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1305
+    referee: Per Ivar Staberg
+    refereeClub: Heimdal
+    events:
+      - { minute: 18, type: penalty_goal, team: away, player: Jan Fjeller }
+      - { minute: 71, type: goal, team: away, player: Thomas Michelsen }
+      - { minute: 81, type: goal, team: away, player: Jan Geir Nomerstad }
+      - { type: yellow_card, team: away, player: Sverre Huseby }
+      - { type: yellow_card, team: away, player: Tom Rune Fagernes }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Jan Erik Halkjelsvik, Brian Strømsholm, Roy Magne Sunde, Ola Engvik, Christian Busæt, Pål Stadsnes, Rune Sunde, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 72, replaced: Ola Engvik }
+          - { player: Arnt Vidar Fiskerstrand, minute: 62, replaced: Kristian Klausen }
+    note: >-
+      Referatet sier «søndagens» oppgjør. Laget til Drøbak/Frogn står ikke i boksen.
+  - matchId: 1995-05-06-asane-aalesunds-fk
+    issueId: "bafda5250b0505f25adfbba01e455eb0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950508_113_104_1
+    issued: 1995-05-08
+    page: 19
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Åsane Idrettspark
+    attendance: 450
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 3, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 9, type: goal, team: home, player: Trond Kolbeinshavn }
+      - { minute: 73, type: goal, team: home, player: Thomas Lund }
+      - { minute: 86, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Bjarne Austrheim }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Johnny Vattøy, Bjarne Austrheim, Brian Strømsholm, Roy Magne Sunde, Pål Stadsnes, Arnt Vidar Fiskerstrand, Christian Busæt, Erling Ytterland, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 63, replaced: Pål Stadsnes }
+          - { player: Ola Engvik, minute: 89, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Jan E. Halkjelsvik, minute: 83, replaced: Christian Busæt }
+    note: >-
+      Ingressen sier «lørdag». Laget til Åsane står ikke i boksen.
+  - matchId: 1995-05-10-langevag-aalesunds-fk
+    issueId: "03f3e3a753b3554d38028cd644d5a1b9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950511_113_107_1
+    issued: 1995-05-11
+    page: 23
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Langevåg stadion
+    referee: Njål Rønning
+    refereeClub: Valder
+    events:
+      - { minute: 18, type: goal, team: away, player: Brian Strømsholm }
+      - { minute: 33, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 53, type: own_goal, team: away }
+      - { minute: 72, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 80, type: goal, team: away, player: Morten Viberg }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+    note: >-
+      Boksen gir ikke tilskuertall, ikke laguttak og ikke navn på den som satte selvmålet.
+      Referatet har ikke noe dagsord, så datoen er ikke kontrollert mot avisa.
+  - matchId: 1995-05-14-aalesunds-fk-vard-haugesund
+    issueId: "02ec67eb44b89b82577f27a1392f0c93"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950515_113_110_1
+    issued: 1995-05-15
+    page: 20
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 574
+    referee: Stig Rune Krokdal
+    refereeClub: Melhus
+    events:
+      - { minute: 38, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 74, type: goal, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Bjarne Austrheim }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Jan Erik Halkjelsvik, Bjarne Austrheim, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Christian Busæt, Erling Ytterland, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 46, replaced: Jan Erik Halkjelsvik }
+          - { player: Ola Engvik, minute: 85, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Morten Wiberg, minute: 87, replaced: Erling Ytterland }
+    note: >-
+      Ingressen sier «i går». AaFK-laget står i «Spillerbørs AaFK» ved siden av referatet. Laget
+      til Vard står ikke.
+  - matchId: 1995-05-21-bryne-aalesunds-fk
+    issueId: "f62665abcd18780180e3f78a9924499a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950522_113_115_1
+    issued: 1995-05-22
+    page: 19
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Bryne stadion
+    attendance: 1344
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 52, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 58, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 81, type: goal, team: home, player: Geir Atle Undheim }
+      - { type: yellow_card, team: away, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Bård Borgersen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Bjarne Austrheim, Jan Erik Halkjelsvik, Brian Strømsholm, Roy Magne Sunde, Arnt Vidar Fiskerstrand, Christian Busæt, Pål Stadsnes, Johnny Vattøy, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Rune Sunde, minute: 62, replaced: Jan Erik Halkjelsvik }
+          - { player: Ola Engvik, minute: 85, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Morten Wiberg, minute: 88, replaced: Kristian Klausen }
+    note: >-
+      Ingressen sier «i går». Laget til Bryne står ikke i boksen.
+  - matchId: 1995-05-28-sogndal-aalesunds-fk
+    issueId: "c869596cb653625d34c1b338281fae95"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950529_113_120_1
+    issued: 1995-05-29
+    page: 17
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Fosshaugane stadion
+    attendance: 943
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 23, type: penalty_goal, team: home, player: Asle Hillestad }
+      - { minute: 40, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 54, type: penalty_goal, team: home, player: Asle Hillestad }
+      - { minute: 73, type: goal, team: away, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Ståle Bokalrud }
+      - { type: yellow_card, team: home, player: Bent Apneseth }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    note: >-
+      Ingressen sier «i går». Boksen har ikke laguttak, og utgaven har ingen spillerbørs for
+      AaFK denne gangen.
+  - matchId: 1995-05-31-aalesunds-fk-andalsnes
+    issueId: "9dd017b1e79a884ea38fd5e0f6a36c69"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950601_113_123_1
+    issued: 1995-06-01
+    page: 21
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 427
+    referee: Erik Ræstad
+    refereeClub: Molde
+    events:
+      - { minute: 15, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 37, type: own_goal, team: away, player: Johnny Vattøy }
+      - { minute: 42, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 71, type: goal, team: home, player: Ola Engvik }
+      - { type: yellow_card, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: away, player: Per Magne Misund }
+    note: >-
+      Referatet sier «i går». Dommerens klubb er trykt «MFK». Boksen har ikke laguttak, og
+      utgaven har ingen spillerbørs for AaFK.
+  - matchId: 1995-06-05-aalesunds-fk-sarpsborg
+    issueId: "dc46f43897b6662871ffb3796aadc1db"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950606_113_126_1
+    issued: 1995-06-06
+    page: 17
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 974
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { type: red_card, team: away, player: Dag Eriksen }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Jon Arnesen }
+      - { type: yellow_card, team: away, player: Roger Moen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Johnny Vattøy, Jan Erik Halkjelsvik, Bjarne Austrheim, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Christian Busæt, Erling Ytterland, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 63, replaced: Johnny Vattøy }
+          - { player: Kai Birger Myrold, minute: 45, replaced: Jan Erik Halkjelsvik }
+          - { player: Ola Engvik, minute: 73, replaced: Rune Sunde }
+    note: >-
+      Ingressen sier «i går». Pausestillingen er ikke trykt, men følger av 0–0. Boksen gir ikke
+      minutt for det røde kortet. Laget til Sarpsborg står ikke i boksen.
+  - matchId: 1995-06-10-fyllingen-aalesunds-fk
+    issueId: "ed1e05391ff2306986266636a3edfa99"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950612_113_131_1
+    issued: 1995-06-12
+    page: 19
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Varden Amfi
+    attendance: 200
+    referee: Knut Johannessen
+    refereeClub: Lyn
+    events:
+      - { minute: 7, type: goal, team: home, player: Lasse Kristian Kahrs }
+      - { minute: 35, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 50, type: own_goal, team: away }
+      - { minute: 69, type: goal, team: home, player: Ørjan Bjånesø }
+      - { minute: 82, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 87, type: goal, team: home, player: Tommy Kolseth }
+      - { type: yellow_card, team: home, player: Tore Hadler Olsen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Bjarne Austrheim, Jan Erik Halkjelsvik, Pål Stadsnes, Arnt Vidar Fiskerstrand, Christian Busæt, Erling Ytterland, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Rune Sunde, minute: 38, replaced: Jan Erik Halkjelsvik }
+          - { player: Ola Engvik, minute: 79, replaced: Pål Stadsnes }
+          - { player: Kai Birger Myrold, minute: 87, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Referatet sier «lørdag». Boksen gir ikke navn på den som satte selvmålet. Laget til
+      Fyllingen står ikke i boksen.
+  - matchId: 1995-06-18-aalesunds-fk-fk-haugesund
+    issueId: "46c5c64ee727dc92ec2cecc06fae4112"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950619_113_137_1
+    issued: 1995-06-19
+    page: 23
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 196
+    referee: Egil Arne Kleven
+    refereeClub: Varden
+    events:
+      - { minute: 23, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 43, type: goal, team: home, player: Rune Sunde }
+      - { minute: 77, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Sjur Jarle Hauge }
+      - { type: yellow_card, team: away, player: Trond Holm }
+      - { type: yellow_card, team: away, player: Asbjørn Helgeland }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Bjarne Austrheim, Brian Strømsholm, Christian Busæt, Arnt Vidar Fiskerstrand, Erling Ytterland, Pål Stadsnes, Johnny Vattøy, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 80, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Ingolf Røren, minute: 86, replaced: Johnny Vattøy }
+          - { player: Ola Engvik, minute: 73, replaced: Rune Sunde }
+    note: >-
+      Ingressen sier «gårsdagens» oppgjør. Laget til Haugesund står ikke i boksen.
+  - matchId: 1995-06-21-molde-fk-aalesunds-fk
+    issueId: "1bf990481218bd116b80ff86bd403a66"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950622_113_140_1
+    issued: 1995-06-22
+    page: 23
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Molde stadion
+    attendance: 1481
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 11, type: goal, team: home, player: Ole Gunnar Solskjær }
+      - { minute: 33, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 35, type: goal, team: home, player: Ole Gunnar Solskjær }
+      - { type: yellow_card, team: home, player: Ole Bjørn Sundgot }
+    lineups:
+      - team: home
+        starters: [Morten Bakke, Trond Andersen, Flaco, Sindre Rekdal, Knut A. Fostervold, Daniel Berg Hestad, Petter Rudi, Bjarte Skuseth, Arild Stavrum, Ole G. Solskjær, Ole B. Sundgot]
+        substitutes:
+          - { player: Tarje N. Jacobsen, minute: 63, replaced: Bjarte Skuseth }
+          - { player: Ole E. Stavrum, minute: 82, replaced: Arild Stavrum }
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Roy Magne Sunde, Arnt V. Fiskerstrand, Erling Ytterland, Pål Stadsnes, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 67, replaced: Arnt V. Fiskerstrand }
+          - { player: Ola Engvik, minute: 82, replaced: Pål Stadsnes }
+          - { player: Ingolf Røren, minute: 83, replaced: Rune Sunde }
+    note: >-
+      Referatet sier «i går». Boksen gir laget til begge lag, Molde og AaFK i 4-3-3. Knut A.
+      Fostervold, Tarje N. Jacobsen og Ole E. Stavrum står med forkortet mellomnavn.
+  - matchId: 1995-06-25-fana-aalesunds-fk
+    issueId: "91d03675825f9e57cfa7bd830e10f42a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950626_113_143_1
+    issued: 1995-06-26
+    page: 18
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 3, away: 2 }
+    venue: Nesttun idrettsplass
+    attendance: 150
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 17, type: goal, team: home, player: Arne Konglevoll }
+      - { minute: 34, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 41, type: goal, team: home, player: Arne Konglevoll }
+      - { minute: 42, type: goal, team: home, player: Jan Eivind Brudvik }
+      - { minute: 43, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 73, type: goal, team: home, player: Eirik Kristoffersen }
+      - { minute: 75, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 89, type: goal, team: home, player: Morten Brattaule }
+      - { type: yellow_card, team: home, player: Jan Eivind Brudvik }
+      - { type: yellow_card, team: away, player: Rune Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Roy Magne Sunde, Arnt V. Fiskerstrand, Kai Birger Myrold, Pål Stadsnes, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Jan Erik Halkjelsvik, minute: 46 }
+          - { player: Ola Engvik, minute: 46 }
+          - { player: Ingolf Røren, minute: 71, replaced: Johnny Vattøy }
+    note: >-
+      Ingressen sier «søndag». «AaFK-børsen» fører Halkjelsvik og Engvik inn etter pause uten å
+      si hvem de erstattet. Laget til Fana står ikke.
+  - matchId: 1995-07-02-aalesunds-fk-andalsnes
+    issueId: "4882e4e0ceb7d7fae021afe945540c22"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950703_113_149_1
+    issued: 1995-07-03
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 547
+    referee: Sjut Tollefsen
+    refereeClub: Jarl
+    events:
+      - { minute: 39, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 78, type: goal, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Geir Nygård }
+    lineups:
+      - team: home
+        starters: [Frank Mathisen, Roy Magne Sunde, Bjarne Austrheim, Brian Strømsholm, Christian Busæt, Kai Birger Myrold, Erling Ytterland, Pål Stadsnes, Rune Sunde, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Jan Erik Halkjelsvik, minute: 44, replaced: Bjarne Austrheim }
+          - { player: Ola Engvik, minute: 73, replaced: Kai Birger Myrold }
+          - { player: Ingolf Røren, minute: 83, replaced: Johnny Vattøy }
+    note: >-
+      Ingressen sier «i går». Referatet står nederst på side 17. Dommerens fornavn er trykt
+      «Sjut», trolig for Sjur, og er ikke rettet. Laget til Åndalsnes står ikke i boksen.
+  - matchId: 1995-07-09-moss-aalesunds-fk
+    issueId: "c5b10b9dd03261226994853ab6ed598b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950710_113_155_1
+    issued: 1995-07-10
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Melløs stadion
+    attendance: 976
+    referee: Steinar Roland
+    refereeClub: Gjøvik/Lyn
+    events:
+      - { minute: 9, type: penalty_goal, team: home, player: Rune Tangen }
+      - { minute: 42, type: goal, team: away, player: Kai Birger Myrold }
+      - { type: yellow_card, team: home, player: Trond Kvale }
+      - { type: yellow_card, team: home, player: Andreas Nyhaug }
+    eventsWithheld: >-
+      Sunnmørsposten fører målene i 9. minutt, på straffe, og i 42. Moss Avis samme dag fører
+      dem i 10. og 43. minutt, uten straffe. Målene i kampfila er fra Moss Avis.
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Jan Erik Halkjelsvik, Christian Busæt, Ola Engvik, Kai Birger Myrold, Erling Ytterland, Pål Stadsnes, Rune Sunde, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 77, replaced: Ola Engvik }
+    note: >-
+      Ingressen sier «i går». Bane, tilskuere, dommer, pause og kort stemmer med Moss Avis.
+      AaFK-laget står i «AaFK-børsen». Laget til Moss står i lesingen fra Moss Avis.
+  - matchId: 1995-07-23-drobak-frogn-aalesunds-fk
+    issueId: "3cc9eddac9e7f07cad1fd35066681946"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950724_113_167_1
+    issued: 1995-07-24
+    page: 17
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Seiersten stadion
+    attendance: 863
+    referee: Roy Helge Olsen
+    refereeClub: Lyn
+    events:
+      - { minute: 34, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 41, type: penalty_goal, team: home, player: Jan Fjello }
+      - { minute: 49, type: goal, team: away, player: Rune Sunde }
+      - { minute: 49, type: goal, team: home, player: Jan Geir Nomestad }
+      - { minute: 90, stoppage: 5, printedMinute: "90+5", type: goal, team: home, player: Tommy Olsen }
+      - { type: yellow_card, team: home, player: Jan Fjeller }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+      - { type: red_card, team: away, player: Christian Busæt }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Johnny Vattøy, Christian Busæt, Jan Erik Halkjelsvik, Pål Stadsnes, Ola Engvik, Erling Ytterland, Kai Birger Myrold, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Erik Birkevold, minute: 77, replaced: Jan Erik Halkjelsvik }
+          - { player: Marius Liavåg, minute: 82, replaced: Ola Engvik }
+          - { player: Ingolf Røren, minute: 69, replaced: Kai Birger Myrold }
+    note: >-
+      Referatet har ikke noe dagsord, så datoen er ikke kontrollert mot avisa. Boksen skriver
+      «Nomestad», boksen 2. mai «Nomerstad». Det røde kortet har ikke minutt. Laget til
+      Drøbak/Frogn står ikke.
+  - matchId: 1995-07-30-aalesunds-fk-asane
+    issueId: "577403d9c28c01e09911bea784d60dba"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950731_113_173_1
+    issued: 1995-07-31
+    page: 15
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1100
+    referee: Egil Arne Kleven
+    refereeClub: Varden
+    events:
+      - { minute: 13, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Christian Ekanger }
+      - { type: yellow_card, team: away, player: Rune Vinheim }
+      - { type: yellow_card, team: away, player: Kimmo Storvik }
+      - { type: yellow_card, team: away, player: Christer Osland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Pål Stadsnes, Roy Magne Sunde, Jan Erik Halkjelsvik, Erik Birkevold, Erling Ytterland, Kai Birger Myrold, Ola Engvik, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 70, replaced: Erik Birkevold }
+    note: >-
+      Referatet sier «i går». Referatet står på side 15. Dommeren er trykt «Egil A. Kleven», som
+      19. juni er skrevet fullt ut. Laget til Åsane står ikke i boksen.
+  - matchId: 1995-08-06-vard-haugesund-aalesunds-fk
+    issueId: "3a5a30f383018dfe131929e98bc9d273"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950807_113_179_1
+    issued: 1995-08-07
+    page: 20
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 232
+    referee: Ansgar Ophuus
+    refereeClub: Loddefjord
+    events:
+      - { minute: 60, type: goal, team: home, player: Paul Lindholm }
+      - { type: yellow_card, team: home, player: Frode Monsen }
+      - { type: yellow_card, team: home, player: Roy Helland }
+      - { type: yellow_card, team: home, player: Harald Andreassen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Jan Erik Halkjelsvik, Johnny Vattøy, Christian Busæt, Erling Ytterland, Ola Engvik, Pål Stadsnes, Kai Birger Myrold, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Marius Liavåg, minute: 64, replaced: Johnny Vattøy }
+          - { player: Arnt Vidar Fiskerstrand, minute: 69, replaced: Ola Engvik }
+          - { player: Erik Birkevold, minute: 85, replaced: Kai Birger Myrold }
+    note: >-
+      Ingressen sier «i går». Laget til Vard står ikke i boksen.
+  - matchId: 1995-08-11-aalesunds-fk-bryne
+    issueId: "e50434b22f8c3dd5940b233a2c921e0b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950812_113_183_1
+    issued: 1995-08-12
+    page: 23
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 642
+    referee: Stig Rune Krokdal
+    refereeClub: Melhus
+    events:
+      - { minute: 21, type: goal, team: away, player: Asle Andersen }
+      - { minute: 63, type: goal, team: home, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Pål Stadsnes }
+      - { type: yellow_card, team: away, player: Asle Andersen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Pål Stadsnes, Jan Erik Halkjelsvik, Brian Strømsholm, Christian Busæt, Roy Magne Sunde, Ola Engvik, Erling Ytterland, Arnt V. Fiskerstrand, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Marius Liavåg, minute: 65, replaced: Roy Magne Sunde }
+          - { player: Erik Birkevold, minute: 46 }
+          - { player: Johnny Vattøy, minute: 84, replaced: Arnt V. Fiskerstrand }
+    note: >-
+      Ingressen sier «i går», og utgaven er lørdag. Erik Birkevold står med «(46. min.)» etter
+      navnet sitt, rett under Ola Engvik, men boksen sier ikke hvem han erstattet. Laget til
+      Bryne står ikke.
+  - matchId: 1995-08-20-aalesunds-fk-sogndal
+    issueId: "409badd0597778b6e314107467738046"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950821_113_190_1
+    issued: 1995-08-21
+    page: 17
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 700
+    referee: Jarle Nilsen
+    refereeClub: Åkra
+    events:
+      - { minute: 42, type: goal, team: home, player: Rune Sunde }
+      - { minute: 69, type: goal, team: home, player: Rune Sunde }
+      - { minute: 75, type: penalty_goal, team: away, player: Ole Hjelmhaug }
+      - { minute: 83, type: goal, team: away, player: Eirik Bakke }
+      - { type: yellow_card, team: home, player: Frank Mathiesen }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Kai Birger Myrold }
+      - { type: yellow_card, team: away, player: Eirik Bakke }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Erik Birkevold, Jan Erik Halkjelsvik, Brian Strømsholm, Christian Busæt, Arnt Vidar Fiskerstrand, Erling Ytterland, Pål Stadsnes, Johnny Vattøy, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 85, replaced: Erik Birkevold }
+          - { player: Kai Birger Myrold, minute: 64, replaced: Pål Stadsnes }
+    note: >-
+      Referatet sier «i går». Boksen fører det andre målet på «Sunde». Roy Magne Sunde kom inn
+      først i 85. minutt, så målet i 69. minutt er ført på Rune Sunde. Laget til Sogndal står
+      ikke.
+  - matchId: 1995-08-27-sarpsborg-aalesunds-fk
+    issueId: "3a1cf74f80a567475d488142ab53c1f7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950828_113_196_1
+    issued: 1995-08-28
+    page: 18
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sarpsborg stadion
+    attendance: 953
+    referee: Thor Håversen
+    refereeClub: Solbygg
+    events:
+      - { minute: 12, type: goal, team: away, player: Ola Engvik }
+      - { minute: 53, type: goal, team: home, player: Steven Pereira }
+      - { minute: 60, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 85, type: goal, team: home, player: Øistein Drillestad }
+      - { type: yellow_card, team: home, player: Øistein Drillestad }
+      - { type: yellow_card, team: away, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Ola Engvik }
+    lineups:
+      - team: away
+        starters: [Frank Mathisen, Jan Erik Halkjelsvik, Christian Busæt, Brian Strømsholm, Pål Stadsnes, Ola Engvik, Erling Ytterland, Arnt Vidar Fiskerstrand, Erik Birkevold, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 57, replaced: Erik Birkevold }
+    note: >-
+      Ingressen sier «i går kveld». Laget står i «Poengbørs AaFK» i midtspalten. Fakta-boksen
+      har en tom «Spillerbørs AaFK». Laget til Sarpsborg står ikke.
+  - matchId: 1995-09-03-aalesunds-fk-fyllingen
+    issueId: "4adea18990f42011088b68b69103728b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950904_113_202_1
+    issued: 1995-09-04
+    page: 17
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 757
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 3, type: goal, team: home, player: Ola Engvik }
+      - { minute: 28, type: goal, team: home, player: Ola Engvik }
+      - { minute: 35, type: goal, team: away, player: Arild Stokke }
+      - { minute: 50, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 63, type: goal, team: away, player: Kristian Størkersen }
+      - { minute: 66, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: away, player: Lars Kristian Kahrs }
+      - { type: yellow_card, team: away, player: Tommy Kolseth }
+      - { type: yellow_card, team: away, player: Kristian Størkersen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Jan Erik Halkjelsvik, Brian Strømsholm, Christian Busæt, Johnny Vattøy, Arnt V. Fiskerstrand, Erling Ytterland, Ola Engvik, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Erik Birkevold, minute: 67, replaced: Roy Magne Sunde }
+          - { player: Pål Stadsnes, minute: 65, replaced: Rune Sunde }
+          - { player: Ingolf Røren, minute: 82, replaced: Kristian Klausen }
+    note: >-
+      Ingressen sier «i går». Banen er trykt «Kråmyra». Laget til Fyllingen står ikke.
+  - matchId: 1995-09-10-fk-haugesund-aalesunds-fk
+    issueId: "e32bd2529f82e3fdc348bb1a7db3ed0d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950911_113_209_1
+    issued: 1995-09-11
+    page: 17
+    printed: { home: 4, away: 3 }
+    halfTime: { home: 2, away: 2 }
+    venue: Haugesund stadion
+    attendance: 1158
+    referee: Terje Hauge
+    refereeClub: Lyngbø
+    events:
+      - { minute: 10, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 17, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 32, type: goal, team: home, player: Frode Hellesø }
+      - { minute: 43, type: goal, team: home, player: Frode Hellesø }
+      - { minute: 49, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 64, type: penalty_goal, team: home, player: Jostein Grindhaug }
+      - { minute: 90, stoppage: 3, printedMinute: "93", type: goal, team: home, player: Bjørn Helge Olsen }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Jan Erik Halkjelsvik, Brian Strømsholm, Roy Magne Sunde, Ola Engvik, Arnt Vidar Fiskerstrand, Johnny Vattøy, Erling Ytterland, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Kai Birger Myrold, minute: 63, replaced: Christian Busæt }
+          - { player: Pål Stadsnes, minute: 58 }
+          - { player: Ingolf Røren, minute: 85, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Ingressen sier «gårsdagens». Pål Stadsnes står med «(fra 58.)» etter navnet sitt, rett
+      under Ola Engvik, men boksen sier ikke hvem han erstattet. Laget til Haugesund står ikke.
+  - matchId: 1995-09-16-aalesunds-fk-fana
+    issueId: "03fbe6c80cbef62ca97c46d7e8b0bcef"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950918_113_215_1
+    issued: 1995-09-18
+    page: 19
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 344
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 17, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 45, type: goal, team: home, player: Jan Erik Halkjelsvik }
+      - { minute: 63, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 68, type: goal, team: home, player: Rune Sunde }
+      - { minute: 81, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Jan Frode Skeie }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Jan Erik Halkjelsvik, Brian Strømsholm, Pål Stadsnes, Arnt V. Fiskerstrand, Erling Ytterland, Ola Engvik, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 67, replaced: Jan Erik Halkjelsvik }
+          - { player: Kai Birger Myrold, minute: 46 }
+          - { player: Ingolf Røren, minute: 76, replaced: Rune Sunde }
+    note: >-
+      Ingressen sier «Lørdag». Banen er trykt «Kråmyra». Kai Birger Myrold står med «(46. min.)»
+      etter navnet sitt, rett under Ola Engvik, men boksen sier ikke hvem han erstattet. Laget
+      til Fana står ikke.
+  - matchId: 1995-09-24-andalsnes-aalesunds-fk
+    issueId: "2df168625ba5df7688558e8dc74d3577"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19950925_113_221_1
+    issued: 1995-09-25
+    page: 19
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Øran stadion
+    attendance: 371
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { minute: 21, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 38, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 61, type: goal, team: away, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Stein Jørgen Dahle }
+      - { type: yellow_card, team: home, player: Geir Christer Nygård }
+      - { type: yellow_card, team: home, player: Rune Nordengen }
+      - { type: yellow_card, team: away, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Roy Magne Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Jan Erik Halkjelsvik, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Kai Birger Myrold, Johnny Vattøy, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 78, replaced: Christian Busæt }
+          - { player: Erik Birkevold, minute: 84, replaced: Jan Erik Halkjelsvik }
+          - { player: Ola Engvik, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Ingressen sier «i går». Ola Engvik står etter Fiskerstrand som «i 25 min.». Det kan bety
+      at han spilte de siste 25 minuttene, så minuttet er ikke ført. Laget til Åndalsnes står
+      ikke.
+  - matchId: 1995-10-01-aalesunds-fk-moss
+    issueId: "af077092985e4874d28596893a6620c9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19951002_113_227_1
+    issued: 1995-10-02
+    page: 17
+    printed: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 991
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 8, type: goal, team: away, player: Rune Tangen }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Jan Erik Halkjelsvik, Roy Magne Sunde, Pål Stadsnes, Ola Engvik, Erling Ytterland, Kai Birger Myrold, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 45, replaced: Ola Engvik }
+          - { player: Erik Birkevold, minute: 73, replaced: Kai Birger Myrold }
+          - { player: Ingolf Røren, minute: 73, replaced: Rune Sunde }
+    note: >-
+      Ingressen sier «i går». Boksen trykker ikke pausestillingen. Bane, tilskuere, dommer og
+      målet stemmer med Moss Dagblad samme dag. Laget til Moss står i lesingen derfra.
