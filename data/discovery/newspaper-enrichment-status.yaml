@@ -19,45 +19,45 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1957
-  withSmpMention: 999
-  matchReports: 906
-  postMatchEvidence: 917
-  canonicalLinked: 940
-  ocrCorrelated: 912
-  facsimileReviewed: 610
+  canonicalMatchesInScope: 1959
+  withSmpMention: 1001
+  matchReports: 908
+  postMatchEvidence: 919
+  canonicalLinked: 942
+  ocrCorrelated: 914
+  facsimileReviewed: 615
   noOcrCandidate: 117
   notFound: 0
   pending: 898
   residualQueue: 1079
-  enrichmentComplete: 878
+  enrichmentComplete: 880
   residualNoOcrCandidate: 117
   residualConflictCandidate: 28
   residualPreviewOnly: 21
   residualFixtureOnly: 0
   residualWeakCandidate: 13
   lineups: 1052
-  goalscorers: 1242
-  arenas: 1181
+  goalscorers: 1245
+  arenas: 1184
   attendances: 1145
-  referees: 1179
-  halfTimeScores: 1452
+  referees: 1184
+  halfTimeScores: 1457
   conflictCandidates: 28
   newLineups: 0
   newPlayers: 10304
   newGoalscorers: 0
-  newEvents: 1758
+  newEvents: 1768
   newArenas: 280
   newAttendances: 364
-  newReferees: 395
-  newHalfTimeScores: 393
+  newReferees: 400
+  newHalfTimeScores: 398
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2283
-  ocrCandidates: 2225
-  visuallyReviewedPages: 610
-  averageCandidatesPerReviewedMatch: 2.1
+  searchedIssues: 2279
+  ocrCandidates: 2221
+  visuallyReviewedPages: 615
+  averageCandidatesPerReviewedMatch: 2.09
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -1380,45 +1380,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 4
   "1955":
-    canonicalMatchesInScope: 19
-    withSmpMention: 12
-    matchReports: 11
-    postMatchEvidence: 11
-    canonicalLinked: 11
-    ocrCorrelated: 10
-    facsimileReviewed: 0
+    canonicalMatchesInScope: 21
+    withSmpMention: 14
+    matchReports: 13
+    postMatchEvidence: 13
+    canonicalLinked: 13
+    ocrCorrelated: 12
+    facsimileReviewed: 5
     noOcrCandidate: 1
     notFound: 0
     pending: 7
     residualQueue: 9
-    enrichmentComplete: 10
+    enrichmentComplete: 12
     residualNoOcrCandidate: 1
     residualConflictCandidate: 1
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 0
-    arenas: 1
+    goalscorers: 3
+    arenas: 4
     attendances: 0
-    referees: 1
-    halfTimeScores: 5
+    referees: 6
+    halfTimeScores: 10
     conflictCandidates: 1
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
+    newEvents: 10
     newArenas: 0
     newAttendances: 0
-    newReferees: 0
-    newHalfTimeScores: 0
+    newReferees: 5
+    newHalfTimeScores: 5
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 35
-    ocrCandidates: 35
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 2.92
+    searchedIssues: 31
+    ocrCandidates: 31
+    visuallyReviewedPages: 5
+    averageCandidatesPerReviewedMatch: 2.21
   "1956":
     canonicalMatchesInScope: 12
     withSmpMention: 5
@@ -12431,34 +12431,34 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
-  - matchId: 1955-05-15-aalesunds-fk-rollon
+  - matchId: 1955-05-15-rollon-aalesunds-fk
     date: 1955-05-15
     season: 1955
     opponent: Rollon
     opponentClubId: rollon
-    competition: treningskamp
-    homeAway: home
-    score: 2-4
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-1
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 4d863e801d0be7f77540793da36ed141
@@ -12466,69 +12466,75 @@ entries:
       url: https://www.nb.no/items/4d863e801d0be7f77540793da36ed141?page=1
       issued: 1955-05-16
       page: "2"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - standings
         - match_report
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1955-05-19-aalesunds-fk-rollon
+      note: Faktaboksen i Sunnmørsposten 1955-05-16, side 2, bekrefter Rollon–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-05-19-aalesunds-fk-fk-sykkylven
     date: 1955-05-19
     season: 1955
-    opponent: Rollon
-    opponentClubId: rollon
-    competition: treningskamp
+    opponent: FK Sykkylven
+    opponentClubId: fk-sykkylven
+    competition: forstedivisjon
     homeAway: home
     score: 3-0
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: c5e5988d379d5ea705113f0833418f88
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550520_73_114_1
       url: https://www.nb.no/items/c5e5988d379d5ea705113f0833418f88?page=1
       issued: 1955-05-20
       page: "2"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1955-05-20, side 2, bekrefter Aalesunds FK–FK Sykkylven 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-05-22-clausenengen-aalesunds-fk
     date: 1955-05-22
     season: 1955
@@ -12821,6 +12827,109 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1955-08-20-langevag-aalesunds-fk
+    date: 1955-08-20
+    season: 1955
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f924db5f70f70f0b6f5dc387c64e7895
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550822_73_193_1
+      url: https://www.nb.no/items/f924db5f70f70f0b6f5dc387c64e7895?page=1
+      issued: 1955-08-22
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1955-08-22, side 2, bekrefter Langevåg–Aalesunds FK 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-08-28-hodd-aalesunds-fk
+    date: 1955-08-28
+    season: 1955
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: forstedivisjon
+    homeAway: away
+    score: 4-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 51cc7a54362c0e20225b0941babccd71
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550829_73_199_1
+      url: https://www.nb.no/items/51cc7a54362c0e20225b0941babccd71?page=1
+      issued: 1955-08-29
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1955-08-29, side 2, bekrefter Hødd–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-09-04-aalesunds-fk-braatt
     date: 1955-09-04
     season: 1955
@@ -13014,34 +13123,34 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1955-11-06-hodd-aalesunds-fk
+  - matchId: 1955-11-06-aalesunds-fk-aksla
     date: 1955-11-06
     season: 1955
-    opponent: Hødd
-    opponentClubId: hodd
-    competition: forstedivisjon
-    homeAway: away
-    score: 1-2
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: vikingkameratenes-jubileumsturnering
+    homeAway: home
+    score: 2-1
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 0618e8ea83cbc8b5739f892f5d280755
@@ -13049,21 +13158,22 @@ entries:
       url: https://www.nb.no/items/0618e8ea83cbc8b5739f892f5d280755?page=1
       issued: 1955-11-07
       page: "2"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
         - match_report
-        - unknown
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1955-11-07, side 2, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1956-05-05-aalesunds-fk-langevag
     date: 1956-05-05
     season: 1956

@@ -31,9 +31,10 @@ describe("hva dekningsmerket kan si", () => {
     const season = loadSeason(1955)!;
     const league = season.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
     expect(league.coverage).toBe("isolated");
-    // Antallet kjente kamper endrer seg når kamper rettes. Poenget er nevneren.
+    // Antallet kjente kamper endrer seg når kamper rettes. Poenget er nevneren. Med de fire
+    // seriekampene fra Sunnmørsposten har mappa for 1955 alle fjorten.
     expect(league.played).toBeGreaterThan(0);
-    expect(league.played).toBeLessThan(14);
+    expect(league.played).toBeLessThanOrEqual(14);
     expect(league.expectedMatches).toBe(14);
   });
 
