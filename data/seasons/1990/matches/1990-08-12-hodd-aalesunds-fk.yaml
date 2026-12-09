@@ -10,13 +10,71 @@ competition:
 home:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1928
+referee: Ola Aarheim
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Ingolf Røren
+  - minute: 63
+    type: goal
+    team: home
+    player: Geir Holstad
+  - minute: 75
+    type: substitution
+    team: home
+    player: Tor Arild Haddal
+    playerOff: Geir Sundal
+  - minute: 80
+    type: substitution
+    team: away
+    player: Terje Johnsen
+    playerOff: Jon Harjo
+  - minute: 85
+    type: substitution
+    team: home
+    player: Bent Erik Flø
+    playerOff: Frank Otto Meinseth
+lineups:
+  home:
+    starters:
+      - Arve Løseth
+      - Oddvin Kragset
+      - Einar Pieroth
+      - Per Ivar Roald
+      - Thor Hasund
+      - Geir Sundal
+      - Geir Holstad
+      - Einar Magne Skeide
+      - Frank Otto Meinseth
+      - Geir Hasund
+      - Ole Bjørn Sundgot
+    subs:
+      - Tor Arild Haddal
+      - Bent Erik Flø
+  away:
+    starters:
+      - Stein Arve Skoge
+      - Erik Fosse
+      - Thomas Mala
+      - Eivind Syversen
+      - Helge Bortne
+      - Jon Harjo
+      - Frank Austdal
+      - Mark Quamina
+      - Ingolf Røren
+      - Rune Sunde
+      - Frode Myklebust
+    subs:
+      - Terje Johnsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4266f2753545d777d3847cb77a095df2?page=10
@@ -40,6 +98,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4266f2753545d777d3847cb77a095df2?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-08-13, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19900813-4266f2753545d777d3847cb77a095df2
+    page: "11"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +124,3 @@ aliases:
   fotball-no: "99089"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19900813-4266f2753545d777d3847cb77a095df2
-    page: "11"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -15782,50 +15782,51 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1989-10-09, side 14, bekrefter Fredrikstad FK–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-04-29-os-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: fcf48771047d8e498cd8465335a140be
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900430_108_98_1
-        url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=0
+        url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=10
         issued: 1990-04-30
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "11"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a341
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
     issueId: fcf48771047d8e498cd8465335a140be
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900430_108_98_1
-    url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=0
+    url: https://www.nb.no/items/fcf48771047d8e498cd8465335a140be?page=10
     issued: 1990-04-30
-    page: "1"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a341
+    page: "11"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 12
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-04-30, side 11, bekrefter Os–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-05-06-aalesunds-fk-bryne
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 39848fa743ade67b859d45567d903f7d
@@ -15833,41 +15834,41 @@ entries:
         url: https://www.nb.no/items/39848fa743ade67b859d45567d903f7d?page=10
         issued: 1990-05-07
         page: "11"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a342
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 39848fa743ade67b859d45567d903f7d
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900507_108_103_1
     url: https://www.nb.no/items/39848fa743ade67b859d45567d903f7d?page=10
     issued: 1990-05-07
     page: "11"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a342
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-05-07, side 11, bekrefter Aalesunds FK–Bryne 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-05-13-strommen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 752c2ff580f5d326638b2436387a076a
@@ -15875,75 +15876,85 @@ entries:
         url: https://www.nb.no/items/752c2ff580f5d326638b2436387a076a?page=13
         issued: 1990-05-14
         page: "14"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a343
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 752c2ff580f5d326638b2436387a076a
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900514_108_109_1
     url: https://www.nb.no/items/752c2ff580f5d326638b2436387a076a?page=13
     issued: 1990-05-14
     page: "14"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a343
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-05-14, side 14, bekrefter Strømmen–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-05-16-aalesunds-fk-hodd
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 31cdb0cb3e2156a0b261a493c9e7d696
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900518_108_112_1
-        url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=0
+        url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=16
         issued: 1990-05-18
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a344
+        genres:
           - match_report
-          - fixture_list
     issueId: 31cdb0cb3e2156a0b261a493c9e7d696
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900518_108_112_1
-    url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=0
+    url: https://www.nb.no/items/31cdb0cb3e2156a0b261a493c9e7d696?page=16
     issued: 1990-05-18
-    page: "1"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a344
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 25
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-05-18, side 17, bekrefter Aalesunds FK–Hødd 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-05-20-stord-aalesunds-fk
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 0e2247873e571212dcac2afb7cffd884
@@ -15951,114 +15962,124 @@ entries:
         url: https://www.nb.no/items/0e2247873e571212dcac2afb7cffd884?page=13
         issued: 1990-05-21
         page: "14"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a345
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
-          - standings
     issueId: 0e2247873e571212dcac2afb7cffd884
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900521_108_114_1
     url: https://www.nb.no/items/0e2247873e571212dcac2afb7cffd884?page=13
     issued: 1990-05-21
     page: "14"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a345
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 0-1
-      newspaper: 0-0
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1990-05-21, side 14, bekrefter Stord–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-05-24-brattvag-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 1d1f8eff34908c6ce8ba131b1e252506
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900526_108_118_1
-        url: https://www.nb.no/items/1d1f8eff34908c6ce8ba131b1e252506?page=16
-        issued: 1990-05-26
+      - issueId: a37a7afb4917e83d254a9cbb28407196
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900525_108_117_1
+        url: https://www.nb.no/items/a37a7afb4917e83d254a9cbb28407196?page=16
+        issued: 1990-05-25
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a346
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
-    issueId: 1d1f8eff34908c6ce8ba131b1e252506
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900526_108_118_1
-    url: https://www.nb.no/items/1d1f8eff34908c6ce8ba131b1e252506?page=16
-    issued: 1990-05-26
+    issueId: a37a7afb4917e83d254a9cbb28407196
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900525_108_117_1
+    url: https://www.nb.no/items/a37a7afb4917e83d254a9cbb28407196?page=16
+    issued: 1990-05-25
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a346
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-05-25, side 17, bekrefter Brattvåg–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-05-27-aalesunds-fk-sogndal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 4cb441a9a829ec857c3024081ff29399
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900528_108_119_1
-        url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=0
+        url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=12
         issued: 1990-05-28
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "13"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a347
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: 4cb441a9a829ec857c3024081ff29399
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900528_108_119_1
-    url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=0
+    url: https://www.nb.no/items/4cb441a9a829ec857c3024081ff29399?page=12
     issued: 1990-05-28
-    page: "1"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a347
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "13"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-05-28, side 13, bekrefter Aalesunds FK–Sogndal 2–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-06-04-djerv-1919-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 0d21a03339d2129ac950561309e21ac1
@@ -16066,36 +16087,41 @@ entries:
         url: https://www.nb.no/items/0d21a03339d2129ac950561309e21ac1?page=15
         issued: 1990-06-05
         page: "16"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a348
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: 0d21a03339d2129ac950561309e21ac1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900605_108_125_1
     url: https://www.nb.no/items/0d21a03339d2129ac950561309e21ac1?page=15
     issued: 1990-06-05
     page: "16"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a348
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-06-05, side 16, bekrefter Djerv 1919–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-06-06-aalesunds-fk-stranda
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 71c9456f3fe5f0eb7f1d89967a957ae5
@@ -16103,31 +16129,36 @@ entries:
         url: https://www.nb.no/items/71c9456f3fe5f0eb7f1d89967a957ae5?page=21
         issued: 1990-06-07
         page: "22"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a349
-          - results_board
-          - fixture_list
-          - unknown
+        confidence: medium
+        genres:
           - match_report
     issueId: 71c9456f3fe5f0eb7f1d89967a957ae5
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900607_108_127_1
     url: https://www.nb.no/items/71c9456f3fe5f0eb7f1d89967a957ae5?page=21
     issued: 1990-06-07
     page: "22"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a349
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-06-07, side 22, bekrefter Aalesunds FK–Stranda 5–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-06-10-aalesunds-fk-hamarkameratene
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -16166,47 +16197,51 @@ entries:
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - matchId: 1990-06-17-aalesunds-fk-frigg
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 3ee5e8d99f1386bf9baf74335c236bf9
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900618_108_136_1
-        url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=16
+        url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=14
         issued: 1990-06-18
-        page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a351
-          - fixture_list
+        genres:
           - match_report
-          - results_board
-          - standings
-          - unknown
     issueId: 3ee5e8d99f1386bf9baf74335c236bf9
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900618_108_136_1
-    url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=16
+    url: https://www.nb.no/items/3ee5e8d99f1386bf9baf74335c236bf9?page=14
     issued: 1990-06-18
-    page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a351
-    fieldsAdded: []
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-06-18, side 15, bekrefter Aalesunds FK–Frigg 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-06-24-faaberg-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: c2cecbfbd516aad566a02f5a38ad7d01
@@ -16214,38 +16249,40 @@ entries:
         url: https://www.nb.no/items/c2cecbfbd516aad566a02f5a38ad7d01?page=12
         issued: 1990-06-25
         page: "13"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a352
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: c2cecbfbd516aad566a02f5a38ad7d01
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900625_108_142_1
     url: https://www.nb.no/items/c2cecbfbd516aad566a02f5a38ad7d01?page=12
     issued: 1990-06-25
     page: "13"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a352
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-06-25, side 13, bekrefter Faaberg–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-07-01-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 3a44a75d4f17f237ec4163e7cb7b8f98
@@ -16253,52 +16290,83 @@ entries:
         url: https://www.nb.no/items/3a44a75d4f17f237ec4163e7cb7b8f98?page=12
         issued: 1990-07-02
         page: "13"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a353
-          - unknown
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: 3a44a75d4f17f237ec4163e7cb7b8f98
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900702_108_148_1
     url: https://www.nb.no/items/3a44a75d4f17f237ec4163e7cb7b8f98?page=12
     issued: 1990-07-02
     page: "13"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a353
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-07-02, side 13, bekrefter Hødd–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-07-08-aalesunds-fk-kfk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: ede5734dd6929514cad1b892d79b4b20
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900709_108_154_1
+        url: https://www.nb.no/items/ede5734dd6929514cad1b892d79b4b20?page=12
+        issued: 1990-07-09
+        page: "13"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: ede5734dd6929514cad1b892d79b4b20
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900709_108_154_1
+    url: https://www.nb.no/items/ede5734dd6929514cad1b892d79b4b20?page=12
+    issued: 1990-07-09
+    page: "13"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1990-07-09, side 13, bekrefter Aalesunds FK–Kristiansund Fotballklubb 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-07-22-aalesunds-fk-os
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -16307,40 +16375,41 @@ entries:
         url: https://www.nb.no/items/5724abe81d53210c2448c4e5617ad074?page=10
         issued: 1990-07-23
         page: "11"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a354
-          - results_board
-          - fixture_list
+        genres:
           - match_report
-          - unknown
-          - standings
     issueId: 5724abe81d53210c2448c4e5617ad074
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900723_108_166_1
     url: https://www.nb.no/items/5724abe81d53210c2448c4e5617ad074?page=10
     issued: 1990-07-23
     page: "11"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a354
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-07-23, side 11, bekrefter Aalesunds FK–Os 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-07-25-aalesunds-fk-fyllingen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 79cc00e70bf692f1d51e275f5f6af398
@@ -16348,39 +16417,41 @@ entries:
         url: https://www.nb.no/items/79cc00e70bf692f1d51e275f5f6af398?page=14
         issued: 1990-07-26
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a355
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 79cc00e70bf692f1d51e275f5f6af398
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900726_108_167_1
     url: https://www.nb.no/items/79cc00e70bf692f1d51e275f5f6af398?page=14
     issued: 1990-07-26
     page: "15"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a355
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-07-26, side 15, bekrefter Aalesunds FK–Fyllingen 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-07-29-bryne-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 98909c2e8898884fb79a89eb999f147d
@@ -16388,78 +16459,84 @@ entries:
         url: https://www.nb.no/items/98909c2e8898884fb79a89eb999f147d?page=11
         issued: 1990-07-30
         page: "12"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a356
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - unknown
     issueId: 98909c2e8898884fb79a89eb999f147d
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900730_108_172_1
     url: https://www.nb.no/items/98909c2e8898884fb79a89eb999f147d?page=11
     issued: 1990-07-30
     page: "12"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a356
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-07-30, side 12, bekrefter Bryne–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-08-05-aalesunds-fk-strommen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 101ec7be5cccc09fed1d5bd3a16cbaa7
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900807_108_179_1
-        url: https://www.nb.no/items/101ec7be5cccc09fed1d5bd3a16cbaa7?page=15
-        issued: 1990-08-07
-        page: "16"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: b23c5811cc9d0df15bb94b81ad430ea8
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900806_108_178_1
+        url: https://www.nb.no/items/b23c5811cc9d0df15bb94b81ad430ea8?page=12
+        issued: 1990-08-06
+        page: "13"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a357
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - unknown
-          - standings
-    issueId: 101ec7be5cccc09fed1d5bd3a16cbaa7
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900807_108_179_1
-    url: https://www.nb.no/items/101ec7be5cccc09fed1d5bd3a16cbaa7?page=15
-    issued: 1990-08-07
-    page: "16"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a357
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: b23c5811cc9d0df15bb94b81ad430ea8
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900806_108_178_1
+    url: https://www.nb.no/items/b23c5811cc9d0df15bb94b81ad430ea8?page=12
+    issued: 1990-08-06
+    page: "13"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-08-06, side 13, bekrefter Aalesunds FK–Strømmen 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-08-12-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 4266f2753545d777d3847cb77a095df2
@@ -16467,73 +16544,85 @@ entries:
         url: https://www.nb.no/items/4266f2753545d777d3847cb77a095df2?page=10
         issued: 1990-08-13
         page: "11"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a358
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: 4266f2753545d777d3847cb77a095df2
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900813_108_184_1
     url: https://www.nb.no/items/4266f2753545d777d3847cb77a095df2?page=10
     issued: 1990-08-13
     page: "11"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a358
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    newPlayers: 25
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-08-13, side 11, bekrefter Hødd–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-08-19-aalesunds-fk-stord
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 91cdc51f78609baffd5093997c494bc6
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900820_108_190_1
-        url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=13
+        url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=12
         issued: 1990-08-20
-        page: "14"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "13"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a359
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - standings
-          - unknown
     issueId: 91cdc51f78609baffd5093997c494bc6
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900820_108_190_1
-    url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=13
+    url: https://www.nb.no/items/91cdc51f78609baffd5093997c494bc6?page=12
     issued: 1990-08-20
-    page: "14"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a359
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "13"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-08-20, side 13, bekrefter Aalesunds FK–Stord 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-08-26-sogndal-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 339b9b9c66469e1b0a0ca151cfdda5c2
@@ -16541,40 +16630,41 @@ entries:
         url: https://www.nb.no/items/339b9b9c66469e1b0a0ca151cfdda5c2?page=12
         issued: 1990-08-27
         page: "13"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a360
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - unknown
     issueId: 339b9b9c66469e1b0a0ca151cfdda5c2
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900827_108_196_1
     url: https://www.nb.no/items/339b9b9c66469e1b0a0ca151cfdda5c2?page=12
     issued: 1990-08-27
     page: "13"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a360
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-08-27, side 13, bekrefter Sogndal–Aalesunds FK 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-09-02-aalesunds-fk-djerv-1919
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 02d1cdbcacdeb856f2078e29300a5a69
@@ -16582,72 +16672,84 @@ entries:
         url: https://www.nb.no/items/02d1cdbcacdeb856f2078e29300a5a69?page=12
         issued: 1990-09-03
         page: "13"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a361
-          - results_board
-          - standings
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: 02d1cdbcacdeb856f2078e29300a5a69
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900903_108_202_1
     url: https://www.nb.no/items/02d1cdbcacdeb856f2078e29300a5a69?page=12
     issued: 1990-09-03
     page: "13"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a361
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 11
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-09-03, side 13, bekrefter Aalesunds FK–Djerv 1919 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-09-09-hamarkameratene-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 6b7b9a4804e890c71ecb3a973533037c
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900908_108_207_1
-        url: https://www.nb.no/items/6b7b9a4804e890c71ecb3a973533037c?page=17
-        issued: 1990-09-08
-        page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: 00f2f2f52e2dfb3ab55907874f14dc8a
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900910_108_208_1
+        url: https://www.nb.no/items/00f2f2f52e2dfb3ab55907874f14dc8a?page=14
+        issued: 1990-09-10
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a362
-          - preview
-          - unknown
-          - fixture_list
-    issueId: 6b7b9a4804e890c71ecb3a973533037c
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900908_108_207_1
-    url: https://www.nb.no/items/6b7b9a4804e890c71ecb3a973533037c?page=17
-    issued: 1990-09-08
-    page: "18"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a362
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+        genres:
+          - match_report
+    issueId: 00f2f2f52e2dfb3ab55907874f14dc8a
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900910_108_208_1
+    url: https://www.nb.no/items/00f2f2f52e2dfb3ab55907874f14dc8a?page=14
+    issued: 1990-09-10
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-09-10, side 15, bekrefter Hamarkameratene–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-09-16-frigg-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 1d2b3456c11ae48df052d5370d5c4e31
@@ -16655,40 +16757,40 @@ entries:
         url: https://www.nb.no/items/1d2b3456c11ae48df052d5370d5c4e31?page=13
         issued: 1990-09-17
         page: "14"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a363
-          - results_board
-          - unknown
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - standings
     issueId: 1d2b3456c11ae48df052d5370d5c4e31
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900917_108_214_1
     url: https://www.nb.no/items/1d2b3456c11ae48df052d5370d5c4e31?page=13
     issued: 1990-09-17
     page: "14"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a363
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-09-17, side 14, bekrefter Frigg–Aalesunds FK 0–6. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-09-23-aalesunds-fk-faaberg
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -16697,39 +16799,40 @@ entries:
         url: https://www.nb.no/items/d78fae0793932d346b39bdd59ce0237c?page=12
         issued: 1990-09-24
         page: "13"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a364
-          - fixture_list
-          - results_board
+        genres:
           - match_report
-          - unknown
     issueId: d78fae0793932d346b39bdd59ce0237c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19900924_108_220_1
     url: https://www.nb.no/items/d78fae0793932d346b39bdd59ce0237c?page=12
     issued: 1990-09-24
     page: "13"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a364
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 12
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-09-24, side 13, bekrefter Aalesunds FK–Faaberg 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1990-09-30-kfk-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -16738,31 +16841,35 @@ entries:
         url: https://www.nb.no/items/55ce406c3ba4fe022bd30737c54d3454?page=14
         issued: 1990-10-01
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a365
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - standings
     issueId: 55ce406c3ba4fe022bd30737c54d3454
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19901001_108_226_1
     url: https://www.nb.no/items/55ce406c3ba4fe022bd30737c54d3454?page=14
     issued: 1990-10-01
     page: "15"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a365
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1990-10-01, side 15, bekrefter Kristiansund Fotballklubb–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1991-04-28-aalesunds-fk-bryne
     status: ocr_correlated
     reviewMethod: ocr_api
