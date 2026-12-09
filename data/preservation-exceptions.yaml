@@ -16,20 +16,4 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions:
-  - entity: match
-    id: 1986-05-24-namsos-aalesunds-fk
-    path: file
-    change: delete_file
-    reason: >
-      Kampen ble ikke spilt lørdag 24. mai, men onsdag 13. august. Sunnmørsposten 24.5.1986 s. 9,
-      lest i faksimile, melder at ÅFKs kamp i Namsos er avlyst den helga, og tippekupongen i
-      Sunnmørsposten 26.5.1986 s. 10 fører Namsos–Aalesund som trukket. Sunnmørsposten 13.8.1986
-      s. 9 omtaler kampen som «onsdag kveld», og faktaboksen 14.8.1986 s. 9 gir Namsos–ÅFK 3–0
-      (1–0) på Kleppen stadion. Datoen 24. mai kom fra terminlisten hos fotball.no. Datoen er en
-      del av ID-en, så kampen føres på nytt som 1986-08-13-namsos-aalesunds-fk med lag, runde og
-      resultat uendret, fotball.no som kilde for oppsettet men ikke for datoen, og en avgjort
-      konflikt om dato.
-    sources:
-      - sourceId: sunnmorsposten-19860524-b6bfd16b8dbc29df72e71cb8a3919331
-        page: "9"
+exceptions: []
