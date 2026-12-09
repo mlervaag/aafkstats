@@ -19,10 +19,23 @@ extraTime:
   home: 0
   away: 0
 neutralVenue: false
-events: []
+attendance: 420
+referee: Sindre Eikrem
+events:
+  - minute: 105
+    type: own_goal
+    team: home
+    player: Herman Ekeberg
+  - minute: 107
+    type: goal
+    team: home
+    player: Georg Aursnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=26
+    date: 1999-05-06
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=27
     date: 1999-05-06
 providers:
   - providerId: rsssf
@@ -43,13 +56,15 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1999-cup-1999-05-05-hodd-aalesunds-fk
-manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=27
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-05-06, side 28, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990506-5cd6eada1adbfcc93c1606e6e2cf1b31
     page: "27"
@@ -58,4 +73,16 @@ sources:
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: sunnmore-fotballkrets-arsrapport-1999
     page: "19"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1999-cup-1999-05-05-hodd-aalesunds-fk
+manual: []
+note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.

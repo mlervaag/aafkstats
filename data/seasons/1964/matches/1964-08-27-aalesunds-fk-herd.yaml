@@ -1,0 +1,85 @@
+id: 1964-08-27-aalesunds-fk-herd
+date: 1964-08-27
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: herd
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Henningsen
+events:
+  - minute: 35
+    type: goal
+    team: home
+    player: Oddmund Pedersen
+  - type: goal
+    team: away
+    player: Olav Larsen
+  - minute: 88
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/faa8c431e5ec67c275fd9a9818795783?page=15
+    date: 1964-08-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/faa8c431e5ec67c275fd9a9818795783?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 28.8.1964 s. 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–1 over Herd, og bildeteksten sier at kampen ble spilt «i går», torsdag 27. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f5264ad73a28b17c2fb350c39cf3bf78?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 26.8.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen fører «AFK—Herd (i morgen)» og sier Aksla stadion. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/faa8c431e5ec67c275fd9a9818795783?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-08-28, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+    page: "32"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+    note: Terminlisten (s. 32) oppgir «30/ 8 AFK—Herd». Kampen ble spilt torsdag 27. august.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Herd 2—1» blant seriekampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

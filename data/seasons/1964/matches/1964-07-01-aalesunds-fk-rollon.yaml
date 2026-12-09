@@ -1,0 +1,91 @@
+id: 1964-07-01-aalesunds-fk-rollon
+date: 1964-07-01
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1964
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Asbjørn Talsethagen
+events:
+  - minute: 63
+    type: goal
+    team: away
+    player: Magne Holen
+lineups:
+  away:
+    starters:
+      - Per Lervik
+      - Leif Bryne
+      - Knut Strømsheim
+      - Thor Holen
+      - Steinar Myklebust
+      - Arne Olsen
+      - Oskar Tvedt
+      - Gunnar Ellingsen
+      - Nils Furnes
+      - Magne Holen
+      - Kjell Ivar Olsen
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0a14481638b321c8ba31ce8bf248ae60?page=2
+    date: 1964-07-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a14481638b321c8ba31ce8bf248ae60?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten torsdag 2.7.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Rollon vant 1–0 over ÅFK på Aksla «i går kveld», onsdag 1. juli, og gikk videre til 3. runde. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0a14481638b321c8ba31ce8bf248ae60?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-07-02, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1964
+    page: "6"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører NM 1964, 2. runde, AAFK–Rollon 0–1 uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Rollon 0—1» under cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

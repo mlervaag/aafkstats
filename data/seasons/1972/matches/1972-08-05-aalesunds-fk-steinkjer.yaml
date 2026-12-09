@@ -14,9 +14,12 @@ away:
   clubId: steinkjer
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+events:
+  - type: penalty_goal
+    team: away
+    player: Per Hjalmar Rendum
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/5799626ed14e0a81b9e605411080a382?page=7
@@ -36,9 +39,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 8.8.1972 s. 8 av en assistent 8. desember 2026. Referatet sier at Steinkjer vant 1–0 over Aalesund «på Aksla stadion lørdagskvelden», 5. august. Første omgang var målløs, og Per Hjalmar Rendum scoret på straffespark etter pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5799626ed14e0a81b9e605411080a382?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1972-08-08, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 5
   halfTimeScore: 2
+venueId: sande-stadion
 neutralVenue: false
 attendance: 300
 referee: Svein Olav Aarskog
@@ -100,6 +101,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1999-07-12, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990712-18904b4981867d1d1cb84f437d1a69d3
     page: "19"

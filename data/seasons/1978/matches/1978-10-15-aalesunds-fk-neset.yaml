@@ -15,10 +15,14 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
+attendance: 4000
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/242bddbe45016cf45db57bcf4772e412?page=5
+    date: 1978-10-16
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/7325ab841f8c9de69479633b9c7c4624?page=0
     date: 1978-10-16
 providers:
   - providerId: rsssf
@@ -37,6 +41,13 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7325ab841f8c9de69479633b9c7c4624?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1978-10-16, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1978
     page: "20"

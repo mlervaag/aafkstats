@@ -14,11 +14,16 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: kristiansund-stadion
 neutralVenue: false
+referee: Einar Halle
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/dacbe2b045e95f7a39bba7702d9fdfc9?page=5
+    date: 1972-05-15
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/c45365888956c9f1d2b8d24ce893ce04?page=5
     date: 1972-05-15
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +31,14 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c45365888956c9f1d2b8d24ce893ce04?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1972-05-15, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"
@@ -52,3 +60,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

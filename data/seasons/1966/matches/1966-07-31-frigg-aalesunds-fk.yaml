@@ -10,16 +10,32 @@ competition:
 home:
   clubId: frigg
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: ullevaal
 neutralVenue: false
-events: []
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Eivind Ballangrud
+  - minute: 29
+    type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - minute: 43
+    type: penalty_goal
+    team: home
+    player: Tore Børrehaug
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/111e03a78b75d782bb8adbbbfdbcf1e5?page=1
+    date: 1966-08-01
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/2c6d77c54fb332002211b6adc1bf7ab6?page=5
     date: 1966-08-01
 providers:
   - providerId: rsssf
@@ -49,6 +65,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2c6d77c54fb332002211b6adc1bf7ab6?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1966-08-01, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1966
     page: "4"

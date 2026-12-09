@@ -9,20 +9,45 @@ competition:
 home:
   clubId: clausenengen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: atlanten
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Olaf Kvendseth
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Ole Stavrum
+  - minute: 15
+    type: goal
+    team: away
+    player: Kjell Havnevik
+  - type: penalty_goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: away
+    player: Terje Refsnes
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/835f712707fa42cf05c43c27042fecbb?page=0
+    date: 1967-08-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/835f712707fa42cf05c43c27042fecbb?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1967-08-07, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -31,11 +56,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «6/8 CFK—AFK»."
+    note: Terminlisten (s. 3) oppgir «6/8 CFK—AFK».
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot Clausenengen borte med 3–1 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot Clausenengen borte med 3–1 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,40 @@
+# Lesing fra faksimilen av Tidens Krav, Falken–Aalesund 15. mai 1969.
+# Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Tidens Krav hadde eget referat fra kampen på Lerkendal dagen etter, med minutt for
+# alle tre målene. Sunnmørsposten mangler minuttet for Refsnes-målet, så målrekka
+# føres herfra. Resten av Aalesunds kamper i 1969 står i Tidens Krav bare som
+# resultat eller tipperad, og de står som kilder i kampfilene. Lest fra faksimilen
+# og OCR-teksten, som er åpen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1969.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved
+  lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte den ut.
+reviewLog: false
+names:
+  # Tidens Krav skriver Rabbestad. Sunnmørsposten skriver Rebbestad i alle referatene.
+  Olav Rabbestad: Olav Rebbestad
+readings:
+  - matchId: 1969-05-15-falken-aalesunds-fk
+    issueId: "e887803412f1757ddd61ebbabef80ca6"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19690516_60_110_1
+    issued: 1969-05-16
+    page: 1
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal stadion
+    events:
+      - { minute: 19, type: goal, team: away, player: Per Skotte }
+      - { minute: 53, type: goal, team: away, player: Jan Refsnes }
+      - { minute: 62, type: goal, team: away, player: Olav Rabbestad }
+    note: Resultatspalten på s. 6 har 0–3. Ingen laguttak, dommer eller tilskuertall.

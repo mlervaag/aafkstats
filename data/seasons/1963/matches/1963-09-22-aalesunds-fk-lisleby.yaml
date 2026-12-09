@@ -1,0 +1,61 @@
+id: 1963-09-22-aalesunds-fk-lisleby
+date: 1963-09-22
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: lisleby
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 2000
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5a39148a14ea01b0856a7404a7c65642?page=2
+    date: 1963-09-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a39148a14ea01b0856a7404a7c65642?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 23.9.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK og Lisleby spilte 1–1 på Aksla, og at lagene spilte «i går», søndag 22. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a39148a14ea01b0856a7404a7c65642?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-09-23, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Lisleby 1—1» blant høstkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

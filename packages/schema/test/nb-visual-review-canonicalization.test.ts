@@ -105,9 +105,26 @@ describe("kanonisering av visuell NB-review med streng faksimile-reaudit (PR 196
     }
   });
 
+  // Revisjonen står som PR 196 gjorde den, også der en senere lesing av samme faksimile
+  // viste at den tok feil. Da må påstanden finnes på kampen den nå er koblet til, så en
+  // rettet sak aldri blir en sak uten kamp.
+  const overturned: Record<string, string> = {
+    // PR 196 leste Sunnmørsposten 20.4.1964 som VRF–AaFK 1–3 søndag 19. april. Siden sier
+    // at ÅFK slo VRF 6–0 lørdag 18. april, og 1–3 er NM 1. runde 6. juni (Sunnmørsposten 8.6.1964).
+    "nb-cand-sunnmore-fotballkrets-arsrapport-1964-1964-001": "1964-06-06-velledalen-ringen-aalesunds-fk",
+  };
+
   it("oppretter gyldige NB-observasjoner med payloadHash for alle 22 kanoniserte saker", () => {
     const readyCases = auditManifest.cases.filter((c: any) => c.facsimileReaudit.disposition === "canonical_ready");
     for (const rc of readyCases) {
+      const correctedId = overturned[rc.candidateId];
+      if (correctedId) {
+        const corrected = archive.matches.find((m) => m.id === correctedId);
+        expect(corrected).toBeDefined();
+        expect(corrected?.sources.some((s) => s.sourceId === rc.sourceResult.sourceId)).toBe(true);
+        expect(corrected?.providers.some((p) => p.providerId === "nasjonalbiblioteket")).toBe(true);
+        continue;
+      }
       const matchDate = rc.facsimileReaudit.matchDate.value;
       const oppClubId = rc.facsimileReaudit.observedOpponent.clubId;
       const match = archive.matches.find(

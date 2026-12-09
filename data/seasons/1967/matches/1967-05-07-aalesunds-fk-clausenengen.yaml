@@ -14,9 +14,12 @@ away:
   clubId: clausenengen
   score: 0
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Svein Rødland
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/59795571e953006115265fc0ae016c86?page=9
@@ -36,9 +39,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 8.5.1967 s. 10 av en assistent 8. desember 2026. Referatet sier at ÅFK vant 1–0 i serieoppgjøret mot CFK «på Aksla stadion i går», søndag 7. mai, og at målet kom etter en halv times spill i første omgang. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/59795571e953006115265fc0ae016c86?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1967-05-08, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

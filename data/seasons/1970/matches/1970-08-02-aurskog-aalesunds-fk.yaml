@@ -1,0 +1,99 @@
+id: 1970-08-02-aurskog-aalesunds-fk
+date: 1970-08-02
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: aurskog
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+neutralVenue: false
+events: []
+lineups:
+  away:
+    starters:
+      - Bjørn Nilsen
+      - Anton Huus
+      - Nils Petter Loe
+      - Svein Viddal
+      - Odd Arne Engvik
+      - Anders Farstad
+      - Kjell Havnevik
+      - Arnstein Slinning
+      - Jan Refsnes
+      - Arnulf Klausen
+      - Steinar Nedregård
+    subs:
+      - Svein Tøgersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/22ed828e9bd9df451449203be474fd55?page=1
+    date: 1970-08-03
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/a57a0ba3c0c996b443afd1ae2829aaf8?page=9
+    date: 1970-08-03
+  - publisher: Indre Akershus Blad
+    url: https://www.nb.no/items/69a0778e90be669f2314e149de4fcf55?page=3
+    date: 1970-08-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22ed828e9bd9df451449203be474fd55?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 3.8.1970 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. En bildetekst ved referatet fra Aurskog stadion sier «i går», søndag 2. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a57a0ba3c0c996b443afd1ae2829aaf8?page=9
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 3.8.1970 s. 10 har eget referat datert Aurskog «søndag», og s. 11 har resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69a0778e90be669f2314e149de4fcf55?page=3
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Indre Akershus Blad 4.8.1970 s. 4 har eget referat om Aurskogs 0–4-tap på Aurskog stadion «søndag» ettermiddag. Indre Akershus Blad er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a9d4e9e5b31f4149538a8ad4e32db62b?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 3.8.1970 s. 8 har Aurskog–Aalesund 0–4 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22ed828e9bd9df451449203be474fd55?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1970-08-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a57a0ba3c0c996b443afd1ae2829aaf8?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-08-03, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69a0778e90be669f2314e149de4fcf55?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Indre Akershus Blad 1970-08-04, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -9,20 +9,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: langevag
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
 events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/6c9e2d6c9981899998ccd3df9f4fb28a?page=0
+    date: 1967-08-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c9e2d6c9981899998ccd3df9f4fb28a?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1967-08-14, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -31,11 +39,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «13/8 AFK—Langevåg»."
+    note: Terminlisten (s. 3) oppgir «13/8 AFK—Langevåg».
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot Langevåg hjemme med 4–1 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot Langevåg hjemme med 4–1 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

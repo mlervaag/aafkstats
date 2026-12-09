@@ -14,11 +14,16 @@ away:
   clubId: brumunddal
   score: 0
   halfTimeScore: null
+venueId: aksla-stadion
 neutralVenue: false
+attendance: 900
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c75cc5ba67ef5ae8fa5fdde9a77206b5?page=5
+    date: 1972-06-26
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/2474290617002951ef51958c163df9bf?page=11
     date: 1972-06-26
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +31,14 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2474290617002951ef51958c163df9bf?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1972-06-26, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"
@@ -52,3 +60,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

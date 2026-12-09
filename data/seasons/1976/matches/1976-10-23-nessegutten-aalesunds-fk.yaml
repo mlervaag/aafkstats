@@ -15,7 +15,23 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Steinar Nedregård
+  - minute: 33
+    type: goal
+    team: home
+    player: Atle Sundal
+  - minute: 49
+    type: goal
+    team: away
+    player: Bjørn Hatlø
+  - minute: 53
+    type: goal
+    team: home
+    player: Atle Sundal
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/9ea94886d128854e822c771328e35398?page=5
@@ -33,12 +49,13 @@ providers:
       - home.halfTimeScore
       - away.halfTimeScore
       - externalReports
-    note: 'Lest i faksimile av Tidens Krav 25.10.1976 s. 6 av en assistent 8. desember 2026. Referatet sier at Nessegutten berget plassen i 2. divisjon «i kvalifiseringskampen mot Aalesund lørdag», 23. oktober, med 2–2, etter 1–0 i den første kampen i Ålesund. Målene: Steinar Nedregaard 21. min. og Bjørn Hatlø 49. min. for Aalesund, Atle Sundal 33. og 53. min. for Nessegutten. Tidens Krav 22.10.1976 s. 12 la kampen til Levanger. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.'
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+    note: "Lest i faksimile av Tidens Krav 25.10.1976 s. 6 av en assistent 8. desember 2026. Referatet sier at Nessegutten berget plassen i 2. divisjon «i kvalifiseringskampen mot Aalesund lørdag», 23. oktober, med 2–2, etter 1–0 i den første kampen i Ålesund. Målene: Steinar Nedregaard 21. min. og Bjørn Hatlø 49. min. for Aalesund, Atle Sundal 33. og 53. min. for Nessegutten. Tidens Krav 22.10.1976 s. 12 la kampen til Levanger. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ea94886d128854e822c771328e35398?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1976-10-25, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1976
     page: "12"
@@ -48,3 +65,8 @@ sources:
       - home.score
       - away.score
     note: Årsrapporten (s. 12) fører Nessegutten–Aalesund 2–2 under «Kamper om å bli stående i 2. divisjon», uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

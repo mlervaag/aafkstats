@@ -1,0 +1,162 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1971.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Avisa hadde ingen faktaboks i 1971. Resultat, pause, bane, tilskuere, dommer og
+# målrekke er lest ut av selve referatet. Minuttet står bare når referatet sier det;
+# «etter 5 min.» i andre omgang føres som 50 med det trykte minuttet ved siden av.
+# Et mål uten minutt står her i rekkefølgen referatet gir, men føres ikke i kampfila.
+# Ingen av referatene har laguttak.
+#
+# Banene i Steinkjer og på Aurskog står ikke i baneregisteret.
+#
+# Dommeren er ikke ført der referatet bare gir etternavnet (Løseth 30. august,
+# Johnsen fra Nymark 13. september). Mot Molde 9. august skriver avisa Venaas;
+# Tidens Krav gir hele navnet og klubben, og dommeren føres derfra.
+#
+# Tre kamper er ikke lest her, fordi Nasjonalbiblioteket mangler utgaven eller
+# referatet: Molde–Aalesund i mai, Aalesund–Stabæk 23. mai og Aalesund–Skeid i
+# september. Se docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1971.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Referatet fra Steinkjer-kampen 21. juni bruker kallenavnet. Avisa skriver
+  # ellers Kallen Johannessen gjennom hele sesongen.
+  Kallen: Kallen Johannessen
+readings:
+  - matchId: 1971-05-09-aalesunds-fk-aurskog
+    issueId: "509536d3ed7907006b1014dc3c1120eb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710510_89_106_1
+    issued: 1971-05-10
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 1800
+    referee: Odd Løseth
+    refereeClub: Ranheim
+    events: []
+    note: Kjell Havnevik spilte andre omgang i stedet for Arnulf Klausen. Aurskog-keeperen var Kjell Lier. Ingen laguttak.
+  - matchId: 1971-06-11-skeid-aalesunds-fk
+    issueId: "cc2b1e370e229f6397d2fa6df3cc4106"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710612_89_132_1
+    issued: 1971-06-12
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ullevaal
+    attendance: 3046
+    referee: Kjell Iversen
+    refereeClub: Fram Larvik
+    events:
+      - { minute: 14, printedMinute: "14. min.", type: goal, team: home, player: Bjørn Skjønsberg }
+    note: Kampen gikk fredag kveld. Svein Viddal kom inn for Kjell Havnevik i andre omgang, uten minutt. Skeid-keeperen var Kjell Kaspersen. Ingen laguttak.
+  - matchId: 1971-06-20-aalesunds-fk-steinkjer
+    issueId: "55832979c439fc2df1be9e346e02d7e2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710621_89_139_1
+    issued: 1971-06-21
+    page: 7
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 2685
+    referee: Jan Bødtker
+    refereeClub: Varegg
+    events:
+      - { minute: 6, printedMinute: "6. min.", type: goal, team: home, player: Svein Rødland }
+      - { minute: 50, printedMinute: "etter 5 min.", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 62, printedMinute: "etter 17 min.", type: goal, team: home, player: Kallen }
+      - { minute: 78, printedMinute: "etter 33 min.", type: goal, team: home, player: Kjell Havnevik }
+    note: Tilskuertallet gjelder betalende. Steinkjer-keeperen var Verstad. Ingen laguttak.
+  - matchId: 1971-08-08-aalesunds-fk-molde-fk
+    issueId: "7e94db2ee0a04059ab1d97e1373b5a41"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710809_89_181_1
+    issued: 1971-08-09
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendance: 1800
+    events:
+      - { minute: 7, printedMinute: "sju min.", type: goal, team: away, player: Odd Berg }
+      - { type: goal, team: home, player: Svein Rødland }
+      - { type: goal, team: home, player: Anders Farstad }
+      - { type: red_card, team: home, player: Anders Farstad }
+    note: Bjørn Hatlø erstattet skadde Kjell Havnevik før pause, og Torleif Bergsås erstattet skadde Kolbjørn Sylte i Molde-målet, uten minutt. Svein Viddal var syk. Rødland utlignet i andre omgang, og Farstad ble utvist i sluttkvarteret. Avisa skriver dommeren Ole Venaas. Ingen laguttak.
+  - matchId: 1971-08-22-aurskog-aalesunds-fk
+    issueId: "604550609715acb31acd4084ba60ec85"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710823_89_193_1
+    issued: 1971-08-23
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aursmoen idrettspark
+    attendanceApprox: 1000
+    referee: Kåre Abrahamsen
+    refereeClub: Slitu
+    events: []
+    note: Bjørn Nilsen ble skadd i ÅFK-målet, uten minutt. Aurskog-keeperen var Kjell Lier. Ingen laguttak.
+  - matchId: 1971-08-29-aalesunds-fk-raufoss-il
+    issueId: "5e3d54c650dfc9eeb93c39edf9b1222d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710830_89_199_1
+    issued: 1971-08-30
+    page: 7
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 3 }
+    venue: Aksla stadion
+    attendance: 2091
+    events:
+      - { minute: 15, printedMinute: "etter et kvarter", type: goal, team: away, player: Johnny Bekkelien }
+      - { minute: 25, printedMinute: "etter 25 min.", type: penalty_goal, team: away, player: Johnny Bekkelien }
+      - { minute: 38, printedMinute: "etter 38 min.", type: goal, team: away, player: Rolf Nereng }
+      - { minute: 45, stoppage: 7, printedMinute: "det siste overtidsminuttet, det 7.", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 60, printedMinute: "etter et kvarter", type: goal, team: home, player: Svein Rødland }
+    note: Referatet fortsetter på s. 8. Leif Nærø kom inn som høyreback etter pause. Dommeren er bare oppgitt som Løseth. Tilskuertallet gjelder betalende. Ingen laguttak.
+  - matchId: 1971-09-05-stabaek-aalesunds-fk
+    issueId: "1b9327be14e6c6be748d5879a4bf6756"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710906_89_205_1
+    issued: 1971-09-06
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nadderud stadion
+    events:
+      - { minute: 5, printedMinute: "fem min.", type: goal, team: home, player: Eskild Follvar }
+      - { minute: 60, printedMinute: "15 min. etter pause", type: goal, team: away, player: Anders Farstad }
+      - { minute: 67, printedMinute: "sju minutter seinere", type: goal, team: home, player: Kenneth Sandvold }
+    note: Svein Rødland måtte gå ut med skade, uten minutt. Referatet har ikke dommer eller tilskuertall. Ingen laguttak.
+  - matchId: 1971-09-12-aalesunds-fk-eidsvold-turn
+    issueId: "672f138dc6ce64b606ef1bf4006ceebd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710913_89_211_1
+    issued: 1971-09-13
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 1717
+    events: []
+    note: Referatet sier ikke dagen; den står i Arbeiderbladet. Tilskuertallet gjelder betalende. Dommeren er bare oppgitt som Johnsen fra Nymark. Eidsvold-keeperen var Jonsbråten. Ingen laguttak.
+  - matchId: 1971-10-03-steinkjer-aalesunds-fk
+    issueId: "d0100b79e7ac3a5555c34e7b1dc867ec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19711004_89_229_1
+    issued: 1971-10-04
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Guldbergaunet
+    attendanceApprox: 1500
+    referee: Odd Løseth
+    refereeClub: Ranheim
+    events:
+      - { minute: 36, printedMinute: "etter 36 min.", type: goal, team: home, player: Torbjørn Skjerve }
+    eventsWithheld: NTB-referatet i Arbeiderbladet har 37 minutter for målet.
+    note: Ingen laguttak.

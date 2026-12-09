@@ -121,6 +121,11 @@ spillerbørsen og motstanderens i boksen:
   egne rader med minutt og hvem de erstattet. Cupfinalen står som 2–2 etter ekstraomganger i
   toppen av boksen. Hvordan målene fordelte seg på ordinær tid og ekstraomganger, står i
   lesingens `note`.
+- 1981: de fleste referatene fra 3. divisjon har ingen faktaboks. Der det er en boks, gir den
+  resultat og pause, bane, tilskuere, mål med minutt, dommer med klubb og kort, men ikke
+  laguttak. Ellers leses minutt, dommer og tilskuere i referatteksten. Mål uten minutt føres
+  i den rekkefølgen referatet gir dem. AaFKs annonse i avisa dagen før gir avsparkstiden for
+  hjemmekampene.
 - 1982: boksen står under kamptittelen («ÅFK–Steinkjer 1–1 (0–0)») og gir bane,
   tilskuere, målrekka med minutt («Mål: 1–0 Harald Thorsen (60)» eller «65 min. 1–0»),
   dommer med klubb og gule kort. Den har ikke laguttak. «Ca. 2000 tilskuere» føres som
@@ -190,7 +195,12 @@ spillerbørsen og motstanderens i boksen:
   rad, som «Navn (46. min.)», uten å si hvem han erstattet. Da føres bare minuttet. Karakterene
   i børsen og tallet etter dommerens klubb føres ikke.
 - 1998: som i 1997. Fra høsten skriver flere børser spilletid («i 21 min.») i stedet for
-  innbyttingsminutt. Da føres hvem som gikk ut, men ikke minuttet.
+  innbyttingsminutt. Da føres hvem som gikk ut, og minuttet regnes som 90 minus spilletiden.
+- 1999: boksen heter «fakta» og gir resultat og pause, bane, tilskuere, målrekka med minutt,
+  dommer med klubb og kortene uten minutt. Den har ikke laget, og det er ingen spillerbørs ved
+  referatet. Bare returkampen i kvalifiseringen mot Tromsdalen har «AaFKs lag» med innbyttere.
+  «Stjerner AaFK» er en vurdering og føres ikke, og det gjør heller ikke tallet etter dommerens
+  klubb.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -219,7 +229,7 @@ fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 ka
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
 med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
 32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
-og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. 1984 er lest med alle 26 kampene i 3. divisjon og NM. De 22 seriekampene er opprettet fra lesingen. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. 1988 er lest med alle 24 kampene i 2. divisjon og NM. De 22 seriekampene er opprettet fra lesingen. 1989 er lest med alle 22 kampene i 2. divisjon, og 1990 med 25 av 26 kamper i 2. divisjon og NM. Nivå 2 heter 1. divisjon fra 1991, og 1991 er lest med 24 av 25 kamper i 1. divisjon og NM. 1992 er lest med alle 24 kamper i 1. divisjon og NM, og 1993 med alle 25. 1994 er lest med alle 24 kampene i 2. divisjon, som da var nivå 3, og NM, og 1995 med alle 25 kampene i 1. divisjon og NM. 1996 er lest med alle 23 kampene i 1. divisjon og NM. 1997 er lest med alle 27 kamper i 1. divisjon og NM, og 1998 med alle 29. For Velledalen/Ringen–AaFK
+og NM. Fra tiden før 2000 er 1981 lest med de 18 seriekampene i 3. divisjon som manglet, og de er opprettet fra lesingen. 1982 er lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. 1984 er lest med alle 26 kampene i 3. divisjon og NM. De 22 seriekampene er opprettet fra lesingen. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. 1988 er lest med alle 24 kampene i 2. divisjon og NM. De 22 seriekampene er opprettet fra lesingen. 1989 er lest med alle 22 kampene i 2. divisjon, og 1990 med 25 av 26 kamper i 2. divisjon og NM. Nivå 2 heter 1. divisjon fra 1991, og 1991 er lest med 24 av 25 kamper i 1. divisjon og NM. 1992 er lest med alle 24 kamper i 1. divisjon og NM, og 1993 med alle 25. 1994 er lest med alle 24 kampene i 2. divisjon, som da var nivå 3, og NM, og 1995 med alle 25 kampene i 1. divisjon og NM. 1996 er lest med alle 23 kampene i 1. divisjon og NM. 1997 er lest med alle 27 kamper i 1. divisjon og NM, og 1998 med alle 29. 1999 er lest med alle 25 kampene i 2. divisjon, som da var nivå 3, NM og kvalifiseringen. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i
