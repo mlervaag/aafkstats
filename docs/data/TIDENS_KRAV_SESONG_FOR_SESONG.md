@@ -505,7 +505,7 @@ Nasjonalbiblioteket.
 | 1970-09-27 | AaFK–Raufoss | 2–0 | «i går» | SMP 28.9.1970 s. 7 | #417 |
 | 1970-10-11 | Drafn–AaFK | 0–1 | «i går» | SMP 12.10.1970 s. 6 | #417 |
 | 1971-05-09 | AaFK–Aurskog | 0–0 | «i går» | SMP 10.5.1971 s. 6 | #417 |
-| 1971-05-23 | AaFK–Stabæk | 3–0 | «søndag» | Arbeiderbladet 24.5.1971 s. 19; SMP 24.5.1971 har ikke referatet | #PRNR |
+| 1971-05-23 | AaFK–Stabæk | 3–0 | «søndag» | Arbeiderbladet 24.5.1971 s. 19; SMP 24.5.1971 har ikke referatet | #421 |
 | 1971-06-11 | Skeid–AaFK | 1–0 | «i går» | SMP lørdag 12.6.1971 s. 6 | #417 |
 | 1971-06-20 | AaFK–Steinkjer | 4–0 | «i går» | SMP 21.6.1971 s. 7 | #417 |
 | 1971-08-08 | AaFK–Molde | 2–1 | «i går» | SMP 9.8.1971 s. 3 | #417 |
@@ -513,7 +513,7 @@ Nasjonalbiblioteket.
 | 1971-08-29 | AaFK–Raufoss | 2–3 | «i går» | SMP 30.8.1971 s. 7 og 8 | #417 |
 | 1971-09-05 | Stabæk–AaFK | 2–1 | «i går» | SMP 6.9.1971 s. 6 | #417 |
 | 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #417 |
-| 1971-09-19 | AaFK–Skeid | 0–4 | «søndag» | Arbeiderbladet 20.9.1971 s. 18; SMP 20.9 og 21.9.1971 finnes ikke | #PRNR |
+| 1971-09-19 | AaFK–Skeid | 0–4 | «søndag» | Arbeiderbladet 20.9.1971 s. 18; SMP 20.9 og 21.9.1971 finnes ikke | #421 |
 | 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #417 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
