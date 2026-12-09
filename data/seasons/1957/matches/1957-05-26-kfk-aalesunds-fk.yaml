@@ -1,0 +1,69 @@
+id: 1957-05-26-kfk-aalesunds-fk
+date: 1957-05-26
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: kristiansund-stadion
+neutralVenue: false
+referee: Olav Kvendseth
+events:
+  - minute: 74
+    type: goal
+    team: home
+    player: Kjell Larsen
+  - type: goal
+    team: home
+    player: Kjell Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1b4787a7daccb63d9b093e8d38771556?page=1
+    date: 1957-05-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b4787a7daccb63d9b093e8d38771556?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 27.5.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at landsdelsseriekampen ble spilt «på Gressbana i Kristiansund i går», søndag 26. mai, og at det sto 0–0 ved pause. Raden i Tidens Krav sesong for sesong har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b4787a7daccb63d9b093e8d38771556?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-05-27, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—KFK 0—2» under Landsdelsserien, uten stjernen som merker bortekamp. Sunnmørsposten sier at kampen ble spilt i Kristiansund.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

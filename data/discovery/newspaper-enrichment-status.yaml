@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 1961
-  withSmpMention: 1004
-  matchReports: 912
-  postMatchEvidence: 923
-  canonicalLinked: 945
-  ocrCorrelated: 919
-  facsimileReviewed: 642
+  canonicalMatchesInScope: 1966
+  withSmpMention: 1009
+  matchReports: 917
+  postMatchEvidence: 928
+  canonicalLinked: 950
+  ocrCorrelated: 924
+  facsimileReviewed: 647
   noOcrCandidate: 116
   notFound: 0
   pending: 898
   residualQueue: 1075
-  enrichmentComplete: 886
+  enrichmentComplete: 891
   residualNoOcrCandidate: 116
   residualConflictCandidate: 26
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 13
   lineups: 1077
-  goalscorers: 1284
-  arenas: 1272
+  goalscorers: 1289
+  arenas: 1276
   attendances: 1161
-  referees: 1219
-  halfTimeScores: 1474
+  referees: 1224
+  halfTimeScores: 1479
   conflictCandidates: 26
   newLineups: 0
   newPlayers: 10617
   newGoalscorers: 0
-  newEvents: 1910
+  newEvents: 1924
   newArenas: 360
   newAttendances: 377
-  newReferees: 422
-  newHalfTimeScores: 413
+  newReferees: 427
+  newHalfTimeScores: 418
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2202
-  ocrCandidates: 2148
-  visuallyReviewedPages: 642
+  searchedIssues: 2207
+  ocrCandidates: 2153
+  visuallyReviewedPages: 647
   averageCandidatesPerReviewedMatch: 2.02
 seasons:
   "1915":
@@ -1460,45 +1460,45 @@ seasons:
     visuallyReviewedPages: 2
     averageCandidatesPerReviewedMatch: 3.14
   "1957":
-    canonicalMatchesInScope: 10
-    withSmpMention: 2
-    matchReports: 2
-    postMatchEvidence: 2
-    canonicalLinked: 2
-    ocrCorrelated: 2
-    facsimileReviewed: 0
+    canonicalMatchesInScope: 15
+    withSmpMention: 7
+    matchReports: 7
+    postMatchEvidence: 7
+    canonicalLinked: 7
+    ocrCorrelated: 7
+    facsimileReviewed: 5
     noOcrCandidate: 1
     notFound: 0
     pending: 7
     residualQueue: 8
-    enrichmentComplete: 2
+    enrichmentComplete: 7
     residualNoOcrCandidate: 1
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 0
-    arenas: 2
+    goalscorers: 5
+    arenas: 6
     attendances: 1
-    referees: 0
-    halfTimeScores: 4
+    referees: 5
+    halfTimeScores: 9
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
+    newEvents: 14
     newArenas: 0
     newAttendances: 0
-    newReferees: 0
-    newHalfTimeScores: 0
+    newReferees: 5
+    newHalfTimeScores: 5
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 6
-    ocrCandidates: 6
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 2
+    searchedIssues: 11
+    ocrCandidates: 11
+    visuallyReviewedPages: 5
+    averageCandidatesPerReviewedMatch: 1.38
   "1958":
     canonicalMatchesInScope: 6
     withSmpMention: 1
@@ -13786,6 +13786,162 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1957-05-19-aalesunds-fk-molde-fk
+    date: 1957-05-19
+    season: 1957
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 5fe45e5f61846ea2824b285b18a10d1e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570520_75_114_1
+      url: https://www.nb.no/items/5fe45e5f61846ea2824b285b18a10d1e?page=1
+      issued: 1957-05-20
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-05-20, side 2, bekrefter Aalesunds FK–Molde FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-05-26-kfk-aalesunds-fk
+    date: 1957-05-26
+    season: 1957
+    opponent: Kristiansund Fotballklubb
+    opponentClubId: kfk
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 1b4787a7daccb63d9b093e8d38771556
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570527_75_120_1
+      url: https://www.nb.no/items/1b4787a7daccb63d9b093e8d38771556?page=1
+      issued: 1957-05-27
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-05-27, side 2, bekrefter Kristiansund Fotballklubb–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-02-aalesunds-fk-langevag
+    date: 1957-06-02
+    season: 1957
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: forstedivisjon
+    homeAway: home
+    score: 2-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 37582d4a46f01a62da946f4b375be3d8
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570603_75_125_1
+      url: https://www.nb.no/items/37582d4a46f01a62da946f4b375be3d8?page=1
+      issued: 1957-06-03
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-06-03, side 2, bekrefter Aalesunds FK–Langevåg 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-07-27-aalesunds-fk-kfk
     date: 1957-07-27
     season: 1957
@@ -13851,6 +14007,58 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1957-08-11-langevag-aalesunds-fk
+    date: 1957-08-11
+    season: 1957
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: forstedivisjon
+    homeAway: away
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: c4db852e22c3dbd8bb231bb23e10dc3d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570812_75_184_1
+      url: https://www.nb.no/items/c4db852e22c3dbd8bb231bb23e10dc3d?page=1
+      issued: 1957-08-12
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-08-12, side 2, bekrefter Langevåg–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-08-18-rollon-aalesunds-fk
     date: 1957-08-18
     season: 1957
@@ -13923,6 +14131,58 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1957-09-08-aalesunds-fk-spjelkavik
+    date: 1957-09-08
+    season: 1957
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: forstedivisjon
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8cad542110f31df738709a4f14624b95
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570909_75_208_1
+      url: https://www.nb.no/items/8cad542110f31df738709a4f14624b95?page=1
+      issued: 1957-09-09
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-09-09, side 2, bekrefter Aalesunds FK–Spjelkavik 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-09-15-clausenengen-aalesunds-fk
     date: 1957-09-15
     season: 1957

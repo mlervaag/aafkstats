@@ -4888,6 +4888,126 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1957-05-19-aalesunds-fk-molde-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 5fe45e5f61846ea2824b285b18a10d1e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570520_75_114_1
+        url: https://www.nb.no/items/5fe45e5f61846ea2824b285b18a10d1e?page=1
+        issued: 1957-05-20
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 5fe45e5f61846ea2824b285b18a10d1e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570520_75_114_1
+    url: https://www.nb.no/items/5fe45e5f61846ea2824b285b18a10d1e?page=1
+    issued: 1957-05-20
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-05-20, side 2, bekrefter Aalesunds FK–Molde FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-05-26-kfk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 1b4787a7daccb63d9b093e8d38771556
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570527_75_120_1
+        url: https://www.nb.no/items/1b4787a7daccb63d9b093e8d38771556?page=1
+        issued: 1957-05-27
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 1b4787a7daccb63d9b093e8d38771556
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570527_75_120_1
+    url: https://www.nb.no/items/1b4787a7daccb63d9b093e8d38771556?page=1
+    issued: 1957-05-27
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 2
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-05-27, side 2, bekrefter Kristiansund Fotballklubb–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-02-aalesunds-fk-langevag
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 37582d4a46f01a62da946f4b375be3d8
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570603_75_125_1
+        url: https://www.nb.no/items/37582d4a46f01a62da946f4b375be3d8?page=1
+        issued: 1957-06-03
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 37582d4a46f01a62da946f4b375be3d8
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570603_75_125_1
+    url: https://www.nb.no/items/37582d4a46f01a62da946f4b375be3d8?page=1
+    issued: 1957-06-03
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-06-03, side 2, bekrefter Aalesunds FK–Langevåg 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-07-28-aalesunds-fk-westbahn-linz
     status: no_ocr_candidate
     reviewMethod: ocr_api
@@ -4906,6 +5026,86 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1957-08-11-langevag-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: c4db852e22c3dbd8bb231bb23e10dc3d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570812_75_184_1
+        url: https://www.nb.no/items/c4db852e22c3dbd8bb231bb23e10dc3d?page=1
+        issued: 1957-08-12
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: c4db852e22c3dbd8bb231bb23e10dc3d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570812_75_184_1
+    url: https://www.nb.no/items/c4db852e22c3dbd8bb231bb23e10dc3d?page=1
+    issued: 1957-08-12
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-08-12, side 2, bekrefter Langevåg–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-09-08-aalesunds-fk-spjelkavik
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 8cad542110f31df738709a4f14624b95
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570909_75_208_1
+        url: https://www.nb.no/items/8cad542110f31df738709a4f14624b95?page=1
+        issued: 1957-09-09
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 8cad542110f31df738709a4f14624b95
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570909_75_208_1
+    url: https://www.nb.no/items/8cad542110f31df738709a4f14624b95?page=1
+    issued: 1957-09-09
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 1
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-09-09, side 2, bekrefter Aalesunds FK–Spjelkavik 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-05-11-aalesunds-fk-braatt
     status: ocr_correlated
     reviewMethod: ocr_api
