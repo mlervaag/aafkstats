@@ -59,8 +59,9 @@ describe("Avisartikler i webarkivet", () => {
     // med referatet i Sunnmørsposten og 44 referater i åpne aviser: 30 i Arbeiderbladet, tre i
     // Tidens Krav, fire i Oppland Arbeiderblad og sju i fem andre aviser.
     // De åpne avisene 1917–1947 ga 36 nye artikler, der 19 kamper manglet en artikkel.
-    expect(articles).toHaveLength(1513);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1318);
+    // Fire NM-kamper fra 1930–1931 kom til med hvert sitt kampreferat.
+    expect(articles).toHaveLength(1517);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1322);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
