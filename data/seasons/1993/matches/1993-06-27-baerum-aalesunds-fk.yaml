@@ -16,11 +16,41 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 32
+    type: substitution
+    team: away
+    player: Eivind Syversen
+    playerOff: Christian Busæt
+  - minute: 64
+    type: substitution
+    team: away
+    player: Kai Birger Myrold
+    playerOff: Arnt Vidar Fiskerstrand
+lineups:
+  away:
+    starters:
+      - Finn Saltskår
+      - Ernie Rekdal
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Christian Busæt
+      - Arnt Vidar Fiskerstrand
+      - Jan Ove Lange
+      - Bjarte Skuseth
+      - Ole André Fet
+      - Erling Ytterland
+      - Kristian Klausen
+    subs:
+      - Eivind Syversen
+      - Kai Birger Myrold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4f587cef7b0ef59314f1732c5fb5ceec?page=15
     date: 1993-06-29
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f860a6eae81065dd7674dcbb089bbbb4?page=14
+    date: 1993-06-28
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83060&underside=kamper
@@ -40,6 +70,20 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f860a6eae81065dd7674dcbb089bbbb4?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-06-28, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19930629-4f587cef7b0ef59314f1732c5fb5ceec
+    page: "16"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +91,3 @@ aliases:
   fotball-no: "99049"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19930629-4f587cef7b0ef59314f1732c5fb5ceec
-    page: "16"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -1,0 +1,75 @@
+id: 1957-06-02-aalesunds-fk-langevag
+date: 1957-06-02
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannesen
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: home
+    player: Jan Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/37582d4a46f01a62da946f4b375be3d8?page=1
+    date: 1957-06-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/37582d4a46f01a62da946f4b375be3d8?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 3.6.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at landsdelsseriekampen ble spilt «på Aksla Stadion i går», søndag 2. juni. Tidens Krav sesong for sesong sier at kampen var utsatt fra 30. mai. Sluttabellen på samme side gir ÅFK 14 kamper, 4–5–5 og 22–24, som sluttabellen for 1956/57 i arkivet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/37582d4a46f01a62da946f4b375be3d8?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-06-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Langevåg 2—2» under Landsdelsserien.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

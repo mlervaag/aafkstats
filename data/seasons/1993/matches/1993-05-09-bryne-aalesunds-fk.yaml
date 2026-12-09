@@ -10,13 +10,71 @@ competition:
 home:
   clubId: bryne
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: bryne-stadion
 neutralVenue: false
-events: []
+attendance: 1875
+referee: Ansgar Ophuus
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Hugo Hansen
+  - minute: 19
+    type: goal
+    team: home
+    player: Rune Medalen
+  - minute: 20
+    type: goal
+    team: home
+    player: Rune Medalen
+  - minute: 73
+    type: substitution
+    team: away
+    player: Kristian Klausen
+    playerOff: Roger Lervik
+  - minute: 73
+    type: substitution
+    team: away
+    player: Ernie Rekdal
+    playerOff: Ole André Fet
+  - minute: 74
+    type: goal
+    team: home
+    player: Geir Atle Undheim
+  - minute: 81
+    type: goal
+    team: home
+    player: Colin Pritchard-Davies
+  - minute: 84
+    type: goal
+    team: home
+    player: Colin Pritchard-Davies
+  - minute: 86
+    type: goal
+    team: home
+    player: Colin Pritchard-Davies
+lineups:
+  away:
+    starters:
+      - Martin Davies
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Brian Strømsholm
+      - Petter Hagen
+      - Roger Lervik
+      - Jan Ove Lange
+      - Ole André Fet
+      - Dag Petter Breivik
+      - Erling Ytterland
+    subs:
+      - Kristian Klausen
+      - Ernie Rekdal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6621571165b677adeb3f1e3270528cfe?page=16
@@ -40,6 +98,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6621571165b677adeb3f1e3270528cfe?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1993-05-10, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19930510-6621571165b677adeb3f1e3270528cfe
+    page: "17"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +123,3 @@ aliases:
   fotball-no: "99010"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19930510-6621571165b677adeb3f1e3270528cfe
-    page: "17"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -10,20 +10,79 @@ competition:
 home:
   clubId: bryne
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: bryne-stadion
 neutralVenue: false
-events: []
+attendance: 675
+referee: Per Ivar Staberg
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 12
+    type: goal
+    team: home
+    player: Geir Aage Brandeggen
+  - minute: 17
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 32
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 58
+    type: substitution
+    team: away
+    player: Tor Oddvar Torve
+    playerOff: Erik Birkevold
+  - minute: 70
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 70
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Christian Busæt
+  - minute: 80
+    type: substitution
+    team: away
+    player: Rune Sunde
+    playerOff: Johnny Vattøy
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Ola Engvik
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Erik Birkevold
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Tor Oddvar Torve
+      - Rune Sunde
 externalReports:
   - publisher: NIFS
     title: Bryne - Aalesund 1-4
-    date: 1996-09-08
     url: https://www.nifs.no/kampfakta.php?matchId=8381&countryId=1&tournamentId=6&stageId=60
+    date: 1996-09-08
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=0
+    date: 1996-09-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=16
     date: 1996-09-09
 providers:
   - providerId: fotball-no
@@ -44,6 +103,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ad9ab9b801e41245e1d482f3b1bfa873?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-09-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960909-ad9ab9b801e41245e1d482f3b1bfa873
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -51,9 +129,3 @@ aliases:
   fotball-no: "99110"
 manual: []
 note: Bane og klokkeslett er utelatt. Resultatet er kontrollert mot NIFS kampfakta.
-sources:
-  - sourceId: sunnmorsposten-19960909-ad9ab9b801e41245e1d482f3b1bfa873
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

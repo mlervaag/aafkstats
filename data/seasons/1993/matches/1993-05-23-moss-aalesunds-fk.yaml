@@ -19,13 +19,43 @@ venueId: mellos-stadion
 neutralVenue: false
 attendance: 1282
 referee: Lars Olav Rogstad
-events: []
+events:
+  - minute: 45
+    type: substitution
+    team: away
+    player: Kristian Klausen
+    playerOff: Erik Fosse
+  - minute: 47
+    type: substitution
+    team: away
+    player: Jan Erik Halkjelsvik
+    playerOff: Johnny Vattøy
+lineups:
+  away:
+    starters:
+      - Martin Davies
+      - Erik Fosse
+      - Johnny Vattøy
+      - Eivind Syversen
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Jan Ove Lange
+      - Ole André Fet
+      - Petter Hagen
+      - Roger Lervik
+      - Erling Ytterland
+    subs:
+      - Kristian Klausen
+      - Jan Erik Halkjelsvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=19
     date: 1993-05-24
   - publisher: Moss Dagblad
     url: https://www.nb.no/items/6cec9df5985d2803c52ed5a46e610a33?page=12
+    date: 1993-05-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=14
     date: 1993-05-24
 providers:
   - providerId: fotball-no
@@ -57,6 +87,14 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Moss Dagblad 1993-05-24, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-05-24, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19930524-a690d3c0d6353d7645feaf2375ba4042
     page: "20"

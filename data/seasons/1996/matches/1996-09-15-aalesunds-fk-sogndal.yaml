@@ -15,8 +15,50 @@ away:
   clubId: sogndal
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1086
+referee: Harald Hansen
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Eivind Karlsbakk
+  - minute: 34
+    type: goal
+    team: home
+    player: Ola Engvik
+  - minute: 55
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 63
+    type: substitution
+    team: home
+    player: Tor Oddvar Torve
+    playerOff: Brian Strømsholm
+  - minute: 78
+    type: substitution
+    team: home
+    player: Rune Sunde
+    playerOff: Christian Busæt
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Christian Busæt
+      - Ola Engvik
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Erik Birkevold
+      - Johnny Vattøy
+      - Kristian Klausen
+    subs:
+      - Tor Oddvar Torve
+      - Rune Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/13e545860bcd6b0fe279b7250c59e032?page=16
@@ -43,13 +85,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99119"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/13e545860bcd6b0fe279b7250c59e032?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1996-09-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960916-13e545860bcd6b0fe279b7250c59e032
     page: "17"
@@ -59,4 +103,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1086
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99119"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

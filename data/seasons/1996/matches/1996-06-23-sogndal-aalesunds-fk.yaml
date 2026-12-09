@@ -10,13 +10,63 @@ competition:
 home:
   clubId: sogndal
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: fosshaugane-stadion
 neutralVenue: false
-events: []
+attendance: 641
+referee: Ansgar Ophuus
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 28
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 57
+    type: goal
+    team: home
+    player: Eirik Bakke
+  - minute: 62
+    type: substitution
+    team: away
+    player: Erik Birkevold
+    playerOff: Christian Busæt
+  - minute: 76
+    type: substitution
+    team: away
+    player: Remi Hanssen
+    playerOff: Roy Magne Sunde
+  - minute: 81
+    type: goal
+    team: home
+    player: Kai Erik Moen
+  - minute: 87
+    type: goal
+    team: home
+    player: Frank Øyre
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Erik Birkevold
+      - Remi Hanssen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e739831b9d5b95a121590efc53c33133?page=16
@@ -40,6 +90,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e739831b9d5b95a121590efc53c33133?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1996-06-24, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960624-e739831b9d5b95a121590efc53c33133
+    page: "17"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +115,3 @@ aliases:
   fotball-no: "99053"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19960624-e739831b9d5b95a121590efc53c33133
-    page: "17"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
