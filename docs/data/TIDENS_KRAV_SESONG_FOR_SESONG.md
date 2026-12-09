@@ -645,7 +645,10 @@ Nasjonalbiblioteket.
   referatet. Aurskog–AaFK, Raufoss–AaFK og Gjøvik-Lyn–AaFK har den ikke, og
   dagen er hentet fra egne referater i Arbeiderbladet og Oppland Arbeiderblad.
   Steinkjer–AaFK ble spilt 2. pinsedag, mandag 3. juni, og SMP tirsdag 4.6
-  har referatet. 1968 er komplett: 8–2–4 og 27–15, som sluttabellen.
+  har referatet. TK har ikke resultatet for AaFK–Raufoss, AaFK–Mjøndalen og
+  AaFK–Steinkjer. Raufoss- og Steinkjer-kampen følger av TK-tabellene, og
+  Mjøndalen-kampen står i Drammens Tidende. 1968 er komplett: 8–2–4 og 27–15, som
+  sluttabellen.
 - **Hødd–AaFK 1. september 1968 endte 1–0 til Hødd.** TK 2.9.1968 s. 6 fører
   Hødd–Ålesund 0–1, men SMP 2.9 s. 3 og Arbeiderbladet 2.9 s. 11 og 13 sier
   begge at Hødd vant 1–0, og tabellene i TK går bare opp med det.
@@ -653,13 +656,15 @@ Nasjonalbiblioteket.
   referatet. For AaFK–Frigg, Raufoss–AaFK, AaFK–Aurskog og Stabæk–AaFK er
   dagen hentet fra Arbeiderbladet, Oppland Arbeiderblad og Glåmdalen.
   Falken–AaFK ble spilt Kristi himmelfartsdag, torsdag 15. mai, og
-  Raufoss–AaFK lørdag 21. juni. TK har ikke Stabæk–AaFK 5–1; SMP,
-  Arbeiderbladet og Asker og Bærums Budstikke er enige om resultatet. 1969 er
-  komplett: 7–3–4 og 25–15, som sluttabellen.
+  Raufoss–AaFK lørdag 21. juni. TK har ikke resultatet for AaFK–Ørn, begge
+  Aurskog-kampene, AaFK–Falken og Stabæk–AaFK. Der er det bekreftet i
+  Arbeiderbladet, Indre Akershus Blad, Glåmdalen eller Asker og Bærums
+  Budstikke. 1969 er komplett: 7–3–4 og 25–15, som sluttabellen.
 - **De 13 manglende seriekampene fra 1970 står i SMP.** Tolv har dagen i
   referatet; for Lyn–AaFK er den hentet fra Arbeiderbladet. Vålerengen–AaFK
-  ble spilt lørdag 9. mai på Bislett, og AaFK–Steinkjer fredag 15. mai. 1970 er
-  komplett: 5–6–3 og 17–11, som sluttabellen.
+  ble spilt lørdag 9. mai på Bislett, og AaFK–Steinkjer fredag 15. mai. TK har
+  ikke resultatet for AaFK–Steinkjer og AaFK–Vålerengen, og det er bekreftet i
+  Arbeiderbladet. 1970 er komplett: 5–6–3 og 17–11, som sluttabellen.
 - **Ni av de tolv manglende seriekampene fra 1971 står i SMP.** Åtte har dagen
   i referatet; for AaFK–Eidsvold Turn er den hentet fra et NTB-referat i
   Arbeiderbladet. Skeid–AaFK ble spilt fredag 11. juni på Ullevål. Tre kamper
