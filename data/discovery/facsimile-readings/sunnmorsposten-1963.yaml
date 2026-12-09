@@ -12,6 +12,11 @@
 # Kampene er de åtte seriekampene fra 2. divisjon 1963 som manglet i arkivet
 # (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
 #
+# Fire kamper som medlemsbladet 1965 har uten dato, er lest av samme grunn: treningskampene mot
+# Herd, Rollon og Clausenengen i mars og april og NM-kampen mot Clausenengen 3. juni. Sunnmøre
+# Arbeideravis og Tidens Krav har egne referater av dem. Der avisene er uenige om en
+# målscorer, eller der Sunnmøre Arbeideravis har minuttene, holdes målene tilbake her.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1963.yaml
 contract: nb-facsimile-readings@1
@@ -212,3 +217,77 @@ readings:
       Gjerde scoret tidlig i 1. omgang, men minuttet er ikke trykt. ÅFKs ellever står i lista på
       s. 6. Greåkers lag er ikke trykt. Referatet kaller kampen ÅFKs siste hjemmekamp, men nevner
       ikke banen.
+  - matchId: 1963-03-30-aalesunds-fk-herd
+    issueId: "982b0d8f5e3fa4f516cd02d78d022831"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630401_81_77_1
+    issued: 1963-04-01
+    page: 3
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away, player: Trygve Dahl }
+    eventsWithheld: Referatet navngir bare Herds andre målscorer, Trygve Dahl, og Sunnmøre Arbeideravis navngir ingen av dem.
+    note: >-
+      Treningskamp. Begge Herds mål kom i 1. omgang. Referatet anslår 7–800 tilskuere, Sunnmøre
+      Arbeideravis om lag 300, så tallet er ikke ført. Ingen laguttak og ingen dommer.
+  - matchId: 1963-04-07-aalesunds-fk-rollon
+    issueId: "1944cb4c0440ffde4669e6b0c30a559e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630408_81_83_1
+    issued: 1963-04-08
+    page: 7
+    printed: { home: 2, away: 0 }
+    venue: Nørvebana
+    events:
+      - { type: goal, team: home, player: Iversen }
+      - { type: goal, team: home, player: Bror Johansen }
+    eventsWithheld: >-
+      Referatet gir målene til Kjell Iversen og Bror Johansen uten rekkefølge. Sunnmøre
+      Arbeideravis gir dem til Steinar Nedregård og Kjell Iversen, og ingen tredje avis avgjør.
+    note: >-
+      Treningskamp. Bror Johansens mål var et frispark fra 20 meter. Ingen pause, ingen laguttak
+      og ingen dommer.
+  - matchId: 1963-04-21-clausenengen-aalesunds-fk
+    issueId: "d49a595f89e9655b6ad0d47f274a39da"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630422_81_92_1
+    issued: 1963-04-22
+    page: 3
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 0, away: 0 }
+    referee: Leif Rødsand
+    refereeClub: Braatt
+    events:
+      - { minute: 46, type: goal, team: away, player: Gjerde }
+      - { type: goal, team: away, player: Gjerde }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Bror Johansen }
+      - { minute: 90, type: penalty_goal, team: home, player: Gussiås }
+    eventsWithheld: >-
+      Referatet gir 2–0 til Gjerde. Tidens Krav og Sunnmøre Arbeideravis gir det til Johansen, og
+      målene føres fra Sunnmøre Arbeideravis.
+    note: >-
+      Treningskamp. Straffen kom et halvt minutt før slutt. Laguttaket er det samme som i Sunnmøre
+      Arbeideravis, som har fornavnene og føres derfra. Referatet anslår over 1000 tilskuere,
+      Tidens Krav om lag 600, så tallet er ikke ført.
+  - matchId: 1963-06-03-aalesunds-fk-clausenengen
+    issueId: "0ab96f8bf724d9bdd81b6ed10069913d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630604_81_125_1
+    issued: 1963-06-04
+    page: 3
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { type: own_goal, team: home }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: own_goal, team: home }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: away, player: Bakken }
+      - { type: goal, team: home, player: Gjerde }
+    eventsWithheld: Målrekka er den samme i Sunnmøre Arbeideravis, som har minuttene og føres i stedet.
+    note: >-
+      NM 1. runde. Bildeteksten anslår ca. 800 tilskuere, Sunnmøre Arbeideravis og Tidens Krav om
+      lag 1800, så tallet er ikke ført. Oddmund Pedersen gikk skadd ut i 1. omgang og ble
+      erstattet av Fladmark. Ingen laguttak, og banen er ikke nevnt.

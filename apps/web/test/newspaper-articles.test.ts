@@ -68,8 +68,10 @@ describe("Avisartikler i webarkivet", () => {
     // Sunnmørsposten ikke trykte lagene det året: tolv i Adresseavisen og tretten i lokalavisene.
     // Sunnmørsposten 1936–1947, lest med innlogget tilgang, lenket 17 referater til, og
     // Torp-kampen i 1936 fikk sin første artikkel.
-    expect(articles).toHaveLength(1594);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1353);
+    // Fire kamper fra 1963 kom til med ti referater: Sunnmørsposten og Sunnmøre Arbeideravis
+    // til alle fire, og Tidens Krav til de to mot Clausenengen.
+    expect(articles).toHaveLength(1604);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1357);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

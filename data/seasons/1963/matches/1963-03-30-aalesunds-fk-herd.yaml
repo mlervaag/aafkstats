@@ -1,0 +1,82 @@
+id: 1963-03-30-aalesunds-fk-herd
+date: 1963-03-30
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 2
+  halfTimeScore: 2
+venueId: norvebana
+neutralVenue: false
+referee: Arne Henningsen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/982b0d8f5e3fa4f516cd02d78d022831?page=2
+    date: 1963-04-01
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/cc28162d32cbbce44e1c0328c073eb70?page=3
+    date: 1963-04-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/982b0d8f5e3fa4f516cd02d78d022831?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 1.4.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd vant 2–0 over ÅFK i en treningskamp, og kaller laget «lørdagens» Herd-utgave, 30. mars. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cc28162d32cbbce44e1c0328c073eb70?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 1.4.1963 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd vant 2–0 over ÅFK på Nørvebana, og at tilskuerne kom etter middag «lørdag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/982b0d8f5e3fa4f516cd02d78d022831?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-04-01, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cc28162d32cbbce44e1c0328c073eb70?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1963-04-01, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Herd 0—2» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
