@@ -1,0 +1,61 @@
+id: 1964-04-11-aalesunds-fk-skarbovik
+date: 1964-04-11
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 3
+away:
+  clubId: skarbovik
+  score: 2
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Øyvind Haagensen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bfa43636d4a25b6e3fbeb57b3dbb857b?page=5
+    date: 1964-04-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bfa43636d4a25b6e3fbeb57b3dbb857b?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 13.4.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 5–2 over SIF på Nørvebanen «lørdag kveld», 11. april. SIF er Skarbøvik. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bfa43636d4a25b6e3fbeb57b3dbb857b?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-04-13, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Skarbøvik 5—2» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

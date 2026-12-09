@@ -4893,3 +4893,30 @@ exceptions:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
         page: "16"
+  - entity: match
+    id: 1964-04-19-velledalen-ringen-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble ikke spilt 19. april. Arkivet førte VRF–AaFK 1–3 som privatkamp den dagen etter
+      Sunnmørsposten 20.4.1964, men siden sier, lest i faksimile, at ÅFK slo VRF 6–0 på Nørvebanen
+      «lørdag ettermiddag», 18. april. 1–3 er NM 1. runde, som årsrapporten for 1964 fører uten dato.
+      Sunnmørsposten 8.6.1964 s. 2 sier at ÅFK vant 3–1 over VRF på Straumgjerde «lørdag
+      ettermiddag», 6. juni, og fikk plass i 2. runde. Kampen føres som
+      1964-06-06-velledalen-ringen-aalesunds-fk i NM, og 6–0-kampen 18. april føres for seg.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "16"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1964
+    path: seasons/year=1964/results/claimId=srcclaim-5c22bc310a077d0d71338507bc11222c/matchId
+    change: mutate
+    reason: >
+      Påstanden er NM 1. runde VRF–AAFK 1–3, og årsrapporten oppgir ingen dato. Den pekte på en
+      privatkamp 19. april som ikke ble spilt. Sunnmørsposten 8.6.1964 s. 2 daterer cupkampen til
+      lørdag 6. juni, og påstanden kobles til 1964-06-06-velledalen-ringen-aalesunds-fk.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1964
+        page: "6"
