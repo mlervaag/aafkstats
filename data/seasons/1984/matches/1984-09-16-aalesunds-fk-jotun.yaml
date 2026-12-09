@@ -1,0 +1,111 @@
+id: 1984-09-16-aalesunds-fk-jotun
+date: 1984-09-16
+dateConfidence: exact
+kickoff: 15:30
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: jotun
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 700
+referee: Tor Sunde
+events:
+  - minute: 35
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 43
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 52
+    type: goal
+    team: home
+    player: Harald Thorsen
+  - minute: 57
+    type: substitution
+    team: home
+    player: Sture Fladmark
+    playerOff: John Helge Aam
+  - minute: 58
+    type: goal
+    team: away
+    player: Magne Brun
+  - minute: 70
+    type: substitution
+    team: home
+    player: Bjørn Hatlø
+    playerOff: Olav Grønningsæter
+  - minute: 74
+    type: goal
+    team: home
+    player: Harald Thorsen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Geir Sandal
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Grønningsæter
+      - Harald Thorsen
+      - Stig Kavli
+      - Tore Brogstad
+    subs:
+      - Sture Fladmark
+      - Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7b1616e02707082d0244c0e0ab59636b?page=6
+    date: 1984-09-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae65a4ce21bad1f7a12eb8d229c97e6d?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 15.9.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører ÅFK–Jotun i 3. divisjon avdeling D «søndag» kl. 15.30, søndag 16. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b1616e02707082d0244c0e0ab59636b?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 17.9.1984 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Jotun 4–1 sier at kampen ble spilt «i går», søndag 16. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b1616e02707082d0244c0e0ab59636b?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-09-17, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

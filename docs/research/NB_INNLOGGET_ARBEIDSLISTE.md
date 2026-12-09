@@ -11,7 +11,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | --- | --- | --- | --- |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
-| 1984 | Sunnmørsposten | 4 av 4 | Arkivet har bare NM-kampene fra 1984 |
+| 1984 | Sunnmørsposten | 26 av 26 | |
 | 1985 | Sunnmørsposten | 22 av 22 | |
 | 1986 | Sunnmørsposten | 22 av 22 | Namsos–AaFK sto 24. mai, men ble avlyst og spilt 13. august. Kampen er flyttet (#382) og lest i utgaven 14. august |
 | 1987 | Sunnmørsposten | 22 av 22 | |
@@ -214,8 +214,34 @@ parentes. Stjernene etter laget er en vurdering og føres ikke.
 
 ### 1984
 
-Arkivet har bare AaFKs fire NM-kamper fra 1984. Boksen har ikke laguttak.
+Arkivet hadde bare AaFKs fire NM-kamper fra 1984. De 22 seriekampene i 3. divisjon avdeling D
+er nå opprettet fra Sunnmørsposten. Datoen står med dagordet fra referatet. Sju referater
+nevner ikke dagen, og der er datoen fra Fotballrunden i lørdagsavisa, som også gir
+avsparkstiden for 14 kamper. De 22 kampene gir 12-7-3 og 48–26, som sluttabellen. Ingen kamp
+er holdt tilbake.
 
+NM-boksen har ikke laguttak. Serieboksen har AaFKs lag med innbytterne, og i ti kamper også
+motstanderens. Boksene 14. og 28. mai gir bare etternavn. Fornavnene er tatt fra de andre
+boksene samme år, der hvert etternavn hører til én spiller. Kortene står uten minutt og er
+bare i lesefila.
+
+- Ørsta–AaFK var satt opp søndag 6. mai og ble avlyst på grunn av snø. Den ble spilt onsdag
+  23. mai.
+- Ny-Krohnborgs målscorer heter «Roar Hjørnevik» i boksen 14. mai og «Roald Hjørnevik» i
+  boksen 20. august. Begge står som trykt.
+- `1984-06-11-jotun-aalesunds-fk`: Olav Aarøs gule kort står med klubben «KFK», en
+  trykkfeil. Boksen har ikke bane, tilskuere eller pause.
+- `1984-09-30-langevag-aalesunds-fk`: dommeren er trykt «Ernst Trulsen». Boksen fra Ørsta
+  23. mai og arkivet har Trulssen, og det er ført.
+- Dommer Myklebust fra Eid er trykt «Jon Myklebust» 28. mai og «John Myklebust jr.»
+  3. september. Robert Iversen fra Rollon er trykt «Robert V. Iversen» 6. august. Alle står
+  som trykt.
+- Geir Sandal er trykt både Sandahl og Sandal, Olav Grønningsæter både Grønningsæther,
+  Grønningsæter og Grønningseter, og Sture Fladmark både Fladmark og Flatmark. Arkivet
+  beholder Sandal, Grønningsæter og Fladmark.
+- Ni bortebaner finnes ikke i arkivet: SIF stadion, Ørsta stadion, Kuventre stadion, Nymark
+  gressbane, Hareid stadion, Huldalen, Fana stadion, Halsnøy stadion og Langevåg stadion. De
+  står i lesingene og er ikke ført i kampfilene.
 - `1984-06-20-aalesunds-fk-clausenengen`: Sunnmørsposten har 22. og 76. minutt for John Helge
   Aams mål og Harald Thorsens andre mål. Arkivet har 21. og 77. fra Tidens Krav. Minuttene er
   ikke endret.
