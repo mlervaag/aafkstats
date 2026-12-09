@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: honefoss-stadion
 neutralVenue: false
 attendance: 1130
 referee: Frank Vik
@@ -88,6 +89,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2001-08-02, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

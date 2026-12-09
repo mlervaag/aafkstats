@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 3
   halfTimeScore: 2
+venueId: hydrohallen
 neutralVenue: false
 attendance: 714
 referee: Knut Ole Myrberg
@@ -118,6 +119,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc34e2d9fd23b89bf70f25a71782144c?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2002-04-22, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

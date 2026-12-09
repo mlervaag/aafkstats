@@ -15,10 +15,44 @@ away:
   clubId: aalesunds-fk
   score: 3
   halfTimeScore: 1
+venueId: storstadion
 neutralVenue: false
 attendance: 1143
 referee: Thor Håversen
-events: []
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Fredrik Thorsen
+  - minute: 15
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 38
+    type: goal
+    team: home
+    player: Fredrik Thorsen
+  - type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 69
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 75
+    type: penalty_goal
+    team: home
+    player: Tom Roger Ellefsen
+  - minute: 74
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Frode Fagermo
+  - minute: 74
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Tor Hogne Aarøy
 lineups:
   away:
     starters:
@@ -63,6 +97,13 @@ providers:
       - referee
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-04-23, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c00a6d29ac947da5a0eb10a8ec11c22?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+      - events
     note: Lest i faksimile av Sunnmørsposten 2001-04-23, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
