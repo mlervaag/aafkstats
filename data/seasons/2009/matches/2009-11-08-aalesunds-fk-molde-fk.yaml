@@ -8,15 +8,15 @@ competition:
   stage: final
 home:
   clubId: aalesunds-fk
-  score: 2
+  score: 1
   halfTimeScore: 0
 away:
   clubId: molde-fk
-  score: 2
+  score: 1
   halfTimeScore: 1
 extraTime:
-  home: 0
-  away: 0
+  home: 1
+  away: 1
 penaltyShootout:
   home: 5
   away: 4
@@ -166,6 +166,9 @@ providers:
     retrievedAt: 2026-12-07
     fields:
       - externalReports
+      - home.score
+      - away.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 2009-11-09, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
@@ -174,9 +177,69 @@ sources:
       - competition.stage
     note: Rapporten oppgir finalen som Molde–AaFK 6–7; canonical-kampen beholder ordinær score 2–2 og straffesparkkonkurranse 5–4.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 2–2 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 9. november 2009, side 29, lest i faksimile. Boksen gir 2–2 etter ekstraomganger, med Aarøys utligning i 115. minutt.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Målene i 96. og 115. minutt står likt i boksen og i kamprapporten fra rsssf, så det sto 1–1 etter ordinær tid.
+    locked: false
+  - field: away.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 2–2 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 9. november 2009, side 29, lest i faksimile. Boksen gir 2–2 etter ekstraomganger, med Dioufs andre mål i 96. minutt.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. 96. minutt er i ekstraomgangene, ikke på overtid, så det sto 1–1 etter ordinær tid.
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 9. november 2009, side 29, lest i faksimile. Aarøy scoret i 115. minutt.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Det sto 1–1 etter ordinær tid og 2–2 etter ekstraomganger, så ekstraomgangene endte 1–1.
+    locked: false
+  - field: extraTime.away
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 9. november 2009, side 29, lest i faksimile. Mame Biram Diouf scoret i 96. minutt.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Det sto 1–1 etter ordinær tid og 2–2 etter ekstraomganger, så ekstraomgangene endte 1–1.
+    locked: false
 tags: []
 aliases:
   rsssf: 2009-cup-2009-11-08-aalesunds-fk-molde
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: Avgjort på straffespark etter ekstraomganger. Det sto 1–1 etter ordinær tid og 1–1 i ekstraomgangene, etter faktaboksen i Sunnmørsposten 9. november 2009.

@@ -8,7 +8,7 @@ competition:
   stage: quarter_final
 home:
   clubId: aalesunds-fk
-  score: 2
+  score: 0
   halfTimeScore: 0
 away:
   clubId: tromso
@@ -103,6 +103,8 @@ providers:
       - lineups.home
       - lineups.away
       - externalReports
+      - home.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 2002-08-29, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
@@ -119,6 +121,21 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
 conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 2–0 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 29. august 2002, side 20, lest i faksimile. Boksen gir 2–0 etter ekstraomganger og 0–0 etter ordinær tid.
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Rettelsen av ekstraomgangene til 2–0 lot score stå på 2–0, så kampen ble summert til 4–0. Det sto 0–0 etter ordinær tid.
+    locked: false
   - field: extraTime.home
     values:
       - value: 0

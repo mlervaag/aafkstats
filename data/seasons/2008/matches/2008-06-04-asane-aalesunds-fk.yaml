@@ -9,15 +9,15 @@ competition:
   round: 2
 home:
   clubId: asane
-  score: 4
+  score: 3
   halfTimeScore: 1
 away:
   clubId: aalesunds-fk
-  score: 5
+  score: 3
   halfTimeScore: 0
 extraTime:
-  home: 0
-  away: 0
+  home: 1
+  away: 2
 venueId: myrdal-gress
 neutralVenue: false
 attendance: 278
@@ -113,6 +113,9 @@ providers:
       - away.halfTimeScore
       - lineups.away
       - externalReports
+      - home.score
+      - away.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 2008-06-05, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2008
@@ -124,9 +127,69 @@ sources:
       - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 4
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 4–5 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 5. juni 2008, side 23, lest i faksimile. Boksen gir 3–3 etter ordinær tid og 4–5 etter ekstraomganger.
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Det sto 3–3 etter ordinær tid, og Åsanes fjerde mål falt i 105. minutt.
+    locked: false
+  - field: away.score
+    values:
+      - value: 5
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 4–5 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 5. juni 2008, side 23, lest i faksimile. Boksen gir 3–3 etter ordinær tid og 4–5 etter ekstraomganger.
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Det sto 3–3 etter ordinær tid, og AaFKs fjerde og femte mål falt i 95. og 114. minutt.
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 5. juni 2008, side 23, lest i faksimile. Gjesdal scoret i 105. minutt.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Boksen gir 3–3 etter ordinær tid og 4–5 etter ekstraomganger, så ekstraomgangene endte 1–2.
+    locked: false
+  - field: extraTime.away
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 5. juni 2008, side 23, lest i faksimile. Diego Silva scoret i 95. og Fløtre i 114. minutt.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Boksen gir 3–3 etter ordinær tid og 4–5 etter ekstraomganger, så ekstraomgangene endte 1–2.
+    locked: false
 tags: []
 aliases:
   rsssf: 2008-cup-2008-06-04-asane-aalesunds-fk
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: Avgjort etter ekstraomganger. Det sto 3–3 etter ordinær tid, og AaFK vant ekstraomgangene 2–1, etter faktaboksen i Sunnmørsposten 5. juni 2008.

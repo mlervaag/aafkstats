@@ -13174,41 +13174,48 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1986-05-20, side 9, bekrefter Aalesunds FK–Vidar 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
-  - matchId: 1986-05-24-namsos-aalesunds-fk
+  - matchId: 1986-08-13-namsos-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: b6bfd16b8dbc29df72e71cb8a3919331
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860524_104_115_1
-        url: https://www.nb.no/items/b6bfd16b8dbc29df72e71cb8a3919331?page=8
-        issued: 1986-05-24
+      - issueId: 48d5164ca91c20933a4a3235c1896c4e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860814_104_185_1
+        url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+        issued: 1986-08-14
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a292
-          - fixture_list
-          - preview
-    issueId: b6bfd16b8dbc29df72e71cb8a3919331
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860524_104_115_1
-    url: https://www.nb.no/items/b6bfd16b8dbc29df72e71cb8a3919331?page=8
-    issued: 1986-05-24
+        genres:
+          - match_report
+    issueId: 48d5164ca91c20933a4a3235c1896c4e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860814_104_185_1
+    url: https://www.nb.no/items/48d5164ca91c20933a4a3235c1896c4e?page=8
+    issued: 1986-08-14
     page: "9"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a292
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1986-08-14, side 9, bekrefter Namsos–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-06-01-aalesunds-fk-sk-brann
     status: ocr_correlated
     reviewMethod: facsimile
@@ -21582,100 +21589,138 @@ entries:
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
   - matchId: 1997-04-20-aalesunds-fk-hodd
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 506a119e961d9ae3179ac82fceff64c9
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970421_115_91_1
-        url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=0
+        url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=16
         issued: 1997-04-21
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a480
-          - unknown
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: 506a119e961d9ae3179ac82fceff64c9
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970421_115_91_1
-    url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=0
+    url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=16
     issued: 1997-04-21
-    page: "1"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a480
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 26
+    newEvents: 9
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-04-21, side 17, bekrefter Aalesunds FK–Hødd 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-04-27-eik-tonsberg-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
-    newHistoricalObservations: 0
-    falsePositive: false
-    differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1997-05-04-aalesunds-fk-start
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 947929ba32d051b627bf4628a0c9f1f5
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970507_115_104_1
-        url: https://www.nb.no/items/947929ba32d051b627bf4628a0c9f1f5?page=19
-        issued: 1997-05-07
-        page: "20"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: 514de975dc0923e364e73d7dd88e6911
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970428_115_97_1
+        url: https://www.nb.no/items/514de975dc0923e364e73d7dd88e6911?page=16
+        issued: 1997-04-28
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a481
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
-    issueId: 947929ba32d051b627bf4628a0c9f1f5
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970507_115_104_1
-    url: https://www.nb.no/items/947929ba32d051b627bf4628a0c9f1f5?page=19
-    issued: 1997-05-07
-    page: "20"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a481
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: 514de975dc0923e364e73d7dd88e6911
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970428_115_97_1
+    url: https://www.nb.no/items/514de975dc0923e364e73d7dd88e6911?page=16
+    issued: 1997-04-28
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 14
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-04-28, side 17, bekrefter Eik-Tønsberg–Aalesunds FK 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1997-05-04-aalesunds-fk-start
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 539d16a607e4744d4a066740bd82633e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970505_115_102_1
+        url: https://www.nb.no/items/539d16a607e4744d4a066740bd82633e?page=18
+        issued: 1997-05-05
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 539d16a607e4744d4a066740bd82633e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970505_115_102_1
+    url: https://www.nb.no/items/539d16a607e4744d4a066740bd82633e?page=18
+    issued: 1997-05-05
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 14
+    newEvents: 7
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1997-05-05, side 19, bekrefter Aalesunds FK–Start 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-05-08-moss-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e546051cadec9bade890309a951ef97a
@@ -21683,129 +21728,163 @@ entries:
         url: https://www.nb.no/items/e546051cadec9bade890309a951ef97a?page=18
         issued: 1997-05-09
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a482
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: e546051cadec9bade890309a951ef97a
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970509_115_105_1
     url: https://www.nb.no/items/e546051cadec9bade890309a951ef97a?page=18
     issued: 1997-05-09
     page: "19"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a482
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
+      - lineups.away
+    newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-05-09, side 19, bekrefter Moss FK–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-05-16-aalesunds-fk-bryne
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: b57bafd82ceb925dc60e3e769d6af8cc
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970516_115_111_1
-        url: https://www.nb.no/items/b57bafd82ceb925dc60e3e769d6af8cc?page=1
-        issued: 1997-05-16
-        page: "2"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: b29b58e2f39ba73a1ff534f0845ec18c
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970520_115_112_1
+        url: https://www.nb.no/items/b29b58e2f39ba73a1ff534f0845ec18c?page=17
+        issued: 1997-05-20
+        page: "18"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a483
-          - preview
-          - fixture_list
-          - unknown
+        genres:
           - match_report
-          - results_board
-    issueId: b57bafd82ceb925dc60e3e769d6af8cc
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970516_115_111_1
-    url: https://www.nb.no/items/b57bafd82ceb925dc60e3e769d6af8cc?page=1
-    issued: 1997-05-16
-    page: "2"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a483
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: b29b58e2f39ba73a1ff534f0845ec18c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970520_115_112_1
+    url: https://www.nb.no/items/b29b58e2f39ba73a1ff534f0845ec18c?page=17
+    issued: 1997-05-20
+    page: "18"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 14
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-05-20, side 18, bekrefter Aalesunds FK–Bryne 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-05-19-odds-ballklubb-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: b29b58e2f39ba73a1ff534f0845ec18c
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970520_115_112_1
+        url: https://www.nb.no/items/b29b58e2f39ba73a1ff534f0845ec18c?page=17
+        issued: 1997-05-20
+        page: "18"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: b29b58e2f39ba73a1ff534f0845ec18c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970520_115_112_1
+    url: https://www.nb.no/items/b29b58e2f39ba73a1ff534f0845ec18c?page=17
+    issued: 1997-05-20
+    page: "18"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 12
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1997-05-20, side 18, bekrefter Odds Ballklubb–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-05-21-aalesunds-fk-volda
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 7ae2307383955b7440282c272db78f53
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970522_115_114_1
-        url: https://www.nb.no/items/7ae2307383955b7440282c272db78f53?page=0
+        url: https://www.nb.no/items/7ae2307383955b7440282c272db78f53?page=22
         issued: 1997-05-22
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "23"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a484
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 7ae2307383955b7440282c272db78f53
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970522_115_114_1
-    url: https://www.nb.no/items/7ae2307383955b7440282c272db78f53?page=0
+    url: https://www.nb.no/items/7ae2307383955b7440282c272db78f53?page=22
     issued: 1997-05-22
-    page: "1"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a484
-    fieldsAdded: []
+    page: "23"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-05-22, side 23, bekrefter Aalesunds FK–Volda 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-05-25-aalesunds-fk-byasen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 4425377f61a6a5d62b098369f5ea6bf1
@@ -21813,41 +21892,41 @@ entries:
         url: https://www.nb.no/items/4425377f61a6a5d62b098369f5ea6bf1?page=16
         issued: 1997-05-26
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a485
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - standings
     issueId: 4425377f61a6a5d62b098369f5ea6bf1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970526_115_117_1
     url: https://www.nb.no/items/4425377f61a6a5d62b098369f5ea6bf1?page=16
     issued: 1997-05-26
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a485
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-05-26, side 17, bekrefter Aalesunds FK–Byåsen 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-06-01-aalesunds-fk-valerenga
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 1bf82caaac45a9d3e3726c885b39fe01
@@ -21855,40 +21934,41 @@ entries:
         url: https://www.nb.no/items/1bf82caaac45a9d3e3726c885b39fe01?page=16
         issued: 1997-06-02
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a486
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 1bf82caaac45a9d3e3726c885b39fe01
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970602_115_123_1
     url: https://www.nb.no/items/1bf82caaac45a9d3e3726c885b39fe01?page=16
     issued: 1997-06-02
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a486
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-06-02, side 17, bekrefter Aalesunds FK–Vålerenga 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-06-08-runar-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: c91170e8d901956291228d114aae731f
@@ -21896,146 +21976,168 @@ entries:
         url: https://www.nb.no/items/c91170e8d901956291228d114aae731f?page=15
         issued: 1997-06-09
         page: "16"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a487
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: c91170e8d901956291228d114aae731f
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970609_115_129_1
     url: https://www.nb.no/items/c91170e8d901956291228d114aae731f?page=15
     issued: 1997-06-09
     page: "16"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a487
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-06-09, side 16, bekrefter Runar–Aalesunds FK 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-06-15-aalesunds-fk-drobak-frogn
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 89a5cb1437cb295d151fce643e57eb81
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970616_115_135_1
-        url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=0
+        url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=16
         issued: 1997-06-16
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a488
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
-          - standings
     issueId: 89a5cb1437cb295d151fce643e57eb81
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970616_115_135_1
-    url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=0
+    url: https://www.nb.no/items/89a5cb1437cb295d151fce643e57eb81?page=16
     issued: 1997-06-16
-    page: "1"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a488
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-06-16, side 17, bekrefter Aalesunds FK–Drøbak/Frogn 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-06-22-sarpsborg-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 257d692e31b57cdb9f8f473134195da3
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970623_115_141_1
-        url: https://www.nb.no/items/257d692e31b57cdb9f8f473134195da3?page=0
+        url: https://www.nb.no/items/257d692e31b57cdb9f8f473134195da3?page=14
         issued: 1997-06-23
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a489
+        genres:
           - match_report
     issueId: 257d692e31b57cdb9f8f473134195da3
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970623_115_141_1
-    url: https://www.nb.no/items/257d692e31b57cdb9f8f473134195da3?page=0
+    url: https://www.nb.no/items/257d692e31b57cdb9f8f473134195da3?page=14
     issued: 1997-06-23
-    page: "1"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a489
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-06-23, side 15, bekrefter Sarpsborg FK–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-06-29-aalesunds-fk-hamarkameratene
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 2127c352531250bf8e9ed96a2b940b30
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970630_115_147_1
-        url: https://www.nb.no/items/2127c352531250bf8e9ed96a2b940b30?page=17
+        url: https://www.nb.no/items/2127c352531250bf8e9ed96a2b940b30?page=14
         issued: 1997-06-30
-        page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a490
-          - unknown
-          - results_board
+        genres:
           - match_report
-          - fixture_list
     issueId: 2127c352531250bf8e9ed96a2b940b30
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970630_115_147_1
-    url: https://www.nb.no/items/2127c352531250bf8e9ed96a2b940b30?page=17
+    url: https://www.nb.no/items/2127c352531250bf8e9ed96a2b940b30?page=14
     issued: 1997-06-30
-    page: "18"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a490
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-06-30, side 15, bekrefter Aalesunds FK–Hamarkameratene 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-07-06-harstad-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -22044,74 +22146,83 @@ entries:
         url: https://www.nb.no/items/9a593fab267aec8d5445b5089411d63d?page=14
         issued: 1997-07-07
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a491
-          - fixture_list
+        genres:
           - match_report
-          - results_board
     issueId: 9a593fab267aec8d5445b5089411d63d
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970707_115_153_1
     url: https://www.nb.no/items/9a593fab267aec8d5445b5089411d63d?page=14
     issued: 1997-07-07
     page: "15"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a491
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-07-07, side 15, bekrefter Harstad–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-07-13-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: c643bdf883231f1b34798018e8324f73
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970715_115_160_1
-        url: https://www.nb.no/items/c643bdf883231f1b34798018e8324f73?page=17
-        issued: 1997-07-15
-        page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: 94ece659fa94abe91400ed0f338c415f
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970714_115_159_1
+        url: https://www.nb.no/items/94ece659fa94abe91400ed0f338c415f?page=14
+        issued: 1997-07-14
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a492
-          - result_note
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
-    issueId: c643bdf883231f1b34798018e8324f73
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970715_115_160_1
-    url: https://www.nb.no/items/c643bdf883231f1b34798018e8324f73?page=17
-    issued: 1997-07-15
-    page: "18"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a492
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: 94ece659fa94abe91400ed0f338c415f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970714_115_159_1
+    url: https://www.nb.no/items/94ece659fa94abe91400ed0f338c415f?page=14
+    issued: 1997-07-14
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 28
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-07-14, side 15, bekrefter Hødd–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-07-20-aalesunds-fk-eik-tonsberg
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -22120,71 +22231,84 @@ entries:
         url: https://www.nb.no/items/7c2f5c920f2053934b8f5d6a3c31bff4?page=16
         issued: 1997-07-21
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a493
-          - results_board
-          - fixture_list
+        genres:
           - match_report
     issueId: 7c2f5c920f2053934b8f5d6a3c31bff4
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970721_115_165_1
     url: https://www.nb.no/items/7c2f5c920f2053934b8f5d6a3c31bff4?page=16
     issued: 1997-07-21
     page: "17"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a493
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 14
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-07-21, side 17, bekrefter Aalesunds FK–Eik-Tønsberg 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-08-03-start-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: d04279bb4f14683a3f6ad8caa859b69c
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970801_115_175_1
-        url: https://www.nb.no/items/d04279bb4f14683a3f6ad8caa859b69c?page=22
-        issued: 1997-08-01
-        page: "23"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: d97e67fa3bee78a85fd59153ef444351
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970804_115_177_1
+        url: https://www.nb.no/items/d97e67fa3bee78a85fd59153ef444351?page=16
+        issued: 1997-08-04
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a494
-          - fixture_list
-          - results_board
+        genres:
           - match_report
-    issueId: d04279bb4f14683a3f6ad8caa859b69c
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970801_115_175_1
-    url: https://www.nb.no/items/d04279bb4f14683a3f6ad8caa859b69c?page=22
-    issued: 1997-08-01
-    page: "23"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a494
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: d97e67fa3bee78a85fd59153ef444351
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970804_115_177_1
+    url: https://www.nb.no/items/d97e67fa3bee78a85fd59153ef444351?page=16
+    issued: 1997-08-04
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 14
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-08-04, side 17, bekrefter Start–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-08-10-aalesunds-fk-moss
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: b88b196d165a8c11cf9ecac11af43e79
@@ -22192,40 +22316,40 @@ entries:
         url: https://www.nb.no/items/b88b196d165a8c11cf9ecac11af43e79?page=16
         issued: 1997-08-11
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a495
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: b88b196d165a8c11cf9ecac11af43e79
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970811_115_183_1
     url: https://www.nb.no/items/b88b196d165a8c11cf9ecac11af43e79?page=16
     issued: 1997-08-11
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a495
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
+      - lineups.home
+    newPlayers: 13
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-08-11, side 17, bekrefter Aalesunds FK–Moss FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-08-17-bryne-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 34a0c6540a9f00b6f62ca00a150b2848
@@ -22233,38 +22357,40 @@ entries:
         url: https://www.nb.no/items/34a0c6540a9f00b6f62ca00a150b2848?page=16
         issued: 1997-08-18
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a496
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 34a0c6540a9f00b6f62ca00a150b2848
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970818_115_189_1
     url: https://www.nb.no/items/34a0c6540a9f00b6f62ca00a150b2848?page=16
     issued: 1997-08-18
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a496
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - attendance
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-08-18, side 17, bekrefter Bryne–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-08-24-aalesunds-fk-odds-ballklubb
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -22273,37 +22399,41 @@ entries:
         url: https://www.nb.no/items/62cdf137db0909ffd2f27a1dff4b442c?page=16
         issued: 1997-08-25
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a497
+        genres:
           - match_report
-          - fixture_list
     issueId: 62cdf137db0909ffd2f27a1dff4b442c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970825_115_195_1
     url: https://www.nb.no/items/62cdf137db0909ffd2f27a1dff4b442c?page=16
     issued: 1997-08-25
     page: "17"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a497
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-08-25, side 17, bekrefter Aalesunds FK–Odds Ballklubb 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-08-30-byasen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e2fa59b3f1099cb3e5c7c5ef5af0ab6e
@@ -22311,37 +22441,41 @@ entries:
         url: https://www.nb.no/items/e2fa59b3f1099cb3e5c7c5ef5af0ab6e?page=16
         issued: 1997-09-01
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a498
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: e2fa59b3f1099cb3e5c7c5ef5af0ab6e
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970901_115_201_1
     url: https://www.nb.no/items/e2fa59b3f1099cb3e5c7c5ef5af0ab6e?page=16
     issued: 1997-09-01
     page: "17"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a498
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-09-01, side 17, bekrefter Byåsen–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-09-05-valerenga-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e33e2ac5fb555c11e88787932de1cea9
@@ -22349,41 +22483,41 @@ entries:
         url: https://www.nb.no/items/e33e2ac5fb555c11e88787932de1cea9?page=25
         issued: 1997-09-06
         page: "26"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a499
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - unknown
     issueId: e33e2ac5fb555c11e88787932de1cea9
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970906_115_206_1
     url: https://www.nb.no/items/e33e2ac5fb555c11e88787932de1cea9?page=25
     issued: 1997-09-06
     page: "26"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a499
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-09-06, side 26, bekrefter Vålerenga–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-09-14-aalesunds-fk-runar
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 83fa9e60bc23747b239791b26c0ce0d3
@@ -22391,36 +22525,40 @@ entries:
         url: https://www.nb.no/items/83fa9e60bc23747b239791b26c0ce0d3?page=16
         issued: 1997-09-15
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a500
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: 83fa9e60bc23747b239791b26c0ce0d3
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970915_115_213_1
     url: https://www.nb.no/items/83fa9e60bc23747b239791b26c0ce0d3?page=16
     issued: 1997-09-15
     page: "17"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a500
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-09-15, side 17, bekrefter Aalesunds FK–Runar 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-09-21-drobak-frogn-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -22429,36 +22567,40 @@ entries:
         url: https://www.nb.no/items/3c9b4d11d28f631099dcd3d0795f7db4?page=16
         issued: 1997-09-22
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a501
+        genres:
           - match_report
-          - standings
-          - results_board
-          - fixture_list
     issueId: 3c9b4d11d28f631099dcd3d0795f7db4
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970922_115_219_1
     url: https://www.nb.no/items/3c9b4d11d28f631099dcd3d0795f7db4?page=16
     issued: 1997-09-22
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a501
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 14
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-09-22, side 17, bekrefter Drøbak/Frogn–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-09-28-aalesunds-fk-sarpsborg
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 8f8cc9fd4d6564a2a20a1e353827f319
@@ -22466,55 +22608,83 @@ entries:
         url: https://www.nb.no/items/8f8cc9fd4d6564a2a20a1e353827f319?page=16
         issued: 1997-09-29
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a502
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 8f8cc9fd4d6564a2a20a1e353827f319
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19970929_115_225_1
     url: https://www.nb.no/items/8f8cc9fd4d6564a2a20a1e353827f319?page=16
     issued: 1997-09-29
     page: "17"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a502
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 14
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-09-29, side 17, bekrefter Aalesunds FK–Sarpsborg FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-10-05-hamarkameratene-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: e834450a878f6af22ff1db4d0c3a8c3b
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19971006_115_231_1
+        url: https://www.nb.no/items/e834450a878f6af22ff1db4d0c3a8c3b?page=16
+        issued: 1997-10-06
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: e834450a878f6af22ff1db4d0c3a8c3b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19971006_115_231_1
+    url: https://www.nb.no/items/e834450a878f6af22ff1db4d0c3a8c3b?page=16
+    issued: 1997-10-06
+    page: "17"
     searchedIssues: 1
     ocrCandidates: 1
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 14
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1997-10-06, side 17, bekrefter Hamarkameratene–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1997-10-12-aalesunds-fk-harstad
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 319f74c658ab8135231bcfd2653e01b0
@@ -22522,36 +22692,36 @@ entries:
         url: https://www.nb.no/items/319f74c658ab8135231bcfd2653e01b0?page=16
         issued: 1997-10-13
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a503
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
-          - results_board
-          - standings
     issueId: 319f74c658ab8135231bcfd2653e01b0
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19971013_115_237_1
     url: https://www.nb.no/items/319f74c658ab8135231bcfd2653e01b0?page=16
     issued: 1997-10-13
     page: "17"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a503
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1997-10-13, side 17, bekrefter Aalesunds FK–Harstad 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1998-04-19-hamarkameratene-aalesunds-fk
     status: ocr_correlated
     reviewMethod: ocr_api
