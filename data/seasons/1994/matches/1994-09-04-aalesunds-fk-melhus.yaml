@@ -10,14 +10,58 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: melhus
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 745
+referee: Per Worren
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Stig Enlid
+  - minute: 40
+    type: penalty_goal
+    team: home
+    player: Erling Ytterland
+  - minute: 43
+    type: goal
+    team: home
+    player: Arnt Vidar Fiskerstrand
+  - minute: 61
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 63
+    type: goal
+    team: home
+    player: Rune Sunde
+  - minute: 81
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 88
+    type: goal
+    team: away
+    player: Bård Ove Øien
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: home
+    player: Kristian Klausen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e03f17a7e872006a998086f77b10110b?page=14
+    date: 1994-09-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +75,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e03f17a7e872006a998086f77b10110b?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-09-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
