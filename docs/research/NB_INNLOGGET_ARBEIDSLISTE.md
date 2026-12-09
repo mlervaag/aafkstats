@@ -415,7 +415,8 @@ som i 1989.
   kampen har fortsatt ingen målrekke. En tredje kilde, for eksempel Arbeiderbladet, må avgjøre
   minuttet.
 - `1991-06-23-strommen-aalesunds-fk`: boksen har ikke målrekke. Referatet gir målene til Tore
-  Kallstad, Espen Hoff og Tom Selmer uten minutter, så hendelsene er ikke ført.
+  Kallstad, Espen Hoff og Tom Selmer uten minutter. Etter #377 står de i kampfila i avisas
+  rekkefølge, uten minutt.
 - `1991-06-12-volda-aalesunds-fk` (NM): boksen har ikke laguttak. Referatet nevner to innbyttere
   uten å si hvem de erstattet. Laget er ikke ført.
 - `1991-06-26-aalesunds-fk-molde-fk` (NM): begge lagene står bare med etternavn. AaFKs fornavn
@@ -449,9 +450,9 @@ Resultatet stemmer med tabellen (6–8–8, 31–28). Ingen kamper har målscore
   Fornavnene er tatt fra de andre boksene og børsene fra 1992.
 - Boksen gir ikke pausestilling for Stjørdals/Blink–AaFK 26. april, AaFK–Hødd 3. mai,
   AaFK–Vard 13. september og Strømmen–AaFK 19. september.
-- Banene «Øverlands Minde» (Stjørdals/Blink), «SIF stadion» (Skarbøvik), «Kuventræ» (Os),
-  «Varden Amfi» (Fyllingen) og «Fana stadion» finnes ikke i arkivet. Kommandoen lister dem, og
-  banen er ikke ført. De kan få alias eller opprettes for hånd i en egen PR.
+- Banene «Varden Amfi» (Fyllingen) og «Fana stadion» finnes ikke i arkivet. Kommandoen lister
+  dem, og banen er ikke ført. «Øverlands Minde» (Stjørdals/Blink), «SIF stadion» (Skarbøvik) og
+  «Kuventræ» (Os) fikk bane med banefilene fra #388 da 1993 ble lest.
 - Navn: «Andre Ulla», «Eyvind Syversen», «Arnt Fiskerstrand» og «Johny Vattøy» er ført som
   André Ulla, Eivind Syversen, Arnt Vidar Fiskerstrand og Johnny Vattøy, slik de andre børsene
   og arkivet skriver. Hødd-børsen 3. august har «Kennet Trones» og «Andre Nevstad», ført som
@@ -500,8 +501,8 @@ der målene er holdt tilbake.
   `1993-10-03-aalesunds-fk-ski`: børsen setter «Dag P. Breivik (46. min.)» på egen rad uten å
   si hvem han erstattet. Bare minuttet står i lesingen.
 - `1993-09-05-aalesunds-fk-fana`: boksen har feiltrykket «2. divisjon avd. B».
-- Banene «Fana stadion», «Krohnsminde» (Åsane) og «Seiersten stadion» (Drøbak/Frogn) finnes ikke
-  i arkivet. Kommandoen lister dem, og banen er ikke ført.
+- Banene «Fana stadion» og «Seiersten stadion» (Drøbak/Frogn) finnes ikke i arkivet. Kommandoen
+  lister dem, og banen er ikke ført. «Krohnsminde» (Åsane) fikk bane med banefilene fra #388.
 - Navn: «Dag P. Breivik», «Dag Petter Brevik», «Arnt V. Fiskerstrand», «Jan E. Halkjelsvik»,
   «Busæth», «Ole Andre Fet» og Moss-boksens «Leif Erik Andersen» er ført som Dag Petter Breivik,
   Arnt Vidar Fiskerstrand, Jan Erik Halkjelsvik, Christian Busæt, Ole André Fet og Leif-Erik
@@ -753,9 +754,11 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   Gressbane» og «Syltøran stadion» (Surnadal), og fra 1994 «Florø stadion», «Strindheim
   kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane» (Rosenborg 2), «Langevåg
   stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane» (Kolstad). Med de nye
-  banefilene gir en ny kjøring av `sunnmorsposten-1991.yaml` bane til to kamper og
-  `sunnmorsposten-1994.yaml` til fire. De er ikke kjørt her, fordi 1991–1999 er lest i egne
-  PR-er. Fra 1995 mangler «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion»,
+  banefilene gir en ny kjøring av `sunnmorsposten-1994.yaml` bane til fire kamper. Den er ikke
+  kjørt her, fordi 1991–1999 er lest i egne PR-er. 1991–1993 er kjørt på nytt med lesingen av
+  1993, og Volda–AaFK 1991, Stjørdals/Blink–AaFK, Skarbøvik–AaFK og Os–AaFK 1992 og
+  Åsane–AaFK 1993 fikk bane. Fra 1992 mangler «Varden Amfi» (Fyllingen) og «Fana stadion», og
+  fra 1993 «Fana stadion» og «Seiersten stadion» (Drøbak/Frogn). Fra 1995 mangler «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion»,
   «Nesttun idrettsplass» (Fana) og «Øran stadion» (Åndalsnes), og 1995 gir ingen ny bane
   med banefilene herfra.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
