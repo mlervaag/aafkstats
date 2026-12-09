@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: stavanger-stadion
 neutralVenue: false
 referee: Hans Olav Instefjord
 events:
@@ -61,6 +62,12 @@ providers:
       - away.halfTimeScore
       - referee
       - events
+    note: Lest i faksimile av Sunnmørsposten 1982-05-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52aebfc1462238ea836ffdd7e523ac5e?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1982-05-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820521-52aebfc1462238ea836ffdd7e523ac5e

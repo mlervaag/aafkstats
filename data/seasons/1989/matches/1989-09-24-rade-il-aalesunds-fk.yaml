@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: rade-idrettspark
 neutralVenue: false
 attendance: 500
 referee: Christian Raabe
@@ -79,6 +80,12 @@ providers:
       - events
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1989-09-25, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1126fa8fd77793293e83df536261d501?page=12
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1989-09-25, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

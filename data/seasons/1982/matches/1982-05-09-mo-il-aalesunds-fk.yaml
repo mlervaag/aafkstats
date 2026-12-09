@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: sagbakken-stadion
 neutralVenue: false
 referee: Steinar Aas
 events:
@@ -57,6 +58,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-05-10, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b41171c3f2c8672dca592f915f4b89ae?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1982-05-10, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

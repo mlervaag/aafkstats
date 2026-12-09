@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 3
   halfTimeScore: 2
+venueId: ski-stadion
 neutralVenue: false
 attendance: 949
 referee: Roy Helge Olsen
@@ -113,6 +114,12 @@ providers:
       - lineups.home
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2006-09-25, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e354e899c286d1ae9bffd57c82d75f35?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2006-09-25, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable

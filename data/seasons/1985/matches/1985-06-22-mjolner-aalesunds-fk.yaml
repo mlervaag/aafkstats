@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: narvik-stadion
 neutralVenue: false
 attendance: 600
 referee: Ole Sørdal
@@ -83,6 +84,12 @@ providers:
     fields:
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1985-06-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/459f5456aecfbecd0984010723e504a4?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1985-06-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19850624-459f5456aecfbecd0984010723e504a4
