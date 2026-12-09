@@ -1,0 +1,542 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1994.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen står øverst i referatet og gir resultat og pause, bane, tilskuere, mål med stilling
+# og minutt, dommer med klubb og gule kort. Den har ikke laguttak. «Stjerner AaFK» er en
+# vurdering og føres ikke, og heller ikke tallet etter dommerens klubb, som er en karakter.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names: {}
+readings:
+  - matchId: 1994-04-24-floro-aalesunds-fk
+    issueId: "e4055fae3cf9c6e3bc0af6ba3f6d7425"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940425_112_93_1
+    issued: 1994-04-25
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Florø stadion
+    referee: Erik Ræstad
+    refereeClub: Molde
+    events:
+      - { minute: 22, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 90, stoppage: 3, printedMinute: "90+3", type: goal, team: home, player: Steinar Hopen }
+      - { type: yellow_card, team: home, player: Edvin Førde }
+      - { type: yellow_card, team: home, player: Kjell Gunnar Ildhusøy }
+    note: >-
+      Boksen gir ikke tilskuertall. Referatet har ikke noe dagsord, så datoen fra RSSSF er ikke
+      kontrollert mot avisa.
+  - matchId: 1994-05-01-aalesunds-fk-clausenengen
+    issueId: "05cdac8ad22563648611f36737779ebf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940502_112_99_1
+    issued: 1994-05-02
+    page: 17
+    printed: { home: 8, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra
+    attendance: 519
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 6, type: own_goal, team: home }
+      - { minute: 27, type: goal, team: away, player: Ole Gunnar Solskjær }
+      - { minute: 37, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 46, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 57, type: goal, team: away, player: Ole Gunnar Solskjær }
+      - { minute: 59, type: goal, team: home, player: Jan Ove Lange }
+      - { minute: 62, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 69, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 71, type: goal, team: away, player: Ole Gunnar Solskjær }
+      - { minute: 74, type: penalty_goal, team: home, player: Terje Halvorsen }
+      - { minute: 87, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Kenneth Olsen }
+    note: >-
+      Referatet sier «i går» i mandagsavisa, så kampen ble spilt søndag 1. mai. Selvmålet i 6.
+      minutt står uten navn.
+  - matchId: 1994-05-04-brattvag-aalesunds-fk
+    issueId: "2e44c66c764c23920ee050f114262298"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940505_112_102_1
+    issued: 1994-05-05
+    page: 20
+    printed: { home: 2, away: 5 }
+    halfTime: { home: 1, away: 1 }
+    venue: Brattvåg stadion
+    attendanceApprox: 200
+    referee: Øyvind Kringstad
+    refereeClub: Valder
+    events:
+      - { minute: 5, type: goal, team: home, player: Roger Grytten }
+      - { minute: 34, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 48, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 50, type: goal, team: home, player: Michael Vadseth }
+      - { minute: 104, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 116, type: penalty_goal, team: away, player: Terje Halvorsen }
+      - { minute: 118, type: goal, team: away, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Richard Vestre }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+    note: >-
+      «2–5 e.e.o. 2–2 (1–1)»: 2–2 etter ordinær tid og 0–3 i ekstraomgangene. Arkivet har 2–5 uten
+      ekstraomganger. Boksen sier «Rundt 200 tilskuere». Referatet sier «i går» i torsdagsavisa.
+  - matchId: 1994-05-07-byasen-aalesunds-fk
+    issueId: "9c147b64556d8d8df7080f5c580ee6ec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940509_112_105_1
+    issued: 1994-05-09
+    page: 17
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Strindheim kunstgressbane
+    referee: Thorbjørn Aass
+    refereeClub: Rosenborg
+    events:
+      - { minute: 9, type: goal, team: home, player: Jørn Stave }
+      - { minute: 34, type: goal, team: home, player: Arve Svorkmo }
+      - { type: yellow_card, team: away, player: Christian Busæt }
+    note: Referatet sier at AaFK tapte mot Byåsen «lørdag». Boksen gir ikke tilskuertall.
+  - matchId: 1994-05-16-aalesunds-fk-langevag
+    issueId: "d2aa001ea50e425323e8f31191dcfe41"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940518_112_111_1
+    issued: 1994-05-18
+    page: 15
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 1634
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 17, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 50, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 60, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 67, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Vidar Røbekk }
+      - { type: yellow_card, team: away, player: Pål Stadsnes }
+    note: >-
+      Referatet i onsdagsavisa omtaler kampen som «mandagens kamp», spilt som opptakt til
+      17. mai. Avisa kom ikke ut 17. mai.
+  - matchId: 1994-05-19-aalesunds-fk-hodd
+    issueId: "bc3a98c67088e9a143c3576ec410f0a9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940520_112_113_1
+    issued: 1994-05-20
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 800
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 58, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 59, type: goal, team: away, player: Geir Televik }
+      - { minute: 100, type: goal, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Rolf Solnørdal }
+      - { type: yellow_card, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: away, player: Tor Arild Haddal }
+      - { type: yellow_card, team: away, player: Harald Aasland Riise }
+      - { type: yellow_card, team: away, player: André Skotheim }
+    note: >-
+      «1–2 e.e.o. (pause 0–0, ordinær tid 1–1)»: arkivet har 1–2 med 0–0 i ekstraomgangene.
+      AaFK brente et straffespark kort før slutt på ordinær tid, uten minutt i boksen.
+      Referatet sier «i går» i fredagsavisa.
+  - matchId: 1994-05-23-orsta-aalesunds-fk
+    issueId: "2b30ee610708dc2239dc28e2f160a87a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940524_112_115_1
+    issued: 1994-05-24
+    page: 20
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Ørsta stadion
+    attendance: 789
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 4, type: goal, team: home, player: Jan Petter Simonnes }
+      - { minute: 14, type: goal, team: home, player: Jan Petter Simonnes }
+      - { minute: 34, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 89, type: goal, team: away, player: Bjarte Skuseth }
+    note: >-
+      Boksen er på nynorsk («Tilskodarar», «Dommar») og gir ingen kort. Referatet sier «i går» i
+      tirsdagsavisa etter 2. pinsedag.
+  - matchId: 1994-05-29-aalesunds-fk-orkdal
+    issueId: "6eff08783e1a15fd2c6e6f9cc953f3ec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940530_112_120_1
+    issued: 1994-05-30
+    page: 17
+    printed: { home: 7, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 570
+    referee: Erik Ræstad
+    refereeClub: Molde
+    events:
+      - { minute: 7, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 28, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 53, type: goal, team: away, player: Einar Stenshaug }
+      - { minute: 65, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 66, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 70, type: goal, team: home, player: Terje Halvorsen }
+      - { minute: 75, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 79, type: goal, team: home, player: Kristian Klausen }
+    note: Boksen sier «Ingen kort». Referatet sier «i går» i mandagsavisa.
+  - matchId: 1994-06-04-melhus-aalesunds-fk
+    issueId: "748730f3da6a7ecd962a9327f4ade611"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940606_112_126_1
+    issued: 1994-06-06
+    page: 14
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Gruva stadion
+    attendance: 100
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 11, type: goal, team: away, player: Bjarte Skuseth }
+      - { minute: 87, type: goal, team: home, player: Odd Inge Olsen }
+      - { type: yellow_card, team: away, player: Bjarte Skuseth }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    note: Referatet sier at AaFK var nær seier «lørdag».
+  - matchId: 1994-06-12-aalesunds-fk-kolstad-fotball
+    issueId: "b7ce162efbe6deb5ccb20976d45cd9aa"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940613_112_133_1
+    issued: 1994-06-13
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 482
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 41, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 59, type: goal, team: away, player: Torbjørn Lie }
+      - { minute: 69, type: goal, team: home, player: Terje Halvorsen }
+      - { type: yellow_card, team: away, player: Vegard Olsen }
+      - { type: yellow_card, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+    note: Referatet sier «i går» i mandagsavisa.
+  - matchId: 1994-06-18-rosenborg-2-aalesunds-fk
+    issueId: "96ad0d75ff9f0c90214ce1f5415082ce"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940620_112_138_1
+    issued: 1994-06-20
+    page: 18
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ranheim grusbane
+    attendance: 50
+    referee: Harald Hansen
+    refereeClub: Bodø/Glimt
+    events:
+      - { minute: 4, type: goal, team: home, player: Steffen Iversen }
+      - { minute: 83, type: goal, team: home, player: Steffen Iversen }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: home, player: Kenneth Hopmo }
+      - { type: yellow_card, team: home, player: Ronny Støbakk }
+      - { type: yellow_card, team: home, player: Stian Tømmerdal }
+      - { type: yellow_card, team: away, player: Terje Halvorsen }
+      - { type: red_card, team: away, player: Kristian Klausen }
+    note: >-
+      Kampen ble flyttet fra gressbanen til grusbanen på Ranheim like før avspark, ifølge
+      referatet. Kristian Klausens røde kort står uten minutt. Referatet sier «lørdag».
+  - matchId: 1994-06-26-aalesunds-fk-volda
+    issueId: "ba23ef4c34e7137fdc21b9daec5c6111"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940627_112_144_1
+    issued: 1994-06-27
+    page: 17
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 444
+    referee: Roe Vidar Lie
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 21, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 27, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 60, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 62, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 73, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 76, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 78, type: goal, team: home, player: Erling Ytterland }
+    note: >-
+      Boksen sier «Ingen kort». Referatet sier at Terje Halvorsen brente to straffespark, uten
+      minutt. Referatet sier «i går» i mandagsavisa.
+  - matchId: 1994-07-03-sunndal-aalesunds-fk
+    issueId: "1bc2e1fd3e84aec8a2870a90749d49be"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940704_112_150_1
+    issued: 1994-07-04
+    page: 17
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sande stadion
+    referee: Roe Vidar Lien
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 34, type: penalty_goal, team: away, player: Bjarte Skuseth }
+      - { minute: 51, type: penalty_goal, team: away, player: Bjarte Skuseth }
+      - { minute: 58, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 67, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 90, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Kai Birger Myrold }
+    note: >-
+      Boksen gir ikke tilskuertall. Ingressen sier «søndag kveld». Boksen fra Volda 26. juni
+      skriver dommeren «Roe Vidar Lie».
+  - matchId: 1994-07-10-aalesunds-fk-floro
+    issueId: "2a12507dfe3bad54f20429c0f5c38e94"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940711_112_156_1
+    issued: 1994-07-11
+    page: 15
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 450
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 12, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 35, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 48, type: goal, team: home, player: Brian Strømsholm }
+      - { minute: 60, type: goal, team: away, player: Halvor Lidal }
+      - { minute: 63, type: goal, team: home, player: Jan Ove Lange }
+      - { minute: 65, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: Dag Rune Nygård }
+    note: Referatet sier «I går» i mandagsavisa.
+  - matchId: 1994-07-17-clausenengen-aalesunds-fk
+    issueId: "a4738e3be08ad691d66776288cf046b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940718_112_162_1
+    issued: 1994-07-18
+    page: 15
+    printed: { home: 0, away: 7 }
+    halfTime: { home: 0, away: 2 }
+    venue: Atlanten stadion
+    attendance: 200
+    referee: Stig Rune Krokdal
+    refereeClub: Melhus
+    events:
+      - { minute: 1, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 19, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 55, type: penalty_goal, team: away, player: Bjarte Skuseth }
+      - { minute: 60, type: goal, team: away, player: Jan Ove Lange }
+      - { minute: 65, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 66, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 75, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Heiki Bakken }
+      - { type: yellow_card, team: home, player: Ludvik Lien }
+      - { type: yellow_card, team: home, player: Christian Michelsen }
+      - { type: yellow_card, team: home, player: Jan Trygve Pedersen }
+      - { type: red_card, team: home, player: Heiki Bakken }
+    note: >-
+      Heiki Bakken står med både gult og rødt kort, uten at boksen sier om det røde kom etter to
+      gule. Referatet sier «Gårsdagens oppgjør» i mandagsavisa.
+  - matchId: 1994-07-23-aalesunds-fk-byasen
+    issueId: "24d0f4aec755de99e9ac007132f4824c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940723_112_167_1
+    issued: 1994-07-23
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 725
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 19, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 54, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 72, type: goal, team: away, player: Arve Svorkmo }
+      - { type: yellow_card, team: home, player: Brian Strømsholm }
+      - { type: yellow_card, team: home, player: Bjarte Skuseth }
+      - { type: yellow_card, team: away, player: Jørn Stave }
+      - { type: yellow_card, team: away, player: Dag Sørum }
+    note: >-
+      Referatet står i lørdagsavisa 23. juli og kaller kampen «gårsdagens toppoppgjør», altså
+      fredag 22. juli. Arkivet har 23. juli. Mandagsavisa 25. juli har bare resultatet.
+  - matchId: 1994-08-14-langevag-aalesunds-fk
+    issueId: "aa8af99b787b886d719efcc48930b0a0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940815_112_186_1
+    issued: 1994-08-15
+    page: 15
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Langevåg stadion
+    attendance: 1291
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 22, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 57, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 83, type: goal, team: home, player: Stian Bjørdal }
+      - { type: yellow_card, team: home, player: Kenneth Ove Sunde }
+      - { type: yellow_card, team: home, player: Pål Stadsnes }
+      - { type: yellow_card, team: home, player: Svein Arne Sunde }
+      - { type: yellow_card, team: home, player: Stig Vindenes }
+    note: >-
+      Referatet har ikke noe dagsord. Forsida nevner kampen under en Hødd-kamp «i går», men uten
+      dagsord for denne kampen, så datoen fra RSSSF er ikke kontrollert mot avisa.
+  - matchId: 1994-08-21-aalesunds-fk-orsta
+    issueId: "ea9836a4952d1c487ebab09fe08119d9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940822_112_192_1
+    issued: 1994-08-22
+    page: 13
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 797
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 13, type: goal, team: away, player: Frode Tømmerbakk }
+      - { minute: 41, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 48, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 53, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 76, type: goal, team: away, player: Frode Tømmerbakk }
+      - { minute: 80, type: goal, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Tore Brekke Halse }
+      - { type: yellow_card, team: away, player: Frode Tømmerbakk }
+    note: Bildeteksten sier «i går» i mandagsavisa, så kampen ble spilt søndag 21. august.
+  - matchId: 1994-08-27-orkdal-aalesunds-fk
+    issueId: "5bad2deefdfd4fb0da3ad2a20ca9fd20"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940829_112_198_1
+    issued: 1994-08-29
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Fannremsmoen stadion
+    attendance: 150
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 23, type: goal, team: home, player: Jon Birger Ustad }
+      - { minute: 37, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 89, type: goal, team: away, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Brage Meistad }
+    note: Ingressen sier «på lørdag» i mandagsavisa, så kampen ble spilt lørdag 27. august.
+  - matchId: 1994-09-04-aalesunds-fk-melhus
+    issueId: "e03f17a7e872006a998086f77b10110b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940905_112_204_1
+    issued: 1994-09-05
+    page: 15
+    printed: { home: 7, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 745
+    referee: Per Worren
+    refereeClub: Bergsøy
+    events:
+      - { minute: 16, type: goal, team: away, player: Stig Enlid }
+      - { minute: 40, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { minute: 43, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 61, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 63, type: goal, team: home, player: Rune Sunde }
+      - { minute: 81, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 88, type: goal, team: away, player: Bård Ove Øien }
+      - { minute: 90, stoppage: 1, printedMinute: "90+1", type: goal, team: home, player: Erling Ytterland }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Kai Birger Myrold }
+      - { type: yellow_card, team: away, player: Tore Hansen }
+    note: Referatet sier «i går» i mandagsavisa, så kampen ble spilt søndag 4. september.
+  - matchId: 1994-09-10-kolstad-fotball-aalesunds-fk
+    issueId: "8a00ba623d2814db5f03665c5b4bc613"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940912_112_210_1
+    issued: 1994-09-12
+    page: 18
+    printed: { home: 3, away: 6 }
+    halfTime: { home: 1, away: 2 }
+    venue: Heimdal gressbane
+    referee: Bjarne Hansen
+    refereeClub: Spillum
+    events:
+      - { minute: 4, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 16, type: goal, team: home, player: Nils Brå }
+      - { minute: 39, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 54, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 61, type: own_goal, team: away }
+      - { minute: 69, type: goal, team: home, player: Øyvind Lein }
+      - { minute: 73, type: goal, team: home, player: Cato Sundberg }
+      - { minute: 81, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 87, type: penalty_goal, team: away, player: Erling Ytterland }
+    note: >-
+      Boksen gir ikke tilskuertall, og sier «Ingen kort». Selvmålet i 61. minutt står uten navn.
+      Referatet har ikke noe dagsord, så datoen fra RSSSF er ikke kontrollert mot avisa.
+  - matchId: 1994-09-17-aalesunds-fk-rosenborg-2
+    issueId: "1cbff99c80ff26019478f39c120c0e15"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940919_112_216_1
+    issued: 1994-09-19
+    page: 19
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 594
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 21, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 29, type: goal, team: home, player: Jan Erik Halkjelsvik }
+      - { minute: 48, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 57, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Jon Olav Hjelde }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+    note: Referatet sier «lørdag» i mandagsavisa, så kampen ble spilt lørdag 17. september.
+  - matchId: 1994-09-24-volda-aalesunds-fk
+    issueId: "921d38361cc63bf755058fad23c18714"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940926_112_222_1
+    issued: 1994-09-26
+    page: 15
+    printed: { home: 1, away: 12 }
+    halfTime: { home: 1, away: 4 }
+    venue: Volda stadion
+    attendance: 80
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 5, type: goal, team: home, player: Vidar Egset }
+      - { minute: 10, type: own_goal, team: away }
+      - { minute: 30, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 40, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 45, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 50, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 53, type: goal, team: away, player: Rune Sunde }
+      - { minute: 65, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 66, type: goal, team: away, player: Rune Sunde }
+      - { minute: 67, type: goal, team: away, player: Rune Sunde }
+      - { minute: 69, type: goal, team: away, player: Erling Ytterland }
+      - { type: goal, team: away, player: Kristian Klausen }
+      - { type: goal, team: away, player: Kai Birger Myrold }
+    note: >-
+      Boksen gir ikke minutt for 1-11 og 1-12, bare at de kom etter 1-10 i 69. minutt, og ingen
+      kort. Selvmålet i 10. minutt står uten navn. Referatet sier «Lørdag» i mandagsavisa.
+  - matchId: 1994-10-01-aalesunds-fk-sunndal
+    issueId: "b9a97c589e007a5f2005d41ba3356bf2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19941003_112_228_1
+    issued: 1994-10-03
+    page: 15
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 4, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 368
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 4, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 13, type: goal, team: home, player: Rune Sunde }
+      - { minute: 21, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 27, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 69, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 84, type: goal, team: home, player: Christian Busæt }
+      - { type: yellow_card, team: away, player: Geir Bråthen }
+      - { type: yellow_card, team: away, player: Øyvind Bråthen }
+    note: >-
+      Referatet gir ikke dag for kampen. En annonse i lørdagsavisa 1. oktober (utgave
+      930a1e3c4eea84de51dc73c1c2623a3c, side 10) sier at kampen går på Kråmyra «i dag lørdag» kl. 15.

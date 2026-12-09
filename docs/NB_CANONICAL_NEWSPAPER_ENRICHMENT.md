@@ -132,6 +132,14 @@ spillerbørsen og motstanderens i boksen:
 - 1989: boksen heter «kampfakta» fra juni, men innholdet er som i 1988.
 - 1990: boksen heter «kampfakta» hele året og er som i 1989. En boks der laget mangler et
   navn, føres uten lag.
+- 1994: boksen heter «fakta» og står ved referatet. Den gir divisjon, resultat med pause,
+  bane, tilskuere, målrekka med stilling og minutt, dommer med klubb og gule kort, men ikke
+  laguttak. Tallet etter dommerens klubb og «Stjerner AaFK» er vurderinger og føres ikke.
+  Avisa har ingen spillerbørs for AaFK, og resultatspalten på sportssidene gir bare
+  resultater og tabeller. Dagsordet står i ingressen, i bildeteksten eller i referatet, ikke
+  i boksen. Boksene fra Ørsta er på nynorsk. I NM gir boksen sluttresultatet etter
+  ekstraomgangene, og målrekka viser med minutt over 90 hvordan målene fordelte seg. Et mål
+  uten minutt («1–11 Klausen») gjør at hendelsene ikke føres.
 - En boks som strider mot seg selv, for eksempel en spillerbørs uten en av målscorerne,
   gir ikke laguttak. Det står i lesingens `note`.
 - Et innbytte i tilleggstid («92. min.») føres uten minutt, fordi lesingen ikke har
@@ -160,7 +168,7 @@ fulgte 2001 (33 kamper) og 2002 (34 av 36) i 1. divisjon og NM, 2003 (alle 31 ka
 i Tippeligaen og NM og 2004 (alle 33 kamper) i 1. divisjon og NM. 2005 og 2007 er lest
 med alle 30 kamper i Tippeligaen og NM, 2006 med alle 34 i 1. divisjon og NM, 2008 med alle
 32 kamper i Tippeligaen, NM og kvalifiseringen mot Sogndal, og 2009 med alle 37 i Tippeligaen
-og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. Fra 1984 har arkivet bare de fire NM-kampene, og alle er lest. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. Fra 1988 har arkivet bare de to NM-kampene, og begge er lest. 1989 er lest med alle 22 kampene i 2. divisjon, og 1990 med 25 av 26 kamper i 2. divisjon og NM. For Velledalen/Ringen–AaFK
+og NM. Fra tiden før 2000 er 1982 lest, med 20 av 24 kamper i 2. divisjon og NM, og 1983 med alle 24 i 2. divisjon og NM. Nivå 2 het 2. divisjon fram til 1990. Fra 1984 har arkivet bare de fire NM-kampene, og alle er lest. 1985 er lest med alle 22 kampene i 2. divisjon, 1986 med 21 av 22 og 1987 med alle 22. Fra 1988 har arkivet bare de to NM-kampene, og begge er lest. 1989 er lest med alle 22 kampene i 2. divisjon, og 1990 med 25 av 26 kamper i 2. divisjon og NM. 1994 er lest med alle 24 kampene i 2. divisjon, som da var nivå 3, og NM. For Velledalen/Ringen–AaFK
 i NM og Åsane–AaFK i 2002 er det ikke funnet noen utgave med referat. Ekstraomganger og
 straffesparkkonkurranse leses av boksen, men fylles ikke av kommandoen. Et avvik der,
 som AaFK–Tromsø i NM 2002, meldes og rettes for hånd. Avvikene og det som gjenstår, står i
