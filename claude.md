@@ -13,7 +13,8 @@ When tasked with modifying data or code, you MUST adhere to the following workfl
 2. **Rebuild the database**: Always run `pnpm db:build` (or `AAFK_DATA_DIR=fixtures/data pnpm db:build` when running tests).
 3. **Validate Data**: Run `pnpm validate` to check the integrity of the data against the schema.
 4. **Test & Lint**: Run `pnpm typecheck`, `pnpm lint`, and `pnpm test`. Do not submit PRs if tests fail.
-5. **Update Documentation**:
+5. **Write a line for «Nytt i arkivet»**: If the PR changes archive content (`data/seasons`, `data/standings`, `data/people`, `data/clubs`, `data/venues`, `data/sources`, `data/observations`, `data/competitions` or `data/organization`), add one new file in `apps/web/content/nytt/` named `ÅÅÅÅ-MM-DD-<tema>.yaml` with one short Norwegian sentence describing what was added or corrected. Follow the style in `apps/web/content/nytt/README.md` exactly (what is new first, then the verb, then the source; digits for counts; no internal words). Add `pr: <number>` once the PR exists. CI fails a content PR without it.
+6. **Update Documentation**:
    - If you change the data model (`packages/schema`), you MUST update `packages/db/src/schema.sql`, `packages/db/src/build.ts`, and `packages/query/src/dataset.ts`. If `dataset.ts` is not updated, a test will intentionally fail because the LLM prompt must perfectly match the SQL views.
    - If you make structural or data model changes, you MUST update `docs/ARKITEKTUR.md` and/or `docs/DATAMODELL.md` to perfectly match the new reality.
    - If you import new data (e.g. adding matches, seasons, or sources), you MUST manually update the statistics and facts in:
@@ -35,6 +36,7 @@ When tasked with modifying data or code, you MUST adhere to the following workfl
 ## Verification Checklist
 Before completing a task, check:
 - [ ] Did I run `pnpm validate`?
+- [ ] If I changed archive content, did I add a line in `apps/web/content/nytt/`?
 - [ ] Are all test commands passing?
 - [ ] If I changed the database schema, did I update all 4 places (schema, db views, build script, dataset.ts)?
 - [ ] Is my commit message in Norwegian imperative?

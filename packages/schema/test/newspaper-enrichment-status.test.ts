@@ -261,17 +261,19 @@ describe("newspaper enrichment status", () => {
     // sunnmorsposten-1961.yaml og har fått sin egen gjennomgang. De hører heller ikke til låsen.
     // Det samme gjelder de fem kampene fra 1955 i sunnmorsposten-1955.yaml. Tre av dem erstatter
     // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
+    // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte.
     const lestILesefil = new Set([
       "1961-04-28-aalesunds-fk-herd", "1961-05-07-kfk-aalesunds-fk", "1961-06-04-hodd-aalesunds-fk",
       "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
       "1955-05-15-rollon-aalesunds-fk", "1955-05-19-aalesunds-fk-fk-sykkylven", "1955-08-20-langevag-aalesunds-fk",
       "1955-08-28-hodd-aalesunds-fk", "1955-11-06-aalesunds-fk-aksla",
+      "1956-08-03-aalesunds-fk-rollon", "1956-08-26-hodd-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(47).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(10).fill("complete"));
+      .toEqual(Array(12).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
     const scaled = inRange.filter((entry) =>
