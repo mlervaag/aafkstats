@@ -345,7 +345,9 @@ Endrer pull requesten det arkivet inneholder, altså kamper, tabeller, personer,
 kilder eller organisasjon, skal den også legge til én linje for
 [Nytt i arkivet](https://aafkarkivet.no/nytt): en ny fil i `apps/web/content/nytt/`. Linja er
 skrevet for supportere, ikke for den som vurderer koden, og stilen står i
-[README-en der](apps/web/content/nytt/README.md). CI stopper en innholdsendring uten linje.
+[README-en der](apps/web/content/nytt/README.md). Når PR-en er opprettet, legges nummeret
+inn som `pr:` i fila. CI stopper en innholdsendring uten linje, og en linje uten nummeret på
+PR-en.
 
 Deltakelse i prosjektet skjer under [Code of Conduct](CODE_OF_CONDUCT.md).
 Sikkerhetsproblemer meldes etter [SECURITY.md](SECURITY.md), ikke som en vanlig issue.
