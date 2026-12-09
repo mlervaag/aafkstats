@@ -19,7 +19,26 @@ venueId: strommen-stadion
 neutralVenue: false
 attendance: 294
 referee: Arild Torp
-events: []
+events:
+  - type: goal
+    team: home
+    player: Tore Kallstad
+  - type: goal
+    team: home
+    player: Espen Hoff
+  - type: goal
+    team: home
+    player: Tom Selmer
+  - minute: 46
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Jon Harjo
+  - minute: 77
+    type: substitution
+    team: away
+    player: Terje Johnsen
+    playerOff: Dag Petter Breivik
 lineups:
   away:
     starters:
@@ -70,6 +89,12 @@ providers:
     fields:
       - venueId
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-06-24, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d45bd3aaffddb196bc1be61d91f13687?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 1991-06-24, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910624-d45bd3aaffddb196bc1be61d91f13687

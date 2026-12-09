@@ -18658,6 +18658,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 2
     newHistoricalObservations: 0
@@ -18741,8 +18742,9 @@ entries:
       - away.halfTimeScore
       - venueId
       - lineups.away
+      - events
     newPlayers: 13
-    newEvents: 0
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -19368,6 +19370,7 @@ entries:
       - events
       - lineups.away
       - externalReports
+      - venueId
     newPlayers: 12
     newEvents: 1
     newHistoricalObservations: 0
@@ -19576,6 +19579,7 @@ entries:
       - referee
       - events
       - externalReports
+      - venueId
     newPlayers: 0
     newEvents: 1
     newHistoricalObservations: 0
@@ -19788,6 +19792,7 @@ entries:
       - referee
       - events
       - lineups.away
+      - venueId
     newPlayers: 13
     newEvents: 3
     newHistoricalObservations: 0
@@ -20342,44 +20347,52 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1992-10-05, side 15, bekrefter Aalesunds FK–Os 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-02-aalesunds-fk-hodd
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 74e58a6f0643ee8f391288814168c6e7
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930503_111_99_1
-        url: https://www.nb.no/items/74e58a6f0643ee8f391288814168c6e7?page=0
+        url: https://www.nb.no/items/74e58a6f0643ee8f391288814168c6e7?page=16
         issued: 1993-05-03
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a411
-          - fixture_list
+        genres:
           - match_report
-          - unknown
     issueId: 74e58a6f0643ee8f391288814168c6e7
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930503_111_99_1
-    url: https://www.nb.no/items/74e58a6f0643ee8f391288814168c6e7?page=0
+    url: https://www.nb.no/items/74e58a6f0643ee8f391288814168c6e7?page=16
     issued: 1993-05-03
-    page: "1"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a411
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    newPlayers: 25
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-05-03, side 17, bekrefter Aalesunds FK–Hødd 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-09-bryne-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -20388,54 +20401,83 @@ entries:
         url: https://www.nb.no/items/6621571165b677adeb3f1e3270528cfe?page=16
         issued: 1993-05-10
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a412
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - unknown
     issueId: 6621571165b677adeb3f1e3270528cfe
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930510_111_105_1
     url: https://www.nb.no/items/6621571165b677adeb3f1e3270528cfe?page=16
     issued: 1993-05-10
     page: "17"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a412
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 9
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-05-10, side 17, bekrefter Bryne–Aalesunds FK 7–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-12-aalesunds-fk-kfk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 202e780938f381547b91daf5991a2ba0
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930513_111_108_1
+        url: https://www.nb.no/items/202e780938f381547b91daf5991a2ba0?page=20
+        issued: 1993-05-13
+        page: "21"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 202e780938f381547b91daf5991a2ba0
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930513_111_108_1
+    url: https://www.nb.no/items/202e780938f381547b91daf5991a2ba0?page=20
+    issued: 1993-05-13
+    page: "21"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1993-05-13, side 21, bekrefter Aalesunds FK–Kristiansund Fotballklubb 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-16-aalesunds-fk-asane
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 2be40bf7d4756b067bca7e014faa5eef
@@ -20443,114 +20485,120 @@ entries:
         url: https://www.nb.no/items/2be40bf7d4756b067bca7e014faa5eef?page=17
         issued: 1993-05-18
         page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a413
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - results_board
-          - standings
     issueId: 2be40bf7d4756b067bca7e014faa5eef
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930518_111_111_1
     url: https://www.nb.no/items/2be40bf7d4756b067bca7e014faa5eef?page=17
     issued: 1993-05-18
     page: "18"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a413
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 0-4
-      newspaper: 8-0
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1993-05-18, side 18, bekrefter Aalesunds FK–Åsane 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-23-moss-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: a690d3c0d6353d7645feaf2375ba4042
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930524_111_115_1
-        url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=19
+        url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=14
         issued: 1993-05-24
-        page: "20"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a414
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
-          - results_board
     issueId: a690d3c0d6353d7645feaf2375ba4042
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930524_111_115_1
-    url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=19
+    url: https://www.nb.no/items/a690d3c0d6353d7645feaf2375ba4042?page=14
     issued: 1993-05-24
-    page: "20"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a414
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-05-24, side 15, bekrefter Moss FK–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-26-volda-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: b8a12b3a8407c5219b0fa7900031dea9
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930527_111_118_1
-        url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=0
+        url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=20
         issued: 1993-05-27
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "21"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a415
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: b8a12b3a8407c5219b0fa7900031dea9
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930527_111_118_1
-    url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=0
+    url: https://www.nb.no/items/b8a12b3a8407c5219b0fa7900031dea9?page=20
     issued: 1993-05-27
-    page: "1"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a415
-    fieldsAdded: []
+    page: "21"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-05-27, side 21, bekrefter Volda–Aalesunds FK 2–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-05-31-aalesunds-fk-djerv-1919
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 0600271df108d390f14abc15b997ba1b
@@ -20558,38 +20606,41 @@ entries:
         url: https://www.nb.no/items/0600271df108d390f14abc15b997ba1b?page=18
         issued: 1993-06-01
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a416
-          - result_note
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
+          - match_report
     issueId: 0600271df108d390f14abc15b997ba1b
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930601_111_121_1
     url: https://www.nb.no/items/0600271df108d390f14abc15b997ba1b?page=18
     issued: 1993-06-01
     page: "19"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a416
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-06-01, side 19, bekrefter Aalesunds FK–Djerv 1919 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-06-12-fana-aalesunds-fk
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: cfa32762790768d85fc5ea14c837c30b
@@ -20597,39 +20648,40 @@ entries:
         url: https://www.nb.no/items/cfa32762790768d85fc5ea14c837c30b?page=17
         issued: 1993-06-14
         page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a417
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
     issueId: cfa32762790768d85fc5ea14c837c30b
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930614_111_132_1
     url: https://www.nb.no/items/cfa32762790768d85fc5ea14c837c30b?page=17
     issued: 1993-06-14
     page: "18"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a417
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 4-2
-      newspaper: 2-1
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1993-06-14, side 18, bekrefter Fana–Aalesunds FK 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-06-16-sogndal-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: fb237351e298b4ae7a7c437ceb060673
@@ -20637,199 +20689,249 @@ entries:
         url: https://www.nb.no/items/fb237351e298b4ae7a7c437ceb060673?page=19
         issued: 1993-06-17
         page: "20"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a418
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - standings
     issueId: fb237351e298b4ae7a7c437ceb060673
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930617_111_135_1
     url: https://www.nb.no/items/fb237351e298b4ae7a7c437ceb060673?page=19
     issued: 1993-06-17
     page: "20"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a418
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-06-17, side 20, bekrefter Sogndal–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-06-20-aalesunds-fk-drobak-frogn
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: e2f7d0a08b940cd93374d6738b518444
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930621_111_138_1
-        url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=19
+        url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=14
         issued: 1993-06-21
-        page: "20"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a419
-          - fixture_list
+        genres:
           - match_report
-          - unknown
-          - standings
-          - results_board
     issueId: e2f7d0a08b940cd93374d6738b518444
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930621_111_138_1
-    url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=19
+    url: https://www.nb.no/items/e2f7d0a08b940cd93374d6738b518444?page=14
     issued: 1993-06-21
-    page: "20"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a419
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-06-21, side 15, bekrefter Aalesunds FK–Drøbak/Frogn 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-06-22-aalesunds-fk-valerenga
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: a79e8a0b8aef957e324c4148fdb9b2df
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930624_111_141_1
-        url: https://www.nb.no/items/a79e8a0b8aef957e324c4148fdb9b2df?page=16
-        issued: 1993-06-24
-        page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: a2354b728da0001b99102c8f22518adb
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930623_111_140_1
+        url: https://www.nb.no/items/a2354b728da0001b99102c8f22518adb?page=19
+        issued: 1993-06-23
+        page: "20"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a420
-          - results_board
-          - fixture_list
-    issueId: a79e8a0b8aef957e324c4148fdb9b2df
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930624_111_141_1
-    url: https://www.nb.no/items/a79e8a0b8aef957e324c4148fdb9b2df?page=16
-    issued: 1993-06-24
-    page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a420
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+        genres:
+          - match_report
+    issueId: a2354b728da0001b99102c8f22518adb
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930623_111_140_1
+    url: https://www.nb.no/items/a2354b728da0001b99102c8f22518adb?page=19
+    issued: 1993-06-23
+    page: "20"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-06-23, side 20, bekrefter Aalesunds FK–Vålerenga 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-06-27-baerum-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 4f587cef7b0ef59314f1732c5fb5ceec
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930629_111_145_1
-        url: https://www.nb.no/items/4f587cef7b0ef59314f1732c5fb5ceec?page=15
-        issued: 1993-06-29
-        page: "16"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: f860a6eae81065dd7674dcbb089bbbb4
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930628_111_144_1
+        url: https://www.nb.no/items/f860a6eae81065dd7674dcbb089bbbb4?page=14
+        issued: 1993-06-28
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a421
-          - fixture_list
+        genres:
           - match_report
-          - unknown
-    issueId: 4f587cef7b0ef59314f1732c5fb5ceec
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930629_111_145_1
-    url: https://www.nb.no/items/4f587cef7b0ef59314f1732c5fb5ceec?page=15
-    issued: 1993-06-29
-    page: "16"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a421
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: f860a6eae81065dd7674dcbb089bbbb4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930628_111_144_1
+    url: https://www.nb.no/items/f860a6eae81065dd7674dcbb089bbbb4?page=14
+    issued: 1993-06-28
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-06-28, side 15, bekrefter Bærum–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-07-11-aalesunds-fk-vard-haugesund
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
-    newHistoricalObservations: 0
-    falsePositive: false
-    differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1993-07-18-ski-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 719da68f3db36dd31210702866269e1c
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930720_111_163_1
-        url: https://www.nb.no/items/719da68f3db36dd31210702866269e1c?page=17
-        issued: 1993-07-20
-        page: "18"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: eab9c0bac2d3ce6faeec28a0c88d5b7c
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930712_111_156_1
+        url: https://www.nb.no/items/eab9c0bac2d3ce6faeec28a0c88d5b7c?page=14
+        issued: 1993-07-12
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a422
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - standings
-    issueId: 719da68f3db36dd31210702866269e1c
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930720_111_163_1
-    url: https://www.nb.no/items/719da68f3db36dd31210702866269e1c?page=17
-    issued: 1993-07-20
-    page: "18"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a422
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    issueId: eab9c0bac2d3ce6faeec28a0c88d5b7c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930712_111_156_1
+    url: https://www.nb.no/items/eab9c0bac2d3ce6faeec28a0c88d5b7c?page=14
+    issued: 1993-07-12
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-07-12, side 15, bekrefter Aalesunds FK–Vard Haugesund 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1993-07-18-ski-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: f649734b3467c26e425b8164dc335c7c
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930719_111_162_1
+        url: https://www.nb.no/items/f649734b3467c26e425b8164dc335c7c?page=12
+        issued: 1993-07-19
+        page: "13"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: f649734b3467c26e425b8164dc335c7c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930719_111_162_1
+    url: https://www.nb.no/items/f649734b3467c26e425b8164dc335c7c?page=12
+    issued: 1993-07-19
+    page: "13"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1993-07-19, side 13, bekrefter Ski–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-07-25-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -20838,38 +20940,42 @@ entries:
         url: https://www.nb.no/items/1267a3b9f200659fe649f910b3a918a4?page=14
         issued: 1993-07-26
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a423
-          - unknown
-          - results_board
+        genres:
           - match_report
-          - fixture_list
     issueId: 1267a3b9f200659fe649f910b3a918a4
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930726_111_168_1
     url: https://www.nb.no/items/1267a3b9f200659fe649f910b3a918a4?page=14
     issued: 1993-07-26
     page: "15"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a423
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+    newPlayers: 26
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-07-26, side 15, bekrefter Hødd–Aalesunds FK 3–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-08-01-aalesunds-fk-bryne
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 58ddb4af6f0a3e1e737fd679d9e57e04
@@ -20877,36 +20983,38 @@ entries:
         url: https://www.nb.no/items/58ddb4af6f0a3e1e737fd679d9e57e04?page=12
         issued: 1993-08-02
         page: "13"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a424
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 58ddb4af6f0a3e1e737fd679d9e57e04
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930802_111_174_1
     url: https://www.nb.no/items/58ddb4af6f0a3e1e737fd679d9e57e04?page=12
     issued: 1993-08-02
     page: "13"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a424
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - venueId
-    newPlayers: 0
-    newEvents: 0
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-08-02, side 13, bekrefter Aalesunds FK–Bryne 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-08-07-asane-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -20915,36 +21023,41 @@ entries:
         url: https://www.nb.no/items/3f0ee19cda7a43eb1ceee72d4d197a1e?page=14
         issued: 1993-08-09
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a425
-          - fixture_list
+        genres:
           - match_report
-          - results_board
-          - unknown
     issueId: 3f0ee19cda7a43eb1ceee72d4d197a1e
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930809_111_180_1
     url: https://www.nb.no/items/3f0ee19cda7a43eb1ceee72d4d197a1e?page=14
     issued: 1993-08-09
     page: "15"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a425
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - venueId
+    newPlayers: 13
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-08-09, side 15, bekrefter Åsane–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-08-15-aalesunds-fk-moss
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 069793f74a922ad0768a96a8462528d1
@@ -20952,40 +21065,39 @@ entries:
         url: https://www.nb.no/items/069793f74a922ad0768a96a8462528d1?page=14
         issued: 1993-08-16
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a426
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: 069793f74a922ad0768a96a8462528d1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930816_111_186_1
     url: https://www.nb.no/items/069793f74a922ad0768a96a8462528d1?page=14
     issued: 1993-08-16
     page: "15"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a426
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
+      - lineups.home
+    newPlayers: 12
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-08-16, side 15, bekrefter Aalesunds FK–Moss FK 2–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-08-22-djerv-1919-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 4f112ec1b350d16b068db3c478bd1437
@@ -20993,36 +21105,38 @@ entries:
         url: https://www.nb.no/items/4f112ec1b350d16b068db3c478bd1437?page=16
         issued: 1993-08-23
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a427
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - standings
-          - unknown
     issueId: 4f112ec1b350d16b068db3c478bd1437
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930823_111_192_1
     url: https://www.nb.no/items/4f112ec1b350d16b068db3c478bd1437?page=16
     issued: 1993-08-23
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a427
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-08-23, side 17, bekrefter Djerv 1919–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-08-29-aalesunds-fk-sogndal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -21031,37 +21145,40 @@ entries:
         url: https://www.nb.no/items/38452a431b44c9901eceb1bc0612edcc?page=16
         issued: 1993-08-30
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a428
+        genres:
           - match_report
-          - fixture_list
-          - results_board
     issueId: 38452a431b44c9901eceb1bc0612edcc
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930830_111_198_1
     url: https://www.nb.no/items/38452a431b44c9901eceb1bc0612edcc?page=16
     issued: 1993-08-30
     page: "17"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a428
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-    newPlayers: 0
-    newEvents: 0
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-08-30, side 17, bekrefter Aalesunds FK–Sogndal 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-09-05-aalesunds-fk-fana
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -21070,36 +21187,41 @@ entries:
         url: https://www.nb.no/items/194344591adc6281c73f87716b7ccabc?page=14
         issued: 1993-09-06
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a429
-          - fixture_list
-          - results_board
+        genres:
           - match_report
-          - standings
-          - unknown
     issueId: 194344591adc6281c73f87716b7ccabc
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930906_111_204_1
     url: https://www.nb.no/items/194344591adc6281c73f87716b7ccabc?page=14
     issued: 1993-09-06
     page: "15"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a429
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-09-06, side 15, bekrefter Aalesunds FK–Fana 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-09-12-drobak-frogn-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -21108,36 +21230,40 @@ entries:
         url: https://www.nb.no/items/bc765cbe1d042fef8879d727fdccec01?page=14
         issued: 1993-09-13
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a430
+        genres:
           - match_report
-          - unknown
-          - fixture_list
-          - standings
     issueId: bc765cbe1d042fef8879d727fdccec01
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930913_111_210_1
     url: https://www.nb.no/items/bc765cbe1d042fef8879d727fdccec01?page=14
     issued: 1993-09-13
     page: "15"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a430
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 10
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-09-13, side 15, bekrefter Drøbak/Frogn–Aalesunds FK 6–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-09-19-aalesunds-fk-baerum
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: c052754ef1d84adc0b6d4c4f2cefdd95
@@ -21145,56 +21271,84 @@ entries:
         url: https://www.nb.no/items/c052754ef1d84adc0b6d4c4f2cefdd95?page=14
         issued: 1993-09-20
         page: "15"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a431
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
-          - standings
     issueId: c052754ef1d84adc0b6d4c4f2cefdd95
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930920_111_216_1
     url: https://www.nb.no/items/c052754ef1d84adc0b6d4c4f2cefdd95?page=14
     issued: 1993-09-20
     page: "15"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a431
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
-    newPlayers: 0
-    newEvents: 0
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    newPlayers: 12
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-09-20, side 15, bekrefter Aalesunds FK–Bærum 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-09-26-vard-haugesund-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: f2489b86e7cc46d096bf74c2fe73d12e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930927_111_222_1
+        url: https://www.nb.no/items/f2489b86e7cc46d096bf74c2fe73d12e?page=15
+        issued: 1993-09-27
+        page: "16"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: f2489b86e7cc46d096bf74c2fe73d12e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930927_111_222_1
+    url: https://www.nb.no/items/f2489b86e7cc46d096bf74c2fe73d12e?page=15
+    issued: 1993-09-27
+    page: "16"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 11
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1993-09-27, side 16, bekrefter Vard Haugesund–Aalesunds FK 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1993-10-03-aalesunds-fk-ski
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: b101d7e81b2535f5baf22aeb30d91d01
@@ -21202,29 +21356,37 @@ entries:
         url: https://www.nb.no/items/b101d7e81b2535f5baf22aeb30d91d01?page=15
         issued: 1993-10-04
         page: "16"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a432
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
+          - match_report
     issueId: b101d7e81b2535f5baf22aeb30d91d01
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19931004_111_228_1
     url: https://www.nb.no/items/b101d7e81b2535f5baf22aeb30d91d01?page=15
     issued: 1993-10-04
     page: "16"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a432
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1993-10-04, side 16, bekrefter Aalesunds FK–Ski 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1994-04-24-floro-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile

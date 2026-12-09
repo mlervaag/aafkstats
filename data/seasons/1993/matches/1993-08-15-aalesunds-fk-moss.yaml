@@ -49,6 +49,21 @@ events:
     team: away
     player: Kjell Olofsson
 lineups:
+  home:
+    starters:
+      - Martin Davies
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Petter Hagen
+      - Bjørn Brungot
+      - Bjarte Skuseth
+      - Terje Halvorsen
+      - Erling Ytterland
+      - Arnt Vidar Fiskerstrand
+    subs:
+      - Jan Ove Lange
   away:
     starters:
       - Ronny Hvambsal
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Moss Avis 1993-08-16, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/069793f74a922ad0768a96a8462528d1?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1993-08-16, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19930816-069793f74a922ad0768a96a8462528d1
     page: "15"

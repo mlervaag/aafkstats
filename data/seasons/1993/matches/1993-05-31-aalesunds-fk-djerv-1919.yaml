@@ -15,8 +15,50 @@ away:
   clubId: djerv-1919
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 790
+referee: Per Ivar Staberg
+events:
+  - minute: 49
+    type: penalty_goal
+    team: away
+    player: Jostein Grindhaug
+  - minute: 50
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 59
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 63
+    type: substitution
+    team: home
+    player: Bjarte Skuseth
+    playerOff: Ole André Fet
+  - minute: 88
+    type: substitution
+    team: home
+    player: Roger Lervik
+    playerOff: Dag Petter Breivik
+lineups:
+  home:
+    starters:
+      - Martin Davies
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Petter Hagen
+      - Dag Petter Breivik
+      - Jan Ove Lange
+      - Ole André Fet
+      - Johnny Vattøy
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Roger Lervik
+      - Bjarte Skuseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0600271df108d390f14abc15b997ba1b?page=18
@@ -43,13 +85,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99028"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0600271df108d390f14abc15b997ba1b?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1993-06-01, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19930601-0600271df108d390f14abc15b997ba1b
     page: "19"
@@ -59,4 +103,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 790
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99028"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

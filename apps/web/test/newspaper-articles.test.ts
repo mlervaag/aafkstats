@@ -45,9 +45,11 @@ describe("Avisartikler i webarkivet", () => {
     // som manglet, fire av dem til kamper som ikke hadde noe referat fra før. Faksimilen av
     // Sunnmørsposten 1955 ga fem kamper med referat, og tre OCR-kamper med referat fra de samme
     // sidene ble fjernet. De to seriekampene fra høsten 1956 kom til med referatet i
-    // Sunnmørsposten, og Hødd-kampen også med referatet i Tidens Krav.
-    expect(articles).toHaveLength(1235);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1136);
+    // Sunnmørsposten, og Hødd-kampen også med referatet i Tidens Krav. Lesingen av 1993
+    // lenket tretten referater som manglet, sju av dem til kamper som ikke hadde noe referat
+    // fra før.
+    expect(articles).toHaveLength(1248);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1143);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
