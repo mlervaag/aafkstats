@@ -3,6 +3,7 @@ import { existsSync } from "node:fs";
 import { basename, join } from "node:path";
 import { parseArchiveYaml as parseYaml } from "../yaml.js";
 import {
+  PRESERVATION_EXCEPTIONS_ARCHIVE,
   parsePreservationExceptions,
   resolveAuthorizedExceptions,
   type AuthorizedExceptionsResult,
@@ -12,6 +13,7 @@ import { listYamlFiles, readFileFromGit, readFilesBatchFromGit } from "./git.js"
 import { ARCHIVE_DOMAIN_SPECS, type ArchivePreservationInput } from "./archive-preservation.js";
 
 export const PRESERVATION_EXCEPTIONS_PATH = "data/preservation-exceptions.yaml";
+export const PRESERVATION_EXCEPTIONS_ARCHIVE_PATH = `data/${PRESERVATION_EXCEPTIONS_ARCHIVE}`;
 
 /**
  * Leser rå YAML fra en katalog under en git-ref eller fra arbeidstreet, nøklet
@@ -108,6 +110,26 @@ export async function loadAuthorizedExceptions(
     ...resolveAuthorizedExceptions(baseExceptions, headExceptions),
     baseFileFound: baseText !== null,
   };
+}
+
+/**
+ * Alle unntakene som står i HEAD: de som venter i unntaksfila, og de brukte i arkivfila.
+ *
+ * Bare for å se bakover over et spenn der hver endring alt er slått sammen på main og
+ * godkjent der. En ny endring avgjøres aldri med denne: da gjelder bare det som sto i
+ * BASE (se loadAuthorizedExceptions).
+ */
+export async function loadExceptionsInHead(
+  headRef: string | "working-tree",
+  repoRoot: string,
+): Promise<PreservationException[]> {
+  const read = async (path: string): Promise<string | null> => {
+    if (headRef !== "working-tree") return readFileFromGit(headRef, path, repoRoot);
+    const fullPath = join(repoRoot, path);
+    return existsSync(fullPath) ? readFile(fullPath, "utf8") : null;
+  };
+  const texts = await Promise.all([PRESERVATION_EXCEPTIONS_PATH, PRESERVATION_EXCEPTIONS_ARCHIVE_PATH].map(read));
+  return texts.flatMap((text) => (text ? parsePreservationExceptions(text) : []));
 }
 
 /**

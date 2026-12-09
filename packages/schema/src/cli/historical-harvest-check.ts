@@ -11,8 +11,8 @@ import { person } from "../person.js";
 import { organizationSnapshot } from "../organization.js";
 import { historicalObservation } from "../historical-observation.js";
 import { match } from "../match.js";
-import type { PreservationException } from "../preservation-exceptions.js";
-import { loadAuthorizedExceptions } from "../historical/archive-load.js";
+import { preservationExceptionKey, type PreservationException } from "../preservation-exceptions.js";
+import { loadAuthorizedExceptions, loadExceptionsInHead } from "../historical/archive-load.js";
 import { getDefaultBaseRevision, loadYamlMap, resolveGitSha } from "../historical/git.js";
 import { harvestBatchManifest } from "../historical/harvest-manifest.js";
 import { auditHarvestBatch, type HarvestAuditReport } from "../historical/harvest-audit-engine.js";
@@ -131,18 +131,45 @@ export function formatHarvestConsoleReport(report: HarvestAuditReport): string {
 }
 
 /**
- * Unntakene batch-sjekken godtar, lest slik bevaringskontrollen leser dem: bare det som
+ * Om sjekken ser bakover fra revisjonen batchen ble høstet fra, i stedet for å avgjøre en
+ * ny endring. Det gjelder når `--base` mangler og manifestet har `baseRevision`, slik CI
+ * kjører alle batchene etter hver push til main. En PR får alltid `--base`.
+ */
+export function checksSinceHarvest(options: HarvestCheckCliOptions, baseRevision: string | undefined): boolean {
+  return options.base === undefined && Boolean(baseRevision);
+}
+
+/**
+ * Unntakene batch-sjekken godtar.
+ *
+ * For en ny endring (`--base`) leses de slik bevaringskontrollen leser dem: bare det som
  * sto i BASE, er godkjent. Leste sjekken bare HEAD, ville et unntak som endringen har
  * brukt og flyttet til arkivfila, ikke lenger gjelde, mens et unntak lagt inn i samme
  * endring ville godkjent sin egen sletting.
+ *
+ * Ser sjekken bakover fra revisjonen batchen ble høstet fra (`sinceHarvest`), dekker
+ * spennet alt som er slått sammen på main siden. Da gjelder også unntakene som er brukt i
+ * mellomtiden og flyttet til arkivfila, og de som venter i unntaksfila: hvert av dem kom
+ * inn i en egen PR og ble godkjent der. Uten dem ble main rød etter hver godkjent endring
+ * som en eldre batch berører, slik den var fra #327 til denne rettelsen.
  */
 export async function loadHarvestExceptions(
   baseSha: string,
   headSha: string | "working-tree",
   root: string,
+  { sinceHarvest = false }: { sinceHarvest?: boolean } = {},
 ): Promise<PreservationException[]> {
   const { authorized } = await loadAuthorizedExceptions(baseSha, headSha, root);
-  return authorized;
+  if (!sinceHarvest) return authorized;
+
+  const seen = new Set(authorized.map(preservationExceptionKey));
+  const merged = (await loadExceptionsInHead(headSha, root)).filter((ex) => {
+    const key = preservationExceptionKey(ex);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return [...authorized, ...merged];
 }
 
 export async function runHarvestCheck(options: HarvestCheckCliOptions, root = repoRoot()): Promise<HarvestAuditReport> {
@@ -230,7 +257,9 @@ export async function runHarvestCheck(options: HarvestCheckCliOptions, root = re
     );
   }
 
-  const exceptions = await loadHarvestExceptions(baseSha, headSha, root);
+  const exceptions = await loadHarvestExceptions(baseSha, headSha, root, {
+    sinceHarvest: checksSinceHarvest(options, manifest.baseRevision),
+  });
 
   const report = auditHarvestBatch({
     manifest,
