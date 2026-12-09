@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2003
-  withSmpMention: 1066
-  matchReports: 976
-  postMatchEvidence: 985
-  canonicalLinked: 1007
-  ocrCorrelated: 991
-  facsimileReviewed: 786
-  noOcrCandidate: 96
+  canonicalMatchesInScope: 2007
+  withSmpMention: 1071
+  matchReports: 981
+  postMatchEvidence: 990
+  canonicalLinked: 1012
+  ocrCorrelated: 996
+  facsimileReviewed: 792
+  noOcrCandidate: 95
   notFound: 0
   pending: 898
-  residualQueue: 1043
-  enrichmentComplete: 960
-  residualNoOcrCandidate: 96
+  residualQueue: 1042
+  enrichmentComplete: 965
+  residualNoOcrCandidate: 95
   residualConflictCandidate: 16
   residualPreviewOnly: 20
   residualFixtureOnly: 0
   residualWeakCandidate: 11
-  lineups: 1176
-  goalscorers: 1479
-  arenas: 1414
-  attendances: 1248
-  referees: 1357
-  halfTimeScores: 1608
+  lineups: 1177
+  goalscorers: 1485
+  arenas: 1419
+  attendances: 1249
+  referees: 1362
+  halfTimeScores: 1614
   conflictCandidates: 16
   newLineups: 0
-  newPlayers: 12014
+  newPlayers: 12036
   newGoalscorers: 0
-  newEvents: 2570
+  newEvents: 2589
   newArenas: 449
-  newAttendances: 456
-  newReferees: 547
-  newHalfTimeScores: 514
+  newAttendances: 457
+  newReferees: 552
+  newHalfTimeScores: 520
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1935
-  ocrCandidates: 1893
-  visuallyReviewedPages: 786
+  searchedIssues: 1934
+  ocrCandidates: 1892
+  visuallyReviewedPages: 792
   averageCandidatesPerReviewedMatch: 1.71
 seasons:
   "1915":
@@ -1740,45 +1740,45 @@ seasons:
     visuallyReviewedPages: 8
     averageCandidatesPerReviewedMatch: 2.44
   "1964":
-    canonicalMatchesInScope: 12
-    withSmpMention: 5
-    matchReports: 2
-    postMatchEvidence: 3
-    canonicalLinked: 3
-    ocrCorrelated: 3
-    facsimileReviewed: 0
-    noOcrCandidate: 4
+    canonicalMatchesInScope: 16
+    withSmpMention: 10
+    matchReports: 7
+    postMatchEvidence: 8
+    canonicalLinked: 8
+    ocrCorrelated: 8
+    facsimileReviewed: 6
+    noOcrCandidate: 3
     notFound: 0
     pending: 5
-    residualQueue: 10
-    enrichmentComplete: 2
-    residualNoOcrCandidate: 4
+    residualQueue: 9
+    enrichmentComplete: 7
+    residualNoOcrCandidate: 3
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 1
-    lineups: 0
-    goalscorers: 0
-    arenas: 1
-    attendances: 0
-    referees: 1
-    halfTimeScores: 3
+    lineups: 1
+    goalscorers: 6
+    arenas: 6
+    attendances: 1
+    referees: 6
+    halfTimeScores: 9
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 0
+    newPlayers: 22
     newGoalscorers: 0
-    newEvents: 0
+    newEvents: 19
     newArenas: 0
-    newAttendances: 0
-    newReferees: 0
-    newHalfTimeScores: 0
+    newAttendances: 1
+    newReferees: 5
+    newHalfTimeScores: 6
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 22
-    ocrCandidates: 21
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3
+    searchedIssues: 21
+    ocrCandidates: 20
+    visuallyReviewedPages: 6
+    averageCandidatesPerReviewedMatch: 1.82
   "1965":
     canonicalMatchesInScope: 17
     withSmpMention: 5
@@ -4504,7 +4504,6 @@ queue:
   - 1964-06-20-molde-fk-aalesunds-fk
   - 1964-07-16-vigra-il-aalesunds-fk
   - 1964-08-09-aalesunds-fk-andalsnes
-  - 1964-08-30-aalesunds-fk-herd
   - 1964-09-06-aalesunds-fk-kfk
   - 1964-09-27-braatt-aalesunds-fk
   - 1965-05-02-aalesunds-fk-herd
@@ -19048,6 +19047,59 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1964-05-16-herd-aalesunds-fk
+    date: 1964-05-16
+    season: 1964
+    opponent: Herd
+    opponentClubId: herd
+    competition: andredivisjon
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: c6a478732909ef5bce6469c22f752505
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640519_82_113_1
+      url: https://www.nb.no/items/c6a478732909ef5bce6469c22f752505?page=2
+      issued: 1964-05-19
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-05-19, side 3, bekrefter Herd–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-05-24-kfk-aalesunds-fk
     date: 1964-05-24
     season: 1964
@@ -19147,56 +19199,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - matchId: 1964-06-14-aalesunds-fk-braatt
-    date: 1964-06-14
-    season: 1964
-    opponent: Braatt
-    opponentClubId: braatt
-    competition: andredivisjon
-    homeAway: home
-    score: 2-0
-    hasSmpMention: true
-    hasMatchReport: true
-    hasPostMatchEvidence: true
-    canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: true
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: ocr_correlated
-    enrichmentStatus: complete
-    residualReason: complete
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: medium
-      canonicalLinked: true
-      issueId: 7f97181e379880fafaaf1a3f713c6755
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640615_82_136_1
-      url: https://www.nb.no/items/7f97181e379880fafaaf1a3f713c6755?page=1
-      issued: 1964-06-15
-      page: "2"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres:
-        - results_board
-        - standings
-        - match_report
-        - fixture_list
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - matchId: 1964-06-20-molde-fk-aalesunds-fk
     date: 1964-06-20
     season: 1964
@@ -19221,6 +19223,57 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1964-07-04-aalesunds-fk-braatt
+    date: 1964-07-04
+    season: 1964
+    opponent: Braatt
+    opponentClubId: braatt
+    competition: andredivisjon
+    homeAway: home
+    score: 2-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a2ff42e17ce29d186323cfaf930d80bf
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640706_82_154_1
+      url: https://www.nb.no/items/a2ff42e17ce29d186323cfaf930d80bf?page=6
+      issued: 1964-07-06
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-07-06, side 7, bekrefter Aalesunds FK–Braatt 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-07-16-vigra-il-aalesunds-fk
     date: 1964-07-16
     season: 1964
@@ -19286,47 +19339,112 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
-  - matchId: 1964-08-30-aalesunds-fk-herd
-    date: 1964-08-30
+  - matchId: 1964-08-16-hodd-aalesunds-fk
+    date: 1964-08-16
+    season: 1964
+    opponent: Hødd
+    opponentClubId: hodd
+    competition: andredivisjon
+    homeAway: away
+    score: 4-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: true
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0925b2cf7ad2c1c372b458582aaea9ae
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640817_82_190_1
+      url: https://www.nb.no/items/0925b2cf7ad2c1c372b458582aaea9ae?page=2
+      issued: 1964-08-17
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - lineups.home
+        - lineups.away
+        - externalReports
+      newPlayers: 22
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-08-17, side 3, bekrefter Hødd–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-08-27-aalesunds-fk-herd
+    date: 1964-08-27
     season: 1964
     opponent: Herd
     opponentClubId: herd
     competition: andredivisjon
     homeAway: home
-    score: 1-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: faa8c431e5ec67c275fd9a9818795783
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640828_82_200_1
+      url: https://www.nb.no/items/faa8c431e5ec67c275fd9a9818795783?page=15
+      issued: 1964-08-28
+      page: "16"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1964-08-28, side 16, bekrefter Aalesunds FK–Herd 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-09-06-aalesunds-fk-kfk
     date: 1964-09-06
     season: 1964
@@ -19351,6 +19469,58 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1964-09-13-langevag-aalesunds-fk
+    date: 1964-09-13
+    season: 1964
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: andredivisjon
+    homeAway: away
+    score: 2-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: cae7d588a0bbdfd156ff0c4f5612b9aa
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640914_82_214_1
+      url: https://www.nb.no/items/cae7d588a0bbdfd156ff0c4f5612b9aa?page=2
+      issued: 1964-09-14
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 6
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-09-14, side 3, bekrefter Langevåg–Aalesunds FK 2–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-09-27-braatt-aalesunds-fk
     date: 1964-09-27
     season: 1964
@@ -19375,6 +19545,58 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1964-10-04-aalesunds-fk-molde-fk
+    date: 1964-10-04
+    season: 1964
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: andredivisjon
+    homeAway: home
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 071af9c01d346d3c998420c17b93ff92
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641005_82_232_1
+      url: https://www.nb.no/items/071af9c01d346d3c998420c17b93ff92?page=2
+      issued: 1964-10-05
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-10-05, side 3, bekrefter Aalesunds FK–Molde FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1965-05-02-aalesunds-fk-herd
     date: 1965-05-02
     season: 1965

@@ -213,30 +213,34 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(29).fill("pending"));
     expect(inRange.filter((entry) => flyttetEtterTidensKrav.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(["pending"]);
-    // De åtte seriekampene fra 2. divisjon 1963 i sunnmorsposten-1963.yaml ble lest etter at
-    // batchen ble kjørt, og har fått sin egen gjennomgang. De hører ikke til låsen.
+    // De åtte seriekampene fra 2. divisjon 1963 i sunnmorsposten-1963.yaml og de seks fra
+    // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
+    // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
+    // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet.
     const lestILesefil = new Set([
       "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
       "1963-06-09-greaker-aalesunds-fk", "1963-06-16-raufoss-il-aalesunds-fk", "1963-08-25-aalesunds-fk-raufoss-il",
       "1963-09-22-aalesunds-fk-lisleby", "1963-10-06-aalesunds-fk-greaker",
+      "1964-05-16-herd-aalesunds-fk", "1964-07-04-aalesunds-fk-braatt", "1964-08-16-hodd-aalesunds-fk",
+      "1964-08-27-aalesunds-fk-herd", "1964-09-13-langevag-aalesunds-fk", "1964-10-04-aalesunds-fk-molde-fk",
     ]);
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(Array(8).fill("complete"));
+      .toEqual(Array(14).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
       && !flyttetEtterTidensKrav.has(entry.matchId) && !lestILesefil.has(entry.matchId));
 
     expect([1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971].map((year) => scaled.filter((entry) => entry.season === year).length))
-      .toEqual([10, 7, 7, 1, 13, 1, 0, 0, 2]);
-    expect(scaled).toHaveLength(41);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(29);
-    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(26);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(24);
+      .toEqual([10, 5, 7, 1, 13, 1, 0, 0, 2]);
+    expect(scaled).toHaveLength(39);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(28);
+    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(25);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(23);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(15);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(21);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(22);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(19);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(22);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(14);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(20);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(21);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(18);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(21);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
 
     const regression1972 = status.entries.filter((entry) => entry.season === 1972 && !tidensKravSesongForSesong.has(entry.matchId));

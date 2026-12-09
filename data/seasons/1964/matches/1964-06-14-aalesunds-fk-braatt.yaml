@@ -1,19 +1,19 @@
 id: 1964-06-14-aalesunds-fk-braatt
 date: 1964-06-14
 dateConfidence: exact
-status: played
+status: abandoned
 competition:
   id: andredivisjon
   season: 1964
   stage: regular_season
 home:
   clubId: aalesunds-fk
-  score: 2
-  halfTimeScore: null
+  score: null
+  halfTimeScore: 0
 away:
   clubId: braatt
-  score: 0
-  halfTimeScore: null
+  score: null
+  halfTimeScore: 0
 neutralVenue: false
 events: []
 externalReports:
@@ -26,18 +26,32 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f97181e379880fafaaf1a3f713c6755?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 15.6.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisen sier at dommer Asmund Godø blåste av kampen på Aksla «i går» etter ett minutt av 2. omgang, fordi tåka lå så tett. Ingen av lagene hadde scoret. Ingen avistekst er lagret utover ordene i anførselstegn.
 confidence: confirmed
 conflicts:
   - field: status
     values:
       - value: played
         providerId: nasjonalbiblioteket
-        note: 'Medlemsbladet 1964: terminlisten s. 20 har 14. juni, sesongoversikten s. 48 har 2–0. Bladet setter ikke dato på resultatet.'
+        note: "Medlemsbladet 1964: terminlisten s. 20 har 14. juni, sesongoversikten s. 48 har 2–0. Bladet setter ikke dato på resultatet."
       - value: abandoned
         providerId: nasjonalbiblioteket
-        note: 'Tidens Krav 15.6.1964 s. 10, lest i faksimile: kampen ble avbrutt etter første omgang på grunn av tåke, på 0–0.'
-    resolved: false
-    decision: unresolved
+        note: "Tidens Krav 15.6.1964 s. 10, lest i faksimile: kampen ble avbrutt etter første omgang på grunn av tåke, på 0–0."
+    resolved: true
+    chosen: abandoned
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Sunnmørsposten 15.6.1964 s. 6 sier, som Tidens Krav, at kampen ble avbrutt i tåke etter ett minutt av 2. omgang uten mål. 2–0 i sesongoversikten er omkampen lørdag 4. juli (Sunnmørsposten 6.7.1964 s. 7).
     locked: false
     note: 2–0 er trolig fra omkampen på en annen dato. Se verifiseringssaken aafk-braatt-avbrutt-1964-06-14.
 tags: []
@@ -52,15 +66,10 @@ sources:
       - home.clubId
       - away.clubId
     note: "Terminlisten (s. 20) oppgir «14. juni: AFK—Braatt»."
-  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
-    page: "48"
-    fields:
-      - status
-      - home.score
-      - away.score
-    note: Sesongoversiktens seriekamper (s. 48) fører kampen mot Braatt hjemme med 2–0 sett fra AaFK.
   - sourceId: sunnmorsposten-19640615-7f97181e379880fafaaf1a3f713c6755
     page: "2"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+referee: Asmund Godø
+venueId: aksla-stadion
