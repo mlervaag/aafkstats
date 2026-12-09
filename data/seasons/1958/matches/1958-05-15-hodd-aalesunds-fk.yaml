@@ -1,0 +1,57 @@
+id: 1958-05-15-hodd-aalesunds-fk
+date: 1958-05-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: away
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c0f5fe5576f852fb0945305fa2593cb2?page=5
+    date: 1958-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c0f5fe5576f852fb0945305fa2593cb2?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 16.5.1958 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK spilte mot Hødd «i går», Kristi himmelfartsdag 15. mai, og vant 1–0 på Høddvoll. Raden i Tidens Krav sesong for sesong har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c0f5fe5576f852fb0945305fa2593cb2?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-05-16, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

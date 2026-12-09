@@ -1,0 +1,105 @@
+id: 1963-05-23-aalesunds-fk-ostsiden-il
+date: 1963-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: ostsiden-il
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arve Schøyen
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Kjell Iversen
+  - minute: 24
+    type: goal
+    team: away
+    player: Kai Johnsen
+  - minute: 70
+    type: goal
+    team: away
+    player: Dagfinn Thorvaldsen
+lineups:
+  home:
+    starters:
+      - Sigurd Tafjord
+      - Jarle Kleive
+      - Oddmund Pedersen
+      - Johansen
+      - Johan Pedersen
+      - Torbjørn Aarø
+      - Gunnar Stakkeng
+      - Arne Finsnes
+      - Arnfinn Gjerde
+      - Kjell Iversen
+      - Steinar Nedregård
+    subs: []
+  away:
+    starters:
+      - Per Hansen
+      - Øyvind Johansen
+      - Bjørn Moe
+      - Dagfinn Thorvaldsen
+      - Willy Robert Nilsen
+      - Svein Karlsen
+      - Åge Martinsen
+      - Kai Johnsen
+      - Ragnar Johnsen
+      - Jan Johnsen
+      - Egil Olsen
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1c4cf773676ad780a5ae68a2b24141bb?page=1
+    date: 1963-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1c4cf773676ad780a5ae68a2b24141bb?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 24.5.1963 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Østsiden vant 2–1 på Aksla, og at ÅFK spilte «i går», Kristi himmelfartsdag torsdag 23. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1c4cf773676ad780a5ae68a2b24141bb?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-05-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Østsiden 1—2» blant kampene i 2. divisjon.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

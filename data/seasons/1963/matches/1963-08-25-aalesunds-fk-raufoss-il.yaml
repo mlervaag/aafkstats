@@ -1,0 +1,68 @@
+id: 1963-08-25-aalesunds-fk-raufoss-il
+date: 1963-08-25
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1963
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: raufoss-il
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arnold Nilsen
+events:
+  - type: goal
+    team: away
+    player: Lindmoen
+  - type: penalty_goal
+    team: away
+    player: Roy Strandbakke
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4a477924502c9fe7d40e95e4422fd3ea?page=2
+    date: 1963-08-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4a477924502c9fe7d40e95e4422fd3ea?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 26.8.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Raufoss vant 2–0 på Aksla, og bildeteksten sier at kampen ble spilt «i går», søndag 25. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4a477924502c9fe7d40e95e4422fd3ea?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-08-26, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Raufoss 0—2» blant høstkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
