@@ -1,0 +1,85 @@
+id: 1984-06-11-jotun-aalesunds-fk
+date: 1984-06-11
+dateConfidence: exact
+kickoff: 15:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: jotun
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+referee: Jan Vallestad
+events:
+  - minute: 80
+    type: substitution
+    team: away
+    player: Bjørn Hatlø
+    playerOff: Tore Brogstad
+  - minute: 89
+    type: substitution
+    team: away
+    player: Jens Skarbø
+    playerOff: Bjørn Andersen
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Olav Aarø
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Harald Thorsen
+      - Odd-Egil Nøstdahl
+      - Tore Brogstad
+    subs:
+      - Jens Skarbø
+      - Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ebcdb7ee9e90c82114a5028addd52adc?page=12
+    date: 1984-06-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f799c4b309b97a7530e72b4a7534fef?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 9.6.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Jotun–ÅFK i 3. divisjon avdeling D «mandag» kl. 15.00, mandag 11. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ebcdb7ee9e90c82114a5028addd52adc?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 12.6.1984 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Jotun–AaFK 0–0 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Fotballrunden 9.6.1984. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ebcdb7ee9e90c82114a5028addd52adc?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-06-12, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,93 @@
+id: 1984-09-09-fyllingen-aalesunds-fk
+date: 1984-09-09
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: andredivisjon
+  season: 1984
+  stage: regular_season
+home:
+  clubId: fyllingen
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 300
+referee: Jarle Grindhaug
+events:
+  - minute: 33
+    type: goal
+    team: home
+    player: Gunnar Ingebrigtsen
+  - minute: 64
+    type: substitution
+    team: away
+    player: Stig Kavli
+    playerOff: Frode Furseth
+  - minute: 75
+    type: substitution
+    team: away
+    player: Sture Fladmark
+    playerOff: Bjørn Andersen
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Bjørn Andersen
+      - Geir Sandal
+      - Steinar Krøvel
+      - Olav Grønningsæter
+      - Olav Aarø
+      - Jan Erik Sørnes
+      - Frode Furseth
+      - Tore Brogstad
+      - Harald Thorsen
+    subs:
+      - Sture Fladmark
+      - Stig Kavli
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/76487e00f8d2cc1a2452ddc87463a19d?page=10
+    date: 1984-09-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/051ed106558c695f7694cdfbc2649acd?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 8.9.1984 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Fotballrunden fører Fyllingen–ÅFK i 3. divisjon avdeling D «søndag» kl. 16.00, søndag 9. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/76487e00f8d2cc1a2452ddc87463a19d?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 10.9.1984 s. 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Fyllingen–AaFK 1–0 sier at kampen ble spilt «gårsdagens», søndag 9. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/76487e00f8d2cc1a2452ddc87463a19d?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1984-09-10, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
