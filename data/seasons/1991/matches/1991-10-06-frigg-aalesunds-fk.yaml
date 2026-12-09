@@ -10,13 +10,47 @@ competition:
 home:
   clubId: frigg
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: bislett-stadion
 neutralVenue: false
-events: []
+attendance: 109
+referee: Bjørn Kronborg
+events:
+  - minute: 22
+    type: substitution
+    team: away
+    player: Jon Harjo
+    playerOff: Kai Birger Myrold
+  - minute: 45
+    type: goal
+    team: away
+    player: Flemming Dyrkorn
+  - minute: 60
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Ingolf Røren
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Terje Skauvik
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Erik Fosse
+      - Helge Bortne
+      - Roger Lervik
+      - Kai Birger Myrold
+      - Flemming Dyrkorn
+      - Ingolf Røren
+      - Frode Myklebust
+    subs:
+      - Jon Harjo
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/23c7ec674bf85a0d584f96ecbc53bfa5?page=13
@@ -40,6 +74,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23c7ec674bf85a0d584f96ecbc53bfa5?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-10-07, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19911007-23c7ec674bf85a0d584f96ecbc53bfa5
+    page: "14"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +99,3 @@ aliases:
   fotball-no: "99127"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19911007-23c7ec674bf85a0d584f96ecbc53bfa5
-    page: "14"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

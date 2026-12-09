@@ -15,9 +15,42 @@ away:
   clubId: kfk
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1450
+referee: Rune Tollefsen
+events:
+  - minute: 66
+    type: substitution
+    team: home
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Flemming Dyrkorn
+  - minute: 80
+    type: substitution
+    team: home
+    player: Bjarte Skuseth
+    playerOff: Kai Birger Myrold
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Jon Harjo
+      - Frode Myklebust
+      - Flemming Dyrkorn
+    subs:
+      - Bjarte Skuseth
+      - Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f7a295ab76df6b858c187d0ed57e0891?page=12
+    date: 1991-06-10
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83058&underside=kamper
@@ -32,6 +65,18 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99039.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f7a295ab76df6b858c187d0ed57e0891?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1991-06-10, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

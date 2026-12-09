@@ -15,8 +15,42 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: bislett-stadion
 neutralVenue: false
-events: []
+attendance: 1704
+referee: Arild Haugstad
+events:
+  - minute: 44
+    type: goal
+    team: home
+    player: Egil Johansen
+  - minute: 70
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Dag Petter Breivik
+  - minute: 80
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Terje Johnsen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Helge Bortne
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Jon Harjo
+      - Terje Johnsen
+      - Frode Myklebust
+    subs:
+      - Johnny Vattøy
+      - Arnt Vidar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/cfbd5a9c350da4d88aaec7f9349b14f0?page=15
@@ -45,13 +79,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99020"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cfbd5a9c350da4d88aaec7f9349b14f0?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1991-05-21, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19910521-cfbd5a9c350da4d88aaec7f9349b14f0
     page: "16"
@@ -63,6 +97,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1704
-referee: Arild Haugstad
-venueId: bislett-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99020"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
