@@ -350,8 +350,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1966-09-25 (trolig) | CFK–AaFK | 2–2 | TK 26.9.1966 s. 6 | Atlanten, 2–1 ved pause, dommer Harry Elgsås; referatet har ingen dag |
 | 1966-10-02 (trolig) | AaFK–Åndalsnes | 5–1 | TK 3.10.1966 s. 10 | flyttet fra Aksla til grusbanen på Nørve, Åndalsnes protesterte; referatet har ingen dag |
 | 1971-05-01/02 | Molde–AaFK | 0–1 | ikke funnet i TK | TK 3.5.1971 finnes ikke hos NB. SMP 1.5 og 3.5.1971 finnes heller ikke, og SMP 4.5 s. 6 har bare et leserinnlegg om kampen, uten dag. Arbeiderbladet, Nationen og Romerikes Blad 3.5 har bare resultatspalter |
-| 1971-05-23 (trolig) | AaFK–Stabæk | 3–0 | TK 24.5.1971 s. 8 | SMP 24.5.1971 har ikke referatet, bare tippeboksen s. 8 med kampdagene 22. og 23. mai. Arbeiderbladet 24.5.1971 s. 19 har et referat fra Aksla stadion «søndag», med tre mål av Arnulf Klausen |
-| 1971-09-19 (trolig) | AaFK–Skeid | 0–4 | TK 20.9.1971 s. 7 | SMP 20.9 og 21.9.1971 finnes ikke hos NB, og SMP 22.9 har ikke kampen. Arbeiderbladet 20.9.1971 s. 18 har et referat datert Ålesund «søndag», fra Aksla |
 | 1972 (4 av 18 mangler) | 2. divisjon avd. B | – | TK 4.4–30.10.1972 | Frigg–AaFK 2–1, AaFK–Raufoss og begge Stabæk-kampene står bare i resultatspalter og tabeller; arkivet hadde 6, nå 14 |
 | 1973 (9 av 18 mangler) | 2. divisjon | – | TK 9.4–30.10.1973 | begge Hødd- og Florvåg-kampene, hjemmekampene mot Skarbøvik, Molde, Sogndal og Steinkjer og bortekampen mot Bryne har ikke referat med dag i TK; arkivet hadde 4, nå 9 |
 | 1974 (5 av 18 mangler) | 2. divisjon | – | TK 22.4–29.10.1974 | begge Lyn-kampene, bortekampen mot Hødd og hjemmekampene mot Steinkjer og Henning har ikke referat med dag i TK; arkivet hadde 6, nå 13. Sunndal–Ålesund 0–2 «på Sande stadion lørdag» (TK 29.7.1974 s. 7) var ikke seriekamp, Sunndal var ikke i avdelingen |
@@ -507,6 +505,7 @@ Nasjonalbiblioteket.
 | 1970-09-27 | AaFK–Raufoss | 2–0 | «i går» | SMP 28.9.1970 s. 7 | #417 |
 | 1970-10-11 | Drafn–AaFK | 0–1 | «i går» | SMP 12.10.1970 s. 6 | #417 |
 | 1971-05-09 | AaFK–Aurskog | 0–0 | «i går» | SMP 10.5.1971 s. 6 | #417 |
+| 1971-05-23 | AaFK–Stabæk | 3–0 | «søndag» | Arbeiderbladet 24.5.1971 s. 19; SMP 24.5.1971 har ikke referatet | #421 |
 | 1971-06-11 | Skeid–AaFK | 1–0 | «i går» | SMP lørdag 12.6.1971 s. 6 | #417 |
 | 1971-06-20 | AaFK–Steinkjer | 4–0 | «i går» | SMP 21.6.1971 s. 7 | #417 |
 | 1971-08-08 | AaFK–Molde | 2–1 | «i går» | SMP 9.8.1971 s. 3 | #417 |
@@ -514,6 +513,7 @@ Nasjonalbiblioteket.
 | 1971-08-29 | AaFK–Raufoss | 2–3 | «i går» | SMP 30.8.1971 s. 7 og 8 | #417 |
 | 1971-09-05 | Stabæk–AaFK | 2–1 | «i går» | SMP 6.9.1971 s. 6 | #417 |
 | 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #417 |
+| 1971-09-19 | AaFK–Skeid | 0–4 | «søndag» | Arbeiderbladet 20.9.1971 s. 18; SMP 20.9 og 21.9.1971 finnes ikke | #421 |
 | 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #417 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
@@ -667,17 +667,27 @@ Nasjonalbiblioteket.
   Arbeiderbladet. 1970 er komplett: 5–6–3 og 17–11, som sluttabellen.
 - **Ni av de tolv manglende seriekampene fra 1971 står i SMP.** Åtte har dagen
   i referatet; for AaFK–Eidsvold Turn er den hentet fra et NTB-referat i
-  Arbeiderbladet. Skeid–AaFK ble spilt fredag 11. juni på Ullevål. Tre kamper
-  er fortsatt holdt tilbake, fordi SMP mangler utgaven eller referatet. Med
-  resultatene deres går ÅFK-raden opp i sluttabellen, 6–3–5 og 15–12.
+  Arbeiderbladet. Skeid–AaFK ble spilt fredag 11. juni på Ullevål.
+- **AaFK–Stabæk 23. mai og AaFK–Skeid 19. september 1971 er datert fra
+  Arbeiderbladet.** SMP 24.5.1971 har ikke referatet, og SMP 20.9 og 21.9.1971
+  finnes ikke hos NB. Arbeiderbladet har egne referater fra Aksla som sier
+  «søndag», og TK har resultatene. Asker og Bærums Budstikke har også et eget
+  referat fra Stabæk-kampen, med dommeren. Molde–AaFK 0–1 er fortsatt holdt
+  tilbake, fordi ingen avis har et referat med dag. Med det resultatet går
+  ÅFK-raden opp i sluttabellen, 6–3–5 og 15–12.
 - **Målscorerne for 1968–1971 er ført i lesefilene**
   [sunnmorsposten-1968.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1968.yaml)
   til
   [sunnmorsposten-1971.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1971.yaml),
-  og fra de åpne avisene i egne lesefiler for hvert år. 24 av de 42 kampene
-  med mål har målene i kampfila. I 17 mangler minst ett mål minutt i
-  referatet, og i Steinkjer–AaFK 1971 gir SMP 36 og Arbeiderbladet 37
-  minutter. Bare referatene fra Aurskog 1968 og 1970 har ÅFKs laguttak.
+  og fra de åpne avisene i egne lesefiler for hvert år. 40 av de 42 kampene
+  med mål fra SMP har målene i kampfila. 16 av dem har mål uten minutt, i den
+  rekkefølgen referatet gir dem; de ble ført da lesefilene ble kjørt på nytt
+  etter at kampfila godtok mål uten minutt. Straffemålet i Mjøndalen–AaFK 1968
+  har ikke navn, og i Steinkjer–AaFK 1971 gir SMP 36 og Arbeiderbladet 37
+  minutter. I AaFK–Stabæk 1971 gir Arbeiderbladet og Budstikka ulike minutter
+  for to av Arnulf Klausens tre mål, og i AaFK–Skeid 1971 sier referatet ikke
+  hvem som scoret 0–1 og 0–2, så målene står bare i lesefilene. Bare
+  referatene fra Aurskog 1968 og 1970 har ÅFKs laguttak.
 - **Tre uenigheter står som uløste konflikter i kampfilene:** tilskuertallet i
   AaFK–Aurskog 1968 (SMP 1500, Arbeiderbladet 2000) og AaFK–Molde 1971 (SMP
   1800, TK 1500), og dommeren i Stabæk–AaFK 1969, som avisene gir ulike navn.

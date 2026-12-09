@@ -15,7 +15,27 @@ away:
   score: 4
   halfTimeScore: 2
 neutralVenue: false
-events: []
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Arnulf Klausen
+  - type: goal
+    team: away
+    player: Steinar Nedregård
+  - minute: 56
+    type: goal
+    team: away
+    player: Jan Refsnes
+  - minute: 84
+    type: goal
+    team: away
+    player: Jan Refsnes
+  - minute: 60
+    type: substitution
+    team: away
+    player: Svein Tøgersen
+    playerOff: Arnulf Klausen
 lineups:
   away:
     starters:
@@ -91,6 +111,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Indre Akershus Blad 1970-08-04, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22ed828e9bd9df451449203be474fd55?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-08-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

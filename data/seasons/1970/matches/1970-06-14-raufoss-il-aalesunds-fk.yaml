@@ -14,8 +14,20 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: raufoss-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - minute: 10
+    type: goal
+    team: home
+    player: John Mair
+  - type: goal
+    team: home
+    player: John Mair
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/33eb187c3e5508612bf75154055cfd23?page=1
@@ -74,6 +86,18 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Oppland Arbeiderblad 1970-06-15, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/33eb187c3e5508612bf75154055cfd23?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-06-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3365e0ebf216d46ffe44b770062f7e3c?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Arbeiderbladet 1970-06-15, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

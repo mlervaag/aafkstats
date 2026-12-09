@@ -18,7 +18,27 @@ venueId: nadderud-stadion
 neutralVenue: false
 attendance: 600
 referee: Odd Andersen
-events: []
+events:
+  - minute: 37
+    type: goal
+    team: home
+    player: Svein Lauvsnes
+  - minute: 45
+    type: goal
+    team: home
+    player: Tom Schelvan
+  - type: goal
+    team: away
+    player: Odd Arne Engvik
+  - type: goal
+    team: home
+    player: Svein Lauvsnes
+  - type: goal
+    team: home
+    player: Jan Krogstad
+  - type: goal
+    team: home
+    player: Tom Schelvan
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f7b2181da99e98e9316531a400634519?page=1
@@ -70,6 +90,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Asker og Bærums Budstikke 1969-09-15, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f7b2181da99e98e9316531a400634519?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-09-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts:

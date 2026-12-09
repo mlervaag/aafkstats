@@ -16,7 +16,18 @@ away:
   halfTimeScore: 1
 neutralVenue: false
 referee: Rolf Henning Andersen
-events: []
+events:
+  - minute: 44
+    type: goal
+    team: away
+    player: Magne Fylling
+  - minute: 47
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - type: goal
+    team: home
+    player: Åge Fossum
 lineups:
   away:
     starters:
@@ -80,6 +91,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Arbeiderbladet 1968-06-17, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b3fdca4e056bad9111b69199028fa744?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-06-17, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

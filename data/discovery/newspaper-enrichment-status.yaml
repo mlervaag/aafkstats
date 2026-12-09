@@ -19,7 +19,7 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2093
+  canonicalMatchesInScope: 2095
   withSmpMention: 1172
   matchReports: 1068
   postMatchEvidence: 1077
@@ -28,8 +28,8 @@ totals:
   facsimileReviewed: 879
   noOcrCandidate: 94
   notFound: 0
-  pending: 898
-  residualQueue: 1041
+  pending: 900
+  residualQueue: 1043
   enrichmentComplete: 1052
   residualNoOcrCandidate: 94
   residualConflictCandidate: 16
@@ -37,17 +37,17 @@ totals:
   residualFixtureOnly: 0
   residualWeakCandidate: 11
   lineups: 1183
-  goalscorers: 1560
-  arenas: 1507
+  goalscorers: 1576
+  arenas: 1514
   attendances: 1276
-  referees: 1456
-  halfTimeScores: 1742
+  referees: 1457
+  halfTimeScores: 1744
   conflictCandidates: 16
   newLineups: 0
   newPlayers: 12105
   newGoalscorers: 0
-  newEvents: 2745
-  newArenas: 518
+  newEvents: 2798
+  newArenas: 520
   newAttendances: 477
   newReferees: 613
   newHalfTimeScores: 600
@@ -1958,8 +1958,8 @@ seasons:
     residualFixtureOnly: 0
     residualWeakCandidate: 1
     lineups: 1
-    goalscorers: 6
-    arenas: 8
+    goalscorers: 13
+    arenas: 9
     attendances: 3
     referees: 14
     halfTimeScores: 14
@@ -1967,7 +1967,7 @@ seasons:
     newLineups: 0
     newPlayers: 13
     newGoalscorers: 0
-    newEvents: 17
+    newEvents: 37
     newArenas: 7
     newAttendances: 3
     newReferees: 13
@@ -1998,7 +1998,7 @@ seasons:
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 10
+    goalscorers: 12
     arenas: 9
     attendances: 6
     referees: 11
@@ -2007,7 +2007,7 @@ seasons:
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 23
+    newEvents: 32
     newArenas: 7
     newAttendances: 4
     newReferees: 10
@@ -2038,8 +2038,8 @@ seasons:
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 4
-    arenas: 9
+    goalscorers: 10
+    arenas: 12
     attendances: 4
     referees: 8
     halfTimeScores: 14
@@ -2047,8 +2047,8 @@ seasons:
     newLineups: 0
     newPlayers: 12
     newGoalscorers: 0
-    newEvents: 2
-    newArenas: 4
+    newEvents: 23
+    newArenas: 5
     newAttendances: 3
     newReferees: 8
     newHalfTimeScores: 13
@@ -2060,7 +2060,7 @@ seasons:
     visuallyReviewedPages: 13
     averageCandidatesPerReviewedMatch: 1
   "1971":
-    canonicalMatchesInScope: 13
+    canonicalMatchesInScope: 15
     withSmpMention: 10
     matchReports: 9
     postMatchEvidence: 9
@@ -2069,8 +2069,8 @@ seasons:
     facsimileReviewed: 9
     noOcrCandidate: 1
     notFound: 0
-    pending: 2
-    residualQueue: 4
+    pending: 4
+    residualQueue: 6
     enrichmentComplete: 9
     residualNoOcrCandidate: 1
     residualConflictCandidate: 0
@@ -2078,17 +2078,17 @@ seasons:
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 4
-    arenas: 7
+    goalscorers: 5
+    arenas: 10
     attendances: 6
-    referees: 6
-    halfTimeScores: 11
+    referees: 7
+    halfTimeScores: 13
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 13
-    newArenas: 7
+    newEvents: 16
+    newArenas: 8
     newAttendances: 6
     newReferees: 5
     newHalfTimeScores: 9
@@ -4581,9 +4581,11 @@ queue:
   - 1969-05-26-aalesunds-fk-stabaek
   - 1970-05-03-aalesunds-fk-aurskog
   - 1971-05-16-eidsvold-turn-aalesunds-fk
+  - 1971-05-23-aalesunds-fk-stabaek
   - 1971-05-29-raufoss-il-aalesunds-fk
   - 1971-08-01-aalesunds-fk-bodo-glimt
   - 1971-08-15-mjolner-aalesunds-fk
+  - 1971-09-19-aalesunds-fk-skeid
   - 1972-05-07-steinkjer-aalesunds-fk
   - 1972-05-22-aalesunds-fk-molde-fk
   - 1972-06-04-raufoss-il-aalesunds-fk
@@ -22084,7 +22086,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: false
     referee: true
@@ -22112,8 +22114,9 @@ entries:
         - away.halfTimeScore
         - venueId
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -22237,7 +22240,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: true
     referee: true
@@ -22265,8 +22268,9 @@ entries:
         - away.halfTimeScore
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -22289,7 +22293,7 @@ entries:
     conflictCandidate: false
     lineup: false
     goalscorers: true
-    arena: false
+    arena: true
     attendance: false
     referee: true
     halfTimeScore: true
@@ -22339,7 +22343,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -22368,8 +22372,9 @@ entries:
         - venueId
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -22391,7 +22396,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: true
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
     referee: true
@@ -22418,8 +22423,9 @@ entries:
         - home.halfTimeScore
         - away.halfTimeScore
         - lineups.away
+        - events
       newPlayers: 13
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -22644,7 +22650,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: false
     referee: true
@@ -22671,8 +22677,9 @@ entries:
         - home.halfTimeScore
         - away.halfTimeScore
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -22694,7 +22701,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: false
     referee: true
@@ -22722,8 +22729,9 @@ entries:
         - away.halfTimeScore
         - venueId
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -22796,7 +22804,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -22825,8 +22833,9 @@ entries:
         - venueId
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23381,7 +23390,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -23410,8 +23419,9 @@ entries:
         - venueId
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23484,7 +23494,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -23513,8 +23523,9 @@ entries:
         - venueId
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23560,7 +23571,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: false
@@ -23588,8 +23599,9 @@ entries:
         - away.halfTimeScore
         - venueId
         - attendance
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23662,7 +23674,7 @@ entries:
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
     referee: true
     halfTimeScore: true
@@ -23711,7 +23723,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: false
     referee: true
@@ -23738,8 +23750,9 @@ entries:
         - home.halfTimeScore
         - away.halfTimeScore
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23761,8 +23774,8 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
     referee: false
     halfTimeScore: true
@@ -23787,8 +23800,9 @@ entries:
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23810,7 +23824,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -23839,8 +23853,9 @@ entries:
         - venueId
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23862,7 +23877,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: true
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
     referee: false
@@ -23889,8 +23904,9 @@ entries:
         - home.halfTimeScore
         - away.halfTimeScore
         - lineups.away
+        - events
       newPlayers: 12
-      newEvents: 0
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -23963,7 +23979,7 @@ entries:
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
     referee: true
     halfTimeScore: true
@@ -23989,6 +24005,7 @@ entries:
         - home.halfTimeScore
         - away.halfTimeScore
         - referee
+        - venueId
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
@@ -24012,7 +24029,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -24041,8 +24058,9 @@ entries:
         - venueId
         - attendance
         - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -24274,6 +24292,30 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1971-05-23-aalesunds-fk-stabaek
+    date: 1971-05-23
+    season: 1971
+    opponent: Stabæk
+    opponentClubId: stabaek
+    competition: forstedivisjon
+    homeAway: home
+    score: 3-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1971-05-29-raufoss-il-aalesunds-fk
     date: 1971-05-29
     season: 1971
@@ -24469,7 +24511,7 @@ entries:
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -24497,8 +24539,9 @@ entries:
         - away.halfTimeScore
         - venueId
         - attendance
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
@@ -24748,6 +24791,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1971-09-13, side 6, bekrefter Aalesunds FK–Eidsvold Turn 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1971-09-19-aalesunds-fk-skeid
+    date: 1971-09-19
+    season: 1971
+    opponent: Skeid
+    opponentClubId: skeid
+    competition: forstedivisjon
+    homeAway: home
+    score: 0-4
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1971-10-03-steinkjer-aalesunds-fk
     date: 1971-10-03
     season: 1971
@@ -24766,7 +24833,7 @@ entries:
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
     referee: true
     halfTimeScore: true
@@ -24792,6 +24859,7 @@ entries:
         - home.halfTimeScore
         - away.halfTimeScore
         - referee
+        - venueId
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
