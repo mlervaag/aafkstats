@@ -4687,3 +4687,76 @@ exceptions:
     sources:
       - sourceId: sunnmorsposten-19551107-0618e8ea83cbc8b5739f892f5d280755
         page: "2"
+  - entity: match
+    id: 1994-05-04-brattvag-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 5. mai 1994 s. 20, lest i faksimile, gir «2–5 e.e.o.» og «2–2 (1–1)», med
+      AaFKs tre siste mål i 104., 116. og 118. minutt. Arkivet fører stillingen etter ordinær tid
+      i score og det som kom i tillegg i extraTime, men har 2–5 som score og ingen extraTime fra
+      rsssf, som bare oppgir sluttresultatet. Kampen rettes til 2–2 og 0–3 i ekstraomgangene;
+      sluttresultatet 2–5 står.
+    sources:
+      - sourceId: sunnmorsposten-19940505-2e44c66c764c23920ee050f114262298
+        page: "20"
+  - entity: match
+    id: 1994-05-19-aalesunds-fk-hodd
+    path: away/score
+    change: mutate
+    reason: >
+      Sunnmørsposten 20. mai 1994 s. 17, lest i faksimile, gir 1–2 etter ekstraomganger og 1–1
+      etter ordinær tid, med Tommy Syltes vinnermål for Hødd i 100. minutt. Arkivet fører
+      stillingen etter ordinær tid i score og det som kom i tillegg i extraTime, men har 1–2 som
+      score og 0–0 i ekstraomgangene fra rsssf, som bare oppgir sluttresultatet. Kampen rettes til
+      1–1 og 0–1 i ekstraomgangene; sluttresultatet 1–2 står.
+    sources:
+      - sourceId: sunnmorsposten-19940520-bc3a98c67088e9a143c3576ec410f0a9
+        page: "17"
+  - entity: match
+    id: 1994-05-19-aalesunds-fk-hodd
+    path: extraTime/away
+    change: mutate
+    reason: >
+      Sunnmørsposten 20. mai 1994 s. 17, lest i faksimile, gir 1–2 etter ekstraomganger og 1–1
+      etter ordinær tid, med Tommy Syltes vinnermål for Hødd i 100. minutt. Arkivet fører
+      stillingen etter ordinær tid i score og det som kom i tillegg i extraTime, men har 1–2 som
+      score og 0–0 i ekstraomgangene fra rsssf, som bare oppgir sluttresultatet. Kampen rettes til
+      1–1 og 0–1 i ekstraomgangene; sluttresultatet 1–2 står.
+    sources:
+      - sourceId: sunnmorsposten-19940520-bc3a98c67088e9a143c3576ec410f0a9
+        page: "17"
+  - entity: match
+    id: 1994-05-19-aalesunds-fk-hodd
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren står som «Ole Bjorn» fra en OCR-lesing av samme utgave som ikke ble kontrollert mot
+      faksimilen. Faktaboksen i Sunnmørsposten 20. mai 1994 s. 17, lest i faksimile, skriver Ole
+      Bjørn Moen, Malmefjorden. Arkivet har ham med det navnet i to seriekamper fra 1994. Navnet
+      rettes til Ole Bjørn Moen.
+    sources:
+      - sourceId: sunnmorsposten-19940520-bc3a98c67088e9a143c3576ec410f0a9
+        page: "17"
+  - entity: match
+    id: 1994-05-19-aalesunds-fk-hodd
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at fordelingen mellom ordinær tid og ekstraomganger var ukjent. Sunnmørsposten
+      20. mai 1994 s. 17 gir den: 1–1 etter ordinær tid og 0–1 i ekstraomgangene. Merknaden skrives
+      om til det.
+    sources:
+      - sourceId: sunnmorsposten-19940520-bc3a98c67088e9a143c3576ec410f0a9
+        page: "17"
+  - entity: match
+    id: 1994-07-23-aalesunds-fk-byasen
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble spilt fredag 22. juli, ikke lørdag 23. juli. Referatet står i Sunnmørsposten
+      lørdag 23. juli 1994 s. 19 (URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19940723_112_167_1),
+      lest i faksimile, og kaller kampen «gårsdagens toppoppgjør». Mandagsavisa 25. juli har bare
+      resultatet. Datoen 23. juli kom fra rsssf. Datoen er en del av ID-en, så kampen føres på nytt
+      som 1994-07-22-aalesunds-fk-byasen med lag, runde, resultat og hendelser uendret, rsssf som
+      kilde for oppsettet og resultatet men ikke for datoen, og en avgjort konflikt om dato.
