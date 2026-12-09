@@ -15,6 +15,7 @@ away:
   clubId: kjelsas
   score: 1
   halfTimeScore: 1
+venueId: skarbovik-stadion
 neutralVenue: false
 attendance: 800
 referee: Svein Oddvar Moen
@@ -87,6 +88,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/55e65ae14b32e8d216f4a04a66f73dcb?page=18
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 2001-06-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

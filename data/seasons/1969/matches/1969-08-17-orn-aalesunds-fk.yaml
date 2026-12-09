@@ -1,0 +1,67 @@
+id: 1969-08-17-orn-aalesunds-fk
+date: 1969-08-17
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: orn
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 933
+referee: Sverre Halvorsen
+events:
+  - minute: 56
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - minute: 57
+    type: goal
+    team: away
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/68950f46fb826e44925a19de0ec0e579?page=1
+    date: 1969-08-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/68950f46fb826e44925a19de0ec0e579?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 18.8.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra en medarbeider er datert Horten «søndag», 17. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d409e205f4f769535a8407e80795311e?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 18.8.1969 s. 10 har Ørn–Ålesund 0–2 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/68950f46fb826e44925a19de0ec0e579?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-08-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

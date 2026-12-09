@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 2
+venueId: spjelkavik-stadion
 neutralVenue: false
 attendance: 1198
 referee: Tor Sannes
@@ -55,6 +56,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-09-25, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f2319f7c376fbbfc846fde09fff43e8?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-09-25, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

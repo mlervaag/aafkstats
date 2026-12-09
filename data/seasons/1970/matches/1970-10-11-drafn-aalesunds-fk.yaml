@@ -1,0 +1,75 @@
+id: 1970-10-11-drafn-aalesunds-fk
+date: 1970-10-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: drafn
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: marienlyst-stadion
+neutralVenue: false
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Steinar Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6b9d8e7ae95a6c8eb6ce97d81b5d8220?page=5
+    date: 1970-10-12
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/1dcb9833bcbc12179e3045a6f1cc02b7?page=13
+    date: 1970-10-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b9d8e7ae95a6c8eb6ce97d81b5d8220?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 12.10.1970 s. 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at seriekampen i Drammen ble spilt «i går», søndag 11. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1dcb9833bcbc12179e3045a6f1cc02b7?page=13
+    retrievedAt: 2026-12-09
+    fields: []
+    note: Arbeiderbladet 12.10.1970 s. 14 har eget referat datert Drammen «søndag», fra kampen på Marienlyst. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba78cf7f449634e7b882f48cb8b85e3b?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 12.10.1970 s. 3 har Drafn–Aalesund 0–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b9d8e7ae95a6c8eb6ce97d81b5d8220?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-10-12, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1dcb9833bcbc12179e3045a6f1cc02b7?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-10-12, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

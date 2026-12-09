@@ -1,0 +1,121 @@
+version: 1
+id: kildekobling-1930-1931
+title: Kildekobling av NM-kamper i 1930 og 1931
+profile: generic_publication
+mode: initial
+status: normalized
+scope:
+  years: { from: 1930, to: 1931 }
+  sourceIds:
+    - sunnmorsposten-19300811-9cc0c90a3d95221f22da63519be1b299
+    - sunnmorsposten-19300818-9f3ae0683908845fc9a98f8e82b146e7
+    - sunnmorsposten-19310810-0568e5cba9bac364abfb15c710a4bd99
+    - sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc
+sourceInventory:
+  - sourceId: sunnmorsposten-19300811-9cc0c90a3d95221f22da63519be1b299
+    title: Sunnmørsposten 1930-08-11
+    year: 1930
+    reviewStatus: reviewed
+  - sourceId: sunnmorsposten-19300818-9f3ae0683908845fc9a98f8e82b146e7
+    title: Sunnmørsposten 1930-08-18
+    year: 1930
+    reviewStatus: reviewed
+  - sourceId: sunnmorsposten-19310810-0568e5cba9bac364abfb15c710a4bd99
+    title: Sunnmørsposten 1931-08-10
+    year: 1931
+    reviewStatus: reviewed
+  - sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc
+    title: Sunnmørsposten 1931-08-17
+    year: 1931
+    reviewStatus: reviewed
+coverage:
+  mode: sections
+  expected: 5
+  reviewed: 5
+passes:
+  facsimile_review:
+    status: complete
+    findings: 4
+    note: Kampopplysninger i fire kampreferater og én resultattabell er kontrollert mot faksimilen.
+  explicit_results:
+    status: complete
+    findings: 4
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/kildekobling-1930-1931.md
+findings:
+  - id: 1930-08-10-kfk-aalesunds-fk
+    sources:
+      - { sourceId: sunnmorsposten-19300811-9cc0c90a3d95221f22da63519be1b299, page: "5" }
+      - { sourceId: nff-arbok-1930, page: "85 (NB-visning)" }
+      - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86" }
+      - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10" }
+    type: match_result
+    claim: { text: "Kristiansund FK–AaFK 1–4 den 10. august 1930 i NM 1. runde." }
+    confidence: certain
+    disposition: canonical_created
+    status: normalized
+    targets:
+      - { entity: match, id: 1930-08-10-kfk-aalesunds-fk, path: data/seasons/1930/matches/1930-08-10-kfk-aalesunds-fk.yaml }
+  - id: 1930-08-17-aalesunds-fk-skeid
+    sources:
+      - { sourceId: sunnmorsposten-19300818-9f3ae0683908845fc9a98f8e82b146e7, page: "5" }
+      - { sourceId: nff-arbok-1930, page: "85 (NB-visning)" }
+      - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86" }
+      - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10" }
+    type: match_result
+    claim: { text: "AaFK–Skeid 7–0 den 17. august 1930 på Nørve i NM 2. runde." }
+    confidence: certain
+    disposition: canonical_created
+    status: normalized
+    targets:
+      - { entity: match, id: 1930-08-17-aalesunds-fk-skeid, path: data/seasons/1930/matches/1930-08-17-aalesunds-fk-skeid.yaml }
+  - id: 1931-08-09-aalesunds-fk-ny-solheim
+    sources:
+      - { sourceId: sunnmorsposten-19310810-0568e5cba9bac364abfb15c710a4bd99, page: "2" }
+      - { sourceId: nff-arbok-1931, page: "69" }
+      - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86" }
+      - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10" }
+    type: match_result
+    claim: { text: "AaFK–Ny-Solheim 3–0 den 9. august 1931 i NM 1. runde. Ny-Solheim var et bergenslag." }
+    confidence: certain
+    disposition: canonical_created
+    status: normalized
+    targets:
+      - { entity: match, id: 1931-08-09-aalesunds-fk-ny-solheim, path: data/seasons/1931/matches/1931-08-09-aalesunds-fk-ny-solheim.yaml }
+  - id: 1931-08-16-gjovik-lyn-aalesunds-fk
+    sources:
+      - { sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc, page: "2" }
+      - { sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc, page: "3" }
+      - { sourceId: nff-arbok-1931, page: "69" }
+      - { sourceId: aalesunds-fotballklub-gjennem-1939-ec28, page: "86" }
+      - { sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9, page: "10" }
+    type: match_result
+    claim: { text: "Gjøvik-Lyn–AaFK 3–2 den 16. august 1931 i NM 2. runde." }
+    confidence: certain
+    disposition: canonical_created
+    status: normalized
+    targets:
+      - { entity: match, id: 1931-08-16-gjovik-lyn-aalesunds-fk, path: data/seasons/1931/matches/1931-08-16-gjovik-lyn-aalesunds-fk.yaml }
+unresolved: []
+createdAt: 2026-12-09
+notes:
+  - Omfanget er kampreferatene og resultatoversikten som er nevnt i reviewfila. De øvrige passene gjelder en eventuell bredere gjennomgang av avisutgavene.

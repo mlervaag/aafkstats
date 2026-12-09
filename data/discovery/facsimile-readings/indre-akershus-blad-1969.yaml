@@ -1,0 +1,35 @@
+# Lesing fra faksimilen av Indre Akershus Blad, Aalesund–Aurskog 7. september 1969.
+# Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Tidens Krav har ikke resultatet, bare tabellen. Aurskogs lokalavis hadde eget
+# referat tirsdagen etter og er andre kilde for resultatet. Den sier ikke dagen.
+# Lest fra faksimilen og OCR-teksten, som er åpen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/indre-akershus-blad-1969.yaml
+contract: nb-facsimile-readings@1
+newspaper: Indre Akershus Blad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Indre Akershus Blad er åpen for alle hos Nasjonalbiblioteket. Utgave og side står
+  ved lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte den ut.
+reviewLog: false
+readings:
+  - matchId: 1969-09-07-aalesunds-fk-aurskog
+    issueId: "6ad487c716f3b3752b685f4975f583dc"
+    urn: URN:NBN:no-nb_digavis_indreakershusblad_null_null_19690909_62_104_1
+    issued: 1969-09-09
+    page: 6
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 60, printedMinute: "15. min. av 2. omg.", type: goal, team: home, player: Olav Rebbestad }
+      - { minute: 80, printedMinute: "35. min. av 2. omg.", type: goal, team: home, player: Svein Rødland }
+    eventsWithheld: Avisa gir 1–0 til Rebbestad. Sunnmørsposten og NTB gir det til Per Skotte og har 2–0 sju minutter før slutt.
+    note: Eget referat. Ingen laguttak, dommer eller tilskuertall.

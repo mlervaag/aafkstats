@@ -1,0 +1,243 @@
+# Lesinger fra faksimilen av Romsdalsposten, AaFKs kamper i 1936–1947 som avisa har referat fra.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Romsdalsposten i Kristiansund dekket AaFKs kamper mot nordmørsklubbene og i norgesmesterskapet.
+#
+# OCR-teksten er brukt til å finne referatet, og navn, minutter og tall er lest i utsnitt av
+# faksimilen.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 10. min.» etter «2. omgang»
+# føres som 55. Et minutt føres bare der referatet oppgir det. «Etter kvarteret» og «etter en
+# halv time» gir ikke minutt.
+#
+# Navnene står slik avisa trykte dem. Mangler navnet på en målscorer, står `eventsWithheld`,
+# og mål og kort føres ikke i kampfila. Pause, dommer og lenken til referatet føres likevel.
+# Et omtrentlig tilskuertall («om lag 3000») føres i `attendanceApprox` og havner bare i
+# noten. Et spenn («4–5000») føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/romsdalsposten-1936-1947.yaml
+contract: nb-facsimile-readings@1
+newspaper: Romsdalsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Utgavene av Romsdalsposten som er brukt her, er åpne for alle hos Nasjonalbiblioteket. Utgave og
+  side står ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1936-09-27-mjondalen-aalesunds-fk
+    issueId: "8dc7a8521ec360a822cec386767fd104"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19360928_61_224_1
+    issued: 1936-09-28
+    page: 2
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    eventsWithheld: Notisen navngir ikke Mjøndalens målscorer.
+    events:
+      - { type: goal, team: home }
+    note: >-
+      Notis om 4. runde i norgesmesterskapet. Mjøndalen fikk seiersmålet «umiddelbart før
+      kampens slutt», så det sto 0–0 til pause. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1940-09-03-rollon-aalesunds-fk
+    issueId: "63ffa8bb6501c4a51e61c62e404a8191"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19400904_65_189_1
+    issued: 1940-09-04
+    page: 3
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    referee: Naess
+    events:
+      - { minute: 32, type: goal, team: away, player: Tr. Olsen }
+      - { minute: 40, type: goal, team: away, player: Nedregård }
+    note: >-
+      3. runde i norgesmesterskapet, spilt i Ålesund kvelden før. Ytre venstre T. Tollås la opp
+      til Tr. Olsens 1–0, og Nedregård headet inn 2–0 på frispark. Dommeren var fra
+      Kristiansund. «14–1500 tilskuere» er et spenn og er ikke ført. Ingen laguttak.
+  - matchId: 1945-09-02-kfk-aalesunds-fk
+    issueId: "ba820a895b4560256c9bf840738c4732"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19450903_70_198_1
+    issued: 1945-09-03
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 4400
+    referee: Rossvold
+    refereeClub: Kvik
+    events:
+      - { minute: 55, type: goal, team: home, player: Jarl Brun }
+      - { minute: 62, type: goal, team: home, player: Jarl Brun }
+      - { minute: 90, type: penalty_goal, team: away, player: Hågensen }
+    note: >-
+      Rundekamp i norgesmesterskapet på idrettsplassen i Kristiansund. «Ca. 4400 betalende
+      tilskuere», mens overskriften sier nesten 5000. Hågensen satte straffesparket et halvt
+      minutt før slutt. Dommeren fra Kvik, Trondheim, skrives både Rossvald og Rossvold.
+  - matchId: 1946-05-26-kfk-aalesunds-fk
+    issueId: "ea8ab87dc842016e1e42fc65fc23368e"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19460527_71_117_1
+    issued: 1946-05-27
+    page: 2
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    attendanceApprox: 1500
+    referee: Alf Moen
+    eventsWithheld: Referatet navngir ikke AaFKs to målscorere etter pause.
+    events:
+      - { minute: 18, type: goal, team: home, player: Rognskaug }
+      - { minute: 40, type: own_goal, team: away }
+      - { minute: 63, type: goal, team: away }
+      - { minute: 75, type: goal, team: away }
+    note: >-
+      Treningskamp i Kristiansund. Skuddet fra AaFKs senterløper gikk i mål via KFKs venstre
+      back fem minutter før pause. AaFKs ytre venstre og senterløper scoret etter 18 og 30
+      minutter av andre omgang. «Ca. 1500 tilskuere».
+  - matchId: 1946-06-23-clausenengen-aalesunds-fk
+    issueId: "0caa5fd99374e67a4f856d4fb3ff1bda"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19460624_71_140_1
+    issued: 1946-06-24
+    page: 1
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    referee: Alf Moen
+    refereeClub: Braatt
+    events:
+      - { minute: 55, type: penalty_goal, team: away, player: Øivind Hågensen }
+      - { type: goal, team: away, player: Karsten Nedregård }
+      - { type: goal, team: away, player: Trygve Olsen }
+    note: >-
+      1. runde i norgesmesterskapet i Kristiansund. Hågensen satte straffesparket etter 10
+      minutter av andre omgang, Nedregård scoret like etter og Trygve Olsen omtrent midt i
+      omgangen. Referatet fortsetter på side 2, der dommeren står. Ingen tilskuertall.
+  - matchId: 1946-08-11-aalesunds-fk-il-falken-hoyanger
+    issueId: "848839dbdab30567084aaf68d09cb804"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19460812_71_183_1
+    issued: 1946-08-12
+    page: 2
+    printed: { home: 2, away: 1 }
+    referee: Rolf Naess
+    refereeClub: KFK
+    eventsWithheld: Meldingen navngir ingen målscorere.
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { minute: 90, type: goal, team: home }
+    note: >-
+      Melding om rundekampen i Ålesund. Det sto 1–1 til kampens siste minutt, da AaFK scoret
+      vinnermålet. Rekkefølgen på de to første målene er ikke oppgitt. Ingen pause, tilskuertall
+      eller laguttak.
+  - matchId: 1946-08-25-aalesunds-fk-freidig
+    issueId: "c05f91fb3803b6ff83e8f182882fae3e"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19460826_71_195_1
+    issued: 1946-08-26
+    page: 2
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 3 }
+    referee: Alf Moen
+    eventsWithheld: Referatet navngir ingen målscorere.
+    events:
+      - { minute: 13, type: goal, team: away }
+      - { minute: 20, type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    note: >-
+      3. runde i norgesmesterskapet, referat fra avisas korrespondent i Ålesund. Freidig scoret
+      etter 12½ minutter og to ganger etter om lag 30. AaFK reduserte tre–fire minutter før
+      slutt. «Omkring 4–5000 tilskuere» er et spenn og ikke ført. Dommeren var fra Kristiansund.
+  - matchId: 1947-05-11-aalesunds-fk-kfk
+    issueId: "3b1c669c349dbce9322ea3ce0005ea55"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19470512_72_107_1
+    issued: 1947-05-12
+    page: 3
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 0, away: 3 }
+    attendance: 2500
+    eventsWithheld: Meldingen navngir ikke AaFKs tre målscorere.
+    events:
+      - { type: goal, team: away, player: Torvik }
+      - { type: goal, team: away, player: Grytnes }
+      - { type: goal, team: away, player: Wirum }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    note: >-
+      Melding om KFKs kamp i Ålesund. KFK ledet 3–0 etter første omgang ved Torvik, Grytnes og
+      Wirum, i den rekkefølgen meldingen nevner dem. AaFK scoret sine tre mål i andre omgang.
+      «Hele 2 500 tilskuere».
+  - matchId: 1947-06-07-kfk-aalesunds-fk
+    issueId: "5ceb3eefe1e7861438074bdc9b897045"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19470609_72_128_1
+    issued: 1947-06-09
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    referee: Edv. Roven
+    refereeClub: Clausenengen
+    events:
+      - { minute: 21, type: goal, team: home, player: Wirum }
+      - { minute: 34, type: goal, team: home, player: Wirum }
+      - { minute: 39, type: goal, team: home, player: Enge }
+    note: >-
+      KFKs jubileumskamp lørdag. Alle tre mål kom i første omgang. Det tredje kom «5 min.
+      senere» enn målet i det 34. minutt. Dommeren var fra C.F.K. Ingen tilskuertall eller
+      laguttak.
+  - matchId: 1947-06-15-aalesunds-fk-orsta
+    issueId: "35de2ea6cd946c242ce5959d17195afc"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19470616_72_134_1
+    issued: 1947-06-16
+    page: 4
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendanceApprox: 3000
+    referee: A. Heen
+    refereeClub: Aksla
+    eventsWithheld: Referatet navngir ikke scoreren av det andre målet.
+    events:
+      - { minute: 10, type: goal, team: home, player: Nedregård }
+      - { minute: 53, type: goal, team: home }
+    note: >-
+      Rundekamp i norgesmesterskapet i Ålesund. Nedregård scoret i det 10. minutt, og AaFK fikk
+      sitt andre mål etter 8 minutters spill i andre omgang. «Om lag 3000 tilskuere».
+  - matchId: 1947-06-22-clausenengen-aalesunds-fk
+    issueId: "7f43e24b92fb53e4b6d42690b1903d50"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19470623_72_140_1
+    issued: 1947-06-23
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    referee: Rolf Naess
+    refereeClub: KFK
+    events:
+      - { type: goal, team: away, player: Nedregård }
+      - { minute: 39, type: goal, team: home, player: Hasselø }
+      - { minute: 55, type: goal, team: home, player: Roll }
+      - { minute: 74, type: goal, team: home, player: Smistad }
+    note: >-
+      Rundekamp i Kristiansund. Nedregård headet AaFK i ledelsen i kampens første kvarter.
+      Hasselø utlignet minuttet etter et forsøk i det 38. Roll og Smistad scoret etter 10 og 29
+      minutter av andre omgang. Ingen tilskuertall.
+  - matchId: 1947-10-05-aalesunds-fk-clausenengen
+    issueId: "a740f82ded8a7deee5d0e870c1974dc2"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19471006_72_230_1
+    issued: 1947-10-06
+    page: 2
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    referee: Bjordal
+    refereeClub: Ørsta
+    eventsWithheld: Referatet navngir ikke AaFKs tre målscorere etter pause.
+    events:
+      - { minute: 12, type: goal, team: home, player: Sulebust }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: penalty_goal, team: away, player: Roll }
+      - { type: penalty_goal, team: home }
+    note: >-
+      Seriekamp i 1. divisjon, meldt fra Ålesund. Nedregård scoret etter en halv time. AaFK
+      gikk opp til 4–0 i løpet av fem minutter etter pause. Roll scoret på straffe midt i
+      omgangen, og AaFK satte en straffe senere. To spillere, én fra hvert lag, ble utvist.

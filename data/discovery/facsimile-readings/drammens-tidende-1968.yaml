@@ -1,0 +1,33 @@
+# Lesing fra faksimilen av Drammens Tidende og Buskeruds Blad, Aalesund–Mjøndalen
+# 25. august 1968. Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Tidens Krav har ikke resultatet av kampen, bare tabellen. Mjøndalens lokalavis hadde
+# eget referat dagen etter og er tredje kilde for resultatet. Den gir også minuttet for
+# målet, som Sunnmørspostens referat bare oppgir omtrent. Lest fra faksimilen og
+# OCR-teksten, som er åpen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/drammens-tidende-1968.yaml
+contract: nb-facsimile-readings@1
+newspaper: Drammens Tidende
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Drammens Tidende og Buskeruds Blad er åpen for alle hos Nasjonalbiblioteket. Utgave
+  og side står ved lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte den ut.
+reviewLog: false
+readings:
+  - matchId: 1968-08-25-aalesunds-fk-mjondalen
+    issueId: "8a0f80e3d3ff2f24bb4f0d0e99491d49"
+    urn: URN:NBN:no-nb_digavis_drammenstidendeogbus_null_null_19680826_85_196_1
+    issued: 1968-08-26
+    page: 5
+    printed: { home: 0, away: 1 }
+    referee: Paul B. Brandtzæg
+    events:
+      - { minute: 63, printedMinute: "18. minutt av annen omgang", type: goal, team: away, player: Jan Erik Holmen }
+    note: Resultatspalten på s. 6 har 0–1. Mjøndalens keeper Jan Erik Larsen ble skadet etter 40 minutter. Ingen laguttak.

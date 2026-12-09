@@ -16,15 +16,36 @@ away:
   score: 7
   halfTimeScore: 4
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Ingebrigtsen
+  - type: goal
+    team: away
+    player: Ingebrigtsen
+  - type: goal
+    team: away
+    player: Langva
+  - type: goal
+    team: away
+    player: Langva
+  - type: goal
+    team: away
+    player: Hanne
+  - type: goal
+    team: away
+    player: Hanne
+  - type: goal
+    team: away
+    player: Hanne
 report:
   body: |
     AaFK vant 7-0 mot Langevåg i 1. runde i Norgesmesterskapet (0-4 til pause). Målscorere ifølge Sunnmørsposten var Hanne (3), Ingebrigtsen (2) og Langva (2).
 externalReports:
   - publisher: Sunnmørsposten
     title: Langevåg—Aa. F. K. 0—7 (0—4).
-    date: 1929-08-05
     url: https://www.nb.no/items/59cbd92ee3b6f4fe7bb494c9ea463608?page=1
+    date: 1929-08-05
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/59cbd92ee3b6f4fe7bb494c9ea463608?page=2
     date: 1929-08-05
@@ -46,6 +67,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/59cbd92ee3b6f4fe7bb494c9ea463608?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1929-08-05, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "86"
@@ -65,8 +92,15 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: nff-arbok-1929
-    page: "95 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 95 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: NM-diagrammet er visuelt kontrollert; hjemme/borte følger diagrammets stjerneforklaring.
 confidence: confirmed
 conflicts: []

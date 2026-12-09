@@ -1,0 +1,90 @@
+id: 1969-09-14-stabaek-aalesunds-fk
+date: 1969-09-14
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: stabaek
+  score: 5
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: nadderud-stadion
+neutralVenue: false
+attendance: 600
+referee: Odd Andersen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f7b2181da99e98e9316531a400634519?page=1
+    date: 1969-09-15
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/9ae12d01bc1db6f828065d8e1061933f?page=16
+    date: 1969-09-15
+  - publisher: Asker og Bærums Budstikke
+    url: https://www.nb.no/items/ce8d19cfd89a03cbe069922f0a16a1d4?page=6
+    date: 1969-09-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f7b2181da99e98e9316531a400634519?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 15.9.1969 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ae12d01bc1db6f828065d8e1061933f?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.score
+      - away.score
+    note: Arbeiderbladet 15.9.1969 s. 17 har eget referat som sier at Stabæk vant 5–1 over Ålesund på Nadderud Stadion «i går», søndag 14. september. Tidens Krav har ikke resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f7b2181da99e98e9316531a400634519?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1969-09-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ae12d01bc1db6f828065d8e1061933f?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1969-09-15, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ce8d19cfd89a03cbe069922f0a16a1d4?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Asker og Bærums Budstikke 1969-09-15, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts:
+  - field: referee
+    values:
+      - value: Odd Andersen
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/f7b2181da99e98e9316531a400634519?page=1
+      - value: Oddvar Andreassen
+        providerId: nasjonalbiblioteket
+        note: "Arbeiderbladet: https://www.nb.no/items/9ae12d01bc1db6f828065d8e1061933f?page=16"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases: {}
+manual: []

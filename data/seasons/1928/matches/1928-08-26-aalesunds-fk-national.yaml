@@ -10,13 +10,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: national
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - type: penalty_goal
+    team: home
+    player: Hanne
+  - type: goal
+    team: away
+    player: Mortensen
+  - type: goal
+    team: home
+    player: Langva
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f4997dd07e6d1b8196898be8b6c96fa1?page=4
@@ -39,12 +48,14 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1928-cup-1928-08-26-aalesunds-fk-national
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4997dd07e6d1b8196898be8b6c96fa1?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1928-08-27, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19280827-f4997dd07e6d1b8196898be8b6c96fa1
     page: "5"
@@ -52,6 +63,19 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - sourceId: nff-arbok-1928
-    page: "71 (NB-visning)"
-    fields: [status, competition, home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 71 (NB-visning)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: NM-diagrammet er visuelt kontrollert; stjernen dokumenterer AaFK som hjemmelag.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1928-cup-1928-08-26-aalesunds-fk-national
+manual: []

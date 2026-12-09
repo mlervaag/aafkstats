@@ -9,21 +9,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: nordlandet
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: norvebana
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Strand
+  - type: goal
+    team: home
+    player: Nedregård
+  - minute: 56
+    type: missed_penalty
+    team: home
+    player: Hågensen
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-08-25 s. 3
-    date: 1947-08-25
     url: https://www.nb.no/items/6907ff25365ef85e08332b354883414e?page=3
+    date: 1947-08-25
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e9be772c18dce1d34feb4ba1024a0c3c?page=4
     date: 1947-08-26
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/e7a3529d5d449fd48d5ac0898e03ffc6?page=2
+    date: 1947-08-25
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/6907ff25365ef85e08332b354883414e?page=3
@@ -41,8 +55,19 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e7a3529d5d449fd48d5ac0898e03ffc6?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1947-08-25, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19470826-e9be772c18dce1d34feb4ba1024a0c3c
     page: "5"
     fields:
