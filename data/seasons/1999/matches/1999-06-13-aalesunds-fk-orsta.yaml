@@ -10,14 +10,28 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: orsta
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 600
+referee: Geir Hoel
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Kenneth Ove Sunde
+  - minute: 79
+    type: goal
+    team: home
+    player: Glenn Hartmann
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bef0bd358c333ba0a573180a9ae17037?page=16
+    date: 1999-06-14
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=113181&underside=kamper
@@ -32,6 +46,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 15120206054.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bef0bd358c333ba0a573180a9ae17037?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-06-14, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

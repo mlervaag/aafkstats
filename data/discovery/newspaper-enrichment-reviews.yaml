@@ -28013,7 +28013,7 @@ entries:
       - events
       - lineups.away
     newPlayers: 14
-    newEvents: 1
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -28138,7 +28138,7 @@ entries:
       - events
       - lineups.home
     newPlayers: 12
-    newEvents: 2
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -28565,7 +28565,7 @@ entries:
       - events
       - lineups.home
     newPlayers: 13
-    newEvents: 2
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -28690,7 +28690,7 @@ entries:
       - events
       - lineups.away
     newPlayers: 14
-    newEvents: 1
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
@@ -28732,109 +28732,133 @@ entries:
       - events
       - lineups.home
     newPlayers: 12
-    newEvents: 2
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1998-10-19, side 17, bekrefter Aalesunds FK–Odds Ballklubb 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-04-25-kolstad-fotball-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 04f44ef030ccdf35565b98ae6d909a73
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990426_117_95_1
+        url: https://www.nb.no/items/04f44ef030ccdf35565b98ae6d909a73?page=17
+        issued: 1999-04-26
+        page: "18"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 04f44ef030ccdf35565b98ae6d909a73
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990426_117_95_1
+    url: https://www.nb.no/items/04f44ef030ccdf35565b98ae6d909a73?page=17
+    issued: 1999-04-26
+    page: "18"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-04-26, side 18, bekrefter Kolstad Fotball–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-02-aalesunds-fk-sunndal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: a42bb829256e2dcd2cdba7e5b3a50c5f
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990503_117_100_1
-        url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=22
+        url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=20
         issued: 1999-05-03
-        page: "23"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "21"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a530
-          - unknown
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - standings
     issueId: a42bb829256e2dcd2cdba7e5b3a50c5f
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990503_117_100_1
-    url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=22
+    url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=20
     issued: 1999-05-03
-    page: "23"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a530
-    fieldsAdded: []
+    page: "21"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - externalReports
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-05-03, side 21, bekrefter Aalesunds FK–Sunndal 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-05-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 5cd6eada1adbfcc93c1606e6e2cf1b31
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990506_117_103_1
-        url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=26
+        url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=27
         issued: 1999-05-06
-        page: "27"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "28"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a531
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - results_board
-          - fixture_list
     issueId: 5cd6eada1adbfcc93c1606e6e2cf1b31
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990506_117_103_1
-    url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=26
+    url: https://www.nb.no/items/5cd6eada1adbfcc93c1606e6e2cf1b31?page=27
     issued: 1999-05-06
-    page: "27"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a531
-    fieldsAdded: []
+    page: "28"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-05-06, side 28, bekrefter Hødd–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-09-aalesunds-fk-ranheim
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: df8d1b790cfb83971840f178e9b58720
@@ -28842,73 +28866,124 @@ entries:
         url: https://www.nb.no/items/df8d1b790cfb83971840f178e9b58720?page=21
         issued: 1999-05-10
         page: "22"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a532
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - standings
-          - fixture_list
     issueId: df8d1b790cfb83971840f178e9b58720
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990510_117_106_1
     url: https://www.nb.no/items/df8d1b790cfb83971840f178e9b58720?page=21
     issued: 1999-05-10
     page: "22"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a532
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-05-10, side 22, bekrefter Aalesunds FK–Ranheim 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-12-aalesunds-fk-molde-2
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 04a74da61822455d09a37e4beb1a2e15
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990514_117_109_1
+        url: https://www.nb.no/items/04a74da61822455d09a37e4beb1a2e15?page=20
+        issued: 1999-05-14
+        page: "21"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 04a74da61822455d09a37e4beb1a2e15
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990514_117_109_1
+    url: https://www.nb.no/items/04a74da61822455d09a37e4beb1a2e15?page=20
+    issued: 1999-05-14
+    page: "21"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-05-14, side 21, bekrefter Aalesunds FK–Molde 2 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-16-skarbovik-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 3e84123e7a24781894f1d87a964c8d6d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990518_117_111_1
+        url: https://www.nb.no/items/3e84123e7a24781894f1d87a964c8d6d?page=16
+        issued: 1999-05-18
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 3e84123e7a24781894f1d87a964c8d6d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990518_117_111_1
+    url: https://www.nb.no/items/3e84123e7a24781894f1d87a964c8d6d?page=16
+    issued: 1999-05-18
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 1
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-05-18, side 17, bekrefter Skarbøvik–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-24-traeff-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 37cec61c0683346b58d667de9ce1233c
@@ -28916,128 +28991,247 @@ entries:
         url: https://www.nb.no/items/37cec61c0683346b58d667de9ce1233c?page=20
         issued: 1999-05-25
         page: "21"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a533
-          - results_board
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 37cec61c0683346b58d667de9ce1233c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990525_117_116_1
     url: https://www.nb.no/items/37cec61c0683346b58d667de9ce1233c?page=20
     issued: 1999-05-25
     page: "21"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a533
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
+      - referee
+      - events
+      - venueId
     newPlayers: 0
-    newEvents: 0
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-05-25, side 21, bekrefter Træff–Aalesunds FK 3–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-05-30-aalesunds-fk-nardo-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
-    newHistoricalObservations: 0
-    falsePositive: false
-    differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1999-06-05-orkla-fk-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
-    newHistoricalObservations: 0
-    falsePositive: false
-    differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1999-06-13-aalesunds-fk-orsta
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
-    newHistoricalObservations: 0
-    falsePositive: false
-    differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1999-06-27-aalesunds-fk-averoykameratene
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 3654650c9742ce86e5f4d9e960532386
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990531_117_121_1
+        url: https://www.nb.no/items/3654650c9742ce86e5f4d9e960532386?page=18
+        issued: 1999-05-31
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 3654650c9742ce86e5f4d9e960532386
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990531_117_121_1
+    url: https://www.nb.no/items/3654650c9742ce86e5f4d9e960532386?page=18
+    issued: 1999-05-31
+    page: "19"
     searchedIssues: 1
     ocrCandidates: 1
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-05-31, side 19, bekrefter Aalesunds FK–Nardo FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1999-06-05-orkla-fk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 32b506cab3a3c4972406efae7c7c1a7b
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990607_117_127_1
+        url: https://www.nb.no/items/32b506cab3a3c4972406efae7c7c1a7b?page=19
+        issued: 1999-06-07
+        page: "20"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 32b506cab3a3c4972406efae7c7c1a7b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990607_117_127_1
+    url: https://www.nb.no/items/32b506cab3a3c4972406efae7c7c1a7b?page=19
+    issued: 1999-06-07
+    page: "20"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 2
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1999-06-07, side 20, bekrefter Orkla FK–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1999-06-13-aalesunds-fk-orsta
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: bef0bd358c333ba0a573180a9ae17037
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990614_117_133_1
+        url: https://www.nb.no/items/bef0bd358c333ba0a573180a9ae17037?page=16
+        issued: 1999-06-14
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: bef0bd358c333ba0a573180a9ae17037
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990614_117_133_1
+    url: https://www.nb.no/items/bef0bd358c333ba0a573180a9ae17037?page=16
+    issued: 1999-06-14
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 2
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1999-06-14, side 17, bekrefter Aalesunds FK–Ørsta 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1999-06-27-aalesunds-fk-averoykameratene
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 318845597d5895cddd41d9bf2cb01409
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990628_117_145_1
+        url: https://www.nb.no/items/318845597d5895cddd41d9bf2cb01409?page=16
+        issued: 1999-06-28
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 318845597d5895cddd41d9bf2cb01409
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990628_117_145_1
+    url: https://www.nb.no/items/318845597d5895cddd41d9bf2cb01409?page=16
+    issued: 1999-06-28
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 15
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1999-06-28, side 17, bekrefter Aalesunds FK–Averøykameratene 13–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-07-04-aalesunds-fk-kolstad-fotball
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 882fb92875d07cf5e59162d938b65084
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990705_117_151_1
+        url: https://www.nb.no/items/882fb92875d07cf5e59162d938b65084?page=14
+        issued: 1999-07-05
+        page: "15"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 882fb92875d07cf5e59162d938b65084
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990705_117_151_1
+    url: https://www.nb.no/items/882fb92875d07cf5e59162d938b65084?page=14
+    issued: 1999-07-05
+    page: "15"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-07-05, side 15, bekrefter Aalesunds FK–Kolstad Fotball 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-07-07-volda-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -29046,35 +29240,41 @@ entries:
         url: https://www.nb.no/items/58dfcb628880a36ed481b40c7ade5346?page=21
         issued: 1999-07-08
         page: "22"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a534
-          - results_board
+        genres:
           - match_report
-          - fixture_list
     issueId: 58dfcb628880a36ed481b40c7ade5346
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990708_117_154_1
     url: https://www.nb.no/items/58dfcb628880a36ed481b40c7ade5346?page=21
     issued: 1999-07-08
     page: "22"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a534
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 3
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-07-08, side 22, bekrefter Volda–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-07-10-sunndal-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 18904b4981867d1d1cb84f437d1a69d3
@@ -29082,39 +29282,38 @@ entries:
         url: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
         issued: 1999-07-12
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a535
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: 18904b4981867d1d1cb84f437d1a69d3
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990712_117_157_1
     url: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
     issued: 1999-07-12
     page: "19"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a535
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
+      - venueId
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-07-12, side 19, bekrefter Sunndal–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-08-01-ranheim-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 4a7afd1ff9c62553f3ec27d1bac0924e
@@ -29122,168 +29321,244 @@ entries:
         url: https://www.nb.no/items/4a7afd1ff9c62553f3ec27d1bac0924e?page=16
         issued: 1999-08-02
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a536
-          - unknown
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 4a7afd1ff9c62553f3ec27d1bac0924e
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990802_117_175_1
     url: https://www.nb.no/items/4a7afd1ff9c62553f3ec27d1bac0924e?page=16
     issued: 1999-08-02
     page: "17"
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: *a536
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - referee
       - home.halfTimeScore
       - away.halfTimeScore
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-08-02, side 17, bekrefter Ranheim–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-08-08-aalesunds-fk-skarbovik
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d302372e738c2250bcc824e80606ef63
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990809_117_181_1
+        url: https://www.nb.no/items/d302372e738c2250bcc824e80606ef63?page=16
+        issued: 1999-08-09
+        page: "17"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d302372e738c2250bcc824e80606ef63
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990809_117_181_1
+    url: https://www.nb.no/items/d302372e738c2250bcc824e80606ef63?page=16
+    issued: 1999-08-09
+    page: "17"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-08-09, side 17, bekrefter Aalesunds FK–Skarbøvik 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-08-13-molde-2-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 94be228d478ef246160beb807ce47155
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990814_117_186_1
-        url: https://www.nb.no/items/94be228d478ef246160beb807ce47155?page=0
+        url: https://www.nb.no/items/94be228d478ef246160beb807ce47155?page=25
         issued: 1999-08-14
-        page: "1"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "26"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a537
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
     issueId: 94be228d478ef246160beb807ce47155
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990814_117_186_1
-    url: https://www.nb.no/items/94be228d478ef246160beb807ce47155?page=0
+    url: https://www.nb.no/items/94be228d478ef246160beb807ce47155?page=25
     issued: 1999-08-14
-    page: "1"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a537
-    fieldsAdded: []
+    page: "26"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-08-14, side 26, bekrefter Molde 2–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-08-22-aalesunds-fk-traeff
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: c792a1ebb61accb633f158b9c12f1898
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990824_117_194_1
-        url: https://www.nb.no/items/c792a1ebb61accb633f158b9c12f1898?page=27
-        issued: 1999-08-24
-        page: "28"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+      - issueId: ce6a9f1bbf9aaf0ac50ab08c11da0627
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990823_117_193_1
+        url: https://www.nb.no/items/ce6a9f1bbf9aaf0ac50ab08c11da0627?page=20
+        issued: 1999-08-23
+        page: "21"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a538
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-    issueId: c792a1ebb61accb633f158b9c12f1898
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990824_117_194_1
-    url: https://www.nb.no/items/c792a1ebb61accb633f158b9c12f1898?page=27
-    issued: 1999-08-24
-    page: "28"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a538
-    fieldsAdded: []
+    issueId: ce6a9f1bbf9aaf0ac50ab08c11da0627
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990823_117_193_1
+    url: https://www.nb.no/items/ce6a9f1bbf9aaf0ac50ab08c11da0627?page=20
+    issued: 1999-08-23
+    page: "21"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 5-0
-      newspaper: 2-0
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1999-08-23, side 21, bekrefter Aalesunds FK–Træff 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-08-29-nardo-fk-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: ed2089bff799c8d6723b73caa6a66526
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990830_117_199_1
+        url: https://www.nb.no/items/ed2089bff799c8d6723b73caa6a66526?page=18
+        issued: 1999-08-30
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: ed2089bff799c8d6723b73caa6a66526
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990830_117_199_1
+    url: https://www.nb.no/items/ed2089bff799c8d6723b73caa6a66526?page=18
+    issued: 1999-08-30
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-08-30, side 19, bekrefter Nardo FK–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-09-04-aalesunds-fk-orkla-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 01f1121a4a77fd49811a0f3cb3c32025
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990906_117_205_1
+        url: https://www.nb.no/items/01f1121a4a77fd49811a0f3cb3c32025?page=17
+        issued: 1999-09-06
+        page: "18"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 01f1121a4a77fd49811a0f3cb3c32025
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990906_117_205_1
+    url: https://www.nb.no/items/01f1121a4a77fd49811a0f3cb3c32025?page=17
+    issued: 1999-09-06
+    page: "18"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-09-06, side 18, bekrefter Aalesunds FK–Orkla FK 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-09-12-orsta-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -29292,33 +29567,38 @@ entries:
         url: https://www.nb.no/items/3fe97412b1c3fac8ab3c4884b18dcecc?page=18
         issued: 1999-09-13
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a539
+        genres:
           - match_report
-          - fixture_list
     issueId: 3fe97412b1c3fac8ab3c4884b18dcecc
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990913_117_211_1
     url: https://www.nb.no/items/3fe97412b1c3fac8ab3c4884b18dcecc?page=18
     issued: 1999-09-13
     page: "19"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a539
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 9
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-09-13, side 19, bekrefter Ørsta–Aalesunds FK 1–8. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-09-19-aalesunds-fk-volda
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     confidence: medium
     canonicalLinked: true
     evidenceIssues:
@@ -29327,53 +29607,76 @@ entries:
         url: https://www.nb.no/items/81cd5ae813c8084b82277761675caea1?page=23
         issued: 1999-09-20
         page: "24"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
         confidence: medium
-        genres: &a540
-          - fixture_list
-          - results_board
+        genres:
           - match_report
     issueId: 81cd5ae813c8084b82277761675caea1
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990920_117_217_1
     url: https://www.nb.no/items/81cd5ae813c8084b82277761675caea1?page=23
     issued: 1999-09-20
     page: "24"
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a540
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 6
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-09-20, side 24, bekrefter Aalesunds FK–Volda 6–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-09-26-averoykameratene-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 659bd99179fd8a3f910431c8f70be976
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990927_117_223_1
+        url: https://www.nb.no/items/659bd99179fd8a3f910431c8f70be976?page=18
+        issued: 1999-09-27
+        page: "19"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 659bd99179fd8a3f910431c8f70be976
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19990927_117_223_1
+    url: https://www.nb.no/items/659bd99179fd8a3f910431c8f70be976?page=18
+    issued: 1999-09-27
+    page: "19"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - externalReports
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1999-09-27, side 19, bekrefter Averøykameratene–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-10-03-aalesunds-fk-tromsdalen
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 84e26db039f8730da122cc6b22d659fe
@@ -29381,39 +29684,39 @@ entries:
         url: https://www.nb.no/items/84e26db039f8730da122cc6b22d659fe?page=16
         issued: 1999-10-04
         page: "17"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a541
-          - unknown
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: 84e26db039f8730da122cc6b22d659fe
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19991004_117_229_1
     url: https://www.nb.no/items/84e26db039f8730da122cc6b22d659fe?page=16
     issued: 1999-10-04
     page: "17"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a541
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1999-10-04, side 17, bekrefter Aalesunds FK–Tromsdalen 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1999-10-10-tromsdalen-aalesunds-fk
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: f15e67f870779fca91d9610ad4503a45
@@ -29421,35 +29724,33 @@ entries:
         url: https://www.nb.no/items/f15e67f870779fca91d9610ad4503a45?page=18
         issued: 1999-10-11
         page: "19"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a542
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - unknown
-          - fixture_list
     issueId: f15e67f870779fca91d9610ad4503a45
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19991011_117_235_1
     url: https://www.nb.no/items/f15e67f870779fca91d9610ad4503a45?page=18
     issued: 1999-10-11
     page: "19"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a542
-    fieldsAdded: []
-    newPlayers: 0
-    newEvents: 0
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    newPlayers: 13
+    newEvents: 7
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 4-1
-      newspaper: 8-1
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1999-10-11, side 19, bekrefter Tromsdalen–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 2000-04-24-stranda-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile

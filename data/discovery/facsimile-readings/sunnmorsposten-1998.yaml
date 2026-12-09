@@ -8,9 +8,10 @@
 # børsen er en vurdering og føres ikke. Mot Hødd har begge lag egen børs. Mot de andre lagene står
 # bare AaFKs lag i avisa.
 #
-# Fra høsten skriver flere børser spilletid i stedet for innbyttingsminutt («i 21 min.»). Da føres
-# hvem som gikk ut, men ikke minuttet. En innbytter som står på egen rad uten parentes, som
-# «Navn (60. min.)», har bare fått minuttet ført, fordi det er uklart hvem han erstattet.
+# Fra høsten skriver flere børser spilletid i stedet for innbyttingsminutt («i 21 min.»). Da er
+# minuttet regnet som 90 minus spilletiden, slik NB_FAKSIMILE_AGENTOPPDRAG.md sier. En innbytter
+# som står på egen rad uten parentes, som «Navn (60. min.)», har bare fått minuttet ført, fordi
+# det er uklart hvem han erstattet.
 # NM-kampen mot Velledalen/Ringen har bare boksen, uten lag og tilskuertall.
 #
 # Føres inn i kampfilene med:
@@ -358,13 +359,14 @@ readings:
       - team: away
         starters: [Frank Mathiesen, Christian Busæt, Hermann Ekeberg, Johnny Vattøy, John Arne Riise, Pål Stadsnes, Ola Svensson, Glenn Hartmann, Trond Fredriksen, Dag Petter Breivik, Erling Ytterland]
         substitutes:
-          - { player: Amund Skiri, replaced: Johnny Vattøy }
-          - { player: Kenneth Sunde, replaced: Trond Fredriksen }
-          - { player: Bjørn Tore Hansen, replaced: Dag Petter Breivik }
+          - { player: Amund Skiri, minute: 89, replaced: Johnny Vattøy }
+          - { player: Kenneth Sunde, minute: 85, replaced: Trond Fredriksen }
+          - { player: Bjørn Tore Hansen, minute: 80, replaced: Dag Petter Breivik }
     note: >-
-      3. runde i NM. Bildeteksten sier «i går kveld» i fredagsavisa. Boksen gir AaFKs lag, med
-      spilletid for innbytterne («i 5 min.»), så minuttene er ikke ført. Dommeren Jon E. Skjervold, Fet,
-      ble byttet ut med Erik Ræstad, Molde, fra 38. minutt. Ingen laguttak for Stabæk.
+      3. runde i NM. Bildeteksten sier «i går kveld» i fredagsavisa. Børsen gir spilletid
+      (Skiri 1, Sunde 5 og Hansen 10 minutter), og minuttet er 90 minus spilletiden. Dommeren
+      Jon E. Skjervold, Fet, ble byttet ut med Erik Ræstad, Molde, fra 38. minutt. Ingen
+      laguttak for Stabæk.
   - matchId: 1998-06-07-aalesunds-fk-raufoss-il
     issueId: "41f73b0c8385002719c9c3352163b252"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980608_116_129_1
@@ -440,11 +442,12 @@ readings:
       - team: home
         starters: [Frank Mathiesen, Johnny Vattøy, Herman Ekeberg, Brian Strømsholm, Pål Stadsnes, Amund Skiri, Glenn Hartmann, Ola Svendsson, Dag Petter Breivik, Erling Ytterland, John Arne Riise]
         substitutes:
-          - { player: Bjørn Brundgot, replaced: Ola Svendsson }
+          - { player: Bjørn Brundgot, minute: 85, replaced: Ola Svendsson }
     note: >-
-      Referatet sier at Byåsen-treneren var fornøyd «i går» i mandagsavisa. Laget er fra AaFK-børsen,
-      som skriver «Ola Svendsson» og «Bjørn Brundgot». Innbytteren står med spilletid («i 5 min.»), så
-      minuttet er ikke ført. Ingen laguttak for Byåsen.
+      Referatet sier at Byåsen-treneren var fornøyd «i går» i mandagsavisa. Laget er fra
+      AaFK-børsen, som skriver «Ola Svendsson» og «Bjørn Brundgot». Innbytteren står med
+      spilletid («i 5 min.»), og minuttet er regnet som 90 minus spilletiden. Ingen laguttak
+      for Byåsen.
   - matchId: 1998-06-28-odds-ballklubb-aalesunds-fk
     issueId: "82872f62e05c1491e83af3ea6157b147"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980629_116_147_1
@@ -714,12 +717,13 @@ readings:
       - team: home
         starters: [Frank Mathiesen, Per Olav Sætre, Herman Ekeberg, Brian Strømsholm, Joachim Torp, Kenneth Ove Sunde, Amund Skiri, Glenn Hartmann, Arnt Vidar Fiskerstrand, Johnny Vattøy, Erling Ytterland]
         substitutes:
-          - { player: Kristian Klausen, replaced: Johnny Vattøy }
-          - { player: Dag Petter Breivik, replaced: Erling Ytterland }
+          - { player: Kristian Klausen, minute: 88, replaced: Johnny Vattøy }
+          - { player: Dag Petter Breivik, minute: 84, replaced: Erling Ytterland }
     note: >-
-      Bildeteksten sier «på Kråmyra i går» i mandagsavisa. Laget er fra AaFK-børsen. Innbytterne står
-      med spilletid («i 2 min.», «i 6 min.»), så minuttene er ikke ført. Ingen laguttak for Lyn.
-      Dommeren står som «Stig-Rune Krokdal» og er ført med arkivets skrivemåte.
+      Bildeteksten sier «på Kråmyra i går» i mandagsavisa. Laget er fra AaFK-børsen.
+      Innbytterne står med spilletid, Klausen 2 og Breivik 6 minutter, og minuttene er regnet
+      som 90 minus spilletiden. Ingen laguttak for Lyn. Dommeren står som «Stig-Rune Krokdal»
+      og er ført med arkivets skrivemåte.
   - matchId: 1998-09-20-raufoss-il-aalesunds-fk
     issueId: "a970fd32fd62864199c167402789995b"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19980921_116_219_1
@@ -791,13 +795,14 @@ readings:
       - team: away
         starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Per Olav Sætre, Pål Stadsnes, Arnt Vidar Fiskerstrand, Trond Fredriksen, Erling Ytterland, Glenn Hartmann, Johnny Vattøy, Kristian Klausen]
         substitutes:
-          - { player: Kenneth Ove Sunde, replaced: Glenn Hartmann }
-          - { player: Christian Busæt, replaced: Johnny Vattøy }
-          - { player: Brian Strømsholm, replaced: Kristian Klausen }
+          - { player: Kenneth Ove Sunde, minute: 14, replaced: Glenn Hartmann }
+          - { player: Christian Busæt, minute: 87, replaced: Johnny Vattøy }
+          - { player: Brian Strømsholm, minute: 72, replaced: Kristian Klausen }
     note: >-
-      Referatet i mandagsavisa sier «mot Byåsen lørdag». Laget er fra AaFK-børsen. Innbytterne står med
-      spilletid («i 76 min.», «i 3 min.», «i 18 min.»), så minuttene er ikke ført. Faktaboksen har ingen
-      kortlinje. Ingen laguttak for Byåsen. Arkivet har dommeren bare som «Stig Arne».
+      Referatet i mandagsavisa sier «mot Byåsen lørdag». Laget er fra AaFK-børsen, med
+      spilletid (Sunde 76, Busæt 3 og Strømsholm 18 minutter), og minuttet er 90 minus
+      spilletiden. Boksen har ingen kortlinje. Ingen laguttak for Byåsen. Arkivet har dommeren
+      bare som «Stig Arne».
   - matchId: 1998-10-18-aalesunds-fk-odds-ballklubb
     issueId: "4b1a60ea855bb3357a03561013ab68e8"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19981019_116_243_1
@@ -820,7 +825,8 @@ readings:
       - team: home
         starters: [Frank Mathiesen, Christian Busæt, Per Olav Sætre, Herman Ekeberg, Joachim Torp, Trond Fredriksen, Erling Ytterland, Kenneth Ove Sunde, Arnt Vidar Fiskerstrand, Johnny Vattøy, Pål Stadsnes]
         substitutes:
-          - { player: Brian Strømsholm, replaced: Christian Busæt }
+          - { player: Brian Strømsholm, minute: 69, replaced: Christian Busæt }
     note: >-
-      Referatet i mandagsavisa sier «i går var Odd-laget en stor skuffelse». Laget er fra AaFK-børsen.
-      Innbytteren står med spilletid («i 21 min.»), så minuttet er ikke ført. Ingen laguttak for Odd.
+      Referatet i mandagsavisa sier «i går var Odd-laget en stor skuffelse». Laget er fra
+      AaFK-børsen. Innbytteren står med spilletid («i 21 min.»), og minuttet er regnet som 90
+      minus spilletiden. Ingen laguttak for Odd.
