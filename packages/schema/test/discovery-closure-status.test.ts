@@ -76,7 +76,8 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1965 && entry.currentCoordinate.season <= 1974)).toHaveLength(16);
     // Tidligere ukoblede Wave 2-påstander som nå er koblet til kanoniske kamper
     // skal ikke bli liggende i review-køen. De fire linjene for 1955 mot Rollon, Sykkylven,
-    // Langevåg og Hødd er koblet til kamper lest i Sunnmørsposten.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(79);
+    // Langevåg og Hødd er koblet til kamper lest i Sunnmørsposten, og det samme gjelder
+    // linjene for høsten 1956 mot Rollon og Hødd.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(77);
   }, 120_000);
 });
