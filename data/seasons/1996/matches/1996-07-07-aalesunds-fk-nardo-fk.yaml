@@ -10,14 +10,68 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: nardo-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 876
+referee: Tommy Skjerven
+events:
+  - minute: 14
+    type: goal
+    team: away
+    player: Frank Roger Myrenget
+  - minute: 20
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 60
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 68
+    type: substitution
+    team: home
+    player: Erik Birkevold
+    playerOff: Ola Engvik
+  - minute: 75
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Rune Sunde
+  - minute: 78
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 80
+    type: goal
+    team: away
+    player: Tom Kjeldsberg
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Bjarne Austrheim
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Tor Oddvar Torve
+      - Erik Birkevold
+      - Johnny Vattøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e8070418ec5efa9d1d0b98000793c488?page=14
+    date: 1996-07-08
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83065&underside=kamper
@@ -32,6 +86,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99066.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8070418ec5efa9d1d0b98000793c488?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-07-08, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

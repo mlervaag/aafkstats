@@ -16,10 +16,60 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 91
+referee: Ole P. Ødegaard
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Paal Nysæther
+  - minute: 46
+    type: goal
+    team: away
+    player: Roy Magne Sunde
+  - minute: 62
+    type: goal
+    team: home
+    player: Trond Svendheim
+  - minute: 77
+    type: substitution
+    team: away
+    player: Erik Birkevold
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 77
+    type: substitution
+    team: away
+    player: Arnt Johnny Tanem
+    playerOff: Erling Ytterland
+  - minute: 77
+    type: substitution
+    team: away
+    player: Remi Hanssen
+    playerOff: Dag Petter Breivik
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Tor Oddvar Torve
+      - Bjarne Austrheim
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Erik Birkevold
+      - Arnt Johnny Tanem
+      - Remi Hanssen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=20
+    date: 1996-06-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=18
     date: 1996-06-03
 providers:
   - providerId: fotball-no
@@ -43,13 +93,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99039"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba40c12812f145b4a45d67ef5346bce1?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-06-03, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960603-ba40c12812f145b4a45d67ef5346bce1
     page: "21"
@@ -59,4 +111,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 91
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99039"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

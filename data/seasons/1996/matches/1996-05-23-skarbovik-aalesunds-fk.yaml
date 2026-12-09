@@ -10,13 +10,35 @@ competition:
 home:
   clubId: skarbovik
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Arild Ødegård
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 61
+    type: goal
+    team: home
+    player: Odd Arne Drønnen
+  - minute: 68
+    type: goal
+    team: home
+    player: Flemming Dyrkorn
+  - minute: 90
+    type: goal
+    team: home
+    player: Kenneth Rongve
+  - minute: 90
+    stoppage: 2
+    type: goal
+    team: away
+    player: Rune Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/eb269a040aff2992d164569c9761a22b?page=20
@@ -39,19 +61,32 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1996-cup-1996-05-23-skarbovik-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb269a040aff2992d164569c9761a22b?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1996-05-24, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1996
     page: "19"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19960524-eb269a040aff2992d164569c9761a22b
     page: "21"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1996-cup-1996-05-23-skarbovik-aalesunds-fk
+manual: []

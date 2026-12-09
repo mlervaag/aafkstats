@@ -10,16 +10,71 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: bryne
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 518
+referee: Per Ivar Staberg
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Fredrik Horn
+  - minute: 22
+    type: goal
+    team: home
+    player: Ola Engvik
+  - minute: 42
+    type: goal
+    team: away
+    player: Fredrik Horn
+  - minute: 46
+    type: substitution
+    team: home
+    player: Tor Oddvar Torve
+    playerOff: Bjarne Austrheim
+  - minute: 47
+    type: goal
+    team: home
+    player: Ola Engvik
+  - minute: 69
+    type: substitution
+    team: home
+    player: Erik Birkevold
+    playerOff: Christian Busæt
+  - minute: 75
+    type: substitution
+    team: home
+    player: Rune Sunde
+    playerOff: Johnny Vattøy
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Erik Birkevold
+      - Tor Oddvar Torve
+      - Rune Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=0
+    date: 1996-06-17
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=18
     date: 1996-06-17
 providers:
   - providerId: fotball-no
@@ -40,6 +95,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8ca4e8bc064184bba10741c1bbfe8bd5?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-06-17, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960617-8ca4e8bc064184bba10741c1bbfe8bd5
+    page: "1"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +121,3 @@ aliases:
   fotball-no: "99044"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19960617-8ca4e8bc064184bba10741c1bbfe8bd5
-    page: "1"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
