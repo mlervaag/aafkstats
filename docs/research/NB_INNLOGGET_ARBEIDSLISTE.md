@@ -9,6 +9,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
+| 1936–1947 | Sunnmørsposten | 26 av 39 | Bare kamper som manglet felt. Ni er ikke funnet i avisa, AaFK–Drafn 1947 var mot Drammens Ballklubb en annen dag, to ga ikke noe nytt, og KFK–AaFK 1945 (bare banen mangler) er ikke lest. Se avvikene under 1936–1947 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -175,6 +176,41 @@ Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere m
 `2007-04-15` Sandefjord (alle tre), `2007-05-16` Strømsgodset, `2007-05-28` Viking (Soma 80 eller 81,
 Pimpong 81 eller 83), `2007-09-02` Lyn (tre mål) og `2007-09-30` Tromsø (tre mål). Slike
 forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde avgjør.
+
+### 1936–1947
+
+Lesingen fylte bare tomme felt. Disse kampene ble ikke funnet i utgaven som skulle ha
+referatet, og flere av dem kan være feil ført fra medlemsbladet eller OCR-køen. De må
+vurderes mot de andre kildene før noe endres:
+
+- `1938-05-22-aalesunds-fk-hodd`: SMP 23.5.1938 har ingen slik kamp. Hødd spilte
+  NM-kvalifisering mot Langevåg i Ulsteinvik samme søndag.
+- `1938-06-06-fk-sykkylven-aalesunds-fk`: SMP 7.6.1938 har bare Træff–AaFK 1–3 i Molde den dagen.
+- `1945-07-13-aalesunds-fk-rollon`: SMP 14.7.1945 har bare B-turneringen.
+- `1945-08-05-traeff-aalesunds-fk`: SMP 7.8.1945 s. 3 melder at 1. runde i NM spilles søndagen etter.
+- `1945-09-22-aalesunds-fk-rollon`: SMP 24.9.1945 har bare AaFK–Volda 3–1 den lørdagen.
+- `1945-09-30-spjelkavik-aalesunds-fk`: SMP 1.10.1945 s. 2 har bare oldboyskampen AFK–Spjelkavik 5–0.
+- `1947-07-07-aalesunds-fk-drafn`: SMP 27.6.1947 s. 4 har «Ålesund vant 3–2 over Drammens
+  Ballkl.» på Nørve 26. juni, dommer Hans Peter Dalen, Rollon. Medlemsbladet trykte «ÅFK—Dr.
+  Ballklubb 3—2», og det ble koblet til Drafn. Motstander og dato ser begge feil ut.
+- `1947-08-24-aalesunds-fk-molde-fk`: SMP 25.8.1947 s. 2 har ingen slik kamp. Tabellen i SMP
+  26.8 s. 4 gir ÅFK to kamper (én seier, én uavgjort, 6–4) etter søndagen, og uavgjort var 1–1
+  mot Nordlandet samme dag.
+- `1947-09-21-kfk-aalesunds-fk`: SMP 22.9.1947 s. 3 har K.F.K.–Molde F.K. i Molde, og tabellen
+  der gir ÅFK ett tap, mot Clausenengen 7. september. ÅFK spilte A-klassekampen mot Rollon
+  (3–1 på Nørve) samme dag. Kampen ser ut til å være feillest.
+- `1947-10-26-aalesunds-fk-frigg`: SMP 27.10.1947 har seriekampen Mjøndalen–Frigg samme
+  søndag og intet referat fra Ålesund.
+
+Datoer der avisa sier noe annet enn kampfila. Datoene er ikke endret, og lesingene har det i notatet:
+
+- `1945-10-20-aalesunds-fk-kfk` og `1946-09-07-aksla-aalesunds-fk`: mandagsavisa sier «i går»,
+  altså søndag 21. oktober og 8. september.
+- `1947-06-15-aalesunds-fk-rollon`: pokalkampen ble spilt tirsdag 10. juni («i går kveld» i
+  SMP 11.6, «tirsdag» i ukeoversikten 17.6).
+
+KFK–AaFK 2–2 i Kristiansund 16. juni 1946 (SMP 17.6.1946 s. 2) finnes ikke i arkivet. Kampen
+er ikke opprettet.
 
 ### 1980
 
@@ -1043,7 +1079,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
+   1936–1947 for kampene som manglet felt. Kampene fra 1936–1947 som ikke ble funnet, står
+   under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
