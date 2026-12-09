@@ -1,0 +1,121 @@
+id: 1955-05-15-rollon-aalesunds-fk
+date: 1955-05-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1955
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: norvebana
+neutralVenue: false
+referee: Olav Bigseth
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Arne Kalvø
+  - type: goal
+    team: home
+    player: Arne Jeppesen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4d863e801d0be7f77540793da36ed141?page=1
+    date: 1955-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4d863e801d0be7f77540793da36ed141?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 16.5.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «Fortjent Rollon-seir 2–1 over ÅFK» sier at landsdelsseriekampen ble spilt «på Nørve i går», søndag 15. mai, og at ÅFK ledet 1–0 ved pause. Arkivet førte kampen som AaFK–Rollon 2–4, en treningskamp, etter OCR av samme side. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c5e5988d379d5ea705113f0833418f88?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 20.5.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Poengstillingen i Sunnmørsposten 20.5.1955 s. 2 gir ÅFK 12 kamper, 4–3–5 og 22–22. Det går bare opp med tap 1–2 i denne kampen og seier 3–0 over Sykkylven 19.5. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4d863e801d0be7f77540793da36ed141?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-05-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+    note: Oversikten over 1955 (s. 14) fører ÅFK–Rollon 1–1 under «1. division», uten stjerne. Se konflikten.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 16.5.1955 s. 2, referatet, lest i faksimile.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 20.5.1955 s. 2, poengstillingen går bare opp med 2–1 til Rollon.
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Arkivets tidligere verdi, AaFK–Rollon 2–4, bygd på OCR av Sunnmørsposten 16.5.1955. Faksimilen var ikke lest.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 14 fører ÅFK–Rollon 1–1 uten stjernen som merker bortekamp.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatet i Sunnmørsposten og spalten i Tidens Krav 16.5.1955 s. 2 sier 2–1 til Rollon. Poengstillingen 20.5 og sluttabellen for 1954/55 (5–4–5, 25–24) går bare opp med 2–1. OCR-verdien og medlemsbladet for 1965 avviker.
+    locked: false
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 16.5.1955 s. 2, referatet, lest i faksimile.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 20.5.1955 s. 2, poengstillingen går bare opp med 2–1 til Rollon.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Arkivets tidligere verdi, AaFK–Rollon 2–4, bygd på OCR av Sunnmørsposten 16.5.1955. Faksimilen var ikke lest.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 14 fører ÅFK–Rollon 1–1 uten stjernen som merker bortekamp.
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatet i Sunnmørsposten og spalten i Tidens Krav 16.5.1955 s. 2 sier 2–1 til Rollon. Poengstillingen 20.5 og sluttabellen for 1954/55 (5–4–5, 25–24) går bare opp med 2–1. OCR-verdien og medlemsbladet for 1965 avviker.
+    locked: false
+tags: []
+aliases: {}
+manual: []
