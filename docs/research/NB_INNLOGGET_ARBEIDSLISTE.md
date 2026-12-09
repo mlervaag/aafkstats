@@ -26,6 +26,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1996 | Sunnmørsposten | 23 av 23 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 1998 | Sunnmørsposten | 29 av 29 | |
+| 1999 | Sunnmørsposten | 25 av 25 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -547,18 +548,21 @@ Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke 
 avisa har ingen spillerbørs for AaFK. Kampene kom fra RSSSF, og datoene er holdt mot
 dagsordet i referatet, ingressen eller bildeteksten.
 
-Disse må rettes i en egen PR, med unntak først, som AaFK–Stranda fra 1990:
+Disse er rettet med unntakene fra #403, som AaFK–Stranda fra 1990:
 
 - `1994-05-04-brattvag-aalesunds-fk` (NM): boksen trykker «2–5 e.e.o. 2–2 (1–1)», og
   målrekka har AaFKs tre siste mål i 104., 116. og 118. minutt. Det sto altså 2–2 etter
-  ordinær tid og 0–3 i ekstraomgangene. Arkivet har 2–5 som score og ingen `extraTime`.
+  ordinær tid og 0–3 i ekstraomgangene. Arkivet hadde 2–5 som score og ingen `extraTime` fra
+  RSSSF, og er rettet til 2–2 og 0–3 i ekstraomgangene.
 - `1994-05-19-aalesunds-fk-hodd` (NM): boksen trykker 1–2 etter ekstraomganger og 1–1 etter
-  ordinær tid, med Tommy Syltes vinnermål i 100. minutt. Arkivet har 1–2 som score og
-  `extraTime` 0–0. Arkivet har også dommeren som «Ole Bjorn» fra en tidligere OCR-lesing.
-  Boksen skriver Ole Bjørn Moen, Malmefjorden, som i to seriekamper samme år.
-- `1994-07-23-aalesunds-fk-byasen`: referatet står i lørdagsavisa 23. juli og kaller kampen
-  «gårsdagens toppoppgjør», altså fredag 22. juli. Arkivet har 23. juli. Mandagsavisa
-  25. juli har bare resultatet. Datoen er ikke endret.
+  ordinær tid, med Tommy Syltes vinnermål i 100. minutt. Arkivet hadde 1–2 som score og
+  `extraTime` 0–0, og er rettet til 1–1 og 0–1 i ekstraomgangene. Dommeren sto som «Ole Bjorn»
+  fra en tidligere OCR-lesing og er rettet til Ole Bjørn Moen, Malmefjorden, som boksen
+  skriver og som i to seriekamper samme år.
+- `1994-07-22-aalesunds-fk-byasen`: referatet står i lørdagsavisa 23. juli og kaller kampen
+  «gårsdagens toppoppgjør», altså fredag 22. juli. Mandagsavisa 25. juli har bare resultatet.
+  Arkivet hadde 23. juli fra RSSSF. Kampen er flyttet og har fått ny ID, og datoen har en
+  avgjort konflikt.
 
 Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1994-04-24` Florø,
 `1994-08-14` Langevåg og `1994-09-10` Kolstad. For `1994-10-01` Sunndal gir heller ikke
@@ -682,8 +686,8 @@ har begge lagene egen børs. Mot de andre lagene står bare AaFKs lag.
 ### 1998
 
 Alle 29 kampene i 1. divisjon og NM er lest. Boksen og børsen er som i 1997. Fra høsten
-skriver flere børser spilletid i stedet for innbyttingsminutt («i 21 min.»). Da er det ført hvem
-som gikk ut, men ikke minuttet. Ingen mål mangler minutt. Sesongen stemmer med tabellen:
+skriver flere børser spilletid i stedet for innbyttingsminutt («i 21 min.»). Da er minuttet
+regnet som 90 minus spilletiden, slik agentoppdraget sier. Ingen mål mangler minutt. Sesongen stemmer med tabellen:
 10 seire, 4 uavgjorte og 12 tap, 26–41 og 34 poeng.
 
 - `1998-05-13-aalesunds-fk-clausenengen` (NM): Sunnmørsposten har 2–0 i 14. og 4–1 i 78.
@@ -701,7 +705,9 @@ som gikk ut, men ikke minuttet. Ingen mål mangler minutt. Sesongen stemmer med 
 - `1998-04-22-velledalen-ringen-aalesunds-fk` (NM): boksen har ikke tilskuertall eller lag.
 - `1998-05-21-eik-tonsberg-aalesunds-fk`: boksen har ikke pausestilling.
 - Ti innbyttere i åtte kamper står på egen rad med minutt, uten parentes. Da er det uklart hvem
-  de erstattet, og bare minuttet er ført. Ti innbyttere i fem kamper står med spilletid.
+  de erstattet, og bare minuttet er ført. Ti innbyttere i fem kamper står med spilletid. De ble
+  først ført uten minutt. Med lesingen av 1999 er børsene lest på nytt, og minuttene er ført for
+  hånd i kampfilene, fordi kommandoen ikke fører hendelser inn i en kamp som har hendelser.
 - Navn: «Arnt V. Fiskerstrand», «Hermann Ekeberg» og «Frank Mathisen» er ført som i 1997.
   «Kenneth Sunde», «Christian Buset», «Ola Svenson», «Ola Svendsson» og «Bjørn Brundgot» er
   ført som Kenneth Ove Sunde, Christian Busæt, Ola Svensson og Bjørn Brungot, slik børsene
@@ -711,6 +717,49 @@ som gikk ut, men ikke minuttet. Ingen mål mangler minutt. Sesongen stemmer med 
   Eriksen og «Stig-Rune Krokdal» som Stig Rune Krokdal, slik arkivet og de andre boksene har dem.
 - `data/seasons/1998/season.yaml` har `competitionId: nm` og `relegated: false`, men 1998 var
   en sesong i 1. divisjon, og tabellen har AaFK som nedrykket. Fila er ikke rettet.
+
+### 1999
+
+Alle 25 kampene i 2. divisjon, NM og kvalifiseringen er lest. 2. divisjon var nivå 3. Boksen
+heter «fakta» og gir resultat og pause, bane, tilskuere, målrekka med minutt, dommer med klubb
+og kort uten minutt. Den har ikke laget, og det er ingen spillerbørs ved referatet. «Stjerner
+AaFK» er avisas vurdering og føres ikke. Bare returkampen mot Tromsdalen har AaFKs lag med
+innbyttere. Seriekampene stemmer med tabellen: 17 seire, 5 uavgjorte og 0 tap, 83–17 og 56
+poeng. Kvalifiseringen endte 3–1 hjemme og 1–4 etter ekstraomganger borte, 4–5 sammenlagt, og
+Tromsdalen rykket opp, slik sesongfila sier.
+
+- `1999-05-05-hodd-aalesunds-fk` (NM): boksen har «2–0 EEO (0–0 ord. tid)», uten pause. Arkivet
+  har resultatet 2–0 og ekstraomgangene 0–0. Etter regelen fra 1990 skal resultatet være 0–0 og
+  ekstraomgangene 2–0. Fila er ikke rettet. Referatet står på side 28, mens arkivets lenke viser
+  til side 27.
+- `1999-10-10-tromsdalen-aalesunds-fk`: boksen har «4–1 e.e.o., 3–1 ordinær tid». Arkivet har
+  4–1 uten ekstraomganger, og skulle hatt 3–1 og ekstraomgangene 1–0. Fila er ikke rettet. Banen
+  «Tromsdalen kunstgress» er ikke ført, fordi kampfila sier at banen er utelatt med vilje, mens
+  `tuil-arena.yaml` sier at banen het Tromsdalen kunstgress til april 2010. Det må avgjøres før
+  kampen får bane. Selvmålet i 74. minutt har ikke navn.
+- Tidens Krav har tre kamper fra 1999 lest fra før. Sunnmørsposten sier noe annet om
+  målminuttene i alle tre, og mål og kort er holdt tilbake: `1999-05-02-aalesunds-fk-sunndal`
+  (Utnes' mål i 20. minutt er straffe hos Sunnmørsposten, og Sundes mål står i 72. mot 73.),
+  `1999-07-10-sunndal-aalesunds-fk` (fire av fem målminutter skiller med ett til to minutter)
+  og `1999-09-26-averoykameratene-aalesunds-fk` (27. og 52. mot 26. og 50.). Begge avisene har
+  bare Sunde som målscorer for AaFK 2. mai.
+- Dommeren fra Vartdal står som «Svein Ivar Aarskog» i boksene 12. mai og 10. juli. Tidens Krav
+  har «Svein Olav Aarskog» 10. juli, og arkivet har det navnet der. Dommeren er ført som trykt
+  12. mai og holdt tilbake 10. juli. Hvilket fornavn som er riktig, er ikke avklart.
+- `1999-07-04-aalesunds-fk-kolstad-fotball`: referatet har ikke dagord, så datoen er ikke
+  bekreftet i denne utgaven. Datoen står. De andre 24 datoene er bekreftet av dagord, blant
+  annet «onsdagskvelden» i fredagsavisa etter Kristi himmelfartsdag (Molde 2 12. mai), «søndag»
+  i tirsdagsavisa etter 17. mai (Skarbøvik 16. mai), «i går» på forsiden av torsdagsavisa
+  (Hødd 5. mai og Volda 7. juli) og «gårsdagens kamp» (Tromsdalen 10. oktober).
+- `1999-08-08-aalesunds-fk-skarbovik`: Sandøs mål kom etter «10 sekunder» og er ført i 1. minutt.
+- `1999-07-07-volda-aalesunds-fk`: Kenneth Ove Sunde har gult og rødt kort (90), uten at boksen
+  sier to gule. Begge er ført som trykt. Det røde kortet til Ole Christian Fet i
+  `1999-09-12-orsta-aalesunds-fk` har ikke minutt.
+- Tilskuere: «ca. 100» (Kolstad 25. april og Orkla 5. juni), «ca. 300» (Sunndal 10. juli) og
+  «ca. 250» (Molde 2 13. august) er ikke ført som tilskuertall. Boksene mot Træff 22. august og
+  Volda 19. september har ikke tilskuertall, og den mot Volda har heller ikke bane.
+- Navn: «Hermann Ekeberg» er ført som Herman Ekeberg, og «Jon A. Ibbeland» som Jon Arild
+  Ibbeland, slik boksen i juli skriver ham.
 
 ### 2004
 
@@ -859,7 +908,13 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   på nytt: Briskeby, Voldsløkka, Tønsberg Gressbane, Odd Stadion (Skagerak Arena), Kristiansand
   stadion og Raufoss stadion. Fra 1998 mangler «Ullernbanen» (Ullern, og Stabæk i NM),
   «Grefsen stadion» (Kjelsås), «Dalgård Gressbane» (Byåsen) og «Dalemyra stadion»
-  (Velledalen/Ringen).
+  (Velledalen/Ringen). Fra 1999 mangler «Abrahallen» (Kolstad), «Høddvoll bane 2» (Hødd i NM),
+  «Orkanger gressbane» (Orkla), «Ranheim stadion», «Rosenborg gressbane» (Nardo), «Ørsta
+  stadion» og «Bruhagen stadion» (Averøykameratene). «Molde Idrettspark» (Træff) treffer
+  `molde-idrettspark`. «Molde stadion» (Molde 2–AaFK 13. august 1999) er ikke ført, fordi navnet
+  da kan gjelde både Molde idrettspark og Aker stadion, som åpnet i 1998, og navnet i
+  `molde-idrettspark.yaml` har ingen dato. En ny kjøring av `sunnmorsposten-1997.yaml` gir nå
+  bane til fire kamper (Eik-Tønsberg, Odd, Start og HamKam). Den kjøres med neste endring for 1997.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -910,7 +965,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1998 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

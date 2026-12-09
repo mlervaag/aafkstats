@@ -10,14 +10,26 @@ competition:
 home:
   clubId: kolstad-fotball
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+referee: Jan Arild Kleven
+events:
+  - minute: 22
+    type: goal
+    team: away
+    player: Pål Stadsnes
+  - minute: 60
+    type: goal
+    team: home
+    player: Ronny Sundberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/04f44ef030ccdf35565b98ae6d909a73?page=17
+    date: 1999-04-26
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=113181&underside=kamper
@@ -32,6 +44,17 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 15120206006.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/04f44ef030ccdf35565b98ae6d909a73?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-04-26, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

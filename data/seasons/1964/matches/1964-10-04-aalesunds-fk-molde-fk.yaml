@@ -1,0 +1,69 @@
+id: 1964-10-04-aalesunds-fk-molde-fk
+date: 1964-10-04
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Henningsen
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Fuglseth
+  - type: goal
+    team: home
+    player: John Johnsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/071af9c01d346d3c998420c17b93ff92?page=2
+    date: 1964-10-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/071af9c01d346d3c998420c17b93ff92?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 5.10.1964 s. 3 og 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK og Molde spilte 1–1 på Aksla, og kaller kampen «gårsdagens», søndag 4. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/071af9c01d346d3c998420c17b93ff92?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-10-05, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Molde 1—1» blant seriekampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

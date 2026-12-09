@@ -339,11 +339,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1954-08 (mellom 1.8 og 15.8) | AaFK–Rollon | 5–3 | ikke funnet i TK | tabellen 16.8 viser kampen |
 | 1954-10-09/10 | AaFK–Hødd | 2–1 | TK 11.10.1954 s. 2 | «etter helgens kamper» |
 | 1958-09-06/07 | Volda–AaFK | 2–2 | TK 8.9.1958 s. 6 | bare spalten (Ålesund først); referatet i SMP 8.9.1958 s. 2 sier Volda stadion, men har ingen dag, og forhåndsomtalen i SMP 5.9 sier bare «i helgen». 1965-bladet sier bortekamp |
-| 1964-05-17/18 (pinse) | Herd–AaFK | 1–1 | TK 19.5.1964 s. 6 | NTB-lista «i pinsehelgen» og tippelista |
-| 1964 (mellom 22.6 og 3.8) | AaFK–Braatt | 2–0 | ikke funnet i TK | omkamp etter at kampen 14.6 ble avlyst; tabellen 3.8 viser kampen |
-| 1964-08 (mellom 10.8 og 7.9) | Hødd–AaFK | 4–0 | ikke funnet i TK | TK 17.8 s. 15 og 31.8 s. 12–21 gir 404 i API-et |
-| 1964-09-13 | Langevåg–AaFK | 2–4 | TK 14.9.1964 s. 10 | bare spalten og tabellen |
-| 1964-10-04 | AaFK–Molde | 1–1 | TK 5.10.1964 s. 10 | referatet har ingen dag |
 | 1965-08-15 | Herd–AaFK | 1–1 | TK 16.8.1965 s. 8 | Aksla, referatet har ingen dag |
 | 1965-09-19 | CFK–AaFK | 3–4 | TK 20.9.1965 | bare tippelista og spalten |
 | 1965 | Langevåg–AaFK | 2–2 | ikke funnet i TK |  |
@@ -467,6 +462,11 @@ Nasjonalbiblioteket.
 | 1963-08-25 | AaFK–Raufoss | 0–2 | «i går» | SMP 26.8.1963 s. 3 | #407 |
 | 1963-09-22 | AaFK–Lisleby | 1–1 | «i går» | SMP 23.9.1963 s. 3 og Fredriksstad Blad 23.9.1963 s. 8 | #407 |
 | 1963-10-06 | AaFK–Greåker | 2–0 | «i går» | SMP 7.10.1963 s. 3 og 6 | #407 |
+| 1964-05-16 | Herd–AaFK | 1–1 | «pinseaften» | SMP tirsdag 19.5.1964 s. 3 | #410 |
+| 1964-07-04 | AaFK–Braatt | 2–0 | «Lørdag» | SMP 6.7.1964 s. 7 | #410 |
+| 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #410 |
+| 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #410 |
+| 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #410 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
@@ -569,6 +569,30 @@ Nasjonalbiblioteket.
   Per Lund. Dommeren i den kampen er heller ikke ført, for SMP og Fredriksstad
   Blad gir ulike navn. Fire referater har ÅFKs laguttak, og to av dem også
   motstanderens.
+- **De fem seriekampene fra 1964 står i SMP.** Herd–AaFK ble spilt
+  pinseaften lørdag 16. mai på Aksla, og SMP tirsdag 19.5 har referatet. Det
+  setter Herd først, som tippelista i TK. Omkampen mot Braatt ble spilt lørdag
+  4. juli. Resultatene stemmer med TK der TK har kampen, og med 1965-bladet.
+  Alle seks 1964-radene i 1965-bladet som manglet kobling eller pekte feil, er
+  koblet til kampene.
+- **AaFK–Braatt 14. juni 1964 ble avbrutt.** SMP 15.6.1964 s. 6 sier det
+  samme som TK: dommeren blåste av kampen i tåke etter ett minutt av 2. omgang,
+  uten mål. Kampen står nå som avbrutt uten resultat, og verifiseringssaken
+  `aafk-braatt-avbrutt-1964-06-14` er løst. Endringen bruker unntakene fra #409.
+- **AaFK–Herd ble spilt torsdag 27. august 1964 og endte 2–1.** Arkivet hadde
+  AaFK–Herd 1–1 30. august, satt sammen av terminlisten og sesongoversikten i
+  1964-bladet. SMP 31.8.1964 s. 2 sier at alle kampene i 3. divisjon ble utsatt
+  den helgen. Forhåndsomtalen i SMP onsdag 26.8 s. 6 sier «i morgen», og
+  referatet står i SMP fredag 28.8 s. 16. 1–1 er pinsekampen. Fila for 30.
+  august er slettet med unntak fra #409.
+- **1964 er komplett.** Arkivet har alle 14 seriekampene, 7–4–3 og 26–16, som
+  sluttabellen, og den avbrutte kampen 14. juni.
+- **Målscorerne for 1964 er ført i lesefila**
+  [sunnmorsposten-1964.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1964.yaml).
+  Alle seks kampene har dem i kampfila. Tre har mål uten minutt: AaFK–Herd
+  27.8, Langevåg–AaFK og AaFK–Molde. Bare referatet fra Hødd–AaFK har
+  laguttak, for begge lag. ÅFKs keeper, Tafjord, og to andre spillere har ikke
+  fornavn i noen av utgavene og står som avisa skriver dem.
 
 ## Der Tidens Krav sier noe annet enn arkivet
 
@@ -674,7 +698,8 @@ unntaks-PR.
   som arkivet har. Arkivet er ikke endret.
 - **AaFK–Braatt 2–0, 14.6.1964.** TK 15.6.1964 s. 10 sier at kampen i Ålesund
   ble avlyst etter én omgang på grunn av tåke, ved 0–0. 2–0 er trolig
-  omkampen.
+  omkampen. SMP 15.6.1964 s. 6 bekrefter det, og omkampen 4.7 er ført (se
+  «Datert senere»).
 - **Hødd–AaFK 1–0 til AaFK, 6.5.1962.** TK 7.5.1962 s. 8 sier «i Ålesund i
   går». Arkivet har Hødd som hjemmelag.
 - **Rollon–AaFK 2–0, 11.5.1952.** TK 12.5.1952 fører «Ålesund—Rollon 0—2».
@@ -796,7 +821,7 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 - 1961-04-23: Molde–AaFK 1–3 var en treningskamp («Svak treningskamp på Reknesbanen»), ikke seriekamp.
 - 1961-04-30: arkivet fører VRF–AaFK 1–2 som seriekamp. 1961-bladet, kretsens årsrapport 1961 og 1965-bladet fører den som NM 1. runde, og sluttabellen for 1960/61 går bare opp uten den. Ikke endret, for det krever et godkjent unntak; oppfølging. Datoen er heller ikke sikker: Ålesund spilte seriekampen mot Herd fredag 28.4.
 - 1963: TK-spaltene heter «Kamper – mål» og oppgir ingen dag.
-- 1964-08-30: arkivet har AaFK–Herd 1–1 (medlemsbladet 1964). 1965-bladet har både Herd 1–1 og Herd 2–1 uten stjerne; TK fører Herd–Ålesund 1–1 i pinsen, så 2–1 kan være hjemmekampen 30.8. TK 31.8 er ikke tilgjengelig i API-et. Ikke kontrollert.
+- 1964-08-30: arkivet har AaFK–Herd 1–1 (medlemsbladet 1964). 1965-bladet har både Herd 1–1 og Herd 2–1 uten stjerne; TK fører Herd–Ålesund 1–1 i pinsen, så 2–1 kan være hjemmekampen 30.8. TK 31.8 er ikke tilgjengelig i API-et. Kontrollert i SMP: kampen 30.8 ble utsatt, 2–1 ble spilt torsdag 27.8, og 1–1 er pinsekampen (se «Datert senere»).
 - 1966: arkivet hadde ingen seriekamper fra 1966. Tabellene i TK (16.5, 20.5, 23.5, 20.6, 22.8, 29.8, 5.9, 26.9) går opp med alle 14 resultatene, også de som er holdt tilbake.
 - 1966-09-11: TK 12.9.1966 s. 8 har en notis om «Braatt og Ålesund» 2–2 på KFK-gresset «i går». Samme dag spilte ÅFK mot VRF (s. 10), og runden hadde Braatt–Åndalsnes. Notisen gjelder trolig Braatt–Åndalsnes med trykkfeil. Ikke ført.
 - 1966-10-02: Åndalsnes protesterte på at kampen ble flyttet til grusbanen på Nørve. Utfallet av protesten er ikke kontrollert.
