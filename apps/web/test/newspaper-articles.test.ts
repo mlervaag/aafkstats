@@ -34,9 +34,10 @@ describe("Avisartikler i webarkivet", () => {
     // referater som manglet, fire av dem til kamper som ikke hadde noe referat fra før.
     // Faksimilen av Sunnmørsposten 1997 ga tretten referater til, og åtte av kampene hadde
     // ingen artikkel fra før. Namsos–AaFK 1986 fikk referatet da kampen ble flyttet fra
-    // 24. mai til 13. august, der Sunnmørsposten har boksen.
-    expect(articles).toHaveLength(1148);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1070);
+    // 24. mai til 13. august, der Sunnmørsposten har boksen. Fem seriekamper fra 1961 kom til
+    // med referatet i Sunnmørsposten, og Hødd-kampen også med referatet i Tidens Krav.
+    expect(articles).toHaveLength(1154);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1075);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

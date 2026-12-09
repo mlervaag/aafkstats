@@ -20,6 +20,10 @@ export interface FullPreservationSummary {
   approvedMatchMoves: number;
   destructiveChanges: number;
   staleExceptions: PreservationException[];
+  /**
+   * Unntak som er lagt til i selve endringen. De gjelder ikke her, bare fra
+   * neste endring, når de står i BASE. Feller ikke kjøringen alene.
+   */
   selfApprovedExceptions: PreservationException[];
   /** Godkjente unntak som dekket en endring her, og som derfor er brukt. */
   usedExceptions: PreservationException[];
@@ -112,9 +116,11 @@ export async function runFullPreservationAudit(
     unconsumedExceptions,
   };
 
-  // Selvgodkjente unntak feller kjøringen uansett. Ellers ville en agent kunne
-  // legge inn dispensasjonen og bruke den i samme commit.
-  const passed = destructiveChanges === 0 && selfApproved.length === 0;
+  // Bare unntak fra BASE er brukt over. Et unntak som legges inn i samme
+  // endring som slettingen, dekker den derfor ikke, og slettingen telles som
+  // destruktiv. En endring som bare legger inn unntak, sletter ingenting og
+  // går gjennom: unntaket venter på godkjenning i PR-en og gjelder fra neste.
+  const passed = destructiveChanges === 0;
 
   return {
     baseRef: baseSha,

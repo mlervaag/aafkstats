@@ -78,11 +78,21 @@ export function formatPreservationConsole(result: FullPreservationResult): strin
   lines.push("");
 
   if (summary.selfApprovedExceptions.length > 0) {
-    lines.push(`${RED}${BOLD}SELF-APPROVED EXCEPTIONS:${RESET} ${summary.selfApprovedExceptions.length} unntak er lagt til i denne endringen og gjelder ikke:`);
-    for (const ex of summary.selfApprovedExceptions) {
-      lines.push(`  ${RED}✗${RESET} ${ex.entity}/${ex.id} (${ex.path}, ${ex.change})`);
+    const count = summary.selfApprovedExceptions.length;
+    if (summary.destructiveChanges > 0) {
+      lines.push(`${RED}${BOLD}SELF-APPROVED EXCEPTIONS:${RESET} ${count} unntak er lagt til i denne endringen og gjelder ikke:`);
+    } else {
+      lines.push(`${CYAN}${BOLD}NYE UNNTAK:${RESET} ${count} unntak venter på godkjenning i denne endringen:`);
     }
-    lines.push(`  ${DIM}Et unntak må godkjennes i en egen endring før det kan brukes.${RESET}`);
+    for (const ex of summary.selfApprovedExceptions) {
+      const mark = summary.destructiveChanges > 0 ? `${RED}✗${RESET}` : `${CYAN}+${RESET}`;
+      lines.push(`  ${mark} ${ex.entity}/${ex.id} (${ex.path}, ${ex.change})`);
+    }
+    if (summary.destructiveChanges > 0) {
+      lines.push(`  ${DIM}Et unntak må godkjennes i en egen endring før det kan brukes.${RESET}`);
+    } else {
+      lines.push(`  ${DIM}De gjelder først når endringen er slått sammen, for endringen som bruker dem.${RESET}`);
+    }
     lines.push("");
   }
 
@@ -176,6 +186,20 @@ export function formatPreservationStepSummary(result: FullPreservationResult): s
     lines.push("");
   }
 
+  if (summary.selfApprovedExceptions.length > 0) {
+    lines.push(
+      summary.destructiveChanges > 0
+        ? "### ❌ Unntak lagt til i samme endring (gjelder ikke)"
+        : "### Nye unntak (venter på godkjenning)",
+    );
+    lines.push("| Entity | Id | Path | Change |");
+    lines.push("| --- | --- | --- | --- |");
+    for (const ex of summary.selfApprovedExceptions) {
+      lines.push(`| \`${ex.entity}\` | \`${ex.id}\` | \`${ex.path}\` | \`${ex.change}\` |`);
+    }
+    lines.push("");
+  }
+
   return lines.join("\n");
 }
 
@@ -252,4 +276,7 @@ export async function main() {
   }
 }
 
-await main();
+// Modulen importeres også av testene, og da skal ikke kontrollen kjøre.
+if (process.argv[1]?.includes("historical-preservation")) {
+  await main();
+}
