@@ -20,6 +20,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1990 | Sunnmørsposten | 25 av 26 | AaFK–Ham-Kam 10. juni (bare resultatlista i en nødutgave), lest i Hamar Arbeiderblad i stedet |
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
 | 1992 | Sunnmørsposten | 24 av 24 | |
+| 1993 | Sunnmørsposten | 25 av 25 | |
 | 1994 | Sunnmørsposten | 24 av 24 | |
 | 1995 | Sunnmørsposten | 25 av 25 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
@@ -458,6 +459,60 @@ Resultatet stemmer med tabellen (6–8–8, 31–28). Ingen kamper har målscore
 - Trykt form som er beholdt: dommer «Thorbjørn Aass» (Rosenborg). Arkivet har en Torbjørn Aas
   fra Brage i 1982, og navnene er ikke slått sammen.
 
+### 1993
+
+Alle 25 kampene i 1. divisjon og NM er lest. Boksen heter «kampfakta», står ved referatet og er
+som i 1992, uten laguttak. AaFKs lag står i spillerbørsen på samme side, med innbytterne i
+parentes under spilleren de erstattet. Mot Hødd 25. juli har spelarbørsene begge lagene, ellers
+står bare AaFKs. Lesingene fra Moss Avis og Moss Dagblad ble lest først. AaFKs kamper stemmer med
+tabellen: 4–4–14, 28–58 og 16 poeng. Én kamp har målscorere uten minutt: Bærum–AaFK 27. juni,
+der målene er holdt tilbake.
+
+- `1993-05-23-moss-aalesunds-fk`: Sunnmørsposten og Moss Avis har Terje Pedersens mål i 3.
+  minutt, Moss Dagblad i 4. Målet og de fire gule kortene er holdt tilbake, så kampen har bare
+  byttene som hendelser. En tredje kilde, for eksempel Arbeiderbladet, må avgjøre minuttet.
+- `1993-08-15-aalesunds-fk-moss`: boksen har Pedersens første mål i 38. minutt, Ronny Andersens
+  i 62. og Bjarte Skuseths andre i 80. Moss Avis, som arkivet bygger på, har 36, 63 og 81. De
+  fire andre minuttene er like. Målene er holdt tilbake, og arkivets målrekke står. Dommeren er
+  trykt «Geir Tore Mathiesen, Stjørdal IL». Arkivet har Mathisen fra Moss Avis, og boksen fra
+  AaFK–Ski 3. oktober skriver også «Geir Tore Mathisen». Dommeren er ikke ført herfra.
+- `1993-06-27-baerum-aalesunds-fk`: venstre halvdel av sportssiden er ødelagt i skanningen, og
+  boksen kan ikke leses. Referatet gir 3–0 og sier at Christian Holter scoret det tredje målet.
+  Målene står i lesefila uten minutt og er holdt tilbake. Pause, bane, tilskuere, dommer og kort
+  mangler. Bare AaFKs lag og byttene er ført. Budstikka kan gi resten.
+- Referatet nevner ikke dagen for Bryne–AaFK 9. mai, AaFK–KFK 12. mai (NM), Moss–AaFK 23. mai,
+  Fana–AaFK lørdag 12. juni, AaFK–Drøbak/Frogn 20. juni, AaFK–Vålerenga 22. juni (NM),
+  Bærum–AaFK 27. juni, AaFK–Vard 11. juli, Ski–AaFK 18. juli, Hødd–AaFK 25. juli, Åsane–AaFK
+  lørdag 7. august, Djerv 1919–AaFK 22. august, AaFK–Fana 5. september, Drøbak/Frogn–AaFK
+  12. september, AaFK–Bærum 19. september og Vard–AaFK 26. september. Datoene står fra arkivet,
+  og avisa dagen etter eller mandagsavisa har referatet, så kampene er lest. Dagen er ikke
+  bekreftet av avisa.
+- Boksen gir ikke pausestilling for AaFK–Bryne 1. august og Djerv 1919–AaFK 22. august, begge
+  0–0. Ski–AaFK 18. juli har verken bane eller tilskuertall.
+- Røde kort uten minutt: Martin Davies i Ski–AaFK 18. juli og Leif Jensen i Åsane–AaFK 7. august.
+- `1993-05-12-aalesunds-fk-kfk` og `1993-05-26-volda-aalesunds-fk` (NM): boksen har ikke
+  laguttak, og Volda-boksen gir heller ikke bane.
+- `1993-06-22-aalesunds-fk-valerenga` (NM): boksen gir AaFKs lag bare med etternavn. Fornavnene
+  er tatt fra børsene ellers i 1993. Selvmålet i 58. minutt står uten navn.
+- `1993-07-25-hodd-aalesunds-fk`: spelarbørsene gir spilletid («i 7 min.»), ikke
+  innbyttingsminutt. Byttene er ført uten minutt.
+- `1993-09-26-vard-haugesund-aalesunds-fk`: børsen har elleve spillere og ingen innbytter.
+  `1993-10-03-aalesunds-fk-ski`: børsen setter «Dag P. Breivik (46. min.)» på egen rad uten å
+  si hvem han erstattet. Bare minuttet står i lesingen.
+- `1993-09-05-aalesunds-fk-fana`: boksen har feiltrykket «2. divisjon avd. B».
+- Banene «Fana stadion», «Krohnsminde» (Åsane) og «Seiersten stadion» (Drøbak/Frogn) finnes ikke
+  i arkivet. Kommandoen lister dem, og banen er ikke ført.
+- Navn: «Dag P. Breivik», «Dag Petter Brevik», «Arnt V. Fiskerstrand», «Jan E. Halkjelsvik»,
+  «Busæth», «Ole Andre Fet» og Moss-boksens «Leif Erik Andersen» er ført som Dag Petter Breivik,
+  Arnt Vidar Fiskerstrand, Jan Erik Halkjelsvik, Christian Busæt, Ole André Fet og Leif-Erik
+  Andersen. Spelarbørsene fra Hødd–AaFK 25. juli skriver «Fiskarstrand», «Skuset», «Jonny Vattøy», «Kennet Giske» og
+  «Andre Skotheim». Vard-spilleren «Ivar B. Arnesen» står bare med forbokstav.
+- Trykte former som er beholdt: dommerne «Tor G. Møien» (Lillestrøm), «Lars Olav Rogstad»
+  (Gjerdrum) og «Hans G. Svendsen» (Larvik Turn). Arkivet har Tor Møien fra 1987 og Lars O.
+  Rogstad fra 1990. Dommeren i Ski–AaFK 18. juli er trykt «Steinar Ronald» (Gjøvik/Lyn), mens
+  arkivet har Steinar Roland i 1995. Hvem som har rett, er ikke kontrollert. Dommerklubben for
+  Arild Ødegård er trykt «Malmefjord» mot KFK og «Malmefjorden» ellers, og for Einar Halle «MFK».
+
 ### 1994
 
 Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke laguttak, og
@@ -758,7 +813,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1995, 1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side
