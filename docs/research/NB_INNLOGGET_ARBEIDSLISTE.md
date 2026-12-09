@@ -547,18 +547,21 @@ Alle 24 kampene i 2. divisjon og NM er lest. Boksen heter «fakta» og har ikke 
 avisa har ingen spillerbørs for AaFK. Kampene kom fra RSSSF, og datoene er holdt mot
 dagsordet i referatet, ingressen eller bildeteksten.
 
-Disse må rettes i en egen PR, med unntak først, som AaFK–Stranda fra 1990:
+Disse er rettet med unntakene fra #403, som AaFK–Stranda fra 1990:
 
 - `1994-05-04-brattvag-aalesunds-fk` (NM): boksen trykker «2–5 e.e.o. 2–2 (1–1)», og
   målrekka har AaFKs tre siste mål i 104., 116. og 118. minutt. Det sto altså 2–2 etter
-  ordinær tid og 0–3 i ekstraomgangene. Arkivet har 2–5 som score og ingen `extraTime`.
+  ordinær tid og 0–3 i ekstraomgangene. Arkivet hadde 2–5 som score og ingen `extraTime` fra
+  RSSSF, og er rettet til 2–2 og 0–3 i ekstraomgangene.
 - `1994-05-19-aalesunds-fk-hodd` (NM): boksen trykker 1–2 etter ekstraomganger og 1–1 etter
-  ordinær tid, med Tommy Syltes vinnermål i 100. minutt. Arkivet har 1–2 som score og
-  `extraTime` 0–0. Arkivet har også dommeren som «Ole Bjorn» fra en tidligere OCR-lesing.
-  Boksen skriver Ole Bjørn Moen, Malmefjorden, som i to seriekamper samme år.
-- `1994-07-23-aalesunds-fk-byasen`: referatet står i lørdagsavisa 23. juli og kaller kampen
-  «gårsdagens toppoppgjør», altså fredag 22. juli. Arkivet har 23. juli. Mandagsavisa
-  25. juli har bare resultatet. Datoen er ikke endret.
+  ordinær tid, med Tommy Syltes vinnermål i 100. minutt. Arkivet hadde 1–2 som score og
+  `extraTime` 0–0, og er rettet til 1–1 og 0–1 i ekstraomgangene. Dommeren sto som «Ole Bjorn»
+  fra en tidligere OCR-lesing og er rettet til Ole Bjørn Moen, Malmefjorden, som boksen
+  skriver og som i to seriekamper samme år.
+- `1994-07-22-aalesunds-fk-byasen`: referatet står i lørdagsavisa 23. juli og kaller kampen
+  «gårsdagens toppoppgjør», altså fredag 22. juli. Mandagsavisa 25. juli har bare resultatet.
+  Arkivet hadde 23. juli fra RSSSF. Kampen er flyttet og har fått ny ID, og datoen har en
+  avgjort konflikt.
 
 Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1994-04-24` Florø,
 `1994-08-14` Langevåg og `1994-09-10` Kolstad. For `1994-10-01` Sunndal gir heller ikke
