@@ -1,0 +1,72 @@
+id: 1962-04-25-aalesunds-fk-herd
+date: 1962-04-25
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Kjell Berentzen
+events:
+  - minute: 83
+    type: goal
+    team: home
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f988983e8b02bb530e5ace18d30a4011?page=7
+    date: 1962-04-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f988983e8b02bb530e5ace18d30a4011?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 26.4.1962 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Herd 1–0 «i går», onsdag 25. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5aec8b7f641044e9405dff0b436b630?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 24.4.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Spalta omtaler kampen mot Herd «i morgen» på Nørvebanen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f988983e8b02bb530e5ace18d30a4011?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-04-26, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Herd 1—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

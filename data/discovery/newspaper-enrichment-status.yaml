@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2127
-  withSmpMention: 1205
-  matchReports: 1103
-  postMatchEvidence: 1112
-  canonicalLinked: 1133
-  ocrCorrelated: 1118
-  facsimileReviewed: 937
+  canonicalMatchesInScope: 2136
+  withSmpMention: 1213
+  matchReports: 1111
+  postMatchEvidence: 1120
+  canonicalLinked: 1141
+  ocrCorrelated: 1126
+  facsimileReviewed: 945
   noOcrCandidate: 92
   notFound: 0
-  pending: 900
-  residualQueue: 1039
-  enrichmentComplete: 1088
+  pending: 901
+  residualQueue: 1040
+  enrichmentComplete: 1096
   residualNoOcrCandidate: 92
   residualConflictCandidate: 15
   residualPreviewOnly: 18
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1199
-  goalscorers: 1609
-  arenas: 1556
-  attendances: 1289
-  referees: 1499
-  halfTimeScores: 1799
+  goalscorers: 1614
+  arenas: 1563
+  attendances: 1290
+  referees: 1504
+  halfTimeScores: 1805
   conflictCandidates: 15
   newLineups: 0
   newPlayers: 12151
   newGoalscorers: 0
-  newEvents: 2905
-  newArenas: 556
-  newAttendances: 487
-  newReferees: 654
-  newHalfTimeScores: 645
+  newEvents: 2922
+  newArenas: 560
+  newAttendances: 488
+  newReferees: 659
+  newHalfTimeScores: 651
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1981
-  ocrCandidates: 1939
-  visuallyReviewedPages: 938
+  searchedIssues: 1989
+  ocrCandidates: 1947
+  visuallyReviewedPages: 946
   averageCandidatesPerReviewedMatch: 1.58
 seasons:
   "1915":
@@ -1700,45 +1700,45 @@ seasons:
     visuallyReviewedPages: 5
     averageCandidatesPerReviewedMatch: 1.44
   "1962":
-    canonicalMatchesInScope: 21
-    withSmpMention: 15
-    matchReports: 11
-    postMatchEvidence: 11
-    canonicalLinked: 15
-    ocrCorrelated: 12
-    facsimileReviewed: 0
+    canonicalMatchesInScope: 30
+    withSmpMention: 23
+    matchReports: 19
+    postMatchEvidence: 19
+    canonicalLinked: 23
+    ocrCorrelated: 20
+    facsimileReviewed: 8
     noOcrCandidate: 6
     notFound: 0
-    pending: 0
-    residualQueue: 13
-    enrichmentComplete: 8
+    pending: 1
+    residualQueue: 14
+    enrichmentComplete: 16
     residualNoOcrCandidate: 6
     residualConflictCandidate: 3
     residualPreviewOnly: 4
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 2
-    goalscorers: 1
-    arenas: 7
-    attendances: 5
-    referees: 0
-    halfTimeScores: 1
+    goalscorers: 6
+    arenas: 14
+    attendances: 6
+    referees: 5
+    halfTimeScores: 7
     conflictCandidates: 3
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 0
-    newAttendances: 0
-    newReferees: 0
-    newHalfTimeScores: 0
+    newEvents: 17
+    newArenas: 4
+    newAttendances: 1
+    newReferees: 5
+    newHalfTimeScores: 6
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 81
-    ocrCandidates: 77
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3.67
+    searchedIssues: 89
+    ocrCandidates: 85
+    visuallyReviewedPages: 8
+    averageCandidatesPerReviewedMatch: 2.93
   "1963":
     canonicalMatchesInScope: 30
     withSmpMention: 29
@@ -4517,6 +4517,7 @@ queue:
   - 1961-09-03-molde-fk-aalesunds-fk
   - 1961-09-10-aalesunds-fk-braatt
   - 1961-10-01-aalesunds-fk-skarbovik
+  - 1962-04-29-aalesunds-fk-mjondalen
   - 1962-05-13-aalesunds-fk-clausenengen
   - 1962-05-27-aalesunds-fk-molde-fk
   - 1962-06-03-aalesunds-fk-kfk
@@ -17316,6 +17317,283 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1962-03-31-brattvag-aalesunds-fk
+    date: 1962-03-31
+    season: 1962
+    opponent: Brattvåg
+    opponentClubId: brattvag
+    competition: treningskamp
+    homeAway: away
+    score: 0-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 61632919c4b15a192674d18ce33cc4fa
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620402_80_78_1
+      url: https://www.nb.no/items/61632919c4b15a192674d18ce33cc4fa?page=5
+      issued: 1962-04-02
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-04-02, side 6, bekrefter Brattvåg–Aalesunds FK 0–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1962-04-07-spjelkavik-aalesunds-fk
+    date: 1962-04-07
+    season: 1962
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: treningskamp
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b59c614fe99d685b44aef80141a92079
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620409_80_84_1
+      url: https://www.nb.no/items/b59c614fe99d685b44aef80141a92079?page=5
+      issued: 1962-04-09
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 2
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-04-09, side 6, bekrefter Spjelkavik–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1962-04-13-aalesunds-fk-rollon
+    date: 1962-04-13
+    season: 1962
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0bee04af62f16fcc08fbbbca5e6bc2ca
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620414_80_89_1
+      url: https://www.nb.no/items/0bee04af62f16fcc08fbbbca5e6bc2ca?page=12
+      issued: 1962-04-14
+      page: "13"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-04-14, side 13, bekrefter Aalesunds FK–Rollon 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1962-04-17-aalesunds-fk-aksla
+    date: 1962-04-17
+    season: 1962
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: treningskamp
+    homeAway: home
+    score: 8-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e61ec7e2cf3543ca7dd12ef0d6613226
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620418_80_92_1
+      url: https://www.nb.no/items/e61ec7e2cf3543ca7dd12ef0d6613226?page=5
+      issued: 1962-04-18
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 8
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-04-18, side 6, bekrefter Aalesunds FK–Aksla 8–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1962-04-25-aalesunds-fk-herd
+    date: 1962-04-25
+    season: 1962
+    opponent: Herd
+    opponentClubId: herd
+    competition: treningskamp
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f988983e8b02bb530e5ace18d30a4011
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620426_80_96_1
+      url: https://www.nb.no/items/f988983e8b02bb530e5ace18d30a4011?page=7
+      issued: 1962-04-26
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 1
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-04-26, side 8, bekrefter Aalesunds FK–Herd 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1962-04-29-aalesunds-fk-mjondalen
+    date: 1962-04-29
+    season: 1962
+    opponent: Mjøndalen
+    opponentClubId: mjondalen
+    competition: treningskamp
+    homeAway: home
+    score: 2-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1962-05-06-hodd-aalesunds-fk
     date: 1962-05-06
     season: 1962
@@ -17595,6 +17873,59 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1962-06-08-aalesunds-fk-maloy-il
+    date: 1962-06-08
+    season: 1962
+    opponent: Måløy IL
+    opponentClubId: maloy-il
+    competition: nm
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: fcc2847a418249e097a162c5a1308fcc
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620609_80_131_1
+      url: https://www.nb.no/items/fcc2847a418249e097a162c5a1308fcc?page=5
+      issued: 1962-06-09
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-06-09, side 6, bekrefter Aalesunds FK–Måløy IL 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-06-17-skarbovik-aalesunds-fk
     date: 1962-06-17
     season: 1962
@@ -17636,6 +17967,59 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1962-06-24-freidig-aalesunds-fk
+    date: 1962-06-24
+    season: 1962
+    opponent: Freidig
+    opponentClubId: freidig
+    competition: nm
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4c05fcb9f7b06b45dd1a4d407a88bea4
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620625_80_143_1
+      url: https://www.nb.no/items/4c05fcb9f7b06b45dd1a4d407a88bea4?page=1
+      issued: 1962-06-25
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-06-25, side 2, bekrefter Freidig–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-07-08-aalesunds-fk-zeljeznicar
     date: 1962-07-08
     season: 1962
@@ -17770,6 +18154,58 @@ entries:
         canonical: 0-1
         newspaper: 7-0
       note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+  - matchId: 1962-08-06-aalesunds-fk-kfum-randers
+    date: 1962-08-06
+    season: 1962
+    opponent: KFUM Randers
+    opponentClubId: kfum-randers
+    competition: treningskamp
+    homeAway: home
+    score: 7-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 51686921650b60342ca4762f4eae27b3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620807_80_180_1
+      url: https://www.nb.no/items/51686921650b60342ca4762f4eae27b3?page=5
+      issued: 1962-08-07
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1962-08-07, side 6, bekrefter Aalesunds FK–KFUM Randers 7–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-08-12-aalesunds-fk-nidelv
     date: 1962-08-12
     season: 1962
