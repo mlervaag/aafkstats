@@ -1,0 +1,57 @@
+id: 1963-05-09-aalesunds-fk-valder
+date: 1963-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: valder
+  score: 2
+  halfTimeScore: null
+venueId: kramyra-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5a52cfbe9d8f978764c060da314aab05?page=7
+    date: 1963-05-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a52cfbe9d8f978764c060da314aab05?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 10.5.1963 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisen sier at ÅFK slo Valder 4–2 i en treningskamp på Kråmyra «i går», 9. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a52cfbe9d8f978764c060da314aab05?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-05-10, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Valder 4—2» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -17,6 +17,10 @@
 # Arbeideravis og Tidens Krav har egne referater av dem. Der avisene er uenige om en
 # målscorer, eller der Sunnmøre Arbeideravis har minuttene, holdes målene tilbake her.
 #
+# Sju privatkamper til fra samme liste er bare lest i Sunnmørsposten: Stryn 2. påskedag,
+# Langevåg 28. april, Valder 9. mai, Sunnmøres juniorkretslag 12. juni, danske Horsens
+# 10. juli, Os 27. juli og Herd 3. november.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1963.yaml
 contract: nb-facsimile-readings@1
@@ -291,3 +295,135 @@ readings:
       NM 1. runde. Bildeteksten anslår ca. 800 tilskuere, Sunnmøre Arbeideravis og Tidens Krav om
       lag 1800, så tallet er ikke ført. Oddmund Pedersen gikk skadd ut i 1. omgang og ble
       erstattet av Fladmark. Ingen laguttak, og banen er ikke nevnt.
+  - matchId: 1963-04-15-stryn-aalesunds-fk
+    issueId: "0dfdb9a7bda150c4c74bc3f1f01ce913"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630416_81_87_1
+    issued: 1963-04-16
+    page: 2
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    attendanceApprox: 300
+    events:
+      - { type: goal, team: away, player: Bror Johansen }
+      - { type: goal, team: away, player: Gjerde }
+      - { type: goal, team: away, player: Nedregård }
+      - { type: goal, team: away, player: Bror Johansen }
+      - { type: goal, team: away, player: Iversen }
+    note: >-
+      Privatkamp mot heimelaget etter ÅFKs påskeleir i Stryn. Begge Bror Johansens mål var
+      hodestøt på corner. Banen er ikke nevnt, og referatet har ingen dommer og intet laguttak.
+  - matchId: 1963-04-28-aalesunds-fk-langevag
+    issueId: "c610e0869e2348cb0def050220e58bb2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630429_81_98_1
+    issued: 1963-04-29
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla
+    attendance: 1400
+    referee: Arne Henningsen
+    refereeClub: Guard
+    events:
+      - { minute: 29, type: goal, team: home, player: Aarø }
+    lineups:
+      - team: home
+        starters: [Tafjord, Kleive, O. Pedersen, J. Pedersen, Bror Johansen, With, Aarø, Finsnes, Gjerde, Fladmark, Nedregård]
+        substitutes: []
+      - team: away
+        starters: [Vestre, Istad, Audun Sandvik, Salen, Maaseide, Bjørkavåg, Arne Fylling, Per Vidar Sandvik, Ramnefjell, Magne Fylling, Røssevold]
+        substitutes:
+          - { player: Rudi, replaced: Arne Fylling }
+    note: >-
+      Privatkamp. ÅFKs lag er satt sammen fra teksten, som nevner alle elleve og plassene deres.
+      Langevågs lag står i referatet, og fornavnene er hentet fra teksten. Rudi kom inn etter pause.
+  - matchId: 1963-05-09-aalesunds-fk-valder
+    issueId: "5a52cfbe9d8f978764c060da314aab05"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630510_81_107_1
+    issued: 1963-05-10
+    page: 8
+    printed: { home: 4, away: 2 }
+    venue: Kråmyra
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Notisen navngir ingen målscorere og har ikke rekkefølgen på målene.
+    note: >-
+      Treningskamp på 2 x 35 minutter. Notisen har ingen pause, dommer eller laguttak.
+  - matchId: 1963-06-12-aalesunds-fk-sunnmore-juniorkretslag
+    issueId: "334857b7202a90781c05f8fe10d340ac"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630613_81_133_1
+    issued: 1963-06-13
+    page: 11
+    printed: { home: 3, away: 1 }
+    referee: Godø
+    refereeClub: Valder
+    events:
+      - { minute: 7, type: goal, team: home, player: Finsnes }
+      - { type: goal, team: home, player: Finsnes }
+      - { minute: 20, type: goal, team: away, player: Espeseth }
+      - { minute: 89, type: goal, team: home, player: Finsnes }
+    lineups:
+      - team: home
+        starters: [Tafjord, With, Aarø, Bror Johansen, Johan Pedersen, Kristoffersen, Luthentun, Nedregård, Finsnes, Iversen, Holand]
+        substitutes:
+          - { player: Kaspar Dahl, replaced: Johan Pedersen }
+      - team: away
+        starters: [Urke, Indresøvde, Maaseide, Lervåg, Loe, Sandnes, Grøndal, Langeland, Holstad, Ulfstein, Espeseth]
+        substitutes: []
+    note: >-
+      Juniorkretslagets siste prøvekamp før kampen mot Romsdal. ÅFKs lag står i SMP 12.6 s. 9, og
+      referatet sier at det stilte slik. Finsnes' tredje mål kom minuttet før slutt. Bror Johansen
+      skjøt et straffespark utenfor.
+  - matchId: 1963-07-10-aalesunds-fk-horsens
+    issueId: "c8d225c13d1cf216d1ee7b4f23f6fd77"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630711_81_157_1
+    issued: 1963-07-11
+    page: 6
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Aksla
+    referee: Olaf Bigset
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away, player: Kaj Rasmussen }
+      - { type: goal, team: home, player: Svein Rødland }
+      - { type: goal, team: home, player: Gjerde }
+      - { type: goal, team: home, player: Kjell Iversen }
+    note: >-
+      Det danske 2. divisjonslaget avsluttet Norges-turneen sin her. Alle målene falt i 1. omgang.
+      Referatet har ingen laguttak og intet tilskuertall.
+  - matchId: 1963-07-27-os-aalesunds-fk
+    issueId: "6ff658e131ae3973e5a47aa896cf202c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630729_81_172_1
+    issued: 1963-07-29
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Håkon Lund
+    refereeClub: Fana
+    events:
+      - { minute: 50, type: goal, team: home, player: K. Bjørø }
+      - { minute: 51, type: goal, team: home, player: Hagen }
+      - { minute: 63, type: goal, team: away, player: Rødland }
+    note: >-
+      Referatet fortsetter på s. 6. Os' mål kom etter 5 og knapt 6 minutter av 2. omgang, og
+      Rødlands i det 18. Medlemsbladet fører kampen under Tippe-cupen. Banen er ikke nevnt, og
+      referatet har intet laguttak.
+  - matchId: 1963-11-03-aalesunds-fk-herd
+    issueId: "b562ad2142fb9aa510f7d469dc33e378"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19631104_81_256_1
+    issued: 1963-11-04
+    page: 3
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home, player: Jansen }
+      - { type: goal, team: home, player: Jansen }
+      - { type: goal, team: home, player: Kjell Iversen }
+    note: >-
+      Treningskamp. Referatet kaller tredjemålets scorer «Kjell», og nevner Kjell Iversen ved fullt
+      navn tidligere. Banen er ikke nevnt, og referatet har ingen dommer, laguttak eller tilskuertall.

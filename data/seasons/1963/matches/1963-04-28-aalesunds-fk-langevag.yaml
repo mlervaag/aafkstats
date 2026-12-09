@@ -1,0 +1,100 @@
+id: 1963-04-28-aalesunds-fk-langevag
+date: 1963-04-28
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1400
+referee: Arne Henningsen
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Torbjørn Aarø
+lineups:
+  home:
+    starters:
+      - Sigurd Tafjord
+      - Jarle Kleive
+      - Oddmund Pedersen
+      - Johan Pedersen
+      - Bror Johansen
+      - Einar With
+      - Torbjørn Aarø
+      - Arne Finsnes
+      - Arnfinn Gjerde
+      - Fladmark
+      - Steinar Nedregård
+    subs: []
+  away:
+    starters:
+      - Vestre
+      - Istad
+      - Audun Sandvik
+      - Salen
+      - Maaseide
+      - Bjørkavåg
+      - Arne Fylling
+      - Per Vidar Sandvik
+      - Ramnefjell
+      - Magne Fylling
+      - Røssevold
+    subs:
+      - Rudi
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c610e0869e2348cb0def050220e58bb2?page=2
+    date: 1963-04-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c610e0869e2348cb0def050220e58bb2?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 29.4.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Langevåg 1–0 i «gårsdagens» privatkamp på Aksla, 28. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c610e0869e2348cb0def050220e58bb2?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-04-29, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Langevåg 1—0» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

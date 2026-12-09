@@ -1,0 +1,112 @@
+id: 1963-06-12-aalesunds-fk-sunnmore-juniorkretslag
+date: 1963-06-12
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: sunnmore-juniorkretslag
+  score: 1
+  halfTimeScore: null
+venueId: aksla-stadion
+neutralVenue: false
+referee: Godø
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - minute: 20
+    type: goal
+    team: away
+    player: Espeseth
+  - minute: 89
+    type: goal
+    team: home
+    player: Arne Finsnes
+lineups:
+  home:
+    starters:
+      - Sigurd Tafjord
+      - Einar With
+      - Torbjørn Aarø
+      - Bror Johansen
+      - Johan Pedersen
+      - Kristoffersen
+      - Luthentun
+      - Steinar Nedregård
+      - Arne Finsnes
+      - Kjell Iversen
+      - Holand
+    subs:
+      - Kaspar Dahl
+  away:
+    starters:
+      - Urke
+      - Indresøvde
+      - Maaseide
+      - Lervåg
+      - Loe
+      - Sandnes
+      - Grøndal
+      - Langeland
+      - Holstad
+      - Ulfstein
+      - Espeseth
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/334857b7202a90781c05f8fe10d340ac?page=10
+    date: 1963-06-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/334857b7202a90781c05f8fe10d340ac?page=10
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 13.6.1963 s. 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at juniorkretslaget tapte 1–3 for ÅFKs A-lag «i går», 12. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b877396b6f6ecbece0ee5cbf9728ed4e?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 12.6.1963 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen sier at juniorkretslaget møter AaFK på Aksla stadion «i kveld». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/334857b7202a90781c05f8fe10d340ac?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-06-13, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Jr.kretslaget 3—1» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
