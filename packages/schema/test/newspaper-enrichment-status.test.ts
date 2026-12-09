@@ -335,20 +335,20 @@ describe("newspaper enrichment status", () => {
     // Tallene under har flyttet seg der faksimilen er lest etterpå: 20 kamper fra
     // 1982 og 24 fra 1983 fikk referat og gjennomgang fra Sunnmørsposten, og de fire
     // NM-kampene fra 1984, alle 22 kampene fra 1985, alle 22 fra 1986, alle 22 fra 1987,
-    // de to NM-kampene fra 1988, alle 22 fra 1989, 25 av 26 fra 1990, 24 av 25 fra 1991 og
-    // alle 27 fra 1997 fikk gjennomgang.
+    // de to NM-kampene fra 1988, alle 22 fra 1989, 25 av 26 fra 1990, 24 av 25 fra 1991, alle
+    // 24 fra 1992 og alle 27 fra 1997 fikk gjennomgang.
     const scaled = inRange.filter((entry) => entry.reviewStatus !== "pending");
     expect(inRange.filter((entry) => entry.reviewStatus === "pending").map((entry) => entry.season)).toEqual(Array(22).fill(1994));
 
     expect(scaled).toHaveLength(378);
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(350);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(334);
-    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(16);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(28);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(343);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(327);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(51);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(352);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(339);
+    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(13);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(26);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(347);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(334);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(44);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
-    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(214);
+    expect(scaled.filter((entry) => entry.facsimileReviewed)).toHaveLength(238);
   });
 });

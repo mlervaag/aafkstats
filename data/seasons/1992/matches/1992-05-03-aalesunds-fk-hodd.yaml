@@ -15,8 +15,58 @@ away:
   clubId: hodd
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 2500
+referee: Lars Kåre Rogne
+events:
+  - minute: 72
+    type: substitution
+    team: away
+    player: Kenneth Trones
+    playerOff: Tommy Sylte
+  - minute: 78
+    type: substitution
+    team: home
+    player: Ingolf Røren
+    playerOff: Dag Petter Breivik
+  - minute: 83
+    type: substitution
+    team: away
+    player: Tor Arild Haddal
+    playerOff: Einar Magne Skeide
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Bjarte Skuseth
+      - Frank Austdal
+      - Petter Hagen
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Ingolf Røren
+  away:
+    starters:
+      - Arve Løseth
+      - Thor Hasund
+      - Even Blakstad
+      - Per Ivar Roald
+      - Egil Ulfstein
+      - Tommy Sylte
+      - André Nevstad
+      - Geir Holstad
+      - Einar Magne Skeide
+      - Geir Hasund
+      - Bjørge Worren
+    subs:
+      - Kenneth Trones
+      - Tor Arild Haddal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/435e9275a37e44f27836b10f8ef2528f?page=14
@@ -42,13 +92,15 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99012"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/435e9275a37e44f27836b10f8ef2528f?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1992-05-04, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19920504-435e9275a37e44f27836b10f8ef2528f
     page: "15"
@@ -57,5 +109,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 2500
-referee: Lars Kåre Rogne
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99012"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

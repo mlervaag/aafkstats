@@ -10,14 +10,22 @@ competition:
 home:
   clubId: skarbovik
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Øyvind Kringstad
+events:
+  - minute: 49
+    type: goal
+    team: away
+    player: Frank Austdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a64dac2af620968fa6cea803b79b7f37?page=16
+    date: 1992-05-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1992/Cup.html
@@ -35,18 +43,32 @@ providers:
     url: https://www.nb.no/items/a64dac2af620968fa6cea803b79b7f37?page=17
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a64dac2af620968fa6cea803b79b7f37?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-05-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1992
+    page: "18"
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
+    note: Senior NM-resultat kontrollert mot original årsrapport.
+  - sourceId: sunnmorsposten-19920529-a64dac2af620968fa6cea803b79b7f37
+    page: "18"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1992-cup-1992-05-28-skarbovik-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1992
-    page: "18"
-    fields: [home.score, away.score, competition, competition.round]
-    note: Senior NM-resultat kontrollert mot original årsrapport.
-  - sourceId: sunnmorsposten-19920529-a64dac2af620968fa6cea803b79b7f37
-    page: "18"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
