@@ -15,8 +15,51 @@ away:
   clubId: sarpsborg
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 823
+referee: Thor Håversen
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 40
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 60
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 68
+    type: substitution
+    team: home
+    player: John Arne Riise
+    playerOff: Pål Stadsnes
+  - minute: 78
+    type: substitution
+    team: home
+    player: Dag Petter Breivik
+    playerOff: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Roy Magne Sunde
+      - Johnny Vattøy
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Glenn Hartmann
+      - Erling Ytterland
+      - Pål Stadsnes
+    subs:
+      - Amund Skiri
+      - Dag Petter Breivik
+      - John Arne Riise
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8f8cc9fd4d6564a2a20a1e353827f319?page=16
@@ -42,12 +85,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1997-first-1997-09-28-aalesunds-fk-sarpsborg
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f8cc9fd4d6564a2a20a1e353827f319?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1997-09-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970929-8f8cc9fd4d6564a2a20a1e353827f319
     page: "17"
@@ -57,4 +103,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 823
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1997-first-1997-09-28-aalesunds-fk-sarpsborg
+manual: []

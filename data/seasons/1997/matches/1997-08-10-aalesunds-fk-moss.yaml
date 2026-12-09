@@ -24,6 +24,23 @@ events:
     type: goal
     team: away
     player: Anders Kiel
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Johnny Vattøy
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Glenn Hartmann
+      - Pål Stadsnes
+      - Erling Ytterland
+    subs:
+      - Tor Hogne Aarøy
+      - Kenneth Ove Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b88b196d165a8c11cf9ecac11af43e79?page=16
@@ -61,6 +78,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Moss Avis 1997-08-11, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b88b196d165a8c11cf9ecac11af43e79?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1997-08-11, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19970811-b88b196d165a8c11cf9ecac11af43e79
     page: "17"
