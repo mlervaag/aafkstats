@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: briskeby
 neutralVenue: false
 attendance: 1235
 referee: Jan Erik Olsen
@@ -99,6 +100,12 @@ providers:
       - events
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1990-09-10, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00f2f2f52e2dfb3ab55907874f14dc8a?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1990-09-10, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19900908-6b7b9a4804e890c71ecb3a973533037c

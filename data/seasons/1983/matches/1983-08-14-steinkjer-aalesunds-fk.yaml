@@ -15,10 +15,40 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: guldbergaunet-stadion
 neutralVenue: false
 attendance: 750
 referee: Egil Nervik
-events: []
+events:
+  - minute: 31
+    type: goal
+    team: home
+    player: Eirik Tronstad
+  - minute: 53
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 68
+    type: penalty_goal
+    team: home
+    player: Joar Vaadal
+  - minute: 75
+    type: goal
+    team: home
+    player: Stein Egil Furuli
+  - type: goal
+    team: away
+    player: John Helge Aam
+  - minute: 65
+    type: substitution
+    team: away
+    player: Olav Aarø
+    playerOff: Geir Sandal
+  - minute: 70
+    type: substitution
+    team: away
+    player: John Helge Aam
+    playerOff: Elling Kjerstad
 lineups:
   away:
     starters:
@@ -68,6 +98,13 @@ providers:
       - attendance
       - referee
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-08-15, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c6cf07c684130e7a7c6a509e5e1ddfc?page=9
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+      - events
     note: Lest i faksimile av Sunnmørsposten 1983-08-15, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830815-5c6cf07c684130e7a7c6a509e5e1ddfc

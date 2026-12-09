@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: stord-stadion
 neutralVenue: false
 attendance: 1307
 referee: Terje Berentsen
@@ -83,6 +84,12 @@ providers:
       - referee
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1990-05-21, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e2247873e571212dcac2afb7cffd884?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1990-05-21, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19900521-0e2247873e571212dcac2afb7cffd884

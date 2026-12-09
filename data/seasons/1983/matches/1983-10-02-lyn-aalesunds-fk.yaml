@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
 attendance: 41
 referee: Kjell Nordby
@@ -87,6 +88,12 @@ providers:
       - attendance
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1983-10-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8e71c172b2392d84ea74de03f1419011?page=8
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1983-10-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19831003-8e71c172b2392d84ea74de03f1419011

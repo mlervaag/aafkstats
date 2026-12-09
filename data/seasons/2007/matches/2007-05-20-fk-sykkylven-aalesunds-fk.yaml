@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 7
   halfTimeScore: 1
+venueId: sykkylven-kunstgras
 neutralVenue: false
 attendance: 1260
 referee: Helge Roar Åndal
@@ -99,6 +100,12 @@ providers:
       - away.halfTimeScore
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2007-05-21, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/978c6a0d7df75bd6fdc6d748111232fc?page=19
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2007-05-21, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2007
