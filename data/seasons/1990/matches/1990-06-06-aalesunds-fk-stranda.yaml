@@ -9,14 +9,14 @@ competition:
   round: 2
 home:
   clubId: aalesunds-fk
-  score: 5
+  score: 3
   halfTimeScore: 0
 away:
   clubId: stranda
   score: 3
   halfTimeScore: 2
 extraTime:
-  home: 0
+  home: 2
   away: 0
 venueId: kramyra-stadion
 neutralVenue: false
@@ -88,6 +88,8 @@ providers:
       - referee
       - events
       - externalReports
+      - home.score
+      - extraTime
     note: Lest i faksimile av Sunnmørsposten 1990-06-07, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1990
@@ -103,9 +105,39 @@ sources:
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 5
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet 5–3 etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 7. juni 1990, side 22, lest i faksimile. Boksen gir «5–3 e.e.o.» og «3–3 (0–2) ordinær tid».
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Arkivet fører stillingen etter ordinær tid i score og det som kom i tillegg i extraTime. Boksen gir 3–3 etter ordinær tid, og målrekka har AaFKs fjerde og femte mål i 94. og 104. minutt.
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 7. juni 1990, side 22, lest i faksimile. Frank Austdal scoret i 94. og Rune Sunde i 104. minutt.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Boksen gir 3–3 etter ordinær tid og 5–3 etter ekstraomganger, så ekstraomgangene endte 2–0.
+    locked: false
 tags: []
 aliases:
   rsssf: 1990-cup-1990-06-06-aalesunds-fk-stranda
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: Avgjort etter ekstraomganger. Stillingen var 3–3 etter ordinær tid, og AaFK vant ekstraomgangene 2–0, etter faktaboksen i Sunnmørsposten 7. juni 1990.
