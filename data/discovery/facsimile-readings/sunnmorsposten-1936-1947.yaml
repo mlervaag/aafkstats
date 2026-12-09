@@ -1,0 +1,525 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1936–1947.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene har ingen faktaboks. Resultat, målscorere og dommer står i løpende tekst.
+# Minuttene i 2. omgang er regnet fra pause, så 28. minutt av 2. omgang er 73. Der referatet
+# bare sier at målet kom i en omgang, «etter en halvtime» eller «like før pause», står det
+# uten minutt, i den rekkefølgen referatet har målene. Omtrentlige tilskuertall står bare i
+# lesingen, og spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1936-1947.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1937-06-27-fredrikstad-aalesunds-fk
+    issueId: "f8ef96e98633381837a574061e4af7d7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19370628_55_149_1
+    issued: 1937-06-28
+    page: 3
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 2000
+    events:
+      - { minute: 1, type: own_goal, team: home }
+      - { type: goal, team: home, player: Børresen }
+      - { type: goal, team: home, player: Arne Børresen }
+      - { type: goal, team: home, player: Brynildsen }
+      - { type: goal, team: home, player: Brynildsen }
+      - { type: goal, team: home, player: Brynildsen }
+      - { type: goal, team: home, player: Brynildsen }
+      - { type: goal, team: home, player: Brynildsen }
+    eventsWithheld: >-
+      Referatet kaller det første målet et selvmål av en ÅFK-spiller uten navn. Tidens Tegn,
+      gjengitt i samme utgave side 5, gir Arne Børresen de tre første målene og Knut Brynildsen
+      de fem siste.
+    note: >-
+      Børresen laget 2–0 før pause, og Brynildsen fem av de seks målene i 2. omgang. «Ca. 2000
+      tilskuere» står i gjengivelsen fra Tidens Tegn på side 5. Ingen dommer eller laguttak.
+  - matchId: 1940-09-03-rollon-aalesunds-fk
+    issueId: "f45d12f207dc3cfb82b480e4041184ed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19400904_58_204_1
+    issued: 1940-09-04
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Nørvebana
+    referee: Naess
+    events:
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: away, player: Nedregård }
+    eventsWithheld: >-
+      Målene står alt i kampfila med minutt fra Romsdalsposten. Sunnmørsposten gir dem uten
+      minutt og skriver fornavnet til Olsen fullt.
+    note: >-
+      3. runde i norgesmesterskapet, spilt på Nørvebana kvelden før. Olsen scoret etter
+      halvtimen, Nedregård et par minutter før pause. «1500–1600 tilskuere» er et spenn og er
+      ikke ført. Ingen laguttak.
+  - matchId: 1940-09-08-drafn-aalesunds-fk
+    issueId: "1922fd4aab842ac0ba6a5adaebb517ef"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19400909_58_208_1
+    issued: 1940-09-09
+    page: 1
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Marienlyst Stadion
+    attendance: 3000
+    events:
+      - { type: goal, team: home, player: R. Christensen }
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { minute: 85, type: goal, team: away, player: Karl Løvold }
+    note: >-
+      4. runde i norgesmesterskapet. Christensen scoret i 1. omgang, Olsen midt i 2. omgang og
+      Løvold «i det 40. min.» av 2. omgang, fem minutter før slutt. Ingen dommer eller laguttak.
+  - matchId: 1940-09-22-skeid-aalesunds-fk
+    issueId: "f1fe0fd578a85cf5478e6378376ceb35"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19400923_58_220_1
+    issued: 1940-09-23
+    page: 1
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Bislett Stadion
+    attendance: 16636
+    referee: Kjell Nilsen
+    refereeClub: Drafn
+    events:
+      - { minute: 1, type: goal, team: home, player: Sætrang }
+      - { type: goal, team: home, player: Sætrang }
+      - { type: goal, team: away, player: Refsnes }
+      - { minute: 73, type: goal, team: home, player: Laurendz }
+      - { minute: 84, type: goal, team: away, player: Trygve Olsen }
+    note: >-
+      Kvartfinale på Bislet. Skeid ledet 2–0 etter fire minutter. Reduseringen etter en halvtime
+      var et innlegg fra Refsnes som tok en Skeid-spiller på veien inn. Tallet er betalende, «henimot
+      18 000» i alt. Fortsatt på side 6, uten laguttak.
+  - matchId: 1945-07-05-aalesunds-fk-herd
+    issueId: "765a56686c17016d340469b4ffcf71af"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19450706_63_153_1
+    issued: 1945-07-06
+    page: 2
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebana
+    attendanceApprox: 1000
+    referee: Hanne Hollevik
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home, player: Karsten Nedregård }
+      - { type: penalty_goal, team: away, player: Rasmussen }
+      - { type: goal, team: home, player: John Nedregård }
+      - { type: goal, team: home, player: Karsten Nedregård }
+      - { type: goal, team: home, player: Karsten Nedregård }
+    eventsWithheld: >-
+      Det første målet laget «den nye senterløperen» etter vel et kvarter, uten navn. Referatet
+      kaller senteren John Nedregård senere, men sier ikke at det var han.
+    note: >-
+      Motstanderen var et kombinert lag fra Aksla og Herd, på Nørve. Karsten Nedregård laget 2–0
+      et par minutter ut i 2. omgang, og Rasmussen reduserte på straffe straks etter. «Henimot
+      1000 tilskuere». Ingen laguttak.
+  - matchId: 1945-07-08-orsta-aalesunds-fk
+    issueId: "996171a08ad98118ad1097f4f42254ab"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19450709_63_155_1
+    issued: 1945-07-09
+    page: 2
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    events:
+      - { minute: 7, type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen målscorere.
+    note: >-
+      Ørsta ledet etter sju minutter og førte 2–1 ved pause. ÅFK scoret to ganger i 2. omgang og
+      stilte med reserver i mål, på begge vinghalfplassene og på indre venstre. Ingen dommer,
+      bane eller tilskuertall.
+  - matchId: 1945-07-29-hodd-aalesunds-fk
+    issueId: "60424741dbae0cb92cc4bd2f47f52bf1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19450730_63_173_1
+    issued: 1945-07-30
+    page: 4
+    printed: { home: 2, away: 1 }
+    attendanceApprox: 400
+    referee: Digernes
+    refereeClub: Langevåg
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Notisen navngir ingen målscorere.
+    note: >-
+      Kretsserien, spilt i Ulsteinvik i dårlig vær på en bane som etter notisen burde vært
+      avblåst. ÅFK stilte med flere reserver. Ingen pause eller laguttak.
+  - matchId: 1945-09-22-aalesunds-fk-volda
+    issueId: "ac1930ce85ae61e7d60b0d3b61161fd0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19450924_63_220_1
+    issued: 1945-09-24
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 1 }
+    venue: Nørvebana
+    attendanceApprox: 1000
+    referee: Birger Lied jr.
+    events:
+      - { minute: 7, type: goal, team: home, player: Tolaas }
+      - { minute: 10, type: goal, team: home, player: Karsten Nedregård }
+      - { type: goal, team: away }
+      - { minute: 45, type: goal, team: home, player: Karsten Nedregård }
+    eventsWithheld: Voldas mål laget senterløperen, uten navn i referatet.
+    note: >-
+      Siste kretskamp i A-klassen, spilt på Nørve lørdag ettermiddag. Alle målene kom i 1. omgang,
+      Nedregårds andre i omgangens siste minutt. ÅFK hadde reserver for skadde spillere.
+  - matchId: 1945-10-20-aalesunds-fk-kfk
+    issueId: "4076b5718933169ce47626e61f265d43"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19451022_63_244_1
+    issued: 1945-10-22
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Nørvebana
+    referee: Martin Korsbrekke
+    refereeClub: Rollon
+    events:
+      - { minute: 15, type: goal, team: home }
+      - { minute: 20, type: goal, team: away }
+      - { minute: 35, type: goal, team: home, player: J. Nedregård }
+      - { minute: 62, type: goal, team: away }
+    eventsWithheld: Referatet navngir bare Nedregård. Det første ÅFK-målet og begge KFK-målene står uten scorer.
+    note: >-
+      Over 2000 tilskuere på Nørve. Hågensen skjøt et straffespark utenfor i 1. omgang. Mandagsavisa
+      sier kampen ble spilt «i går», altså søndag 21. oktober, mens kampfila har lørdag 20.
+  - matchId: 1946-05-26-kfk-aalesunds-fk
+    issueId: "9bd2e67d47eb15e7a525b64565e6e9e3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460527_64_130_1
+    issued: 1946-05-27
+    page: 2
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { minute: 27, type: goal, team: home }
+      - { minute: 45, type: own_goal, team: away }
+      - { minute: 60, type: goal, team: away, player: Tor Tolaas }
+      - { type: goal, team: away, player: Trygve Olsen }
+    eventsWithheld: >-
+      KFK-målet i 27. minutt står uten navn. Romsdalsposten gir det til Rognskaug i 18. Selvmålet kom i
+      omgangens siste minutt, Tor Tolaas laget 2–1 i 15. minutt av 2. omgang og Trygve Olsen 3–1.
+    note: >-
+      Privatkamp i Kristiansund for fulle tribuner og i frisk nordavind. Ingen dommer eller tilskuertall
+      i referatet. ÅFK junior slo KFK junior 2–1 i forkampen.
+  - matchId: 1946-06-23-clausenengen-aalesunds-fk
+    issueId: "8308a93a2da1e40182258f1f90969044"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460624_64_152_1
+    issued: 1946-06-24
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    referee: Alf Moen
+    refereeClub: Brått
+    events:
+      - { minute: 55, type: penalty_goal, team: away, player: Hågensen }
+      - { type: goal, team: away, player: Karsten Nedregård }
+      - { minute: 70, type: goal, team: away, player: Trygve Olsen }
+    note: >-
+      1. runde i norgesmesterskapet i Kristiansund. Nedregård scoret «noen min.» etter straffesparket,
+      Olsen etter 25 minutter av 2. omgang. Første ÅFK-seier over Clausenengen i Kristiansund.
+  - matchId: 1946-06-27-aalesunds-fk-rollon
+    issueId: "f2d44fed3dcf1329cb90f15591dc87a2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460628_64_156_1
+    issued: 1946-06-28
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nørvebana
+    attendanceApprox: 3000
+    referee: A. Heen
+    events:
+      - { minute: 87, type: goal, team: home, player: Nedregård }
+    note: >-
+      Kretsens 1. divisjon på Nørve, «henimot 3000» tilskuere. Nedregård skjøt i en klynge, og ballen
+      gikk inn via et bein. Et ÅFK-mål tidlig i 2. omgang ble annullert for frispark.
+  - matchId: 1946-07-02-aalesunds-fk-rollon
+    issueId: "64e7e414e8d045f5e3f470cdc226b68d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460703_64_160_1
+    issued: 1946-07-03
+    page: 2
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebana
+    referee: Halvard Nerbøvik
+    refereeClub: Volda
+    events:
+      - { type: goal, team: home, player: Thor Refsnes }
+      - { minute: 55, type: goal, team: home, player: Tor Tolaas }
+      - { minute: 65, type: goal, team: home, player: Trygve Olsen }
+      - { minute: 70, type: goal, team: home, player: Sulebust }
+      - { type: goal, team: home, player: Bakkjord }
+      - { type: goal, team: home, player: Sulebust }
+    note: >-
+      Pokalkamp på Nørve for «mellom to og tre tusen» tilskuere. Refsnes scoret etter en halvtime på
+      corner, Bakkjord etter halvtimen av 2. omgang på retur fra stanga. Karl Løvold ut skadet i 1.
+      omgang, Einar Gåseide inn.
+  - matchId: 1946-07-09-aalesunds-fk-kvik-halden
+    issueId: "d9c564e9a1673473bf18cd492ae874a4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460710_64_166_1
+    issued: 1946-07-10
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nørvebana
+    attendance: 3500
+    referee: Hanne Hollevik
+    events:
+      - { minute: 7, type: goal, team: away }
+      - { minute: 47, type: goal, team: home, player: Smith }
+      - { type: goal, team: home, player: Nedregård }
+    eventsWithheld: >-
+      Kviks mål i 7. minutt står uten scorer. Referatet krediterer mr. Perrys blikk for spillet.
+      ÅFKs engelske trener mr. Smith utlignet som indre venstre to minutter ut i 2. omgang, og
+      Nedregård avgjorde uten minutt.
+    note: >-
+      Cupkamp på Nørve. Begge lag hadde engelske trenere som spilte selv: mr. Smith for ÅFK og mr.
+      Perry for Kvik. Kvik manglet landslagsaspiranten Strøm.
+  - matchId: 1946-07-11-aalesunds-fk-sk-reidulf
+    issueId: "ee4ec332eb33fc5f8b82d0e5708a7262"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460712_64_168_1
+    issued: 1946-07-12
+    page: 2
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebana
+    referee: Martin Korsbrekke
+    events:
+      - { minute: 8, type: penalty_goal, team: home, player: Hågensen }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Reidulfs utligning i 2. omgang står uten navn («senterløperen»). Arbeiderbladet gir målet til
+      Th. Aas og straffesparket til 10. minutt.
+    note: >-
+      Over 3000 tilskuere og «fullt hus» på Nørve. Straffesparket kom etter hands. Hågensen satte det
+      i nettet trass i at keeperen hadde hendene på ballen.
+  - matchId: 1946-08-11-aalesunds-fk-il-falken-hoyanger
+    issueId: "dfb43e3d1a08e151a41e9d144093a731"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460812_64_194_1
+    issued: 1946-08-12
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Nørvebana
+    attendanceApprox: 3000
+    events:
+      - { minute: 20, type: goal, team: away }
+      - { minute: 28, type: penalty_goal, team: home, player: Hågensen }
+      - { type: goal, team: home, player: Trygve Olsen }
+    eventsWithheld: >-
+      Falkens mål laget senterløperen, uten navn. Trygve Olsens vinnermål kom «i det 43. minutt» av
+      2. omgang ifølge teksten, men i 87. minutt ifølge ingressen.
+    note: >-
+      2. runde i cupen på Nørve, «henimot 3000» tilskuere. Dommer Naess fra Kristiansund. Thor Refsnes
+      ble skadet tidlig i 2. omgang, og ÅFK spilte resten av kampen med ti mann.
+  - matchId: 1946-08-25-aalesunds-fk-freidig
+    issueId: "2ffab381c3eeeb980689adba79b8dde4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460826_64_206_1
+    issued: 1946-08-26
+    page: 2
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 3 }
+    venue: Nørvebana
+    attendanceApprox: 6000
+    referee: Alf Moen
+    refereeClub: Brått
+    events:
+      - { minute: 13, type: goal, team: away }
+      - { minute: 20, type: goal, team: home, player: Sulebust }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { minute: 87, type: goal, team: home, player: Trygve Olsen }
+    eventsWithheld: >-
+      Freidigs mål står uten navn: indre venstre i 13. minutt, og senteren etter halvtimen og tre
+      minutter senere. Sulebust utlignet i 20. og Trygve Olsen reduserte i 42. minutt av 2. omgang.
+    note: >-
+      3. runde i cupen på Nørve. «Nærmere 6000» tilskuere var ny publikumsrekord etter om lag 4500
+      tidligere. Nedregård fikk et mål annullert for offside like etter 1–1.
+  - matchId: 1946-09-07-aksla-aalesunds-fk
+    issueId: "7852425365a790514b2beede31dc0ba7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19460909_64_218_1
+    issued: 1946-09-09
+    page: 2
+    printed: { home: 4, away: 4 }
+    halfTime: { home: 1, away: 1 }
+    venue: Nørvebana
+    referee: Bolle Myklebust
+    events:
+      - { minute: 10, type: goal, team: away, player: Trygve Olsen }
+      - { minute: 22, type: goal, team: home, player: Våge }
+      - { minute: 46, type: goal, team: home }
+      - { minute: 52, type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: home, player: Håvold }
+      - { minute: 75, type: goal, team: away, player: Edvin Løvold }
+      - { minute: 77, type: goal, team: home }
+      - { minute: 83, type: goal, team: away, player: Edvin Løvold }
+    eventsWithheld: >-
+      To Aksla-mål står uten navn: 2–1 i 1. minutt av 2. omgang etter en mølje, og 4–3 i 32. minutt da
+      ballen spratt på en stein forbi keeperen. Håvolds frispark til 3–2 har ikke minutt.
+    note: >-
+      Siste kamp i kretsens 1. divisjon, på Nørve for «6–700» tilskuere. Mandagsavisa sier kampen ble
+      spilt «i går», altså søndag 8. september, mens kampfila har lørdag 7.
+  - matchId: 1947-05-11-aalesunds-fk-kfk
+    issueId: "87522e2872c1b5d5c9db3fe05b45e91a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19470512_65_108_1
+    issued: 1947-05-12
+    page: 2
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 0, away: 3 }
+    venue: Nørvebana
+    referee: Robert Hågensen
+    events:
+      - { type: goal, team: away, player: Torvik }
+      - { minute: 34, type: goal, team: away, player: Grytnes }
+      - { type: goal, team: away, player: Wirum }
+      - { minute: 60, type: goal, team: home }
+      - { minute: 65, type: goal, team: home, player: Einar Gåseide }
+      - { type: goal, team: home, player: Kossa Korsnes }
+    eventsWithheld: >-
+      Trygve Olsens skudd i 15. minutt av 2. omgang ble «viderebefordret i mål» av KFKs venstre back,
+      så det er uklart om målet er hans eller et selvmål. Torvik scoret etter få minutter, Wirum i
+      omgangens siste minutter.
+    note: >-
+      Referatet har «hele 3000 mennesker» på Nørvebanen. Kampfila har 2500 fra Romsdalsposten.
+      Edvin Løvold og Finn Tollås ut skadet, Inge Gåseide og K. Korsnes inn.
+  - matchId: 1947-05-26-aalesunds-fk-freidig
+    issueId: "09ea0074947dcf87a3989d629c6a3d1b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19470527_65_118_1
+    issued: 1947-05-27
+    page: 1
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 3000
+    referee: Martin Korsbrekke
+    refereeClub: Rollon
+    events:
+      - { minute: 70, type: goal, team: away }
+    eventsWithheld: Freidigs senterløper nikket inn målet 25 minutter ut i 2. omgang, uten navn i referatet.
+    note: >-
+      Annen pinsedag i Ålesund, «om lag 3000» tilskuere. Referatet fortsetter på side 3. Sulebust sneiet
+      ballen like utenfor i siste minutt.
+  - matchId: 1947-06-13-aksla-aalesunds-fk
+    issueId: "c3c9bfecd495882ac4d0dc44abc9ae8e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19470614_65_134_1
+    issued: 1947-06-14
+    page: 5
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Nørvebana
+    attendanceApprox: 300
+    referee: Tvedt
+    refereeClub: Rollon
+    events:
+      - { minute: 1, type: goal, team: home }
+      - { minute: 7, type: goal, team: home }
+      - { type: goal, team: away, player: Tryggestad }
+      - { minute: 40, type: goal, team: away }
+      - { minute: 55, type: goal, team: home }
+      - { type: penalty_goal, team: home }
+    eventsWithheld: >-
+      Referatet navngir bare Tryggestad, som headet inn 2–1 etter halvtimen. Aksla-målene og ÅFKs
+      utligning i 40. minutt etter klyngespill står uten navn. Akslas straffespark kom i de siste minuttene.
+    note: >-
+      Pokalkamp for A-klassen på Nørve fredag kveld, «om lag 300» tilskuere. Referatet kaller
+      straffesparket uforståelig. Kalvø sto i ÅFK-målet.
+  - matchId: 1947-06-15-aalesunds-fk-orsta
+    issueId: "b9f26b17b28591454cc2728abf168881"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19470616_65_135_1
+    issued: 1947-06-16
+    page: 2
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebana
+    attendanceApprox: 3000
+    referee: A. Heen
+    refereeClub: Aksla
+    events:
+      - { minute: 10, type: goal, team: home, player: Nedregård }
+      - { minute: 53, type: goal, team: home, player: Nedregård }
+    note: 1. runde i fotballcupen på Nørve, «om lag 3000» tilskuere. Nedregård scoret etter 10 minutter og etter 8 minutter av 2. omgang.
+  - matchId: 1947-06-15-aalesunds-fk-rollon
+    issueId: "0859a2d47c12145043d87b21429c0643"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19470611_65_131_1
+    issued: 1947-06-11
+    page: 3
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nørvebana
+    attendanceApprox: 2000
+    referee: A. Heen
+    refereeClub: Aksla
+    events:
+      - { minute: 15, type: goal, team: home, player: Øivind Hågensen }
+      - { minute: 42, type: goal, team: home, player: Nedregård }
+      - { minute: 85, type: goal, team: home }
+    eventsWithheld: Det tredje målet i 40. minutt av 2. omgang havnet i nettet etter en klynge foran Fannemel, uten navn i referatet.
+    note: >-
+      Pokalkamp på Nørve «i går kveld», altså tirsdag 10. juni. Kampfila har 15. juni. SMPs ukeoversikt
+      17.6 sier også «tirsdag». «Om lag 2000» tilskuere. Hågensen headet inn Trygve Olsens corner.
+  - matchId: 1947-10-05-aalesunds-fk-clausenengen
+    issueId: "263f3a579ba0ea66eb4ee13948e22293"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19471006_65_231_1
+    issued: 1947-10-06
+    page: 2
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nørvebana
+    events:
+      - { minute: 12, type: goal, team: home, player: Sulebust }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: home, player: Valderhaug }
+      - { type: penalty_goal, team: away }
+      - { type: penalty_goal, team: home, player: Edvin Løvold }
+    eventsWithheld: >-
+      Clausenengens straffesparkmål til 4–1 står uten navn. Nedregård laget 2–0 før pause, og 4–0 var
+      klart fem minutter ut i 2. omgang ved Nedregård og Valderhaug. Løvolds mål var straffe for hands.
+    note: 1. divisjon på Nørve, «en 4–500 tilskuere». Clausenengens Gaupseth ble utvist.
+  - matchId: 1936-09-13-aalesunds-fk-torp
+    issueId: "b35f5cc1fb03e80ac8eaa1b64db5e88d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360914_54_215_1
+    issued: 1936-09-14
+    page: 5
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 3, away: 1 }
+    venue: Nørvebana
+    referee: Engebrektsen
+    refereeClub: Brage
+    events:
+      - { minute: 10, type: penalty_goal, team: home, player: Hågensen }
+      - { type: goal, team: home, player: Klakken }
+      - { type: goal, team: home, player: Tolås }
+      - { minute: 40, type: goal, team: away }
+      - { minute: 52, type: goal, team: away }
+    eventsWithheld: >-
+      Begge Torp-målene står bare på «Torps center». Klakken var siste mann på ballen til 2–0 etter
+      en halvtime, og Tolås laget 3–0 to minutter senere.
+    note: >-
+      3. runde i NM på Nørve, «mellem 2½ og 3 tusen tilskuere». Dommeren Engebrektsen var fra Brage,
+      Trondheim.
+  - matchId: 1936-09-27-mjondalen-aalesunds-fk
+    issueId: "5272b6028187015d028b2d573affab7a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19360928_54_227_1
+    issued: 1936-09-28
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Kr. Hansen
+    refereeClub: Billing Sportsklubb
+    events:
+      - { minute: 85, type: goal, team: home, player: Kåre Wahl }
+    note: >-
+      NM-kamp meldt fra korrespondenten i Drammen. Kåre Wahl scoret i 2. omgangs 40. minutt bak keeper
+      Melsæther. Referatet navngir ikke banen.

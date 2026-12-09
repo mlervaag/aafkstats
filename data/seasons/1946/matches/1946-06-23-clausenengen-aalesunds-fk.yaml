@@ -35,6 +35,9 @@ externalReports:
   - publisher: Romsdalsposten
     url: https://www.nb.no/items/0caa5fd99374e67a4f856d4fb3ff1bda?page=0
     date: 1946-06-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8308a93a2da1e40182258f1f90969044?page=1
+    date: 1946-06-24
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/8308a93a2da1e40182258f1f90969044?page=2
@@ -57,6 +60,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1946-06-24, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8308a93a2da1e40182258f1f90969044?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1946-06-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []

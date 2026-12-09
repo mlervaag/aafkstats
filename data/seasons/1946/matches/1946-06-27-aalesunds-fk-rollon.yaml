@@ -9,18 +9,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: rollon
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: norvebana
 neutralVenue: false
-events: []
+referee: A. Heen
+events:
+  - minute: 87
+    type: goal
+    team: home
+    player: Nedregård
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1946-06-28 s. 3
-    date: 1946-06-28
     url: https://www.nb.no/items/66af0f03cb9dab2bf482eb16e1056d9a?page=4
+    date: 1946-06-28
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f2d44fed3dcf1329cb90f15591dc87a2?page=2
     date: 1946-06-28
@@ -41,8 +47,19 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f2d44fed3dcf1329cb90f15591dc87a2?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1946-06-28, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19460628-f2d44fed3dcf1329cb90f15591dc87a2
     page: "3"
     fields:

@@ -9,18 +9,24 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: kvik-halden
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: norvebana
 neutralVenue: false
+attendance: 3500
+referee: Hanne Hollevik
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1946-07-10 s. 2
-    date: 1946-07-10
     url: https://www.nb.no/items/d9c564e9a1673473bf18cd492ae874a4?page=2
+    date: 1946-07-10
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d9c564e9a1673473bf18cd492ae874a4?page=1
+    date: 1946-07-10
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/d9c564e9a1673473bf18cd492ae874a4?page=2
@@ -33,12 +39,23 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d9c564e9a1673473bf18cd492ae874a4?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1946-07-10, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-note: "Sunnmørsposten 1946-07-10 s. 2: Kampreferat for AaFK mot Kvik, Halden
-  (2–1) privatkamp spilt 1946-07-09."
+note: "Sunnmørsposten 1946-07-10 s. 2: Kampreferat for AaFK mot Kvik, Halden (2–1) privatkamp spilt 1946-07-09."

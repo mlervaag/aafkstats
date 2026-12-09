@@ -14,7 +14,9 @@ away:
   clubId: sk-reidulf
   score: 1
   halfTimeScore: 0
+venueId: norvebana
 neutralVenue: false
+referee: Martin Korsbrekke
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -44,6 +46,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Arbeiderbladet 1946-07-13, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee4ec332eb33fc5f8b82d0e5708a7262?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1946-07-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []
