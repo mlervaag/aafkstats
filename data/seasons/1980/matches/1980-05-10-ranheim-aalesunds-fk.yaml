@@ -1,0 +1,58 @@
+id: 1980-05-10-ranheim-aalesunds-fk
+date: 1980-05-10
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: ranheim
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+neutralVenue: false
+referee: Tore Kristoffersen
+events:
+  - type: goal
+    team: away
+    player: Odd-Egil Nøstdahl
+  - type: goal
+    team: away
+    player: Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4105f1d9aaf4f9c1ab1d16ac9c41d9f2?page=7
+    date: 1980-05-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4105f1d9aaf4f9c1ab1d16ac9c41d9f2?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 12.5.1980 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Ranheim–AaFK 0–2 nevner ikke dagen, men bildeteksten ved referatet har ordet «lørdagens», som gir lørdag 10. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4105f1d9aaf4f9c1ab1d16ac9c41d9f2?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-05-12, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

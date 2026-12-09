@@ -1,0 +1,364 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1980.
+# Bare fakta fra referatene og faktaboksene. Ingen avistekst, ingen bilder.
+#
+# Seriekampene i 3. divisjon avdeling E: Tidens Krav gir resultatene, Sunnmørsposten
+# dagen og detaljene. Mange referater har ingen faktaboks, eller bare resultat, pause, bane,
+# tilskuere og mål. Minutt, dommer og tilskuere er da lest i referatteksten. Der referatet
+# teller minuttene fra pause, er 45 lagt til. Lagene står ikke, og innbyttere står uten
+# minutt, så de føres ikke. Datoen står i kampfila med dagordet fra referatet. Der referatet
+# ikke nevner dagen, er den fra forsiden eller bildeteksten i samme utgave.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1980.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1980-04-27-skarbovik-aalesunds-fk
+    issueId: "77aaf5af8a94d17eac627816b60a0154"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800428_98_96_1
+    issued: 1980-04-28
+    page: 10
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: SIF stadion
+    attendanceApprox: 2000
+    referee: Åsmund Godø
+    events:
+      - { minute: 46, type: goal, team: home, player: Jan Aasen }
+      - { minute: 57, type: missed_penalty, team: away, player: Stan Williams }
+    note: Boksen har ikke lag eller dommer; dommeren står i referatet uten klubb. Tilskuertallet står som nær 2000. Keeper Skog reddet Stan Williams' straffe etter 12 minutter av 2. omgang. Jon Kåre Storås kom inn for Roger Holand den siste halvtimen og Torgeir Skauvik for Syversen.
+  - matchId: 1980-05-04-aalesunds-fk-stjordals-blink
+    issueId: "0086e7b812cddb1170946a812f317059"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800505_98_102_1
+    issued: 1980-05-05
+    page: 8
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 1200
+    referee: Kjell Aal
+    refereeClub: Sunndal
+    events:
+      - { type: yellow_card, team: away, player: Trond Sandfrøhus }
+    note: Boksen har ikke lag eller pausestilling; pausen følger av at kampen endte 0–0. Tilskuertallet står som ca. 1200.
+  - matchId: 1980-05-10-ranheim-aalesunds-fk
+    issueId: "4105f1d9aaf4f9c1ab1d16ac9c41d9f2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800512_98_108_1
+    issued: 1980-05-12
+    page: 8
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Ranheim stadion
+    referee: Tore Kristoffersen
+    events:
+      - { type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { type: goal, team: away, player: Bjørn Hatlø }
+      - { type: yellow_card, team: away, player: Stan Williams }
+      - { type: yellow_card, team: away, player: Torgeir Skauvik }
+    note: Ingen faktaboks utover resultat, pause og bane. Nøstdahl scoret etter halvtimen og Hatlø i omgangens siste sekund, begge uten minuttall. Dagordet står i bildeteksten. Dommeren står uten klubb, og tilskuertallet står ikke.
+  - matchId: 1980-05-15-aalesunds-fk-sandane
+    issueId: "b98c48c7a7db0caf602a90f2fcb2037a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800516_98_111_1
+    issued: 1980-05-16
+    page: 8
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 2000
+    referee: Karl Gundersen
+    refereeClub: Dahle
+    events:
+      - { minute: 62, type: goal, team: home, player: Harald Thorsen }
+      - { type: goal, team: away, player: Bjørn Atle Skaaden }
+      - { type: goal, team: away, player: Ivar Solheim }
+      - { type: goal, team: home, player: Eivind Syversen }
+      - { type: goal, team: home, player: Roger Holand }
+    note: Ingen faktaboks. Thorsen scoret etter 17 minutter av 2. omgang. 1–1 kom før fem minutter var gått, 1–2 etter halvtimen av omgangen, og innbytterne Syversen og Holand scoret i de fire siste minuttene, uten minuttall. Forsiden gir ca. 2000 tilskuere.
+  - matchId: 1980-05-18-neset-aalesunds-fk
+    issueId: "b4a92d58cad3d8fc24a4aebb978b7253"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800519_98_112_1
+    issued: 1980-05-19
+    page: 7
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Vinnatrøa stadion
+    attendance: 500
+    referee: Audun Damås
+    refereeClub: Sprova
+    events:
+      - { minute: 25, type: own_goal, team: away }
+      - { type: goal, team: home, player: Egil Stamnsved }
+      - { type: goal, team: away, player: Odd-Egil Nøstdahl }
+    note: Ingen faktaboks utover resultat og pause. Selvmålet til 0–1 kom etter 25 minutter, laget av en Neset-back uten navn i referatet. Stamnsved utlignet da klokka rundet halvtimen, og Nøstdahl nikket inn 1–2 etter corner før pause, begge uten minuttall. AaFK-trener Eriksen ble utvist etter 35 minutter.
+  - matchId: 1980-05-26-aalesunds-fk-henning
+    issueId: "bf04529d3ae221dbb46bf9956734082f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800527_98_118_1
+    issued: 1980-05-27
+    page: 9
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 1500
+    referee: Knut Stavang
+    refereeClub: Sandane
+    events:
+      - { minute: 35, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { minute: 64, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 82, type: goal, team: home, player: Roger Holand }
+    note: Boksen har ikke lag eller kort. Tilskuertallet står som ca. 1500. Roger Holand kom inn for Nøstdahl etter vel halvspilt 2. omgang, uten minutt. Kampen ble spilt 2. pinsedag.
+  - matchId: 1980-06-01-aalesunds-fk-bergsoy
+    issueId: "2086f4263b8beb49c106924dff395d80"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800602_98_123_1
+    issued: 1980-06-02
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 2000
+    referee: Åsmund Godø
+    refereeClub: Valder
+    events:
+      - { minute: 70, type: goal, team: home, player: Stan Williams }
+      - { type: yellow_card, team: home, player: Leif Nærø }
+    note: Boksen har ikke lag. Tilskuertallet står som ca. 2000 i boksen og 1800 betalende i referatet.
+  - matchId: 1980-06-14-aalesunds-fk-tornado
+    issueId: "3becb6bbaf8c0854192b7f47d6f9db56"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800616_98_135_1
+    issued: 1980-06-16
+    page: 9
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 1500
+    referee: Per Bjørn Aspehaug
+    refereeClub: Frei
+    events:
+      - { minute: 46, type: own_goal, team: home, player: Rune Rutledal }
+      - { minute: 74, type: goal, team: away, player: Svein Ove Kvalheim }
+    note: Boksen har ikke lag. Boksen fører 1–0 som «sjølmål», og referatet sier at det var Tornado-kaptein Rune Rutledal. Tilskuertallet står som ca. 1500.
+  - matchId: 1980-06-22-sverre-aalesunds-fk
+    issueId: "0c62dc16273b99c2f53058481d4602d6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800623_98_141_1
+    issued: 1980-06-23
+    page: 10
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Elberg
+    attendanceApprox: 400
+    referee: Thorbjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 35, type: goal, team: away, player: Eivind Syversen }
+      - { minute: 60, type: goal, team: home, player: Per Georg Johansen }
+      - { minute: 63, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { minute: 84, type: goal, team: away, player: Stan Williams }
+      - { minute: 86, type: goal, team: home, player: Ole Aalberg }
+      - { type: yellow_card, team: home, player: Ole Aalberg }
+    note: Boksen har ikke lag. Banen står som Elberg, Levanger, og finnes ikke i arkivet. Tilskuertallet står som ca. 400.
+  - matchId: 1980-06-29-aalesunds-fk-orsta
+    issueId: "8ff7c988f3121cea2f93d12f87db346b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800630_98_147_1
+    issued: 1980-06-30
+    page: 7
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 1200
+    referee: Arne Thrana
+    refereeClub: Rival
+    events:
+      - { minute: 20, type: goal, team: away, player: Paul Arne Håskjold }
+      - { minute: 31, type: own_goal, team: home, player: Karl Alsaker }
+      - { minute: 48, type: goal, team: away, player: Steinar Skodje }
+      - { minute: 71, type: penalty_goal, team: away, player: Stein Aam }
+      - { minute: 82, type: goal, team: home, player: Roger Holand }
+      - { minute: 85, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { type: yellow_card, team: away, player: Leif Rogne }
+    note: Boksen har ikke lag. Boksen fører 1–1 som «sjølmål», og referatet sier at det var Ørsta-backen Karl Alsaker.
+  - matchId: 1980-08-03-aalesunds-fk-skarbovik
+    issueId: "4e52af272cdf9865a2ad6db96436bb16"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800804_98_177_1
+    issued: 1980-08-04
+    page: 7
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra
+    attendanceApprox: 4000
+    referee: Gunnar Aakernes
+    refereeClub: Blindheim
+    events:
+      - { minute: 5, type: penalty_goal, team: away, player: Kjetil Osvold }
+      - { minute: 26, type: goal, team: away, player: Helge Skuseth }
+      - { minute: 56, type: goal, team: away, player: Frank Austdal }
+      - { minute: 87, type: goal, team: away, player: Kjetil Osvold }
+      - { type: yellow_card, team: home, player: Bjørn Andersen }
+    note: Boksen har ikke lag. Tilskuertallet står som nærmere 4000.
+  - matchId: 1980-08-10-stjordals-blink-aalesunds-fk
+    issueId: "cf4f7cfa60ca40621673dac1ba032b46"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800811_98_183_1
+    issued: 1980-08-11
+    page: 8
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Øverlands Minde
+    referee: Torbjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 5, type: goal, team: home, player: Karsten Bremseth }
+      - { minute: 20, type: goal, team: away, player: Roger Holand }
+      - { minute: 24, type: goal, team: home, player: Odd Inge Berg }
+      - { minute: 47, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 64, type: goal, team: home, player: Knut Sollihaug }
+      - { type: yellow_card, team: home, player: Dag Roar Husby }
+      - { type: yellow_card, team: away, player: Jon Kåre Storås }
+    note: Boksen har ikke lag. Tilskuertallet står som 7–800 og er ikke ført. Boksen skriver dommeren Torbjørn Aas; boksen fra Sverre–AaFK 22. juni skriver Thorbjørn.
+  - matchId: 1980-08-16-aalesunds-fk-ranheim
+    issueId: "522a20d1e53dbb1b2f822aa439838bc2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800818_98_189_1
+    issued: 1980-08-18
+    page: 8
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    attendanceApprox: 1000
+    referee: Oddmund Kaldhussæter
+    events:
+      - { minute: 6, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 21, type: goal, team: home, player: Roger Holand }
+      - { minute: 28, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 54, type: goal, team: away, player: Johnny Knutsen }
+      - { minute: 82, type: goal, team: home, player: Jon Kåre Storås }
+      - { minute: 83, type: goal, team: home, player: Stan Williams }
+    note: Ingen faktaboks. Resultatet står bare i tittelen, og minuttene i referatet. Knutsen reduserte etter ni minutter av 2. omgang, og Storås scoret i «37. min» av omgangen og Williams minuttet etter. Banen står ikke. Tilskuertallet står som ca. 1000, og dommeren står uten klubb.
+  - matchId: 1980-08-24-sandane-aalesunds-fk
+    issueId: "1a3434e544feaa03773234e3926d8584"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800825_98_195_1
+    issued: 1980-08-25
+    page: 11
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Sandane stadion
+    attendanceApprox: 500
+    referee: Arne Nesse
+    refereeClub: Årdalstangen
+    events: []
+    note: Boksen har ikke lag eller pausestilling; pausen følger av at kampen endte 0–0. Banen står i referatet. Tilskuertallet står som ca. 500.
+  - matchId: 1980-08-31-aalesunds-fk-neset
+    issueId: "829b2608af6f85c841613a968963ccc0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800901_98_201_1
+    issued: 1980-09-01
+    page: 8
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 1300
+    referee: Kjell Aal
+    refereeClub: Sunndal
+    events:
+      - { minute: 20, type: goal, team: home, player: Stan Williams }
+      - { minute: 73, type: goal, team: away, player: John Stinussen }
+    note: Boksen har ikke lag. Tilskuertallet står som 1300 betalende.
+  - matchId: 1980-09-07-henning-aalesunds-fk
+    issueId: "07949142609eb37d4ca0b4773d634c40"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800908_98_207_1
+    issued: 1980-09-08
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 200
+    events:
+      - { minute: 63, type: goal, team: away, player: Eivind Syversen }
+      - { minute: 73, type: goal, team: away, player: Harald Thorsen }
+    note: Ingen faktaboks. Referatet sier at ingen av lagene hadde en klar sjanse før pause, og målene står som «18. min.» og «28. min.» av 2. omgang. Tilskuertallet står som snaue 200. Dommer og bane er ikke navngitt.
+  - matchId: 1980-09-13-bergsoy-aalesunds-fk
+    issueId: "adf0d28024ecbf92f20ba17924bb71f6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800915_98_213_1
+    issued: 1980-09-15
+    page: 8
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bergsøy stadion
+    attendanceApprox: 1200
+    events:
+      - { minute: 35, type: goal, team: home, player: Fred Frantzen }
+      - { minute: 65, type: goal, team: home, player: Trond Paulsen }
+      - { minute: 73, type: goal, team: away, player: Roger Holand }
+      - { minute: 91, type: goal, team: home, player: Fred Frantzen }
+      - { type: yellow_card, team: home, player: Trond Paulsen }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+    note: Boksen har ikke lag eller dommer. Tilskuertallet står som ca. 1200. Siste mål står som «91 min.».
+  - matchId: 1980-09-20-aalesunds-fk-clausenengen
+    issueId: "8234e99ee98f5b2f68d9b01ffff455c3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800922_98_219_1
+    issued: 1980-09-22
+    page: 7
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra
+    attendance: 1100
+    referee: Robert Iversen
+    events:
+      - { minute: 6, type: own_goal, team: away }
+      - { minute: 20, type: goal, team: away, player: Arne Egil Olsen }
+      - { minute: 42, type: goal, team: home, player: Roger Holand }
+      - { minute: 47, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { minute: 85, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { type: yellow_card, team: away, player: Ole Olsen }
+    note: Boksen har ikke lag. Sjølmålet i 6. minutt er ført uten navn i boksen. Dommeren står i referatet uten klubb.
+  - matchId: 1980-09-28-tornado-aalesunds-fk
+    issueId: "cb89f8403d9727cc4f781f4d137f12f4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800929_98_225_1
+    issued: 1980-09-29
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Refvik
+    attendance: 700
+    referee: Knut Stavang
+    refereeClub: Sandane
+    events:
+      - { minute: 22, type: goal, team: home, player: Steinar Henden }
+      - { type: yellow_card, team: away, player: Bjørn Andersen }
+    note: Boksen har ikke lag. Banen står i referatet som Refvik.
+  - matchId: 1980-10-05-aalesunds-fk-sverre
+    issueId: "ce11092db4efbb88d9722d2667a7a077"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19801006_98_231_1
+    issued: 1980-10-06
+    page: 7
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendance: 900
+    referee: Per Bjørn Aspehaug
+    refereeClub: Frei
+    events:
+      - { minute: 20, type: goal, team: away, player: Helge Rosenlund }
+      - { type: goal, team: home, player: Roger Holand }
+      - { minute: 51, type: goal, team: home, player: Kallen Johannessen }
+      - { minute: 53, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 65, type: goal, team: home, player: Erik Foss }
+      - { minute: 70, type: goal, team: home, player: Stan Williams }
+      - { minute: 80, type: goal, team: home, player: Stan Williams }
+    note: Ingen faktaboks. Holand utlignet etter halvtimen, uten minuttall. Målene etter pause står som 6., 8., 20. og 25. min. av omgangen og ti minutter seinere. Referatet gir dommeren som Aspehaug, Frei; fornavnene er fra boksen 14. juni.
+  - matchId: 1980-10-12-orsta-aalesunds-fk
+    issueId: "e9c767285e7aec6cf7b5a69db0edb786"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19801013_98_237_1
+    issued: 1980-10-13
+    page: 9
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    attendanceApprox: 700
+    referee: Åsmund Godø
+    refereeClub: Valder
+    events:
+      - { minute: 4, type: goal, team: away, player: Eivind Syversen }
+      - { minute: 17, type: goal, team: home, player: Jens Dankertsen }
+      - { minute: 25, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 81, type: penalty_goal, team: home, player: Erik Brautaset }
+    note: Ingen faktaboks. Minuttene er lest i referatet, og straffen kom etter 36 minutter av 2. omgang. Tilskuertallet står som om lag 700. Banen er ikke navngitt.

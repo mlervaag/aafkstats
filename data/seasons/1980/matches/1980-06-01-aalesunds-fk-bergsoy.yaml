@@ -1,0 +1,58 @@
+id: 1980-06-01-aalesunds-fk-bergsoy
+date: 1980-06-01
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: bergsoy
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Åsmund Godø
+events:
+  - minute: 70
+    type: goal
+    team: home
+    player: Stan Williams
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2086f4263b8beb49c106924dff395d80?page=8
+    date: 1980-06-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2086f4263b8beb49c106924dff395d80?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 2.6.1980 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Bergsøy 1–0 sier at kampen ble spilt «i går», søndag 1. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2086f4263b8beb49c106924dff395d80?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-06-02, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

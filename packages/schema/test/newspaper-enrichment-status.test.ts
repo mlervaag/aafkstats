@@ -9,6 +9,14 @@ import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enri
 // batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
 // til låsen for batchen.
 const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling E 1980. CFK–AaFK 8. juni er datert fra Tidens Krav.
+  "1980-04-27-skarbovik-aalesunds-fk", "1980-05-04-aalesunds-fk-stjordals-blink", "1980-05-10-ranheim-aalesunds-fk",
+  "1980-05-15-aalesunds-fk-sandane", "1980-05-18-neset-aalesunds-fk", "1980-05-26-aalesunds-fk-henning",
+  "1980-06-01-aalesunds-fk-bergsoy", "1980-06-14-aalesunds-fk-tornado", "1980-06-22-sverre-aalesunds-fk",
+  "1980-06-29-aalesunds-fk-orsta", "1980-08-03-aalesunds-fk-skarbovik", "1980-08-10-stjordals-blink-aalesunds-fk",
+  "1980-08-16-aalesunds-fk-ranheim", "1980-08-24-sandane-aalesunds-fk", "1980-08-31-aalesunds-fk-neset",
+  "1980-09-07-henning-aalesunds-fk", "1980-09-13-bergsoy-aalesunds-fk", "1980-09-20-aalesunds-fk-clausenengen",
+  "1980-09-28-tornado-aalesunds-fk", "1980-10-05-aalesunds-fk-sverre", "1980-10-12-orsta-aalesunds-fk",
   // 3. divisjon avdeling E 1981. De fire andre seriekampene er datert fra Tidens Krav.
   "1981-05-03-bryn-aalesunds-fk", "1981-05-06-aalesunds-fk-fram-skatval", "1981-05-16-roros-aalesunds-fk",
   "1981-05-31-aalesunds-fk-stjordals-blink", "1981-06-06-brekken-aalesunds-fk", "1981-06-14-aalesunds-fk-namsos",

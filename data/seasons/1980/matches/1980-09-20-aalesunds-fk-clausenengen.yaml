@@ -1,0 +1,75 @@
+id: 1980-09-20-aalesunds-fk-clausenengen
+date: 1980-09-20
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1980
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: clausenengen
+  score: 2
+  halfTimeScore: 2
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1100
+referee: Robert Iversen
+events:
+  - minute: 6
+    type: own_goal
+    team: away
+  - minute: 20
+    type: goal
+    team: away
+    player: Arne Egil Olsen
+  - minute: 42
+    type: goal
+    team: home
+    player: Roger Holand
+  - minute: 47
+    type: goal
+    team: home
+    player: Odd-Egil Nøstdahl
+  - minute: 85
+    type: goal
+    team: home
+    player: Odd-Egil Nøstdahl
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8234e99ee98f5b2f68d9b01ffff455c3?page=6
+    date: 1980-09-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8234e99ee98f5b2f68d9b01ffff455c3?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 22.9.1980 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–CFK 3–2 sier at kampen ble spilt «lørdag», lørdag 20. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8234e99ee98f5b2f68d9b01ffff455c3?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-09-22, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
