@@ -32,7 +32,8 @@ export function generateStaticParams(): { id: string }[] {
 }
 
 interface EventRow {
-  minute: number;
+  /** Mangler når kilden bare gir målscorerne. Da står målene i kildens rekkefølge. */
+  minute?: number;
   stoppage?: number;
   type: string;
   team: "home" | "away";
@@ -464,8 +465,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         {events.length === 0 ? <p className="muted">Ingen hendelser registrert.</p> : (
           <ol className="timeline">
             {events.map((event, index) => (
-              <li key={`${event.minute}-${event.stoppage ?? 0}-${event.type}-${index}`}>
-                <span className="event-time num">{event.minute}{event.stoppage ? `+${event.stoppage}` : ""}′</span>
+              <li key={`${event.minute ?? "u"}-${event.stoppage ?? 0}-${event.type}-${index}`}>
+                {event.minute === undefined
+                  ? <span className="event-time num" title="Kilden oppgir ikke minuttet">–</span>
+                  : <span className="event-time num">{event.minute}{event.stoppage ? `+${event.stoppage}` : ""}′</span>}
                 <span>
                   <strong>{eventNames[event.type] ?? event.type}</strong>{" "}
                   {event.player

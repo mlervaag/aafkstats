@@ -102,6 +102,46 @@ describe("kampskjema", () => {
   });
 });
 
+describe("kamphendelser uten minutt", () => {
+  // Referater fra før 1980-tallet gir ofte bare «Mål: Hansen 2, Olsen».
+  const goals = [
+    { type: "goal", team: "home", player: "Per Hansen" },
+    { type: "penalty_goal", team: "away", player: "Ola Olsen" },
+    { type: "own_goal", team: "home" },
+  ];
+
+  it("godtar mål uten minutt og beholder rekkefølgen", () => {
+    const r = match.safeParse({ ...base, events: goals });
+    expect(r.success).toBe(true);
+    if (r.success) {
+      expect(r.data.events.map((event) => event.player ?? "selvmål")).toEqual(["Per Hansen", "Ola Olsen", "selvmål"]);
+      expect(r.data.events.every((event) => event.minute === undefined)).toBe(true);
+    }
+  });
+
+  it("godtar at bare noen av målene har minutt", () => {
+    const r = match.safeParse({ ...base, events: [{ ...goals[0], minute: 12 }, goals[1], goals[2]] });
+    expect(r.success).toBe(true);
+  });
+
+  it("avviser kort og bytter uten minutt", () => {
+    for (const event of [
+      { type: "yellow_card", team: "home", player: "Per Hansen" },
+      { type: "substitution", team: "away", player: "Inn", playerOff: "Ut" },
+    ]) {
+      const r = match.safeParse({ ...base, events: [event] });
+      expect(r.success).toBe(false);
+      if (!r.success) expect(r.error.issues[0]?.message).toContain("bare mål kan stå uten minutt");
+    }
+  });
+
+  it("avviser tilleggstid uten minutt", () => {
+    const r = match.safeParse({ ...base, events: [{ ...goals[0], stoppage: 2 }] });
+    expect(r.success).toBe(false);
+    if (!r.success) expect(r.error.issues[0]?.message).toContain("tilleggstid forutsetter et minutt");
+  });
+});
+
 describe("klubbskjema", () => {
   it("godtar motstandere som er eldre enn AaFK", () => {
     // Brann ble stiftet i 1908, seks år før AaFK — stiftelsesår og sesongår er

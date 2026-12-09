@@ -62,7 +62,7 @@ describe("lesing holdt opp mot seg selv", () => {
     expect(problems).toContain("tilleggstid etter et minutt som ikke avslutter en omgang");
   });
 
-  it("godtar et mål uten minutt når pausen kan gå opp begge veier, men fører ingen hendelser", () => {
+  it("godtar et mål uten minutt når pausen kan gå opp begge veier, og fører målene i lesingens rekkefølge", () => {
     // Sandefjord–AaFK 2001: 2–2-målet står uten minutt, pausen var 2–1.
     const sandefjord = reading({
       printed: { home: 3, away: 3 },
@@ -77,8 +77,50 @@ describe("lesing holdt opp mot seg selv", () => {
       ],
     });
     expect(readingProblems(sandefjord)).toEqual([]);
-    expect(readingEvents(sandefjord, {})).toEqual([]);
-    expect(readingFacts(sandefjord, {}).events).toBeUndefined();
+    expect(readingEvents(sandefjord, {}).map((event) => [event.minute, event.player])).toEqual([
+      [7, "Fredrik Thorsen"],
+      [15, "Tor Hogne Aarøy"],
+      [38, "Fredrik Thorsen"],
+      [undefined, "Erling Ytterland"],
+      [69, "Amund Skiri"],
+      [75, "Tom Roger Ellefsen"],
+    ]);
+    expect(readingFacts(sandefjord, {}).events).toHaveLength(6);
+  });
+});
+
+describe("mål uten minutt", () => {
+  // Et referat fra 1960-tallet: «Mål: Hansen 2, Olsen». Rekkefølgen i lesingen er
+  // rekkefølgen målene falt, og den er alt kampfila har å ordne dem etter.
+  const starters = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"];
+  const old = reading({
+    printed: { home: 3, away: 0 },
+    halfTime: undefined,
+    events: [
+      { type: "goal", team: "home", player: "Per Hansen" },
+      { minute: 30, type: "yellow_card", team: "away", player: "Ola Nordmann" },
+      { type: "goal", team: "home", player: "Kari Olsen" },
+      { type: "yellow_card", team: "home", player: "Uten Minutt" },
+      { type: "goal", team: "home", player: "Per Hansen" },
+    ],
+    lineups: [{ team: "home", starters, substitutes: [{ player: "L", minute: 80, replaced: "K" }, { player: "M", minute: 60, replaced: "J" }] }],
+  });
+
+  it("fører målene i lesingens rekkefølge, kortene med minutt mellom dem og byttene etterpå", () => {
+    expect(readingProblems(old)).toEqual([]);
+    expect(readingEvents(old, {}).map((event) => [event.minute, event.type, event.player])).toEqual([
+      [undefined, "goal", "Per Hansen"],
+      [30, "yellow_card", "Ola Nordmann"],
+      [undefined, "goal", "Kari Olsen"],
+      [undefined, "goal", "Per Hansen"],
+      [60, "substitution", "M"],
+      [80, "substitution", "L"],
+    ]);
+  });
+
+  it("holder målene ute når lesingen holder hendelsene tilbake", () => {
+    const withheld = { ...old, eventsWithheld: "målrekka er ikke bekreftet av en annen lesing" };
+    expect(readingEvents(withheld, {}).map((event) => event.type)).toEqual(["substitution", "substitution"]);
   });
 });
 
