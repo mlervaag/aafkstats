@@ -1,0 +1,92 @@
+id: 1960-04-03-langevag-aalesunds-fk
+date: 1960-04-03
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1960
+  stage: regular_season
+home:
+  clubId: langevag
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8c88174367feaeaf37169e7fdcaa1441?page=5
+    date: 1960-04-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8c88174367feaeaf37169e7fdcaa1441?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 4.4.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «Langevågs angrep utmanøvrerte ÅFK» gjelder kampen «i Langevåg i går», søndag 3. april, og kaller den «det første private møte i år». Langevåg vant 4–1 og ledet 3–0 ved pause; andre omgang endte 1–1. Referatet nevner ingen dommer. Kampen gikk i Langevåg, og arkivet har ingen bane der, så banen står bare her. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 4.4.1960 s. 6, lest i faksimile: «Langevågs angrep utmanøvrerte ÅFK»."
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1960 s. 60: «ÅFK—Langevåg * 1—4», merket som bortekamp."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Langevåg 4—1»."
+    resolved: true
+    chosen: 4
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatet dagen etter og resultatlisten i medlemsbladet for 1960 er enige om at Langevåg vant. 50-årsoversikten i 1965 har snudd resultatet.
+    locked: false
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 4.4.1960 s. 6, lest i faksimile: «Langevågs angrep utmanøvrerte ÅFK»."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1960 s. 60: «ÅFK—Langevåg * 1—4», merket som bortekamp."
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Langevåg 4—1»."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatet dagen etter og resultatlisten i medlemsbladet for 1960 er enige om at Langevåg vant. 50-årsoversikten i 1965 har snudd resultatet.
+    locked: false
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields: &a1
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører «ÅFK—Langevåg * 1—4» og merker den som bortekamp.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields: *a1
+    note: 50-årsoversikten (s. 15) fører samme rad som «ÅFK—Langevåg 4—1», med resultatet snudd. Se konflikten.
