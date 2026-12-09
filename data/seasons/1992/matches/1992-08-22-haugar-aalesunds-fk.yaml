@@ -10,16 +10,69 @@ competition:
 home:
   clubId: haugar
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 4
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 136
+referee: Jarle Tollefsen
+events:
+  - minute: 4
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 13
+    type: goal
+    team: away
+    player: Eivind Syversen
+  - minute: 30
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 33
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 62
+    type: substitution
+    team: away
+    player: Ingolf Røren
+    playerOff: Kai Birger Myrold
+  - minute: 75
+    type: goal
+    team: home
+    player: Bjørn H. Olsen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Bjørn Brungot
+    playerOff: Frank Austdal
+lineups:
+  away:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Kai Birger Myrold
+      - Petter Hagen
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Bjørn Brungot
+      - Ingolf Røren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3608324aee30a0963eef889eb299366b?page=16
+    date: 1992-08-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3608324aee30a0963eef889eb299366b?page=14
     date: 1992-08-24
 providers:
   - providerId: fotball-no
@@ -40,6 +93,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3608324aee30a0963eef889eb299366b?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-08-24, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19920824-3608324aee30a0963eef889eb299366b
+    page: "17"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +119,3 @@ aliases:
   fotball-no: "99096"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19920824-3608324aee30a0963eef889eb299366b
-    page: "17"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
