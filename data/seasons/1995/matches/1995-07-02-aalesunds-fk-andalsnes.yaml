@@ -10,14 +10,61 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: andalsnes
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 547
+referee: Sjut Tollefsen
+events:
+  - minute: 39
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 44
+    type: substitution
+    team: home
+    player: Jan Erik Halkjelsvik
+    playerOff: Bjarne Austrheim
+  - minute: 73
+    type: substitution
+    team: home
+    player: Ola Engvik
+    playerOff: Kai Birger Myrold
+  - minute: 78
+    type: goal
+    team: home
+    player: Johnny Vattøy
+  - minute: 83
+    type: substitution
+    team: home
+    player: Ingolf Røren
+    playerOff: Johnny Vattøy
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Roy Magne Sunde
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Christian Busæt
+      - Kai Birger Myrold
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Rune Sunde
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Jan Erik Halkjelsvik
+      - Ola Engvik
+      - Ingolf Røren
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4882e4e0ceb7d7fae021afe945540c22?page=16
+    date: 1995-07-03
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83064&underside=kamper
@@ -36,6 +83,24 @@ providers:
     url: https://www.nb.no/items/4882e4e0ceb7d7fae021afe945540c22?page=16
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4882e4e0ceb7d7fae021afe945540c22?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1995-07-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19950703-4882e4e0ceb7d7fae021afe945540c22
+    page: "17"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -43,8 +108,3 @@ aliases:
   fotball-no: "99057"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19950703-4882e4e0ceb7d7fae021afe945540c22
-    page: "17"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

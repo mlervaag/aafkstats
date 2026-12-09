@@ -21,6 +21,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1991 | Sunnmørsposten | 24 av 25 | Stranda–AaFK i NM 29. mai (bare NTBs resultatliste) |
 | 1992 | Sunnmørsposten | 24 av 24 | |
 | 1994 | Sunnmørsposten | 24 av 24 | |
+| 1995 | Sunnmørsposten | 25 av 25 | |
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
@@ -499,6 +500,37 @@ kl. 15.00. Avsparket er ført i kampfila.
   Lien» i Sunndal–AaFK 3. juli. Arkivet skriver Lien i 2000 og 2003. Magne Tøsses klubb er
   trykt «Stordal IL» i AaFK–Ørsta og er ført som Stordal, som i de tre andre boksene.
 
+### 1995
+
+Alle 25 kampene i 1. divisjon og NM er lest. Boksen heter «fakta» og gir resultat med pause,
+bane, tilskuere, målrekka med minutt, dommer med klubb og kortene. AaFKs lag står i
+spillerbørsen. Mot Sogndal 28. mai og i NM mot Langevåg og Åndalsnes er det ingen børs. Mot Molde
+i NM står begge lagene. Lesingene fra Moss Avis og Moss Dagblad ble lest først. AaFKs kamper
+stemmer med tabellen: 8–8–6, 43–33 og 32 poeng. Ingen kamp har målscorere uten minutt.
+
+- `1995-07-09-moss-aalesunds-fk`: Sunnmørsposten har målene i 9. minutt, på straffe, og 42.
+  Moss Avis samme dag har 10. og 43., uten straffe. Mål og kort er holdt tilbake, og arkivets
+  målrekke fra Moss Avis står. Pause, bane, tilskuere, dommer og kort stemmer.
+- `1995-10-01-aalesunds-fk-moss`: boksen trykker ikke pausen. Resten stemmer med Moss Dagblad.
+- Datoer som ikke er kontrollert, fordi referatet ikke har noe dagsord: `1995-05-10` Langevåg
+  (NM) og `1995-07-23` Drøbak/Frogn.
+- Selvmål uten navn står i Langevåg–AaFK i NM (53. minutt) og Fyllingen–AaFK 10. juni
+  (50. minutt). I AaFK–Åndalsnes i NM er selvmålet ført på Johnny Vattøy, med Åndalsnes som laget
+  som fikk målet, slik boksen har det.
+- `1995-06-05-aalesunds-fk-sarpsborg`: boksen gir 0–0 uten pause. Pausen 0–0 er utledet.
+- `1995-08-20-aalesunds-fk-sogndal`: det andre målet er trykt «Sunde». Roy Magne Sunde kom inn
+  først i 85. minutt, så målet i 69. minutt er ført på Rune Sunde.
+- Innbyttere uten «erstattet»: Halkjelsvik og Engvik mot Fana 25. juni, Birkevold mot Bryne
+  11. august, Stadsnes mot Haugesund 10. september og Myrold mot Fana 16. september. Mot
+  Åndalsnes 24. september står Engvik etter Fiskerstrand som «i 25 min.». Minuttet er ikke ført.
+- Navn: «Jan E. Halkjelsvik», «Arnt V. Fiskerstrand», «Ole G. Solskjær», «Ole B. Sundgot» og
+  «Frank Mathisen» er ført med fulle navn. Drøbak/Frogns «Jan Fjello» er ført som Jan Fjeller,
+  som kortet i samme boks. Usikkert: Langevåg-boksen skriver «Morten Viberg», de to andre
+  boksene «Wiberg». Navnet er ført som Wiberg uten at det er kontrollert. Drøbak/Frogns
+  målscorer står som «Nomerstad» i mai og «Nomestad» i juli, ført som trykt.
+- Trykt form som er beholdt: dommeren «Sjut Tollefsen», Jarl, i AaFK–Åndalsnes 2. juli. Erik
+  Ræstads klubb er trykt «MFK» og ført som Molde.
+
 ### 1997
 
 Alle 27 kampene i 1. divisjon og NM er lest. Faktaboksen står ved referatet og gir resultat
@@ -673,7 +705,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   «Florø stadion», «Strindheim kunstgressbane» (Byåsen), «Ørsta stadion», «Ranheim grusbane»
   (Rosenborg 2), «Langevåg stadion», «Fannremsmoen stadion» (Orkdal) og «Heimdal gressbane»
   (Kolstad). Fra 1997 kom «Tønsberg Gressbane» (Eik), «Haukerød Idrettspark»
-  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til.
+  (Runar), «Harstad stadion» og «Seiersten stadion» (Drøbak/Frogn) til. Fra 1995 kom
+  «Åsane Idrettspark», «Varden Amfi» (Fyllingen), «Molde stadion», «Nesttun idrettsplass» (Fana)
+  og «Øran stadion» (Åndalsnes) til.
 - 2008: boksen gir som regel bare motstanderens lag, også i seriekampene. AaFKs lag er lest av
   spillerbørsen, på samme side eller noen sider foran. Innbyttere i tilleggstid («91. min.»,
   «92. min.») står uten minutt, og «Inn 45. min.» er ført som 46.
@@ -724,7 +758,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1997 og 2000–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1982–1992, 1994, 1995, 1997 og 2000–2009 er lest. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

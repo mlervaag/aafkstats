@@ -10,13 +10,49 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sarpsborg
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 974
+referee: Kjell Alseth
+events:
+  - minute: 45
+    type: substitution
+    team: home
+    player: Kai Birger Myrold
+    playerOff: Jan Erik Halkjelsvik
+  - minute: 63
+    type: substitution
+    team: home
+    player: Roy Magne Sunde
+    playerOff: Johnny Vattøy
+  - minute: 73
+    type: substitution
+    team: home
+    player: Ola Engvik
+    playerOff: Rune Sunde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Christian Busæt
+      - Erling Ytterland
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Roy Magne Sunde
+      - Kai Birger Myrold
+      - Ola Engvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/dc46f43897b6662871ffb3796aadc1db?page=16
@@ -43,13 +79,15 @@ providers:
       - attendance
       - referee
       - venueId
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99036"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc46f43897b6662871ffb3796aadc1db?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1995-06-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19950606-dc46f43897b6662871ffb3796aadc1db
     page: "17"
@@ -59,6 +97,10 @@ sources:
       - referee
       - venueId
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 974
-referee: Kjell Alseth
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99036"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
