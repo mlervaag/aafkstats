@@ -18,6 +18,7 @@ away:
 extraTime:
   home: 2
   away: 0
+venueId: kristiansand-stadion
 neutralVenue: false
 attendance: 1687
 referee: Frode Lindboe
@@ -85,6 +86,12 @@ providers:
       - externalReports
       - home.score
       - extraTime
+    note: Lest i faksimile av Sunnmørsposten 2001-06-28, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ead2f4bf52ea6711721bee4ba14861b1?page=20
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-06-28, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2001
