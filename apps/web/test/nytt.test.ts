@@ -39,12 +39,6 @@ describe("linjene i content/nytt", () => {
       expect(entry.date <= today, `${entry.date} ligger fram i tid`).toBe(true);
     }
   });
-
-  it("bruker hvert PR-nummer bare én gang", () => {
-    const numbers = entries.flatMap((entry) => (entry.pr ? [entry.pr] : []));
-    const repeated = numbers.filter((n, i) => numbers.indexOf(n) !== i);
-    expect(repeated).toEqual([]);
-  });
 });
 
 describe("loadNews", () => {

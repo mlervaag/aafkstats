@@ -93,9 +93,10 @@ export function loadNews(dir = newsDir()): NewsEntry[] {
 /**
  * Nyeste dato først.
  *
- * Samme dag går det høyeste PR-nummeret først, fordi det ble flettet sist. En
- * linje uten nummer er som regel skrevet før PR-en fikk et, og er dermed den
- * nyeste. Ellers står det sist skrevne øverst.
+ * Samme dag går det høyeste PR-nummeret først. PR-er flettes ikke alltid i
+ * nummerrekkefølge, men nummeret er det eneste linjene har som sier noe om tid
+ * innenfor en dag. En linje uten nummer er som regel skrevet før PR-en fikk et,
+ * og står derfor øverst. Ellers står det sist skrevne øverst.
  */
 export function sortNews(entries: NewsEntry[]): NewsEntry[] {
   return entries
