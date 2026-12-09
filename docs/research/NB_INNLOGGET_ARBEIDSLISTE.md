@@ -770,11 +770,11 @@ poeng. Kvalifiseringen endte 3–1 hjemme og 1–4 etter ekstraomganger borte, 4
 Tromsdalen rykket opp, slik sesongfila sier.
 
 - `1999-05-05-hodd-aalesunds-fk` (NM): boksen har «2–0 EEO (0–0 ord. tid)», uten pause. Arkivet
-  har resultatet 2–0 og ekstraomgangene 0–0. Etter regelen fra 1990 skal resultatet være 0–0 og
-  ekstraomgangene 2–0. Fila er ikke rettet. Referatet står på side 28, mens arkivets lenke viser
+  hadde resultatet 2–0 og ekstraomgangene 0–0. Rettet til 0–0 og ekstraomgangene 2–0 med
+  unntakene fra #422. Referatet står på side 28, mens arkivets lenke viser
   til side 27.
 - `1999-10-10-tromsdalen-aalesunds-fk`: boksen har «4–1 e.e.o., 3–1 ordinær tid». Arkivet har
-  4–1 uten ekstraomganger, og skulle hatt 3–1 og ekstraomgangene 1–0. Fila er ikke rettet. Banen
+  hadde 4–1 uten ekstraomganger. Rettet til 3–1 og ekstraomgangene 1–0 med unntaket fra #422. Banen
   «Tromsdalen kunstgress» er ikke ført, fordi kampfila sier at banen er utelatt med vilje, mens
   `tuil-arena.yaml` sier at banen het Tromsdalen kunstgress til april 2010. Det må avgjøres før
   kampen får bane. Selvmålet i 74. minutt har ikke navn.
