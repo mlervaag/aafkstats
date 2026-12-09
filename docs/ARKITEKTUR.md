@@ -389,8 +389,9 @@ håndskrevet linje per endring i arkivinnholdet, fra YAML-filer i
 [`apps/web/content/nytt/`](../apps/web/content/nytt/README.md). Lista kan ikke utledes fra
 git ved bygging, for Vercel bygger fra en grunn klone uten historikken. Hver PR skriver
 derfor sin egen fil, slik at parallelle PR-er ikke kolliderer, og CI stopper en PR som
-endrer arkivinnholdet uten å legge til en. Siden genereres ferdig ved bygging, så filene
-trenger ikke ligge i funksjonsbunten.
+endrer arkivinnholdet uten å legge til en. Linja må ha nummeret på sin egen PR, som siden
+lenker til og bruker til å ordne linjene innenfor en dag. Siden genereres ferdig ved
+bygging, så filene trenger ikke ligge i funksjonsbunten.
 
 Arkivfilen leses av serverkoden ved kjøring, og må derfor spores inn i funksjonsbunten. Det
 er `outputFileTracingIncludes` i [`next.config.mjs`](../apps/web/next.config.mjs) — sammen med

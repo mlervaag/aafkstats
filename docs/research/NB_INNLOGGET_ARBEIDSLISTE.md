@@ -702,6 +702,41 @@ kl. 15.00. Avsparket er ført i kampfila.
   Lien» i Sunndal–AaFK 3. juli. Arkivet skriver Lien i 2000 og 2003. Magne Tøsses klubb er
   trykt «Stordal IL» i AaFK–Ørsta og er ført som Stordal, som i de tre andre boksene.
 
+#### Laguttak fra andre aviser
+
+Sunnmørsposten trykte ikke laguttak i 1994. Alle utgavene med AaFK-kamper er gått gjennom
+på nytt. Der navn står samlet, er det «Stjerner AaFK» i faktaboksen eller referatteksten.
+Stjernene er en vurdering og føres ikke. Lagene er derfor lest i andre aviser:
+
+- Adresseavisen trykker begge lagene under «Lagene» for kampene mot lag fra Trøndelag og
+  Sunndal, til sammen 12 kamper. Innbytteren står i parentes etter spilleren han erstattet,
+  og «75. min.» er minuttet for byttet. Tallet etter navnene og etter dommerens klubb er en
+  karakter, og «Dagens Ivers» og «Karakteristikk» er vurderinger. Ingen av dem føres.
+- Lokalavisene trykker laget til sin egen klubb: Firda (Florø, og AaFKs lag 24. april),
+  Møre (Volda), Møre-Nytt (Ørsta), Trønderbladet (Melhus), Avisa Trondheim (Byåsen 7. mai),
+  Aura Avis og Driva (Sunndal), Vikebladet Vestposten (Hødd i NM) og Tidens Krav
+  (Clausenengen 17. juli).
+- AaFKs lag står nå i 13 av 24 kamper og motstanderens i 20. Ingen av lagene er funnet for
+  AaFK–Clausenengen 1. mai, Brattvåg–AaFK i NM 4. mai og de to kampene mot Langevåg.
+  Adresseavisen har bare resultatet fra CFK-kampen.
+
+Avvik mellom Adresseavisen og arkivet. Ingen av dem er rettet:
+
+- Tilskuere: Sunndal–AaFK 3. juli 119 mot 200 fra Aura Avis, og Orkdal–AaFK 27. august 360
+  mot 150. Begge står som konflikter i kampfila. AaFK–Orkdal 29. mai («ca. 450» mot 570) og
+  Melhus–AaFK 4. juni («ca. 200» mot 100, Trønderbladet 140) står bare i lesingens `note`.
+- `1994-09-10-kolstad-fotball-aalesunds-fk`: Adresseavisen gir 3–4 til Kai Grindskar i
+  72. minutt, mens arkivet har Cato Sundberg i 73. fra Sunnmørsposten. Målrekka står som
+  konflikt.
+- Minuttene avviker med ett til fem minutter i ti kamper, mest for Klausens mål mot Kolstad
+  12. juni (45 mot 41) og mot Orkdal 27. august (32 mot 37). Arkivet beholder Sunnmørspostens
+  minutter.
+- Trykte former som ikke er ført: dommer «Arild Ødegaard» mot Ødegård i AaFK–RBK 2
+  17. september, og «Bård Ove Øyen» mot Øien i AaFK–Melhus 4. september.
+- Motstandernes navn står slik avisa trykker dem i hver kamp, så samme spiller kan ha to
+  former, som «Ketil Eggan» og «Kjetil Eggan» i Byåsen eller «Kai Erik Grindskar» og «Kai
+  Grindskar» i Kolstad.
+
 ### 1995
 
 Alle 25 kampene i 1. divisjon og NM er lest. Boksen heter «fakta» og gir resultat med pause,
