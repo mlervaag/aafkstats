@@ -1,0 +1,54 @@
+id: 1955-11-06-aalesunds-fk-aksla
+date: 1955-11-06
+dateConfidence: exact
+status: played
+competition:
+  id: vikingkameratenes-jubileumsturnering
+  season: 1955
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: true
+referee: Reidar Borch Walderhaug
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0618e8ea83cbc8b5739f892f5d280755?page=1
+    date: 1955-11-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0618e8ea83cbc8b5739f892f5d280755?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - neutralVenue
+    note: Lest i faksimile av Sunnmørsposten mandag 7.11.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «ÅFK vant Vikingkameratenes jubileumsturnering» sier at turneringen ble spilt «i går på Nørve», søndag 6. november, og at ÅFK slo Aksla 2–1 i finalen. Herd slo Vikingkameratene i kampen om tredjeplassen. Arkivet førte en seriekamp Hødd–AaFK 1–2 denne dagen etter OCR av samme side. Den kampen ble ikke spilt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0618e8ea83cbc8b5739f892f5d280755?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-11-07, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
