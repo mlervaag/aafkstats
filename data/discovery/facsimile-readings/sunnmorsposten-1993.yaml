@@ -1,0 +1,709 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1993.
+# Bare fakta fra faktaboksene, poengbørsen og referatene. Ingen avistekst, ingen bilder.
+#
+# Boksen heter «kampfakta» og står ved referatet. Den gir divisjon, resultat og pause, bane,
+# tilskuere, mål med stilling og minutt, dommer med klubb og kort uten minutt. AaFKs lag står i
+# poengbørsen på samme side, med innbytterne i parentes under spilleren de erstattet. Poengene
+# er en vurdering og føres ikke.
+#
+# Dagen er kontrollert mot referatet etter tabellen «Hva som teller som sikker dag» i
+# docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md. Dagordet står som kommentar over hver lesing.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1993.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  # Dag: «på søkkvåte Kråmyra stadion i går» i mandagsavisa 3. mai.
+  - matchId: 1993-05-02-aalesunds-fk-hodd
+    issueId: "74e58a6f0643ee8f391288814168c6e7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930503_111_99_1
+    issued: 1993-05-03
+    page: 17
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1700
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 58, type: goal, team: home, player: Jan Ove Lange }
+      - { minute: 63, type: goal, team: away, player: Per Ivar Roald }
+      - { minute: 75, type: goal, team: away, player: Per Ivar Roald }
+      - { minute: 81, type: goal, team: home, player: Ernie Rekdal }
+      - { minute: 83, type: goal, team: away, player: Tom Solhaug }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: away, player: Kenneth Trones }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Petter Hagen, Arnt Vidar Fiskerstrand, Roger Lervik, Jan Ove Lange, Ole André Fet, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Dag Petter Breivik, minute: 40, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Ernie Rekdal, minute: 65, replaced: Ole André Fet }
+      - team: away
+        starters: [Stig Engen, Jan Ove Aslaksen, Geir Sundal, Kenneth Giske, Even Blakstad, Kenneth Trones, Karl Oskar Fjørtoft, Per Ivar Roald, Tom Solhaug, Tommy Sylte, Geir Televik]
+        substitutes:
+          - { player: Preben Hestad, minute: 77, replaced: Geir Televik }
+    note: >-
+      Lagene er lest av spillerbørsen på samme side, som skriver «Dag P. Breivik». Målrekka gir
+      Roalds andre mål bare med etternavn.
+  # Dag: ikke nevnt i ingressen eller starten av referatet. Mandagsavisa 10. mai; søndag 9. mai er fra arkivet.
+  - matchId: 1993-05-09-bryne-aalesunds-fk
+    issueId: "6621571165b677adeb3f1e3270528cfe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930510_111_105_1
+    issued: 1993-05-10
+    page: 17
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Bryne stadion
+    attendance: 1875
+    referee: Ansgar Ophuus
+    refereeClub: Loddefjord
+    events:
+      - { minute: 10, type: goal, team: home, player: Hugo Hansen }
+      - { minute: 19, type: goal, team: home, player: Rune Medalen }
+      - { minute: 20, type: goal, team: home, player: Rune Medalen }
+      - { minute: 74, type: goal, team: home, player: Geir Atle Undheim }
+      - { minute: 81, type: goal, team: home, player: Colin Pritchard-Davies }
+      - { minute: 84, type: goal, team: home, player: Colin Pritchard-Davies }
+      - { minute: 86, type: goal, team: home, player: Colin Pritchard-Davies }
+      - { type: yellow_card, team: home, player: Tommy Bergersen }
+      - { type: yellow_card, team: away, player: Brian Strømsholm }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+    lineups:
+      - team: away
+        starters: [Martin Davies, Erik Fosse, Jan Erik Halkjelsvik, Eivind Syversen, Brian Strømsholm, Petter Hagen, Roger Lervik, Jan Ove Lange, Ole André Fet, Dag Petter Breivik, Erling Ytterland]
+        substitutes:
+          - { player: Kristian Klausen, minute: 73, replaced: Roger Lervik }
+          - { player: Ernie Rekdal, minute: 73, replaced: Ole André Fet }
+    note: >-
+      Referatet nevner ikke dagen. AaFKs lag er lest av spillerbørsen på samme side. Målrekka gir
+      Medalens andre og Pritchard-Davies' andre og tredje mål bare med etternavn. Brynes lag står
+      ikke i avisa.
+  # Dag: ikke nevnt i referatet. Torsdagsavisa 13. mai; onsdag 12. mai er fra arkivet.
+  - matchId: 1993-05-12-aalesunds-fk-kfk
+    issueId: "202e780938f381547b91daf5991a2ba0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930513_111_108_1
+    issued: 1993-05-13
+    page: 21
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 100
+    referee: Arild Ødegård
+    refereeClub: Malmefjord
+    events:
+      - { minute: 5, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 79, type: goal, team: home, player: Dag Petter Breivik }
+      - { type: yellow_card, team: away, player: Eivind Nørbech }
+      - { type: yellow_card, team: away, player: Rune Hoel }
+      - { type: yellow_card, team: home, player: Jan Ove Lange }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Kristian Klausen }
+    note: >-
+      1. runde i NM. Referatet nevner ikke dagen. Ingen laguttak i boksen eller referatet.
+  # Dag: «Forspillet til nasjonaldagen» i tirsdagsavisa 18. mai.
+  - matchId: 1993-05-16-aalesunds-fk-asane
+    issueId: "2be40bf7d4756b067bca7e014faa5eef"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930518_111_111_1
+    issued: 1993-05-18
+    page: 18
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 1472
+    referee: Thorbjørn Aass
+    refereeClub: Rosenborg
+    events:
+      - { minute: 4, type: goal, team: away, player: Dag Bergset }
+      - { minute: 42, type: goal, team: away, player: Åge Lie }
+      - { minute: 77, type: goal, team: away, player: Roar Fredriksen }
+      - { minute: 86, type: goal, team: away, player: Dag Bergset }
+      - { type: yellow_card, team: home, player: Eivind Syversen }
+      - { type: yellow_card, team: home, player: Kai Birger Myrold }
+    lineups:
+      - team: home
+        starters: [Martin Davies, Erik Fosse, Eivind Syversen, Jan Erik Halkjelsvik, Petter Hagen, Dag Petter Breivik, Jan Ove Lange, Kai Birger Myrold, Ernie Rekdal, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Johnny Vattøy, minute: 51, replaced: Ernie Rekdal }
+          - { player: Ole André Fet, minute: 58, replaced: Kristian Klausen }
+    note: >-
+      AaFKs lag er lest av spillerbørsen på samme side. Målrekka gir Bergsets andre mål bare med
+      etternavn. Åsanes lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 24. mai; søndag 23. mai er fra arkivet og Moss Dagblad.
+  - matchId: 1993-05-23-moss-aalesunds-fk
+    issueId: "a690d3c0d6353d7645feaf2375ba4042"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930524_111_115_1
+    issued: 1993-05-24
+    page: 15
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Melløs stadion
+    attendance: 1282
+    referee: Lars Olav Rogstad
+    refereeClub: Gjerdrum
+    events:
+      - { minute: 3, type: goal, team: home, player: Terje Pedersen }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Roger Lervik }
+      - { type: yellow_card, team: home, player: Leif-Erik Andersen }
+      - { type: yellow_card, team: home, player: Bård Erik Olsen }
+    eventsWithheld: >-
+      Sunnmørsposten og Moss Avis har Terje Pedersens mål i 3. minutt, Moss Dagblad i 4. Målet og
+      de gule kortene til Ytterland, Lervik, Leif-Erik Andersen og Bård Erik Olsen holdes tilbake
+      til en tredje kilde avgjør, så kampen ikke får en halv hendelsesliste.
+    lineups:
+      - team: away
+        starters: [Martin Davies, Erik Fosse, Johnny Vattøy, Eivind Syversen, Christian Busæt, Dag Petter Breivik, Jan Ove Lange, Ole André Fet, Petter Hagen, Roger Lervik, Erling Ytterland]
+        substitutes:
+          - { player: Kristian Klausen, minute: 45, replaced: Erik Fosse }
+          - { player: Jan Erik Halkjelsvik, minute: 47, replaced: Johnny Vattøy }
+    note: >-
+      Ingressen nevner ikke dagen. AaFKs lag er lest av spillerbørsen under boksen. Boksen skriver
+      «Leif Erik Andersen», ført som Leif-Erik Andersen slik Moss Dagblad og arkivet har ham. Moss'
+      lag står ikke i avisa.
+  # Dag: «den avgjerande forskjellen i cup-bataljen i går» i torsdagsavisa 27. mai.
+  - matchId: 1993-05-26-volda-aalesunds-fk
+    issueId: "b8a12b3a8407c5219b0fa7900031dea9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930527_111_118_1
+    issued: 1993-05-27
+    page: 21
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 266
+    referee: Einar Halle
+    refereeClub: MFK
+    events:
+      - { minute: 19, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 21, type: goal, team: home, player: Stein Holsvik }
+      - { minute: 49, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 57, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 71, type: goal, team: home, player: Oddvar Sæter }
+      - { minute: 85, type: goal, team: away, player: Dag Petter Breivik }
+      - { type: yellow_card, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Jan Ove Lange }
+    note: >-
+      2. runde i NM. Boksen er på nynorsk og gir ikke bane. Dommerklubben står som «MFK». Ingen
+      laguttak i boksen eller referatet.
+  # Dag: «sin første og fullt fortjente seier på Kråmyra i går» i tirsdagsavisa 1. juni.
+  - matchId: 1993-05-31-aalesunds-fk-djerv-1919
+    issueId: "0600271df108d390f14abc15b997ba1b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930601_111_121_1
+    issued: 1993-06-01
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 790
+    referee: Per Ivar Staberg
+    refereeClub: Heimdal
+    events:
+      - { minute: 49, type: penalty_goal, team: away, player: Jostein Grindhaug }
+      - { minute: 50, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 59, type: goal, team: home, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Martin Davies, Christian Busæt, Jan Erik Halkjelsvik, Eivind Syversen, Petter Hagen, Dag Petter Breivik, Jan Ove Lange, Ole André Fet, Johnny Vattøy, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Roger Lervik, minute: 88, replaced: Dag Petter Breivik }
+          - { player: Bjarte Skuseth, minute: 63, replaced: Ole André Fet }
+    note: >-
+      Boksen har «Ingen kort.» AaFKs lag er lest av spillerbørsen på samme side. Djervs lag står
+      ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 14. juni; lørdag 12. juni er fra arkivet.
+  - matchId: 1993-06-12-fana-aalesunds-fk
+    issueId: "cfa32762790768d85fc5ea14c837c30b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930614_111_132_1
+    issued: 1993-06-14
+    page: 18
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Fana stadion
+    attendance: 200
+    referee: Tore K. Nybø
+    refereeClub: Vaulen
+    events:
+      - { minute: 21, type: goal, team: home, player: Tore Hadler Olsen }
+      - { minute: 28, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 36, type: goal, team: away, player: Ole André Fet }
+      - { minute: 55, type: goal, team: home, player: Frode Raa }
+      - { minute: 56, type: goal, team: home, player: Tore Hadler Olsen }
+      - { minute: 75, type: goal, team: home, player: Jan Frode Skeie }
+    lineups:
+      - team: away
+        starters: [Martin Davies, Christian Busæt, Jan Erik Halkjelsvik, Eivind Syversen, Petter Hagen, Dag Petter Breivik, Jan Ove Lange, Ole André Fet, Johnny Vattøy, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 60, replaced: Christian Busæt }
+          - { player: Bjarte Skuseth, minute: 56, replaced: Jan Ove Lange }
+    note: >-
+      Ingressen nevner ikke dagen. Boksen har «Ingen kort». AaFKs lag er lest av spillerbørsen på
+      samme side, som skriver «Ole Andre Fet», slik boksen også gjør. Fanas lag står ikke i avisa.
+  # Dag: «som en seier på Fosshaugane i går» i torsdagsavisa 17. juni.
+  - matchId: 1993-06-16-sogndal-aalesunds-fk
+    issueId: "fb237351e298b4ae7a7c437ceb060673"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930617_111_135_1
+    issued: 1993-06-17
+    page: 20
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Fosshaugane
+    attendance: 706
+    referee: Kristoffer Leirdal
+    refereeClub: Kolbu
+    events:
+      - { minute: 15, type: goal, team: away, player: Ole André Fet }
+      - { minute: 66, type: goal, team: home, player: Jostein Flo }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Christian Busæt }
+    lineups:
+      - team: away
+        starters: [Martin Davies, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Petter Hagen, Bjarte Skuseth, Jan Ove Lange, Ole André Fet, Roger Lervik, Erling Ytterland, Kristian Klausen]
+        substitutes:
+          - { player: Ernie Rekdal, minute: 65, replaced: Petter Hagen }
+          - { player: Arnt Vidar Fiskerstrand, minute: 84, replaced: Kristian Klausen }
+    note: >-
+      AaFKs lag er lest av spillerbørsen på samme side. Sogndals lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 21. juni; søndag 20. juni er fra arkivet.
+  - matchId: 1993-06-20-aalesunds-fk-drobak-frogn
+    issueId: "e2f7d0a08b940cd93374d6738b518444"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930621_111_138_1
+    issued: 1993-06-21
+    page: 15
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 63, type: goal, team: away, player: Tom Rune Fagernes }
+      - { minute: 74, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 88, type: goal, team: away, player: Sverre Huseby }
+      - { type: yellow_card, team: home, player: Bjarte Skuseth }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Petter Hagen, Dag Petter Breivik, Ole André Fet, Bjarte Skuseth, Jan Ove Lange, Roger Lervik, Kristian Klausen]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 66, replaced: Ole André Fet }
+          - { player: Kai Birger Myrold, minute: 51, replaced: Roger Lervik }
+    note: >-
+      Ingressen nevner ikke dagen. AaFKs lag er lest av spillerbørsen på samme side. Drøbak/Frogns
+      lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Onsdagsavisa 23. juni; tirsdag 22. juni er fra arkivet (RSSSF).
+  - matchId: 1993-06-22-aalesunds-fk-valerenga
+    issueId: "a2354b728da0001b99102c8f22518adb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930623_111_140_1
+    issued: 1993-06-23
+    page: 20
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Kråmyra
+    attendance: 412
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 15, type: goal, team: away, player: Rune Gjertsen }
+      - { minute: 43, type: goal, team: away, player: Terje Joelsen }
+      - { minute: 56, type: goal, team: away, player: Anders Solheim }
+      - { minute: 58, type: own_goal, team: home }
+      - { minute: 75, type: goal, team: away, player: Anders Solheim }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: Knut Aga }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Petter Hagen, Dag Petter Breivik, Jan Ove Lange, Arnt Vidar Fiskerstrand, Bjarte Skuseth, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Brian Strømsholm, minute: 59, replaced: Petter Hagen }
+          - { player: Kai Birger Myrold, minute: 70, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      3. runde i NM. Boksen kaller laget «VIF Fotball» og gir AaFKs lag med etternavn; fornavnene
+      er fra spillerbørsene ellers i 1993. Selvmålet i 58. minutt står uten navn. Vålerengas lag
+      står ikke i avisa.
+  # Dag: ikke lesbar. Mandagsavisa 28. juni; søndag 27. juni er fra arkivet.
+  - matchId: 1993-06-27-baerum-aalesunds-fk
+    issueId: "f860a6eae81065dd7674dcbb089bbbb4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930628_111_144_1
+    issued: 1993-06-28
+    page: 15
+    printed: { home: 3, away: 0 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home, player: Christian Holter }
+    eventsWithheld: >-
+      Boksen kan ikke leses i skanningen. Referatet sier bare at Christian Holter scoret til 3-0,
+      så de to første målscorerne og alle minuttene mangler. Målene føres ikke herfra.
+    lineups:
+      - team: away
+        starters: [Finn Saltskår, Ernie Rekdal, Jan Erik Halkjelsvik, Johnny Vattøy, Christian Busæt, Arnt Vidar Fiskerstrand, Jan Ove Lange, Bjarte Skuseth, Ole André Fet, Erling Ytterland, Kristian Klausen]
+        substitutes:
+          - { player: Eivind Syversen, minute: 32, replaced: Christian Busæt }
+          - { player: Kai Birger Myrold, minute: 64, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Venstre del av side 15 er ødelagt i skanningen, og boksen kan ikke leses. Resultatet er fra
+      referatet («Dermed 3-0»), som også sier at Christian Holter scoret til 3-0. Pause, bane,
+      tilskuere, dommer, de to første målene og kort mangler. AaFKs lag er lest av spillerbørsen.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 12. juli; søndag 11. juli er fra arkivet.
+  - matchId: 1993-07-11-aalesunds-fk-vard-haugesund
+    issueId: "eab9c0bac2d3ce6faeec28a0c88d5b7c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930712_111_156_1
+    issued: 1993-07-12
+    page: 15
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 760
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 60, type: goal, team: away, player: Wim Balm }
+      - { minute: 75, type: goal, team: away, player: Ivar B. Arnesen }
+      - { minute: 90, stoppage: 1, printedMinute: "90 + 1", type: goal, team: away, player: Ivar B. Arnesen }
+      - { type: yellow_card, team: away, player: Tormod Ness }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Johnny Vattøy, Brian Strømsholm, Eivind Syversen, Erik Fosse, Petter Hagen, Jan Ove Lange, Ole André Fet, Bjarte Skuseth, Kristian Klausen, Erling Ytterland]
+        substitutes:
+          - { player: Bjørn Brungot, minute: 65, replaced: Erik Fosse }
+          - { player: Arnt Vidar Fiskerstrand, minute: 60, replaced: Kristian Klausen }
+    note: >-
+      Ingressen nevner ikke dagen. AaFKs lag er lest av spillerbørsen på samme side, som skriver
+      «Arnt V. Fiskerstrand». Boksen skriver «Ivar B. Arnesen»; fullt fornavn er ikke gitt. Vards
+      lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 19. juli; søndag 18. juli er fra arkivet.
+  - matchId: 1993-07-18-ski-aalesunds-fk
+    issueId: "f649734b3467c26e425b8164dc335c7c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930719_111_162_1
+    issued: 1993-07-19
+    page: 13
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    referee: Steinar Ronald
+    refereeClub: Gjøvik/Lyn
+    events:
+      - { minute: 27, type: goal, team: home, player: Bernt Stellander }
+      - { minute: 34, type: goal, team: home, player: Ståle Søbye }
+      - { minute: 90, type: goal, team: home, player: Lars Erik Kortgård }
+      - { type: yellow_card, team: home, player: Ted Korvann }
+      - { type: yellow_card, team: away, player: Jan Ove Lange }
+      - { type: yellow_card, team: away, player: Eivind Syversen }
+      - { type: red_card, team: away, player: Martin Davies }
+    lineups:
+      - team: away
+        starters: [Martin Davies, Johnny Vattøy, Brian Strømsholm, Eivind Syversen, Erik Fosse, Ole André Fet, Jan Ove Lange, Petter Hagen, Bjørn Brungot, Erling Ytterland, Bjarte Skuseth]
+        substitutes:
+          - { player: Jan Erik Halkjelsvik, minute: 70, replaced: Johnny Vattøy }
+          - { player: Arnt Vidar Fiskerstrand, minute: 58, replaced: Ole André Fet }
+    note: >-
+      Boksen gir ikke bane eller tilskuertall, og det røde kortet står uten minutt. AaFKs lag er
+      lest av spillerbørsen på samme side. Skis lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 26. juli; søndag 25. juli er fra arkivet.
+  - matchId: 1993-07-25-hodd-aalesunds-fk
+    issueId: "1267a3b9f200659fe649f910b3a918a4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930726_111_168_1
+    issued: 1993-07-26
+    page: 15
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    venue: Høddvoll
+    attendance: 1789
+    referee: Per Ivar Staberg
+    refereeClub: Heimdal
+    events:
+      - { minute: 27, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 42, type: goal, team: away, player: Bjarte Skuseth }
+      - { minute: 55, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 57, type: goal, team: home, player: Preben Hestad }
+      - { minute: 73, type: goal, team: home, player: Per Ivar Roald }
+      - { minute: 75, type: goal, team: home, player: Geir Sundal }
+    lineups:
+      - team: home
+        starters: [Stig Engen, Jan Ove Aslaksen, Even Blakstad, Geir Sundal, Ole Petter Fjørtoft, Per Ivar Roald, Karl Oskar Fjørtoft, Frode Gjerde, Kenneth Giske, Preben Hestad, Tor Arild Haddal]
+        substitutes:
+          - { player: Tom Solhaug, replaced: Ole Petter Fjørtoft }
+          - { player: André Skotheim, replaced: Frode Gjerde }
+      - team: away
+        starters: [Arne Magnus Riise, Johnny Vattøy, Jan Erik Halkjelsvik, Brian Strømsholm, Erik Fosse, Petter Hagen, Bjarte Skuseth, Bjørn Brungot, Terje Halvorsen, Arnt Vidar Fiskerstrand, Erling Ytterland]
+        substitutes:
+          - { player: Christian Busæt, replaced: Bjørn Brungot }
+          - { player: Ole André Fet, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Boksen er på nynorsk og har ingen kortlinje. Lagene er lest av spelarbørsene, som gir
+      spilletid («i 7 min.»), ikke innbyttingsminutt, så byttene står uten minutt. Avisa skriver
+      «Fiskarstrand», «Skuset», «Jonny Vattøy», «Kennet Giske» og «Andre Skotheim».
+  # Dag: «I går dominerte bunnlaget AaFK» i mandagsavisa 2. august.
+  - matchId: 1993-08-01-aalesunds-fk-bryne
+    issueId: "58ddb4af6f0a3e1e737fd679d9e57e04"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930802_111_174_1
+    issued: 1993-08-02
+    page: 13
+    printed: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 800
+    referee: Per Ivar Staberg
+    refereeClub: Heimdal
+    events:
+      - { type: yellow_card, team: away, player: Tommy Bergersen }
+    lineups:
+      - team: home
+        starters: [Martin Davies, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Brian Strømsholm, Petter Hagen, Bjørn Brungot, Bjarte Skuseth, Terje Halvorsen, Arnt Vidar Fiskerstrand, Erling Ytterland]
+        substitutes:
+          - { player: Jan Ove Lange, minute: 83, replaced: Bjørn Brungot }
+          - { player: Ole André Fet, minute: 80, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Boksen trykker ikke pauseresultat. AaFKs lag er lest av spillerbørsen på samme side. Brynes
+      lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 9. august; lørdag 7. august er fra arkivet.
+  - matchId: 1993-08-07-asane-aalesunds-fk
+    issueId: "3f0ee19cda7a43eb1ceee72d4d197a1e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930809_111_180_1
+    issued: 1993-08-09
+    page: 15
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Krohnsminde
+    attendance: 50
+    referee: Terje Thornes
+    refereeClub: Sunde
+    events:
+      - { minute: 38, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 60, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 63, type: goal, team: home, player: Roar Fredriksen }
+      - { minute: 75, type: goal, team: away, player: Ole André Fet }
+      - { type: yellow_card, team: home, player: Roar Mikkelsen }
+      - { type: yellow_card, team: away, player: Erik Fosse }
+      - { type: red_card, team: home, player: Leif Jensen }
+    lineups:
+      - team: away
+        starters: [Martin Davies, Brian Strømsholm, Johnny Vattøy, Jan Erik Halkjelsvik, Erik Fosse, Bjarte Skuseth, Terje Halvorsen, Bjørn Brungot, Petter Hagen, Arnt Vidar Fiskerstrand, Erling Ytterland]
+        substitutes:
+          - { player: Jan Ove Lange, minute: 77, replaced: Terje Halvorsen }
+          - { player: Ole André Fet, minute: 75, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Ingressen nevner ikke dagen. Boksen trykker «Tilskuere 50». Det røde kortet står uten
+      minutt. AaFKs lag er lest av spillerbørsen på samme side. Åsanes lag står ikke i avisa.
+  # Dag: «sjanser som topplaget Moss i går» i mandagsavisa 16. august.
+  - matchId: 1993-08-15-aalesunds-fk-moss
+    issueId: "069793f74a922ad0768a96a8462528d1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930816_111_186_1
+    issued: 1993-08-16
+    page: 15
+    printed: { home: 2, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1196
+    events:
+      - { minute: 38, type: goal, team: away, player: Terje Pedersen }
+      - { minute: 51, type: goal, team: away, player: Terje Pedersen }
+      - { minute: 62, type: goal, team: away, player: Ronny Andersen }
+      - { minute: 75, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 78, type: goal, team: away, player: Kjell Olofsson }
+      - { minute: 80, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 86, type: goal, team: away, player: Kjell Olofsson }
+    eventsWithheld: >-
+      Sunnmørsposten har Pedersens første mål i 38., Ronny Andersens i 62. og Skuseths andre i 80.
+      Moss Avis, som arkivet bygger på, har 36, 63 og 81. Målrekka i arkivet står til en tredje
+      kilde avgjør. De fire andre minuttene er like.
+    lineups:
+      - team: home
+        starters: [Martin Davies, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Brian Strømsholm, Petter Hagen, Bjørn Brungot, Bjarte Skuseth, Terje Halvorsen, Erling Ytterland, Arnt Vidar Fiskerstrand]
+        substitutes:
+          - { player: Jan Ove Lange, minute: 62, replaced: Christian Busæt }
+    note: >-
+      Boksen har ingen kortlinje. Dommeren står som «Geir Tore Mathiesen, Stjørdal IL», arkivet har
+      Mathisen fra Moss Avis, så dommeren er ikke ført. AaFKs lag er lest av spillerbørsen.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 23. august; søndag 22. august er fra arkivet.
+  - matchId: 1993-08-22-djerv-1919-aalesunds-fk
+    issueId: "4f112ec1b350d16b068db3c478bd1437"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930823_111_192_1
+    issued: 1993-08-23
+    page: 17
+    printed: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 497
+    referee: Ansgar Ophuus
+    refereeClub: Loddefjord
+    events:
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Christian Busæt, Brian Strømsholm, Jan Erik Halkjelsvik, Johnny Vattøy, Petter Hagen, Bjarte Skuseth, Terje Halvorsen, Bjørn Brungot, Arnt Vidar Fiskerstrand, Erling Ytterland]
+        substitutes:
+          - { player: Jan Ove Lange, minute: 83, replaced: Bjørn Brungot }
+          - { player: Dag Petter Breivik, minute: 82, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Ingressen nevner ikke dagen. Boksen trykker ikke pauseresultat. AaFKs lag er lest av
+      spillerbørsen på samme side. Djervs lag står ikke i avisa.
+  # Dag: «i gårsdagens Kråmyra-kamp» i mandagsavisa 30. august.
+  - matchId: 1993-08-29-aalesunds-fk-sogndal
+    issueId: "38452a431b44c9901eceb1bc0612edcc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930830_111_198_1
+    issued: 1993-08-30
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendance: 674
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 22, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 69, type: goal, team: away, player: Tore André Flo }
+      - { minute: 79, type: goal, team: away, player: Brede Skorve }
+      - { type: yellow_card, team: home, player: Jan Erik Halkjelsvik }
+      - { type: yellow_card, team: away, player: Håvard Flo }
+      - { type: yellow_card, team: away, player: Asle Hillestad }
+      - { type: yellow_card, team: away, player: Harald Stedje }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Brian Strømsholm, Petter Hagen, Bjarte Skuseth, Terje Halvorsen, Bjørn Brungot, Arnt Vidar Fiskerstrand, Erling Ytterland]
+        substitutes:
+          - { player: Ole André Fet, minute: 85, replaced: Christian Busæt }
+          - { player: Dag Petter Breivik, minute: 73, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      AaFKs lag er lest av spillerbørsen på samme side, som skriver «Arnt V. Fiskerstrand».
+      Sogndals lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 6. september; søndag 5. september er fra arkivet.
+  - matchId: 1993-09-05-aalesunds-fk-fana
+    issueId: "194344591adc6281c73f87716b7ccabc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930906_111_204_1
+    issued: 1993-09-06
+    page: 15
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 262
+    referee: Frode Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 56, type: goal, team: away, player: Tore Hadler Olsen }
+      - { minute: 65, type: goal, team: away, player: Arne Konglevoll }
+      - { minute: 67, type: goal, team: away, player: Tore Hadler Olsen }
+      - { type: yellow_card, team: away, player: Jan Frode Skeie }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Christian Busæt, Jan Erik Halkjelsvik, Johnny Vattøy, Brian Strømsholm, Petter Hagen, Jan Ove Lange, Bjørn Brungot, Roger Lervik, Erling Ytterland, Arnt Vidar Fiskerstrand]
+        substitutes:
+          - { player: Dag Petter Breivik, minute: 45, replaced: Christian Busæt }
+          - { player: Kristian Klausen, minute: 70, replaced: Erling Ytterland }
+    note: >-
+      Boksen har feiltrykket «2. divisjon avd. B» og skriver stillingen fra Fanas side (2–0, 3–0).
+      AaFKs lag er lest av spillerbørsen, som skriver «Busæth» og «Dag Petter Brevik». Fanas lag
+      står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 13. september; søndag 12. september er fra arkivet.
+  - matchId: 1993-09-12-drobak-frogn-aalesunds-fk
+    issueId: "bc765cbe1d042fef8879d727fdccec01"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930913_111_210_1
+    issued: 1993-09-13
+    page: 15
+    printed: { home: 6, away: 2 }
+    halfTime: { home: 3, away: 1 }
+    venue: Seiersten stadion
+    attendance: 300
+    referee: Tor G. Møien
+    refereeClub: Lillestrøm
+    events:
+      - { minute: 5, type: goal, team: home, player: Tom Rune Fagernes }
+      - { minute: 22, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 36, type: goal, team: home, player: Thomas Dahl }
+      - { minute: 38, type: goal, team: home, player: Thomas Dahl }
+      - { minute: 74, type: goal, team: home, player: Finn Larsen }
+      - { minute: 78, type: goal, team: home, player: Jan Fjeller }
+      - { minute: 87, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 88, type: goal, team: home, player: Henning Grønnern }
+      - { type: yellow_card, team: home, player: Sverre Huseby }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Christian Busæt, Johnny Vattøy, Brian Strømsholm, Terje Halvorsen, Jan Ove Lange, Roger Lervik, Petter Hagen, Bjørn Brungot, Arnt Vidar Fiskerstrand, Erling Ytterland]
+        substitutes:
+          - { player: Kristian Klausen, minute: 46, replaced: Jan Ove Lange }
+          - { player: Jan Erik Halkjelsvik, minute: 86, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Ingressen nevner ikke dagen. Dommeren står med forbokstav, «Tor G. Møien». AaFKs lag er lest
+      av spillerbørsen på samme side. Drøbak/Frogns lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 20. september; søndag 19. september er fra arkivet.
+  - matchId: 1993-09-19-aalesunds-fk-baerum
+    issueId: "c052754ef1d84adc0b6d4c4f2cefdd95"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930920_111_216_1
+    issued: 1993-09-20
+    page: 15
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    attendance: 152
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 30, type: goal, team: away, player: Christian Holter }
+      - { minute: 60, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 75, type: goal, team: away, player: Bjørn Heidenstrøm }
+      - { minute: 80, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 85, type: goal, team: away, player: Kjell Sture Jensen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Brian Strømsholm, Jan Erik Halkjelsvik, Eivind Syversen, Christian Busæt, Terje Halvorsen, Johnny Vattøy, Bjørn Brungot, Erling Ytterland, Arnt Vidar Fiskerstrand, Kristian Klausen]
+        substitutes:
+          - { player: Dag Petter Breivik, minute: 45, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Ingressen nevner ikke dagen. Boksen har «Ingen kort.» AaFKs lag er lest av spillerbørsen
+      på samme side. Bærums lag står ikke i avisa.
+  # Dag: ikke nevnt i ingressen. Mandagsavisa 27. september; søndag 26. september er fra arkivet.
+  - matchId: 1993-09-26-vard-haugesund-aalesunds-fk
+    issueId: "f2489b86e7cc46d096bf74c2fe73d12e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19930927_111_222_1
+    issued: 1993-09-27
+    page: 16
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Haugesund stadion
+    attendance: 471
+    referee: Hans G. Svendsen
+    refereeClub: Larvik Turn
+    events:
+      - { minute: 12, type: goal, team: home, player: Dag Skiftestad }
+      - { minute: 20, type: goal, team: away, player: Terje Halvorsen }
+      - { minute: 43, type: goal, team: home, player: Roger Alsaker }
+      - { minute: 58, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 71, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Christian Busæt, Johnny Vattøy, Terje Halvorsen, Brian Strømsholm, Jan Erik Halkjelsvik, Arnt Vidar Fiskerstrand, Bjørn Brungot, Roger Lervik, Petter Hagen, Erling Ytterland]
+        substitutes: []
+    note: >-
+      Ingressen nevner ikke dagen. Dommeren står med forbokstav, «Hans G. Svendsen». AaFKs lag er
+      lest av spillerbørsen, som har elleve spillere og ingen innbytter. Vards lag står ikke i avisa.
+  # Dag: «på Kråmyra i går» i mandagsavisa 4. oktober.
+  - matchId: 1993-10-03-aalesunds-fk-ski
+    issueId: "b101d7e81b2535f5baf22aeb30d91d01"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19931004_111_228_1
+    issued: 1993-10-04
+    page: 16
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 181
+    referee: Geir Tore Mathisen
+    refereeClub: Stjørdal FK
+    events:
+      - { minute: 23, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 53, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 55, type: goal, team: away, player: Kjetil Nilsen }
+      - { minute: 60, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 69, type: goal, team: home, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Finn Saltskår, Christian Busæt, Johnny Vattøy, Eivind Syversen, Brian Strømsholm, Petter Hagen, Roger Lervik, Bjørn Brungot, Arnt Vidar Fiskerstrand, Erling Ytterland, Terje Halvorsen]
+        substitutes:
+          - { player: Kristian Klausen, minute: 66, replaced: Eivind Syversen }
+          - { player: Dag Petter Breivik, minute: 46 }
+    note: >-
+      Boksen har «Ingen kort.» AaFKs lag er lest av spillerbørsen på samme side. Den setter «Dag P. Breivik (46. min.)» på egen rad uten å si hvem han erstattet, så bare minuttet er ført. Skis lag står ikke i avisa.

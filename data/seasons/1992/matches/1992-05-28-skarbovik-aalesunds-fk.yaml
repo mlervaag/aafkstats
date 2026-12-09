@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: skarbovik-stadion
 neutralVenue: false
 referee: Øyvind Kringstad
 events:
@@ -52,6 +53,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1992-05-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a64dac2af620968fa6cea803b79b7f37?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1992-05-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1992

@@ -10,14 +10,55 @@ competition:
 home:
   clubId: vard-haugesund
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 471
+referee: Hans G. Svendsen
+events:
+  - minute: 12
+    type: goal
+    team: home
+    player: Dag Skiftestad
+  - minute: 20
+    type: goal
+    team: away
+    player: Terje Halvorsen
+  - minute: 43
+    type: goal
+    team: home
+    player: Roger Alsaker
+  - minute: 58
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+  - minute: 71
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Johnny Vattøy
+      - Terje Halvorsen
+      - Brian Strømsholm
+      - Jan Erik Halkjelsvik
+      - Arnt Vidar Fiskerstrand
+      - Bjørn Brungot
+      - Roger Lervik
+      - Petter Hagen
+      - Erling Ytterland
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f2489b86e7cc46d096bf74c2fe73d12e?page=15
+    date: 1993-09-27
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83060&underside=kamper
@@ -32,6 +73,20 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99124.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f2489b86e7cc46d096bf74c2fe73d12e?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1993-09-27, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

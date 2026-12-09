@@ -15,8 +15,38 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 497
+referee: Ansgar Ophuus
+events:
+  - minute: 82
+    type: substitution
+    team: away
+    player: Dag Petter Breivik
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 83
+    type: substitution
+    team: away
+    player: Jan Ove Lange
+    playerOff: Bjørn Brungot
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Brian Strømsholm
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Petter Hagen
+      - Bjarte Skuseth
+      - Terje Halvorsen
+      - Bjørn Brungot
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+    subs:
+      - Jan Ove Lange
+      - Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4f112ec1b350d16b068db3c478bd1437?page=16
@@ -40,6 +70,22 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f112ec1b350d16b068db3c478bd1437?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1993-08-23, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19930823-4f112ec1b350d16b068db3c478bd1437
+    page: "17"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +93,3 @@ aliases:
   fotball-no: "99094"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19930823-4f112ec1b350d16b068db3c478bd1437
-    page: "17"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
