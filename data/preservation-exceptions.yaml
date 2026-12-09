@@ -16,4 +16,45 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1955-05-15-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Kampen var en seriekamp med Rollon som hjemmelag, og Rollon vant 2–1. Arkivet førte
+      AaFK–Rollon 2–4 som treningskamp etter OCR av Sunnmørsposten 16.5.1955 s. 2. Siden er
+      nå lest i faksimile: referatet sier «Fortjent Rollon-seir 2–1 over ÅFK» i
+      landsdelsseriekampen «på Nørve i går». Spalten i Tidens Krav 16.5.1955 s. 2 har samme
+      resultat, og poengstillingen i Sunnmørsposten 20.5.1955 s. 2 går bare opp med det.
+      Lagene er kampens identitet, så kampen føres på nytt som 1955-05-15-rollon-aalesunds-fk.
+    sources:
+      - sourceId: sunnmorsposten-19550516-4d863e801d0be7f77540793da36ed141
+        page: "2"
+  - entity: match
+    id: 1955-05-19-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Motstanderen var Sykkylven, ikke Rollon. Arkivet førte AaFK–Rollon 3–0 som treningskamp
+      etter OCR av Sunnmørsposten 20.5.1955 s. 2. Siden er nå lest i faksimile: referatet sier
+      «Sikker 3–0 seir for AaFK over Sykkylven» i landsdelsseriekampen «på Aksla stadion i går»,
+      og Rollon står på samme side bare som Hødds motstander. Tidens Krav 20.5.1955 s. 2 og
+      medlemsbladet 1965 s. 14 sier også Sykkylven. Kampen føres på nytt som
+      1955-05-19-aalesunds-fk-fk-sykkylven.
+    sources:
+      - sourceId: sunnmorsposten-19550520-c5e5988d379d5ea705113f0833418f88
+        page: "2"
+  - entity: match
+    id: 1955-11-06-hodd-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble ikke spilt. Arkivet førte Hødd–AaFK 1–2 i serien etter OCR av Sunnmørsposten
+      7.11.1955 s. 2. Siden er nå lest i faksimile: ÅFK slo Aksla 2–1 i finalen i
+      Vikingkameratenes jubileumsturnering «i går på Nørve». Hødd er ikke nevnt i referatet.
+      Serien 1955/56 har allerede begge kampene mot Hødd (28.8.1955 og 10.5.1956), og
+      sluttabellen går ikke opp med en tredje. Finalen føres som 1955-11-06-aalesunds-fk-aksla.
+    sources:
+      - sourceId: sunnmorsposten-19551107-0618e8ea83cbc8b5739f892f5d280755
+        page: "2"
