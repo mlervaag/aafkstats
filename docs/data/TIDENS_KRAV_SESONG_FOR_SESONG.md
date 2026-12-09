@@ -338,8 +338,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1954-05-30 | AaFK–Langevåg | 0–1 | TK 31.5.1954 s. 2 | bare Moldes kamp i samme runde er datert «i går» |
 | 1954-08 (mellom 1.8 og 15.8) | AaFK–Rollon | 5–3 | ikke funnet i TK | tabellen 16.8 viser kampen |
 | 1954-10-09/10 | AaFK–Hødd | 2–1 | TK 11.10.1954 s. 2 | «etter helgens kamper» |
-| 1956-08-12 (trolig) | Rollon–AaFK eller AaFK–Rollon | 0–0 | ikke funnet i TK | tabellen 20.8 viser Ålesund med én uavgjort før Braatt-kampen |
-| 1956-08-25/26 | Hødd–AaFK | 6–1 | TK 27.8.1956 s. 2 | 1–0 ved pause; ingen dag |
 | 1957-05-19 | AaFK–Molde | 1–3 | TK 20.5.1957 s. 1 og 6 | referatet har ingen dag; bare tippelista sier «kampdag 19. mai» |
 | 1957-05-25/26 | KFK–AaFK | 2–0 | TK 27.5.1957 s. 2 | bare spalten; tippelista «kampdag 25. og 26. mai» |
 | 1957 vår (utsatt fra 30.5) | AaFK–Langevåg | 2–2 | ikke funnet i TK | TK 31.5 sier kampen ble utsatt |
@@ -462,6 +460,8 @@ Nasjonalbiblioteket.
 | 1955-05-19 | AaFK–Sykkylven | 3–0 | «på Aksla stadion i går» | SMP fredag 20.5.1955 s. 2 | #392 |
 | 1955-08-20 | Langevåg–AaFK | 3–1 | «lørdagens serieoppgjør» | SMP 22.8.1955 s. 2 | #392 |
 | 1955-08-28 | Hødd–AaFK | 4–0 | «i Ulsteinvik i går» | SMP 29.8.1955 s. 2 | #392 |
+| 1956-08-03 | AaFK–Rollon | 0–0 | «på Aksla stadion i går» | SMP lørdag 4.8.1956 s. 5 | #PR1956 |
+| 1956-08-26 | Hødd–AaFK | 6–1 | «på Høddvoll i går» | SMP 27.8.1956 s. 2 og TK 27.8.1956 s. 2 | #PR1956 |
 | 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #383 |
 | 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #383 |
 | 1961-06-04 | Hødd–AaFK | 0–2 | «på Høddvoll i går» | SMP 5.6.1961 s. 6 og TK 5.6.1961 s. 5 | #383 |
@@ -484,6 +484,19 @@ Nasjonalbiblioteket.
   Rollon-, Sykkylven- og Hødd-kampen har dem i kampfila, men alle tre har mål
   uten minutt. I Langevåg-kampen og finalen står ett mål uten navn, så målene er
   holdt tilbake. Ingen av referatene har laguttak.
+- **Rollon-kampen i 1956 ble spilt fredag 3. august,** ikke 12. august som
+  raden gjettet. Det var første runde i landsdelsserien 1956/57, og SMP lørdag
+  4.8 har referatet. Kampen er ikke funnet i TK. Hødd–AaFK 6–1 har
+  referat i begge avisene, og de er enige om resultatet og 1–0 ved pause. Med
+  de to kampene står høsten 1956 med 3–3–3 og 17–17. Sluttabellen for 1956/57
+  (4–5–5, 22–24) gir da 1–2–2 og 5–7 for våren 1957. Det går opp med de to
+  vårkampene arkivet har og de tre som fortsatt er holdt tilbake, mot Molde, KFK
+  og Langevåg.
+- **Målscorerne for 1956 er ført i lesefila**
+  [sunnmorsposten-1956.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1956.yaml).
+  Rollon-kampen endte 0–0. I Hødd-kampen har bare det første målet målscorer,
+  Olav K. Saunes etter et kvarter, så målene er holdt tilbake. Ingen av
+  referatene har laguttak.
 - **Hødd–AaFK er ført 0–2.** Referatene i SMP og TK sier begge 2–0 til
   Ålesund. Resultatspalten i TK sier 2–1 til Hødd og 1961-bladet 1–0 til
   Ålesund. 1965-bladet sier 2–0, og sluttabellen for 1960/61 (9–1–4, 32–23)
