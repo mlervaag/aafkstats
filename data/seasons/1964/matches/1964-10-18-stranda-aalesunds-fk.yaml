@@ -1,0 +1,120 @@
+id: 1964-10-18-stranda-aalesunds-fk
+date: 1964-10-18
+dateConfidence: exact
+status: played
+competition:
+  id: stranda-jubileumsturnering
+  season: 1964
+  stage: final
+home:
+  clubId: stranda
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 4
+neutralVenue: false
+referee: Gerhard Jørgensen
+events:
+  - type: penalty_goal
+    team: away
+    player: Bror Johansen
+  - type: goal
+    team: away
+    player: Gunnar Stakkeng
+  - type: goal
+    team: away
+    player: Gunnar Stakkeng
+  - type: goal
+    team: away
+    player: Einar Magnussen
+  - type: goal
+    team: away
+    player: Håkon Garshol
+  - type: goal
+    team: home
+    player: Øivind Eide
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+    date: 1964-10-19
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/307891959649e1d79020e434cf9b2ffd?page=7
+    date: 1964-10-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 19.10.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingressen sier at ÅFK vant 5–1 over 50-årsjubilanten Stranda «søndag». Lenger ned skriver referatet «5—2», se konfliktene. Arkivet har ikke banen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/307891959649e1d79020e434cf9b2ffd?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 19.10.1964 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant finalen mot Stranda 5–1 «søndag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-10-19, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/307891959649e1d79020e434cf9b2ffd?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1964-10-19, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Stranda 5—1» under turneringene.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 19.10.1964 s. 6, ingressen: 5–1."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 19.10.1964 s. 6, lenger ned i samme referat: «5—2»."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 19.10.1964 s. 8: 5–1, 4–0 ved pause, Strandas mål i 2. omgang."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 16: «ÅFK—Stranda 5—1»."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: "Sunnmøre Arbeideravis avgjør: eget referat med pause og målscorere, og 5–1 som ingressen i Sunnmørsposten og medlemsbladet."
+    locked: false
+tags: []
+aliases: {}
+manual: []

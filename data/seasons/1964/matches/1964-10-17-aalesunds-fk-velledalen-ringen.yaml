@@ -1,0 +1,84 @@
+id: 1964-10-17-aalesunds-fk-velledalen-ringen
+date: 1964-10-17
+dateConfidence: exact
+status: played
+competition:
+  id: stranda-jubileumsturnering
+  season: 1964
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: velledalen-ringen
+  score: 0
+  halfTimeScore: 0
+neutralVenue: true
+referee: Gerhard Jørgensen
+events:
+  - type: goal
+    team: home
+    player: Torbjørn Aarø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+    date: 1964-10-19
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/307891959649e1d79020e434cf9b2ffd?page=7
+    date: 1964-10-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 19.10.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at turneringen gikk på Ringstadmoa stadion på Stranda «laurdag og søndag», og at ÅFK vant åpningskampen mot VRF 1–0. Arkivet har ikke banen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/307891959649e1d79020e434cf9b2ffd?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 19.10.1964 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at de innledende kampene gikk «lørdag», og at ÅFK vant 1–0 over VRF i den andre av dem. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88086e5577f1c8dafc731378f04ac295?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-10-19, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/307891959649e1d79020e434cf9b2ffd?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1964-10-19, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—VRF* 1—0» under turneringene, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

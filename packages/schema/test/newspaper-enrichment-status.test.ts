@@ -232,7 +232,8 @@ describe("newspaper enrichment status", () => {
     // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
     // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
-    // gjelder de ti privatkampene og to NM-kampene fra 1964 som ble lest senere. VRF–AaFK
+    // gjelder de ti privatkampene, to NM-kampene og fire turneringskampene fra 1964 som ble lest
+    // senere. VRF–AaFK
     // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni. De 49 seriekampene fra
     // 2. divisjon 1968–1971 i sunnmorsposten-1968.yaml til -1971.yaml hører heller ikke til låsen.
     const lestILesefil = new Set([
@@ -245,6 +246,8 @@ describe("newspaper enrichment status", () => {
       "1964-04-11-aalesunds-fk-skarbovik", "1964-04-18-aalesunds-fk-velledalen-ringen", "1964-04-25-molde-fk-aalesunds-fk",
       "1964-06-06-velledalen-ringen-aalesunds-fk", "1964-06-28-aalesunds-fk-zeljeznicar", "1964-07-01-aalesunds-fk-rollon",
       "1964-07-18-fk-sykkylven-aalesunds-fk", "1964-07-23-aalesunds-fk-fk-sykkylven", "1964-07-25-aalesunds-fk-arstad-il",
+      "1964-09-19-traeff-aalesunds-fk", "1964-09-20-molde-fk-aalesunds-fk", "1964-10-17-aalesunds-fk-velledalen-ringen",
+      "1964-10-18-stranda-aalesunds-fk",
       "1968-05-05-aalesunds-fk-raufoss-il", "1968-05-12-mjondalen-aalesunds-fk", "1968-05-19-aalesunds-fk-hodd",
       "1968-05-26-aalesunds-fk-hamarkameratene", "1968-06-03-steinkjer-aalesunds-fk", "1968-06-09-aalesunds-fk-gjovik-lyn",
       "1968-06-16-aurskog-aalesunds-fk", "1968-08-11-raufoss-il-aalesunds-fk", "1968-08-25-aalesunds-fk-mjondalen",
