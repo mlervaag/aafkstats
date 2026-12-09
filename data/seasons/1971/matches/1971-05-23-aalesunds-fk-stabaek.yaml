@@ -1,0 +1,67 @@
+id: 1971-05-23-aalesunds-fk-stabaek
+date: 1971-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: stabaek
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Einar Nervik
+events: []
+externalReports:
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/1af2884162a25c0222fe7a050bc3cd2f?page=18
+    date: 1971-05-24
+  - publisher: Asker og Bærums Budstikke
+    url: https://www.nb.no/items/ecb8b878d4680ebd9e6ae3fad35d71ef?page=3
+    date: 1971-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1af2884162a25c0222fe7a050bc3cd2f?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Arbeiderbladet 24.5.1971 s. 19 har et referat som sier at Aalesund slo Stabæk 3–0 på Aksla stadion «søndag», 23. mai, og s. 18 har resultatet. Sunnmørsposten 24.5.1971 har ikke referatet, så dagen er hentet herfra. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordet i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8878fe207dbb54ab0a78dc605570e59?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 24.5.1971 s. 8 har Aalesund–Stabæk 3–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1af2884162a25c0222fe7a050bc3cd2f?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+    note: Lest i faksimile av Arbeiderbladet 1971-05-24, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ecb8b878d4680ebd9e6ae3fad35d71ef?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Asker og Bærums Budstikke 1971-05-24, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

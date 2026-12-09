@@ -3,7 +3,9 @@
 #
 # Arbeiderbladet er brukt der Sunnmørsposten ikke sier dagen (Eidsvold Turn
 # 12. september), og som andre kilde for referatene i Sunnmørsposten, som er lest
-# først. Lest fra faksimilen og OCR-teksten, som er åpen.
+# først. Der Sunnmørsposten mangler referatet (Stabæk 23. mai og Skeid 19. september),
+# er dagen og referatet hentet herfra, og Tidens Krav bekrefter resultatet. Lest fra
+# faksimilen og OCR-teksten, som er åpen.
 #
 # Der målscorer eller minutt skiller seg fra Sunnmørsposten, holdes målene tilbake
 # med `eventsWithheld`.
@@ -75,3 +77,33 @@ readings:
       - { minute: 37, printedMinute: "etter 37 minutter", type: goal, team: home, player: Torbjørn Skjerve }
     eventsWithheld: Sunnmørsposten har 36 minutter for målet.
     note: NTB-referat datert Steinkjer. Resultatspalten på s. 19 har 1–0. Ingen laguttak eller dommer.
+  - matchId: 1971-05-23-aalesunds-fk-stabaek
+    issueId: "1af2884162a25c0222fe7a050bc3cd2f"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19710524_null_115_1
+    issued: 1971-05-24
+    page: 19
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 29, printedMinute: "29. minutt", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 67, printedMinute: "22. minutt i andre omgang", type: goal, team: home, player: Arnulf Klausen }
+      - { minute: 79, printedMinute: "34. minutt i andre omgang", type: goal, team: home, player: Arnulf Klausen }
+    eventsWithheld: Asker og Bærums Budstikke har 2–0 etter 20 minutter av andre omgang og 3–0 etter 38. Minuttene for de to siste målene er uenige.
+    note: Referat fra Aksla stadion som sier at kampen gikk søndag. 1–0 var en heading etter frispark fra Kallen Johannessen. Resultatspalten på s. 18 har 3–0. Sunnmørsposten har ikke referatet. Ingen laguttak, dommer eller tilskuertall.
+  - matchId: 1971-09-19-aalesunds-fk-skeid
+    issueId: "74a7456bba25839d324cf54906ee82fd"
+    urn: URN:NBN:no-nb_digavis_arbeiderbladetoslo_null_null_19710920_1_216_1
+    issued: 1971-09-20
+    page: 18
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1500
+    events:
+      - { type: goal, team: away, player: Jan Willy Bjørke }
+      - { type: goal, team: away, player: Bjørn Skjønsberg }
+      - { minute: 64, printedMinute: "19. minutt i andre omgang", type: goal, team: away, player: Fred Waaler }
+      - { minute: 70, printedMinute: "25 minutter ut i andre omgang", type: goal, team: away, player: Bjørn Skjønsberg }
+    eventsWithheld: Referatet sier ikke hvem som scoret 0–1 og 0–2, og intervjuet gir bare antallet. Rekkefølgen på de to første målene er ukjent.
+    note: Eget referat fra en medarbeider, datert Ålesund søndag. 0–1 kom etter 31 minutter og 0–2 etter 14 minutter av andre omgang, uten scorer. Intervjuet på s. 16 gir Bjørke ett mål, Skjønsberg to og Waaler ett. Ingen laguttak eller dommer.

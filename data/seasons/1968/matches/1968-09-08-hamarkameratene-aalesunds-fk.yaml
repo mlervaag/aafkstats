@@ -17,7 +17,18 @@ away:
 venueId: briskeby
 neutralVenue: false
 referee: Arne Eilertsen
-events: []
+events:
+  - type: goal
+    team: home
+    player: Ola Elton
+  - minute: 60
+    type: goal
+    team: home
+    player: Bjørn Hansen
+  - minute: 73
+    type: goal
+    team: away
+    player: Anton Huus
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d8890d7bc61c6eed47f981e864f71495?page=1
@@ -59,6 +70,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Arbeiderbladet 1968-09-09, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d8890d7bc61c6eed47f981e864f71495?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-09-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

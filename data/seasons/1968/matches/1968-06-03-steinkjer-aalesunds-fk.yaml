@@ -14,6 +14,7 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 2
+venueId: guldbergaunet-stadion
 neutralVenue: false
 referee: Ola Venås
 events:
@@ -87,6 +88,12 @@ providers:
     retrievedAt: 2026-12-09
     fields:
       - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1968-06-04, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3d4c7a2b020a532d192e18169122daa1?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Arbeiderbladet 1968-06-04, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

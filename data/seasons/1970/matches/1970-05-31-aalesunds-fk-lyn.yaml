@@ -17,7 +17,22 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Trygve Storjord
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Trygve Christophersen
+  - minute: 20
+    type: goal
+    team: away
+    player: Sven Otto Birkeland
+  - minute: 30
+    type: goal
+    team: away
+    player: Sven Otto Birkeland
+  - type: goal
+    team: away
+    player: Trygve Christophersen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/40563ea08b7d612dcea49def41e11502?page=2
@@ -64,6 +79,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Nationen 1970-06-01, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40563ea08b7d612dcea49def41e11502?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1970-06-01, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
