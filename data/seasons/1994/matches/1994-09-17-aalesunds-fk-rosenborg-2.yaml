@@ -36,9 +36,46 @@ events:
     type: goal
     team: home
     player: Kristian Klausen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Kai Birger Myrold
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Bjarte Skuseth
+      - Bjørn Brungot
+  away:
+    formation: 4-3-3
+    starters:
+      - Jørn Jamtfall
+      - Ståle Bratseth
+      - Jon O. Hjelde
+      - Kenneth Hopmo
+      - Espen Solheim
+      - Øystein Helland
+      - Ronny Støbakk
+      - Trygve Wikdal
+      - Fredrik Winsnes
+      - Steffen Iversen
+      - Arne Winsnes
+    subs:
+      - Bård Vinje
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1cbff99c80ff26019478f39c120c0e15?page=18
+    date: 1994-09-19
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/0fa3dcef463427f3c89e31ac2ad80a11?page=20
     date: 1994-09-19
 providers:
   - providerId: rsssf
@@ -65,6 +102,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-09-19, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0fa3dcef463427f3c89e31ac2ad80a11?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-09-19, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -46,6 +46,22 @@ events:
     team: home
     player: Christian Busæt
 lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Johnny Vattøy
+      - Dag Petter Breivik
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Kristian Klausen
+      - Rune Sunde
+      - Erling Ytterland
+    subs:
+      - Bjarte Skuseth
   away:
     starters:
       - Harald Johnsen
@@ -68,6 +84,9 @@ externalReports:
     date: 1994-10-03
   - publisher: Driva
     url: https://www.nb.no/items/153523ca1c3141423a628c98b5e09dee?page=15
+    date: 1994-10-03
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/1c34eb28a32633cb08a5dff9be7b5dc0?page=21
     date: 1994-10-03
 providers:
   - providerId: rsssf
@@ -107,6 +126,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Driva 1994-10-03, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1c34eb28a32633cb08a5dff9be7b5dc0?page=21
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-10-03, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

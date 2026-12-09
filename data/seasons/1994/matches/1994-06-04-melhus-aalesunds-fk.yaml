@@ -45,6 +45,23 @@ lineups:
     subs:
       - Tom Kjeldsberg
       - Ola Eggen
+  away:
+    formation: 4-4-2
+    starters:
+      - Sverre Engeskar
+      - Jan Ove Lange
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Rolf Solnørdal
+      - Arnt Vidar Fiskerstrand
+      - Bjarte Skuseth
+      - Terje Halvorsen
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Erling Ytterland
+    subs:
+      - Bjørn Brungot
+      - Jan Erik Halkjelsvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/748730f3da6a7ecd962a9327f4ade611?page=13
@@ -52,6 +69,9 @@ externalReports:
   - publisher: Trønderbladet
     url: https://www.nb.no/items/26f25aaa7089d21d13f0171b7497fe85?page=21
     date: 1994-06-07
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/2c09cb870b2547f4378c44a4f9aef71e?page=16
+    date: 1994-06-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -89,6 +109,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Trønderbladet 1994-06-07, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2c09cb870b2547f4378c44a4f9aef71e?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-06-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

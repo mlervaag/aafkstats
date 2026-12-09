@@ -57,12 +57,32 @@ lineups:
     subs:
       - Sigbjørn Svisdal
       - Roar Bersås
+  away:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Jan Ove Lange
+      - Bjarte Skuseth
+      - Kai Birger Myrold
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Johnny Vattøy
+      - Erling Ytterland
+    subs:
+      - Rolf Solnørdal
+      - Ingar Fiskerstrand
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1bc2e1fd3e84aec8a2870a90749d49be?page=16
     date: 1994-07-04
   - publisher: Aura Avis
     url: https://www.nb.no/items/40315488ee407c20752eabef35337be3?page=11
+    date: 1994-07-04
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/e7391e07802cad960bfe0d1252826eca?page=13
     date: 1994-07-04
 providers:
   - providerId: rsssf
@@ -101,9 +121,28 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Aura Avis 1994-07-04, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e7391e07802cad960bfe0d1252826eca?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-07-04, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 200
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/40315488ee407c20752eabef35337be3?page=11
+      - value: 119
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/e7391e07802cad960bfe0d1252826eca?page=13"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1994-second5-1994-07-03-sunndal-aalesunds-fk

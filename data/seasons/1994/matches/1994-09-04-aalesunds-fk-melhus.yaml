@@ -59,6 +59,23 @@ events:
     team: home
     player: Kristian Klausen
 lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Øystein Ulla
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Rolf Solnørdal
+      - Arnt Vidar Fiskerstrand
+      - Kai Birger Myrold
+      - Dag Petter Breivik
+      - Erling Ytterland
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Bjarte Skuseth
+      - Jan Ove Lange
   away:
     starters:
       - John Konstad
@@ -81,6 +98,9 @@ externalReports:
   - publisher: Trønderbladet
     url: https://www.nb.no/items/c73195934339517b7b12cff827c19f4c?page=18
     date: 1994-09-06
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/9b1f3ac216762b34e01b43f3c02ef364?page=15
+    date: 1994-09-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -113,6 +133,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Trønderbladet 1994-09-06, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9b1f3ac216762b34e01b43f3c02ef364?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-09-05, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
