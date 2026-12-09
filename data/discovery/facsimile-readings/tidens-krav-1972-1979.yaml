@@ -1,4 +1,4 @@
-# Lesinger fra faksimilen av Tidens Krav, AaFKs kamper i 1972–1978 som Tidens Krav har referat
+# Lesinger fra faksimilen av Tidens Krav, AaFKs kamper i 1972–1979 som Tidens Krav har referat
 # fra. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
 #
 # Referatene har sjelden faktaboks. Målscorere, minutter og dommer står i løpende tekst, og
@@ -47,6 +47,10 @@ names:
   # Ålesunds engelske spiller. Referatet 13.6.1977 skriver «Stanley Williams», 12.9.1977 «Stan
   # Williams».
   Stanley Williams: Stan Williams
+  # Ålesunds midtbanespiller. Referatet 16.6.1975 skriver «Kallen Johanessen».
+  Kallen Johanessen: Kallen Johannessen
+  # NTB-referatet 28.4.1975 skriver bare «H. Nøstdal» om Ålesunds scorer.
+  H. Nøstdal: Helge Nøstdahl
   # KFKs løper. Referatet 31.5.1977 skriver både «Ralf Hoseth» og «Ralf Hoset».
   Ralf Hoset: Ralf Hoseth
 readings:
@@ -65,6 +69,48 @@ readings:
     note: >-
       Referatet sier «snautt 1500 tilskuere». Rørbys 2–0 kom i første minutt av andre omgang.
       Ingen dommer eller laguttak i referatet.
+  - matchId: 1972-05-07-steinkjer-aalesunds-fk
+    issueId: "3480eb4f55c3fb747eddc47ef40d4021"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720508_63_104_1
+    issued: 1972-05-08
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Guldbergaunet
+    attendanceApprox: 2000
+    events:
+      - { minute: 12, type: goal, team: home, player: Asgeir Kluken }
+      - { minute: 65, type: penalty_goal, team: home, player: Ola Øiasæther }
+    note: >-
+      Øiasæther scoret på straffespark 20 minutter ut i andre omgang. Referatet sier «Ca. 2 000
+      tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1972-05-14-clausenengen-aalesunds-fk
+    issueId: "c45365888956c9f1d2b8d24ce893ce04"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720515_63_109_1
+    issued: 1972-05-15
+    page: 6
+    printed: { home: 0, away: 0 }
+    venue: Gressbanen
+    attendanceApprox: 1200
+    referee: Einar Halle
+    refereeClub: Træff
+    events: []
+    note: Referatet sier «de omlag 1200 tilskuerne». Ingen laguttak.
+  - matchId: 1972-05-22-aalesunds-fk-molde-fk
+    issueId: "9210c01c24cf13816546f7e2532c1d5c"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720523_63_114_1
+    issued: 1972-05-23
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 2500
+    events:
+      - { minute: 75, type: goal, team: away, player: Odd Berg }
+      - { type: goal, team: away, player: Asle Arntsen }
+    note: >-
+      Berg headet inn 15 minutter før full tid, og Arntsen la på 2–0 etter en corner, uten minutt.
+      Referatet sier «de ca. 2 500 tilskuerne». Ingen dommer eller laguttak.
   - matchId: 1972-06-04-raufoss-il-aalesunds-fk
     issueId: "52f4de6eeb63f66bfb0bde02c1320ab8"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720605_63_125_1
@@ -80,6 +126,32 @@ readings:
     note: >-
       Kort referat i en samlespalte. Kampen gikk «på Raufoss» uten at banen er navngitt, og
       referatet gir «500–600 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1972-06-11-aalesunds-fk-valerenga
+    issueId: "ef10a8b71f72b42d2670cfcc3811b3be"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720613_63_132_1
+    issued: 1972-06-13
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    events:
+      - { minute: 49, type: goal, team: home, player: Svein Rødland }
+      - { minute: 62, type: penalty_goal, team: home, player: Per Skotte }
+      - { type: goal, team: home, player: Per Skotte }
+    note: >-
+      Rødland scoret fire minutter etter pause, Skotte på straffespark etter 17 minutter av andre
+      omgang og igjen «et kvarter før slutt», uten minutt. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1972-06-25-aalesunds-fk-brumunddal
+    issueId: "2474290617002951ef51958c163df9bf"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720626_63_143_1
+    issued: 1972-06-26
+    page: 12
+    printed: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 900
+    events: []
+    note: >-
+      Referatet sier at kampen gikk lørdag. Arkivet har søndag 25.6. Ingen dommer eller laguttak.
   - matchId: 1972-07-02-verdal-aalesunds-fk
     issueId: "7c81f8b999e335faf2692a7d8d01e2c2"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19720703_63_149_1
@@ -162,6 +234,30 @@ readings:
     note: >-
       Skotte scoret 11 minutter etter pause, Rødland fire minutter senere. Ingen dommer,
       tilskuertall eller laguttak.
+  - matchId: 1973-05-27-aalesunds-fk-vard-haugesund
+    issueId: "7db4c50d84c407e8e25989a35fd426b5"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730529_64_121_1
+    issued: 1973-05-29
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 1400
+    events:
+      - { minute: 72, type: penalty_goal, team: home, player: Kjell Havnevik }
+    note: >-
+      NTB-referat. Havnevik scoret på straffespark da det gjensto 18 minutter. Ingen dommer eller
+      laguttak.
+  - matchId: 1973-06-03-aalesunds-fk-clausenengen
+    issueId: "60be69fea7d5d7616f281003460c24b0"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730604_64_125_1
+    issued: 1973-06-04
+    page: 7
+    printed: { home: 0, away: 0 }
+    referee: Lars Storjord
+    refereeClub: Brage
+    events: []
+    note: Referatet nevner verken banen eller tilskuertallet. Ingen laguttak.
   - matchId: 1973-06-23-molde-fk-aalesunds-fk
     issueId: "bc242a4a9cbab43307d1a679fe38c551"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19730625_64_142_1
@@ -227,6 +323,59 @@ readings:
     venue: Guldbergaunet
     events: []
     note: Kort referat. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1974-04-28-aalesunds-fk-clausenengen
+    issueId: "db8f43001392c59771681d11d7f07ad9"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740429_65_97_1
+    issued: 1974-04-29
+    page: 7
+    printed: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    referee: Einar Halle
+    refereeClub: Træff
+    events: []
+    note: Ingen tilskuertall eller laguttak.
+  - matchId: 1974-05-19-aalesunds-fk-eidsvold-turn
+    issueId: "da210a9d05e751e969407362650cb61c"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740520_65_113_1
+    issued: 1974-05-20
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    events:
+      - { minute: 72, type: goal, team: away, player: Per Brogeland }
+    note: >-
+      Brogeland scoret «i 2. omgangs 27. minutt». Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1974-05-26-frigg-aalesunds-fk
+    issueId: "47f87b0f7ae14a95c8041ab21c5d5d3d"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740527_65_118_1
+    issued: 1974-05-27
+    page: 14
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bislett
+    events:
+      - { minute: 13, type: goal, team: home, player: Willy Olsen }
+      - { minute: 57, type: goal, team: away, player: Svein Løvold }
+    note: >-
+      NTB-referat. Løvold headet inn 12 minutter etter pause. Ingen dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1974-06-03-aalesunds-fk-hodd
+    issueId: "e9f72818be8b5c374f784d2bffbf48b7"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740604_65_124_1
+    issued: 1974-06-04
+    page: 7
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 2000
+    events:
+      - { minute: 70, type: goal, team: away, player: Åge Hareide }
+      - { minute: 85, type: goal, team: away, player: Svein Inge Urke }
+      - { minute: 90, type: goal, team: home, player: Karl Johan Johannessen }
+    note: >-
+      Hareide scoret tjue minutter før slutt, Urke fem minutter før slutt og Johannessen i
+      kampens siste minutt. Referatet sier «de to tusen tilskuerne». Ingen dommer eller laguttak.
   - matchId: 1974-06-08-henning-aalesunds-fk
     issueId: "98d818f4d5b9b8b6af554fdeaea81370"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740610_65_129_1
@@ -311,6 +460,38 @@ readings:
     note: >-
       Referatet sier at Tom Lund avgjorde, uten minutt og uten pauseresultat. Ingen dommer,
       tilskuertall eller laguttak.
+  - matchId: 1975-04-27-bryne-aalesunds-fk
+    issueId: "6876a2eca7936904bca7ba691a37f01a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750428_66_96_1
+    issued: 1975-04-28
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { minute: 47, type: goal, team: home, player: Geir Herrem }
+      - { minute: 55, type: goal, team: home, player: Asgeir Kleppa }
+      - { type: goal, team: away, player: H. Nøstdal }
+    note: >-
+      NTB-referat «på Bryne», uten bane. Herrem headet inn etter to minutter av andre omgang og
+      Kleppa scoret etter ti. Nøstdal reduserte «mot slutten», uten minutt. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1975-05-08-steinkjer-aalesunds-fk
+    issueId: "10ae0ee77fb472653ec941a3363016d4"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750509_66_104_1
+    issued: 1975-05-09
+    page: 7
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    attendanceApprox: 1000
+    events:
+      - { minute: 2, type: goal, team: home, player: Finn Roy Vådal }
+      - { type: penalty_goal, team: home, player: Finn Roy Vådal }
+      - { type: own_goal, team: home }
+      - { minute: 57, type: goal, team: home, player: Finn Roy Vådal }
+    note: >-
+      NTB-referat. Det sier søndag, men utgaven er fra fredag 9.5, og arkivet har torsdag 8.5.
+      Straffesparket kom «etter et kvarter» og selvmålet like før pause, uten navn. Referatet sier
+      «Ca. 1.000 tilskuere». Ingen dommer eller laguttak.
   - matchId: 1975-05-25-varegg-fotball-men-aalesunds-fk
     issueId: "121b186029936c81e0ff9477161ce791"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750526_66_116_1
@@ -326,6 +507,41 @@ readings:
     note: >-
       NTB-referat. Begge målene kom på straffespark, Hagens fem minutter før sidebytte og
       Johannessens 12 minutter ut i andre omgang. Ingen dommer eller laguttak.
+  - matchId: 1975-06-15-sunndal-aalesunds-fk
+    issueId: "86a4fe73e71ef0a41016f183932b5552"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750616_66_134_1
+    issued: 1975-06-16
+    page: 6
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sande stadion
+    referee: Torbjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 40, type: goal, team: away, player: Kallen Johanessen }
+      - { minute: 52, type: goal, team: home, player: Torbjørn Brøske }
+      - { minute: 69, type: goal, team: away, player: Kallen Johanessen }
+      - { minute: 80, type: goal, team: away, player: Bjarte Steinsbu }
+    note: >-
+      Referatet sier «på Sande lørdag». Arkivet har søndag 15.6. Johannessens frispark gikk inn via
+      en forsvarer. Hans andre mål kom «i det 24. minutt» av andre omgang. Ingen tilskuertall eller
+      laguttak.
+  - matchId: 1975-06-25-aalesunds-fk-molde-fk
+    issueId: "7f4bfdd6d3756abd0193903fb99a6b18"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750626_66_143_1
+    issued: 1975-06-26
+    page: 16
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Karl Gundersen
+    refereeClub: Dahle
+    events:
+      - { minute: 40, type: goal, team: home, player: Helge Nøstdahl }
+    note: >-
+      Cupkamp i 3. runde. Odd Berg i Molde ble utvist etter et kvarter av andre omgang. Utvisninger
+      har ingen plass i lesefila, og de to gule kortene står uten minutt. Ingen tilskuertall eller
+      laguttak.
   - matchId: 1975-08-03-aalesunds-fk-bryne
     issueId: "90649aecbc3b70f92f4ca9530e1a60ce"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750805_66_177_1
@@ -384,6 +600,43 @@ readings:
     note: >-
       NTB-referat. Steinbus 3–0 kom i andre omgang uten minutt, Eidskems 4–0 i det 24. minutt
       av omgangen. Referatet sier «ca 100 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1976-07-25-folldal-aalesunds-fk
+    issueId: "aef719f6b15837cae47b0130fec86a71"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19760726_67_169_1
+    issued: 1976-07-26
+    page: 10
+    printed: { home: 3, away: 3 }
+    attendance: 732
+    eventsWithheld: NTB-meldingen nevner ikke målscorerne.
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    note: >-
+      Kort NTB-melding om cupkampen i 3. runde i Folldal, 3–3 etter ekstraomganger. Tallet er
+      «732 betalende tilskuere». Ingen bane, dommer eller laguttak.
+  - matchId: 1976-08-15-aalesunds-fk-sk-brann
+    issueId: "4e66d1c7fd8d11643187e303fe733c2e"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19760816_67_187_1
+    issued: 1976-08-16
+    page: 8
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    attendance: 2118
+    referee: Kaare Sirevåg
+    refereeClub: Viking
+    events:
+      - { minute: 25, type: goal, team: away, player: Ingvald Huseklepp }
+      - { minute: 30, type: goal, team: away, player: Ingvald Huseklepp }
+      - { minute: 39, type: goal, team: home, player: Hans Akslen }
+      - { minute: 69, type: goal, team: away, player: Steinar Aase }
+      - { minute: 72, type: goal, team: away, player: Bjørn Tronstad }
+      - { minute: 89, type: goal, team: home, player: Svein Viddal }
+    note: Cupkamp i 4. runde. Faktaboks over referatet. Ingen laguttak.
   - matchId: 1976-10-23-nessegutten-aalesunds-fk
     issueId: "9ea94886d128854e822c771328e35398"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19761025_67_247_1
@@ -485,6 +738,19 @@ readings:
       Lien utlignet etter 27 minutter av andre omgang, Ormbostad ti minutter senere. Williams'
       straffespark kom med sekunder igjen av to minutters tilleggstid. Brakstad og Lien fikk gult
       kort for protester etter straffesparket, uten minutt. Ingen tilskuertall eller laguttak.
+  - matchId: 1977-09-17-bergsoy-aalesunds-fk
+    issueId: "5492953351c9371b7602fa6016780e9d"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19770919_68_216_1
+    issued: 1977-09-19
+    page: 9
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { minute: 80, type: goal, team: away, player: Stan Williams }
+    note: >-
+      Kampen gikk i Fosnavåg, uten banenavn. Williams scoret ti minutter før slutt, etter at
+      Bergsøy hadde fått et mål annullert midtveis i andre omgang. Ingen dommer, tilskuertall eller
+      laguttak.
   - matchId: 1978-05-15-aalesunds-fk-skarbovik
     issueId: "44dd2a0f8e3430033e7d77e61fc6ddab"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19780516_69_109_1
@@ -594,3 +860,86 @@ readings:
     note: >-
       Nikolaisen scoret etter 34 minutter av andre omgang, Furu fra 40 meter «bare et par minutter
       før slutt», uten minutt. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1978-10-15-aalesunds-fk-neset
+    issueId: "7325ab841f8c9de69479633b9c7c4624"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19781016_69_239_1
+    issued: 1978-10-16
+    page: 1
+    printed: { home: 2, away: 0 }
+    attendance: 4000
+    eventsWithheld: NTB-meldingen nevner ikke målscorerne.
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    note: >-
+      Kort NTB-melding på forsiden om returkampen i kvalifiseringen til 2. divisjon. Ingen bane,
+      dommer eller laguttak.
+  - matchId: 1979-02-24-molde-fk-aalesunds-fk
+    issueId: "624cac8ec6e49abf2d4e623a83c7b9a0"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19790226_70_48_1
+    issued: 1979-02-26
+    page: 6
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Reknesbanen
+    events:
+      - { type: goal, team: home, player: Tor Fuglset }
+      - { type: goal, team: home, player: Knut Bjørnå }
+      - { type: own_goal, team: away, player: Inge Bratteteig }
+      - { type: goal, team: home, player: Åge Hareide }
+      - { type: goal, team: home, player: Åge Hareide }
+      - { type: goal, team: home, player: Tor Gunnar Hagbø }
+      - { type: goal, team: home, player: Tor Fuglset }
+    note: >-
+      Treningskamp på «Reknes-bane». Referatet gir målene i rekkefølge, uten minutter. Molde-keeper
+      Bratteteig slo en corner fra Hallgeir Austnes i eget mål. Ingen dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1979-03-17-aalesunds-fk-kfk
+    issueId: "d2204fd6e802f795416e67cdeb70694b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19790319_70_66_1
+    issued: 1979-03-19
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { type: goal, team: away, player: Ralf Hoset }
+    note: >-
+      Treningskamp. Tidens Krav setter KFK først og sier at kampen gikk på «Kunstgressbanen», uten
+      sted. Arkivet har Ålesund som hjemmelag. Hoset scoret tidlig i andre omgang. Ingen dommer,
+      tilskuertall eller laguttak.
+  - matchId: 1979-05-27-aalesunds-fk-molde-fk
+    issueId: "de58babbbf908ea36022511a50261ea6"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19790528_70_119_1
+    issued: 1979-05-28
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 48, type: goal, team: away, player: Rune Ulvestad }
+      - { minute: 75, type: goal, team: home, player: Torgeir Skauvik }
+    note: >-
+      Ulvestad scoret tre minutter ut i andre omgang. Skauvik utlignet fra rundt 35 meter etter
+      30 minutter av andre omgang. Referatet fortsetter på side 14. Ingen tilskuertall eller
+      laguttak.
+  - matchId: 1979-09-02-molde-fk-aalesunds-fk
+    issueId: "2a6e597a4d40853d07c5b439592a6002"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19790903_70_202_1
+    issued: 1979-09-03
+    page: 6
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Molde stadion
+    attendance: 2600
+    referee: Roar Jørgensen
+    refereeClub: Strindheim
+    events:
+      - { minute: 45, type: goal, team: home, player: Åge Hareide }
+      - { minute: 69, type: goal, team: home, player: Åge Hareide }
+      - { type: yellow_card, team: home, player: Åge Hareide }
+      - { type: yellow_card, team: away, player: Terje Eriksen }
+    note: >-
+      Kampfakta-boks. Referatet sier at det første målet kom i minuttet som ble lagt til før pause,
+      boksen fører 45. Boksen gir innbyttene, men ikke laguttaket. Gule kort uten minutt.

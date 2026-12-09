@@ -9,16 +9,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: kfk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Ralf Hoseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5d67ea2554b84b6ad94e9a7fb7a91956?page=7
+    date: 1979-03-19
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/d2204fd6e802f795416e67cdeb70694b?page=6
     date: 1979-03-19
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +32,15 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d2204fd6e802f795416e67cdeb70694b?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1979-03-19, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -47,3 +57,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
