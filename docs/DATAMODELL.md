@@ -236,10 +236,21 @@ motstander hører hjemme i arkivet med `confidence: probable`, ikke utenfor det.
 | Felt | Type | Merknad |
 |---|---|---|
 | `home.clubId`, `away.clubId` | slug | **Påkrevd.** Nøyaktig én av dem må være `aalesunds-fk`. |
-| `home.score`, `away.score` | heltall eller `null` | Sluttresultat, inkludert ekstraomganger. |
+| `home.score`, `away.score` | heltall eller `null` | Stillingen etter ordinær tid. Målene i ekstraomgangene står i `extraTime`. |
 | `home.halfTimeScore`, `away.halfTimeScore` | heltall eller `null` | Pauseresultat. |
-| `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene. |
+| `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene, i tillegg til `score`. |
 | `penaltyShootout.home`, `penaltyShootout.away` | heltall | Straffesparkkonkurranse. Forutsetter uavgjort etter ordinær tid og eventuell ekstraomgang. |
+
+Sluttresultatet er `score` + `extraTime`. Det er summen `toAafkPerspective()` gir som
+`aafk_score` og `opponent_score`, og den straffesparkkonkurransen kontrolleres mot. En cupkamp
+som sto 3–3 etter 90 minutter og endte 5–3, føres altså med 3–3 i `score` og 2–0 i
+`extraTime`, ikke med 5–3 i begge.
+
+Noen kilder, som RSSSF, oppgir bare sluttresultatet. Da føres sluttresultatet i `score` og
+0–0 i `extraTime`, og `note` sier at fordelingen mellom ordinær tid og ekstraomganger er
+ukjent. Summen er riktig, og kampen er merket som avgjort etter ekstraomganger. Gir en annen
+kilde stillingen etter 90 minutter eller målminuttene, rettes fordelingen med unntak og en
+konflikt mot kilden som bare hadde sluttresultatet.
 
 ### Ramme
 
