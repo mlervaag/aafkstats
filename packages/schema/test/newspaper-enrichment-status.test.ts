@@ -233,12 +233,21 @@ describe("newspaper enrichment status", () => {
       "1960-04-03-langevag-aalesunds-fk", "1960-04-10-aalesunds-fk-aksla", "1960-04-24-aalesunds-fk-langevag",
       "1960-07-02-orsta-aalesunds-fk",
     ]);
+    // De fem seriekampene fra 1961 som Sunnmørsposten daterte, ble lest gjennom lesefila
+    // sunnmorsposten-1961.yaml og har fått sin egen gjennomgang. De hører heller ikke til låsen.
+    const lestILesefil = new Set([
+      "1961-04-28-aalesunds-fk-herd", "1961-05-07-kfk-aalesunds-fk", "1961-06-04-hodd-aalesunds-fk",
+      "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
+    ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(47).fill("pending"));
+    expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(5).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(69).fill("pending"));
-    const scaled = inRange.filter((entry) => !datertSenere.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));
+    const scaled = inRange.filter((entry) =>
+      !datertSenere.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{
       matchId: string;
@@ -249,7 +258,8 @@ describe("newspaper enrichment status", () => {
       url?: string;
     }> }).entries;
     const reviews = allReviews
-      .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962);
+      .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962)
+      .filter((entry) => !lestILesefil.has(entry.matchId));
 
     expect([[1915, 1924], [1925, 1934], [1935, 1944], [1945, 1951], [1952, 1962]].map(([from, to]) =>
       scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 73]);
