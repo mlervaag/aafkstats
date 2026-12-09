@@ -10,13 +10,33 @@ competition:
 home:
   clubId: fyllingen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+attendance: 240
+referee: Thor Håversen
 events: []
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Birkevold
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Helge Kolseth
+      - Remi Hanssen
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/54d36698d0a1c9dc49735a889bd1edb0?page=17
@@ -42,13 +62,14 @@ providers:
       - externalReports
       - attendance
       - referee
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99077"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/54d36698d0a1c9dc49735a889bd1edb0?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1996-07-29, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960729-54d36698d0a1c9dc49735a889bd1edb0
     page: "18"
@@ -57,5 +78,10 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 240
-referee: Thor Håversen
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99077"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

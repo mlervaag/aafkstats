@@ -10,14 +10,40 @@ competition:
 home:
   clubId: nardo-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Bjørn Hansen
+events:
+  - minute: 71
+    type: substitution
+    team: away
+    player: Arnt Vidar Fiskerstrand
+    playerOff: Erik Birkevold
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Bjarne Austrheim
+      - Roy Magne Sunde
+      - Erik Birkevold
+      - Ola Engvik
+      - Erling Ytterland
+      - Pål Stadsnes
+      - Johnny Vattøy
+      - Kristian Klausen
+    subs:
+      - Arnt Vidar Fiskerstrand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d20a5523e189e2bba2302fa909f22ee0?page=18
+    date: 1996-09-30
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83065&underside=kamper
@@ -32,6 +58,19 @@ providers:
       - home.score
       - away.score
     note: NFF kampnummer 99132.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d20a5523e189e2bba2302fa909f22ee0?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-09-30, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []

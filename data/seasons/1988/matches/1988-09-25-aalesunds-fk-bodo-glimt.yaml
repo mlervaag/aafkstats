@@ -1,0 +1,119 @@
+id: 1988-09-25-aalesunds-fk-bodo-glimt
+date: 1988-09-25
+dateConfidence: exact
+kickoff: 14:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 4
+away:
+  clubId: bodo-glimt
+  score: 2
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1300
+referee: Frode Kvam
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 22
+    type: goal
+    team: home
+    player: Lars Johan Bjerknes
+  - minute: 25
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 29
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 43
+    type: goal
+    team: away
+    player: Tommy Hansen
+  - minute: 72
+    type: substitution
+    team: home
+    player: Frode Hessen
+    playerOff: Per Arne Aase
+  - minute: 81
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 82
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Erling Ytterland
+  - minute: 83
+    type: goal
+    team: away
+    player: Petter Sollie
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Axel Martinussen
+      - Eivind Syversen
+      - Per Arne Aase
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Einar Arne Roth
+      - Erling Ytterland
+      - Tore Brogstad
+    subs:
+      - Frode Hessen
+      - Flemming Dyrkorn
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5d64a9d95fa17a9d19178fddc8c1c51f?page=12
+    date: 1988-09-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d94c76cb2f8d3e87c0c699646b297495?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 24.9.1988 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Bodø/Glimt i 2. divisjon avdeling B «Søndag» kl. 14.00, søndag 25. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5d64a9d95fa17a9d19178fddc8c1c51f?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 26.9.1988 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Bodø/Glimt 5–2 kaller den «gårsdagens» kamp, søndag 25. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5d64a9d95fa17a9d19178fddc8c1c51f?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-09-26, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

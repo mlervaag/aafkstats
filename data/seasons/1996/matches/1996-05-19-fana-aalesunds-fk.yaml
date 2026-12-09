@@ -10,16 +10,63 @@ competition:
 home:
   clubId: fana
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 292
+referee: Thor Håversen
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Arild Fluge Nilsen
+  - minute: 15
+    type: goal
+    team: away
+    player: Johnny Vattøy
+  - minute: 55
+    type: goal
+    team: home
+    player: Frode Hellesø
+  - minute: 70
+    type: goal
+    team: home
+    player: Tore Hadler-Olsen
+  - minute: 79
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 79
+    type: red_card
+    team: home
+    player: Jan Frode Skeie
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erik Birkevold
+      - Bjarne Austrheim
+      - Tor Oddvar Torve
+      - Pål Stadsnes
+      - Ola Engvik
+      - Erling Ytterland
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Johnny Vattøy
+    subs:
+      - Roy Magne Sunde
+      - Remi Hanssen
+      - Rune Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=0
+    date: 1996-05-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=16
     date: 1996-05-20
 providers:
   - providerId: fotball-no
@@ -40,6 +87,24 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/edfb955de1bfc93ab18b876b7aa46d02?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-05-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960520-edfb955de1bfc93ab18b876b7aa46d02
+    page: "1"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +112,3 @@ aliases:
   fotball-no: "99025"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19960520-edfb955de1bfc93ab18b876b7aa46d02
-    page: "1"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

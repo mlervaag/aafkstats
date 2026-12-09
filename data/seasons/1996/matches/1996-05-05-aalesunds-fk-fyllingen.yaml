@@ -10,16 +10,63 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: fyllingen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 621
+referee: Kjell Alseth
+events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Rune Sunde
+  - minute: 53
+    type: goal
+    team: away
+    player: Kent Bergset
+  - minute: 60
+    type: substitution
+    team: home
+    player: Arnt Johnny Tanem
+    playerOff: Ola Engvik
+  - minute: 69
+    type: goal
+    team: home
+    player: Kristian Klausen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Remi Hanssen
+    playerOff: Christian Busæt
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Tor Oddvar Torve
+      - Pål Stadsnes
+      - Ola Engvik
+      - Erling Ytterland
+      - Arnt Vidar Fiskerstrand
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Remi Hanssen
+      - Arnt Johnny Tanem
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=0
+    date: 1996-05-06
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=16
     date: 1996-05-06
 providers:
   - providerId: fotball-no
@@ -40,6 +87,25 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1113b459b2eea8b25edb59055381e440?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1996-05-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19960506-1113b459b2eea8b25edb59055381e440
+    page: "1"
+    fields:
+      - externalReports
+    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +113,3 @@ aliases:
   fotball-no: "99011"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19960506-1113b459b2eea8b25edb59055381e440
-    page: "1"
-    fields:
-      - externalReports
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.

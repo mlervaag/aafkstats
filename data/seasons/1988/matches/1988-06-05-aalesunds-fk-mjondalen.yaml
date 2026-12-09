@@ -1,0 +1,99 @@
+id: 1988-06-05-aalesunds-fk-mjondalen
+date: 1988-06-05
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: mjondalen
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 2310
+referee: Tor Sunde
+events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 42
+    type: goal
+    team: home
+    player: Erling Ytterland
+  - minute: 49
+    type: goal
+    team: away
+    player: Rune Engan
+  - minute: 65
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 85
+    type: goal
+    team: home
+    player: Arild Holm
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Eivind Syversen
+      - Jarle Ødegård
+      - Sture Fladmark
+      - Erling Ytterland
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Arild Holm
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7398b5a6f85dffac8a74b286ec1fd43f?page=8
+    date: 1988-06-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3898a113d2c6692f0d95faba6b102934?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 4.6.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører ÅFK–Mjøndalen i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 5. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7398b5a6f85dffac8a74b286ec1fd43f?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 6.6.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om AaFK–Mjøndalen 4–1 sier at kampen ble spilt «i går», søndag 5. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7398b5a6f85dffac8a74b286ec1fd43f?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-06-06, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

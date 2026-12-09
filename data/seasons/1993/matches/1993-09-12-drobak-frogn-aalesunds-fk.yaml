@@ -10,13 +10,74 @@ competition:
 home:
   clubId: drobak-frogn
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 300
+referee: Tor G. Møien
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Tom Rune Fagernes
+  - minute: 22
+    type: penalty_goal
+    team: away
+    player: Erling Ytterland
+  - minute: 36
+    type: goal
+    team: home
+    player: Thomas Dahl
+  - minute: 38
+    type: goal
+    team: home
+    player: Thomas Dahl
+  - minute: 46
+    type: substitution
+    team: away
+    player: Kristian Klausen
+    playerOff: Jan Ove Lange
+  - minute: 74
+    type: goal
+    team: home
+    player: Finn Larsen
+  - minute: 78
+    type: goal
+    team: home
+    player: Jan Fjeller
+  - minute: 86
+    type: substitution
+    team: away
+    player: Jan Erik Halkjelsvik
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 87
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 88
+    type: goal
+    team: home
+    player: Henning Grønnern
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Christian Busæt
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Terje Halvorsen
+      - Jan Ove Lange
+      - Roger Lervik
+      - Petter Hagen
+      - Bjørn Brungot
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+    subs:
+      - Kristian Klausen
+      - Jan Erik Halkjelsvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/bc765cbe1d042fef8879d727fdccec01?page=14
@@ -40,6 +101,23 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc765cbe1d042fef8879d727fdccec01?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1993-09-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19930913-bc765cbe1d042fef8879d727fdccec01
+    page: "15"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
 conflicts: []
 tags: []
@@ -47,9 +125,3 @@ aliases:
   fotball-no: "99114"
 manual: []
 note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
-sources:
-  - sourceId: sunnmorsposten-19930913-bc765cbe1d042fef8879d727fdccec01
-    page: "15"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

@@ -15,8 +15,38 @@ away:
   clubId: bryne
   score: 0
   halfTimeScore: null
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 800
+referee: Per Ivar Staberg
+events:
+  - minute: 80
+    type: substitution
+    team: home
+    player: Ole André Fet
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 83
+    type: substitution
+    team: home
+    player: Jan Ove Lange
+    playerOff: Bjørn Brungot
+lineups:
+  home:
+    starters:
+      - Martin Davies
+      - Christian Busæt
+      - Jan Erik Halkjelsvik
+      - Johnny Vattøy
+      - Brian Strømsholm
+      - Petter Hagen
+      - Bjørn Brungot
+      - Bjarte Skuseth
+      - Terje Halvorsen
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+    subs:
+      - Jan Ove Lange
+      - Ole André Fet
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/58ddb4af6f0a3e1e737fd679d9e57e04?page=12
@@ -43,13 +73,13 @@ providers:
       - attendance
       - referee
       - venueId
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99076"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/58ddb4af6f0a3e1e737fd679d9e57e04?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1993-08-02, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19930802-58ddb4af6f0a3e1e737fd679d9e57e04
     page: "13"
@@ -59,6 +89,10 @@ sources:
       - referee
       - venueId
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 800
-referee: Per Ivar Staberg
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99076"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

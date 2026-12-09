@@ -1,0 +1,110 @@
+id: 1988-07-31-faaberg-aalesunds-fk
+date: 1988-07-31
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: faaberg
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: jorekstad-stadion
+neutralVenue: false
+attendance: 903
+referee: Svein Mathisen
+events:
+  - minute: 9
+    type: penalty_goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 21
+    type: goal
+    team: home
+    player: Kai O. Haugstad
+  - minute: 27
+    type: goal
+    team: home
+    player: Ulf Tore Johansen
+  - minute: 36
+    type: penalty_goal
+    team: home
+    player: Jørn Skjærvik
+  - minute: 46
+    type: substitution
+    team: away
+    player: Jarle Ødegård
+    playerOff: Frode Hessen
+  - minute: 66
+    type: goal
+    team: home
+    player: Kai O. Haugstad
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frode Hessen
+      - Eivind Syversen
+      - Axel Martinussen
+      - Tore Brogstad
+      - Erling Ytterland
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Lars Johan Bjerknes
+      - Einar Arne Roth
+      - Petter Hagen
+    subs:
+      - Jarle Ødegård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/415c17731d3198479dcdbc0ac1593672?page=8
+    date: 1988-08-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cc7d00f69dbaf53a2a222ed02cdbf47?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 30.7.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Faaberg–ÅFK i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 31. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/415c17731d3198479dcdbc0ac1593672?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 1.8.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Faaberg–AaFK 4–1 sier at kampen ble spilt «søndag», søndag 31. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/415c17731d3198479dcdbc0ac1593672?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-08-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/415c17731d3198479dcdbc0ac1593672?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1988-08-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

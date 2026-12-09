@@ -1,0 +1,625 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1996.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen gir resultat og pause, bane, tilskuere, mål med stilling og minutt, dommer med klubb og
+# kort. Under «AaFK-børsen» står AaFK-laget med innbyttere og byttetidspunkt. Tallene der er
+# karakterer, og de føres ikke, heller ikke tallet etter dommerens klubb.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1996.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Flere bokser forkorter mellomnavnet. De andre boksene skriver det fullt ut.
+  Arnt V. Fiskerstrand: Arnt Vidar Fiskerstrand
+  Arnt J. Tanem: Arnt Johnny Tanem
+  # Boksene skriver dels «Hansen», dels «Hanssen». De fleste, og børsene 12. mai og 23. juni, har to s.
+  # Hvilken som er riktig, er ikke kontrollert.
+  Remi Hansen: Remi Hanssen
+  # Laguttaket fra Hødd 16. mai forkorter mellomnavnet. Hødd-børsen 12. august skriver «Jakobsen»,
+  # arkivet ellers Jacobsen.
+  Tarje N. Jacobsen: Tarje Nordstrand Jacobsen
+  Tarje Nordstrand Jakobsen: Tarje Nordstrand Jacobsen
+readings:
+  - matchId: 1996-04-28-fk-haugesund-aalesunds-fk
+    issueId: "1783c21c9b8ea856c6eb7d4985fdfa76"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960429_114_98_1
+    issued: 1996-04-29
+    page: 17
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Haugesund stadion
+    attendance: 2439
+    referee: Terje Berentsen
+    refereeClub: Lyngbø
+    events:
+      - { minute: 24, type: goal, team: home, player: Kjell Sture Jensen }
+      - { minute: 47, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 72, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Sjur Jarle Hauge }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Ola Engvik, Dag Petter Breivik, Rune Sunde, Kristian Klausen]
+        substitutes:
+          - { player: Erik Birkevold, minute: 79, replaced: Christian Busæt }
+          - { player: Tor Oddvar Torve, minute: 32, replaced: Brian Strømsholm }
+          - { player: Johnny Vattøy, minute: 66, replaced: Dag Petter Breivik }
+    note: >-
+      Bildeteksten sier «gårsdagens». Tilskuertallet er trykt «2.439». Laget til Haugesund står
+      ikke.
+  - matchId: 1996-05-05-aalesunds-fk-fyllingen
+    issueId: "1113b459b2eea8b25edb59055381e440"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960506_114_103_1
+    issued: 1996-05-06
+    page: 17
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 621
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 53, type: goal, team: away, player: Kent Bergset }
+      - { minute: 69, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Tore Brogstad }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Tor Oddvar Torve, Pål Stadsnes, Ola Engvik, Erling Ytterland, Arnt Vidar Fiskerstrand, Dag Petter Breivik, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Remi Hansen, minute: 84, replaced: Christian Busæt }
+          - { player: Arnt Johnny Tanem, minute: 60, replaced: Ola Engvik }
+          - { player: Johnny Vattøy, minute: 46, replaced: Rune Sunde }
+    note: Ingressen sier «i går». Laget til Fyllingen står ikke.
+  - matchId: 1996-05-12-vidar-aalesunds-fk
+    issueId: "1eb844bc114b595b5403a5c5d2568c6b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960513_114_109_1
+    issued: 1996-05-13
+    page: 19
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lassa stadion
+    attendance: 328
+    referee: Ansgar Ophuus
+    refereeClub: Loddefjord
+    events:
+      - { minute: 45, type: goal, team: away, player: Remi Hanssen }
+      - { minute: 90, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Trond Bjørnsen }
+    lineups:
+      - team: away
+        starters: [Helge Kolseth, Christian Busæt, Tor Oddvar Torve, Bjarne Austrheim, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Dag Petter Breivik, Remi Hanssen, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 57, replaced: Christian Busæt }
+          - { player: Ola Engvik, minute: 80, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Rune Sunde, minute: 65, replaced: Remi Hanssen }
+    note: Ingressen sier «i går». Laget til Vidar står ikke.
+  - matchId: 1996-05-16-aalesunds-fk-hodd
+    issueId: "9d4d42b2eba8048da19a5abf4e2af27c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960518_114_112_1
+    issued: 1996-05-18
+    page: 26
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 3778
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 10, type: penalty_goal, team: away, player: Geir Televik }
+      - { minute: 30, type: goal, team: away, player: Stein Holsvik }
+      - { minute: 37, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Harald Aasland Riise }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Tor Oddvar Torve, Bjarne Austrheim, Pål Stadsnes, Ola Engvik, Erling Ytterland, Arnt V. Fiskerstrand, Dag Petter Breivik, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Erik Birkevold, minute: 70, replaced: Christian Busæt }
+          - { player: Brian Strømsholm, minute: 57 }
+          - { player: Arnt J. Tanem, minute: 57 }
+      - team: away
+        starters: [Trond Hjelle, Ole Petter Fjørtoft, Even Blakstad, Sindre Eid, Petter Hagen, Trond Helgesen, Tarje N. Jacobsen, André Nevstad, Harald Aasland Riise, Geir Televik, Stein Holsvik]
+        substitutes:
+          - { player: Georg Aursnes, minute: 45 }
+          - { player: Hans J. Brandal, minute: 79, replaced: Harald Aasland Riise }
+          - { player: Erik Rudi, minute: 86, replaced: Stein Holsvik }
+    note: >-
+      Referatet sier «torsdag». Begge børsene står. Strømsholm, Tanem og Aursnes står med
+      byttetidspunkt, men uten hvem de erstattet. Tilskuertallet er trykt «3.778».
+  - matchId: 1996-05-19-fana-aalesunds-fk
+    issueId: "edfb955de1bfc93ab18b876b7aa46d02"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960520_114_113_1
+    issued: 1996-05-20
+    page: 17
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Nesttun Idrettsplass
+    attendance: 292
+    referee: Thor Håversen
+    refereeClub: Solbygg
+    events:
+      - { minute: 13, type: goal, team: home, player: Arild Fluge Nilsen }
+      - { minute: 15, type: goal, team: away, player: Johnny Vattøy }
+      - { minute: 55, type: goal, team: home, player: Frode Hellesø }
+      - { minute: 70, type: goal, team: home, player: Tore Hadler-Olsen }
+      - { minute: 79, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 79, type: red_card, team: home, player: Jan Frode Skeie }
+      - { type: yellow_card, team: home, player: Jan Eivind Brudvik }
+      - { type: yellow_card, team: away, player: Dag Petter Breivik }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Birkevold, Bjarne Austrheim, Tor Oddvar Torve, Pål Stadsnes, Ola Engvik, Erling Ytterland, Arnt V. Fiskerstrand, Dag Petter Breivik, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Roy Magne Sunde, minute: 55 }
+          - { player: Remi Hanssen, minute: 46 }
+          - { player: Rune Sunde, minute: 46 }
+    note: >-
+      Referatet har ikke noe dagsord, så datoen er ikke kontrollert. Innbytterne står med
+      byttetidspunkt, men uten hvem de erstattet. Laget til Fana står ikke.
+  - matchId: 1996-05-23-skarbovik-aalesunds-fk
+    issueId: "eb269a040aff2992d164569c9761a22b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960524_114_117_1
+    issued: 1996-05-24
+    page: 21
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: SIF stadion
+    attendanceApprox: 500
+    referee: Arild Ødegård
+    refereeClub: Kristiansund FK
+    events:
+      - { minute: 1, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 61, type: goal, team: home, player: Odd Arne Drønnen }
+      - { minute: 68, type: goal, team: home, player: Flemming Dyrkorn }
+      - { minute: 90, type: goal, team: home, player: Kenneth Rongve }
+      - { minute: 90, stoppage: 2, printedMinute: "90+2", type: goal, team: away, player: Rune Sunde }
+      - { type: yellow_card, team: home, player: Thor Klokk }
+      - { type: yellow_card, team: home, player: Yngve Steffensen }
+      - { type: yellow_card, team: away, player: Arnt Johnny Tanem }
+      - { type: yellow_card, team: away, player: Ola Engvik }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    note: >-
+      NM, 1. runde. Referatet sier «i går». Boksen sier «Ca. 500 tilskuere». Boksen har ikke
+      laguttak, og avisa har ingen børs fra kampen.
+  - matchId: 1996-05-27-aalesunds-fk-strindheim
+    issueId: "512e6d0c5a507d2e951e2e13b0468a52"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960528_114_119_1
+    issued: 1996-05-28
+    page: 19
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 775
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 36, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 87, type: goal, team: home, player: Erik Birkevold }
+      - { type: yellow_card, team: home, player: Tor Oddvar Torve }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Ola Engvik }
+      - { type: yellow_card, team: away, player: Ronny Støbakk }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Tor Oddvar Torve, Pål Stadsnes, Arnt Vidar Fiskerstrand, Bjarne Austrheim, Erling Ytterland, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Ola Engvik, minute: 30, replaced: Brian Strømsholm }
+          - { player: Christian Busæt, minute: 61, replaced: Bjarne Austrheim }
+          - { player: Erik Birkevold, minute: 75, replaced: Johnny Vattøy }
+    note: Ingressen sier «I går». Laget til Strindheim står ikke.
+  - matchId: 1996-06-02-asane-aalesunds-fk
+    issueId: "ba40c12812f145b4a45d67ef5346bce1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960603_114_124_1
+    issued: 1996-06-03
+    page: 19
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Krohnsminde stadion
+    attendance: 91
+    referee: Ole P. Ødegaard
+    refereeClub: KFUM/Stavanger
+    events:
+      - { minute: 3, type: goal, team: home, player: Paal Nysæther }
+      - { minute: 46, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 62, type: goal, team: home, player: Trond Svendheim }
+      - { type: yellow_card, team: home, player: Trond Kolbeinshavn }
+      - { type: yellow_card, team: home, player: Frode Birkeland }
+      - { type: yellow_card, team: away, player: Frank Mathiesen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Tor Oddvar Torve, Bjarne Austrheim, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Ola Engvik, Dag Petter Breivik, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Erik Birkevold, minute: 77, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Arnt Johnny Tanem, minute: 77, replaced: Erling Ytterland }
+          - { player: Remi Hansen, minute: 77, replaced: Dag Petter Breivik }
+    note: Referatet sier «i går». Laget til Åsane står ikke.
+  - matchId: 1996-06-16-aalesunds-fk-bryne
+    issueId: "8ca4e8bc064184bba10741c1bbfe8bd5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960617_114_136_1
+    issued: 1996-06-17
+    page: 19
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra stadion
+    attendance: 518
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 9, type: goal, team: away, player: Fredrik Horn }
+      - { minute: 22, type: goal, team: home, player: Ola Engvik }
+      - { minute: 42, type: goal, team: away, player: Fredrik Horn }
+      - { minute: 47, type: goal, team: home, player: Ola Engvik }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Jon Inge Høiland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Ola Engvik, Dag Petter Breivik, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Erik Birkevold, minute: 69, replaced: Christian Busæt }
+          - { player: Tor Oddvar Torve, minute: 46, replaced: Bjarne Austrheim }
+          - { player: Rune Sunde, minute: 75, replaced: Johnny Vattøy }
+    note: >-
+      Referatet sier «i går». Boksen skriver «Horn» ved det andre målet, ført som Fredrik Horn.
+      Laget til Bryne står ikke.
+  - matchId: 1996-06-23-sogndal-aalesunds-fk
+    issueId: "e739831b9d5b95a121590efc53c33133"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960624_114_142_1
+    issued: 1996-06-24
+    page: 17
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Fosshaugane stadion
+    attendance: 641
+    referee: Ansgar Ophuus
+    refereeClub: Loddefjord
+    events:
+      - { minute: 20, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 28, type: goal, team: away, player: Dag Petter Breivik }
+      - { minute: 57, type: goal, team: home, player: Eirik Bakke }
+      - { minute: 81, type: goal, team: home, player: Kai Erik Moen }
+      - { minute: 87, type: goal, team: home, player: Frank Øyre }
+      - { type: yellow_card, team: home, player: Asle Hillestad }
+      - { type: yellow_card, team: home, player: Bent Apneseth }
+      - { type: yellow_card, team: home, player: Svein Are Andreassen }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Roy Magne Sunde, Arnt V. Fiskerstrand, Erling Ytterland, Pål Stadsnes, Dag Petter Breivik, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Erik Birkevold, minute: 62, replaced: Christian Busæt }
+          - { player: Remi Hanssen, minute: 76, replaced: Roy Magne Sunde }
+    note: >-
+      Referatet sier «i går kveld». Boksen skriver dommeren «Ophus», boksen 13. mai og arkivet
+      Ophuus. Laget til Sogndal står ikke.
+  - matchId: 1996-06-29-byasen-aalesunds-fk
+    issueId: "7ec8e8365a2bd26a24f378cf2fb5e934"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960701_114_148_1
+    issued: 1996-07-01
+    page: 17
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Dalgård stadion
+    attendance: 165
+    referee: Tor Arne Fiskum
+    refereeClub: Bossmo/Ytteren
+    events:
+      - { minute: 12, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 44, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 48, type: goal, team: home, player: Stig Ove Morkemo }
+      - { minute: 65, type: goal, team: away, player: Bjarne Austrheim }
+      - { minute: 68, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Rune Ydstie }
+      - { type: yellow_card, team: home, player: Egil Berg }
+      - { type: yellow_card, team: away, player: Pål Stadsnes }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Bjarne Austrheim, Roy Magne Sunde, Erik Birkevold, Arnt Vidar Fiskerstrand, Pål Stadsnes, Dag Petter Breivik, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Remi Hansen, minute: 80, replaced: Christian Busæt }
+          - { player: Tor Oddvar Torve, minute: 59, replaced: Roy Magne Sunde }
+    note: >-
+      Referatet sier at Vattøy «lørdag» ble hjemme. Boksen mangler stillingen foran Austrheims mål,
+      som må være 1-3. Laget til Byåsen står ikke.
+  - matchId: 1996-07-07-aalesunds-fk-nardo-fk
+    issueId: "e8070418ec5efa9d1d0b98000793c488"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960708_114_154_1
+    issued: 1996-07-08
+    page: 15
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 876
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 14, type: goal, team: away, player: Frank Roger Myrenget }
+      - { minute: 20, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 60, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 78, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 80, type: goal, team: away, player: Tom Kjeldsberg }
+      - { type: yellow_card, team: away, player: Geir Kojen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Bjarne Austrheim, Pål Stadsnes, Arnt V. Fiskerstrand, Erling Ytterland, Ola Engvik, Dag Petter Breivik, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Tor Oddvar Torve, minute: 46 }
+          - { player: Erik Birkevold, minute: 68, replaced: Ola Engvik }
+          - { player: Johnny Vattøy, minute: 75, replaced: Rune Sunde }
+    note: >-
+      Referatet sier «i går». Boksen skriver bare «Kråmyra». Børsen sier ikke hvem Torve
+      erstattet. Laget til Nardo står ikke.
+  - matchId: 1996-07-24-aalesunds-fk-fk-haugesund
+    issueId: "26dc6e50b4110a534dab855234a5f0df"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960725_114_169_1
+    issued: 1996-07-25
+    page: 18
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 771
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events: []
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Ola Engvik, Dag Petter Breivik, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Erik Birkevold, replaced: Christian Busæt }
+          - { player: Roy Magne Sunde, replaced: Dag Petter Breivik }
+          - { player: Johnny Vattøy, replaced: Rune Sunde }
+    note: >-
+      Referatet sier «i går». Pausestillingen står ikke, men følger av 0-0. Boksen har ingen kort.
+      Børsen oppgir hvor lenge innbytterne spilte (Birkevold 38, Roy Magne Sunde 2 og Vattøy 9
+      minutter), ikke når de kom inn. Laget til Haugesund står ikke.
+  - matchId: 1996-07-28-fyllingen-aalesunds-fk
+    issueId: "54d36698d0a1c9dc49735a889bd1edb0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960729_114_172_1
+    issued: 1996-07-29
+    page: 18
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Varden Amfi
+    attendance: 240
+    referee: Thor Håversen
+    refereeClub: Solbygg
+    events:
+      - { type: yellow_card, team: home, player: Lars Kristian Kahrs }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Erik Birkevold, Bjarne Austrheim, Brian Strømsholm, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Ola Engvik, Dag Petter Breivik, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Helge Kolseth, replaced: Frank Mathiesen }
+          - { player: Remi Hansen, replaced: Bjarne Austrheim }
+          - { player: Christian Busæt, replaced: Dag Petter Breivik }
+    note: >-
+      Referatet sier «i går». Boksen setter Aalesund først, men kampen gikk på Varden amfi, Fyllingens
+      hjemmebane. Pausestillingen står ikke, men følger av 0-0. Børsen oppgir hvor lenge innbytterne
+      spilte (Kolseth 45, Hansen 5 og Busæt 25 minutter), ikke når de kom inn. Laget til Fyllingen står ikke.
+  - matchId: 1996-08-04-aalesunds-fk-vidar
+    issueId: "509fbb5500998e95e0a31f768349269c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960805_114_178_1
+    issued: 1996-08-05
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 602
+    referee: Terje Singsaas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 52, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 59, type: goal, team: away, player: Knut Hammer Larsen }
+      - { minute: 90, type: goal, team: home, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Bjarne Austrheim, Brian Strømsholm, Christian Busæt, Arnt V. Fiskerstrand, Erling Ytterland, Pål Stadsnes, Johnny Vattøy, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Ola Engvik, minute: 57 }
+          - { player: Erik Birkevold, minute: 46 }
+          - { player: Tor Oddvar Torve, minute: 78, replaced: Rune Sunde }
+    note: >-
+      Ingressen sier «I går». Boksen sier at det ikke ble gitt kort. Børsen sier ikke hvem Engvik og
+      Birkevold erstattet. Laget til Vidar står ikke.
+  - matchId: 1996-08-11-hodd-aalesunds-fk
+    issueId: "8b9d3dce72749c18ef145bb83ac4146c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960812_114_184_1
+    issued: 1996-08-12
+    page: 15
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    attendance: 1671
+    referee: Kjell Alseth
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 78, type: goal, team: home, player: Arild Sundgot }
+      - { type: yellow_card, team: home, player: Trond Helgesen }
+      - { type: yellow_card, team: away, player: Roy Magne Sunde }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Trond Hjelle, Trond Helgesen, Even Blakstad, Sindre Eid, Lee Hughes, Tor Arild Haddal, Tarje Nordstrand Jakobsen, Arild Sundgot, André Nevstad, Stein Holsvik, Geir Televik]
+        substitutes:
+          - { player: Petter Hagen, minute: 72, replaced: Lee Hughes }
+          - { player: Jan Egil Tryggestad, minute: 89, replaced: Tor Arild Haddal }
+          - { player: André Skotheim, minute: 46, replaced: Stein Holsvik }
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Brian Strømsholm, Bjarne Austrheim, Pål Stadsnes, Arnt Vidar Fiskerstrand, Erling Ytterland, Ola Engvik, Erik Birkevold, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Christian Busæt, minute: 60, replaced: Roy Magne Sunde }
+          - { player: Remi Hansen, minute: 75, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Tor Oddvar Torve, minute: 60, replaced: Rune Sunde }
+    note: >-
+      Siden har ikke noe dagord for kampen. Boksen skriver dommeren «Ahlseth», boksen 6. mai og
+      arkivet Alseth.
+  - matchId: 1996-08-18-aalesunds-fk-fana
+    issueId: "163f01e120f9977c570c753171a08255"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960819_114_189_1
+    issued: 1996-08-19
+    page: 17
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 694
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events: []
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Bjarne Austrheim, Brian Strømsholm, Christian Busæt, Ola Engvik, Arnt Vidar Fiskerstrand, Pål Stadsnes, Erik Birkevold, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Remi Hanssen, minute: 63, replaced: Pål Stadsnes }
+          - { player: Tor Oddvar Torve, minute: 46, replaced: Rune Sunde }
+    note: >-
+      Referatet sier «i går». Pausestillingen står ikke, men følger av 0-0. Boksen sier at det ikke
+      ble gitt kort. Laget til Fana står ikke.
+  - matchId: 1996-08-24-strindheim-aalesunds-fk
+    issueId: "b62f385dfdd079dcd86463d1e6dffca7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960826_114_195_1
+    issued: 1996-08-26
+    page: 16
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Lerkendal stadion
+    attendance: 110
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 44, type: goal, team: home, player: Ole Gunnar Iversen }
+      - { type: yellow_card, team: home, player: Thomas Melum }
+      - { type: yellow_card, team: away, player: Kristian Klausen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Roy Magne Sunde, Bjarne Austrheim, Brian Strømsholm, Christian Busæt, Arnt Vidar Fiskerstrand, Erling Ytterland, Pål Stadsnes, Erik Birkevold, Kristian Klausen, Remi Hanssen]
+        substitutes:
+          - { player: Ola Engvik, minute: 45, replaced: Roy Magne Sunde }
+          - { player: Tor Oddvar Torve, minute: 73, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Rune Sunde, minute: 57, replaced: Remi Hanssen }
+    note: Ingressen sier «lørdag». Laget til Strindheim står ikke.
+  - matchId: 1996-09-01-aalesunds-fk-asane
+    issueId: "dcda312bb06b7a6fd806ad4487636793"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960902_114_202_1
+    issued: 1996-09-02
+    page: 15
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 672
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { minute: 26, type: goal, team: away, player: Christian Ekanger }
+      - { minute: 56, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 86, type: goal, team: home, player: Tor Oddvar Torve }
+      - { type: yellow_card, team: away, player: Paal Nysæther }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Bjarne Austrheim, Roy Magne Sunde, Arnt Vidar Fiskerstrand, Erling Ytterland, Pål Stadsnes, Erik Birkevold, Kristian Klausen, Rune Sunde]
+        substitutes:
+          - { player: Tor Oddvar Torve, minute: 80, replaced: Christian Busæt }
+          - { player: Ola Engvik, minute: 46, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Johnny Vattøy, minute: 46, replaced: Rune Sunde }
+    note: Referatet sier «i går». Laget til Åsane står ikke.
+  - matchId: 1996-09-08-bryne-aalesunds-fk
+    issueId: "ad9ab9b801e41245e1d482f3b1bfa873"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960909_114_208_1
+    issued: 1996-09-09
+    page: 17
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 3 }
+    venue: Bryne stadion
+    attendance: 675
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal
+    events:
+      - { minute: 5, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 12, type: goal, team: home, player: Geir Aage Brandeggen }
+      - { minute: 17, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 32, type: goal, team: away, player: Kristian Klausen }
+      - { minute: 70, type: goal, team: away, player: Kristian Klausen }
+      - { type: yellow_card, team: away, player: Roy Magne Sunde }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Bjarne Austrheim, Brian Strømsholm, Roy Magne Sunde, Ola Engvik, Erling Ytterland, Pål Stadsnes, Erik Birkevold, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 70, replaced: Christian Busæt }
+          - { player: Tor Oddvar Torve, minute: 58, replaced: Erik Birkevold }
+          - { player: Rune Sunde, minute: 80, replaced: Johnny Vattøy }
+    note: Ingressen sier «gårsdagens». Laget til Bryne står ikke.
+  - matchId: 1996-09-15-aalesunds-fk-sogndal
+    issueId: "13e545860bcd6b0fe279b7250c59e032"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960916_114_214_1
+    issued: 1996-09-16
+    page: 17
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1086
+    referee: Harald Hansen
+    refereeClub: Bodø/Glimt
+    events:
+      - { minute: 21, type: goal, team: away, player: Eivind Karlsbakk }
+      - { minute: 34, type: goal, team: home, player: Ola Engvik }
+      - { minute: 55, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Johnny Vattøy }
+      - { type: yellow_card, team: home, player: Erik Birkevold }
+      - { type: yellow_card, team: away, player: Rune Buer Johansen }
+      - { type: yellow_card, team: away, player: Bent Apneseth }
+      - { type: yellow_card, team: away, player: Eivind Karlsbakk }
+      - { type: yellow_card, team: away, player: Rune Medalen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Roy Magne Sunde, Bjarne Austrheim, Brian Strømsholm, Christian Busæt, Ola Engvik, Erling Ytterland, Pål Stadsnes, Erik Birkevold, Johnny Vattøy, Kristian Klausen]
+        substitutes:
+          - { player: Tor Oddvar Torve, minute: 63, replaced: Brian Strømsholm }
+          - { player: Rune Sunde, minute: 78, replaced: Christian Busæt }
+    note: Ingressen sier «i går». Boksen skriver bare «Kråmyra». Laget til Sogndal står ikke.
+  - matchId: 1996-09-22-aalesunds-fk-byasen
+    issueId: "6f8b7c45fcb5eecb2b792674902223be"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960923_114_220_1
+    issued: 1996-09-23
+    page: 18
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 850
+    referee: Rune Tollefsen
+    refereeClub: Jarl
+    events:
+      - { minute: 89, type: goal, team: away, player: Tom Erik Sørum }
+      - { type: yellow_card, team: home, player: Arnt Vidar Fiskerstrand }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Bjarne Austrheim, Roy Magne Sunde, Erik Birkevold, Ola Engvik, Erling Ytterland, Pål Stadsnes, Kristian Klausen, Johnny Vattøy]
+        substitutes:
+          - { player: Rune Sunde, minute: 83, replaced: Brian Strømsholm }
+          - { player: Arnt Vidar Fiskerstrand, minute: 78, replaced: Erik Birkevold }
+          - { player: Tor Oddvar Torve, minute: 54, replaced: Johnny Vattøy }
+    note: Ingressen sier «I går». Laget til Byåsen står ikke.
+  - matchId: 1996-09-28-nardo-fk-aalesunds-fk
+    issueId: "d20a5523e189e2bba2302fa909f22ee0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19960930_114_226_1
+    issued: 1996-09-30
+    page: 19
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lerkendal stadion
+    referee: Bjørn Hansen
+    refereeClub: Lyn
+    events:
+      - { type: yellow_card, team: home, player: Geir Kojen }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Brian Strømsholm, Bjarne Austrheim, Roy Magne Sunde, Erik Birkevold, Ola Engvik, Erling Ytterland, Pål Stadsnes, Johnny Vattøy, Kristian Klausen]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 71, replaced: Erik Birkevold }
+    note: >-
+      Ingressen sier «lørdag». Pausestillingen står ikke, men følger av 0-0. Tilskuertallet står
+      ikke. Laget til Nardo står ikke.

@@ -1,0 +1,105 @@
+id: 1988-08-21-alvdal-aalesunds-fk
+date: 1988-08-21
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: alvdal
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+neutralVenue: false
+attendance: 822
+referee: Kåre Erlandsen
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Morten Kristiansen
+  - minute: 40
+    type: goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 50
+    type: goal
+    team: away
+    player: Einar Arne Roth
+  - minute: 72
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Petter Hagen
+  - minute: 77
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 78
+    type: substitution
+    team: away
+    player: Jarle Ødegård
+    playerOff: Sture Fladmark
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Axel Martinussen
+      - Eivind Syversen
+      - Per Arne Aase
+      - Lars Johan Bjerknes
+      - Sture Fladmark
+      - Morten Kristiansen
+      - Petter Hagen
+      - Erling Ytterland
+      - Einar Arne Roth
+    subs:
+      - Flemming Dyrkorn
+      - Jarle Ødegård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/22182b0a02fcf5f6ad1a70765bd557b1?page=8
+    date: 1988-08-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8e703bb2b5c9a3a280ad659a18f8d249?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 20.8.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Alvdal–ÅFK i 2. divisjon avdeling B «Søndag» kl. 18.00, søndag 21. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22182b0a02fcf5f6ad1a70765bd557b1?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 22.8.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Alvdal–AaFK 0–4 kaller den «gårsdagens» kamp, søndag 21. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22182b0a02fcf5f6ad1a70765bd557b1?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-08-22, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

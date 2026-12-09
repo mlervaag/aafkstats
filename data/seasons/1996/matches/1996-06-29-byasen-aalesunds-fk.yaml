@@ -15,8 +15,58 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 2
+venueId: dalgard
 neutralVenue: false
-events: []
+attendance: 165
+referee: Tor Arne Fiskum
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 44
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 48
+    type: goal
+    team: home
+    player: Stig Ove Morkemo
+  - minute: 59
+    type: substitution
+    team: away
+    player: Tor Oddvar Torve
+    playerOff: Roy Magne Sunde
+  - minute: 65
+    type: goal
+    team: away
+    player: Bjarne Austrheim
+  - minute: 68
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 80
+    type: substitution
+    team: away
+    player: Remi Hanssen
+    playerOff: Christian Busæt
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Brian Strømsholm
+      - Bjarne Austrheim
+      - Roy Magne Sunde
+      - Erik Birkevold
+      - Arnt Vidar Fiskerstrand
+      - Pål Stadsnes
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Rune Sunde
+    subs:
+      - Remi Hanssen
+      - Tor Oddvar Torve
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7ec8e8365a2bd26a24f378cf2fb5e934?page=16
@@ -43,13 +93,20 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99060"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ec8e8365a2bd26a24f378cf2fb5e934?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1996-07-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ec8e8365a2bd26a24f378cf2fb5e934?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1996-07-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960701-7ec8e8365a2bd26a24f378cf2fb5e934
     page: "17"
@@ -59,4 +116,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 165
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99060"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

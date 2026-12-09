@@ -1,0 +1,83 @@
+id: 1988-07-17-stromsgodset-aalesunds-fk
+date: 1988-07-17
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1988
+  stage: regular_season
+home:
+  clubId: stromsgodset
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: marienlyst-stadion
+neutralVenue: false
+attendance: 1720
+referee: Arild Haugstad
+events:
+  - minute: 61
+    type: goal
+    team: away
+    player: Morten Kristiansen
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Axel Martinussen
+      - Eivind Syversen
+      - Tore Brogstad
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Sture Fladmark
+      - Petter Hagen
+      - Einar Arne Roth
+      - Erling Ytterland
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/594590045b32abb4c71e31fc45597f01?page=8
+    date: 1988-07-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f5dd422160f26df6810465a639e8c61?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - kickoff
+    note: Lest i faksimile av Sunnmørsposten lørdag 16.7.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampprogrammet fører Strømsgodset–ÅFK i 2. divisjon avdeling B «Søndag» kl. 16.00, søndag 17. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/594590045b32abb4c71e31fc45597f01?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 18.7.1988 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Strømsgodset–AaFK 0–1 sier at kampen ble spilt «i går», søndag 17. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/594590045b32abb4c71e31fc45597f01?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1988-07-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: kuventrae-stadion
 neutralVenue: false
 attendance: 245
 referee: Rune Tollefsen
@@ -83,6 +84,12 @@ providers:
       - referee
       - events
       - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1992-07-13, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f9daade9efeaf822d6b2a37b0ae41a8?page=12
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1992-07-13, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19920713-8f9daade9efeaf822d6b2a37b0ae41a8

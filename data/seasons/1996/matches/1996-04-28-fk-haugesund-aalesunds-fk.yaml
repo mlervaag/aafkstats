@@ -15,8 +15,56 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
-events: []
+attendance: 2439
+referee: Terje Berentsen
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Kjell Sture Jensen
+  - minute: 32
+    type: substitution
+    team: away
+    player: Tor Oddvar Torve
+    playerOff: Brian Strømsholm
+  - minute: 47
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 66
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Dag Petter Breivik
+  - minute: 72
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 79
+    type: substitution
+    team: away
+    player: Erik Birkevold
+    playerOff: Christian Busæt
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Bjarne Austrheim
+      - Brian Strømsholm
+      - Pål Stadsnes
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Ola Engvik
+      - Dag Petter Breivik
+      - Rune Sunde
+      - Kristian Klausen
+    subs:
+      - Erik Birkevold
+      - Tor Oddvar Torve
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1783c21c9b8ea856c6eb7d4985fdfa76?page=16
@@ -42,13 +90,16 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99002"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1783c21c9b8ea856c6eb7d4985fdfa76?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1996-04-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19960429-1783c21c9b8ea856c6eb7d4985fdfa76
     page: "17"
@@ -57,3 +108,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99002"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
