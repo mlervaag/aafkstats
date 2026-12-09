@@ -1,0 +1,97 @@
+id: 1964-07-25-aalesunds-fk-arstad-il
+date: 1964-07-25
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: arstad-il
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Asbjørn Talsethagen
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: John Johnsen
+lineups:
+  home:
+    starters:
+      - Sigurd Tafjord
+      - Kjell Dypvik
+      - Oddmund Pedersen
+      - Harald Johansen
+      - Johan Pedersen
+      - Einar With
+      - Arnfinn Michaelsen
+      - Arne Finsnes
+      - Oskar Pedersen
+      - John Johnsen
+      - Gunnar Stakkeng
+    subs: []
+  away:
+    starters:
+      - Svein Solberg
+      - Jan Martens Meyer
+      - Olav Andersen
+      - Nils Eide
+      - Knut Kaalaas
+      - Per Helge Woldseth
+      - Arild Clausen
+      - Steinar Knudsen
+      - Erling Madsen
+      - Rolf Simonsen
+      - Cato Ellingsen jr.
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ae026d1112000e57f2e1f5326febdf79?page=2
+    date: 1964-07-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae026d1112000e57f2e1f5326febdf79?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 27.7.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 1–0 over Årstad på Aksla stadion, og at laget spilte 4–2–4 «lørdag», 25. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae026d1112000e57f2e1f5326febdf79?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-07-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Årstad 1—0» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
