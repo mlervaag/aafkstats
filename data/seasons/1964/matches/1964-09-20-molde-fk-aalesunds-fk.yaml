@@ -1,0 +1,112 @@
+id: 1964-09-20-molde-fk-aalesunds-fk
+date: 1964-09-20
+dateConfidence: exact
+status: played
+competition:
+  id: traeff-jubileumsturnering
+  season: 1964
+  stage: final
+home:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/43737205b77ad2f2a75f1d284628188b?page=5
+    date: 1964-09-21
+  - publisher: Romsdals Budstikke
+    url: https://www.nb.no/items/00955b2d9938a77ec2b57f5293296654?page=1
+    date: 1964-09-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/43737205b77ad2f2a75f1d284628188b?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 21.9.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant finalen 2–1 over Molde blant «gårsdagens kamper», søndag 20. september. Molde ledet 1–0 før ÅFK snudde kampen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00955b2d9938a77ec2b57f5293296654?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Romsdals Budstikke mandag 21.9.1964 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–1 over MFK i finalen, som ble spilt søndag. Banen i Molde er ikke nevnt ved navn. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/43737205b77ad2f2a75f1d284628188b?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-09-21, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00955b2d9938a77ec2b57f5293296654?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Romsdals Budstikke 1964-09-21, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Molde* 1—0» under turneringene, merket som bortekamp. Resultatet er ikke ført herfra, se konfliktene.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 21.9.1964 s. 6: ÅFK vant finalen 2–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Romsdals Budstikke 21.9.1964 s. 2: ÅFK vant 2–1, Molde scoret etter tre minutter."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 16: «ÅFK—Molde* 1—0»."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: "Romsdals Budstikke avgjør: avisa har eget referat med målscorerne og er enig med Sunnmørsposten om 2–1."
+    locked: false
+  - field: away.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 21.9.1964 s. 6.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Romsdals Budstikke 21.9.1964 s. 2.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 16.
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: "Romsdals Budstikke avgjør: avisa har eget referat med målscorerne og er enig med Sunnmørsposten om 2–1."
+    locked: false
+tags: []
+aliases: {}
+manual: []

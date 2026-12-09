@@ -10,6 +10,8 @@
 # Kampene er seks seriekamper fra 3. divisjon Møre 1964 som manglet i arkivet eller sto på
 # feil dato (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»). Ti privatkamper og
 # to NM-kamper er lest fordi medlemsbladet for 1965 (s. 16) fører dem uten dato.
+# Fire kamper fra jubileumsturneringene til Træff (september) og Stranda (oktober) er lest
+# av samme grunn. Romsdals Budstikke og Sunnmøre Arbeideravis har målscorerne for dem.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1964.yaml
@@ -385,3 +387,59 @@ readings:
     note: >-
       Laguttaket har «Harald Johansen», men referatet nevner Bror Johansen i forsvaret. Laguttaket
       står som avisa trykker det. Oskar Pedersen la opp målet. Ingen tilskuertall.
+  - matchId: 1964-09-19-traeff-aalesunds-fk
+    issueId: "43737205b77ad2f2a75f1d284628188b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640921_82_220_1
+    issued: 1964-09-21
+    page: 6
+    printed: { home: 0, away: 1 }
+    events:
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ikke målscoreren.
+    note: >-
+      Træffs jubileumsturnering i Molde, kampene over 2 × 35 minutter. Romsdals Budstikke samme dag
+      har målscoreren. Ingen pause, bane, dommer eller tilskuertall.
+  - matchId: 1964-09-20-molde-fk-aalesunds-fk
+    issueId: "43737205b77ad2f2a75f1d284628188b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640921_82_220_1
+    issued: 1964-09-21
+    page: 6
+    printed: { home: 1, away: 2 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ikke målscorerne. Molde ledet 1–0, og ÅFK scoret begge målene etterpå.
+    note: >-
+      Finalen i Træffs jubileumsturnering. Medlemsbladet for 1965 fører 1–0, se konfliktene i kampfila.
+      Ingen pause, bane, dommer eller tilskuertall.
+  - matchId: 1964-10-17-aalesunds-fk-velledalen-ringen
+    issueId: "88086e5577f1c8dafc731378f04ac295"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641019_82_244_1
+    issued: 1964-10-19
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { type: goal, team: home, player: Torbjørn Aarø }
+    note: >-
+      Åpningskampen i Strandas jubileumsturnering på Ringstadmoa stadion, som arkivet ikke har. Målet
+      kom i 2. omgang, så det sto 0–0 ved pause. Ingen dommer eller tilskuertall.
+  - matchId: 1964-10-18-stranda-aalesunds-fk
+    issueId: "88086e5577f1c8dafc731378f04ac295"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641019_82_244_1
+    issued: 1964-10-19
+    page: 6
+    printed: { home: 1, away: 5 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet nevner ikke målscorerne.
+    note: >-
+      Finalen i Strandas jubileumsturnering på Ringstadmoa stadion. Ingressen har 5–1, men lenger ned
+      står «5—2», se konfliktene i kampfila. Publikumsrekord for Stranda i år, uten tall. Ingen pause
+      eller dommer.

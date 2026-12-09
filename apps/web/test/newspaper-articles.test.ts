@@ -62,9 +62,10 @@ describe("Avisartikler i webarkivet", () => {
     // Fire NM-kamper fra 1930–1931 kom til med hvert sitt kampreferat.
     // Tre privatkamper fra juli 1964 kom til med hvert sitt kampreferat. AaFK–Stabæk og
     // AaFK–Skeid 1971 kom til med referatene i Arbeiderbladet, og Stabæk-kampen også med
-    // referatet i Asker og Bærums Budstikke.
-    expect(articles).toHaveLength(1523);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1327);
+    // referatet i Asker og Bærums Budstikke. Fire turneringskamper fra 1964 kom til med to
+    // referater hver: Sunnmørsposten og Romsdals Budstikke eller Sunnmøre Arbeideravis.
+    expect(articles).toHaveLength(1531);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1331);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
@@ -72,12 +73,13 @@ describe("Avisartikler i webarkivet", () => {
     // Fredrikstad og Moss 1976–1997. Bergens Arbeiderblad, Hamar Arbeiderblad og Namdal Arbeiderblad
     // har én boks hver, fra AaFK–Varegg 1982, AaFK–Ham-Kam 1990 og Namsos–AaFK 1986. De sju
     // siste har referater fra seriekampene 1968–1971, der Sunnmørsposten mangler dagen eller
-    // minuttene, eller der referatet viser et avvik.
+    // minuttene, eller der referatet viser et avvik. Romsdals Budstikke og Sunnmøre Arbeideravis
+    // har egne referater fra turneringskampene i 1964, der Sunnmørsposten ikke nevner målscorerne.
     const publishers = [
       "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
       "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
       "Arbeiderbladet", "Oppland Arbeiderblad", "Indre Akershus Blad", "Asker og Bærums Budstikke", "Drammens Tidende",
-      "Glåmdalen", "Nationen", "Romsdalsposten",
+      "Glåmdalen", "Nationen", "Romsdalsposten", "Romsdals Budstikke", "Sunnmøre Arbeideravis",
     ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
