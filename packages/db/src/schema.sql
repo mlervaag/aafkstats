@@ -1127,6 +1127,9 @@ SELECT
   m.id                                    AS match_id,
   m.match_date                            AS date,
   m.season,
+  -- Plassen i kampfilas liste. Mål uten minutt står i kildens rekkefølge, så det er
+  -- denne og ikke minuttet som ordner hendelsene i en slik kamp.
+  CAST(e.key AS INTEGER)                  AS event_index,
   json_extract(e.value, '$.minute')       AS minute,
   json_extract(e.value, '$.stoppage')     AS stoppage,
   json_extract(e.value, '$.type')         AS event_type,

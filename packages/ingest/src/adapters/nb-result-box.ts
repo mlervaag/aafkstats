@@ -1,4 +1,4 @@
-import type { MatchEvent } from "@aafkstats/schema";
+import type { MatchEvent, TimedMatchEvent } from "@aafkstats/schema";
 import { sameNameWrittenDifferently } from "../enrich.js";
 
 /**
@@ -49,7 +49,7 @@ export interface ResultBox {
   /** Banen, når boksen navngir den foran tilskuertallet («Kråmyra: 6098 tilsk.»). */
   venue?: string;
   referee?: string;
-  goals: MatchEvent[];
+  goals: TimedMatchEvent[];
   /** Forhold som gjør at boksen ikke skal brukes. */
   issues: string[];
   /** Ting et menneske kan ville se på. */

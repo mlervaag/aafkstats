@@ -32,8 +32,11 @@ describe("Avisartikler i webarkivet", () => {
     // og fire privatkamper fra 1960. Tre kamper der Sunnmørsposten ikke har boksen, er lest i
     // Bergens Arbeiderblad, Tidens Krav og Hamar Arbeiderblad. Lesingen av 1991 lenket ni
     // referater som manglet, fire av dem til kamper som ikke hadde noe referat fra før.
-    expect(articles).toHaveLength(1134);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1061);
+    // Faksimilen av Sunnmørsposten 1997 ga tretten referater til, og åtte av kampene hadde
+    // ingen artikkel fra før. Namsos–AaFK 1986 fikk referatet da kampen ble flyttet fra
+    // 24. mai til 13. august, der Sunnmørsposten har boksen.
+    expect(articles).toHaveLength(1148);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1070);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

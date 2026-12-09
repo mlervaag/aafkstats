@@ -1,4 +1,4 @@
-import type { MatchEvent } from "@aafkstats/schema";
+import type { TimedMatchEvent } from "@aafkstats/schema";
 import { fetchJson } from "../http.js";
 import { fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
 import type {
@@ -450,8 +450,8 @@ function add<K extends "attendance" | "referee">(match: SourceMatch, key: K, val
   match.fields.push(key);
 }
 
-export function readEvents(detail: RawMatchDetails): MatchEvent[] {
-  const events: MatchEvent[] = [];
+export function readEvents(detail: RawMatchDetails): TimedMatchEvent[] {
+  const events: TimedMatchEvent[] = [];
   for (const raw of detail.content?.matchFacts?.events?.events ?? []) {
     if (raw.isPenaltyShootoutEvent) continue;
     const clock = parseMinute(raw.time, raw.overloadTime);
