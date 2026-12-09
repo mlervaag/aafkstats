@@ -10,13 +10,43 @@ competition:
 home:
   clubId: brattvag
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 200
+referee: Øyvind Kringstad
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Roger Grytten
+  - minute: 34
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 48
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 50
+    type: goal
+    team: home
+    player: Michael Vadseth
+  - minute: 104
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 116
+    type: penalty_goal
+    team: away
+    player: Terje Halvorsen
+  - minute: 118
+    type: goal
+    team: away
+    player: Dag Petter Breivik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2e44c66c764c23920ee050f114262298?page=19
@@ -40,16 +70,23 @@ providers:
     fields:
       - externalReports
       - attendance
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1994-cup-1994-05-04-brattvag-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2e44c66c764c23920ee050f114262298?page=19
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1994-05-05, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1994
     page: "23"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
     note: Senior NM-resultat kontrollert mot original årsrapport.
   - sourceId: sunnmorsposten-19940505-2e44c66c764c23920ee050f114262298
     page: "20"
@@ -57,4 +94,9 @@ sources:
       - externalReports
       - attendance
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 200
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1994-cup-1994-05-04-brattvag-aalesunds-fk
+manual: []

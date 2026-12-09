@@ -10,14 +10,26 @@ competition:
 home:
   clubId: byasen
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Thorbjørn Aass
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Jørn Stave
+  - minute: 34
+    type: goal
+    team: home
+    player: Arve Svorkmo
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9c147b64556d8d8df7080f5c580ee6ec?page=16
+    date: 1994-05-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +43,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9c147b64556d8d8df7080f5c580ee6ec?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-05-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

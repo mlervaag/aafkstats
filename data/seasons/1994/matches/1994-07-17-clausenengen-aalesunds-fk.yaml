@@ -10,14 +10,48 @@ competition:
 home:
   clubId: clausenengen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 7
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: atlanten
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 200
+referee: Stig Rune Krokdal
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 19
+    type: goal
+    team: away
+    player: Arnt Vidar Fiskerstrand
+  - minute: 55
+    type: penalty_goal
+    team: away
+    player: Bjarte Skuseth
+  - minute: 60
+    type: goal
+    team: away
+    player: Jan Ove Lange
+  - minute: 65
+    type: goal
+    team: away
+    player: Kristian Klausen
+  - minute: 66
+    type: goal
+    team: away
+    player: Dag Petter Breivik
+  - minute: 75
+    type: goal
+    team: away
+    player: Kristian Klausen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a4738e3be08ad691d66776288cf046b3?page=14
+    date: 1994-07-18
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -31,6 +65,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4738e3be08ad691d66776288cf046b3?page=14
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1994-07-18, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
