@@ -15,8 +15,42 @@ away:
   clubId: strindheim
   score: 1
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 950
+referee: Terje Hauge
+events:
+  - minute: 24
+    type: substitution
+    team: home
+    player: Bjørn Brungot
+    playerOff: Ingolf Røren
+  - minute: 80
+    type: goal
+    team: away
+    player: Odd Inge Olsen
+  - minute: 80
+    type: substitution
+    team: home
+    player: Flemming Dyrkorn
+    playerOff: Frank Austdal
+lineups:
+  home:
+    starters:
+      - André Ulla
+      - Erik Fosse
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Christian Busæt
+      - Dag Petter Breivik
+      - Frank Austdal
+      - Bjarte Skuseth
+      - Ingolf Røren
+      - Einar Arne Roth
+      - Kristian Klausen
+    subs:
+      - Flemming Dyrkorn
+      - Bjørn Brungot
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3aa28b02c29bb14227f19a83b07d6d8c?page=18
@@ -45,13 +79,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases:
-  fotball-no: "99018"
-manual: []
-note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3aa28b02c29bb14227f19a83b07d6d8c?page=18
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1992-05-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19920521-3aa28b02c29bb14227f19a83b07d6d8c
     page: "19"
@@ -63,6 +97,10 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 950
-referee: Terje Hauge
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99018"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.
