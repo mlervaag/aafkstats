@@ -10,14 +10,47 @@ competition:
 home:
   clubId: odds-ballklubb
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+referee: Børre Kristensen
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Ole Halvor Kolstad
+  - minute: 24
+    type: goal
+    team: away
+    player: Bjørn Tore Hansen
+  - minute: 75
+    type: substitution
+    team: away
+    player: John Arne Riise
+    playerOff: Dag Petter Breivik
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Roy Magne Sunde
+      - Glenn Hartmann
+      - Kristian Klausen
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Kenneth Ove Sunde
+      - Dag Petter Breivik
+      - Bjørn Tore Hansen
+    subs:
+      - John Arne Riise
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b29b58e2f39ba73a1ff534f0845ec18c?page=17
+    date: 1997-05-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1997/First.html
@@ -31,6 +64,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b29b58e2f39ba73a1ff534f0845ec18c?page=17
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1997-05-20, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

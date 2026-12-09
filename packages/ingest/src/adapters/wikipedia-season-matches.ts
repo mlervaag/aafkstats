@@ -1,4 +1,4 @@
-import type { MatchEvent } from "@aafkstats/schema";
+import type { MatchEvent, TimedMatchEvent } from "@aafkstats/schema";
 
 /**
  * Kampene i en sesongartikkel på italiensk Wikipedia.
@@ -39,7 +39,7 @@ export interface WikipediaSeasonMatch {
   venue?: string;
   attendance?: number;
   referee?: string;
-  goals: MatchEvent[];
+  goals: TimedMatchEvent[];
   issues: string[];
   /** Målscorere kilden bare oppgir med etternavn. */
   shortNames: string[];
@@ -146,7 +146,7 @@ function readGoals(field: string, team: "home" | "away", match: WikipediaSeasonM
         const marker = (args[i + 1] ?? "").toLowerCase();
         const type: MatchEvent["type"] = marker.startsWith("rig") ? "penalty_goal" : marker.startsWith("aut") ? "own_goal" : "goal";
         if (marker !== "" && type === "goal") { match.issues.push(`ukjent merke «${marker}» i «{{${template}}}»`); continue; }
-        const event: MatchEvent = { minute: Number(minute[1]), type, team, player: name };
+        const event: TimedMatchEvent = { minute: Number(minute[1]), type, team, player: name };
         if (minute[2] !== undefined) event.stoppage = Number(minute[2]);
         match.goals.push(event);
       }

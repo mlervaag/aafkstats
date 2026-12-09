@@ -10,14 +10,92 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: hodd
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1490
+referee: Per Ivar Staberg
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Bjørn Tore Hansen
+  - minute: 13
+    type: goal
+    team: home
+    player: Bjørn Tore Hansen
+  - minute: 53
+    type: goal
+    team: away
+    player: André Nevstad
+  - minute: 54
+    type: goal
+    team: home
+    player: Bjørn Tore Hansen
+  - minute: 57
+    type: own_goal
+    team: home
+    player: Trond Helgesen
+  - minute: 74
+    type: own_goal
+    team: away
+    player: Brian Strømsholm
+  - minute: 75
+    type: substitution
+    team: home
+    player: Roy Magne Sunde
+    playerOff: Dag Petter Breivik
+  - minute: 83
+    type: substitution
+    team: home
+    player: Christian Busæt
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 88
+    type: substitution
+    team: away
+    player: Per Otto Ringstad
+    playerOff: Trond Helgesen
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Johnny Vattøy
+      - Herman Ekeberg
+      - Brian Strømsholm
+      - Petter Hagen
+      - Dag Petter Breivik
+      - Arnt Vidar Fiskerstrand
+      - Glenn Hartmann
+      - Pål Stadsnes
+      - Erling Ytterland
+      - Bjørn Tore Hansen
+    subs:
+      - Roy Magne Sunde
+      - Christian Busæt
+  away:
+    starters:
+      - Trond Hjelle
+      - Trond Helgesen
+      - Even Blakstad
+      - Sindre Eid
+      - Lee Hughes
+      - Tor Arild Haddal
+      - André Nevstad
+      - Jan Egil Tryggestad
+      - Tarje Nordstrand Jacobsen
+      - Stein Holsvik
+      - Harald Aasland Riise
+    subs:
+      - Per Otto Ringstad
+      - Frode Tømmerbakk
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=16
+    date: 1997-04-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1997/First.html
@@ -35,14 +113,28 @@ providers:
     url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=0
     retrievedAt: 2026-08-24
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/506a119e961d9ae3179ac82fceff64c9?page=16
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1997-04-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19970421-506a119e961d9ae3179ac82fceff64c9
+    page: "1"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1997-first-1997-04-20-aalesunds-fk-hodd
 manual: []
-sources:
-  - sourceId: sunnmorsposten-19970421-506a119e961d9ae3179ac82fceff64c9
-    page: "1"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

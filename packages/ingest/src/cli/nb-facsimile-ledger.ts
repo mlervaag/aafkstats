@@ -1,7 +1,7 @@
 import { readFile, rename, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
-import { facsimileReadings } from "@aafkstats/schema";
+import { facsimileReadings, GOAL_EVENT_TYPES } from "@aafkstats/schema";
 import { crossValidate, loadArchive, repoRoot } from "@aafkstats/schema/load";
 import { parseArchiveYaml } from "@aafkstats/schema/yaml";
 import { assertMayPublish } from "../policy.js";
@@ -113,14 +113,14 @@ for (const reading of ledger.readings) {
   if (reading.attendanceApprox !== undefined) {
     report.remarks.push(`${reading.matchId}: omtrent ${reading.attendanceApprox} tilskuere, ikke ført som tilskuertall`);
   }
-  if (!goalsHaveMinutes(reading)) {
-    report.remarks.push(`${reading.matchId}: et mål mangler minutt, så hendelsene er ikke ført`);
+  if (!reading.eventsWithheld && !goalsHaveMinutes(reading)) {
+    report.remarks.push(`${reading.matchId}: mål uten minutt, så målene står i lesingens rekkefølge og ikke sortert på minutt`);
   }
   if (reading.eventsWithheld) {
     report.remarks.push(`${reading.matchId}: mål og kort er holdt tilbake (${reading.eventsWithheld})`);
   }
   for (const remark of readingRemarks(reading, ledger.names)) report.remarks.push(`${reading.matchId}: ${remark}`);
-  const unplacedCards = reading.events.filter((event) => event.minute === undefined).length;
+  const unplacedCards = reading.events.filter((event) => event.minute === undefined && !GOAL_EVENT_TYPES.has(event.type)).length;
   if (plan) {
     const page = reading.page;
     plan.note = `Lest i faksimile av ${ledger.newspaper} ${reading.issued}, side ${page}, ${ledger.openAccess ? accessPhrase(true) : "med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket"}. `
@@ -135,13 +135,13 @@ for (const reading of ledger.readings) {
     checkedByHuman: ledger.checkedByHuman,
   }));
 
-  const shown = facts.events?.map((event) => `${event.minute}${event.stoppage ? `+${event.stoppage}` : ""}${event.type === "own_goal" ? " selvmål" : event.type === "penalty_goal" ? " str." : event.type === "red_card" ? " rødt" : ""} ${event.player ?? ""}`.trim());
+  const shown = facts.events?.map((event) => `${event.minute ?? "–"}${event.stoppage ? `+${event.stoppage}` : ""}${event.type === "own_goal" ? " selvmål" : event.type === "penalty_goal" ? " str." : event.type === "red_card" ? " rødt" : ""} ${event.player ?? ""}`.trim());
   console.log(
     `  ${reading.matchId} ← ${reading.issued} s. ${reading.page}: ${reading.printed.home}-${reading.printed.away}`
     + ` (${reading.halfTime ? `${reading.halfTime.home}-${reading.halfTime.away}` : "?"})`
     + ` · ${reading.attendance ?? (reading.attendanceApprox ? `ca. ${reading.attendanceApprox}` : "?")} tilskuere`
     + ` · dommer ${reading.referee ?? "?"} · ${shown?.join(", ") || "ingen mål"}`
-    + (unplacedCards > 0 ? ` · ${unplacedCards} hendelser uten minutt` : "")
+    + (unplacedCards > 0 ? ` · ${unplacedCards} kort uten minutt` : "")
     + (reading.lineups.length > 0 ? ` · laguttak ${reading.lineups.map((lineup) => `${lineup.team} ${lineup.starters.length}+${lineup.substitutes.length}`).join(", ")}` : "")
     + ` → ${fieldsAdded.join(", ") || "ingenting nytt"}`,
   );

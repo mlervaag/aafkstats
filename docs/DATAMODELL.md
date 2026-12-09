@@ -236,10 +236,21 @@ motstander hører hjemme i arkivet med `confidence: probable`, ikke utenfor det.
 | Felt | Type | Merknad |
 |---|---|---|
 | `home.clubId`, `away.clubId` | slug | **Påkrevd.** Nøyaktig én av dem må være `aalesunds-fk`. |
-| `home.score`, `away.score` | heltall eller `null` | Sluttresultat, inkludert ekstraomganger. |
+| `home.score`, `away.score` | heltall eller `null` | Stillingen etter ordinær tid. Målene i ekstraomgangene står i `extraTime`. |
 | `home.halfTimeScore`, `away.halfTimeScore` | heltall eller `null` | Pauseresultat. |
-| `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene. |
+| `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene, i tillegg til `score`. |
 | `penaltyShootout.home`, `penaltyShootout.away` | heltall | Straffesparkkonkurranse. Forutsetter uavgjort etter ordinær tid og eventuell ekstraomgang. |
+
+Sluttresultatet er `score` + `extraTime`. Det er summen `toAafkPerspective()` gir som
+`aafk_score` og `opponent_score`, og den straffesparkkonkurransen kontrolleres mot. En cupkamp
+som sto 3–3 etter 90 minutter og endte 5–3, føres altså med 3–3 i `score` og 2–0 i
+`extraTime`, ikke med 5–3 i begge.
+
+Noen kilder, som RSSSF, oppgir bare sluttresultatet. Da føres sluttresultatet i `score` og
+0–0 i `extraTime`, og `note` sier at fordelingen mellom ordinær tid og ekstraomganger er
+ukjent. Summen er riktig, og kampen er merket som avgjort etter ekstraomganger. Gir en annen
+kilde stillingen etter 90 minutter eller målminuttene, rettes fordelingen med unntak og en
+konflikt mot kilden som bare hadde sluttresultatet.
 
 ### Ramme
 
@@ -272,6 +283,22 @@ events:
 
 `type` er én av `goal`, `own_goal`, `penalty_goal`, `missed_penalty`, `yellow_card`,
 `second_yellow_card`, `red_card`, `substitution`, `var_decision`.
+
+Et mål kan stå uten `minute`. Eldre referater gir ofte bare målscorerne («Mål: Hansen 2,
+Olsen»), og en målscorer uten minutt er bedre enn ingen. Da står målene i den rekkefølgen
+de falt, og lista sorteres ikke på minutt; `match_events` har `event_index` for
+rekkefølgen. Kort, bytter og andre hendelser må ha minutt, og `stoppage` forutsetter et
+minutt.
+
+```yaml
+events:
+  - type: goal
+    team: home
+    player: Per Hansen
+  - type: goal
+    team: away
+    player: Ola Olsen
+```
 
 ### Lagoppstilling og statistikk
 
