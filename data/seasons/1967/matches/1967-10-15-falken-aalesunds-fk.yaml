@@ -9,17 +9,25 @@ competition:
 home:
   clubId: falken
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 85
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/019a6c0b38ec8a065e7cac91b9474715?page=5
     date: 1967-10-14
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/62708b1195e68d7f23490d81abc5fccc?page=5
+    date: 1967-10-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1967/Third.html
@@ -35,7 +43,7 @@ providers:
   - providerId: sunnmore-fotballkrets
     url: https://www.fotball.no/globalassets/krets/sunnmore/om-kretsen/arsrapporter/arsrapport-1967.pdf
     retrievedAt: 2026-08-15
-    fields: &a1
+    fields:
       - competition
       - home.clubId
       - away.clubId
@@ -46,18 +54,33 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62708b1195e68d7f23490d81abc5fccc?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1967-10-16, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1967
+    page: "5"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+  - sourceId: sunnmorsposten-19671014-019a6c0b38ec8a065e7cac91b9474715
+    page: "6"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1967-third-1967-10-15-falken-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1967
-    page: "5"
-    fields: *a1
-  - sourceId: sunnmorsposten-19671014-019a6c0b38ec8a065e7cac91b9474715
-    page: "6"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

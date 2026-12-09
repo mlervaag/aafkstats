@@ -1,0 +1,70 @@
+id: 1969-08-10-aalesunds-fk-hamarkameratene
+date: 1969-08-10
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1969
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: hamarkameratene
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Bjørn Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a69f6568713b2d1d98980b90e9380305?page=2
+    date: 1969-08-11
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/09da9dfb68a443d8c00b637b71095fde?page=10
+    date: 1969-08-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a69f6568713b2d1d98980b90e9380305?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 11.8.1969 s. 2 og 3 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla omtaler ÅFKs innsats «i går», søndag 10. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f3994f6a5f099b055f2af7d104247ba?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 11.8.1969 s. 2 har Ålesund–H.kam. 0–1 i tipperaden, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a69f6568713b2d1d98980b90e9380305?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1969-08-11, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/09da9dfb68a443d8c00b637b71095fde?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1969-08-11, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

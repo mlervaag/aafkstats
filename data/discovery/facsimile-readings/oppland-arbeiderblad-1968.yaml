@@ -1,0 +1,56 @@
+# Lesinger fra faksimilen av Oppland Arbeiderblad, Aalesunds bortekamper mot Raufoss og
+# Gjøvik/Lyn i 2. divisjon avdeling B 1968. Bare fakta fra referatene. Ingen avistekst,
+# ingen bilder.
+#
+# Sunnmørspostens referater fra Raufoss og Gjøvik sier ikke dagen. Oppland Arbeiderblad
+# hadde egne referater dagen etter, med «i går». Lest fra faksimilen og OCR-teksten,
+# som er åpen. Begge referatene har en målrekke som skiller seg fra Sunnmørspostens, så
+# mål og kort holdes tilbake; Sunnmørsposten er lest først og føres.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/oppland-arbeiderblad-1968.yaml
+contract: nb-facsimile-readings@1
+newspaper: Oppland Arbeiderblad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Utgave og side står
+  ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1968-08-11-raufoss-il-aalesunds-fk
+    issueId: "c9d0669301e7a38751f765378e2cfa38"
+    urn: URN:NBN:no-nb_digavis_opplandarbeiderblad_null_null_19680812_45_184_1
+    issued: 1968-08-12
+    page: 12
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    referee: Arne Eilertsen
+    refereeClub: Sparta
+    events:
+      - { minute: 1, type: goal, team: away, player: Skotte }
+      - { minute: 19, type: goal, team: away, player: Rødland }
+      - { minute: 53, printedMinute: "8 min. av 2. omgang", type: goal, team: away, player: Skotte }
+    eventsWithheld: To av minuttene skiller seg med ett minutt fra Sunnmørspostens referat, som har 18 og 54.
+    note: Ingen laguttak og ikke tilskuertall. Raufoss Blad 13.8.1968 s. 2 har også eget referat.
+  - matchId: 1968-09-29-gjovik-lyn-aalesunds-fk
+    issueId: "628cc096341a52eec6a4f904185b6570"
+    urn: URN:NBN:no-nb_digavis_opplandarbeiderblad_null_null_19680930_45_226_1
+    issued: 1968-09-30
+    page: 12
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    attendanceApprox: 1000
+    referee: Per W. Hansen
+    events:
+      - { minute: 10, type: goal, team: away, player: Fylling }
+      - { minute: 31, type: goal, team: home, player: Terje Rostad }
+      - { type: goal, team: away, player: Rødland }
+      - { type: goal, team: away, player: Engvik }
+      - { minute: 80, printedMinute: "10 min. igjen", type: goal, team: home, player: Jensen }
+    eventsWithheld: Avisa gir ÅFKs mål til 1–0 og 2–1 til Fylling og Rødland. Sunnmørsposten gir begge til Per Skotte.
+    note: Dagen står på s. 9. Ingen laguttak.

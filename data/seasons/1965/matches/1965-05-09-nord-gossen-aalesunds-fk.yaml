@@ -15,7 +15,38 @@ away:
   score: 8
   halfTimeScore: 5
 neutralVenue: false
-events: []
+referee: Asbjørn Talsethagen
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Pedersen
+  - minute: 11
+    type: goal
+    team: away
+    player: Pedersen
+  - minute: 16
+    type: goal
+    team: away
+    player: Odd Inge Jansen
+  - minute: 22
+    type: goal
+    team: away
+    player: Jon Johnsen
+  - minute: 43
+    type: own_goal
+    team: away
+  - minute: 63
+    type: goal
+    team: away
+    player: Odd Inge Jansen
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+  - minute: 86
+    type: goal
+    team: away
+    player: Arnfinn Gjerde
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/472a9e4a4d5747dc716acf740255bd44?page=5
@@ -34,11 +65,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 10.5.1965 s. 6 av en assistent 8. desember 2026. Referatet omtaler «3. divisjonskampen på Aukra søndag», altså 9. mai, på Sør-Gossen-banen, og overskriften sier at Ålesund vant 8–0 etter 5–0 ved pause. Avisa oppgir «et par hundre tilskuere». Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/472a9e4a4d5747dc716acf740255bd44?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1965-05-10, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -48,3 +81,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–Nord-Gossen 8–0 som bortekamp i 3. divisjon avd. Møre, som andre kamp i rekken.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

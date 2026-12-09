@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: null
+venueId: voldslokka
 neutralVenue: false
 attendance: 435
 referee: Stig Rune Krokdal
@@ -78,6 +79,12 @@ providers:
       - events
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-06-18, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ed3f4b81126a5ab8709bf0a6d65fda9?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-06-18, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable

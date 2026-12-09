@@ -15,10 +15,14 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
+referee: Lars Storjord
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8f2a53d73c1314f858dec79c5818520d?page=5
+    date: 1973-06-04
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/60be69fea7d5d7616f281003460c24b0?page=6
     date: 1973-06-04
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +30,13 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/60be69fea7d5d7616f281003460c24b0?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1973-06-04, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
     page: "4"
@@ -52,3 +58,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

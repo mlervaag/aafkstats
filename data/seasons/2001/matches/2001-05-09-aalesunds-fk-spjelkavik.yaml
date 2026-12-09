@@ -19,7 +19,51 @@ venueId: kramyra-stadion
 neutralVenue: false
 attendance: 300
 referee: Svein Inge Wiken
-events: []
+events:
+  - minute: 18
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - type: penalty_goal
+    team: home
+    player: Frode Fagermo
+  - minute: 60
+    type: goal
+    team: home
+    player: Amund Skiri
+  - minute: 68
+    type: goal
+    team: home
+    player: Paulo dos Santos
+  - minute: 85
+    type: goal
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 45
+    type: substitution
+    team: home
+    player: Hans Jørgen Andersen
+    playerOff: Nils Ottar Sandø
+  - minute: 58
+    type: substitution
+    team: away
+    player: Erik Drabløs Pettersen
+    playerOff: Yngve Steffensen
+  - minute: 59
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Bjørn Erik Melland
+  - minute: 70
+    type: substitution
+    team: home
+    player: Bjørnar Hoel
+    playerOff: Frank Mathiesen
+  - minute: 70
+    type: substitution
+    team: away
+    player: Bjørn Erik Jørgensen
+    playerOff: Geir Anders Kirkholm
 lineups:
   home:
     starters:
@@ -83,6 +127,12 @@ providers:
       - lineups.home
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2001-05-10, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0276844e711bd81fec3958bb597e1632?page=22
+    retrievedAt: 2026-12-07
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 2001-05-10, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2001

@@ -15,7 +15,26 @@ away:
   score: 4
   halfTimeScore: null
 neutralVenue: false
-events: []
+referee: Nils Henriksen
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Jarle Kleive
+  - minute: 30
+    type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - minute: 41
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - type: goal
+    team: home
+    player: Jan Fuglset
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/297b4a12c2cba6ef8c813afae742d45a?page=9
@@ -32,11 +51,13 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 30.8.1965 s. 10 av en assistent 8. desember 2026. Referatet sier at det ble en helsvart dag for Molde i seriekampen mot Aalesund «i Molde søndag ettermiddag», altså 29. august. Avisa oppgir «vel 1500» tilskuere. Resultatspalten på samme side fører Molde–Aalesund 1–4. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/297b4a12c2cba6ef8c813afae742d45a?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1965-08-30, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -46,3 +67,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–Molde 4–1 som bortekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

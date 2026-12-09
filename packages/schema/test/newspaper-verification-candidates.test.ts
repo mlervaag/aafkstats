@@ -67,8 +67,8 @@ describe("generator for avisverifisering", () => {
     const raw = parse(readFileSync(queueFile, "utf8")) as unknown;
     const generation = generateNewspaperVerificationCases(raw);
     // Tre utkast gjaldt kamper som fikk kamp-ID i kildekoblingen for 1930–1931.
-    expect(generation.cases).toHaveLength(217);
-    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(23);
+    expect(generation.cases).toHaveLength(215);
+    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(21);
     expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(194);
     for (const id of [
       "nb-avis-1946-23-e5805ff7ec",
@@ -78,8 +78,8 @@ describe("generator for avisverifisering", () => {
     ]) {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
-    expect(generation.skipped).toHaveLength(77);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(30);
+    expect(generation.skipped).toHaveLength(79);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(32);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });

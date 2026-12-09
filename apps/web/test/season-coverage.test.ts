@@ -112,10 +112,10 @@ describe("hele sesongen, ikke bare serien", () => {
     expect(coverage.status).toBe("complete");
   });
 
-  // 1954 og senere 1951 fikk seriekamper fra Tidens Krav i 2026. 1968 har fortsatt ingen, fordi
-  // avisa ikke gir spilledagen for noen av dem (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md).
+  // 1954 og senere 1951 fikk seriekamper fra Tidens Krav i 2026, og 1968 fra Sunnmørsposten.
+  // 1947 har ni kamper, men ingen sesongfil, så det er ingen serie å måle dem mot.
   it("svarer unknown, ikke partial, for et år uten seriesesong i arkivet", () => {
-    const coverage = loadSeasonCoverage(1968)!;
+    const coverage = loadSeasonCoverage(1947)!;
     expect(coverage.status).toBe("unknown");
     expect(coverage.blocker).toBe("no_league_season");
   });

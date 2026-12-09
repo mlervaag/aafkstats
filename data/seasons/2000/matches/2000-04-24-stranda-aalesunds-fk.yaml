@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: stranda-stadion
 neutralVenue: false
 attendance: 694
 referee: Per Ivar Staberg
@@ -51,6 +52,12 @@ providers:
       - referee
       - events
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2000-04-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d904ab161045dffd1ec9af9df8727cb0?page=16
+    retrievedAt: 2026-12-07
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-04-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

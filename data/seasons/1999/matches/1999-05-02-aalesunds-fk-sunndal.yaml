@@ -17,6 +17,8 @@ away:
   halfTimeScore: 1
 venueId: kramyra-stadion
 neutralVenue: false
+attendance: 590
+referee: Stig Gule
 events: []
 lineups:
   away:
@@ -40,6 +42,9 @@ externalReports:
     date: 1999-05-03
   - publisher: Tidens Krav
     url: https://www.nb.no/items/d263f61ad89b1eca8a9df3e7bf9e3abe?page=14
+    date: 1999-05-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=20
     date: 1999-05-03
 providers:
   - providerId: fotball-no
@@ -70,6 +75,14 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Tidens Krav 1999-05-03, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=20
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1999-05-03, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990503-a42bb829256e2dcd2cdba7e5b3a50c5f
     page: "23"

@@ -9,20 +9,40 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: valerenga
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+events:
+  - minute: 49
+    type: goal
+    team: home
+    player: Svein Rødland
+  - minute: 62
+    type: penalty_goal
+    team: home
+    player: Per Skotte
+  - type: goal
+    team: home
+    player: Per Skotte
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/ef10a8b71f72b42d2670cfcc3811b3be?page=1
+    date: 1972-06-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef10a8b71f72b42d2670cfcc3811b3be?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1972-06-13, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"
@@ -38,4 +58,9 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 2) fører kampen mot Vålerengen hjemme med 3–0 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 2) fører kampen mot Vålerengen hjemme med 3–0 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -15,7 +15,19 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Anderson
+events:
+  - minute: 30
+    type: goal
+    team: home
+    player: Torgeir Ness
+  - type: goal
+    team: away
+    player: Stakkeng
+  - minute: 75
+    type: goal
+    team: away
+    player: Steinar Nedregård
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/56c0208a3b65d66866eca5b42c37c8af?page=5
@@ -34,11 +46,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 21.6.1965 s. 6 av en assistent 8. desember 2026. Referatet sier at Åndalsnes I.F. møtte Ålesund FK til 3. divisjonskamp «på Åndalsnes i går», søndag 20. juni, og at Ålesund avgjorde etter 1–1 ved pause. Overskriften sier at Ålesund vant 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/56c0208a3b65d66866eca5b42c37c8af?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1965-06-21, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -48,3 +62,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–Åndalsnes 2–1 som bortekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -10,12 +10,13 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sk-brann
   score: 14
-  halfTimeScore: null
+  halfTimeScore: 6
 neutralVenue: false
+referee: Fredr. Hansen
 events: []
 externalReports:
   - publisher: Søndmørsposten
@@ -39,14 +40,29 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3d6b8fc047e7a6c781962ff1d274bff3?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Søndmørsposten 1917-08-27, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: nff-arbok-1917
-    page: "68–69"
-    fields: [home.clubId, away.clubId, home.score, away.score, competition.round]
+    page: 68–69
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
     note: Manuelt lest fra «Norgesmesterskapskampene 1917».
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "34"
-    fields: [away.clubId, competition.round]
+    fields:
+      - away.clubId
+      - competition.round
     note: Jubileumsskriftet omtaler Brann som motstander i andre runde.
   - sourceId: sunnmorsposten-19170827-3d6b8fc047e7a6c781962ff1d274bff3
     page: "4"

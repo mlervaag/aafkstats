@@ -9,16 +9,32 @@ competition:
 home:
   clubId: steinkjer
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Finn Roy Vådal
+  - type: penalty_goal
+    team: home
+    player: Finn Roy Vådal
+  - type: own_goal
+    team: home
+  - minute: 57
+    type: goal
+    team: home
+    player: Finn Roy Vådal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/59afb070ebc147db97a8c2bfa6b9e387?page=7
+    date: 1975-05-09
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/10ae0ee77fb472653ec941a3363016d4?page=6
     date: 1975-05-09
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +42,15 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/10ae0ee77fb472653ec941a3363016d4?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1975-05-09, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
@@ -52,3 +72,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

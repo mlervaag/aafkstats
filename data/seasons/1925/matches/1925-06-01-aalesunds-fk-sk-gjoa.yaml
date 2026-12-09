@@ -9,18 +9,33 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: sk-gjoa
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Strømsheim
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Jørgen Hollevik
+  - type: goal
+    team: home
+    player: Jørgen Hollevik
+  - minute: 43
+    type: goal
+    team: home
+    player: Johannessen
+  - type: goal
+    team: home
+    player: Jørgen Hollevik
 externalReports:
   - publisher: Sunnmørsposten
     title: 2nen pinsedag. Aales. Fotballklub – Gjøa 4-0
-    date: 1925-06-03
     url: https://www.nb.no/items/3a18f58efa66ed6a4b13690a05c1ebd3?page=4
+    date: 1925-06-03
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/3a18f58efa66ed6a4b13690a05c1ebd3?page=4
@@ -33,6 +48,15 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3a18f58efa66ed6a4b13690a05c1ebd3?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Søndmørsposten 1925-06-03, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "109"

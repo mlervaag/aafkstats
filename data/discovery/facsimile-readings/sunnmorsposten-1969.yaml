@@ -1,0 +1,211 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1969.
+# Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Avisa hadde ingen faktaboks i 1969. Resultat, pause, bane, tilskuere, dommer og
+# målrekke er lest ut av selve referatet. Minuttet står bare når referatet sier det;
+# «etter 15 min.» i andre omgang føres som 60 med det trykte minuttet ved siden av.
+# Et mål uten minutt står her i rekkefølgen referatet gir, men føres ikke i kampfila.
+# Ingen av referatene har laguttak. Bytter og skader uten laguttak står i notatet.
+#
+# Referatene kaller Svein Rødland «Boble». Det går fram av referatet 29. september,
+# der begge navnene brukes om samme spiller, og målet han scoret på kallenavnet
+# 31. august føres derfor på Svein Rødland.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1969.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1969-05-04-hamarkameratene-aalesunds-fk
+    issueId: "46e4b99d6d8f7d16331a314b6f50ba02"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690505_87_102_1
+    issued: 1969-05-05
+    page: 2
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Sverre Nordhaug
+    events: []
+    note: Dommeren er oppgitt å være fra Eidsvoll, uten klubb. Banen er ikke navngitt, bare Hamar. Ingen laguttak og ikke tilskuertall.
+  - matchId: 1969-05-11-aalesunds-fk-orn
+    issueId: "91cfd5e345d829f8db7ec3283f8b7a56"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690512_87_108_1
+    issued: 1969-05-12
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 1200
+    referee: Bjørn Eriksen
+    refereeClub: Brage
+    events:
+      - { minute: 2, printedMinute: "ca. 1½ min.", type: goal, team: away, player: Arvid Pedersen }
+      - { minute: 30, printedMinute: "15 min. før pause", type: goal, team: away, player: Arvid Pedersen }
+      - { minute: 86, printedMinute: "4 min. før slutt", type: goal, team: home, player: Per Skotte }
+    note: Referatet fortsetter med bilder på s. 3. Ingen laguttak. Linjedommer var blant andre Godø.
+  - matchId: 1969-05-15-falken-aalesunds-fk
+    issueId: "ba6709bb2dc5dd0ab81f31ea07853c29"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690516_87_111_1
+    issued: 1969-05-16
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal stadion
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 19, type: goal, team: away, player: Per Skotte }
+      - { type: goal, team: away, player: Jan Refsnes }
+      - { minute: 62, printedMinute: "17 min. av 2. omg.", type: goal, team: away, player: Olav Rebbestad }
+    note: Refsnes-målet står uten minutt. Ingen laguttak og ikke tilskuertall. En Falken-spiller fikk en advarsel, som ikke er et kort.
+  - matchId: 1969-06-08-aurskog-aalesunds-fk
+    issueId: "4368cb2e91119c47e4ea2ec74701ec88"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690609_87_129_1
+    issued: 1969-06-09
+    page: 3
+    printed: { home: 1, away: 1 }
+    events:
+      - { minute: 30, type: goal, team: away, player: Olav Rebbestad }
+      - { minute: 50, printedMinute: "5 min. av 2. omg.", type: goal, team: home, player: Jan Solberg }
+    note: Keeper Paul Urke ble skadet ved utlikningen og byttet med Torgeir Aasen. Einar With gikk av ti minutter før slutt. Ingen laguttak, dommer eller tilskuertall.
+  - matchId: 1969-06-15-aalesunds-fk-frigg
+    issueId: "7b6c3c0c756481e74771a214df35999e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690616_87_135_1
+    issued: 1969-06-16
+    page: 3
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 2 }
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 23, type: penalty_goal, team: away, player: Per Pettersen }
+      - { minute: 24, printedMinute: "minuttet etter", type: goal, team: away, player: Kenneth Sandvold }
+      - { minute: 86, printedMinute: "4 min. før slutt", type: goal, team: away, player: Tor Kåre Frafjord }
+    note: Referatet fortsetter på s. 6. Torgeir Aasen avløste Paul Urke 5 min. ut i 2. omgang, og Dagfinn Fredriksen kom inn for Steinar Nedregård midtveis i 2. omgang. Ingen laguttak eller tilskuertall.
+  - matchId: 1969-06-21-raufoss-il-aalesunds-fk
+    issueId: "288d857e1d835b077f8a98194c6416cb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690623_87_141_1
+    issued: 1969-06-23
+    page: 2
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Rolf Hennum Andersen
+    refereeClub: Skeid
+    events:
+      - { type: goal, team: away, player: Per Skotte }
+      - { type: goal, team: home, player: Johnny Bekkelien }
+    note: Begge målene kom i 2. omgang, uten minutt. Referatet sier ikke dagen. Ingen laguttak eller tilskuertall.
+  - matchId: 1969-08-10-aalesunds-fk-hamarkameratene
+    issueId: "a69f6568713b2d1d98980b90e9380305"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690811_87_183_1
+    issued: 1969-08-11
+    page: 3
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1500
+    events:
+      - { minute: 20, type: goal, team: away, player: Bjørn Hansen }
+    note: Dommeren er bare nevnt med etternavnet Brandtzæg og føres ikke. Linjedommere var Bjarne Hoff og Åsmund Godø. Ingen laguttak.
+  - matchId: 1969-08-17-orn-aalesunds-fk
+    issueId: "68950f46fb826e44925a19de0ec0e579"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690818_87_189_1
+    issued: 1969-08-18
+    page: 2
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 933
+    referee: Sverre Halvorsen
+    events:
+      - { minute: 56, printedMinute: "11. min. av 2. omg.", type: goal, team: away, player: Olav Rebbestad }
+      - { minute: 57, printedMinute: "12. min. av 2. omg.", type: goal, team: away, player: Svein Rødland }
+    note: Tilskuertallet gjelder betalende. Banen er ikke navngitt, bare Horten. Ingen laguttak.
+  - matchId: 1969-08-31-aalesunds-fk-falken
+    issueId: "170158d11d6fb5e29b1f9a19cdb0346f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690901_87_201_1
+    issued: 1969-09-01
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 750
+    referee: Per Weiseth
+    refereeClub: Nordlandet
+    events:
+      - { minute: 6, printedMinute: "knapt 6 min.", type: goal, team: home, player: Per Skotte }
+      - { minute: 12, printedMinute: "ikke fullt 12 min.", type: own_goal, team: away, player: Steinar Nedregård }
+      - { minute: 88, printedMinute: "2 min. før slutt", type: goal, team: home, player: Svein Rødland }
+    note: Vinnermålet står på kallenavnet til Svein Rødland. Jan Refsnes ble byttet ut med Torgersen det siste kvarteret. Ingen laguttak.
+  - matchId: 1969-09-07-aalesunds-fk-aurskog
+    issueId: "08233e0206d2569f08d68f718a3a9e57"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690908_87_207_1
+    issued: 1969-09-08
+    page: 2
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 60, printedMinute: "15 min. av 2. omg.", type: goal, team: home, player: Per Skotte }
+      - { minute: 83, printedMinute: "7 min. før slutt", type: goal, team: home, player: Svein Rødland }
+    note: Referatet er uklart om hvem av Skotte og Rødland som scoret 2–0. NTB i Glåmdalen 8.9 s. 7 sier Svein Rødland. Linjedommere var Hoff og Godø. Ingen laguttak eller tilskuertall.
+  - matchId: 1969-09-14-stabaek-aalesunds-fk
+    issueId: "f7b2181da99e98e9316531a400634519"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690915_87_213_1
+    issued: 1969-09-15
+    page: 2
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nadderud stadion
+    attendance: 600
+    referee: Odd Andersen
+    refereeClub: FFK
+    events:
+      - { type: missed_penalty, team: away, player: Per Skotte }
+      - { minute: 37, type: goal, team: home, player: Svein Lauvsnes }
+      - { minute: 45, printedMinute: "på overtid", type: goal, team: home, player: Tom Schelvan }
+      - { type: goal, team: away, player: Odd Arne Engvik }
+      - { type: goal, team: home, player: Svein Lauvsnes }
+      - { type: goal, team: home, player: Jan Krogstad }
+      - { type: goal, team: home, player: Tom Schelvan }
+    note: Straffesparket ble reddet av Morten Strand etter en knapp halvtime. Anton Huus ble skadet tidlig og byttet med Tor Torgersen. Målene etter pause står uten minutt. Ingen laguttak.
+  - matchId: 1969-09-28-aalesunds-fk-raufoss-il
+    issueId: "566e34e1a77a53834b0489d22a81217b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690929_87_225_1
+    issued: 1969-09-29
+    page: 3
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    attendance: 1000
+    events:
+      - { minute: 13, type: goal, team: home, player: Per Skotte }
+      - { minute: 15, printedMinute: "1½ min. seinere", type: goal, team: away, player: Terje Skaugerud }
+      - { minute: 19, type: goal, team: home, player: Per Skotte }
+      - { minute: 27, type: goal, team: home, player: Per Skotte }
+      - { minute: 29, printedMinute: "2 min. seinere", type: goal, team: home, player: Svein Rødland }
+      - { minute: 55, printedMinute: "10 min. av 2. omg.", type: goal, team: home, player: Svein Rødland }
+      - { minute: 62, printedMinute: "17 min. av 2. omg.", type: goal, team: home, player: Svein Rødland }
+    note: Kampen startet tre kvarter forsinket. Einar With måtte gå av, og Tynes kom inn, uten minutt. Ingen dommer eller laguttak.
+  - matchId: 1969-10-05-frigg-aalesunds-fk
+    issueId: "d4c79a4d1c6defff54add236c52d5484"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19691006_87_231_1
+    issued: 1969-10-06
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Bislett stadion
+    attendance: 916
+    referee: Arne Eilertsen
+    refereeClub: Sparta
+    events:
+      - { minute: 40, type: goal, team: away, player: Svein Rødland }
+      - { minute: 60, printedMinute: "15 min. av 2. omg.", type: goal, team: away, player: Svein Rødland }
+      - { type: goal, team: away, player: Olav Rebbestad }
+    note: Rebbestad-målet til 3–0 står uten minutt. Ingen laguttak.

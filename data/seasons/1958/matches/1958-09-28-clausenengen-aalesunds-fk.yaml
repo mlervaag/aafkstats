@@ -1,0 +1,71 @@
+id: 1958-09-28-clausenengen-aalesunds-fk
+date: 1958-09-28
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+home:
+  clubId: clausenengen
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+neutralVenue: false
+referee: Karl Kristiansen
+events:
+  - type: goal
+    team: away
+    player: Mindor Sunde
+  - minute: 34
+    type: goal
+    team: home
+    player: Jan Gimnes
+  - minute: 43
+    type: goal
+    team: away
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d1550a5335b59f3f66d4c2eb514200b8?page=1
+    date: 1958-09-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d1550a5335b59f3f66d4c2eb514200b8?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 29.9.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 2–1 i landsdelsseriekampen mot Clausenengen «i Kristiansund i går», søndag 28. september. Banen er ikke nevnt. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d1550a5335b59f3f66d4c2eb514200b8?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-09-29, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 14) fører «ÅFK—Clausenengen 2—1» blant høstkampene, uten stjernen som merker bortekamp. Sunnmørsposten sier at kampen ble spilt i Kristiansund.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

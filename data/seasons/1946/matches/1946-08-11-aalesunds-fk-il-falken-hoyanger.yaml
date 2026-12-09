@@ -15,12 +15,16 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
+referee: Rolf Naess
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1946-08-12 s. 2
-    date: 1946-08-12
     url: https://www.nb.no/items/dfb43e3d1a08e151a41e9d144093a731?page=1
+    date: 1946-08-12
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/848839dbdab30567084aaf68d09cb804?page=1
+    date: 1946-08-12
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/dfb43e3d1a08e151a41e9d144093a731?page=1
@@ -33,8 +37,16 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/848839dbdab30567084aaf68d09cb804?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1946-08-12, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19460812-dfb43e3d1a08e151a41e9d144093a731
     page: "2"
     fields:

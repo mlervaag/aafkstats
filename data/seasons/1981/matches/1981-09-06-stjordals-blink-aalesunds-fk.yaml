@@ -1,0 +1,63 @@
+id: 1981-09-06-stjordals-blink-aalesunds-fk
+date: 1981-09-06
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1981
+  stage: regular_season
+home:
+  clubId: stjordals-blink
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: overlands-minde
+neutralVenue: false
+referee: Knut M. Gravbrøt
+events:
+  - minute: 39
+    type: goal
+    team: away
+    player: Eivind Syversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/365d3a81d8682bd17df2a4c7f4b7ef59?page=6
+    date: 1981-09-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/365d3a81d8682bd17df2a4c7f4b7ef59?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 7.9.1981 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Stjørdals/Blink–AaFK 0–1 bekrefter at kampen ble spilt, men nevner ikke dagen. Den er fra Stjørdalens Blad 8.9.1981. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b4d9f48cb99bb37f61e1ae6672534a17?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Lest i faksimile av Stjørdalens Blad tirsdag 8.9.1981 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Stjørdals/Blink–AaFK 0–1 sier at kampen ble spilt «søndag», søndag 6. september. Bare dagen er ført fra denne avisa. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/365d3a81d8682bd17df2a4c7f4b7ef59?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1981-09-07, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

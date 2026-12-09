@@ -19,10 +19,14 @@ extraTime:
   home: 0
   away: 0
 neutralVenue: false
+attendance: 732
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e6f17e09ddbc2f2c3983b7367528dd47?page=5
+    date: 1976-07-26
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/aef719f6b15837cae47b0130fec86a71?page=9
     date: 1976-07-26
 providers:
   - providerId: rsssf
@@ -43,6 +47,13 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aef719f6b15837cae47b0130fec86a71?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1976-07-26, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1976
     page: "12"

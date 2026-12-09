@@ -1,0 +1,299 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1981.
+# Bare fakta fra referatene og faktaboksene. Ingen avistekst, ingen bilder.
+#
+# Seriekampene i 3. divisjon avdeling E: mange referater har ingen faktaboks, eller bare
+# resultat, pause, bane, tilskuere og mål. Minutt, dommer og tilskuere er da lest i
+# referatteksten. Lagene står sjelden, og innbyttere står uten minutt, så de føres ikke.
+# Datoen står i kampfila med dagordet fra referatet. Der referatet ikke nevner dagen, er den
+# fra omtalen av runden i samme utgave eller fra lokalavisa til motstanderen, og den står da
+# som egen kilde i kampfila.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1981.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Referatet fra Brekken skriver «John Kåre», referatene fra Bryn og Fram «Jon Kåre».
+  John Kåre Storås: Jon Kåre Storås
+readings:
+  - matchId: 1981-05-03-bryn-aalesunds-fk
+    issueId: "a7f1063a3758825067139cadd3f41bfe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810504_99_100_1
+    issued: 1981-05-04
+    page: 10
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Per Bjørn Aspehaug
+    refereeClub: Frei
+    events:
+      - { minute: 61, type: goal, team: away, player: Jon Kåre Storås }
+      - { type: yellow_card, team: home, player: Jim Farstad }
+    note: Boksen har ikke bane eller lag. SMP skriver ca. 300 tilskuere, Romsdals Budstikke 800, så tallet er ikke ført. RB skriver dommeren Per Bjørn Asphaug og banen Bryn stadion.
+  - matchId: 1981-05-06-aalesunds-fk-fram-skatval
+    issueId: "049072f673f570604aef2ed80cf8acc4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810507_99_103_1
+    issued: 1981-05-07
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 700
+    referee: Arild Ødegård
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 50, type: goal, team: away, player: Snorre Guldbrandsen }
+      - { minute: 51, type: goal, team: home, player: Harald Thorsen }
+    note: Boksen har ikke lag eller dommer; dommeren står i referatet. Tilskuertallet står som vel 700. AaFK byttet inn Kavli for Fosse og Hatlø for Syversen, uten minutt. Kampen ble utsatt fra seriestarten.
+  - matchId: 1981-05-16-roros-aalesunds-fk
+    issueId: "b924173627ebfa729c3935cc59b63fa2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810518_99_112_1
+    issued: 1981-05-18
+    page: 8
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    referee: Per Kjelsli
+    refereeClub: Heimdal
+    events:
+      - { type: goal, team: away, player: Harald Thorsen }
+      - { type: goal, team: away, player: Harald Thorsen }
+    note: Referatet har ingen faktaboks. Begge målene kom i første kvarter, så pausestillingen er 0–2, men minuttene er ikke entydige. Tilskuertallet står som 8–900 og er ikke ført. Pause, bane og lag står ikke.
+  - matchId: 1981-05-31-aalesunds-fk-stjordals-blink
+    issueId: "b52e783d53238e9f628aca92a23a50cc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810601_99_123_1
+    issued: 1981-06-01
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    referee: Kjell Aal
+    refereeClub: Sunndal
+    events:
+      - { minute: 26, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 60, type: goal, team: away, player: Tor Welde }
+      - { minute: 76, type: goal, team: home, player: Harald Thorsen }
+    note: Referatet har ingen faktaboks. Minuttene står i teksten, og pausestillingen følger av dem. Skuggen kom inn for Kavli i pausen. Bane, tilskuere og lag står ikke.
+  - matchId: 1981-06-06-brekken-aalesunds-fk
+    issueId: "7b6a5e3cd81562f9f3087d59ec9bccab"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810609_99_129_1
+    issued: 1981-06-09
+    page: 8
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 3 }
+    attendance: 700
+    referee: Sigmund Husby
+    refereeClub: Stjørdals/Blink
+    events:
+      - { minute: 14, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 37, type: goal, team: away, player: John Helge Aam }
+      - { minute: 42, type: goal, team: away, player: John Helge Aam }
+      - { minute: 73, type: goal, team: away, player: John Kåre Storås }
+      - { minute: 88, type: goal, team: away, player: John Helge Aam }
+      - { type: yellow_card, team: away, player: Torgeir Skauvik }
+    note: Referatet har ingen faktaboks; minutter, dommer og tilskuere står i teksten. Roger Holand kom inn for Stan Williams og Henrik Hoff inn i 2. omgang, uten minutt. Arbeidets Rett skriver John Helge Åen og Harald Thoresen. Bane og lag står ikke.
+  - matchId: 1981-06-14-aalesunds-fk-namsos
+    issueId: "be45557b3d522cb77a74a5d677d00069"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810615_99_134_1
+    issued: 1981-06-15
+    page: 11
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    referee: Einar Halle
+    events:
+      - { type: goal, team: away, player: Lasse Tyldum }
+      - { type: goal, team: home, player: Harald Thorsen }
+      - { type: goal, team: home, player: Roger Holand }
+    note: Ingen faktaboks. Referatet gir 1–1 fem minutter før pause og 2–1 ti minutter før slutt, men et annet avsnitt sier 85 minutter, så minuttene er ikke ført. Tilskuere 7–800 er ikke ført. Holand kom inn for Storås i 2. omgang, uten minutt.
+  - matchId: 1981-06-21-strindheim-aalesunds-fk
+    issueId: "f6bec804df6b1fff74d2620bca8f5a3b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810622_99_140_1
+    issued: 1981-06-22
+    page: 8
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Lerkendal
+    referee: Viglund Rimolsrønning
+    refereeClub: Melhus
+    events:
+      - { minute: 42, type: penalty_goal, team: home, player: Arve Aspaas }
+      - { minute: 77, type: goal, team: home, player: Hans Ivar Myran }
+    note: Boksen har ikke lag eller tilskuere. Innbytterne Holand for Storås og Sørnes for Syversen er ikke ført fordi boksen ikke har laget. Boksen skriver Jan Kåre Storås.
+  - matchId: 1981-06-27-aalesunds-fk-skarbovik
+    issueId: "06db98878e6e109e13df9d79a0443175"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810629_99_146_1
+    issued: 1981-06-29
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra
+    attendanceApprox: 2200
+    referee: Per Berge
+    refereeClub: Goma
+    events:
+      - { minute: 14, type: goal, team: away, player: Frank Austdal }
+      - { minute: 26, type: goal, team: home, player: Bjørn Andersen }
+      - { type: yellow_card, team: home, player: Bjørn Andersen }
+      - { type: yellow_card, team: away, player: Rolf Bolsø }
+      - { type: yellow_card, team: away, player: Bjørn Solvåg }
+    note: Boksen har ikke lag. Tilskuertallet står som ca. 2200.
+  - matchId: 1981-07-05-sverre-aalesunds-fk
+    issueId: "f21f89ab0bdc41ed4380719ffd190cfe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810706_99_152_1
+    issued: 1981-07-06
+    page: 8
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Elberg stadion
+    attendanceApprox: 400
+    referee: Bjørn Nilsen
+    refereeClub: Brekstad
+    events:
+      - { minute: 75, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { minute: 76, type: goal, team: home, player: Vidar Graadal }
+      - { minute: 78, type: goal, team: away, player: Odd-Egil Nøstdahl }
+      - { type: yellow_card, team: home, player: Erik W. Eriksen }
+    note: Boksen har ikke lag. Tilskuertallet står som ca. 400. Boksen skriver Odd-Egil Nøstdahl ved første mål og Odd Egil Nøstdahl ved det andre.
+  - matchId: 1981-08-02-fram-skatval-aalesunds-fk
+    issueId: "cf810262e78e5b91a5ece7606f2b6413"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810803_99_176_1
+    issued: 1981-08-03
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Øverlands Minde
+    attendanceApprox: 1000
+    events:
+      - { type: goal, team: away, player: Jon Kåre Storås }
+      - { type: goal, team: away, player: Harald Thorsen }
+    note: Ingen faktaboks. Storås scoret fire minutter før pause og Thorsen midtveis i 2. omgang, begge uten minuttall. Dommeren er ikke nevnt.
+  - matchId: 1981-08-08-aalesunds-fk-bryn
+    issueId: "ec61c449ce022cdbee55ab9817031203"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810810_99_182_1
+    issued: 1981-08-10
+    page: 7
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 1000
+    referee: Terje Nakken
+    refereeClub: Rival
+    events:
+      - { minute: 41, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 44, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { minute: 60, type: goal, team: home, player: Odd-Egil Nøstdahl }
+      - { type: yellow_card, team: away, player: Edgar Halås }
+    note: Boksen har ikke lag eller pausestilling; pausen følger av minuttene i boksen. Tilskuertallet står som ca. 1000.
+  - matchId: 1981-08-23-aalesunds-fk-roros
+    issueId: "8c2f0b08117445b4446627ec6024ba27"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810824_99_194_1
+    issued: 1981-08-24
+    page: 8
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 1000
+    referee: Fred Øie
+    refereeClub: Hessa
+    events:
+      - { type: yellow_card, team: away, player: Rolf Bjørgum }
+      - { type: yellow_card, team: away, player: Graham Franklin }
+      - { type: yellow_card, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: home, player: Bjarte Flem }
+    note: Boksen har ikke lag. Tilskuertallet står som ca. 1000.
+  - matchId: 1981-09-06-stjordals-blink-aalesunds-fk
+    issueId: "365d3a81d8682bd17df2a4c7f4b7ef59"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810907_99_206_1
+    issued: 1981-09-07
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Øverlands Minde
+    attendanceApprox: 800
+    referee: Knut M. Gravbrøt
+    refereeClub: Grong
+    events:
+      - { minute: 39, type: goal, team: away, player: Eivind Syversen }
+      - { type: yellow_card, team: away, player: Nils Skuggen }
+    note: Boksen fører lagene som Ålesund–Stjørdals-Blink 0–1, men kampen var på Øverlands Minde og AaFK vant. Boksen har ikke lag. Tilskuertallet står som ca. 800. Innbytterne Kjærstad for Storås og Hatlø for Thorsen er ikke ført.
+  - matchId: 1981-09-13-aalesunds-fk-brekken
+    issueId: "dbf782a5cf381c8d91a7d8e8e761ce60"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810914_99_212_1
+    issued: 1981-09-14
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 800
+    referee: Gunnar Aakernes
+    refereeClub: Blindheim
+    events:
+      - { minute: 45, type: penalty_goal, team: home, player: Harald Thorsen }
+    note: Boksen har ikke lag eller kort. Tilskuertallet står som vel 800.
+  - matchId: 1981-09-20-namsos-aalesunds-fk
+    issueId: "addafe8457e94fa2344de55cbaa297d6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810921_99_218_1
+    issued: 1981-09-21
+    page: 10
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    referee: Knut M. Gravbrøt
+    refereeClub: Grong
+    events:
+      - { type: missed_penalty, team: away, player: Harald Thorsen }
+      - { type: goal, team: away, player: Roger Holand }
+      - { minute: 67, type: goal, team: away, player: Stig Kavli }
+    note: Ingen faktaboks. Holand scoret etter fire minutters spill i 2. omgang, uten minuttall. Keeperen reddet Thorsens straffe like før pause, også det nye sparket. Referatet skriver dommeren Knut Gravbrøt. Bane og tilskuere står ikke.
+  - matchId: 1981-09-27-aalesunds-fk-strindheim
+    issueId: "1717a326849fe4a9656cd07257cc21c6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810928_99_224_1
+    issued: 1981-09-28
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    attendanceApprox: 1000
+    referee: Per Bjørn Aspehaug
+    refereeClub: Frei
+    events:
+      - { minute: 35, type: goal, team: away, player: Jøran Sørloth }
+      - { type: missed_penalty, team: home, player: Harald Thorsen }
+    note: Ingen faktaboks. Referatet sier at målet kom etter 35 minutter, og at Kvam reddet Thorsens straffe etter 12 minutter av 2. omgang. Tilskuertallet står som drøye tusen. Holand kom inn for Storås 20 minutter før slutt.
+  - matchId: 1981-10-03-skarbovik-aalesunds-fk
+    issueId: "81abd33230a291700c76f6014b6e9787"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19811005_99_230_1
+    issued: 1981-10-05
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: SIF stadion
+    attendance: 2145
+    referee: Per Berge
+    refereeClub: Goma
+    events:
+      - { minute: 72, type: goal, team: away, player: Harald Thorsen }
+      - { type: yellow_card, team: home, player: Jan Kåre Bjerknes }
+      - { type: yellow_card, team: home, player: Frank Austdal }
+      - { type: yellow_card, team: away, player: Elling Kjerstad }
+    note: Boksen har ikke lag. Tilskuertallet 2145 er oppgitt som betalende.
+  - matchId: 1981-10-11-aalesunds-fk-sverre
+    issueId: "7bd9ba8b83da57477243a7ded3af816f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19811012_99_236_1
+    issued: 1981-10-12
+    page: 7
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    attendance: 2500
+    referee: Jan Anders Olsen
+    refereeClub: Florø
+    events:
+      - { type: goal, team: home, player: Eivind Syversen }
+      - { type: goal, team: home, player: Harald Thorsen }
+      - { minute: 33, type: goal, team: home, player: Harald Thorsen }
+      - { type: goal, team: home, player: Harald Thorsen }
+    note: Ingen faktaboks. Referatet gir bare minuttet for 3–0, og 4–0 kom etter pause. Banen er ikke ført fordi referatet nevner Aksla og annonsen sa Kråmyra eller Aksla stadion. Midtgård avløste Bjarte Flem i mål mot slutten, uten minuttall.

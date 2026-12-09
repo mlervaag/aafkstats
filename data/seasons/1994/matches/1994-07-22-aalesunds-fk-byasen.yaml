@@ -1,5 +1,5 @@
-id: 1994-07-23-aalesunds-fk-byasen
-date: 1994-07-23
+id: 1994-07-22-aalesunds-fk-byasen
+date: 1994-07-22
 dateConfidence: exact
 status: played
 competition:
@@ -41,7 +41,6 @@ providers:
     url: http://www.rsssf.no/1994/Second5.html
     retrievedAt: 2026-12-06
     fields:
-      - date
       - status
       - competition
       - home.clubId
@@ -49,6 +48,7 @@ providers:
       - home.score
       - away.score
       - competition.round
+    note: Datoen 23. juli hos rsssf er dagen referatet sto i avisa. Kampen ble spilt fredag 22. juli, se konflikten om dato.
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/24d0f4aec755de99e9ac007132f4824c?page=18
     retrievedAt: 2026-12-09
@@ -60,11 +60,29 @@ providers:
       - referee
       - events
       - externalReports
+      - date
     note: Lest i faksimile av Sunnmørsposten 1994-07-23, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: date
+    values:
+      - value: "1994-07-23"
+        providerId: rsssf
+        payloadHash: sha256:387dda232e4c8239207f59d1965fe538f91975dc8f6d50aedcb5963cfafc9430
+        note: Datoen arkivet hadde, fra seriekampene i 2. divisjon avdeling 5 hos rsssf.
+      - value: "1994-07-22"
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten lørdag 23. juli 1994, side 19, lest i faksimile. Referatet kaller kampen «gårsdagens toppoppgjør», og mandagsavisa 25. juli har bare resultatet.
+    resolved: true
+    chosen: "1994-07-22"
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-09
+    reason: Referatet sto i lørdagsavisa 23. juli og sier at kampen gikk dagen før.
+    locked: false
 tags: []
 aliases:
   rsssf: 1994-second5-1994-07-23-aalesunds-fk-byasen
 manual: []
+note: Spilt fredag 22. juli, ikke 23. juli som hos rsssf. Referatet i Sunnmørsposten lørdag 23. juli kaller kampen «gårsdagens».

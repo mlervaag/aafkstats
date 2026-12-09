@@ -1,0 +1,88 @@
+id: 1968-06-16-aurskog-aalesunds-fk
+date: 1968-06-16
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1968
+  stage: regular_season
+home:
+  clubId: aurskog
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+referee: Rolf Henning Andersen
+events: []
+lineups:
+  away:
+    starters:
+      - Paul Urke
+      - Jarle Kleive
+      - Bjørn Jørgensen
+      - Svein Tøgersen
+      - Steinar Nedregård
+      - Einar With
+      - Odd Arne Engvik
+      - Olav Rebbestad
+      - Jan Refsnes
+      - Magne Fylling
+      - Leif Bugge Aarøe
+    subs:
+      - Svein Rødland
+      - Harald Aarøe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b3fdca4e056bad9111b69199028fa744?page=1
+    date: 1968-06-17
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/ff95e11058c95c222c82dcf676375123?page=13
+    date: 1968-06-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b3fdca4e056bad9111b69199028fa744?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 17.6.1968 s. 2 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ff95e11058c95c222c82dcf676375123?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Arbeiderbladet 17.6.1968 s. 14 har eget referat fra en medarbeider, datert Aurskog «søndag», med 2–1 til Aalesund. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a0812c6400c3450ebe8c4c34c1d70c8c?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 17.6.1968 s. 6 har Aurskog–Aalesund 1–2 i resultatspalten, og s. 12 har en kort notis, begge uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b3fdca4e056bad9111b69199028fa744?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1968-06-17, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ff95e11058c95c222c82dcf676375123?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1968-06-17, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

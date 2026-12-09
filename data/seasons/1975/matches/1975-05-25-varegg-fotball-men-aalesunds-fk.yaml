@@ -9,13 +9,23 @@ competition:
 home:
   clubId: varegg-fotball-men
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: krohnsminde
 neutralVenue: false
-events: []
+attendance: 1800
+events:
+  - minute: 40
+    type: penalty_goal
+    team: home
+    player: Rolf Hagen
+  - minute: 57
+    type: penalty_goal
+    team: away
+    player: Kallen Johannessen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/121b186029936c81e0ff9477161ce791?page=5
@@ -32,26 +42,16 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 26.5.1975 s. 6 av en assistent 8. desember 2026. En NTB-melding fra Bergen sier at Varegg og Aalesund delte poengene 1–1 «på Krohnsminde i 2. divisjonsoppgjøret søndag», altså 25. mai. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts:
-  - field: date
-    values:
-      - value: "1975-06-03"
-        providerId: nasjonalbiblioteket
-        note: Arkivets verdi, fra terminlisten i medlemsbladet 1975 s. 4 («3. juni»). Terminlisten sier når kampen var satt opp, ikke når den ble spilt.
-      - value: "1975-05-25"
-        providerId: nasjonalbiblioteket
-        note: "Tidens Krav 26.5.1975 s. 6, lest i faksimile: NTB-melding om 1–1 mellom Varegg og Aalesund «på Krohnsminde i 2. divisjonsoppgjøret søndag»."
-    resolved: true
-    chosen: "1975-05-25"
-    chosenProviderId: nasjonalbiblioteket
-    decision: independent_source
-    decidedAt: 2026-12-08
-    reason: Referatet dagen etter sier hvilken dag kampen ble spilt. Terminlisten sier bare hva som var planlagt, og kampen ble spilt ni dager før den datoen.
-    locked: false
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/121b186029936c81e0ff9477161ce791?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest i faksimile av Tidens Krav 1975-05-26, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
@@ -66,4 +66,24 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 7) fører kampen mot Varegg borte med 1–1 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 7) fører kampen mot Varegg borte med 1–1 sett fra AaFK.
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: 1975-06-03
+        providerId: nasjonalbiblioteket
+        note: Arkivets verdi, fra terminlisten i medlemsbladet 1975 s. 4 («3. juni»). Terminlisten sier når kampen var satt opp, ikke når den ble spilt.
+      - value: 1975-05-25
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 26.5.1975 s. 6, lest i faksimile: NTB-melding om 1–1 mellom Varegg og Aalesund «på Krohnsminde i 2. divisjonsoppgjøret søndag»."
+    resolved: true
+    chosen: 1975-05-25
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-08
+    reason: Referatet dagen etter sier hvilken dag kampen ble spilt. Terminlisten sier bare hva som var planlagt, og kampen ble spilt ni dager før den datoen.
+    locked: false
+tags: []
+aliases: {}
+manual: []

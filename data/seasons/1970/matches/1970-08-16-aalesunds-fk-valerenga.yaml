@@ -1,0 +1,80 @@
+id: 1970-08-16-aalesunds-fk-valerenga
+date: 1970-08-16
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1970
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: valerenga
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Einar Nervik
+events:
+  - minute: 35
+    type: missed_penalty
+    team: away
+    player: Harry Karlsen
+  - minute: 68
+    type: goal
+    team: away
+    player: Odd Syversen
+  - minute: 77
+    type: goal
+    team: home
+    player: Per Skotte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/80c4cdffa4a65e812471dce7dd33db84?page=2
+    date: 1970-08-17
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/774ecb19125c2ce5ebbe9d95e6d7a9c9?page=13
+    date: 1970-08-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/80c4cdffa4a65e812471dce7dd33db84?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 17.8.1970 s. 3 og 6 av en assistent 9. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra ÅFKs heimekamp omtaler «gårsdagens» tilskuere, søndag 16. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/774ecb19125c2ce5ebbe9d95e6d7a9c9?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 17.8.1970 s. 14 har eget referat som sier at Aalesund og VIF delte poengene på Aksla stadion «i går», og s. 10 har Aalesund–Vålerengen 1–1. Tidens Krav har ikke resultatet. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/80c4cdffa4a65e812471dce7dd33db84?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1970-08-17, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/774ecb19125c2ce5ebbe9d95e6d7a9c9?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1970-08-17, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

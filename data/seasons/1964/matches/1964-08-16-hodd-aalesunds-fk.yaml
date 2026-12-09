@@ -1,0 +1,109 @@
+id: 1964-08-16-hodd-aalesunds-fk
+date: 1964-08-16
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1964
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Kirkebø
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Magnar Vik
+  - minute: 31
+    type: goal
+    team: home
+    player: Bernt Myklebust
+  - minute: 43
+    type: own_goal
+    team: home
+    player: Oskar Pedersen
+  - minute: 62
+    type: goal
+    team: home
+    player: Jan Ulfstein
+lineups:
+  home:
+    starters:
+      - Magnulf Løseth
+      - Jostein Hasund
+      - Kjell Garnes
+      - Sindre Sundal
+      - Thor Meinseth
+      - John Gjerde
+      - Bernt Myklebust
+      - Hallbjørn Hasund
+      - Jan Ulfstein
+      - Kjetil Hasund
+      - Magnar Vik
+    subs: []
+  away:
+    starters:
+      - Tafjord
+      - Oskar Pedersen
+      - Oddmund Pedersen
+      - Einar With
+      - Johan Pedersen
+      - Bror Johansen
+      - Rødland
+      - Fladmark
+      - Arne Finsnes
+      - John Johnsen
+      - Gunnar Stakkeng
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0925b2cf7ad2c1c372b458582aaea9ae?page=2
+    date: 1964-08-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0925b2cf7ad2c1c372b458582aaea9ae?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 17.8.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Hødd vant 4–0 over ÅFK på Høddvoll «i går», søndag 16. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0925b2cf7ad2c1c372b458582aaea9ae?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-08-17, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Hødd* 0—4» blant seriekampene, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
