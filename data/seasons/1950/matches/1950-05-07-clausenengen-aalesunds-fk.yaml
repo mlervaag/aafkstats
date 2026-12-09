@@ -14,8 +14,16 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: idrettsplassen-kristiansund
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Børresen
+  - minute: 62
+    type: goal
+    team: away
+    player: Karsten Nedregård
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/00c942270d26eaac041125222e512d7e?page=2
@@ -34,11 +42,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 8.5.1950 s. 3 av en assistent 8. desember 2026. Referatet sier at CFK spilte uavgjort 1–1 mot Ålesund på idrettsplassen i Kristiansund «i går middag», søndag 7. mai. CFK tok ledelsen i første omgang, og Ålesund utlignet i 17. minutt av andre. Tilskuertallet er oppgitt omtrentlig og er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00c942270d26eaac041125222e512d7e?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Tidens Krav 1950-05-08, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-62fa
     page: "4"
@@ -56,3 +66,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1950 (s. 12) fører ÅFK–Clausenengen 1–1 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

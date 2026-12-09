@@ -15,6 +15,7 @@ away:
   score: 5
   halfTimeScore: 3
 neutralVenue: false
+referee: Rolf Naess
 events: []
 externalReports:
   - publisher: Tidens Krav
@@ -34,11 +35,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 30.5.1950 s. 6 av en assistent 8. desember 2026. Referatet sier at Ålesund slo Braatt 5–2 i fotballoppgjøret «1. pinsedag», søndag 28. mai, etter 3–1 ved pause. Tipperaden på s. 1 fører Braatt–Aalesund 2–5. Tabellen på s. 2 gir Ålesund 5–5–0, 21–13 og 15 poeng etter ti kamper, som sluttabellen i arkivet. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aec169584f9eb596a48233b5189e3556?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+    note: Lest i faksimile av Tidens Krav 1950-05-30, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-62fa
     page: "4"
@@ -56,3 +58,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1950 (s. 13) fører ÅFK–Braatt 5–2 som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

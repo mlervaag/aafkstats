@@ -14,10 +14,17 @@ away:
   clubId: molde-fk
   score: 1
   halfTimeScore: 1
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
 attendance: 1600
-events: []
+events:
+  - type: goal
+    team: away
+    player: Hemnes
+  - minute: 73
+    type: goal
+    team: home
+    player: Trygve Olsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/87b8b713565cf404cda4e3c4060a3993?page=1
@@ -38,11 +45,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 3.5.1954 s. 2 av en assistent 8. desember 2026. Referatet sier at Molde og Ålesund spilte uavgjort 1–1 på Aksla stadion «i går», søndag 2. mai, for 1600 tilskuere, og at Molde ledet 1–0 ved halvtid. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/87b8b713565cf404cda4e3c4060a3993?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1954-05-03, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -52,3 +60,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–Molde 1–1 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

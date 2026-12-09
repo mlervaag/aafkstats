@@ -9,13 +9,30 @@ competition:
 home:
   clubId: clausenengen
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Rolf Naess
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Bugge
+  - minute: 65
+    type: goal
+    team: home
+    player: Gimnæs
+  - minute: 70
+    type: goal
+    team: away
+    player: Bernt Sulebust
+  - minute: 72
+    type: goal
+    team: home
+    player: Gimnæs
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/bc6388bee78afcc8e1734ba7e71564f5?page=1
@@ -32,9 +49,18 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 11.8.1952 s. 2 av en assistent 8. desember 2026. Referatet sier at C.F.K. vant landsdelsseriekampen mot Ålesund 3–1 «i går», søndag 10. august. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc6388bee78afcc8e1734ba7e71564f5?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Tidens Krav 1952-08-11, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []
