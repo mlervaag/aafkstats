@@ -202,3 +202,78 @@ exceptions:
       NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
       Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
       flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+    id: 1977-06-21-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Sunnmørsposten 22.6.1977 s. 7 omtaler NM-kampen mot Rollon som «i kveld», og
+      referatet 23.6.1977 s. 8 sier at den ble spilt på Kråmyra «i går kveld», onsdag 22. juni.
+      Datoen er en del av ID-en, så kampen føres på nytt som 1977-06-22-aalesunds-fk-rollon med
+      alt annet uendret.
+    sources:
+      - sourceId: sunnmorsposten-19770622-0285dd33df575cee3de59d621eb2a09f
+        page: "7"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1977
+    path: seasons/year=1977/results/claimId=srcclaim-c31b621f74d6528cd0a4d6e98f27b8b7/matchId
+    change: mutate
+    reason: >
+      Påstanden om NM-kampen Aalesund–Rollon 1–0 peker på kampen 21. juni 1977, som får ny ID når
+      datoen rettes til 22. juni. Årsrapporten gir ingen dato selv.
+    sources:
+      - sourceId: sunnmorsposten-19770622-0285dd33df575cee3de59d621eb2a09f
+        page: "7"
+  - entity: match
+    id: 1979-08-06-aalesunds-fk-mo-il
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Sunnmørsposten mandag 6.8.1979 s. 6 sier at kampen mot Mo ble spilt «i går»,
+      søndag 5. august. Årsberetningen i medlemsbladet 1980 s. 3 har 6. august, som er utgavedagen
+      for referatet. Datoen er en del av ID-en, så kampen føres på nytt som
+      1979-08-05-aalesunds-fk-mo-il med alt annet uendret; medlemsbladet står fortsatt som kilde for
+      lag og resultat.
+    sources:
+      - sourceId: sunnmorsposten-19790806-1e33d3bcbaa235c312f0f415cb119ffc
+        page: "6"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1980-bec4
+    path: seasons/year=1979/results/claimId=srcclaim-39f298751c6b7cb116c5af4e6cbd0803/matchId
+    change: mutate
+    reason: >
+      Påstanden om AaFK–Mo IL 1–2 peker på kampen 6. august 1979, som får ny ID når datoen rettes
+      til 5. august. Påstandens egen dato (6. august) står uendret, slik medlemsbladet trykker den.
+    sources:
+      - sourceId: sunnmorsposten-19790806-1e33d3bcbaa235c312f0f415cb119ffc
+        page: "6"
+  - entity: match
+    id: 1979-04-19-valder-aalesunds-fk
+    path: externalReports
+    change: remove
+    reason: >
+      Lenken til Sunnmørsposten 17.4.1979 s. 6 er et OCR-treff fra før kampen ble spilt. Treffet
+      gjelder resultatlista «Valder–Aksla 0–3» fra påsken, ikke AaFK. Kampen selv står fortsatt med
+      årsberetningen i medlemsbladet 1980 som kilde.
+    sources:
+      - sourceId: sunnmorsposten-19790417-0412af79f28950750847b95b18347813
+        page: "6"
+  - entity: match
+    id: 1979-04-19-valder-aalesunds-fk
+    path: providers
+    change: remove
+    reason: >
+      Leverandørraden gjelder bare den feile lenken til Sunnmørsposten 17.4.1979, som gjelder
+      Valder–Aksla 0–3.
+    sources:
+      - sourceId: sunnmorsposten-19790417-0412af79f28950750847b95b18347813
+        page: "6"
+  - entity: match
+    id: 1979-04-19-valder-aalesunds-fk
+    path: sources/sunnmorsposten-19790417-0412af79f28950750847b95b18347813:6
+    change: remove
+    reason: >
+      Kildeoppføringen gjelder bare den feile lenken til Sunnmørsposten 17.4.1979 s. 6, en utgave fra
+      før kampen. Treffet der er Valder–Aksla 0–3.
+    sources:
+      - sourceId: sunnmorsposten-19790417-0412af79f28950750847b95b18347813
+        page: "6"
