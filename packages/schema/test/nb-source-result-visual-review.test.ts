@@ -495,6 +495,6 @@ describe("NB Source-Result Visual Review (1945-1984)", () => {
         // no matches directory
       }
     }
-    expect(totalMatches).toBe(2328);
+    expect(totalMatches).toBe(2329);
   });
 });

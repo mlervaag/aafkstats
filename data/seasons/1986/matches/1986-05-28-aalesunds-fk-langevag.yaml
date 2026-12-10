@@ -10,14 +10,32 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: langevag
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: guard-park
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 400
+referee: Einar Hellevik
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Sture Fladmark
+  - minute: 42
+    type: goal
+    team: away
+    player: Bjørn Seljeset
+  - minute: 80
+    type: goal
+    team: home
+    player: Steinar Henden
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b0b5f6238bb59d3bc5dfe9604ccc5a32?page=8
+    date: 1986-05-29
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1986/Cup.html
@@ -31,6 +49,19 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0b5f6238bb59d3bc5dfe9604ccc5a32?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-05-29, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

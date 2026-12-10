@@ -127,8 +127,9 @@ describe("Avisartikler i webarkivet", () => {
     // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis.
     // VG lenket to referater til kamper som hadde en artikkel fra før (Ørn-Horten–AaFK 2001 og
     // AaFK–Hødd 2002).
-    expect(articles).toHaveLength(2024);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1556);
+    // De seksten NM-kampene fra 1978 og 1985–1989 kom til med faktaboksene i Sunnmørsposten.
+    expect(articles).toHaveLength(2040);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1572);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

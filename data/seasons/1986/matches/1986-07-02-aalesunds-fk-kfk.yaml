@@ -10,14 +10,31 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kfk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Einar Halle
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Einar Arne Roth
+  - minute: 20
+    type: goal
+    team: away
+    player: Geir Solem
+  - minute: 26
+    type: goal
+    team: away
+    player: Andor Flatsetøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0fd6e510d4881f064b819d5f853f7a5e?page=8
+    date: 1986-07-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1986/Cup.html
@@ -31,6 +48,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0fd6e510d4881f064b819d5f853f7a5e?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-07-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

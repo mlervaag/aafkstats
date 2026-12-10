@@ -10,14 +10,28 @@ competition:
 home:
   clubId: orsta
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: orsta-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 400
+referee: Oddbjørn Aam
+events:
+  - minute: 87
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 89
+    type: goal
+    team: away
+    player: Harald Thorsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e7797b252ac4b98e5b68e0ab0b6798e8?page=8
+    date: 1985-06-13
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1985/Cup.html
@@ -31,6 +45,19 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e7797b252ac4b98e5b68e0ab0b6798e8?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-06-13, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []
