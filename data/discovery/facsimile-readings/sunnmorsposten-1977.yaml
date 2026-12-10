@@ -1,0 +1,79 @@
+# Sunnmørsposten 1977: seriekamper i 3. divisjon Møre som Tidens Krav holdt tilbake fordi dagen manglet.
+# Bare fakta er ført: resultat, pause, bane, dommer, målscorere og minutter. Ingen avistekst er
+# lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 3 min.» i andre omgang føres som 48 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir, og da
+# føres ingen mål i kampfila. Et tilskuertall gitt som «ca.» eller «over» står som omtrentlig,
+# og et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1977.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1977-06-18-aalesunds-fk-bergsoy
+    issueId: "723b5202184caade35c220c4185b10db"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770620_95_137_1
+    issued: 1977-06-20
+    page: 7
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendanceApprox: 1000
+    referee: Storm Andresen
+    events:
+      - { minute: 28, type: penalty_goal, team: home, player: Stan Williams }
+      - { minute: 30, printedMinute: "to min.", type: goal, team: away, player: Svein Inge Urke }
+      - { minute: 35, type: goal, team: home, player: Stan Williams }
+      - { minute: 53, printedMinute: "8 min.", type: goal, team: home, player: Stan Williams }
+      - { type: penalty_goal, team: away, player: Svein Inge Urke }
+      - { type: yellow_card, team: away, player: Ytterland }
+    eventsWithheld: >-
+      Urkes straffe til 3–2 kom de siste ti minuttene, men uten minutt, så målene føres ikke i
+      kampfila.
+    note: >-
+      Pausen er ikke trykt, men følger av målrekka. Urke utliknet to minutter etter Williams'
+      straffe. Ytterland fikk gult kort i første omgang. Tilskuertallet er gitt som «over 1000».
+      Dommerens klubb står ikke.
+  - matchId: 1977-09-04-herd-aalesunds-fk
+    issueId: "1bfc1e5d1259408fdec9937aa096f118"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770905_95_202_1
+    issued: 1977-09-05
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Einar Fet
+    events:
+      - { minute: 60, printedMinute: "5 min. seinere", type: goal, team: away, player: Eivind Syversen }
+      - { minute: 71, printedMinute: "26 min.", type: goal, team: home, player: Larsen }
+    note: >-
+      Syversen kom inn etter ti minutter av andre omgang og scoret fem minutter senere. Herds
+      målscorer er bare gitt som «Laffen» Larsen. Dommerens klubb er trykt som VRF.
+  - matchId: 1977-09-25-aalesunds-fk-clausenengen
+    issueId: "c63f5e8ce5aabcef457722be912a140b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770926_95_222_1
+    issued: 1977-09-26
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    referee: Gunnar Aakernes
+    refereeClub: Blindheim
+    events:
+      - { minute: 48, printedMinute: "etter 3 min. spill", type: goal, team: home, player: Eivind Syversen }
+      - { type: goal, team: away, player: John Erik Fahle }
+    eventsWithheld: >-
+      Referatet gir ikke minuttet for utlikningen ved CFKs innbytter Fahle, så målene føres ikke i
+      kampfila.
+    note: >-
+      Siste serierunde. Pausen er ikke trykt, men AaFKs mål kom tre minutter ut i andre omgang.
+      Tilskuertallet er gitt som et spenn.

@@ -1,0 +1,68 @@
+id: 1979-08-12-aalesunds-fk-steinkjer
+date: 1979-08-12
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1979
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 3
+away:
+  clubId: steinkjer
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1300
+referee: Birger Olsen
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Hallgeir Austnes
+  - minute: 17
+    type: goal
+    team: home
+    player: Bjørn Hatlø
+  - minute: 32
+    type: penalty_goal
+    team: home
+    player: Reidar Vågnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c778ca96673c39e28e61022653ae5c94?page=6
+    date: 1979-08-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c778ca96673c39e28e61022653ae5c94?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 13.8.1979 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at AaFK slo Steinkjer «på Kråmyra i går ettermiddag», søndag 12. august. Faktaboksen setter AaFK først, gir 3–0 ved pause og kampen på Kråmyra stadion. Tidens Krav 14.8.1979 s. 7 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c778ca96673c39e28e61022653ae5c94?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-08-13, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

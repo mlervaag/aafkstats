@@ -1,0 +1,146 @@
+# Sunnmørsposten 1978: seriekamper i 3. divisjon Møre som Tidens Krav holdt tilbake fordi dagen manglet.
+# Bare fakta er ført: resultat, pause, bane, dommer, målscorere og minutter. Ingen avistekst er
+# lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 3 min.» i andre omgang føres som 48 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir, og da
+# føres ingen mål i kampfila. Et tilskuertall gitt som «ca.» eller «over» står som omtrentlig,
+# og et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1978.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1978-04-29-aalesunds-fk-rollon
+    issueId: "e458c7ed7a1b1ff89220b77c79242392"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780502_96_99_1
+    issued: 1978-05-02
+    page: 12
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 1000
+    referee: Terje Nakken
+    refereeClub: Rival
+    events:
+      - { minute: 80, type: goal, team: home, player: Helge Nøstdahl }
+    note: >-
+      Byoppgjør. Tilskuertallet er gitt som «ca. 1000».
+  - matchId: 1978-05-07-orsta-aalesunds-fk
+    issueId: "5b620d93bf0718d3ed1bcc634b73cffe"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780508_96_103_1
+    issued: 1978-05-08
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ørsta stadion
+    attendanceApprox: 2000
+    referee: Arne Thrana
+    events:
+      - { minute: 54, type: goal, team: away, player: Helge Nøstdahl }
+    note: >-
+      Sesongpremiere. Pausen er ikke trykt, men eneste mål kom i andre omgang. Tilskuertallet er
+      gitt som «et totusentall». Dommerens klubb står ikke. Arkivet har ingen banefil for Ørsta
+      stadion.
+  - matchId: 1978-06-16-herd-aalesunds-fk
+    issueId: "5c1b8002d4cb4351dd23426a6e33ee0c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780617_96_136_1
+    issued: 1978-06-17
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendanceApprox: 500
+    referee: Gunnar Aakernes
+    refereeClub: Blindheim
+    events:
+      - { minute: 16, type: goal, team: home, player: Finsæther }
+      - { minute: 20, printedMinute: "Fire min. seinere", type: missed_penalty, team: away, player: Jan Refsnes }
+      - { minute: 32, type: goal, team: away, player: Arne Grønvik }
+    note: >-
+      Herds heimekamp ble spilt på Kråmyra, fredag. Finsæther er gitt med kallenavnet «Bossen».
+      Herds keeper reddet Refsnes' straffe fire minutter etter 1–0. Tilskuertallet er gitt som
+      «ca. 500».
+  - matchId: 1978-07-30-rollon-aalesunds-fk
+    issueId: "c24ddeb806571abc227141bf5de710e5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780731_96_173_1
+    issued: 1978-07-31
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Moa
+    attendance: 700
+    referee: Kjartan Mork
+    refereeClub: Mork
+    events:
+      - { type: goal, team: away, player: Jan Refsnes }
+    eventsWithheld: >-
+      Referatet gir ikke minuttet for Refsnes' mål etter sidebyttet, så målet føres ikke i
+      kampfila.
+    note: >-
+      Byoppgjør. Pausen er ikke trykt, men målet kom etter sidebyttet. Målscoreren er skrevet både
+      Refsnæs og Refsnes. Referatet sier 700 tilskuere. Arkivet har ingen banefil for Moa.
+  - matchId: 1978-08-12-skarbovik-aalesunds-fk
+    issueId: "4beac3684c049b7e9b8e11f2e47c989e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780814_96_185_1
+    issued: 1978-08-14
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Åsmund Gode
+    events:
+      - { minute: 62, printedMinute: "etter 17 min. i 2. omg.", type: goal, team: away, player: Helge Nøstdahl }
+      - { type: penalty_goal, team: home, player: Kjetil Osvold }
+      - { type: own_goal, team: home }
+    eventsWithheld: >-
+      Skarbøviks to mål har ikke minutt, og vinnermålet ser ut til å være et selvmål av en
+      AaFK-forsvarer som ikke er navngitt. Målene føres derfor ikke i kampfila.
+    note: >-
+      Byoppgjør. Pausen er ikke trykt, men alle målene kom i andre omgang. Osvold utliknet på
+      straffe kort etter Nøstdahls mål. Tilskuertallet er gitt som et spenn. To gule kort er nevnt
+      uten lag og er ikke ført.
+  - matchId: 1978-08-25-aalesunds-fk-valder
+    issueId: "d2c506119519d66092fda8dc83778ddd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780826_96_196_1
+    issued: 1978-08-26
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 21, type: goal, team: away, player: Stig Grimstad }
+      - { minute: 62, type: goal, team: away, player: Arne Hessen }
+      - { minute: 65, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 90, stoppage: 6, printedMinute: "96", type: goal, team: home, player: Reidar Vågnes }
+    note: >-
+      Fredagskamp. AaFK utliknet seks minutter på overtid. Tilskuertallet er gitt som et spenn.
+  - matchId: 1978-09-23-aalesunds-fk-herd
+    issueId: "19a3f2c967d712cb524c6af093079cfd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780925_96_221_1
+    issued: 1978-09-25
+    page: 7
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 600
+    referee: Åsmund Godø
+    refereeClub: Valder
+    events:
+      - { minute: 8, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 32, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 63, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 71, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 76, type: own_goal, team: home }
+    note: >-
+      AaFK tok seriemesterskapet. Selvmålet var en Herd-forsvarer som styrte Hatløs innlegg; han
+      er ikke navngitt. Tilskuertallet er gitt som «ca. 600».

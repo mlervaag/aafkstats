@@ -1,0 +1,53 @@
+# Sunnmørsposten 1979: seriekamper i 2. divisjon som Tidens Krav holdt tilbake fordi dagen manglet.
+# Bare fakta er ført: resultat, pause, bane, dommer, målscorere og minutter. Ingen avistekst er
+# lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 3 min.» i andre omgang føres som 48 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir, og da
+# føres ingen mål i kampfila. Et tilskuertall gitt som «ca.» eller «over» står som omtrentlig,
+# og et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1979.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1979-08-12-aalesunds-fk-steinkjer
+    issueId: "c778ca96673c39e28e61022653ae5c94"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19790813_97_184_1
+    issued: 1979-08-13
+    page: 7
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1300
+    referee: Birger Olsen
+    refereeClub: Viking
+    events:
+      - { minute: 6, type: goal, team: home, player: Hallgeir Austnes }
+      - { minute: 17, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 32, type: penalty_goal, team: home, player: Reidar Vågnes }
+      - { type: yellow_card, team: home, player: Leif Nærø }
+    note: >-
+      Gult kort til Nærø er gitt uten minutt og står bare her.
+  - matchId: 1979-09-15-mjolner-aalesunds-fk
+    issueId: "4facb91e0f57818b54a0b076665e1974"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19790917_97_214_1
+    issued: 1979-09-17
+    page: 8
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Narvik stadion
+    attendance: 1014
+    referee: Jan Gunnar Kvam
+    refereeClub: Strindheim
+    events: []
+    note: >-
+      Pausen er ikke trykt, men kampen endte 0–0.
