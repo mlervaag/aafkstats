@@ -151,11 +151,22 @@ const datert1948Til1951 = new Set([
   "1951-05-20-rollon-aalesunds-fk",
 ]);
 
+// Tolv seriekamper fra 3. divisjon Møre 1977–1978 og 2. divisjon 1979 som Tidens Krav holdt
+// tilbake, ble datert fra Sunnmørsposten og lest i sunnmorsposten-1977.yaml til -1979.yaml. De har
+// fått sin egen gjennomgang og hører ikke til låsene. Summene for 1979 i statusfila teller likevel
+// de to fra 1979, så de er to høyere enn piloten.
+const datert1977Til1979 = new Set([
+  "1977-06-18-aalesunds-fk-bergsoy", "1977-09-04-herd-aalesunds-fk", "1977-09-25-aalesunds-fk-clausenengen",
+  "1978-04-29-aalesunds-fk-rollon", "1978-05-07-orsta-aalesunds-fk", "1978-06-16-herd-aalesunds-fk",
+  "1978-07-30-rollon-aalesunds-fk", "1978-08-12-skarbovik-aalesunds-fk", "1978-08-25-aalesunds-fk-valder",
+  "1978-09-23-aalesunds-fk-herd", "1979-08-12-aalesunds-fk-steinkjer", "1979-09-15-mjolner-aalesunds-fk",
+]);
+
 describe("newspaper enrichment status", () => {
   it("partisjonerer alle 39 daterte 1979-kampene deterministisk etter piloten", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
-    const entries = status.entries.filter((entry) => entry.season === 1979);
+    const entries = status.entries.filter((entry) => entry.season === 1979 && !datert1977Til1979.has(entry.matchId));
 
     expect(status.contract).toBe("newspaper-enrichment-status@3");
     expect(status.searchPolicy).toEqual({
@@ -173,13 +184,15 @@ describe("newspaper enrichment status", () => {
       },
     });
     expect(entries).toHaveLength(39);
-    expect(status.pilot1979.canonicalMatchesInScope).toBe(39);
-    expect(status.pilot1979.withSmpMention).toBe(31);
-    expect(status.pilot1979.matchReports).toBe(23);
-    expect(status.pilot1979.postMatchEvidence).toBe(28);
-    expect(status.pilot1979.ocrCorrelated).toBe(30);
+    expect(status.entries.filter((entry) => entry.season === 1979 && datert1977Til1979.has(entry.matchId))
+      .map((entry) => entry.enrichmentStatus)).toEqual(["complete", "complete"]);
+    expect(status.pilot1979.canonicalMatchesInScope).toBe(41);
+    expect(status.pilot1979.withSmpMention).toBe(33);
+    expect(status.pilot1979.matchReports).toBe(25);
+    expect(status.pilot1979.postMatchEvidence).toBe(30);
+    expect(status.pilot1979.ocrCorrelated).toBe(32);
     expect(status.pilot1979.noOcrCandidate).toBe(8);
-    expect(status.pilot1979.enrichmentComplete).toBe(22);
+    expect(status.pilot1979.enrichmentComplete).toBe(24);
     expect(status.pilot1979.residualQueue).toBe(17);
     expect(status.pilot1979.residualConflictCandidate).toBe(1);
     expect(entries.find((entry) => entry.matchId === "1979-04-29-aalesunds-fk-hodd")).toMatchObject({
@@ -228,8 +241,10 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(7).fill("ocr_correlated/complete"));
     expect(inRange.filter((entry) => datert1972Til1976.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(datert1972Til1976.size).fill("complete"));
+    expect(inRange.filter((entry) => datert1977Til1979.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(10).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
-      && !datert1972Til1976.has(entry.matchId));
+      && !datert1972Til1976.has(entry.matchId) && !datert1977Til1979.has(entry.matchId));
 
     expect([1972, 1973, 1974, 1975, 1976, 1977, 1978].map((year) => scaled.filter((entry) => entry.season === year).length))
       .toEqual([6, 4, 6, 11, 12, 7, 2]);
@@ -263,20 +278,21 @@ describe("newspaper enrichment status", () => {
       "1976-08-21-moss-aalesunds-fk", "1977-09-17-bergsoy-aalesunds-fk", "1978-10-15-aalesunds-fk-neset",
     ]);
 
+    // De to seriekampene fra 1979 i sunnmorsposten-1979.yaml ga pause, tilskuertall, bane og dommer.
     expect(status.seasons["1979"]).toMatchObject({
-      canonicalMatchesInScope: 39,
-      withSmpMention: 31,
-      matchReports: 23,
-      postMatchEvidence: 28,
-      ocrCorrelated: 30,
+      canonicalMatchesInScope: 41,
+      withSmpMention: 33,
+      matchReports: 25,
+      postMatchEvidence: 30,
+      ocrCorrelated: 32,
       noOcrCandidate: 8,
       conflictCandidates: 1,
-      enrichmentComplete: 22,
+      enrichmentComplete: 24,
       residualQueue: 17,
-      newHalfTimeScores: 7,
-      newAttendances: 5,
-      newArenas: 2,
-      newReferees: 1,
+      newHalfTimeScores: 9,
+      newAttendances: 7,
+      newArenas: 4,
+      newReferees: 3,
     });
   });
 
@@ -384,9 +400,9 @@ describe("newspaper enrichment status", () => {
     // Sunnmørsposten 1972 ga kampene mot Clausenengen i mai og Brumunddal i juni sin omtale.
     expect(regression1972.filter((entry) => entry.hasSmpMention)).toHaveLength(6);
     expect(status.seasons["1979"]).toMatchObject({
-      canonicalMatchesInScope: 39,
-      withSmpMention: 31,
-      enrichmentComplete: 22,
+      canonicalMatchesInScope: 41,
+      withSmpMention: 33,
+      enrichmentComplete: 24,
       residualQueue: 17,
     });
   });

@@ -1,0 +1,66 @@
+id: 1978-06-16-herd-aalesunds-fk
+date: 1978-06-16
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1978
+  stage: regular_season
+home:
+  clubId: herd
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Gunnar Aakernes
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Finsæther
+  - minute: 20
+    type: missed_penalty
+    team: away
+    player: Jan Refsnes
+  - minute: 32
+    type: goal
+    team: away
+    player: Arne Grønvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5c1b8002d4cb4351dd23426a6e33ee0c?page=6
+    date: 1978-06-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c1b8002d4cb4351dd23426a6e33ee0c?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 17.6.1978 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd «i går», fredag 16. juni, tok et poeng i heimekampen sin, som ble spilt på bortebane mot serielederen AaFK. Faktaboksen setter Herd først, gir 1–1 ved pause og kampen på Kråmyra stadion. Tidens Krav 19.6.1978 s. 9 og Sunnmørsposten 19.6.1978 s. 7 har samme resultat. Tidens Krav ga ikke dagen, og kampen ble spilt fredagen før helga. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c1b8002d4cb4351dd23426a6e33ee0c?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-06-17, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
