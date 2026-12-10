@@ -130,8 +130,8 @@ describe("Avisartikler i webarkivet", () => {
     // med referatene i Sunnmørsposten.
     // Sunnmørsposten lenket tolv faktabokser til NM-kamper 2012–2018 (sunnmorsposten-nm-2012-2018.yaml),
     // og ni faktabokser og spillerbørser til kamper 2010–2011 (sunnmorsposten-2010-2011.yaml).
-    expect(articles).toHaveLength(2095);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1613);
+    expect(articles).toHaveLength(2096);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1614);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

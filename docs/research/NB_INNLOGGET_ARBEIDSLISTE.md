@@ -1337,13 +1337,13 @@ faktaboksen og AaFKs lag i spillerbørsen, med startelleveren først. Karakteren
 
 ### Treningskamper 2012–2015
 
-Lest 10. desember 2026 (`sunnmorsposten-treningskamper-2012-2015.yaml`): AaFKs lag i 28
+Lest 10. desember 2026 (`sunnmorsposten-treningskamper-2012-2015.yaml`): AaFKs lag i 29
 treningskamper 2012–2015 (Spania-turneringene, Storhallen og Color Line stadion), med
 motstanderens lag mot Hødd og Molde 2012 og Molde 2013. Arkivet hadde målene fra før, så de
 holdes tilbake. Avvik avisa har, står i merknaden ved kampen.
 
-- AaFK–Twente 12.1.2012 (bronsefinale i Maspalomas Cup, 1-1, AaFK vant på straffer) står i
-  avisa, men mangler i arkivet.
+- AaFK–Twente 12.1.2012 (bronsefinale i Maspalomas Cup, 1-1, AaFK vant 4-3 på straffer)
+  manglet i arkivet og er ført inn fra avisa.
 - AaFK–Kristiansund 1.2.2013: avisa trykket «X-X (0-0)»; resultatet er ikke bekreftet.
 - Hødd–AaFK 20.3.2015: tittellinjen sier 0-0, målrekka 2-1; Hødds siste mål er Sveen i avisa
   og Eirik Ulland Andersen i arkivet.
