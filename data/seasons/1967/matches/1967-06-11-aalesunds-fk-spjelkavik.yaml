@@ -16,10 +16,29 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+referee: Talsethagen
+events:
+  - type: goal
+    team: home
+    player: Rødland
+  - type: goal
+    team: home
+    player: Fylling
+  - type: goal
+    team: home
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Fylling
+  - type: goal
+    team: home
+    player: Klausen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/d80c739d00efc153613ff4fd7a2d7492?page=0
+    date: 1967-06-12
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/97dcb05b6a02eab9b06e796ef6eeb095?page=1
     date: 1967-06-12
 providers:
   - providerId: nasjonalbiblioteket
@@ -31,6 +50,14 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-06-12, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97dcb05b6a02eab9b06e796ef6eeb095?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-06-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"

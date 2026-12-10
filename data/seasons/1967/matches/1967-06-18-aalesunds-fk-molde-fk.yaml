@@ -16,10 +16,24 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Hoff
+events:
+  - type: goal
+    team: home
+    player: Bugge Aarøe
+  - type: goal
+    team: away
+    player: Fuglset
+  - type: own_goal
+    team: home
+    player: Trønningsdal
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/2ba0c3e77eb339a40ccf427a1384c354?page=6
+    date: 1967-06-19
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d138f11075c48f223616528888361060?page=1
     date: 1967-06-19
 providers:
   - providerId: nasjonalbiblioteket
@@ -31,6 +45,15 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-06-19, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d138f11075c48f223616528888361060?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-06-19, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"

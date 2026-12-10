@@ -9,17 +9,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: falken
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
+referee: Jan Leon Larsen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/27900a530c582e3b4903219c6edb4e38?page=4
     date: 1967-10-10
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b677c525f42ee81540ab0a15b3571075?page=1
+    date: 1967-10-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1967/Third.html
@@ -35,7 +40,7 @@ providers:
   - providerId: sunnmore-fotballkrets
     url: https://www.fotball.no/globalassets/krets/sunnmore/om-kretsen/arsrapporter/arsrapport-1967.pdf
     retrievedAt: 2026-08-15
-    fields: &a1
+    fields:
       - competition
       - home.clubId
       - away.clubId
@@ -46,18 +51,33 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b677c525f42ee81540ab0a15b3571075?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-10-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1967
+    page: "5"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+  - sourceId: sunnmorsposten-19671010-27900a530c582e3b4903219c6edb4e38
+    page: "5"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1967-third-1967-10-08-aalesunds-fk-falken
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1967
-    page: "5"
-    fields: *a1
-  - sourceId: sunnmorsposten-19671010-27900a530c582e3b4903219c6edb4e38
-    page: "5"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

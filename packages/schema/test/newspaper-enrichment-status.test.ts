@@ -272,17 +272,17 @@ describe("newspaper enrichment status", () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     const inRange = status.entries.filter((entry) => entry.season >= 1963 && entry.season <= 1971);
-    // Sunnmørsposten 1965–1966, lest med innlogget tilgang, ga 14 av kampene som Tidens Krav
-    // daterte, en gjennomgang, og alle 14 ble komplette. De andre står fortsatt i kø.
+    // Sunnmørsposten 1965–1967, lest med innlogget tilgang, ga 17 av kampene som Tidens Krav
+    // daterte, en gjennomgang, og alle 17 ble komplette. De andre står fortsatt i kø.
     const ledgerRaw = await readFile(join(repoRoot(), "data", "discovery", "facsimile-readings", "sunnmorsposten-1965-1967.yaml"), "utf8");
     const lest1965Til1967 = new Set((parseYaml(ledgerRaw) as { readings: Array<{ matchId: string }> }).readings
       .map((reading) => reading.matchId));
     const tidensKrav = inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId));
     expect(tidensKrav.filter((entry) => !lest1965Til1967.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(15).fill("pending"));
+      .toEqual(Array(12).fill("pending"));
     expect(tidensKrav.filter((entry) => lest1965Til1967.has(entry.matchId))
       .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
-      .toEqual(Array(14).fill("ocr_correlated/complete"));
+      .toEqual(Array(17).fill("ocr_correlated/complete"));
     expect(inRange.filter((entry) => flyttetEtterTidensKrav.has(entry.matchId))
       .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
       .toEqual(["ocr_correlated/complete"]);
@@ -347,16 +347,17 @@ describe("newspaper enrichment status", () => {
       .toEqual([10, 4, 7, 1, 13, 1, 0, 0, 2]);
     expect(scaled).toHaveLength(38);
     // Cupkampene mot Rosenborg og Vålerenga i 1965 hadde ingen OCR-kandidat. Sunnmørsposten
-    // 1965–1966 ga dem referat, og begge gikk fra rest til komplett.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(29);
-    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(27);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(25);
+    // 1965–1966 ga dem referat, og begge gikk fra rest til komplett. Sunnmørsposten 1967 ga sju
+    // seriekamper uten OCR-kandidat et referat og gjorde ni av de tretten fra 1967 komplette.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(36);
+    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(34);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(32);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(11);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(22);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(23);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(20);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(18);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(4);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(31);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(32);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(29);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(9);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
 
     const regression1972 = status.entries.filter((entry) => entry.season === 1972

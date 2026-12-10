@@ -9,20 +9,36 @@ competition:
 home:
   clubId: langevag
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Robert Iversen
+events:
+  - minute: 18
+    type: goal
+    team: away
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Ringdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8d915f08217e63fb2b75545d403d6cd6?page=2
+    date: 1967-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d915f08217e63fb2b75545d403d6cd6?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-05-16, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -31,11 +47,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «15/5 Langevåg—ÅFK»."
+    note: Terminlisten (s. 3) oppgir «15/5 Langevåg—ÅFK».
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot Langevåg borte med 1–1 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot Langevåg borte med 1–1 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

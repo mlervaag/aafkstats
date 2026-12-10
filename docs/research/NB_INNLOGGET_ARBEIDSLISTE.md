@@ -12,6 +12,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1936–1947 | Sunnmørsposten | 26 av 39 | Bare kamper som manglet felt. Ni er ikke funnet i avisa, AaFK–Drafn 1947 var mot Drammens Ballklubb en annen dag, to ga ikke noe nytt, og KFK–AaFK 1945 (bare banen mangler) er ikke lest. Se avvikene under 1936–1947 |
 | 1948–1954 | Sunnmørsposten | 63 av 73 | Bare kamper som manglet felt. Ti kamper fra 1948 er ikke funnet med samme dato og motstander. Referatene har ingen laguttak. Se avvikene under 1948–1954 |
 | 1965–1966 | Sunnmørsposten | 21 av 25 | Bare kamper som manglet felt, og ikke de nye kampene fra dateringen. To ga ikke noe nytt, og for to sto en annen kamp i avisa. Tre kamper har laguttak. Se avvikene under 1965–1966 |
+| 1967 | Sunnmørsposten | 16 av 16 | Bare kamper som manglet felt. Ingen laguttak i referatene. Se avvikene under 1967 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -311,6 +312,21 @@ Der avisa bare har etternavn og ingen minutter for en målrekke arkivet har fra 
 (`1965-05-30-aalesunds-fk-molde-fk` og `1966-06-18-andalsnes-aalesunds-fk`), er målene holdt
 tilbake, så de ikke blir ført som uenighet. Minuttene spriker med ett til fire minutter i fem
 kamper; arkivets minutter står.
+
+### 1967
+
+Alle de 16 kampene fra 1967 som sto i arkivet, er lest: 14 seriekamper i 3. divisjon og de to
+kvalifiseringskampene mot Falken. Uenigheter som er ført som konflikter i kampfila:
+
+- `1967-06-25-kfk-aalesunds-fk`: arkivet har Harald Aarøe på 0–1 i 22. minutt, Sunnmørsposten
+  Svein Rødland. Ingressen gir Rødland fire mål, arkivet tre.
+- `1967-08-06-clausenengen-aalesunds-fk`: arkivet har Kjell Havnevik på utligningen i 15. minutt,
+  Sunnmørsposten Leif Bugge Aarøe på pasning fra Havnevik.
+
+Dommeren i den samme kampen står som «Olav Kvenset fra Goma» i avisa og som Olaf Kvendseth i
+arkivet; lesingen lar feltet stå. Målene i ÅFK–Langevåg 13.8 og ÅFK–Falken 8.10 er holdt tilbake,
+fordi motstanderens scorer ikke er navngitt. Straumgjerde, Langevåg stadion og Moa står bare i
+notatet, siden banene ikke finnes i arkivet. Minuttene spriker i to kamper; arkivets minutter står.
 
 ### 1980
 
@@ -1219,7 +1235,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1966 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1967 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
