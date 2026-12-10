@@ -58,12 +58,32 @@ lineups:
       - Ronny Andreassen
       - Stian Tangen
       - Sigbjørn Svisdal
+  away:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Herman Ekeberg
+      - Joachim Torp
+      - Pål Stadsnes
+      - Erik Brekken
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Ole Johnny Ødegaard
+      - Roy Magne Sunde
+      - Erling Ytterland
+    subs:
+      - Rune Dyb
+      - Arnt Vidar Fiskerstrand
+      - Ola Engvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18
     date: 1999-07-12
   - publisher: Tidens Krav
     url: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15
+    date: 1999-07-12
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/10ef4d7f1b7c4945babbb5ccc1365003?page=31
     date: 1999-07-12
 providers:
   - providerId: fotball-no
@@ -107,6 +127,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 1999-07-12, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/10ef4d7f1b7c4945babbb5ccc1365003?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-07-12, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990712-18904b4981867d1d1cb84f437d1a69d3
     page: "19"
@@ -126,6 +153,18 @@ conflicts:
       - value: 303
         providerId: nasjonalbiblioteket
         note: "Tidens Krav: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: referee
+    values:
+      - value: Svein Olav Aarskog
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15
+      - value: Svein Ivar Aarskog
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/10ef4d7f1b7c4945babbb5ccc1365003?page=31"
     resolved: false
     decision: unresolved
     locked: false

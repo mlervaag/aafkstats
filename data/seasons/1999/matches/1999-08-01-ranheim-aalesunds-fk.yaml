@@ -27,9 +27,45 @@ events:
     type: goal
     team: home
     player: Trygve Wikdahl
+lineups:
+  home:
+    starters:
+      - Espen Juel
+      - Øyvind Albinussen
+      - Tom A. Vanvik
+      - Steinar Lium
+      - Christian Hoff
+      - Trygve Wikdahl
+      - Jan R. Johnsen
+      - Håvard Moen
+      - Fredrik Aakvik
+      - Robin Straumbotn
+      - Christian Sæterhaug
+    subs:
+      - Lars E. Flo
+      - Lennart Berntsen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Herman Ekeberg
+      - Joachim Torp
+      - Pål Stadsnes
+      - Kenneth Ove Sunde
+      - Erik Brekken
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Roy Magne Sunde
+      - Erling Ytterland
+    subs:
+      - Ola Engvik
+      - Henrik Arntsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4a7afd1ff9c62553f3ec27d1bac0924e?page=16
+    date: 1999-08-02
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/6ede776ecbad138b5917ee4003eacab4?page=24
     date: 1999-08-02
 providers:
   - providerId: fotball-no
@@ -60,6 +96,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Sunnmørsposten 1999-08-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ede776ecbad138b5917ee4003eacab4?page=24
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-08-02, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990802-4a7afd1ff9c62553f3ec27d1bac0924e
     page: "17"
@@ -71,7 +115,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 100
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/4a7afd1ff9c62553f3ec27d1bac0924e?page=16
+      - value: 130
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/6ede776ecbad138b5917ee4003eacab4?page=24"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "15120206084"

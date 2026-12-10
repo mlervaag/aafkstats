@@ -129,7 +129,7 @@ describe("Avisartikler i webarkivet", () => {
     // AaFK–Hødd 2002). Sju seriekamper fra 1977 og 1978 og cupkampen mot Bergsøy i 1977 kom til
     // med referatene i Sunnmørsposten.
     // Sunnmørsposten lenket tolv faktabokser til NM-kamper 2012–2018 (sunnmorsposten-nm-2012-2018.yaml).
-    expect(articles).toHaveLength(2044);
+    expect(articles).toHaveLength(2058);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1576);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
