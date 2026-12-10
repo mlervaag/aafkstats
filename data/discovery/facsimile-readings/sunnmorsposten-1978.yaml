@@ -82,9 +82,6 @@ readings:
     refereeClub: Mork
     events:
       - { type: goal, team: away, player: Jan Refsnes }
-    eventsWithheld: >-
-      Referatet gir ikke minuttet for Refsnes' mål etter sidebyttet, så målet føres ikke i
-      kampfila.
     note: >-
       Byoppgjør. Pausen er ikke trykt, men målet kom etter sidebyttet. Målscoreren er skrevet både
       Refsnæs og Refsnes. Referatet sier 700 tilskuere. Arkivet har ingen banefil for Moa.
@@ -180,3 +177,74 @@ readings:
       Skauvik scoret et kvarter ut i 2. omgang og Vågnes nikket inn 0–2 like før slutt; ingen
       nøyaktige minutter. Keeper var Fladmark. Banen på Bergsøy finnes ikke i arkivet. Ingen
       tilskuertall.
+  - matchId: 1978-05-15-aalesunds-fk-skarbovik
+    issueId: "6f46b19471c364ffb5723f175dd32c65"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780516_96_109_1
+    issued: 1978-05-16
+    page: 11
+    printed: { home: 7, away: 1 }
+    halfTime: { home: 5, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1400
+    events:
+      - { minute: 1, printedMinute: "15 sek.", type: goal, team: home, player: Reidar Vågnes }
+      - { minute: 12, type: own_goal, team: home }
+      - { minute: 13, type: goal, team: home, player: Kjell Tynes }
+      - { minute: 28, type: goal, team: home, player: Arne Grønvik }
+      - { minute: 40, type: goal, team: home, player: Svein Viddal }
+      - { minute: 54, type: own_goal, team: home }
+      - { minute: 58, type: penalty_goal, team: away, player: Steinar Larsen }
+      - { minute: 61, type: goal, team: home, player: Helge Nøstdahl }
+    note: >-
+      Målrekken står i faktaboksen. Begge selvmålene er Skarbøvik-spillere som ikke er
+      navngitt: keeperen som slo et innlegg fra Nøstdahl i eget nett, og en back som fikk
+      Vågnes' innlegg i seg. Laget er ikke trykt.
+  - matchId: 1978-08-05-aalesunds-fk-orsta
+    issueId: "8dbf853c575b1a25e57afeb191b49f13"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780807_96_179_1
+    issued: 1978-08-07
+    page: 7
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    events:
+      - { minute: 10, type: goal, team: home, player: Jan Refsnæs }
+      - { minute: 41, type: goal, team: home, player: Arne Grønvik }
+      - { minute: 52, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 55, type: goal, team: home, player: Terje Eriksen }
+      - { minute: 60, type: goal, team: home, player: Eivind Syversen }
+    note: >-
+      Målrekken står i faktaboksen. Keeper for AaFK var Pål Fladmark. Laget er ikke trykt, og
+      tilskuertallet er ikke oppgitt.
+  - matchId: 1978-10-08-neset-aalesunds-fk
+    issueId: "94a4f0a6926e32bded400e5af598463d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19781009_96_233_1
+    issued: 1978-10-09
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendanceApprox: 2000
+    referee: Jan Gunnar Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 5, type: goal, team: home, player: Bror Blichfeldt }
+    note: >-
+      Første kvalifiseringskamp til 2. divisjon, spilt på Vinnatrøa stadion på Frosta, som ikke
+      finnes i arkivet. Tilskuertallet er gitt som «nær 2000». Eivind Syversen erstattet Kjell
+      Tynes 25 minutter ut i 2. omgang. Laget er ikke trykt.
+  - matchId: 1978-10-15-aalesunds-fk-neset
+    issueId: "242bddbe45016cf45db57bcf4772e412"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19781016_96_239_1
+    issued: 1978-10-16
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    referee: Arne Thrana
+    events:
+      - { minute: 82, printedMinute: "37 min. i 2. omg.", type: goal, team: home, player: Bjørn Hatlø }
+      - { type: goal, team: home, player: Arne Grønvik }
+    note: >-
+      Returkampen i kvalifiseringen. Hatløs 1–0 kom etter 37 minutter av 2. omgang, og Grønvik
+      lobbet inn 2–0 i de siste åtte minuttene, uten minutt. Referatet har ingen faktaboks og
+      trykker ikke laget.

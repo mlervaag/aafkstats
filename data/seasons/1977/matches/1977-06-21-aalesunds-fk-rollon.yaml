@@ -9,18 +9,27 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: rollon
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Terje Nakken
+events:
+  - minute: 65
+    type: goal
+    team: home
+    player: Arne Grønvik
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1977-06-22 s. 7
-    date: 1977-06-22
     url: https://www.nb.no/items/0285dd33df575cee3de59d621eb2a09f?page=7
+    date: 1977-06-22
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9286aae7aa0341499b9da7df218f81ed?page=7
+    date: 1977-06-23
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/0285dd33df575cee3de59d621eb2a09f?page=7
@@ -33,8 +42,20 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9286aae7aa0341499b9da7df218f81ed?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-06-23, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1977
+    fields: []
   - sourceId: sunnmorsposten-19770622-0285dd33df575cee3de59d621eb2a09f
     page: "7"
     fields:

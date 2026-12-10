@@ -14,8 +14,23 @@ away:
   clubId: mo-il
   score: 2
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1500
+referee: Tor Holberg
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Jarle Råum
+  - minute: 46
+    type: goal
+    team: home
+    player: Torgeir Skauvik
+  - minute: 66
+    type: goal
+    team: away
+    player: Jarle Råum
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1e33d3bcbaa235c312f0f415cb119ffc?page=5
@@ -29,11 +44,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1e33d3bcbaa235c312f0f415cb119ffc?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-08-06, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -53,4 +71,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1500
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
