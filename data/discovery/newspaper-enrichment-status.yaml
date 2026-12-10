@@ -19,45 +19,45 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2183
-  withSmpMention: 1260
-  matchReports: 1158
-  postMatchEvidence: 1167
-  canonicalLinked: 1188
-  ocrCorrelated: 1173
-  facsimileReviewed: 992
+  canonicalMatchesInScope: 2187
+  withSmpMention: 1264
+  matchReports: 1162
+  postMatchEvidence: 1171
+  canonicalLinked: 1192
+  ocrCorrelated: 1177
+  facsimileReviewed: 996
   noOcrCandidate: 92
   notFound: 0
   pending: 901
   residualQueue: 1040
-  enrichmentComplete: 1143
+  enrichmentComplete: 1147
   residualNoOcrCandidate: 92
   residualConflictCandidate: 15
   residualPreviewOnly: 18
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1213
-  goalscorers: 1648
-  arenas: 1603
+  goalscorers: 1649
+  arenas: 1605
   attendances: 1303
-  referees: 1539
-  halfTimeScores: 1856
+  referees: 1540
+  halfTimeScores: 1859
   conflictCandidates: 15
   newLineups: 0
   newPlayers: 12173
   newGoalscorers: 0
-  newEvents: 3005
+  newEvents: 3008
   newArenas: 590
   newAttendances: 498
-  newReferees: 692
-  newHalfTimeScores: 697
+  newReferees: 693
+  newHalfTimeScores: 699
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2036
-  ocrCandidates: 1994
-  visuallyReviewedPages: 993
-  averageCandidatesPerReviewedMatch: 1.56
+  searchedIssues: 2040
+  ocrCandidates: 1998
+  visuallyReviewedPages: 997
+  averageCandidatesPerReviewedMatch: 1.55
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -1660,45 +1660,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3.5
   "1961":
-    canonicalMatchesInScope: 24
-    withSmpMention: 12
-    matchReports: 12
-    postMatchEvidence: 12
-    canonicalLinked: 12
-    ocrCorrelated: 12
-    facsimileReviewed: 12
+    canonicalMatchesInScope: 28
+    withSmpMention: 16
+    matchReports: 16
+    postMatchEvidence: 16
+    canonicalLinked: 16
+    ocrCorrelated: 16
+    facsimileReviewed: 16
     noOcrCandidate: 4
     notFound: 0
     pending: 8
     residualQueue: 12
-    enrichmentComplete: 12
+    enrichmentComplete: 16
     residualNoOcrCandidate: 4
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 4
-    arenas: 15
+    goalscorers: 5
+    arenas: 17
     attendances: 1
-    referees: 9
-    halfTimeScores: 15
+    referees: 10
+    halfTimeScores: 18
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 13
+    newEvents: 16
     newArenas: 2
     newAttendances: 0
-    newReferees: 6
-    newHalfTimeScores: 12
+    newReferees: 7
+    newHalfTimeScores: 14
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 20
-    ocrCandidates: 20
-    visuallyReviewedPages: 12
-    averageCandidatesPerReviewedMatch: 1.25
+    searchedIssues: 24
+    ocrCandidates: 24
+    visuallyReviewedPages: 16
+    averageCandidatesPerReviewedMatch: 1.2
   "1962":
     canonicalMatchesInScope: 35
     withSmpMention: 28
@@ -17097,6 +17097,104 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1961-06-05, side 6, bekrefter Hødd–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-06-08-velledalen-ringen-aalesunds-fk
+    date: 1961-06-08
+    season: 1961
+    opponent: Velledalen/Ringen
+    opponentClubId: velledalen-ringen
+    competition: treningskamp
+    homeAway: away
+    score: 1-7
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7b6d37e97a38e39cb403d196837f9362
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610609_79_130_1
+      url: https://www.nb.no/items/7b6d37e97a38e39cb403d196837f9362?page=5
+      issued: 1961-06-09
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-06-09, side 6, bekrefter Velledalen/Ringen–Aalesunds FK 1–7. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-06-13-aalesunds-fk-rollon
+    date: 1961-06-13
+    season: 1961
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4671f9e0e5220eca7e86cfba1447520f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610614_79_134_1
+      url: https://www.nb.no/items/4671f9e0e5220eca7e86cfba1447520f?page=7
+      issued: 1961-06-14
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-06-14, side 8, bekrefter Aalesunds FK–Rollon 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-06-22-aalesunds-fk-koge-bk
     date: 1961-06-22
     season: 1961
@@ -17138,6 +17236,106 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1961-06-25-aalesunds-fk-langevag
+    date: 1961-06-25
+    season: 1961
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: nm
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e09f52aec2219c7115f1f7f516abdb61
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610626_79_144_1
+      url: https://www.nb.no/items/e09f52aec2219c7115f1f7f516abdb61?page=5
+      issued: 1961-06-26
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-06-26, side 6, bekrefter Aalesunds FK–Langevåg 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-07-02-aalesunds-fk-brage
+    date: 1961-07-02
+    season: 1961
+    opponent: Sportsklubben Brage
+    opponentClubId: brage
+    competition: tippecupen
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ca1dc95a3219448e41dd5d5b31450c24
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610703_79_150_1
+      url: https://www.nb.no/items/ca1dc95a3219448e41dd5d5b31450c24?page=5
+      issued: 1961-07-03
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-07-03, side 6, bekrefter Aalesunds FK–Sportsklubben Brage 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-07-06-aalesunds-fk-canto-do-rio
     date: 1961-07-06
     season: 1961

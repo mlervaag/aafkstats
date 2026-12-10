@@ -1,0 +1,55 @@
+id: 1961-06-13-aalesunds-fk-rollon
+date: 1961-06-13
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1961
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: rollon
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4671f9e0e5220eca7e86cfba1447520f?page=7
+    date: 1961-06-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4671f9e0e5220eca7e86cfba1447520f?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 14.6.1961 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Rollon 3–2 i privatkamp og sier at Einar Aas også «i går» var ÅFKs beste. Banen står ikke i referatet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4671f9e0e5220eca7e86cfba1447520f?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-06-14, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Rollon 3—2».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
