@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2275
-  withSmpMention: 1428
-  matchReports: 1332
-  postMatchEvidence: 1341
-  canonicalLinked: 1358
-  ocrCorrelated: 1344
-  facsimileReviewed: 1204
-  noOcrCandidate: 73
+  withSmpMention: 1436
+  matchReports: 1340
+  postMatchEvidence: 1349
+  canonicalLinked: 1366
+  ocrCorrelated: 1352
+  facsimileReviewed: 1213
+  noOcrCandidate: 70
   notFound: 0
-  pending: 842
-  residualQueue: 957
-  enrichmentComplete: 1318
-  residualNoOcrCandidate: 73
+  pending: 837
+  residualQueue: 949
+  enrichmentComplete: 1326
+  residualNoOcrCandidate: 70
   residualConflictCandidate: 14
   residualPreviewOnly: 14
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1219
-  goalscorers: 1743
-  arenas: 1711
-  attendances: 1320
-  referees: 1696
-  halfTimeScores: 2002
+  goalscorers: 1744
+  arenas: 1712
+  attendances: 1321
+  referees: 1702
+  halfTimeScores: 2004
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12283
   newGoalscorers: 0
-  newEvents: 3362
-  newArenas: 664
-  newAttendances: 515
-  newReferees: 849
-  newHalfTimeScores: 842
+  newEvents: 3365
+  newArenas: 665
+  newAttendances: 516
+  newReferees: 855
+  newHalfTimeScores: 844
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2032
-  ocrCandidates: 1998
-  visuallyReviewedPages: 1205
-  averageCandidatesPerReviewedMatch: 1.39
+  searchedIssues: 2021
+  ocrCandidates: 1989
+  visuallyReviewedPages: 1214
+  averageCandidatesPerReviewedMatch: 1.38
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2141,44 +2141,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.18
   "1973":
     canonicalMatchesInScope: 18
-    withSmpMention: 10
-    matchReports: 10
-    postMatchEvidence: 10
-    canonicalLinked: 10
-    ocrCorrelated: 10
-    facsimileReviewed: 9
-    noOcrCandidate: 3
+    withSmpMention: 18
+    matchReports: 18
+    postMatchEvidence: 18
+    canonicalLinked: 18
+    ocrCorrelated: 18
+    facsimileReviewed: 18
+    noOcrCandidate: 0
     notFound: 0
-    pending: 5
-    residualQueue: 8
-    enrichmentComplete: 10
-    residualNoOcrCandidate: 3
+    pending: 0
+    residualQueue: 0
+    enrichmentComplete: 18
+    residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 11
-    arenas: 15
-    attendances: 5
-    referees: 11
-    halfTimeScores: 16
+    goalscorers: 12
+    arenas: 16
+    attendances: 6
+    referees: 17
+    halfTimeScores: 18
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 13
-    newArenas: 8
-    newAttendances: 3
-    newReferees: 9
-    newHalfTimeScores: 9
+    newEvents: 16
+    newArenas: 9
+    newAttendances: 4
+    newReferees: 15
+    newHalfTimeScores: 11
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 29
-    ocrCandidates: 27
-    visuallyReviewedPages: 9
-    averageCandidatesPerReviewedMatch: 2.08
+    searchedIssues: 18
+    ocrCandidates: 18
+    visuallyReviewedPages: 18
+    averageCandidatesPerReviewedMatch: 1
   "1974":
     canonicalMatchesInScope: 18
     withSmpMention: 11
@@ -4511,14 +4511,6 @@ queue:
   - 1971-09-19-aalesunds-fk-skeid
   - 1972-05-07-steinkjer-aalesunds-fk
   - 1972-09-10-valerenga-aalesunds-fk
-  - 1973-05-13-skarbovik-aalesunds-fk
-  - 1973-05-20-sogndal-aalesunds-fk
-  - 1973-05-27-aalesunds-fk-vard-haugesund
-  - 1973-06-23-molde-fk-aalesunds-fk
-  - 1973-07-29-aalesunds-fk-bryne
-  - 1973-09-02-vard-haugesund-aalesunds-fk
-  - 1973-09-09-clausenengen-aalesunds-fk
-  - 1973-09-30-steinkjer-aalesunds-fk
   - 1974-05-12-aalesunds-fk-moss
   - 1974-06-08-henning-aalesunds-fk
   - 1974-06-16-aalesunds-fk-lillestrom
@@ -33132,39 +33124,50 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 2-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 2e1b864663a221e4a37794bc7b96d8ee
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730514_91_110_1
+      url: https://www.nb.no/items/2e1b864663a221e4a37794bc7b96d8ee?page=2
+      issued: 1973-05-14
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1973-05-14, side 3, bekrefter Skarbøvik–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-05-20-sogndal-aalesunds-fk
     date: 1973-05-20
     season: 1973
@@ -33173,22 +33176,47 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0f1f2faef37b8c7949d073b0fa262eee
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730521_91_115_1
+      url: https://www.nb.no/items/0f1f2faef37b8c7949d073b0fa262eee?page=5
+      issued: 1973-05-21
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1973-05-21, side 6, bekrefter Sogndal–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-05-27-aalesunds-fk-vard-haugesund
     date: 1973-05-27
     season: 1973
@@ -33197,39 +33225,47 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 1-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 45a9d48ded13bc703f1f15f94308519c
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730528_91_121_1
+      url: https://www.nb.no/items/45a9d48ded13bc703f1f15f94308519c?page=5
+      issued: 1973-05-28
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1973-05-28, side 6, bekrefter Aalesunds FK–Vard Haugesund 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-06-03-aalesunds-fk-clausenengen
     date: 1973-06-03
     season: 1973
@@ -33242,44 +33278,44 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 8f2a53d73c1314f858dec79c5818520d
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730604_91_126_1
       url: https://www.nb.no/items/8f2a53d73c1314f858dec79c5818520d?page=5
       issued: 1973-06-04
       page: "6"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - standings
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1973-06-04, side 6, bekrefter Aalesunds FK–Clausenengen 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-06-11-florvag-aalesunds-fk
     date: 1973-06-11
     season: 1973
@@ -33391,39 +33427,47 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 1-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b6c63650b7fb855e2ab9ca46e10b6cea
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730625_91_143_1
+      url: https://www.nb.no/items/b6c63650b7fb855e2ab9ca46e10b6cea?page=5
+      issued: 1973-06-25
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1973-06-25, side 6, bekrefter Molde FK–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-07-29-aalesunds-fk-bryne
     date: 1973-07-29
     season: 1973
@@ -33432,22 +33476,47 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 1-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a44790dccf0d9ee5ccba24ef3a137329
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730730_91_173_1
+      url: https://www.nb.no/items/a44790dccf0d9ee5ccba24ef3a137329?page=6
+      issued: 1973-07-30
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1973-07-30, side 7, bekrefter Aalesunds FK–Bryne 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-08-05-hodd-aalesunds-fk
     date: 1973-08-05
     season: 1973
@@ -33613,22 +33682,48 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 0-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: false
-    attendance: false
-    referee: false
+    attendance: true
+    referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 51942388df3dce9bc2f86d99d22dd663
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730903_91_203_1
+      url: https://www.nb.no/items/51942388df3dce9bc2f86d99d22dd663?page=5
+      issued: 1973-09-03
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1973-09-03, side 6, bekrefter Vard Haugesund–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-09-09-clausenengen-aalesunds-fk
     date: 1973-09-09
     season: 1973
@@ -33637,12 +33732,13 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
@@ -33650,9 +33746,32 @@ entries:
     attendance: false
     referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e9141ab2ace89f648566bdcaea150dcd
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730910_91_209_1
+      url: https://www.nb.no/items/e9141ab2ace89f648566bdcaea150dcd?page=5
+      issued: 1973-09-10
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1973-09-10, side 6, bekrefter Clausenengen–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-09-15-aalesunds-fk-florvag
     date: 1973-09-15
     season: 1973
@@ -33713,12 +33832,13 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
@@ -33726,9 +33846,32 @@ entries:
     attendance: false
     referee: false
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 23277bf554ac8c295f54cc7c8d07b4d1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19731001_91_227_1
+      url: https://www.nb.no/items/23277bf554ac8c295f54cc7c8d07b4d1?page=6
+      issued: 1973-10-01
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1973-10-01, side 7, bekrefter Steinkjer–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1973-10-07-aalesunds-fk-molde-fk
     date: 1973-10-07
     season: 1973

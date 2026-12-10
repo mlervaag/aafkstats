@@ -9,20 +9,41 @@ competition:
 home:
   clubId: skarbovik
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Jan Bødtker
+events:
+  - minute: 37
+    type: goal
+    team: home
+    player: Helge Skuseth
+  - minute: 44
+    type: goal
+    team: home
+    player: Helge Skuseth
+  - minute: 88
+    type: goal
+    team: away
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2e1b864663a221e4a37794bc7b96d8ee?page=2
+    date: 1973-05-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2e1b864663a221e4a37794bc7b96d8ee?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-05-14, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
     page: "4"
@@ -38,4 +59,9 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 2) fører kampen mot Skarbøvik borte med 1–2 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 2) fører kampen mot Skarbøvik borte med 1–2 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

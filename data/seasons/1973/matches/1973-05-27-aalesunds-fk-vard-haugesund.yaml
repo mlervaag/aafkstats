@@ -17,6 +17,7 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 attendance: 1400
+referee: Odd Løseth
 events:
   - minute: 72
     type: penalty_goal
@@ -26,6 +27,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/7db4c50d84c407e8e25989a35fd426b5?page=5
     date: 1973-05-29
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/45a9d48ded13bc703f1f15f94308519c?page=5
+    date: 1973-05-28
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/7db4c50d84c407e8e25989a35fd426b5?page=5
@@ -38,6 +42,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1973-05-29, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/45a9d48ded13bc703f1f15f94308519c?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-05-28, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
     page: "4"
