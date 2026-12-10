@@ -1,0 +1,55 @@
+id: 1956-04-26-spjelkavik-aalesunds-fk
+date: 1956-04-26
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: spjelkavik
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4f797718526ffaf9d4abf5e2e2f9c3c2?page=3
+    date: 1956-04-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f797718526ffaf9d4abf5e2e2f9c3c2?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 28.4.1956 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at «Spjelkavik hadde ÅFK på besøk torsdag til privatkamp», 26. april, og at kampen endte 3–3. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f797718526ffaf9d4abf5e2e2f9c3c2?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-04-28, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Spjelkavik* 3—3», der stjerna merker bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

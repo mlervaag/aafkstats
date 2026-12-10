@@ -1,0 +1,83 @@
+id: 1956-07-08-aalesunds-fk-wiener-sportclub
+date: 1956-07-08
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: wiener-sportclub
+  score: 7
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: away
+    player: Missler
+  - type: goal
+    team: away
+    player: Hovametz
+  - type: goal
+    team: away
+    player: Stadelmayer
+  - type: goal
+    team: away
+    player: Hovametz
+  - type: goal
+    team: away
+    player: Hovametz
+  - type: goal
+    team: away
+    player: Hovametz
+  - type: goal
+    team: away
+    player: Stadelmayer
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/130e0fa4b5feaae7d658c151769ef3b4?page=1
+    date: 1956-07-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/130e0fa4b5feaae7d658c151769ef3b4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 9.7.1956 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder oppvisningen «i går kveld på Aksla Stadion», søndag 8. juli, der Wiener Sportclub slo et forsterket ÅFK-lag 7–0. Referatet fortsetter på s. 5. 1965-bladet fører kampen under Sykkylvens jubileumsturnering, men den ble spilt på Aksla stadion og hørte ikke til turneringen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/130e0fa4b5feaae7d658c151769ef3b4?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-07-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK forsterket—Wiener Sportclub 0—7».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,57 @@
+id: 1956-06-05-aalesunds-fk-spjelkavik
+date: 1956-06-05
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: null
+away:
+  clubId: spjelkavik
+  score: 1
+  halfTimeScore: null
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c23313fb163b751887f1dcea534184c2?page=4
+    date: 1956-06-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c23313fb163b751887f1dcea534184c2?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 6.6.1956 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant «treningskampen mot Spjelkavik på Aksla Stadion i går», tirsdag 5. juni, med 5–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c23313fb163b751887f1dcea534184c2?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-06-06, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Spjelkavik 5—1».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

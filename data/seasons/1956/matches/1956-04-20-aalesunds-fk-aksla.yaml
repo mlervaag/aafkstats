@@ -1,0 +1,57 @@
+id: 1956-04-20-aalesunds-fk-aksla
+date: 1956-04-20
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: aksla
+  score: 2
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c637ae97fa9a9a33b5b6beb8dbbf7bc1?page=6
+    date: 1956-04-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c637ae97fa9a9a33b5b6beb8dbbf7bc1?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 21.4.1956 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at det ble 2–2 mellom ÅFK og Aksla «på Nørve i går kveld», fredag 20. april. Overskriften setter Aksla først, men 1965-bladet fører kampen uten bortemerke. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c637ae97fa9a9a33b5b6beb8dbbf7bc1?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-04-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Aksla 2—2».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
