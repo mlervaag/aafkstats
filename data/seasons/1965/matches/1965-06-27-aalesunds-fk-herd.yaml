@@ -9,18 +9,33 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: herd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+events:
+  - minute: 69
+    type: goal
+    team: home
+    player: Nedregård
+  - minute: 79
+    type: goal
+    team: away
+    player: Kallen Johannessen
+  - minute: 90
+    type: goal
+    team: home
+    player: Odd Inge Jansen
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1965-06-28 s. 3
-    date: 1965-06-28
     url: https://www.nb.no/items/b394ddeeddf27f6116e62011da54e0e0?page=3
+    date: 1965-06-28
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b394ddeeddf27f6116e62011da54e0e0?page=2
+    date: 1965-06-28
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/b394ddeeddf27f6116e62011da54e0e0?page=3
@@ -33,8 +48,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b394ddeeddf27f6116e62011da54e0e0?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-06-28, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19650628-b394ddeeddf27f6116e62011da54e0e0
     page: "3"
     fields:

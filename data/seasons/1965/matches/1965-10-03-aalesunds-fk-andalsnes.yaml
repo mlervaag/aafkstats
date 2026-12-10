@@ -14,11 +14,40 @@ away:
   clubId: andalsnes
   score: 0
   halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+referee: Bjørn Anderson
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Svein Holand
+  - minute: 57
+    type: goal
+    team: home
+    player: Arnfinn Gjerde
+  - minute: 72
+    type: goal
+    team: home
+    player: Bugge Aarøe
+  - minute: 75
+    type: penalty_goal
+    team: home
+    player: Bror Johansen
+  - minute: 80
+    type: goal
+    team: home
+    player: Bugge Aarøe
+  - minute: 88
+    type: goal
+    team: home
+    player: Michaelsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/4c919c4a7192315151aa3c342ab48fa5?page=6
+    date: 1965-10-04
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1e92984fae258de593f84d73e0110315?page=1
     date: 1965-10-04
 providers:
   - providerId: nasjonalbiblioteket
@@ -39,6 +68,15 @@ providers:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Lest i faksimile av Tidens Krav 1965-10-04, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1e92984fae258de593f84d73e0110315?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-10-04, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"

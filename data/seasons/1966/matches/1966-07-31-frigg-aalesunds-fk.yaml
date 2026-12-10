@@ -30,6 +30,35 @@ events:
     type: penalty_goal
     team: home
     player: Tore Børrehaug
+lineups:
+  home:
+    starters:
+      - Ebbe Gysler
+      - Anders Svela
+      - Birch Aune
+      - Åge Solvang
+      - T. Børrehaug
+      - Erik Hagen
+      - Tore Fjellstad
+      - Eivind Ballangrud
+      - Arne Bergersen
+      - P. Pettersen
+      - Lars Johannessen
+    subs: []
+  away:
+    starters:
+      - Paul Urke
+      - Jarle Kleive
+      - Jarle Kristoffersen
+      - A. Haus
+      - N. P. Løe
+      - Harald Aarøe
+      - Steinar Nedregaard
+      - Leif Aarøe
+      - Arnfinn Gjerde
+      - Kjell Havnevik
+      - Leif Havnevik
+    subs: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/111e03a78b75d782bb8adbbbfdbcf1e5?page=1
@@ -75,6 +104,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1966-08-01, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/111e03a78b75d782bb8adbbbfdbcf1e5?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1966-08-01, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1966
     page: "4"
@@ -91,7 +127,19 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 24 Eivind Ballangrud (h), 29 Arnfinn Gjerde (b), 43 str. Tore Børrehaug (h)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/2c6d77c54fb332002211b6adc1bf7ab6?page=5
+      - value: 24 Ballangrud (h), 29 Leif Aarøe (b), ? str. Børrehaug (h)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/111e03a78b75d782bb8adbbbfdbcf1e5?page=1"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1966-cup-1966-07-31-frigg-aalesunds-fk

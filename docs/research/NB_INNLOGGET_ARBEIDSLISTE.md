@@ -11,6 +11,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | --- | --- | --- | --- |
 | 1936–1947 | Sunnmørsposten | 26 av 39 | Bare kamper som manglet felt. Ni er ikke funnet i avisa, AaFK–Drafn 1947 var mot Drammens Ballklubb en annen dag, to ga ikke noe nytt, og KFK–AaFK 1945 (bare banen mangler) er ikke lest. Se avvikene under 1936–1947 |
 | 1948–1954 | Sunnmørsposten | 63 av 73 | Bare kamper som manglet felt. Ti kamper fra 1948 er ikke funnet med samme dato og motstander. Referatene har ingen laguttak. Se avvikene under 1948–1954 |
+| 1965–1966 | Sunnmørsposten | 21 av 25 | Bare kamper som manglet felt, og ikke de nye kampene fra dateringen. To ga ikke noe nytt, og for to sto en annen kamp i avisa. Tre kamper har laguttak. Se avvikene under 1965–1966 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -281,6 +282,35 @@ Der avisa bare forkorter dommernavnet arkivet har (`1949-09-04` «Sv. Myklebust�
 `1950-09-17` «Kvendseth» og `1954-10-17` «Henriksen»), står dommeren bare i notatet.
 `1953-07-07-aalesunds-fk-moss` hadde to dommere, Sverre Myklebust i 1. omgang og Arthur
 Johannessen i 2., og feltet er ikke fylt.
+
+### 1965–1966
+
+Lesingen fylte bare tomme felt i kampene som sto i arkivet før dateringen. Disse er ikke lest inn:
+
+- `1965-05-09-nord-gossen-aalesunds-fk` og `1965-06-20-andalsnes-aalesunds-fk`: referatene i SMP
+  10.5 s. 3 og 21.6 s. 3 gir ikke noe nytt. Banen er Sør-Gossen og Åndalsnes uten navn, og
+  tilskuertallene er spenn («5–600» og «7–800»).
+- `1965-06-20-aalesunds-fk-herd` (3–0): SMP 21.6 har Herd–Nord-Gossen 3–0 og en
+  ÅFK-turnering for juniorer, men ingen kamp mellom ÅFK og Herd. Kampen må vurderes mot
+  kilden den kom fra før noe endres.
+- `1965-08-15-langevag-aalesunds-fk` (3–1, treningskamp): SMP 16.8 s. 2 har «Molde vant 3–1
+  over Langevåg», og s. 6 har Nord-Gossen–KFK 3–1 og juniorkampen ÅFK–Herd 2–0. Ingen kamp
+  mellom Langevåg og ÅFK.
+
+Uenigheter som er ført som konflikter i kampfila:
+
+- `1965-09-05-aalesunds-fk-kfk`: arkivet har Havnerås som KFKs målscorer, Sunnmørsposten
+  Aasprong fem minutter ut i 2. omgang.
+- `1966-07-31-frigg-aalesunds-fk`: arkivet har Arnfinn Gjerde på utligningen i 29. minutt,
+  Sunnmørsposten Leif Aarøe. Bildeteksten gir Frigg-målet i 24. minutt til Bergersen, teksten
+  til Ballangrud.
+- `1966-08-28-aalesunds-fk-herd`: dommer «Per Kvendset» i arkivet, «Olaf Kvendseth, Goma» hos
+  Sunnmørsposten.
+
+Der avisa bare har etternavn og ingen minutter for en målrekke arkivet har fra før
+(`1965-05-30-aalesunds-fk-molde-fk` og `1966-06-18-andalsnes-aalesunds-fk`), er målene holdt
+tilbake, så de ikke blir ført som uenighet. Minuttene spriker med ett til fire minutter i fem
+kamper; arkivets minutter står.
 
 ### 1980
 
@@ -1189,7 +1219,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1966 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i

@@ -9,11 +9,11 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 venueId: aksla-stadion
 neutralVenue: false
 referee: Per Weiseth
@@ -29,6 +29,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/b9bee550e90649e358191d6b7bb3b981?page=6
+    date: 1965-05-31
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/68cb24e2d5e92970878e31e481725ecd?page=2
     date: 1965-05-31
 providers:
   - providerId: nasjonalbiblioteket
@@ -50,6 +53,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1965-05-31, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/68cb24e2d5e92970878e31e481725ecd?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-05-31, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
