@@ -28,8 +28,10 @@ describe("produksjonskøen for avisverifisering", () => {
     // Den åpne saken om Os 1–2 fra 1963 er trukket: raden er koblet direkte til kampen. Det
     // samme gjelder seks rader fra 1962, to av dem åpne, og de åpne sakene om Brage 2–1 og Østsiden 3–2 fra 1961.
     // Den åpne saken om Rollon 2–0 i årsrapporten 1958 er også trukket: raden er semifinalen i vårcupen.
-    expect(newspaperCases).toHaveLength(204);
-    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(15);
+    // Det samme gjelder de åpne sakene om Ørsta 1952 og Rollon 1953: radene er koblet til kampene
+    // som Sunnmørsposten daterer.
+    expect(newspaperCases).toHaveLength(202);
+    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(13);
     expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(189);
     expect(new Set(archive.verificationCases.map((item) => item.id)).size).toBe(archive.verificationCases.length);
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
@@ -37,9 +39,11 @@ describe("produksjonskøen for avisverifisering", () => {
     expect(newspaperCases.every((item) => item.revision.match(/^sha256:[a-f0-9]{64}$/))).toBe(true);
     // Forskningssaken om Aalesund–Nessegutten 0–1 i 1976 er trukket: raden i årsrapporten er
     // koblet til kvalifiseringskampen 17. oktober, som Sunnmørsposten daterer.
+    // Forskningssakene om Herd og Langevåg høsten 1965 er også trukket: radene i medlemsbladet
+    // 1965 er koblet til kampene som Sunnmørsposten daterer.
     const researchCases = archive.verificationCases.filter((item) => item.researchTask);
-    expect(researchCases).toHaveLength(8);
-    expect(researchCases.filter((item) => item.status === "open")).toHaveLength(8);
+    expect(researchCases).toHaveLength(6);
+    expect(researchCases.filter((item) => item.status === "open")).toHaveLength(6);
     expect(archive.verificationCases.filter((item) => !item.newspaper && !item.researchTask)).toHaveLength(31);
     const casesById = new Map(archive.verificationCases.map((item) => [item.id, item]));
     expect([
@@ -56,10 +60,10 @@ describe("produksjonskøen for avisverifisering", () => {
       const newspaperRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL");
       const publicRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL AND status = 'open'");
       const researchRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE research_task IS NOT NULL");
-      expect(newspaperRows).toHaveLength(204);
-      expect(publicRows).toHaveLength(15);
+      expect(newspaperRows).toHaveLength(202);
+      expect(publicRows).toHaveLength(13);
       expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(189);
-      expect(researchRows).toHaveLength(8);
+      expect(researchRows).toHaveLength(6);
     } finally {
       db.close();
     }

@@ -1,0 +1,69 @@
+id: 1953-08-30-rollon-aalesunds-fk
+date: 1953-08-30
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Olav Bigset
+events:
+  - type: goal
+    team: away
+    player: Karsten Nedregård
+  - minute: 70
+    type: goal
+    team: away
+    player: Asbjørn Ystenes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/09bc0709075670857dd727c858c90722?page=1
+    date: 1953-08-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/09bc0709075670857dd727c858c90722?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: "Lest i faksimile av Sunnmørsposten mandag 31.8.1953 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Rollon og ÅFK møttes på stadion «i går», søndag 30. august, og at AaFK vant 2–0 etter 1–0 ved pause. Byoppgjør: resultatspalten i Tidens Krav 31.8.1953 s. 2 setter Rollon først, og vårkampen 23.5.1954 er AaFKs hjemmekamp. Resultatlista i Sunnmørsposten setter AaFK først. Ingen avistekst er lagret utover ordene i anførselstegn."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/09bc0709075670857dd727c858c90722?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-08-31, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører «ÅFK—Rollon 2—0» under «1. divisjon», uten stjerne. Arkivet følger Tidens Krav, som setter Rollon først.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

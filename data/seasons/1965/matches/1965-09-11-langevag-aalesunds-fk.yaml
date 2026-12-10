@@ -1,0 +1,72 @@
+id: 1965-09-11-langevag-aalesunds-fk
+date: 1965-09-11
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: langevag
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+referee: Valle
+events:
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+  - type: goal
+    team: home
+    player: Nymark
+  - type: goal
+    team: home
+    player: Per Vidar Sandvik
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a36be9eecaa560feadd7508e12975413?page=2
+    date: 1965-09-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a36be9eecaa560feadd7508e12975413?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 13.9.1965 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at kampen ble spilt «laurdag», 11. september, og at Langevåg og AaFK delte poengene med 2–2 etter 1–1 ved pause. Tidens Krav 13.9.1965 s. 6 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a36be9eecaa560feadd7508e12975413?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-09-13, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–Langevåg 2–2 som bortekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

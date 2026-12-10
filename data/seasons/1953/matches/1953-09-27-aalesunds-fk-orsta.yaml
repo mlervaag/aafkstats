@@ -1,0 +1,93 @@
+id: 1953-09-27-aalesunds-fk-orsta
+date: 1953-09-27
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johansen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4966260da4e03f8bcf298d7dc173bed3?page=1
+    date: 1953-09-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4966260da4e03f8bcf298d7dc173bed3?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 28.9.1953 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Ørsta og AaFK møttes på Aksla stadion «i går», søndag 27. september, og at AaFK vant 3–1 etter 0–1 ved pause. Resultatspalten i Tidens Krav 28.9.1953 s. 2 sier 3–0, men tabellen der og Romsdalsposten 28.9.1953 s. 5 har 3–1. Se konflikten. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4966260da4e03f8bcf298d7dc173bed3?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-09-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører «ÅFK—Ørsta 3—1» under «1. divisjon», uten stjerne.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1953-3e9d
+    page: "83"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: "Landsdelsserien (s. 83): ÅFK–Ørsta 3–1 på Aksla Stadion."
+confidence: confirmed
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 28.9.1953 s. 2, lest i faksimile: AaFK vant 3–1."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 28.9.1953 s. 2: resultatspalten sier «Ålesund — Ørsta 3 — 0»."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 28.9.1953 s. 2: tabellen går bare opp med 3–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Romsdalsposten 28.9.1953 s. 5, lest i faksimile: Ålesund vant 3–1 på hjemmebane."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1953 s. 83 og medlemsbladet 1965 s. 13: 3–1."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmørsposten og Romsdalsposten har hvert sitt referat dagen etter med 3–1, og tabellen i Tidens Krav og begge medlemsbladene har det samme. Bare resultatspalten sier 3–0.
+    locked: false
+tags: []
+aliases: {}
+manual: []

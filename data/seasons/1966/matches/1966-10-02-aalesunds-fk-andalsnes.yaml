@@ -1,0 +1,77 @@
+id: 1966-10-02-aalesunds-fk-andalsnes
+date: 1966-10-02
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1966
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+away:
+  clubId: andalsnes
+  score: 1
+  halfTimeScore: 1
+venueId: norvebana
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Dagfinn Svendsson
+  - minute: 15
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Kjell Røhmen
+  - minute: 46
+    type: goal
+    team: home
+    player: Steinar Nedregård
+  - minute: 60
+    type: goal
+    team: home
+    player: Steinar Nedregård
+  - minute: 61
+    type: goal
+    team: home
+    player: Steinar Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ae8e0cdab64e958d55ef954a4a67ac56?page=2
+    date: 1966-10-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae8e0cdab64e958d55ef954a4a67ac56?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 3.10.1966 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at kampen ble flyttet fra Aksla til Nørve og at AaFK hadde to debutanter «i går», søndag 2. oktober. AaFK vant 5–1 etter 2–1 ved pause. Tidens Krav 3.10.1966 s. 10 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ae8e0cdab64e958d55ef954a4a67ac56?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-10-03, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -69,9 +69,11 @@ describe("generator for avisverifisering", () => {
     // Tre utkast gjaldt kamper som fikk kamp-ID i kildekoblingen for 1930–1931. Den åpne
     // saken om Os 1–2 fra 1963 er trukket, fordi raden er koblet direkte til kampen. Det samme
     // gjelder seks rader fra 1962, to av dem åpne, og de åpne sakene om Brage 2–1 og Østsiden 3–2 fra 1961,
-    // og den åpne saken om Rollon 2–0 i årsrapporten 1958, som er semifinalen i vårcupen.
-    expect(generation.cases).toHaveLength(205);
-    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(15);
+    // og den åpne saken om Rollon 2–0 i årsrapporten 1958, som er semifinalen i vårcupen. De åpne
+    // sakene om Ørsta 1952 og Rollon 1953 er også trukket: radene er koblet til kampene som
+    // Sunnmørsposten daterer.
+    expect(generation.cases).toHaveLength(203);
+    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(13);
     expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(190);
     for (const id of [
       "nb-avis-1946-23-e5805ff7ec",
@@ -81,8 +83,8 @@ describe("generator for avisverifisering", () => {
     ]) {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
-    expect(generation.skipped).toHaveLength(89);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(43);
+    expect(generation.skipped).toHaveLength(91);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(45);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });

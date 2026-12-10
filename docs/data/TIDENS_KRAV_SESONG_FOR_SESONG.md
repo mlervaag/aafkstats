@@ -322,33 +322,7 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1950-09-10 (trolig) | AaFK–Hødd | 5–0 | TK 11.9.1950 s. 3 | bare resultatspalten |
 | 1951-05-06 (trolig) | Molde–AaFK | 0–0 | TK 7.5.1951 s. 4 | bare resultatspalten; medlemsbladet 1951 sier i Molde |
 | 1951-05-20 | Rollon–AaFK | 1–5 | TK 21.5.1951 s. 1 og 2 | DAG SIKKER («i går»), men byoppgjør: tipperaden setter Rollon først, 1965-bladet fører kampen uten stjerne |
-| 1952-05-31/06-02 | AaFK–Molde | 0–1 | TK 3.6.1952 s. 2 | «i helgen», pinsehelgen |
-| 1952-08-02/03 | AaFK–Træff | 3–0 | TK 4.8.1952 s. 4 | 2–0 ved pause. Tabellen 5.8 og medlemsbladet 1965 sier 4–0 |
-| 1952-08-23/24 | AaFK–Ørsta | 6–2 | TK 25.8.1952 s. 6 | 3–1 ved pause |
-| 1952-08-30/31 | Langevåg–AaFK | 3–3 | TK 1.9.1952 s. 6 | 1–2 ved pause, dommer Arne Henningsen |
-| 1952-09-06/07 | Molde–AaFK | 3–0 | TK 8.9.1952 s. 6 |  |
-| 1952-09-20/21 | Hødd–AaFK | 2–3 | TK 22.9.1952 s. 4 | bare resultatspalten |
-| 1952-09-27/28 | AaFK–Hødd | 4–1 | TK 29.9.1952 s. 3 | 2–1 ved pause; spalten sier 5–1, referat og tabell 4–1 |
-| 1953-05-24/25 | Langevåg–AaFK | 1–1 | TK 26.5.1953 s. 4 | pinse; tabellen stemmer ikke; medlemsbladet 2–2 |
-| 1953-08-29/30 | Rollon–AaFK | 0–2 | TK 31.8.1953 s. 2 | «helgens fotball» |
-| 1953-09-19/20 | Langevåg–AaFK | 2–2 | TK 21.9.1953 s. 1 | bare spalte og omtale |
-| 1953-09-26/27 | AaFK–Ørsta | 3–0 | TK 28.9.1953 s. 2 | spalten 3–0; tabellen (+3–1) og medlemsbladene 1953 og 1965 sier 3–1 |
-| 1953-10-03/04 | Ørsta–AaFK | 1–5 | TK 5.10.1953 s. 6 | 0–2 ved pause |
-| 1953-10-10/11 | Halsa–AaFK | 0–3 | TK 12.10.1953 s. 2 | dommer Edvard Roven (CFK); «i helga» |
-| 1954-05-30 | AaFK–Langevåg | 0–1 | TK 31.5.1954 s. 2 | bare Moldes kamp i samme runde er datert «i går» |
-| 1954-08 (mellom 1.8 og 15.8) | AaFK–Rollon | 5–3 | ikke funnet i TK | tabellen 16.8 viser kampen |
-| 1954-10-09/10 | AaFK–Hødd | 2–1 | TK 11.10.1954 s. 2 | «etter helgens kamper» |
 | 1958-09-06/07 | Volda–AaFK | 2–2 | TK 8.9.1958 s. 6 | bare spalten (Ålesund først); referatet i SMP 8.9.1958 s. 2 sier Volda stadion, men har ingen dag, og forhåndsomtalen i SMP 5.9 sier bare «i helgen». 1965-bladet sier bortekamp |
-| 1965-08-15 | Herd–AaFK | 1–1 | TK 16.8.1965 s. 8 | Aksla, referatet har ingen dag |
-| 1965-09-19 | CFK–AaFK | 3–4 | TK 20.9.1965 | bare tippelista og spalten |
-| 1965 | Langevåg–AaFK | 2–2 | ikke funnet i TK |  |
-| 1966-05-15 (trolig) | AaFK–Langevåg | 3–1 | TK 16.5.1966 s. 10 | Aksla, 1–0 ved pause; referatet har ingen dag |
-| 1966-05-19 (trolig) | Herd–AaFK | 4–1 | TK 20.5.1966 s. 1 | forhåndsomtalen 18.5 s. 3 legger runden til Kristi himmelfartsdag, men referatet i fredagsavisa sier «søndag»; dagen motsier seg selv |
-| 1966-05-22 (trolig) | Braatt–AaFK | 0–2 | TK 23.5.1966 s. 7 | Gressbanen, 0–1 ved pause; referatet har ingen dag |
-| 1966 (mellom 20.6 og 21.8) | AaFK–Molde | 2–0 | ikke funnet i TK | resultatet følger av tabellene 20.6 og 22.8 |
-| 1966-09-11 (trolig) | VRF–AaFK | 1–0 | TK 12.9.1966 s. 10 | referatet har ingen dag |
-| 1966-09-25 (trolig) | CFK–AaFK | 2–2 | TK 26.9.1966 s. 6 | Atlanten, 2–1 ved pause, dommer Harry Elgsås; referatet har ingen dag |
-| 1966-10-02 (trolig) | AaFK–Åndalsnes | 5–1 | TK 3.10.1966 s. 10 | flyttet fra Aksla til grusbanen på Nørve, Åndalsnes protesterte; referatet har ingen dag |
 | 1971-05-01/02 | Molde–AaFK | 0–1 | ikke funnet i TK | TK 3.5.1971 finnes ikke hos NB. SMP 1.5 og 3.5.1971 finnes heller ikke, og SMP 4.5 s. 6 har bare et leserinnlegg om kampen, uten dag. Arbeiderbladet, Nationen og Romerikes Blad 3.5 har bare resultatspalter |
 | 1977-04-30/05-01 | Skarbøvik–AaFK | 2–1 | TK 2.5.1977 s. 9 | bare resultatspalten; medlemsbladet 1977 har kampen, men påstanden er koblet til høstkampen (se «1977») |
 | 1977-05-07/08 | AaFK–Bud | 3–0 | TK 10.5.1977 s. 14 | bare resultatspalten i tirsdagsavisa; påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
@@ -422,6 +396,22 @@ Nasjonalbiblioteket.
 
 | Dato | Kamp | Resultat | Dagordet | Utgave og side | PR |
 |---|---|---|---|---|---|
+| 1952-06-01 | AaFK–Molde | 0–1 | «søndag» | SMP tirsdag 3.6.1952 s. 2 | #PRNR |
+| 1952-08-03 | AaFK–Træff | 4–0 | «i går» | SMP 4.8.1952 s. 2 | #PRNR |
+| 1952-08-24 | AaFK–Ørsta | 6–2 | «i går» | SMP 25.8.1952 s. 2 | #PRNR |
+| 1952-08-31 | Langevåg–AaFK | 3–3 | «i går» | SMP 1.9.1952 s. 3 | #PRNR |
+| 1952-09-07 | Molde–AaFK | 3–0 | «i går» | SMP 8.9.1952 s. 2 | #PRNR |
+| 1952-09-21 | Hødd–AaFK | 2–3 | «i går» | SMP 22.9.1952 s. 2 | #PRNR |
+| 1952-09-28 | AaFK–Hødd | 4–1 | «i går» | SMP 29.9.1952 s. 3 | #PRNR |
+| 1953-05-25 | AaFK–Langevåg | 2–2 | «annen pinsedags kveld» | SMP tirsdag 26.5.1953 s. 2 | #PRNR |
+| 1953-08-30 | Rollon–AaFK | 0–2 | «i går» | SMP 31.8.1953 s. 2 | #PRNR |
+| 1953-09-20 | Langevåg–AaFK | 2–2 | «i går» | SMP 21.9.1953 s. 2 | #PRNR |
+| 1953-09-27 | AaFK–Ørsta | 3–1 | «i går» | SMP 28.9.1953 s. 2 | #PRNR |
+| 1953-10-04 | Ørsta–AaFK | 1–5 | «i går» | SMP 5.10.1953 s. 2 | #PRNR |
+| 1953-10-11 | Halsa–AaFK | 0–3 | «i går» | SMP 12.10.1953 s. 2 | #PRNR |
+| 1954-05-30 | AaFK–Langevåg | 0–1 | «i går» | Sunnmøre Arbeideravis 31.5.1954 s. 4; referatet SMP 31.5.1954 s. 2 | #PRNR |
+| 1954-08-11 | AaFK–Rollon | 5–3 | «i går» | SMP torsdag 12.8.1954 s. 3 | #PRNR |
+| 1954-10-10 | AaFK–Hødd | 2–1 | «i går» | SMP 11.10.1954 s. 2 | #PRNR |
 | 1955-05-15 | Rollon–AaFK | 2–1 | «på Nørve i går» | SMP 16.5.1955 s. 2 | #392 |
 | 1955-05-19 | AaFK–Sykkylven | 3–0 | «på Aksla stadion i går» | SMP fredag 20.5.1955 s. 2 | #392 |
 | 1955-08-20 | Langevåg–AaFK | 3–1 | «lørdagens serieoppgjør» | SMP 22.8.1955 s. 2 | #392 |
@@ -458,6 +448,16 @@ Nasjonalbiblioteket.
 | 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #410 |
 | 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #410 |
 | 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #410 |
+| 1965-08-15 | Herd–AaFK | 1–1 | «i går» | SMP 16.8.1965 s. 3 | #PRNR |
+| 1965-09-11 | Langevåg–AaFK | 2–2 | «laurdag» | SMP 13.9.1965 s. 3 | #PRNR |
+| 1965-09-19 | CFK–AaFK | 3–4 | «i går ettermiddag» | SMP 20.9.1965 s. 6 | #PRNR |
+| 1966-05-14 | AaFK–Langevåg | 3–1 | «lørdagskveldens» | SMP 16.5.1966 s. 3 og 6 | #PRNR |
+| 1966-05-19 | Herd–AaFK | 4–1 | «i går» | SMP fredag 20.5.1966 s. 3 | #PRNR |
+| 1966-05-22 | Braatt–AaFK | 0–2 | «i går» | SMP 23.5.1966 s. 2 | #PRNR |
+| 1966-08-06 | AaFK–Molde | 2–0 | «lørdagens» | Sunnmøre Arbeideravis 8.8.1966 s. 7; referatet SMP 8.8.1966 s. 2 | #PRNR |
+| 1966-09-11 | VRF–AaFK | 1–0 | «i går» | SMP 12.9.1966 s. 6 | #PRNR |
+| 1966-09-25 | CFK–AaFK | 2–2 | «i går» | Sunnmøre Arbeideravis 26.9.1966 s. 6; referatet SMP 26.9.1966 s. 6 | #PRNR |
+| 1966-10-02 | AaFK–Åndalsnes | 5–1 | «i går» | SMP 3.10.1966 s. 3 | #PRNR |
 | 1968-05-05 | AaFK–Raufoss | 2–1 | «i går» | SMP 6.5.1968 s. 3 og 6 | #417 |
 | 1968-05-12 | Mjøndalen–AaFK | 3–1 | «i går» | SMP 13.5.1968 s. 3 | #417 |
 | 1968-05-19 | AaFK–Hødd | 1–1 | «i går» | SMP 20.5.1968 s. 3 og 6 | #417 |
@@ -545,6 +545,39 @@ Nasjonalbiblioteket.
 | 1976-10-03 | Larvik Turn–AaFK | 0–1 | «på Lovisenlund i går» | SMP 4.10.1976 s. 6 | #432 |
 | 1976-10-17 | AaFK–Nessegutten (kvalifisering) | 0–1 | «I går» | SMP 18.10.1976 s. 7 | #432 |
 
+- **De 16 manglende seriekampene fra 1952–1954 står i SMP.** 15 har dagen i
+  referatet. For AaFK–Langevåg 30.5.1954 har SMP referatet uten dag, og dagen
+  er hentet fra Sunnmøre Arbeideravis; TK har samme resultat. AaFK–Molde 1952
+  ble spilt 1. pinsedag, AaFK–Langevåg 1953 2. pinsedag og AaFK–Rollon 1954
+  onsdag 11. august. Rollon-kampen står også i TK 12.8.1954 s. 1, som raden
+  sa ikke hadde den.
+- **Tre resultater i TK er ikke ført.** AaFK–Træff 1952 er ført 4–0 etter
+  SMP, Sunnmøre Arbeideravis, tabellen i TK 5.8.1952 og medlemsbladet 1965;
+  referatet i TK sier 3–0. AaFK–Langevåg 1953 er ført 2–2 etter SMP,
+  Romsdalsposten 26.5.1953 s. 2 og medlemsbladet 1965; TK sier 1–1.
+  AaFK–Ørsta 27.9.1953 er ført 3–1 etter SMP, Romsdalsposten 28.9.1953 s. 5,
+  tabellen i TK og medlemsbladene 1953 og 1965; spalten i TK sier 3–0. De tre
+  står som løste konflikter i kampfilene. I AaFK–Hødd 1952 har spalten i TK
+  5–1, men referatet og tabellen der har 4–1, som SMP.
+- **Langevåg-kampen 25.5.1953 var AaFKs hjemmekamp,** ikke Langevåg–AaFK som
+  raden sa. Høstkampen 1952 ble spilt i Langevåg, og SMP legger kampen til
+  Aksla stadion. Rollon–AaFK 30.8.1953 står med Rollon først, som i spalten i
+  TK, fordi vårkampen 23.5.1954 var AaFKs hjemmekamp. Resultatlista i SMP og
+  medlemsbladet 1965 setter AaFK først.
+- **Landsdelsserien 1952/53 og 1953/54 har alle 14 seriekampene.** 1953/54
+  går opp med sluttabellen, 9–2–3 og 32–17. 1952/53 gjør det ikke; se
+  merknaden om CFK–AaFK 10.8.1952.
+- **Målscorerne for 1952–1954 er ført i lesefilene**
+  [sunnmorsposten-1952.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1952.yaml),
+  [sunnmorsposten-1953.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1953.yaml) og
+  [sunnmorsposten-1954.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1954.yaml), og målet i
+  AaFK–Langevåg 1954 i
+  [sunnmore-arbeideravis-1954.yaml](../../data/discovery/facsimile-readings/sunnmore-arbeideravis-1954.yaml).
+  Fem av de 16 kampene har målene i kampfila, og fire av dem har mål uten
+  minutt. I de elleve andre navngir ikke referatet alle målscorerne, så
+  målene står bare i lesefilene. Ingen av referatene har laguttak.
+  Langevågbanen og Ørsta stadion finnes ikke i baneregisteret og står bare i
+  lesefilene.
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
   bygd på OCR av de samme sidene i SMP. Faksimilen viser at begge var
@@ -670,6 +703,34 @@ Nasjonalbiblioteket.
   27.8, Langevåg–AaFK og AaFK–Molde. Bare referatet fra Hødd–AaFK har
   laguttak, for begge lag. ÅFKs keeper, Tafjord, og to andre spillere har ikke
   fornavn i noen av utgavene og står som avisa skriver dem.
+- **De ti manglende seriekampene fra 1965 og 1966 står i SMP.** Åtte har
+  dagen i referatet. For AaFK–Molde 6.8.1966 og CFK–AaFK 25.9.1966 er dagen
+  hentet fra Sunnmøre Arbeideravis. Langevåg–AaFK 1965 og AaFK–Langevåg 1966
+  ble spilt lørdag, og Herd–AaFK 1966 Kristi himmelfartsdag, torsdag 19. mai.
+  TK sier «søndag» om Herd-kampen, men tabellen i TK 16.5 viser at den ikke
+  var spilt da. Langevåg–AaFK 1965 står i TK 13.9.1965 s. 6, som raden sa
+  ikke hadde den. TK har ikke referat fra AaFK–Molde 1966, men resultatet
+  følger av tabellene der, og SMP og Sunnmøre Arbeideravis har det samme.
+- **Pausestillingen i TK skiller i to kamper.** TK har 1–0 ved pause i
+  AaFK–Langevåg 1966 og Herd–AaFK 1966. SMP har 2–1 og 1–1, som går opp med
+  målminuttene, og kampfilene følger SMP.
+- **1965 og 1966 er komplette.** Begge sesongene har alle 14 seriekampene, og
+  ÅFK-raden går opp i sluttabellen: 1965 8–4–2 og 46–20, 1966 8–2–4 og 29–23.
+- **Målscorerne for 1965 og 1966 er ført i lesefilene**
+  [sunnmorsposten-1965.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1965.yaml) og
+  [sunnmorsposten-1966.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1966.yaml). Alle ti kampene har
+  målene i kampfila, og sju av dem har mål uten minutt. I AaFK–Molde 1966 gir
+  SMP og Sunnmøre Arbeideravis ulike minutter for 2–0, så det målet står uten
+  minutt. Referatene fra AaFK–Langevåg og Herd–AaFK 1966 har laguttak for
+  begge lag, og AaFK–Molde 1966 for ÅFK.
+- **Navn som skiller.** Dommeren i AaFK–Molde 1966 heter Weiseth i SMP og
+  Per Waiset i Sunnmøre Arbeideravis, og det står som uløst konflikt i
+  kampfila. TK skriver dommeren i CFK–AaFK 1966 Harry Elgsås, SMP Elvsås. SMP
+  har Leif Havnevik for 2–2-målet i CFK–AaFK 1966, mens referatene ellers i
+  1966 har Kjell Havnevik; navnet står som avisa skriver det. Straumgjerde
+  finnes ikke i baneregisteret og står bare i lesefila.
+- **Tilskuertallene i referatene fra 1952–1954 og 1965–1966 er omtrentlige**
+  og er ikke ført i kampfilene.
 - **Alle 14 seriekampene fra 1968 står i SMP.** Elleve har dagen i
   referatet. Aurskog–AaFK, Raufoss–AaFK og Gjøvik-Lyn–AaFK har den ikke, og
   dagen er hentet fra egne referater i Arbeiderbladet og Oppland Arbeiderblad.
@@ -1021,12 +1082,13 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 - 1948–49: Sluttabellen i TK 30.5.1949 s. 1 gir Ålesund 4–3–3, 22–17 og 11 poeng, som arkivet. Av de ti kampene er fire ført inn, fire holdt tilbake, og to finnes i arkivet med en annen dato (Rollon 6–3 og Molde 2–1, se «Høsten 1948»). AaFK–Rollon 5–1 24.4.1949 (TK 25.4.1949 s. 3) var en «fotballkamp» før serien; tabellen 16.5 teller den ikke. Ikke ført.
 - 1949–50: Sluttabellen i TK 30.5.1950 s. 2 gir Ålesund 5–5–0, 21–13 og 15 poeng, som arkivet. Sju kamper er ført inn og tre holdt tilbake.
 - 1950–51: Tabellen i TK 18.9.1950 s. 6 går opp med de seks høstkampene (17–5), og sluttabellen 21.5.1951 s. 2 gir Ålesund 6–2–2, 30–7 og 14 poeng, som arkivet. Ingen seriekamper ble spilt i oktober og november. Fire kamper er ført inn og seks holdt tilbake. Medlemsbladet 1950 (3b73, s. 8) har privatkampen Eid–AaFK 2–7 på Nordfjordeid 6.8.1950, samme dag som CFK–AaFK 0–7 i Kristiansund. Det kan ha vært to lag fra klubben, eller datoen i bladet kan være feil. Ikke kontrollert. TK 9.10.1950 s. 4 har Ålesund–Rollon om Jangardpokalen «i går»; ikke seriekamp, ikke ført.
+- 1952-08-10: Landsdelsserien 1952/53 går ikke opp for AaFK. De 13 andre kampene gir 6–4–3 og 35–24, og sluttabellen sier 7–4–3 og 35–24. Den går bare opp om CFK–AaFK, ført 3–1 etter TK 11.8.1952 s. 2, telte som seier uten mål. Medlemsbladet 1965 har en rad ÅFK–Clausenengen 0–0 fra 1952 som ikke er koblet til noen kamp. Ikke endret; oppfølging.
 - 1958-05-23 (fredag): NM 1. runde AaFK–Rollon 2–1, TK 27.5.1958 s. 2 («fredag kveld», «Cupkamper»). Ikke i arkivet, ikke seriekamp; oppfølging. resultGroupId nm-1958-rollon-runde-1 i 1965-bladet samler trolig både seriekampen 7.5 (2–0) og cupkampen (2–1).
 - 1961-04-23: Molde–AaFK 1–3 var en treningskamp («Svak treningskamp på Reknesbanen»), ikke seriekamp.
 - 1961-04-30: arkivet førte VRF–AaFK 1–2 som seriekamp. 1961-bladet, kretsens årsrapport 1961 og 1965-bladet fører den som NM 1. runde, og sluttabellen for 1960/61 går bare opp uten den. Kampen er flyttet til NM 1. runde mandag 22.5.1961, 2. pinsedag, etter referatet i SMP 23.5.1961 s. 6 («i går»), med unntakene fra #438. Siden arkivet bygde på, SMP 7.12.1961 s. 1, er en nyhetsforside uten fotball.
 - 1963: TK-spaltene heter «Kamper – mål» og oppgir ingen dag.
 - 1964-08-30: arkivet har AaFK–Herd 1–1 (medlemsbladet 1964). 1965-bladet har både Herd 1–1 og Herd 2–1 uten stjerne; TK fører Herd–Ålesund 1–1 i pinsen, så 2–1 kan være hjemmekampen 30.8. TK 31.8 er ikke tilgjengelig i API-et. Kontrollert i SMP: kampen 30.8 ble utsatt, 2–1 ble spilt torsdag 27.8, og 1–1 er pinsekampen (se «Datert senere»).
-- 1966: arkivet hadde ingen seriekamper fra 1966. Tabellene i TK (16.5, 20.5, 23.5, 20.6, 22.8, 29.8, 5.9, 26.9) går opp med alle 14 resultatene, også de som er holdt tilbake.
+- 1966: arkivet hadde ingen seriekamper fra 1966. Tabellene i TK (16.5, 20.5, 23.5, 20.6, 22.8, 29.8, 5.9, 26.9) går opp med alle 14 resultatene, også de som er holdt tilbake. De sju som var holdt tilbake, er senere ført fra SMP og Sunnmøre Arbeideravis (se «Datert senere»), og sesongen går opp med sluttabellen, 8–2–4 og 29–23.
 - 1966-09-11: TK 12.9.1966 s. 8 har en notis om «Braatt og Ålesund» 2–2 på KFK-gresset «i går». Samme dag spilte ÅFK mot VRF (s. 10), og runden hadde Braatt–Åndalsnes. Notisen gjelder trolig Braatt–Åndalsnes med trykkfeil. Ikke ført.
 - 1966-10-02: Åndalsnes protesterte på at kampen ble flyttet til grusbanen på Nørve. Utfallet av protesten er ikke kontrollert.
 - 1967: med de tre kampene har arkivet alle 14 seriekampene i 3. divisjon Møre 1967.
