@@ -124,9 +124,10 @@ describe("Avisartikler i webarkivet", () => {
     // Arbeideravis og Møre. Seriekampene mot Skarbøvik i mai og Framtid i oktober 1960 fikk tre
     // referater til i Sunnmørsposten og Sunnmøre Arbeideravis, men hadde artikler fra før.
     // Privatkampen mot Valder i august 1963 og de to mot Langevåg sommeren 1964 kom til med
-    // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis.
-    expect(articles).toHaveLength(2022);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1556);
+    // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis. Sju seriekamper fra
+    // 1977 og 1978 og cupkampen mot Bergsøy i 1977 kom til med referatene i Sunnmørsposten.
+    expect(articles).toHaveLength(2030);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1564);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

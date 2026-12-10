@@ -1,0 +1,57 @@
+id: 1977-06-08-bergsoy-aalesunds-fk
+date: 1977-06-08
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1977
+  stage: regular_season
+  round: 1
+home:
+  clubId: bergsoy
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+referee: Storm Andresen
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/130c42b83642e92a39bd4378cfc3cb39?page=6
+    date: 1977-06-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/130c42b83642e92a39bd4378cfc3cb39?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 9.6.1977 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo ut Bergsøy 1–0 i 1. runde i cupen «på den vanskelige Bergsøy-banen i går kveld», onsdag 8. juni. Medlemsbladet 1977 nr. 3–4 s. 11 fører cupens 1. runde som AaFK–Bergsøy 1–0 borte. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/130c42b83642e92a39bd4378cfc3cb39?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-06-09, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
