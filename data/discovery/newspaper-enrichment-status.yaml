@@ -19,29 +19,29 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2294
-  withSmpMention: 1472
-  matchReports: 1383
-  postMatchEvidence: 1390
-  canonicalLinked: 1404
-  ocrCorrelated: 1391
-  facsimileReviewed: 1269
+  canonicalMatchesInScope: 2296
+  withSmpMention: 1473
+  matchReports: 1384
+  postMatchEvidence: 1391
+  canonicalLinked: 1405
+  ocrCorrelated: 1392
+  facsimileReviewed: 1270
   noOcrCandidate: 61
   notFound: 0
-  pending: 827
-  residualQueue: 924
-  enrichmentComplete: 1370
+  pending: 828
+  residualQueue: 925
+  enrichmentComplete: 1371
   residualNoOcrCandidate: 61
   residualConflictCandidate: 13
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
   lineups: 1219
-  goalscorers: 1771
-  arenas: 1749
-  attendances: 1331
-  referees: 1742
-  halfTimeScores: 2040
+  goalscorers: 1772
+  arenas: 1751
+  attendances: 1332
+  referees: 1744
+  halfTimeScores: 2042
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
@@ -49,14 +49,14 @@ totals:
   newEvents: 3443
   newArenas: 684
   newAttendances: 524
-  newReferees: 894
-  newHalfTimeScores: 879
+  newReferees: 895
+  newHalfTimeScores: 880
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1983
-  ocrCandidates: 1953
-  visuallyReviewedPages: 1270
+  searchedIssues: 1984
+  ocrCandidates: 1954
+  visuallyReviewedPages: 1271
   averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
@@ -1500,29 +1500,29 @@ seasons:
     visuallyReviewedPages: 16
     averageCandidatesPerReviewedMatch: 1.71
   "1957":
-    canonicalMatchesInScope: 26
-    withSmpMention: 17
-    matchReports: 17
-    postMatchEvidence: 17
-    canonicalLinked: 17
-    ocrCorrelated: 17
-    facsimileReviewed: 15
+    canonicalMatchesInScope: 28
+    withSmpMention: 18
+    matchReports: 18
+    postMatchEvidence: 18
+    canonicalLinked: 18
+    ocrCorrelated: 18
+    facsimileReviewed: 16
     noOcrCandidate: 1
     notFound: 0
-    pending: 8
-    residualQueue: 9
-    enrichmentComplete: 17
+    pending: 9
+    residualQueue: 10
+    enrichmentComplete: 18
     residualNoOcrCandidate: 1
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 13
-    arenas: 16
-    attendances: 1
-    referees: 14
-    halfTimeScores: 19
+    goalscorers: 14
+    arenas: 18
+    attendances: 2
+    referees: 16
+    halfTimeScores: 21
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -1530,15 +1530,15 @@ seasons:
     newEvents: 30
     newArenas: 0
     newAttendances: 0
-    newReferees: 13
-    newHalfTimeScores: 14
+    newReferees: 14
+    newHalfTimeScores: 15
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 21
-    ocrCandidates: 21
-    visuallyReviewedPages: 15
-    averageCandidatesPerReviewedMatch: 1.17
+    searchedIssues: 22
+    ocrCandidates: 22
+    visuallyReviewedPages: 16
+    averageCandidatesPerReviewedMatch: 1.16
   "1958":
     canonicalMatchesInScope: 28
     withSmpMention: 23
@@ -4403,6 +4403,7 @@ queue:
   - 1956-10-07-aalesunds-fk-rollon
   - 1956-10-14-braatt-aalesunds-fk
   - 1957-04-27-aalesunds-fk-rollon
+  - 1957-07-04-aalesunds-fk-guard
   - 1957-07-27-aalesunds-fk-kfk
   - 1957-07-28-aalesunds-fk-westbahn-linz
   - 1957-08-18-rollon-aalesunds-fk
@@ -17364,6 +17365,57 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1957-04-08, side 6, bekrefter Aalesunds FK–Aksla 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-04-09-aalesunds-fk-guard
+    date: 1957-04-09
+    season: 1957
+    opponent: Guard
+    opponentClubId: guard
+    competition: sunnmorscupen
+    homeAway: home
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a9d8b3c3465eb77739df6d5c03d3ce0e
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570410_75_85_1
+      url: https://www.nb.no/items/a9d8b3c3465eb77739df6d5c03d3ce0e?page=4
+      issued: 1957-04-10
+      page: "5"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-04-10, side 5, bekrefter Aalesunds FK–Guard 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-04-11-aalesunds-fk-spjelkavik
     date: 1957-04-11
     season: 1957
@@ -18001,6 +18053,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1957-07-01, side 2, bekrefter Stranda–Aalesunds FK 3–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-07-04-aalesunds-fk-guard
+    date: 1957-07-04
+    season: 1957
+    opponent: Guard
+    opponentClubId: guard
+    competition: sommercupen
+    homeAway: home
+    score: 11-1
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1957-07-16-aalesunds-fk-herd
     date: 1957-07-16
     season: 1957

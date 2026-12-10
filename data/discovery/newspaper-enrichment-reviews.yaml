@@ -8328,6 +8328,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1957-04-08, side 6, bekrefter Aalesunds FK–Aksla 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-04-09-aalesunds-fk-guard
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: a9d8b3c3465eb77739df6d5c03d3ce0e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570410_75_85_1
+        url: https://www.nb.no/items/a9d8b3c3465eb77739df6d5c03d3ce0e?page=4
+        issued: 1957-04-10
+        page: "5"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: a9d8b3c3465eb77739df6d5c03d3ce0e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570410_75_85_1
+    url: https://www.nb.no/items/a9d8b3c3465eb77739df6d5c03d3ce0e?page=4
+    issued: 1957-04-10
+    page: "5"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-04-10, side 5, bekrefter Aalesunds FK–Guard 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-04-11-aalesunds-fk-spjelkavik
     status: ocr_correlated
     reviewMethod: facsimile

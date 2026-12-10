@@ -29,6 +29,11 @@
 # fører uten dato. Referatet 24.5 gir rekkefølgen på målene, og utligningen kom «to minutter før
 # slutt», som føres som minutt 88. Avisa setter Aksla først, men bladet og SMA har ÅFK først.
 #
+# Så kommer vårcupkampen mot Guard på Nørvebanen tirsdag 9.4.1957. Den ble holdt tilbake fordi
+# årsrapporten har 2–0. Sunnmøre Arbeideravis har eget referat med 1–0, som denne avisa og bladene.
+# Avisa nevner ikke målscoreren, så målet føres fra SMA. Sommercupkampen mot Guard 4.7.1957 har
+# ingen lesing her, fordi avisa har 11–0 og arkivet følger SMA og bladene, som har 11–1.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
 contract: nb-facsimile-readings@1
@@ -306,3 +311,19 @@ readings:
       Første mål kom etter over 70 minutter, Larsens 4 minutter senere og Slinnings andre 5 minutter
       etter det. Avisa skriver bare «Ystenes». Fornavnet er fra SMA. Ingen tilskuertall eller
       laguttak.
+  - matchId: 1957-04-09-aalesunds-fk-guard
+    issueId: "a9d8b3c3465eb77739df6d5c03d3ce0e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570410_75_85_1
+    issued: 1957-04-10
+    page: 5
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebanen
+    referee: Rolf Larssen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home }
+    eventsWithheld: Avisa nevner ikke målscoreren. Målet kom på et oppløp i slutten av 1. omgang.
+    note: >-
+      Kampen var en av de to siste innledende kampene i kretsens vårcup, spilt i regn på en dårlig
+      bane. Ingen tilskuertall eller laguttak.

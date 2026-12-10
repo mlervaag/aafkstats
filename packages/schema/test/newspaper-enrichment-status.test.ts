@@ -538,8 +538,9 @@ describe("newspaper enrichment status", () => {
       "1957-08-01-aalesunds-fk-spjelkavik",
       // Og privatkampen mot Rollon 26. juni 1957, som 1957-bladet fører uten dato.
       "1957-06-26-aalesunds-fk-rollon",
-      // Og privatkampen mot Aksla 23. mai 1957.
+      // Og privatkampen mot Aksla 23. mai 1957, og vårcupkampen mot Guard 9. april 1957.
       "1957-05-23-aalesunds-fk-aksla",
+      "1957-04-09-aalesunds-fk-guard",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
@@ -562,11 +563,12 @@ describe("newspaper enrichment status", () => {
     expect(inRange.filter((entry) => datert1948Til1951.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(datert1948Til1951.size).fill("complete"));
     // ÅFK–Rollon 27.4.1957 er datert fra Sunnmøre Arbeideravis fordi Sunnmørsposten bare hadde
-    // annonsen og ikke noe referat. Uten en SMP-gjennomgang står den som rest, og den hører ikke
-    // til låsen.
-    const utenSmp = new Set(["1957-04-27-aalesunds-fk-rollon"]);
+    // annonsen og ikke noe referat. ÅFK–Guard 4.7.1957 har referat i Sunnmørsposten, men med 11–0,
+    // mens arkivet følger Sunnmøre Arbeideravis og bladene med 11–1. Uten en SMP-gjennomgang står
+    // begge som rest, og de hører ikke til låsen.
+    const utenSmp = new Set(["1957-04-27-aalesunds-fk-rollon", "1957-07-04-aalesunds-fk-guard"]);
     expect(inRange.filter((entry) => utenSmp.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
-      .toEqual(["residual"]);
+      .toEqual(["residual", "residual"]);
     const scaled = inRange.filter((entry) =>
       !datertSenere.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId)
       && !datert1952Til1966.has(entry.matchId) && !datert1948Til1951.has(entry.matchId) && !utenSmp.has(entry.matchId));
