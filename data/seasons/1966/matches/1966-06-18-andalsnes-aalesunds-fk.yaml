@@ -15,6 +15,7 @@ away:
   score: 5
   halfTimeScore: 1
 neutralVenue: false
+referee: Arne Henningsen
 events:
   - minute: 20
     type: goal
@@ -48,6 +49,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/d81f998a8682e045f593a7db4dc99c7f?page=6
     date: 1966-06-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2fcf669c96bd99000f6d96154537b2ac?page=1
+    date: 1966-06-20
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/d81f998a8682e045f593a7db4dc99c7f?page=6
@@ -68,6 +72,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1966-06-20, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2fcf669c96bd99000f6d96154537b2ac?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-06-20, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

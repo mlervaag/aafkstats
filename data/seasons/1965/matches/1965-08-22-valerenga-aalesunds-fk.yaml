@@ -10,14 +10,36 @@ competition:
 home:
   clubId: valerenga
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
-externalReports: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Terje Hellerud
+  - minute: 43
+    type: goal
+    team: home
+    player: Per Knudsen
+  - minute: 72
+    type: goal
+    team: away
+    player: Stakkeng
+  - type: goal
+    team: home
+    player: Bruno Larsen
+  - type: goal
+    team: home
+    player: Åge Sørensen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bba172222ae9e118114b323e384e2988?page=2
+    date: 1965-08-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1965/Cup.html
@@ -34,23 +56,33 @@ providers:
   - providerId: sunnmore-fotballkrets
     url: https://www.fotball.no/globalassets/krets/sunnmore/om-kretsen/arsrapporter/arsrapport-1965.pdf
     retrievedAt: 2026-08-15
-    fields: &a1
+    fields:
       - competition
       - competition.round
       - home.clubId
       - away.clubId
       - home.score
       - away.score
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1965-cup-1965-08-22-valerenga-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bba172222ae9e118114b323e384e2988?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-08-23, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1965
     page: "4"
-    fields: *a1
+    fields:
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
     fields:
@@ -58,3 +90,9 @@ sources:
       - away.score
       - competition
     note: Klubbens egen sesongoppstilling (skann 45) fører NM 4. runde mot Vålerengen 1–4 sett fra ÅFK, spilt på Ullevaal. Bekrefter resultatet uavhengig av kretsårsrapporten; kilden gir ingen dato.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1965-cup-1965-08-22-valerenga-aalesunds-fk
+manual: []

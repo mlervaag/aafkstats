@@ -16,6 +16,8 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 400
+referee: Åsmund Godø
 events:
   - type: penalty_goal
     team: home
@@ -31,6 +33,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/ec2d139e235e708ec9f207c32d967b7c?page=6
+    date: 1966-05-31
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b0ac8a09525829ddf71e9540a6604858?page=2
     date: 1966-05-31
 providers:
   - providerId: nasjonalbiblioteket
@@ -53,6 +58,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1966-05-31, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0ac8a09525829ddf71e9540a6604858?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-05-31, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

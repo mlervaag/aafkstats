@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Åsmund Godø
 events:
   - minute: 52
     type: goal
@@ -27,6 +28,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/9f6a99d642d437eef8edc25185f27730?page=11
+    date: 1965-05-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8ccedb890db3f757ab65f5600513a87e?page=1
     date: 1965-05-03
 providers:
   - providerId: nasjonalbiblioteket
@@ -49,6 +53,13 @@ providers:
       - venueId
       - events
     note: Lest i faksimile av Tidens Krav 1965-05-03, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8ccedb890db3f757ab65f5600513a87e?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-05-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []

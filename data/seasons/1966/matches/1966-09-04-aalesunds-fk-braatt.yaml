@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Johan Haukeberg
 events:
   - minute: 69
     type: goal
@@ -25,9 +26,27 @@ events:
     type: goal
     team: home
     player: Steinar Nedregård
+lineups:
+  home:
+    starters:
+      - Urke
+      - Kleive
+      - Loe
+      - Øiehaug
+      - Bjørge
+      - H. Aarøe
+      - Oskar Pedersen
+      - Nedregård
+      - Bugge Aarøe
+      - Kristoffersen
+      - Gjerde
+    subs: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/cb8dbd70fa21c6c69576a8c01ac03134?page=5
+    date: 1966-09-05
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7e2684ae9ea7c76e70b091b1e6bf708f?page=2
     date: 1966-09-05
 providers:
   - providerId: nasjonalbiblioteket
@@ -50,6 +69,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1966-09-05, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7e2684ae9ea7c76e70b091b1e6bf708f?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-09-05, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

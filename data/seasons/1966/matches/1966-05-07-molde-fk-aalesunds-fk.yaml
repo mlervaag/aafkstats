@@ -9,13 +9,14 @@ competition:
 home:
   clubId: molde-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: molde-idrettspark
 neutralVenue: false
+referee: Karl Kristiansen
 events:
   - minute: 1
     type: goal
@@ -24,9 +25,41 @@ events:
   - type: goal
     team: home
     player: Harry Hestad
+lineups:
+  home:
+    starters:
+      - Sylte
+      - Vestad
+      - Brakstad
+      - Bjørnset
+      - Rimstad
+      - Pedersen
+      - Kanestrøm
+      - Trønningsdal
+      - Austnes
+      - Fuglseth
+      - Hestad
+    subs: []
+  away:
+    starters:
+      - Urke
+      - Kleive
+      - Johnsen
+      - Dybvik
+      - Bjørge
+      - Gjerde
+      - Havnevik
+      - Kristoffersen
+      - Nedregård
+      - Jansen
+      - Stakkeng
+    subs: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/e48ba0123e0e14dd9db51b8266a81e5b?page=6
+    date: 1966-05-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/809d43ded9d435b71169e38e6e84ff01?page=2
     date: 1966-05-09
 providers:
   - providerId: nasjonalbiblioteket
@@ -47,6 +80,17 @@ providers:
       - venueId
       - events
     note: Lest i faksimile av Tidens Krav 1966-05-09, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/809d43ded9d435b71169e38e6e84ff01?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-05-09, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

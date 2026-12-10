@@ -17,10 +17,49 @@ away:
 venueId: kristiansund-stadion
 neutralVenue: false
 referee: Leif Røsand
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Aasprong
+  - minute: 25
+    type: goal
+    team: away
+    player: Jansen
+  - minute: 32
+    type: goal
+    team: home
+    player: Sørlie
+  - minute: 33
+    type: goal
+    team: away
+    player: Bugge Aarøe
+  - minute: 46
+    type: goal
+    team: away
+    player: Jansen
+  - minute: 57
+    type: penalty_goal
+    team: away
+    player: Bror Johansen
+  - minute: 61
+    type: goal
+    team: home
+    player: Aasprong
+  - minute: 63
+    type: goal
+    team: away
+    player: Bugge Aarøe
+  - minute: 75
+    type: goal
+    team: home
+    player: Aandal
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/30be618467a96b7a810e0bbddd3b138f?page=5
+    date: 1965-05-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c865a23572bf922b1f789bb03e3e3656?page=5
     date: 1965-05-24
 providers:
   - providerId: nasjonalbiblioteket
@@ -43,6 +82,13 @@ providers:
       - venueId
       - referee
     note: Lest i faksimile av Tidens Krav 1965-05-24, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c865a23572bf922b1f789bb03e3e3656?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-05-24, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"

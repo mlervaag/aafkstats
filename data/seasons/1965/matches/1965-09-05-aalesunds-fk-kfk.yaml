@@ -9,11 +9,11 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: kfk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
 events:
@@ -27,6 +27,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a6245b1900f9d49b4fff8b49c685fc3b?page=9
+    date: 1965-09-06
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a4f5d657b1ade53968b355cfa5940787?page=2
     date: 1965-09-06
 providers:
   - providerId: nasjonalbiblioteket
@@ -47,6 +50,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1965-09-06, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4f5d657b1ade53968b355cfa5940787?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-09-06, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -57,7 +68,19 @@ sources:
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–KFK 1–1 som hjemmekamp i 3. divisjon avd. Møre.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: "? Havnerås (b), 73 Steinar Nedregård (h)"
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/a6245b1900f9d49b4fff8b49c685fc3b?page=9
+      - value: 50 Aasprong (b), 75 Nedregård (h)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/a4f5d657b1ade53968b355cfa5940787?page=2"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []
