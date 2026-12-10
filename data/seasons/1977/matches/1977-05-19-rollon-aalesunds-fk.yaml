@@ -1,0 +1,55 @@
+id: 1977-05-19-rollon-aalesunds-fk
+date: 1977-05-19
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1977
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - type: penalty_goal
+    team: away
+    player: Stan Williams
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ac4ab37f3f69e7ee45f22632d53eccbe?page=7
+    date: 1977-05-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac4ab37f3f69e7ee45f22632d53eccbe?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 20.5.1977 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir Rollon–ÅFK 0–1. Sunnmøre Arbeideravis onsdag 18.5.1977 s. 14 sier at den utsatte seriekampen spilles på Aksla stadion «i morgen på Kristi Himmelfartsdag», torsdag 19. mai. Medlemsbladet 1977 nr. 3–4 s. 11 fører Rollon borte 1–0 til AaFK. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac4ab37f3f69e7ee45f22632d53eccbe?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-05-20, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
