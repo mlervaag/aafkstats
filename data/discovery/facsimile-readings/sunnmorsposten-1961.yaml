@@ -16,8 +16,12 @@
 # og Tippecupen mot Brage. «ÅFK leder etter 5 min.» føres som minutt 5 og «Etter halvtimen» som
 # minutt 30.
 #
-# De to siste er privatkampene i oktober mot Aksla og Østsiden. Aksla-referatet har ikke noe dagord,
+# Så kommer privatkampene i oktober mot Aksla og Østsiden. Aksla-referatet har ikke noe dagord,
 # så dagen er fra annonsen og forhåndsomtalen lørdag 7.10. «Etter 5 min.» føres som minutt 5.
+#
+# Sist står NM 1. runde mot VRF 2. pinsedag 22. mai. Arkivet hadde den som seriekamp 30. april
+# etter Sunnmørsposten 7.12.1961 s. 1, men den siden er en nyhetsforside uten fotball. «Det tok
+# 40 min» føres som minutt 40 og «10 min. ute i 2. omg.» som minutt 55.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1961.yaml
@@ -376,3 +380,19 @@ readings:
       Svedberg, tidligere FFK, gjorde selvmål til 1–0 etter 5 min. Iversen nikket inn 2–1 før pause.
       Aarø gjorde selvmål til 2–2, og Johan Pedersen skjøt en straffe utenfor før Bror Johansen nikket
       inn 3–2. Tilskuertallet er trykt som omlag 1500. Ingen laguttak.
+  - matchId: 1961-05-22-velledalen-ringen-aalesunds-fk
+    issueId: "4956e73a1bf09ad87b3530b31d6ae0da"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610523_79_115_1
+    issued: 1961-05-23
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 800
+    events:
+      - { minute: 40, type: penalty_goal, team: away, player: Finsnes }
+      - { minute: 55, type: goal, team: home, player: Kornberg }
+      - { type: goal, team: away, player: Bror Johansen }
+    note: >-
+      Cupkamp på Straumgjerde, som ikke står i arkivet. Bror Johansen nikket inn 2–1 noen sekunder
+      etter utlikningen og står uten minutt. ÅFK fikk et mål annullert for offside. Dommeren står bare
+      med etternavn. Tilskuertallet står i overskriften. Ingen laguttak.

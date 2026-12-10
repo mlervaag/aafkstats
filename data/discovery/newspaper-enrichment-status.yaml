@@ -20,43 +20,43 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2189
-  withSmpMention: 1300
-  matchReports: 1201
-  postMatchEvidence: 1210
-  canonicalLinked: 1230
-  ocrCorrelated: 1216
-  facsimileReviewed: 1061
-  noOcrCandidate: 86
+  withSmpMention: 1301
+  matchReports: 1202
+  postMatchEvidence: 1211
+  canonicalLinked: 1231
+  ocrCorrelated: 1217
+  facsimileReviewed: 1062
+  noOcrCandidate: 85
   notFound: 0
   pending: 871
-  residualQueue: 1002
-  enrichmentComplete: 1187
-  residualNoOcrCandidate: 86
+  residualQueue: 1001
+  enrichmentComplete: 1188
+  residualNoOcrCandidate: 85
   residualConflictCandidate: 14
   residualPreviewOnly: 17
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1213
-  goalscorers: 1668
+  goalscorers: 1669
   arenas: 1633
-  attendances: 1306
+  attendances: 1307
   referees: 1583
-  halfTimeScores: 1901
+  halfTimeScores: 1902
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12173
   newGoalscorers: 0
-  newEvents: 3065
+  newEvents: 3068
   newArenas: 616
-  newAttendances: 501
+  newAttendances: 502
   newReferees: 736
-  newHalfTimeScores: 741
+  newHalfTimeScores: 742
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
   searchedIssues: 1986
   ocrCandidates: 1946
-  visuallyReviewedPages: 1062
+  visuallyReviewedPages: 1063
   averageCandidatesPerReviewedMatch: 1.48
 seasons:
   "1915":
@@ -1661,43 +1661,43 @@ seasons:
     averageCandidatesPerReviewedMatch: 3.5
   "1961":
     canonicalMatchesInScope: 30
-    withSmpMention: 18
-    matchReports: 18
-    postMatchEvidence: 18
-    canonicalLinked: 18
-    ocrCorrelated: 18
-    facsimileReviewed: 18
-    noOcrCandidate: 4
+    withSmpMention: 19
+    matchReports: 19
+    postMatchEvidence: 19
+    canonicalLinked: 19
+    ocrCorrelated: 19
+    facsimileReviewed: 19
+    noOcrCandidate: 3
     notFound: 0
     pending: 8
-    residualQueue: 12
-    enrichmentComplete: 18
-    residualNoOcrCandidate: 4
+    residualQueue: 11
+    enrichmentComplete: 19
+    residualNoOcrCandidate: 3
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 6
+    goalscorers: 7
     arenas: 19
-    attendances: 1
+    attendances: 2
     referees: 12
-    halfTimeScores: 20
+    halfTimeScores: 21
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 20
+    newEvents: 23
     newArenas: 2
-    newAttendances: 0
+    newAttendances: 1
     newReferees: 9
-    newHalfTimeScores: 16
+    newHalfTimeScores: 17
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
     searchedIssues: 26
     ocrCandidates: 26
-    visuallyReviewedPages: 18
+    visuallyReviewedPages: 19
     averageCandidatesPerReviewedMatch: 1.18
   "1962":
     canonicalMatchesInScope: 35
@@ -4467,7 +4467,6 @@ queue:
   - 1960-10-02-aalesunds-fk-framtid
   - 1960-10-09-molde-fk-aalesunds-fk
   - 1960-10-16-aalesunds-fk-hodd
-  - 1961-04-30-velledalen-ringen-aalesunds-fk
   - 1961-05-14-aalesunds-fk-langevag
   - 1961-05-27-aalesunds-fk-braatt
   - 1961-06-22-aalesunds-fk-koge-bk
@@ -17747,47 +17746,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1961-04-29, side 6, bekrefter Aalesunds FK–Herd 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
-  - matchId: 1961-04-30-velledalen-ringen-aalesunds-fk
-    date: 1961-04-30
-    season: 1961
-    opponent: Velledalen/Ringen
-    opponentClubId: velledalen-ringen
-    competition: forstedivisjon
-    homeAway: away
-    score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
-    review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 1
-      ocrCandidates: 1
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
-      newPlayers: 0
-      newEvents: 0
-      newHistoricalObservations: 0
-      falsePositive: false
-      differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
   - matchId: 1961-05-07-kfk-aalesunds-fk
     date: 1961-05-07
     season: 1961
@@ -17864,6 +17822,58 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1961-05-22-velledalen-ringen-aalesunds-fk
+    date: 1961-05-22
+    season: 1961
+    opponent: Velledalen/Ringen
+    opponentClubId: velledalen-ringen
+    competition: nm
+    homeAway: away
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: true
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4956e73a1bf09ad87b3530b31d6ae0da
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610523_79_115_1
+      url: https://www.nb.no/items/4956e73a1bf09ad87b3530b31d6ae0da?page=5
+      issued: 1961-05-23
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - attendance
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-05-23, side 6, bekrefter Velledalen/Ringen–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-05-27-aalesunds-fk-braatt
     date: 1961-05-27
     season: 1961

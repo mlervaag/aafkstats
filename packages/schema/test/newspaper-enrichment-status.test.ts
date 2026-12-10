@@ -367,7 +367,8 @@ describe("newspaper enrichment status", () => {
     // fem som ble lest der etterpå: Sommercupen og privatkampen mot Herd i august. Det samme gjelder
     // de sju privat- og turneringskampene fra 1961 som ble lagt til sunnmorsposten-1961.yaml, og de
     // fire fra juni og juli 1961: VRF, Rollon, NM-kampen mot Langevåg og Tippecupen mot Brage. Så
-    // kom privatkampene mot Aksla og Østsiden i oktober 1961.
+    // kom privatkampene mot Aksla og Østsiden i oktober 1961, og NM-kampen mot VRF 22. mai 1961, som
+    // arkivet hadde som seriekamp 30. april.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -391,6 +392,7 @@ describe("newspaper enrichment status", () => {
       "1961-07-21-aalesunds-fk-herd",
       "1961-06-08-velledalen-ringen-aalesunds-fk", "1961-06-13-aalesunds-fk-rollon", "1961-06-25-aalesunds-fk-langevag",
       "1961-07-02-aalesunds-fk-brage", "1961-10-07-aalesunds-fk-aksla", "1961-10-22-aalesunds-fk-ostsiden-il",
+      "1961-05-22-velledalen-ringen-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
@@ -424,10 +426,12 @@ describe("newspaper enrichment status", () => {
       .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962)
       .filter((entry) => !lestILesefil.has(entry.matchId));
 
+    // VRF–AaFK 1–2 sto i batchen som seriekamp 30.4.1961. Den er flyttet til NM 1. runde 22. mai
+    // og lest i lesefila, så batchen har én kamp mindre for 1952–1962.
     expect([[1915, 1924], [1925, 1934], [1935, 1944], [1945, 1951], [1952, 1962]].map(([from, to]) =>
-      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 70]);
+      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 69]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
-    expect(scaled).toHaveLength(186);
+    expect(scaled).toHaveLength(185);
     // Lesingen av Søndmørsposten 1917–1926 og Sunnmørsposten 1927–1935 lenket referater til
     // 15 kamper i batchen som ikke hadde en samtidig Smp-omtale fra før. Kampene blir i
     // batchen, men nå med omtalen. Sunnmørsposten 1936–1947, lest med innlogget tilgang, ga én
@@ -440,12 +444,13 @@ describe("newspaper enrichment status", () => {
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(167);
     expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(127);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(7);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(48);
+    // Den flyttede VRF-kampen fra 30.4.1961 hadde ingen OCR-kandidat og sto som rest.
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(47);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
     expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(127);
     expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(127);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(120);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(66);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(65);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     // Bare faksimilegjennomganger legger til felt: OCR-batchen skal aldri gjøre det. De 26 lesingene
     // av Sunnmørsposten 1936–1947 kom i tillegg til den ene som var her fra før, og de 63 av

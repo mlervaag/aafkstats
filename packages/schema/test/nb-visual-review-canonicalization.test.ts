@@ -112,6 +112,9 @@ describe("kanonisering av visuell NB-review med streng faksimile-reaudit (PR 196
     // PR 196 leste Sunnmørsposten 20.4.1964 som VRF–AaFK 1–3 søndag 19. april. Siden sier
     // at ÅFK slo VRF 6–0 lørdag 18. april, og 1–3 er NM 1. runde 6. juni (Sunnmørsposten 8.6.1964).
     "nb-cand-sunnmore-fotballkrets-arsrapport-1964-1964-001": "1964-06-06-velledalen-ringen-aalesunds-fk",
+    // PR 196 førte VRF–AaFK 1–2 som seriekamp søndag 30. april 1961. Kampen er NM 1. runde, som
+    // Sunnmørsposten 23.5.1961 daterer til 2. pinsedag 22. mai.
+    "nb-cand-sunnmore-fotballkrets-arsrapport-1961-1961-001": "1961-05-22-velledalen-ringen-aalesunds-fk",
   };
 
   it("oppretter gyldige NB-observasjoner med payloadHash for alle 22 kanoniserte saker", () => {
