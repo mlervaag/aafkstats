@@ -1,0 +1,101 @@
+# Lesinger fra faksimilen av Vikebladet Vestposten, kampene mot Hødd 2001–2004.
+# Bare fakta fra kampfaktaboksene og stjernelistene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Avisa trykker spillerne med stjerner eller karakterer. De er vurderinger og føres ikke;
+# bare navnene føres. «(Navn i 28 min.)» er spilletid, og byttet føres uten minutt. Et
+# tilskuertall som er rundet av til hele femti eller hundre og ikke stemmer med arkivets
+# telling, føres i `attendanceApprox`.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/vikebladet-vestposten-2001-2004.yaml
+contract: nb-facsimile-readings@1
+newspaper: Vikebladet Vestposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form. Samme avis skriver navnene fullt i 2004.
+  Lars I. Moldskred: Lars Ivar Moldskred
+  Mads A. Værnes: Mads Andre Værnes
+  Andre Nevstad: André Nevstad
+  Paolo dos Santos: Paulo dos Santos
+readings:
+  - matchId: 2001-08-19-aalesunds-fk-hodd
+    issueId: "03a5e43f896507a566da79a1776cb6a2"
+    urn: URN:NBN:no-nb_digavis_vikebladet_null_null_20010821_73_83_1
+    issued: 2001-08-21
+    page: 8
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { minute: 34, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 55, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 64, type: goal, team: away, player: André Nevstad }
+    lineups:
+      - team: away
+        starters: [Lars Ivar Moldskred, Cato Eiksund Rogne, Sindre Eid, Bjørn Bakken, Henning Nygård, Morten Moldskred, Georg Aursnes, André Nevstad, Dag Roar Ørsal, André Skotheim, Stig Haugland]
+        substitutes:
+          - { player: Rune Frantsen, replaced: Georg Aursnes }
+          - { player: Øyvind Halkjelsvik, replaced: Rune Frantsen }
+    note: Aalesunds lag finnes i arkivet fra før.
+  - matchId: 2002-05-16-aalesunds-fk-hodd
+    issueId: "c0d0fddace531d9eaae63f6812c6989a"
+    urn: URN:NBN:no-nb_digavis_vikebladet_null_null_20020518_74_55_1
+    issued: 2002-05-18
+    page: 9
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendanceApprox: 2900
+    events:
+      - { minute: 73, type: goal, team: away, player: Tommy Sylte }
+    lineups:
+      - team: away
+        starters: [Lars I. Moldskred, Erling Ytterland, Sindre Eid, Georg Aursnes, Glenn Hartmann, Mads A. Værnes, Geir Televik, Tommy Sylte, Tor Einar Leira, André Nevstad, Stig Haugland]
+        substitutes:
+          - { player: Magnus Myklebust, replaced: Mads A. Værnes }
+          - { player: André Skotheim, replaced: Tor Einar Leira }
+          - { player: Øyvind Halkjelsvik, replaced: Tommy Sylte }
+    note: >-
+      Avisa skriver «2900 tilskodarar»; arkivet har 2839. Boksen gir ikke Aalesunds lag.
+  - matchId: 2004-05-16-hodd-aalesunds-fk
+    issueId: "0f5e895a8e11c2061ef96a4d98927421"
+    urn: URN:NBN:no-nb_digavis_vikebladet_null_null_20040519_76_55_1
+    issued: 2004-05-19
+    page: 16
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Høddvoll
+    attendance: 4975
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 20, type: goal, team: home, player: André Nevstad }
+      - { minute: 60, type: goal, team: away, player: Eirik Hoseth }
+      - { type: second_yellow_card, team: home, player: Stig Haugland }
+      - { type: yellow_card, team: home, player: Mads Andre Værnes }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        starters: [Lars Ivar Moldskred, Øyvind Halkjelsvik, Sindre Eid, Glenn Hartmann, Georg Aursnes, Tommy Sylte, Tor Einar Leira, Dag Roar Ørsal, Stig Haugland, Andre Nevstad, Magnus Myklebust]
+        substitutes:
+          - { player: Mads Andre Værnes, replaced: Georg Aursnes }
+          - { player: Geir Holm Sundgot, replaced: Mads Andre Værnes }
+      - team: away
+        starters: [Kim Deinoff, Marius Aam, Herman Ekeberg, Christian Steen, Bjørn Erik Melland, Joakim Austnes, Morten Moldskred, Paolo dos Santos, Erlend Holm, Trond Fredriksen, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Eirik Hoseth, replaced: Paolo dos Santos }
+          - { player: Adam Skumawitz, replaced: Herman Ekeberg }
+          - { player: Rune Johansen, replaced: Joakim Austnes }
+    note: Stig Haugland fikk raudt kort etter to gule. Avisa skriver «4975 tilskodarar».

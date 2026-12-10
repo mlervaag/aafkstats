@@ -1020,21 +1020,30 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).
 4. NFFs årbøker der den innloggede tilgangen åpner årganger som ikke var lesbare før.
-5. Laguttak 2000–2004 (kartlagt 9. desember 2026). Banene som Sunnmørsposten trykte for
-   2000–2003, er nå koblet til kampfilene, og alle sesongene har dommer, pause og målscorere
-   unntatt de to kampene fra 2002 som ikke er funnet. Det som mangler, er laguttak:
-   - Alle 23 kampene i 2000. Sunnmørsposten har ingen laguttak det året, så de må leses i
-     motstandernes aviser: Adresseavisen (Tiller, Rosenborg 2, Orkla), Romsdals Budstikke
-     (Molde 2, Træff), Driva (Sunndal), Tidens Krav (Clausenengen), Fjordenes Tidende
-     (Tornado), Strandbuen (Stranda), Vikebladet og andre lokalaviser på Sunnmøre (Dahle,
-     Skarbøvik, Spjelkavik). For hjemmekampene er motstanderens avis eneste mulighet.
-   - Raufoss–AaFK og Ørn-Horten–AaFK 2001 (Oppland Arbeiderblad og Gjengangeren).
-   - AaFK–Hødd 2002 (Vikebladet Vestposten), Velledalen/Ringen–AaFK og Åsane–AaFK 2002
-     (Sykkylvsbladet og Bergens Tidende, som også mangler alt annet enn resultatet), og AaFKs
-     lag i begge Haugesund-kampene 2002 (Haugesunds Avis).
-   - Hødd–AaFK og AaFK–Tromsdalen 2004 (Vikebladet Vestposten og Nordlys).
-   - Bane mangler for Molde 2–AaFK 2000 («Molde Stadion», kan være Aker stadion eller en
-     sidebane) og Tromsdalen–AaFK 2001 (boksen har ingen bane).
+5. Laguttak 2000–2004 (kartlagt 9. desember 2026, lest 10. desember 2026). Motstandernes
+   aviser er lest i faksimile, og 59 kamper har fått laguttak, pause, dommer eller tilskuertall
+   fra 61 lesinger i 21 filer (se
+   [`NB_CANONICAL_NEWSPAPER_ENRICHMENT.md`](../NB_CANONICAL_NEWSPAPER_ENRICHMENT.md)). I 2000
+   trykket Adresseavisen begge lagene i ni kamper, og alle unntatt AaFK–Dahle har nå begge
+   laguttakene. Det som fortsatt mangler:
+   - AaFKs lag i ni kamper i 2000 der bare motstanderens avis har lag, og det bare for
+     hjemmelaget sitt: Stranda, Træff og Molde 2 (begge kampene), Dahle, Sunndal og Orkla
+     borte, og Tornado i cupen.
+   - Begge lagene i de fem sunnmørsoppgjørene i 2000: Skarbøvik og Spjelkavik (to hver) og
+     AaFK–Stranda. Klubbenes eneste avis er Sunnmørsposten, som ikke trykte laguttak det året.
+     Pausen mangler for AaFK–Skarbøvik.
+   - Dahles lag hjemme 2000 og motstanderen i Tromsdalen-kampene og Kongsvinger borte 2001.
+     Boksene har spillere med bare ett navn eller etternavn, og lagene er ikke ført.
+   - AaFKs lag i Raufoss–AaFK og Ørn-Horten–AaFK 2001 (lokalavisene trykker bare hjemmelaget)
+     og Ørn-Hortens lag hjemme 2001 (Gjengangeren har ikke laguttak).
+   - AaFKs lag i AaFK–Hødd og Åsane–AaFK 2002. Velledalen/Ringen–AaFK 2002 mangler alt utenom
+     resultatet.
+   - Haramsøy/Nordøys lag i cupen 2003, Hovdings lag i cupen 2004 og begge lagene i
+     AaFK–Tromsdalen 2004. Ingen brukbar kilde er funnet.
+   - Bane mangler for Molde 2–AaFK 2000 («Molde stadion», kan være Aker stadion eller Molde
+     idrettspark), Tromsdalen–AaFK 2001 (boksen har ingen bane) og Åsane–AaFK 2002 («Åsane
+     Stadion» er ikke dagens Åsane Arena).
+   - Avspark står ikke i noen av boksene, og lesefilene har ikke felt for det.
 
 Alt leses for hånd i NBs viser, én kamp eller utgave om gangen, etter at formålet er bekreftet
 for utgaven. Bare fakta føres. Ingen avistekst, OCR eller bilder lagres.

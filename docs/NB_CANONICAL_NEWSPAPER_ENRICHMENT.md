@@ -63,6 +63,25 @@ i NTB-boksen i Tidens Krav og AaFK–Ham-Kam 1990 i Hamar Arbeiderblad. Namsos�
 lest i både Sunnmørsposten og Namdal Arbeiderblad. Lokalavisa bekrefter boksen, men har ikke
 Namsos' startellever.
 
+For 2000–2004 er motstandernes aviser lest for å fylle laguttakene Sunnmørsposten ikke har:
+61 lesinger i 21 filer, fra Adresseavisen, Tidens Krav, Romsdals Budstikke, Sør-Trøndelag,
+Driva, Sunnmøringen, Fjordenes Tidende, Firda, Vikebladet Vestposten, Bergensavisen,
+Haugesunds Avis, Aftenposten, Romerikes Blad, Ringerikes Blad, Sandefjords Blad, Tønsbergs
+Blad, Lindesnes, Fædrelandsvennen, Oppland Arbeiderblad, Hamar Arbeiderblad og Glåmdalen.
+Fire regler går igjen i filene:
+- Et bytte får minutt bare når avisa skriver tidspunktet («fra 64.», «56. min.», «inn 81»).
+  «I 25 min.» er spilletid, og et nakent tall bak navnet kan være begge deler. Da føres
+  byttet uten minutt.
+- Et laguttak der en spiller står med bare etternavn eller ett navn («Karim», «Flaco»),
+  føres ikke. Det gjelder Tromsdalen i begge kampene 2001, Kongsvinger borte 2001 og Dahle
+  hjemme 2000.
+- Et tilskuertall som er rundet av til hele femti eller hundre og ikke stemmer med arkivets
+  telling, føres i `attendanceApprox`. Andre tall som spriker, føres som de står og blir en
+  uenighet på kampen.
+- Mangler avisa et straffemerke som arkivet har, holdes målrekka tilbake med
+  `eventsWithheld` (Mandalskameratene–AaFK 2001). Ellers ville forskjellen i måltype sett ut
+  som uenighet om målscorer.
+
 Referatene i Tidens Krav fra 1948–1954 har ingen boks. Målscorere, minutter og dommer står i
 løpende tekst, og spillerne kalles ofte bare ved plassen på laget («i.h.», «c.l.»). Lesingene
 står i `tidens-krav-1948-1954.yaml`. Minutt i andre omgang er regnet fra pause og ført med 45

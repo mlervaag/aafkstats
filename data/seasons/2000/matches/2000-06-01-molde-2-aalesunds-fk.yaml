@@ -35,9 +35,31 @@ events:
     type: goal
     team: away
     player: Ole Johnny Ødegaard
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Knut Dørum Lillebakk
+      - Jørn André Gaupseth
+      - Lasse Heggheim Belsvik
+      - Joar Harøy
+      - Ståle Rønningen
+      - Jonny Hansen
+      - Halvor Viken
+      - Nils Gunnar Thomle
+      - Sturla Myklebust Åkre
+      - Bernt Hulsker
+      - Thomas Melgårdsbakken
+    subs:
+      - Tommy Møster Eide
+      - Truls Norstrand Jakobsen
+      - Øystein Guvåg
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a7ea35f2520a35acb9c314d52e17a914?page=25
+    date: 2000-06-02
+  - publisher: Romsdals Budstikke
+    url: https://www.nb.no/items/289a7e7f3dd3249f0846f6bc8fcf003a?page=13
     date: 2000-06-02
 providers:
   - providerId: fotball-no
@@ -64,6 +86,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-06-02, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/289a7e7f3dd3249f0846f6bc8fcf003a?page=13
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Romsdals Budstikke 2000-06-02, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

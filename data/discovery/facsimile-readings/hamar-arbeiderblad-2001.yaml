@@ -1,0 +1,77 @@
+# Lesinger fra faksimilen av Hamar Arbeiderblad, kampene mot HamKam i 2001.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Avisa trykker HamKams lag med oppstilling. Tallene ved navnene er vurderinger og føres
+# ikke. Innbytterne står med «fra 46.», som er minuttet.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/hamar-arbeiderblad-2001.yaml
+contract: nb-facsimile-readings@1
+newspaper: Hamar Arbeiderblad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Hamar Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 2001-07-22-aalesunds-fk-hamarkameratene
+    issueId: "3c4d3c6bc37edcff7a74f83568609f8a"
+    urn: URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20010723_77_166_1
+    issued: 2001-07-23
+    page: 19
+    printed: { home: 2, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra Stadion
+    attendance: 1175
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 16, type: goal, team: home, player: Amund Skiri }
+      - { minute: 22, type: goal, team: away, player: Atle Maurud }
+      - { minute: 35, type: goal, team: away, player: Per Arne Gjerdalen }
+      - { minute: 68, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 69, type: goal, team: away, player: Daniel Novak }
+      - { minute: 90, type: goal, team: away, player: Atle Maurud }
+      - { type: yellow_card, team: home, player: Herman Ekeberg }
+      - { type: yellow_card, team: away, player: Per Johansson }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Svein Inge Haagenrud, Magne Brun, Glenn Ståhl, Per Arne Gjerdalen, Øivind Berg, Per Johansson, Mads Brannstorph, Svein Tore Brandshaug, Atle Maurud, Daniel Novak, Felix Ademola]
+        substitutes:
+          - { player: Vegar Bjerke, minute: 46, replaced: Per Johansson }
+          - { player: Stig Krohn Haaland, minute: 75, replaced: Daniel Novak }
+          - { player: Sebastian Wiklander, minute: 78, replaced: Felix Ademola }
+  - matchId: 2001-10-28-hamarkameratene-aalesunds-fk
+    issueId: "c26f588e64ff58778f96cd01bb7b6f97"
+    urn: URN:NBN:no-nb_digavis_hamararbeiderblad_null_null_20011029_77_251_1
+    issued: 2001-10-29
+    page: 17
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Briskeby Gressbane
+    attendance: 2394
+    referee: Johnny Ditlefsen
+    refereeClub: Mo
+    events:
+      - { minute: 13, type: goal, team: home, player: Sveinung Fjeldstad }
+      - { minute: 69, type: goal, team: home, player: Per Johansson }
+      - { minute: 87, type: goal, team: home, player: Stig Krohn Haaland }
+      - { type: yellow_card, team: home, player: Mads Brannstorph }
+      - { type: yellow_card, team: home, player: Felix Ademola }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Svein Inge Haagenrud, Magne Brun, Glenn Ståhl, Stian Thomassen, Stig Krohn Haaland, Vegar Bjerke, Mads Brannstorph, Per Johansson, Chris Twiddy, Sveinung Fjeldstad, Felix Ademola]
+        substitutes:
+          - { player: Petter Vaagan Moen, minute: 90, replaced: Vegar Bjerke }
+          - { player: Daniel Novak, minute: 86, replaced: Chris Twiddy }
+          - { player: Frederik Garshol, minute: 67, replaced: Felix Ademola }

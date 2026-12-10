@@ -1,0 +1,110 @@
+# Lesinger fra faksimilen av Fædrelandsvennen, de tre kampene mot Start i 2001.
+# Bare fakta fra kampfaktaboksene og spillerbørsen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# I cupkampen står Starts lag i kampfaktaboksen, med innbytterne «fra 64. min.». I
+# seriekampene gir boksen bare Aalesunds lag, og Starts lag er hentet fra spillerbørsen.
+# Karakterene der er vurderinger og føres ikke; bare navnene føres. «(i 45 min. for Roger
+# Risholt)» er spilletid, og byttet føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/faedrelandsvennen-2001.yaml
+contract: nb-facsimile-readings@1
+newspaper: Fædrelandsvennen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Fullt navn i spillerbørsen 2. juli og i Sunnmørsposten 28. juni; arkivets form.
+  Valdo: Valdo Nyabaro
+readings:
+  - matchId: 2001-06-27-start-aalesunds-fk
+    issueId: "95d7a2c60cd94aab35102b8e1e533769"
+    urn: URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_20010628_127_145_1
+    issued: 2001-06-28
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 1687
+    referee: Frode S. Lindboe
+    refereeClub: Randaberg
+    events:
+      - { minute: 101, type: goal, team: home, player: Andreas Ottosson }
+      - { minute: 118, type: goal, team: home, player: Andreas Ottosson }
+      - { type: yellow_card, team: home, player: Tom Berhus }
+      - { type: yellow_card, team: home, player: Valdo }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Rune Nilssen, Helge Bjønsaas, Preben Gundersen, Marek Lemsalu, Terje Leonardsen, Ousman Nyan, Tom Berhus, Fredrik Strømstad, Stian Ohr, Andreas Ottosson, Tore André Dahlum]
+        substitutes:
+          - { player: Valdo, minute: 64, replaced: Ousman Nyan }
+          - { player: Roger Risholt, minute: 73, replaced: Fredrik Strømstad }
+          - { player: Terje Ellingsen, minute: 78, replaced: Tore André Dahlum }
+    note: >-
+      0-0 etter ordinær tid og 2-0 etter ekstraomgangene. Avisa skriver «1687 betalende».
+      Aalesunds lag finnes i arkivet fra før.
+  - matchId: 2001-07-01-aalesunds-fk-start
+    issueId: "229c3435f4e61c23c03c93c5e4f774ca"
+    urn: URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_20010702_127_148_1
+    issued: 2001-07-02
+    page: 18
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 764
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 56, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 90, type: goal, team: away, player: Andreas Ottosson }
+      - { type: yellow_card, team: away, player: Roger Risholt }
+      - { type: yellow_card, team: home, player: Nils Ottar Sandø }
+    lineups:
+      - team: away
+        starters: [Rune Nilssen, Sven Kloster, Preben Gundersen, Marek Lemsalu, Helge Bjønsaas, Valdo Nyabaro, Tom Berhus, Roger Risholt, Stian Ohr, Andreas Ottosson, Terje Leonardsen]
+        substitutes:
+          - { player: Harald Lødemel, replaced: Roger Risholt }
+          - { player: Tore André Dahlum, replaced: Terje Leonardsen }
+          - { player: Trond Nordseth, replaced: Valdo Nyabaro }
+    note: Aalesunds lag finnes i arkivet fra før.
+  - matchId: 2001-10-14-start-aalesunds-fk
+    issueId: "4edbf33844f943e84fea103a52044934"
+    urn: URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_20011015_127_238_1
+    issued: 2001-10-15
+    page: 21
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kristiansand stadion
+    attendance: 4269
+    referee: Bjørn Hansen
+    refereeClub: Lyn
+    events:
+      - { minute: 19, type: goal, team: home, player: Terje Leonardsen }
+      - { minute: 20, type: goal, team: home, player: Andreas Ottosson }
+      - { minute: 42, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 81, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 89, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Marek Lemsalu }
+      - { type: yellow_card, team: home, player: Stian Ohr }
+    lineups:
+      - team: home
+        starters: [Rune Nilssen, Sven Kloster, Preben Gundersen, Marek Lemsalu, Helge Bjønsaas, Kristofer Hæstad, Lee Robertson, Fredrik Strømstad, Stian Ohr, Andreas Ottosson, Terje Leonardsen]
+        substitutes:
+          - { player: Tore André Dahlum, replaced: Andreas Ottosson }
+          - { player: Roger Risholt, replaced: Fredrik Strømstad }
+          - { player: Henrik Nyhus, replaced: Kristofer Hæstad }
+    note: Aalesunds lag finnes i arkivet fra før.

@@ -85,9 +85,30 @@ lineups:
       - Hans Jørgen Andersen
       - Nils Ottar Sandø
       - Ole Johnny Ødegaard
+  away:
+    formation: 4-4-2
+    starters:
+      - Kenneth Høie
+      - Tor Åge Larsen
+      - Odd Arne Espevoll
+      - Thormod Ness
+      - Tarje Nordstrand Jacobsen
+      - Rune Wiken
+      - Steinar Lein
+      - Christian Grindheim
+      - Arild Andersen
+      - Bala Garba
+      - Hasse Berggren
+    subs:
+      - Mustapha Sama
+      - Jostein Grindhaug
+      - Gaute Helstrup
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b6bd364603b50098ddff2b149a9622be?page=16
+    date: 2001-09-03
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/1e1246f91398bf6684bc192f4a8df3a9?page=16
     date: 2001-09-03
 providers:
   - providerId: rsssf
@@ -115,6 +136,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-09-03, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1e1246f91398bf6684bc192f4a8df3a9?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 2001-09-03, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

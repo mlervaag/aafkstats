@@ -48,10 +48,49 @@ events:
     type: goal
     team: home
     player: Øyvind Gjerde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Ola Engvik
+      - Roy Magne Sunde
+      - Tom Gøran Jønsson
+    subs:
+      - Erling Ytterland
+      - Ole Johnny Ødegaard
+  away:
+    starters:
+      - Geir Olav Garli
+      - Erik Høeg
+      - Espen Berg
+      - Knut Arne Bakke
+      - Trond Erik Rønning
+      - Jomar Høiseth
+      - Arnt Johny Tanem
+      - Atle Kevin Angvik
+      - Per Erik Gjelstad
+      - Ståle Thoresen
+      - Eivind Landrø
+    subs:
+      - Jan Erik Kvingedal
+      - Eivind Selven
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5b04ea0ac8e3f6e7608e029a6fb7cc5b?page=18
     date: 2000-05-29
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/60e001f2ce02cbe09bc4d6faa54b02a3?page=38
+    date: 2000-05-29
+  - publisher: Sør-Trøndelag
+    url: https://www.nb.no/items/5adfa65752c50e60c29d2ca0ee9cd7a5?page=15
+    date: 2000-05-30
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -78,6 +117,20 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-05-29, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/60e001f2ce02cbe09bc4d6faa54b02a3?page=38
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-05-29, side 39, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5adfa65752c50e60c29d2ca0ee9cd7a5?page=15
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sør-Trøndelag 2000-05-30, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

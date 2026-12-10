@@ -35,9 +35,31 @@ events:
   - minute: 75
     type: own_goal
     team: home
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Kim Deinoff
+      - Peter Eriksson
+      - Jarl Andre Storbæk
+      - Mikael Øhrman
+      - Tom Larsen
+      - John Anders Bjørkøy
+      - Arild Rebne
+      - Albert Cole
+      - Haraldur Ingolfsson
+      - Marino Rahmberg
+      - Christian Johnsen
+    subs:
+      - Ronny Børthus
+      - Thomas Nygård
+      - Amund Sørumshagen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d330b1e99af54f323a647ea92379004a?page=17
+    date: 2001-09-10
+  - publisher: Oppland Arbeiderblad
+    url: https://www.nb.no/items/c2d7ce7728918328c6578404862a4463?page=17
     date: 2001-09-10
 providers:
   - providerId: rsssf
@@ -74,6 +96,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-09-10, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c2d7ce7728918328c6578404862a4463?page=17
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Oppland Arbeiderblad 2001-09-10, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

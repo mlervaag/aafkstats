@@ -1,0 +1,84 @@
+# Lesinger fra faksimilen av Oppland Arbeiderblad, kampene mot Raufoss i 2001.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Avisa trykker bare Raufoss' lag. Stjernene ved navnene er vurderinger og føres ikke.
+# Innbytteren står med minuttet han kom inn («inn 84»). I september kan ikke tallene være
+# spilletid, siden Tomas Nygård står med 90.
+#
+# Aalesunds lag i bortekampen 9. september står ikke i avisa og mangler fortsatt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/oppland-arbeiderblad-2001.yaml
+contract: nb-facsimile-readings@1
+newspaper: Oppland Arbeiderblad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Oppland Arbeiderblad er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved
+  hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form.
+  Mikael Øhrmann: Mikael Øhrman
+  # Avisa skriver Storbæk og Thomas i mai; samme spillere.
+  Jarl Andre Stobæk: Jarl Andre Storbæk
+  Tomas Nygård: Thomas Nygård
+readings:
+  - matchId: 2001-05-27-aalesunds-fk-raufoss-il
+    issueId: "e9f2a3a4f5bd3ca2fa58d4d32d257bf4"
+    urn: URN:NBN:no-nb_digavis_opplandarbeiderblad_null_null_20010528_78_119_1
+    issued: 2001-05-28
+    page: 17
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 500
+    referee: Kim Rune Borgersen
+    refereeClub: Drafn
+    events:
+      - { minute: 51, type: goal, team: away, player: Marino Rahmberg }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Kai Erik Moen }
+      - { type: yellow_card, team: away, player: Mikael Øhrmann }
+      - { type: yellow_card, team: away, player: Marino Rahmberg }
+    lineups:
+      - team: away
+        starters: [Kim Deinoff, Kai Erik Moen, Mikael Øhrmann, Ronny Børthus, Kristin Haflidasson, Marino Rahmberg, Johan Arneng, Jarl Andre Storbæk, Arild Rebne, Terje Olebakken, Gary Hamilton]
+        substitutes:
+          - { player: Thomas Nygård, minute: 84, replaced: Marino Rahmberg }
+          - { player: John Anders Bjørkøy, minute: 71, replaced: Terje Olebakken }
+          - { player: Albert Cole, minute: 89, replaced: Gary Hamilton }
+    note: Avisa skriver «Ca. 500» tilskuere; arkivet har 571.
+  - matchId: 2001-09-09-raufoss-il-aalesunds-fk
+    issueId: "c2d7ce7728918328c6578404862a4463"
+    urn: URN:NBN:no-nb_digavis_opplandarbeiderblad_null_null_20010910_78_208_1
+    issued: 2001-09-10
+    page: 18
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 389
+    referee: Svein Oddvar Moen
+    events:
+      - { minute: 31, type: penalty_goal, team: home, player: John Anders Bjørkøy }
+      - { minute: 62, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 67, type: goal, team: home, player: Mikael Øhrman }
+      - { minute: 76, type: own_goal, team: home }
+      - { type: yellow_card, team: home, player: Mikael Øhrman }
+      - { type: yellow_card, team: away, player: Paulo dos Santos }
+      - { type: yellow_card, team: away, player: Tor Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Kim Deinoff, Peter Eriksson, Jarl Andre Stobæk, Mikael Øhrman, Tom Larsen, John Anders Bjørkøy, Arild Rebne, Albert Cole, Haraldur Ingolfsson, Marino Rahmberg, Christian Johnsen]
+        substitutes:
+          - { player: Ronny Børthus, minute: 46, replaced: Tom Larsen }
+          - { player: Tomas Nygård, minute: 90, replaced: John Anders Bjørkøy }
+          - { player: Amund Sørumshagen, minute: 87, replaced: Albert Cole }
+    note: Avisa skriver oppstillingen som «4:4:2».

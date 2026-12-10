@@ -10,11 +10,11 @@ competition:
 home:
   clubId: honefoss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: honefoss-stadion
 neutralVenue: false
 attendance: 710
@@ -63,6 +63,9 @@ externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ebf66afa6e5da7ea48362fa250879e8d?page=17
     date: 2002-05-06
+  - publisher: Ringerikes Blad
+    url: https://www.nb.no/items/e3c53a72326a034ed0e8043f039b4f8f?page=6
+    date: 2002-05-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -93,6 +96,14 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-05-06, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e3c53a72326a034ed0e8043f039b4f8f?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Ringerikes Blad 2002-05-06, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

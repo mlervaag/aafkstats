@@ -64,6 +64,23 @@ events:
     team: away
     player: Adam Skumawitz
 lineups:
+  home:
+    starters:
+      - Robin Skogseth
+      - Bjørn Høyem
+      - Asgeir Ofstad
+      - Henning Hårstad
+      - Steinar Eggen
+      - Runar Wilhelmsen
+      - Tron Inge Kvernberg
+      - Jørn Åvar Saltnes
+      - Knut A. Strand
+      - Pål André Riaunet
+      - Jostein Hårstad
+    subs:
+      - Stig Sandø
+      - Tor Erik Skorstad
+      - Marius Lauglo
   away:
     formation: 4-4-2
     starters:
@@ -85,6 +102,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/28271c80e2a9a0580e8a89440f1ba4cd?page=23
+    date: 2004-05-06
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/1f02eb51bd8ca5c5e29594b958e68bda?page=36
     date: 2004-05-06
 providers:
   - providerId: rsssf
@@ -117,6 +137,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2004-05-06, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1f02eb51bd8ca5c5e29594b958e68bda?page=36
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2004-05-06, side 37, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2004
     page: "18"
@@ -125,7 +152,19 @@ sources:
       - away.score
       - competition.round
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 350
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/28271c80e2a9a0580e8a89440f1ba4cd?page=23
+      - value: 210
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/1f02eb51bd8ca5c5e29594b958e68bda?page=36"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2004-cup-2004-05-05-melhus-aalesunds-fk

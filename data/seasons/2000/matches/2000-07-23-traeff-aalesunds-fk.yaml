@@ -36,9 +36,30 @@ events:
     type: goal
     team: away
     player: Nils Ottar Sandø
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Kristian Stranden
+      - Sturla Fostervold
+      - Roger Svendsen
+      - Are Smørdal
+      - Per Olav Inderhaug
+      - Øystein Sletvold
+      - Erik Innvik
+      - Stig Arne Solheim
+      - Kai Røberg
+      - Svend Jarle Svendsen
+      - Knut Erik Rekdal
+    subs:
+      - Morten Devold
+      - Inge Virum
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/de5069322a92de6bad9b6779ec6384f7?page=15
+    date: 2000-07-24
+  - publisher: Romsdals Budstikke
+    url: https://www.nb.no/items/47c70ed0b26c44f74d9adcada1533fc6?page=16
     date: 2000-07-24
 providers:
   - providerId: fotball-no
@@ -71,9 +92,28 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-07-24, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/47c70ed0b26c44f74d9adcada1533fc6?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Romsdals Budstikke 2000-07-24, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 6 Svend Jarle Svendsen (h), 9 Øystein Sletvold (h), 11 Trond Fredriksen (b), 31 Nils Ottar Sandø (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/de5069322a92de6bad9b6779ec6384f7?page=15
+      - value: 5 Svend Jarle Svendsen (h), 10 Øystein Sletvold (h), 12 Arnt Vidar Fiskerstrand (b), 32 Nils Ottar Sandø (b)
+        providerId: nasjonalbiblioteket
+        note: "Romsdals Budstikke: https://www.nb.no/items/47c70ed0b26c44f74d9adcada1533fc6?page=16"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "23120206076"

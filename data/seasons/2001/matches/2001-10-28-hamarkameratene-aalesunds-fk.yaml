@@ -48,6 +48,24 @@ events:
     team: home
     player: Stig K. Haaland
 lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Svein Inge Haagenrud
+      - Magne Brun
+      - Glenn Ståhl
+      - Stian Thomassen
+      - Stig Krohn Haaland
+      - Vegar Bjerke
+      - Mads Brannstorph
+      - Per Johansson
+      - Chris Twiddy
+      - Sveinung Fjeldstad
+      - Felix Ademola
+    subs:
+      - Petter Vaagan Moen
+      - Daniel Novak
+      - Frederik Garshol
   away:
     starters:
       - Frank Mathiesen
@@ -68,6 +86,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/18ccb89f168191d74faf3de2639dd3b5?page=15
+    date: 2001-10-29
+  - publisher: Hamar Arbeiderblad
+    url: https://www.nb.no/items/c26f588e64ff58778f96cd01bb7b6f97?page=16
     date: 2001-10-29
 providers:
   - providerId: rsssf
@@ -95,6 +116,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-10-29, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c26f588e64ff58778f96cd01bb7b6f97?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Hamar Arbeiderblad 2001-10-29, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

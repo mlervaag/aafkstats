@@ -44,6 +44,24 @@ events:
     player: Eirik Hoseth
     playerOff: Tor Hogne Aarøy
 lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Svein Erik Jensen
+      - Roger Skoge
+      - Bernt Inge Tørum
+      - Torbjørn Kjerrgård
+      - Trond Frotjold
+      - Anders Liadal
+      - Tommy Myksvoll
+      - Cato Helle
+      - Ørjan Davanger Torsnes
+      - Jan Helge Arefjord
+      - Oddvar Johannesen
+    subs:
+      - Steffen Mjøs
+      - Terje Heggernes
+      - Alexander Eikeberg
   away:
     starters:
       - Frank Mathiesen
@@ -64,6 +82,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/90cea847433438aedfbc5fc6b7f18489?page=21
+    date: 2002-06-13
+  - publisher: Bergensavisen
+    url: https://www.nb.no/items/ac4aa821ea2f18cf18b463eb39cc922f?page=17
     date: 2002-06-13
 providers:
   - providerId: rsssf
@@ -96,6 +117,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-06-13, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac4aa821ea2f18cf18b463eb39cc922f?page=17
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Bergensavisen 2002-06-13, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"
@@ -104,7 +132,19 @@ sources:
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Ole P. Sognve
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/90cea847433438aedfbc5fc6b7f18489?page=21
+      - value: Ole Petter Songve
+        providerId: nasjonalbiblioteket
+        note: "Bergensavisen: https://www.nb.no/items/ac4aa821ea2f18cf18b463eb39cc922f?page=17"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-cup-2002-06-12-nest-sotra-aalesunds-fk

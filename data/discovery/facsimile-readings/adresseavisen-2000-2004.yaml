@@ -1,0 +1,406 @@
+# Lesinger fra faksimilen av Adresseavisen, kampene mot trønderlag i 2000, 2001 og 2004.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# I 2000 trykket Adresseavisen begge lagene for kampene i 2. divisjon, avdeling 6, også
+# Aalesunds. Tallkarakterene etter navnene og «Dagens Ivers» er vurderinger og føres ikke.
+# Målgivende pasning i parentes føres ikke. Et bytte får minutt bare når avisa skriver
+# tidspunktet («56.min.»). «(Navn 81 min.)» uten punktum kan være spilletid, og byttet
+# føres da uten minutt.
+#
+# Et tilskuertall som er rundet av til hele femti eller hundre og ikke stemmer med arkivets
+# telling (300 mot 395), føres i `attendanceApprox`. Andre tall som spriker, føres som de
+# står, og blir en uenighet på kampen.
+#
+# Dahles lag 30. juli 2000 føres ikke: én spiller står bare som «Flaco».
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/adresseavisen-2000-2004.yaml
+contract: nb-facsimile-readings@1
+newspaper: Adresseavisen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form for Aalesunds spillere.
+  Hermann Ekeberg: Herman Ekeberg
+  Nils O. Sandø: Nils Ottar Sandø
+  Roy M. Sunde: Roy Magne Sunde
+  Tom G. Jønsson: Tom Gøran Jønsson
+  Ole Ødegaard: Ole Johnny Ødegaard
+  Ole Johnny Ødegård: Ole Johnny Ødegaard
+  Ole Jonny Ødegård: Ole Johnny Ødegaard
+  Arnt Idar Fiskerstrand: Arnt Vidar Fiskerstrand
+  Frank Mathisen: Frank Mathiesen
+  Paolo Dos Santos: Paulo dos Santos
+  Paolo dos Santos: Paulo dos Santos
+  Joachim Austnes: Joakim Austnes
+  # Clausenengens keeper står som «Espen Ness» i Tidens Krav og i Adresseavisen i september.
+  Espen Næss: Espen Ness
+  # Tre stavemåter i samme boks; arkivet har Bjørn Høyem fra før.
+  Bjørn Høiem: Bjørn Høyem
+  Bjørn Høien: Bjørn Høyem
+readings:
+  - matchId: 2000-05-20-tiller-il-aalesunds-fk
+    issueId: "df719d76de0abdb3f2b3040d3503bcea"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000522_233_111_1
+    issued: 2000-05-22
+    page: 35
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Heimdal gress
+    attendance: 30
+    referee: Svein I. Viken
+    refereeClub: Kolstad
+    events:
+      - { minute: 27, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Glenn Hartmann }
+      - { type: yellow_card, team: away, player: Erling Ytterland }
+    lineups:
+      - team: home
+        starters: [Christian Johansen, Frode Vikhals, Cato Sundberg, Frode Bergmann, Yngve Dalquist, Torkil Finnanger, Øyvind Heggvik, Pål Nyheim, Terje Olufsen, Ronny Sundberg, Sigurd Stiles]
+        substitutes:
+          - { player: Thomas Jensen, minute: 56, replaced: Øyvind Heggvik }
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Trond Fredriksen, Erling Ytterland, Glenn Hartmann, Ola Engvik, Nils O. Sandø, Ole Johnny Ødegaard]
+        substitutes:
+          - { player: Hermann Ekeberg, minute: 68, replaced: Trond Fredriksen }
+          - { player: Tom Gøran Jønsson, minute: 56, replaced: Ola Engvik }
+          - { player: Roy M. Sunde, minute: 85, replaced: Nils O. Sandø }
+  - matchId: 2000-05-28-aalesunds-fk-orkla-fk
+    issueId: "60e001f2ce02cbe09bc4d6faa54b02a3"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000529_233_117_1
+    issued: 2000-05-29
+    page: 39
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 447
+    referee: Sindre Eikrem
+    refereeClub: Mauseidvåg
+    events:
+      - { minute: 45, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 50, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 54, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 65, type: goal, team: home, player: Tom Gøran Jønsson }
+      - { minute: 69, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 73, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 84, type: goal, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Marius Aam, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Herman Ekeberg, Trond Fredriksen, Glenn Hartmann, Ola Engvik, Roy Magne Sunde, Tom Gøran Jønsson]
+        substitutes:
+          - { player: Erling Ytterland, minute: 38, replaced: Glenn Hartmann }
+          - { player: Ole Johnny Ødegaard, minute: 73, replaced: Tom Gøran Jønsson }
+      - team: away
+        starters: [Geir Olav Garli, Erik Høeg, Espen Berg, Knut Arne Bakke, Trond Erik Rønning, Jomar Høiseth, Arnt Johny Tanem, Atle Kevin Angvik, Per Erik Gjelstad, Ståle Thoresen, Eivind Landrø]
+        substitutes:
+          - { player: Jan Erik Kvingedal, minute: 76, replaced: Ståle Thoresen }
+          - { player: Eivind Selven, minute: 79, replaced: Eivind Landrø }
+  - matchId: 2000-06-04-aalesunds-fk-clausenengen
+    issueId: "31e5a73bcee0c32be2282e3c744c9fd3"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000605_233_122_1
+    issued: 2000-06-05
+    page: 35
+    printed: { home: 2, away: 5 }
+    halfTime: { home: 1, away: 3 }
+    venue: Kråmyra Stadion
+    attendance: 778
+    referee: Erik Ræstad
+    refereeClub: Molde FK
+    events:
+      - { minute: 3, type: goal, team: away, player: Jan Trygve Pedersen }
+      - { minute: 12, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 14, type: goal, team: away, player: Stig Arild Råket }
+      - { minute: 31, type: goal, team: away, player: Christoffer Michelsen }
+      - { minute: 55, type: goal, team: away, player: Leonard Totev }
+      - { minute: 65, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 90, stoppage: 2, printedMinute: "90 (+2)", type: goal, team: away, player: Stig Arild Råket }
+      - { type: yellow_card, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: away, player: Jan Trygve Pedersen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Øyvind Gjerde, Amund Skiri, Johnny Vattøy, Marius Aam, Ola Engvik, Glenn Hartmann, Hermann Ekeberg, Trond Fredriksen, Erling Ytterland, Roy Magne Sunde]
+        substitutes:
+          - { player: Joachim Torp, minute: 46, replaced: Ola Engvik }
+          - { player: Ole Johnny Ødegaard, minute: 46, replaced: Trond Fredriksen }
+      - team: away
+        starters: [Espen Næss, Rune Nordhaug, Jan Trygve Pedersen, Stian Edvardsen, Sindre Bunes, Christoffer Michelsen, Terje Flø, Eirik Hoseth, Jan Erik Hoseth, Stig Arild Råket, Leonard Totev]
+        substitutes:
+          - { player: Ivar Espeseth, minute: 67, replaced: Rune Nordhaug }
+          - { player: Kristian Eide, minute: 89, replaced: Christoffer Michelsen }
+          - { player: Jan Erlend Kruse, minute: 82, replaced: Leonard Totev }
+  - matchId: 2000-06-18-rosenborg-2-aalesunds-fk
+    issueId: "9ddc9321cc1a30636b2f22dca82a9eab"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000619_233_133_1
+    issued: 2000-06-19
+    page: 42
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Lerkendal Idrettspark
+    attendance: 70
+    referee: Stein Egil Furuli
+    refereeClub: Sørlia
+    events:
+      - { minute: 9, type: goal, team: away, player: Amund Skiri }
+      - { minute: 64, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 89, type: goal, team: away, player: Tom Gøran Jønsson }
+      - { type: yellow_card, team: home, player: Børge Hernes }
+    lineups:
+      - team: home
+        starters: [Jørn Jamtfall, Tor Inge Våge, Kristian Juberg, Are Tronseth, Ståle Stensaas, Robert Varslot, Mads Kristian Skjærvold, Ole Johan Singsdal, Børge Hernes, Martin Høyem, Thomas Rønning]
+        substitutes:
+          - { player: Peder Winsnes, minute: 60, replaced: Mads Kristian Skjærvold }
+          - { player: Joachim Eriksen, minute: 46, replaced: Thomas Rønning }
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Herman Ekeberg, Trond Fredriksen, Arnt Idar Fiskerstrand, Ola Engvik, Roy Magne Sunde, Erling Ytterland]
+        substitutes:
+          - { player: Glenn Hartmann, minute: 83, replaced: Herman Ekeberg }
+          - { player: Ole Ødegaard, minute: 88, replaced: Ola Engvik }
+          - { player: Tom G. Jønsson, minute: 70, replaced: Roy Magne Sunde }
+  - matchId: 2000-07-30-aalesunds-fk-dahle
+    issueId: "85fd764be2239f9c0365cfc0b8c03e43"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000731_233_169_1
+    issued: 2000-07-31
+    page: 31
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 4, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 439
+    referee: Terje Holvik
+    refereeClub: Sandane
+    events:
+      - { minute: 9, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 39, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 44, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 45, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 47, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 53, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 58, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 67, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: away, player: Ola Bø Nyland }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Marius Aam, Amund Skiri, Johnny Vattøy, Øyvind Gjerde, Ola Engvik, Trond Fredriksen, Herman Ekeberg, Arnt Vidar Fiskerstrand, Nils Ottar Sandø, Erling Ytterland]
+        substitutes:
+          - { player: Joachim Torp, minute: 68, replaced: Marius Aam }
+          - { player: Glenn Hartmann, minute: 77, replaced: Herman Ekeberg }
+          - { player: Ole Johnny Ødegaard, minute: 73, replaced: Nils Ottar Sandø }
+    note: >-
+      Dahles lag står i boksen, men føres ikke: én spiller står bare som «Flaco».
+  - matchId: 2000-08-13-aalesunds-fk-tiller-il
+    issueId: "17493e779aa85a4c85bc6dd19ea5a5e0"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000814_233_181_1
+    issued: 2000-08-14
+    page: 40
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 530
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 18, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 33, type: goal, team: home, player: Johnny Vattøy }
+      - { minute: 40, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 48, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 59, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 63, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 80, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 84, type: goal, team: home, player: Roy Magne Sunde }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Hermann Ekeberg, Amund Skiri, Johnny Vattøy, Øyvind Gjerde, Marius Aam, Trond Fredriksen, Paolo Dos Santos, Glenn Hartmann, Erling Ytterland, Nils Ottar Sandø]
+        substitutes:
+          - { player: Ole Johnny Ødegård, minute: 46, replaced: Marius Aam }
+          - { player: Roy Magne Sunde, minute: 74, replaced: Paolo Dos Santos }
+          - { player: Arnt Vidar Fiskerstrand, minute: 78, replaced: Glenn Hartmann }
+      - team: away
+        starters: [Christian Johansen, Frode Vikhals, Bjørn Jacobsen, Cato Sundberg, Yngve Dalquist, Brage Rimol, Øyvind Hegvik, Thomas Jensen, Pål Nyheim, Sigurd Stiles, Erik Solem]
+        substitutes:
+          - { player: Terje Skancke, minute: 45, replaced: Brage Rimol }
+          - { player: Roar Albrigtsen, minute: 60, replaced: Sigurd Stiles }
+    note: Boksen skriver målscoreren i 63. minutt bare som «Santos».
+  - matchId: 2000-09-03-clausenengen-aalesunds-fk
+    issueId: "22b18973cebd168e08e22949c0ea43ad"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000904_233_199_1
+    issued: 2000-09-04
+    page: 30
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Atlanten stadion
+    attendance: 341
+    referee: Ole B. Moen
+    events:
+      - { minute: 9, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 46, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 77, type: goal, team: home, player: Leonard Totev }
+      - { type: yellow_card, team: away, player: Paolo dos Santos }
+      - { type: yellow_card, team: home, player: Sindre Bunes }
+      - { type: yellow_card, team: home, player: Jan T. Pedersen }
+      - { type: yellow_card, team: home, player: Roger Kvarsvik }
+    lineups:
+      - team: home
+        starters: [Espen Ness, Rune Nordhaug, Jan Trygve Pedersen, Sindre Bunes, Stian Edvardsen, Jan Erik Hoseth, Eirik Hoseth, Leonard Totev, Roger Kvarsvik, Christoffer Michelsen, Vidar Fagerheim]
+      - team: away
+        starters: [Frank Mathisen, Erling Ytterland, Amund Skiri, Herman Ekeberg, Johnny Vattøy, Glenn Hartmann, Arnt Vidar Fiskerstrand, Nils Ottar Sandø, Paolo dos Santos, Trond Fredriksen, Øyvind Gjerde]
+        substitutes:
+          - { player: Rune Dyb, minute: 61, replaced: Frank Mathisen }
+          - { player: Roy Magne Sunde, minute: 85, replaced: Erling Ytterland }
+          - { player: Joachim Torp, minute: 73, replaced: Paolo dos Santos }
+    note: >-
+      Målet i 9. minutt står på Nils Ottar Sandø, som i Tidens Krav samme dag; arkivet har
+      selvmål.
+  - matchId: 2000-09-10-aalesunds-fk-sunndal
+    issueId: "ad304d987d3568ea3effd5e900669f55"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000911_233_205_1
+    issued: 2000-09-11
+    page: 32
+    printed: { home: 6, away: 0 }
+    halfTime: { home: 6, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 300
+    referee: Tor Ove Myrseth
+    refereeClub: Hundeidvik
+    events:
+      - { minute: 19, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 30, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 31, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 33, type: goal, team: home, player: Øyvind Gjerde }
+      - { minute: 37, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 40, type: goal, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+    lineups:
+      - team: home
+        starters: [Rune Dyb, Hermann Ekeberg, Johnny Vattøy, Fredrik Klock, Øyvind Gjerde, Arnt Vidar Fiskerstrand, Trond Fredriksen, Paulo dos Santos, Glenn Hartmann, Nils Ottar Sandø, Erling Ytterland]
+        substitutes:
+          - { player: Marius Aam, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Roy Magne Sunde, replaced: Trond Fredriksen }
+          - { player: Ola Engvik, replaced: Paulo dos Santos }
+      - team: away
+        starters: [Torbjørn Evjenth, Thomas Grødal, Odd Harald Bach, Roger Ellevseth, John Solbakk, Tor Oddvar Torve, Arne Håkon Sandnes, Tor Erik Torske, Knut Megård, Ola Furu, Sondre Holmeide]
+        substitutes:
+          - { player: Frode Jensen, replaced: Thomas Grødal }
+          - { player: Anders Bakken, replaced: Knut Megård }
+          - { player: Øyvind Hoås, replaced: Sondre Holmeide }
+    note: >-
+      Innbytterne står som «(Navn 81 min.)» uten punktum, og det kan være spilletid. Byttene
+      føres uten minutt.
+  - matchId: 2000-09-17-aalesunds-fk-rosenborg-2
+    issueId: "4c2eb063238eeb2d1c9026101abef07b"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000918_233_211_1
+    issued: 2000-09-18
+    page: 26
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 550
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 15, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 48, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 88, type: goal, team: home, player: Roy Magne Sunde }
+    lineups:
+      - team: home
+        starters: [Frank Mathisen, Hermann Ekeberg, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Arnt Vidar Fiskerstrand, Erling Ytterland, Glenn Hartmann, Ola Engvik, Nils Ottar Sandø, Roy Magne Sunde]
+      - team: away
+        starters: [Christian Johansen, Børge Hernes, Lasse Strand, Are Tronseth, Øyvind Svenning, Mads Skjærvold, Kenneth Storvik, Jarle Steinsland, Robert Boateng, Christer George, Thomas Rønning]
+        substitutes:
+          - { player: Martin Høyem, minute: 82, replaced: Jarle Steinsland }
+          - { player: Peder Winsnes, minute: 76, replaced: Thomas Rønning }
+    note: Boksen gir ingen innbyttere for Aalesund og ingen kort.
+  - matchId: 2001-07-15-byasen-aalesunds-fk
+    issueId: "d9cceaefa31e9443bf7862b97e6144db"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20010716_235_160_1
+    issued: 2001-07-16
+    page: 24
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Dalgård
+    attendance: 130
+    referee: Børre Kristensen
+    refereeClub: Vestfossen
+    events:
+      - { minute: 10, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 14, type: penalty_goal, team: home, player: Terje Bye }
+      - { minute: 40, type: goal, team: away, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Ole Johan Singsdal }
+      - { type: yellow_card, team: home, player: Tom Eskil Grande }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { minute: 62, type: red_card, team: away, player: Bjørn Erik Melland }
+    lineups:
+      - team: home
+        starters: [Espen Isaksen, Ole Johan Singsdal, Terje Bye, Roger Sagen, Geir Olav Birkestøl, Lasse Holanger, Kim Rune Skjervstad, Trond Viggo Toresen, Daniel Johnsen, Thomas Dahle, Arne Winsnes]
+        substitutes:
+          - { player: Tom Eskil Grande, minute: 45, replaced: Lasse Holanger }
+          - { player: Thomas Rønning, minute: 60, replaced: Kim Rune Skjervstad }
+          - { player: Sølve Fottland, minute: 60, replaced: Daniel Johnsen }
+    note: Aalesunds lag står også i boksen og finnes i arkivet fra før.
+  - matchId: 2001-10-21-aalesunds-fk-byasen
+    issueId: "f5364601d9f3bcf1dd347a934a669678"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20011022_235_244_1
+    issued: 2001-10-22
+    page: 24
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Sunnmørshallen
+    attendance: 900
+    referee: Rune Nordby
+    refereeClub: Tveita IL
+    events:
+      - { minute: 2, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 11, type: goal, team: away, player: Tom Eskil Grande }
+      - { minute: 32, type: goal, team: away, player: Tom Eskil Grande }
+      - { minute: 35, type: goal, team: home, player: Joachim Austnes }
+      - { type: yellow_card, team: home, player: Ole Jonny Ødegård }
+      - { type: yellow_card, team: away, player: Espen Isaksen }
+    lineups:
+      - team: away
+        starters: [Espen Isaksen, Lasse Holanger, Roger Sagen, Kristoffer Paulsen, Geir Olav Birkestøl, Kjetil Holvik, Trond Viggo Toresen, Ole Johan Singsdal, Arne Winsnes, Tom Eskil Grande, Thomas Rønning]
+        substitutes:
+          - { player: Thomas Dahle, minute: 75, replaced: Kjetil Holvik }
+    note: Aalesunds lag står også i boksen og finnes i arkivet fra før.
+  - matchId: 2004-05-05-melhus-aalesunds-fk
+    issueId: "1f02eb51bd8ca5c5e29594b958e68bda"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20040506_238_103_1
+    issued: 2004-05-06
+    page: 37
+    printed: { home: 1, away: 6 }
+    halfTime: { home: 0, away: 4 }
+    venue: Gruva
+    attendance: 210
+    referee: Pål Jacobsen
+    refereeClub: Egge
+    events:
+      - { minute: 19, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 29, type: goal, team: away, player: Rune Johansen }
+      - { minute: 37, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 45, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 50, type: goal, team: away, player: Amund Skiri }
+      - { minute: 63, type: goal, team: home, player: Bjørn Høien }
+      - { minute: 78, type: goal, team: away, player: Adam Skumawitz }
+      - { type: yellow_card, team: home, player: Henning Hårstad }
+    lineups:
+      - team: home
+        starters: [Robin Skogseth, Bjørn Høiem, Asgeir Ofstad, Henning Hårstad, Steinar Eggen, Runar Wilhelmsen, Tron Inge Kvernberg, Jørn Åvar Saltnes, Knut A. Strand, Pål André Riaunet, Jostein Hårstad]
+        substitutes:
+          - { player: Stig Sandø, replaced: Steinar Eggen }
+          - { player: Tor Erik Skorstad, replaced: Jørn Åvar Saltnes }
+          - { player: Marius Lauglo, replaced: Jostein Hårstad }
+    note: >-
+      Innbytterne står som «i 57 min.», som kan være spilletid, og føres uten minutt.
+      Aalesunds lag finnes i arkivet fra før.

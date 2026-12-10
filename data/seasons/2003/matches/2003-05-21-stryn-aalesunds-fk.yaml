@@ -52,6 +52,23 @@ events:
     player: Pål Stadsnes
     playerOff: Eirik Hoseth
 lineups:
+  home:
+    starters:
+      - Kjell Petter Opheim
+      - Jonny Hellesø
+      - Arnt Magne Fredheim
+      - Trond Leirgulen
+      - Malvin Sandbakk
+      - Jan Ove Aslaksen
+      - Tor Erik Nygård
+      - Frank Hool
+      - Asbjørn Tenden
+      - Per Ole Tenden
+      - Jon-Terje Tjellaug
+    subs:
+      - Leif Rune Loen
+      - Tore Hellesø
+      - Thomas Vik
   away:
     formation: 4-4-2
     starters:
@@ -73,6 +90,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6f5ecdee449f1fd747fa77384c20707b?page=19
+    date: 2003-05-22
+  - publisher: Firda
+    url: https://www.nb.no/items/e280248587de36a393685913b1824a4f?page=19
     date: 2003-05-22
 providers:
   - providerId: rsssf
@@ -105,6 +125,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2003-05-22, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e280248587de36a393685913b1824a4f?page=19
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Firda 2003-05-22, side 20, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

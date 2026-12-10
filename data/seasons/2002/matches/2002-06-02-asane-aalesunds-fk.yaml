@@ -10,14 +10,53 @@ competition:
 home:
   clubId: asane
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1262
+referee: Stig Are Sørensen
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Thomas Lund
+  - minute: 61
+    type: goal
+    team: home
+    player: Thomas Lund
+  - minute: 63
+    type: goal
+    team: away
+    player: Frode Fagermo
+  - minute: 82
+    type: substitution
+    team: home
+    player: Ørjan Låstad
+    playerOff: Eivind Karlsbakk
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Jan Åge Mørch
+      - Christian Ekanger
+      - Erik Thoresen
+      - Kent Karlsen
+      - Petter Bakke
+      - Eivind Karlsbakk
+      - Øystein Larsen
+      - Jan Eivind Brudvik
+      - Trond Svendheim
+      - Trond Heggestad
+      - Thomas Lund
+    subs:
+      - Ørjan Låstad
+externalReports:
+  - publisher: Bergensavisen
+    url: https://www.nb.no/items/78496274f06e5481f579d1e301e1a52b?page=12
+    date: 2002-06-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2002/First.html
@@ -31,6 +70,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/78496274f06e5481f579d1e301e1a52b?page=12
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Bergensavisen 2002-06-03, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "91"

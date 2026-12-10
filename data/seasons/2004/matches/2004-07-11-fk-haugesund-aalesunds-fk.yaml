@@ -25,6 +25,24 @@ events:
     team: away
     player: Erlend Holm
 lineups:
+  home:
+    formation: 5-3-2
+    starters:
+      - Jan Kjell Larsen
+      - Tor Arne Andreassen
+      - Simon Kock
+      - Milan Kojic
+      - Arild Andersen
+      - Trond Erik Bertelsen
+      - Knut Walde
+      - Christian Grindheim
+      - Paal Chr. Alsaker
+      - Rune Wiken
+      - Nikki Budalic
+    subs:
+      - Kjetil Rødal
+      - Sten Ove Eike
+      - Rolv Magne Olsen
   away:
     starters:
       - Kim Deinoff
@@ -45,6 +63,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6f4cd626ac4b7610302a961c441b075c?page=14
+    date: 2004-07-12
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/4adf02ec7cd1573bf7da1511b5af9936?page=20
     date: 2004-07-12
 providers:
   - providerId: rsssf
@@ -77,6 +98,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-07-12, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4adf02ec7cd1573bf7da1511b5af9936?page=20
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 2004-07-12, side 21, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

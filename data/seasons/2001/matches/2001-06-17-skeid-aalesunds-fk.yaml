@@ -10,11 +10,11 @@ competition:
 home:
   clubId: skeid
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: voldslokka
 neutralVenue: false
 attendance: 435
@@ -36,6 +36,24 @@ events:
     player: Tor Hogne Aarøy
     playerOff: Nils Ottar Sandø
 lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - André Ulla
+      - Erik Rudi
+      - Erik Noppi
+      - Stein Petter Eidal
+      - Ronny Løvlien
+      - Thomas Øverby
+      - Ole Martin Johansen
+      - Bjørnar Sund
+      - Børge Hernes
+      - Iver Sletten
+      - Daniel Braaten
+    subs:
+      - Thomas Melum
+      - Marius Lifvergren
+      - Jørgen Isnes
   away:
     starters:
       - Frank Mathiesen
@@ -56,6 +74,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9ed3f4b81126a5ab8709bf0a6d65fda9?page=17
+    date: 2001-06-18
+  - publisher: Aftenposten
+    url: https://www.nb.no/items/1f850842390b2c88e0d781fbea85244a?page=19
     date: 2001-06-18
 providers:
   - providerId: rsssf
@@ -86,6 +107,15 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-06-18, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1f850842390b2c88e0d781fbea85244a?page=19
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Aftenposten 2001-06-18, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

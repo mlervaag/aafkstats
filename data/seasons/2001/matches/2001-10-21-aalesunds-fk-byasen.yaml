@@ -53,9 +53,27 @@ lineups:
     subs:
       - Nils Ottar Sandø
       - Erling Ytterland
+  away:
+    starters:
+      - Espen Isaksen
+      - Lasse Holanger
+      - Roger Sagen
+      - Kristoffer Paulsen
+      - Geir Olav Birkestøl
+      - Kjetil Holvik
+      - Trond Viggo Toresen
+      - Ole Johan Singsdal
+      - Arne Winsnes
+      - Tom Eskil Grande
+      - Thomas Rønning
+    subs:
+      - Thomas Dahle
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4cc8d55d1f19d1429234ed5c2b885a0d?page=18
+    date: 2001-10-22
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/f5364601d9f3bcf1dd347a934a669678?page=23
     date: 2001-10-22
 providers:
   - providerId: rsssf
@@ -93,6 +111,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-10-22, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f5364601d9f3bcf1dd347a934a669678?page=23
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2001-10-22, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

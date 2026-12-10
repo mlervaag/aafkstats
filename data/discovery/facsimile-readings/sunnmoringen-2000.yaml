@@ -1,0 +1,43 @@
+# Lesing fra faksimilen av Sunnmøringen, Stranda–AaFK 24. april 2000.
+# Bare fakta fra kampfaktaboksen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Lesingen er ikke kontrollert av et menneske.
+#
+# Boksen gir Strandas lag, men ikke Aalesunds. Innbytterne står med et nakent tall, som kan
+# være både minuttet og spilletiden, og byttene føres uten minutt.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmoringen-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøringen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for denne utgaven. Utgave og side står ved lesingen,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+readings:
+  - matchId: 2000-04-24-stranda-aalesunds-fk
+    issueId: "482051b288d434b1f25a1833e8b848ef"
+    urn: URN:NBN:no-nb_digavis_sunnmoringen_null_null_20000427_54_33_1
+    issued: 2000-04-27
+    page: 4
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Per Ivar Staberg
+    refereeClub: Sunndal IL
+    events:
+      - { minute: 67, type: goal, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Leidulf Årvik }
+    lineups:
+      - team: home
+        starters: [Thomas Hove, Tor Inge Hjelle, Geir Koppang, Thomas Roset, Frode Hagebakk, Bjarne Johansen, Karl Magnus Hjelle, Pål Espen Trøsken, Jan Ove Aslaksen, Tonny Åsen, Leidulf Årvik]
+        substitutes:
+          - { player: Knut Erik Aal, replaced: Jan Ove Aslaksen }
+          - { player: Bård Forbord, replaced: Tonny Åsen }

@@ -24,9 +24,30 @@ events:
     type: goal
     team: away
     player: Tommy Sylte
+lineups:
+  away:
+    starters:
+      - Lars Ivar Moldskred
+      - Erling Ytterland
+      - Sindre Eid
+      - Georg Aursnes
+      - Glenn Hartmann
+      - Mads Andre Værnes
+      - Geir Televik
+      - Tommy Sylte
+      - Tor Einar Leira
+      - André Nevstad
+      - Stig Haugland
+    subs:
+      - Magnus Myklebust
+      - André Skotheim
+      - Øyvind Halkjelsvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b65442172c574e06141feab778d0a2c0?page=8
+    date: 2002-05-18
+  - publisher: Vikebladet Vestposten
+    url: https://www.nb.no/items/c0d0fddace531d9eaae63f6812c6989a?page=8
     date: 2002-05-18
 providers:
   - providerId: rsssf
@@ -58,6 +79,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-05-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c0d0fddace531d9eaae63f6812c6989a?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Vikebladet Vestposten 2002-05-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

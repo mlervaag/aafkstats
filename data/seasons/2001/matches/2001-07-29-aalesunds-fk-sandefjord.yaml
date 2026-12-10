@@ -60,9 +60,29 @@ lineups:
       - Hans Jørgen Andersen
     subs:
       - Tor Hogne Aarøy
+  away:
+    starters:
+      - Per Stensrud
+      - Thomas Eftedal
+      - Jan Fredrik Bjørntvedt
+      - Tom Richard Skuggedal
+      - Erik Biseth
+      - Jon M. Lie
+      - Glenn Jacobsen
+      - Jostein Jensen
+      - Geir Fevang
+      - Fredrik Thorsen
+      - Tom Helge Jacobsen
+    subs:
+      - Stian Rørby
+      - Andreas Thomsson
+      - Samuel Isaksen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/3f9c1fc64b9fa3f1906e1827d302ef50?page=14
+    date: 2001-07-30
+  - publisher: Sandefjords Blad
+    url: https://www.nb.no/items/b8ff8fa4f898fe965887a369e4023d65?page=13
     date: 2001-07-30
 providers:
   - providerId: rsssf
@@ -95,6 +115,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-07-30, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b8ff8fa4f898fe965887a369e4023d65?page=13
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sandefjords Blad 2001-07-30, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
