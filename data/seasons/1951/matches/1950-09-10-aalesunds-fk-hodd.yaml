@@ -1,0 +1,80 @@
+id: 1950-09-10-aalesunds-fk-hodd
+date: 1950-09-10
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1951
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 4
+away:
+  clubId: hodd
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Hans Sogge
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Thor Refsnes
+  - type: goal
+    team: home
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 44
+    type: goal
+    team: home
+    player: Nedregård
+  - minute: 85
+    type: goal
+    team: home
+    player: Thor Refsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8512010cd5bbe273d44a7e0c1ebc9d0c?page=1
+    date: 1950-09-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8512010cd5bbe273d44a7e0c1ebc9d0c?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 11.9.1950 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at AaFK vant 5–0 over Hødd på Aksla stadion «i går ettermiddag», søndag 10. september, etter 4–0 ved pause, og kaller AaFK hjemmelaget. Tidens Krav 11.9.1950 s. 3 har samme resultat. Kampen hører til sesongen 1950–51. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8512010cd5bbe273d44a7e0c1ebc9d0c?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1950-09-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1950 (s. 13) fører «ÅFK—Hødd 5—0», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
