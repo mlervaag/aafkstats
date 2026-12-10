@@ -1,0 +1,60 @@
+# Lesinger fra faksimilen av Sykkylvsbladet, sesongen 1956. Bare fakta fra referatet.
+# Ingen avistekst, ingen bilder.
+#
+# Sykkylven Idrottslag holdt jubileumsturnering i helga 30.6–1.7.1956. Sunnmørsposten gir
+# semifinalen mot Sykkylven dagen, men ikke finalen mot Langevåg. Sykkylvsbladet er bygdas
+# lokalavis, har eget referat og sier at finalen ble spilt søndag. Avisa navngir bare ÅFKs
+# vinnermål i semifinalen og ingen mål i finalen, så målrekka føres fra Sunnmørsposten der den
+# finnes.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sykkylvsbladet-1956.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sykkylvsbladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1956-06-30-fk-sykkylven-aalesunds-fk
+    issueId: "13a2d686fd8b3fe017c0edea38e8ee6f"
+    urn: URN:NBN:no-nb_digavis_sykkylvsbladet_null_null_19560704_11_27_1
+    issued: 1956-07-04
+    page: 2
+    printed: { home: 3, away: 4 }
+    referee: Reidar Borch Walderhaug
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away, player: Meyer }
+    eventsWithheld: Referatet navngir bare ÅFKs vinnermål.
+    note: >-
+      Det sto 3–3 til to–tre minutter før slutt, da venstre back Meyer avgjorde for ÅFK med et
+      langskudd. Avisa skriver at bare rundt 200 var møtt fram lørdag, der Sunnmørsposten sier 300.
+      Ingen pause, bane eller laguttak.
+  - matchId: 1956-07-01-aalesunds-fk-langevag
+    issueId: "13a2d686fd8b3fe017c0edea38e8ee6f"
+    urn: URN:NBN:no-nb_digavis_sykkylvsbladet_null_null_19560704_11_27_1
+    issued: 1956-07-04
+    page: 2
+    printed: { home: 1, away: 4 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen målscorere. Målrekka føres fra Sunnmørsposten.
+    note: >-
+      Avisa sier at rundt 500 så søndagens to kamper, finalen og kampen mellom taperne fra lørdag.
+      Langevåg fikk pokalen etter finalen. Ingen pause, dommer eller laguttak.

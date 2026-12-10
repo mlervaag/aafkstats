@@ -19,6 +19,10 @@
 # Sunnmøre Arbeideravis har eget referat og avgjør 4–1. ÅFK står som hjemmelag fordi bladet
 # fører kampen uten bortemerke.
 #
+# Finalen i Sykkylvens jubileumsturnering, ÅFK–Langevåg 1–4, sto igjen fordi referatet ikke gir
+# finalen en egen dag. Sykkylvsbladet 4.7.1956 sier søndag. Rekkefølgen på de to målene før pause
+# er lesingens.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1956.yaml
 contract: nb-facsimile-readings@1
@@ -276,3 +280,22 @@ readings:
     note: >-
       Rollon ledet 3–0 til pause. 1. omgang ble spilt over full tid og 2. omgang over 35 minutter.
       1–0 kom etter en forsvarstabbe i ÅFK-forsvaret. Ingen laguttak eller tilskuertall.
+  - matchId: 1956-07-01-aalesunds-fk-langevag
+    issueId: "aeaacbc6f7bdd89410bb3eb653be50b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560702_74_150_1
+    issued: 1956-07-02
+    page: 6
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away, player: Magne Fylling }
+      - { type: goal, team: away, player: Karsten Moldværsmyr }
+      - { type: goal, team: home, player: Asbjørn Ystenes }
+      - { type: goal, team: away, player: Karsten Moldværsmyr }
+      - { type: goal, team: away, player: Karsten Moldværsmyr }
+    note: >-
+      Referatet setter Langevåg først. Langevåg ledet 2–0 ved pause. Ystenes reduserte til 1–2 i 2.
+      omgang før Moldværsmyr scoret to ganger. Ingen minutter, bane, laguttak eller tilskuertall for
+      finalen.
