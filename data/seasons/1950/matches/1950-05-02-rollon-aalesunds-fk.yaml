@@ -1,0 +1,69 @@
+id: 1950-05-02-rollon-aalesunds-fk
+date: 1950-05-02
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1950
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+venueId: norvebana
+neutralVenue: false
+referee: Einar Moen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/48f676d0cea231ff9535ac34c39e9db8?page=1
+    date: 1950-05-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/48f676d0cea231ff9535ac34c39e9db8?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 3.5.1950 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mellom Rollon og AaFK ble spilt på Nørve «i går kveld», tirsdag 2. mai, og at AaFK vant 3–1 etter 2–0 ved pause. Annonsen for kampen i Sunnmørsposten 29.4.1950 s. 3 setter Rollon først og kampen på Fotballplassen, Nørve, så Rollon var hjemmelaget. Tidens Krav 3.5.1950 s. 6 har samme resultat, og Sunnmøre Arbeideravis og Romsdalsposten 3.5.1950 har egne referater som sier «i går». Kampen hører til sesongen 1949–50. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/48f676d0cea231ff9535ac34c39e9db8?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1950-05-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1950-62fa
+    page: "4"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over våren 1950 (s. 4) fører AaFK–Rollon 3–1 og legger kampen til Aksla stadion, men annonsen og referatene sier Nørve.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1950 (s. 12) fører «ÅFK—Rollon 3—1» under «1. divisjon», uten stjerne for bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
