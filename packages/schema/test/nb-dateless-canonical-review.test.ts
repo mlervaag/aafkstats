@@ -29,7 +29,15 @@ describe("datoløs canonical review", () => {
     const archive = await loadArchive();
     const byClaim = new Map(archive.sourceResults.flatMap(flattenSourceResults).map((result) => [result.claimId, result]));
     for (const item of plan.safeLinks) expect(byClaim.get(item.sourceClaimId)?.matchId).toBe(item.targetMatchId);
-    for (const item of plan.blocked) expect(byClaim.get(item.sourceClaimId)?.matchId).toBeNull();
+    // Kvik-radene fra 1963 ble avklart senere: 1963-bladet har kampen 5. mai bare én gang, så
+    // medlemsbladet 1965 trykte samme linje to ganger, og begge radene peker nå på den kampen.
+    const resolvedLater = new Set([
+      "srcclaim-c82647dbb9d913327d39cf6e237943d1",
+      "srcclaim-a1ae2dbc90c13986ea14e5ae8a589587",
+    ]);
+    for (const item of plan.blocked) {
+      expect(byClaim.get(item.sourceClaimId)?.matchId).toBe(resolvedLater.has(item.sourceClaimId) ? item.targetMatchId : null);
+    }
     expect(archive.matches.some((match) => match.id === "1959-04-07-aalesunds-fk-guard")).toBe(true);
   }, 60_000);
 });

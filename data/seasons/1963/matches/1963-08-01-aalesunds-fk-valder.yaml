@@ -1,0 +1,87 @@
+id: 1963-08-01-aalesunds-fk-valder
+date: 1963-08-01
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: valder
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Sødergren
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Holm
+  - type: goal
+    team: home
+    player: Oddmund Pedersen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Steinar Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b4e1067e5f924e9a36ccab65b6f813ec?page=4
+    date: 1963-08-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b4e1067e5f924e9a36ccab65b6f813ec?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 2.8.1963 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Valder 3–1 i treningskampen «på Aksla i går», torsdag 1. august. Referatet fortsetter på s. 7. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b4e1067e5f924e9a36ccab65b6f813ec?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-08-02, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+    page: "48"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Sesongoversikten (s. 48) fører «ÅFK—Valder 3—1» blant privatkampene, uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Valder 3—1» uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
