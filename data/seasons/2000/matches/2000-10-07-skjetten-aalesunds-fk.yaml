@@ -9,14 +9,60 @@ competition:
 home:
   clubId: skjetten
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 800
+referee: Brage Sandmoen
+events:
+  - minute: 50
+    type: goal
+    team: away
+    player: Trond Fredriksen
+  - minute: 59
+    type: goal
+    team: home
+    player: Harald Martin Solberg
+  - minute: 74
+    type: substitution
+    team: away
+    player: Ola Engvik
+    playerOff: Roy Magne Sunde
+  - minute: 80
+    type: substitution
+    team: away
+    player: Joachim Torp
+    playerOff: Arnt Vidar Fiskerstrand
+  - minute: 80
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Erling Ytterland
+lineups:
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Nils Ottar Sandø
+      - Roy Magne Sunde
+    subs:
+      - Ola Engvik
+      - Joachim Torp
+      - Paulo dos Santos
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/083a2731eaeac2593e6b44a5da3b89f2?page=20
+    date: 2000-10-09
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2000/Second1.html
@@ -29,6 +75,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/083a2731eaeac2593e6b44a5da3b89f2?page=20
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: "Lest i faktaboksen i Sunnmørsposten 2000-10-09, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket: Skjetten–AaFK 1–1 (0–0), Skjetten stadion, 800 tilskuere, mål 0–1 Trond Fredriksen (50), 1–1 Harald Martin Solberg (59), dommer Brage Sandmoen, Kjelsås. Resultatet stemmer med RSSSF. Ingen avistekst er lagret."
 confidence: probable
 conflicts: []
 tags: []
