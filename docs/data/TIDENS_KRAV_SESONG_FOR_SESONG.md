@@ -509,41 +509,41 @@ Nasjonalbiblioteket.
 | 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #417 |
 | 1971-09-19 | AaFK–Skeid | 0–4 | «søndag» | Arbeiderbladet 20.9.1971 s. 18; SMP 20.9 og 21.9.1971 finnes ikke | #421 |
 | 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #417 |
-| 1972-06-18 | Stabæk–AaFK | 1–2 | «i går» | SMP 19.6.1972 s. 6 | #PR |
-| 1972-07-30 | Frigg–AaFK | 2–1 | «søndag» | SMP 31.7.1972 s. 7 | #PR |
-| 1972-09-06 | AaFK–Raufoss | 1–1 | «på Aksla i går» | SMP torsdag 7.9.1972 s. 13 | #PR |
-| 1972-10-08 | AaFK–Stabæk | 1–0 | «på Aksla stadion i går» | SMP 9.10.1972 s. 6 | #PR |
-| 1973-04-29 | Bryne–AaFK | 1–0 | «på Bryne stadion i går» | SMP 30.4.1973 s. 6 | #PR |
-| 1973-05-06 | AaFK–Hødd | 0–0 | «på Aksla stadion søndag» | Romsdalsposten 7.5.1973 s. 10; referatet SMP 7.5.1973 s. 6 | #PR |
-| 1973-06-11 | Florvåg–AaFK | 1–1 | «2. pinsedag» | SMP tirsdag 12.6.1973 s. 6 | #PR |
-| 1973-06-17 | AaFK–Steinkjer | 0–0 | «på Aksla stadion søndag» | Romsdalsposten 18.6.1973 s. 6; referatet SMP 18.6.1973 s. 8 | #PR |
-| 1973-08-05 | Hødd–AaFK | 1–2 | «i går» | SMP 6.8.1973 s. 6 | #PR |
-| 1973-08-15 | AaFK–Skarbøvik | 2–1 | «på Aksla i går» | SMP torsdag 16.8.1973 s. 6 | #PR |
-| 1973-08-26 | AaFK–Sogndal | 1–1 | «på Aksla stadion søndag» | Nationen 27.8.1973 s. 10; referatet SMP 27.8.1973 s. 6 | #PR |
-| 1973-09-15 | AaFK–Florvåg | 1–1 | «lørdagskampen» | SMP 17.9.1973 s. 7 | #PR |
-| 1973-10-07 | AaFK–Molde | 2–2 | «på Aksla stadion i går» | Romsdalsposten 8.10.1973 s. 7; referatet SMP 8.10.1973 s. 9 | #PR |
-| 1974-06-20 | Lyn–AaFK | 2–3 | «i går kveld» | SMP fredag 21.6.1974 s. 6 | #PR |
-| 1974-08-11 | AaFK–Steinkjer | 1–0 | «på Aksla stadion søndag» | Nationen 12.8.1974 s. 9; referatet SMP 12.8.1974 s. 6 | #PR |
-| 1974-09-15 | Hødd–AaFK | 3–3 | «på Høddvoll søndag» | TK 16.9.1974 s. 12; referatet SMP 16.9.1974 s. 7 | #PR |
-| 1974-09-22 | AaFK–Henning | 3–0 | «I går» | SMP 23.9.1974 s. 7 | #PR |
-| 1974-10-06 | AaFK–Lyn | 1–1 | «på Aksla søndag» | Nationen 7.10.1974 s. 10; referatet SMP 7.10.1974 s. 7 | #PR |
-| 1975-05-19 | AaFK–Hødd | 1–3 | «i gårsdagens» | SMP tirsdag 20.5.1975 s. 7 | #PR |
-| 1975-06-22 | AaFK–Florvåg | 4–0 | «I går» | SMP 23.6.1975 s. 7 | #PR |
-| 1975-08-08 | Lyn–AaFK | 2–1 | «i går» | SMP lørdag 9.8.1975 s. 6 | #PR |
-| 1975-08-24 | AaFK–Steinkjer | 1–0 | «på Aksla i går kveld» | SMP 25.8.1975 s. 7 | #PR |
-| 1975-09-11 | Frigg–AaFK | 1–0 | «i torsdagens» | TK fredag 12.9.1975 s. 16; referatet SMP 12.9.1975 s. 6 | #PR |
-| 1975-09-21 | AaFK–Sunndal | 0–0 | «i går» | SMP 22.9.1975 s. 7 | #PR |
-| 1975-10-05 | AaFK–Vard | 2–3 | «i går» | SMP 6.10.1975 s. 7 | #PR |
-| 1976-04-30 | AaFK–Varegg | 0–1 | «fredag» | SMP 3.5.1976 s. 6 | #PR |
-| 1976-05-09 | Stavanger–AaFK | 2–2 | «i går» | SMP 10.5.1976 s. 6 | #PR |
-| 1976-05-23 | Fram–AaFK | 1–1 | «i Larvik søndag» | SMP 24.5.1976 s. 6 | #PR |
-| 1976-06-06 | Odd–AaFK | 2–1 | «på Falkum søndag» | Arbeiderbladet tirsdag 8.6.1976 s. 30; referatet SMP 8.6.1976 s. 6 | #PR |
-| 1976-06-20 | Os–AaFK | 2–0 | «på søndag» | SMP 21.6.1976 s. 6 | #PR |
-| 1976-09-04 | Hødd–AaFK | 0–0 | «lørdag» | SMP 6.9.1976 s. 7 | #PR |
-| 1976-09-12 | AaFK–Odd | 3–0 | «Ålesund søndag» | Varden 13.9.1976 s. 14; referatet SMP 13.9.1976 s. 7 | #PR |
-| 1976-09-19 | Sarpsborg–AaFK | 3–1 | «på Sarpsborg stadion i går» | Sarpen 20.9.1976 s. 8; referatet SMP 20.9.1976 s. 6 | #PR |
-| 1976-10-03 | Larvik Turn–AaFK | 0–1 | «på Lovisenlund i går» | SMP 4.10.1976 s. 6 | #PR |
-| 1976-10-17 | AaFK–Nessegutten (kvalifisering) | 0–1 | «I går» | SMP 18.10.1976 s. 7 | #PR |
+| 1972-06-18 | Stabæk–AaFK | 1–2 | «i går» | SMP 19.6.1972 s. 6 | #432 |
+| 1972-07-30 | Frigg–AaFK | 2–1 | «søndag» | SMP 31.7.1972 s. 7 | #432 |
+| 1972-09-06 | AaFK–Raufoss | 1–1 | «på Aksla i går» | SMP torsdag 7.9.1972 s. 13 | #432 |
+| 1972-10-08 | AaFK–Stabæk | 1–0 | «på Aksla stadion i går» | SMP 9.10.1972 s. 6 | #432 |
+| 1973-04-29 | Bryne–AaFK | 1–0 | «på Bryne stadion i går» | SMP 30.4.1973 s. 6 | #432 |
+| 1973-05-06 | AaFK–Hødd | 0–0 | «på Aksla stadion søndag» | Romsdalsposten 7.5.1973 s. 10; referatet SMP 7.5.1973 s. 6 | #432 |
+| 1973-06-11 | Florvåg–AaFK | 1–1 | «2. pinsedag» | SMP tirsdag 12.6.1973 s. 6 | #432 |
+| 1973-06-17 | AaFK–Steinkjer | 0–0 | «på Aksla stadion søndag» | Romsdalsposten 18.6.1973 s. 6; referatet SMP 18.6.1973 s. 8 | #432 |
+| 1973-08-05 | Hødd–AaFK | 1–2 | «i går» | SMP 6.8.1973 s. 6 | #432 |
+| 1973-08-15 | AaFK–Skarbøvik | 2–1 | «på Aksla i går» | SMP torsdag 16.8.1973 s. 6 | #432 |
+| 1973-08-26 | AaFK–Sogndal | 1–1 | «på Aksla stadion søndag» | Nationen 27.8.1973 s. 10; referatet SMP 27.8.1973 s. 6 | #432 |
+| 1973-09-15 | AaFK–Florvåg | 1–1 | «lørdagskampen» | SMP 17.9.1973 s. 7 | #432 |
+| 1973-10-07 | AaFK–Molde | 2–2 | «på Aksla stadion i går» | Romsdalsposten 8.10.1973 s. 7; referatet SMP 8.10.1973 s. 9 | #432 |
+| 1974-06-20 | Lyn–AaFK | 2–3 | «i går kveld» | SMP fredag 21.6.1974 s. 6 | #432 |
+| 1974-08-11 | AaFK–Steinkjer | 1–0 | «på Aksla stadion søndag» | Nationen 12.8.1974 s. 9; referatet SMP 12.8.1974 s. 6 | #432 |
+| 1974-09-15 | Hødd–AaFK | 3–3 | «på Høddvoll søndag» | TK 16.9.1974 s. 12; referatet SMP 16.9.1974 s. 7 | #432 |
+| 1974-09-22 | AaFK–Henning | 3–0 | «I går» | SMP 23.9.1974 s. 7 | #432 |
+| 1974-10-06 | AaFK–Lyn | 1–1 | «på Aksla søndag» | Nationen 7.10.1974 s. 10; referatet SMP 7.10.1974 s. 7 | #432 |
+| 1975-05-19 | AaFK–Hødd | 1–3 | «i gårsdagens» | SMP tirsdag 20.5.1975 s. 7 | #432 |
+| 1975-06-22 | AaFK–Florvåg | 4–0 | «I går» | SMP 23.6.1975 s. 7 | #432 |
+| 1975-08-08 | Lyn–AaFK | 2–1 | «i går» | SMP lørdag 9.8.1975 s. 6 | #432 |
+| 1975-08-24 | AaFK–Steinkjer | 1–0 | «på Aksla i går kveld» | SMP 25.8.1975 s. 7 | #432 |
+| 1975-09-11 | Frigg–AaFK | 1–0 | «i torsdagens» | TK fredag 12.9.1975 s. 16; referatet SMP 12.9.1975 s. 6 | #432 |
+| 1975-09-21 | AaFK–Sunndal | 0–0 | «i går» | SMP 22.9.1975 s. 7 | #432 |
+| 1975-10-05 | AaFK–Vard | 2–3 | «i går» | SMP 6.10.1975 s. 7 | #432 |
+| 1976-04-30 | AaFK–Varegg | 0–1 | «fredag» | SMP 3.5.1976 s. 6 | #432 |
+| 1976-05-09 | Stavanger–AaFK | 2–2 | «i går» | SMP 10.5.1976 s. 6 | #432 |
+| 1976-05-23 | Fram–AaFK | 1–1 | «i Larvik søndag» | SMP 24.5.1976 s. 6 | #432 |
+| 1976-06-06 | Odd–AaFK | 2–1 | «på Falkum søndag» | Arbeiderbladet tirsdag 8.6.1976 s. 30; referatet SMP 8.6.1976 s. 6 | #432 |
+| 1976-06-20 | Os–AaFK | 2–0 | «på søndag» | SMP 21.6.1976 s. 6 | #432 |
+| 1976-09-04 | Hødd–AaFK | 0–0 | «lørdag» | SMP 6.9.1976 s. 7 | #432 |
+| 1976-09-12 | AaFK–Odd | 3–0 | «Ålesund søndag» | Varden 13.9.1976 s. 14; referatet SMP 13.9.1976 s. 7 | #432 |
+| 1976-09-19 | Sarpsborg–AaFK | 3–1 | «på Sarpsborg stadion i går» | Sarpen 20.9.1976 s. 8; referatet SMP 20.9.1976 s. 6 | #432 |
+| 1976-10-03 | Larvik Turn–AaFK | 0–1 | «på Lovisenlund i går» | SMP 4.10.1976 s. 6 | #432 |
+| 1976-10-17 | AaFK–Nessegutten (kvalifisering) | 0–1 | «I går» | SMP 18.10.1976 s. 7 | #432 |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
