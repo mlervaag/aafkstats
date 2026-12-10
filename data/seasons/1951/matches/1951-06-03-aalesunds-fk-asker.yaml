@@ -9,12 +9,15 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: asker
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: aksla-stadion
 neutralVenue: false
+attendance: 3500
+referee: Finn Bråthen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -37,15 +40,25 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1951-first-1951-06-03-aalesunds-fk-asker
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6db05bc1e3d62a9f209e868d019d9dbe?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1951-06-04, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19510604-6db05bc1e3d62a9f209e868d019d9dbe
     page: "2"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1951-first-1951-06-03-aalesunds-fk-asker
+manual: []

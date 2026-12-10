@@ -9,18 +9,20 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: fremad
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: aksla-stadion
 neutralVenue: false
+referee: Olav Bigset
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1951-07-14 s. 6
-    date: 1951-07-14
     url: https://www.nb.no/items/3d3779ef2adaada5fd001bebb43a1dd8?page=5
+    date: 1951-07-14
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/3d3779ef2adaada5fd001bebb43a1dd8?page=5
@@ -33,8 +35,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3d3779ef2adaada5fd001bebb43a1dd8?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1951-07-14, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19510714-3d3779ef2adaada5fd001bebb43a1dd8
     page: "6"
     fields:

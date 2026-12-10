@@ -9,13 +9,24 @@ competition:
 home:
   clubId: aksla
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: norvebana
 neutralVenue: false
-events: []
+referee: Knut Paulsen
+events:
+  - minute: 25
+    type: penalty_goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: home
+    player: Kåre Tronstad
+  - type: own_goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5838c120616850d6720345f70eec0e9c?page=2
@@ -26,11 +37,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5838c120616850d6720345f70eec0e9c?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1952-05-02, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
     page: "48"
@@ -47,3 +63,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

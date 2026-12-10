@@ -15,17 +15,33 @@ away:
   clubId: langevag
   score: 0
   halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+attendance: 2300
+referee: Birger Lied jr.
+events:
+  - type: goal
+    team: home
+    player: Nedregård
+  - minute: 55
+    type: goal
+    team: home
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Ødegård
 externalReports:
   - publisher: Sunnmørsposten
     title: 1. runde. Aalesund vant en solid seir 4—0 over Langevåg IL.
-    date: 1949-06-27
     url: https://www.nb.no/items/91ccd057a5ebf1ad9ae97ba6101aea32?page=1
+    date: 1949-06-27
   - publisher: Sunnmørsposten
     title: Stadion-kampen ga Aalesund 4—0 over Langevåg
-    date: 1949-06-28
     url: https://www.nb.no/items/6366255a65044128ef9954ca0b5a7536?page=2
+    date: 1949-06-28
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/91ccd057a5ebf1ad9ae97ba6101aea32?page=1
@@ -40,6 +56,13 @@ providers:
       - away.score
       - venueId
       - attendance
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/91ccd057a5ebf1ad9ae97ba6101aea32?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1949-06-27, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "12"
@@ -58,5 +81,3 @@ tags: []
 aliases: {}
 manual: []
 note: NM 1. runde spilt på Aksla stadion søndag 26. juni 1949. Sunnmørsposten oppgir 2 300 tilskuere.
-venueId: aksla-stadion
-attendance: 2300

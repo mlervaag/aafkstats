@@ -14,6 +14,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: kristiansund-stadion
 neutralVenue: false
 referee: Edvard Roven
 events:
@@ -28,6 +29,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/133338b6e203f4cfcf137e1c75310fb8?page=1
+    date: 1952-10-13
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7c7f535e8d3b97f8649560101871b438?page=1
     date: 1952-10-13
 providers:
   - providerId: nasjonalbiblioteket
@@ -50,6 +54,13 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Tidens Krav 1952-10-13, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c7f535e8d3b97f8649560101871b438?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-10-13, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -60,7 +71,19 @@ sources:
       - away.score
     note: Oversikten over 1952 (s. 13) fører ÅFK–KFK 1–1 som bortekamp under «1. divisjon».
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Edvard Roven
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/133338b6e203f4cfcf137e1c75310fb8?page=1
+      - value: Edvin Roven
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/7c7f535e8d3b97f8649560101871b438?page=1"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []

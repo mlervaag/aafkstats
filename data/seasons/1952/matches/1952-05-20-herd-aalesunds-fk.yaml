@@ -9,28 +9,36 @@ competition:
 home:
   clubId: herd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/70ba5cfee65e45a0c9318b6e1ee8455d?page=2
     date: 1952-05-23
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7caf2904e78ba82fda6a8e4743bf0dbf?page=3
+    date: 1952-05-21
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/70ba5cfee65e45a0c9318b6e1ee8455d?page=2
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7caf2904e78ba82fda6a8e4743bf0dbf?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-05-21, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
     page: "48"
@@ -47,3 +55,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -389,8 +389,17 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(48).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(lestILesefil.size).fill("complete"));
-    expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(69).fill("pending"));
+    // Sunnmørsposten 1948–1954, lest med innlogget tilgang, ga 30 av kampene som Tidens Krav
+    // daterte, en gjennomgang, og alle 30 ble komplette. De andre står fortsatt i kø.
+    const ledgerRaw = await readFile(join(repoRoot(), "data", "discovery", "facsimile-readings", "sunnmorsposten-1948-1954.yaml"), "utf8");
+    const lest1948Til1954 = new Set((parseYaml(ledgerRaw) as { readings: Array<{ matchId: string }> }).readings
+      .map((reading) => reading.matchId));
+    const tidensKrav = inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId));
+    expect(tidensKrav.filter((entry) => !lest1948Til1954.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(Array(39).fill("pending"));
+    expect(tidensKrav.filter((entry) => lest1948Til1954.has(entry.matchId))
+      .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
+      .toEqual(Array(30).fill("ocr_correlated/complete"));
     const scaled = inRange.filter((entry) =>
       !datertSenere.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
@@ -416,21 +425,25 @@ describe("newspaper enrichment status", () => {
     // batchen, men nå med omtalen. Sunnmørsposten 1936–1947, lest med innlogget tilgang, ga én
     // kamp til omtalen og koblet to gjennomganger til kampfilene. Lesingen ga tre kamper til
     // referat, fjernet én konfliktkandidat og flyttet fire kamper fra rest til komplett.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(162);
-    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(131);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
-    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(8);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(54);
+    // Sunnmørsposten 1948–1954 ga fire kamper til omtalen og koblet 36 gjennomganger til
+    // kampfilene. Seks kamper uten OCR-kandidat og den ene konfliktkandidaten fikk referat, og
+    // åtte kamper gikk fra rest til komplett.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(166);
+    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(167);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(127);
+    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(7);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(48);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(112);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(74);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(127);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(127);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(66);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     // Bare faksimilegjennomganger legger til felt: OCR-batchen skal aldri gjøre det. De 26 lesingene
-    // av Sunnmørsposten 1936–1947 kom i tillegg til den ene som var her fra før.
+    // av Sunnmørsposten 1936–1947 kom i tillegg til den ene som var her fra før, og de 63 av
+    // Sunnmørsposten 1948–1954 etter dem.
     expect(reviews.filter((entry) => entry.reviewMethod !== "facsimile" && entry.fieldsAdded.length > 0)).toHaveLength(0);
-    expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(27);
+    expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(90);
     expect(scaled.find((entry) => entry.matchId === "1962-09-05-aalesunds-fk-sk-brann")).toMatchObject({
       reviewStatus: "ocr_correlated",
       conflictCandidate: false,

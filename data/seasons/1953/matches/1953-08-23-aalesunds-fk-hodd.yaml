@@ -14,17 +14,19 @@ away:
   clubId: hodd
   score: 1
   halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
+referee: Arthur Johannessen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: 3—1 over Hødd på sin gode 1. omgang. ÅFK-HØDD 3—1
-    date: 1953-08-24
     url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
+    date: 1953-08-24
   - publisher: Sunnmørsposten
     title: AaFK viste også positive ting mot Hødd og klarte biffen på Aksla med 3—1
-    date: 1953-08-25
     url: https://www.nb.no/items/16c876c294fc004bdf165ac9d678c782?page=3
+    date: 1953-08-25
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
@@ -38,6 +40,12 @@ providers:
       - home.score
       - away.score
       - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1953-08-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -56,4 +64,3 @@ tags: []
 aliases: {}
 manual: []
 note: Landsdelsseriekamp (1. divisjon Møre) spilt på Aksla stadion søndag 23. august 1953.
-venueId: aksla-stadion

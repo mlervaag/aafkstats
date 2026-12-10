@@ -10,12 +10,13 @@ competition:
 home:
   clubId: sarpsborg
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: Thomas Mastø
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -39,15 +40,23 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1951-cup-1951-09-16-sarpsborg-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd15e336fc5e052e60f76147bd4dc967?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1951-09-17, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19510917-cd15e336fc5e052e60f76147bd4dc967
     page: "2"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1951-cup-1951-09-16-sarpsborg-aalesunds-fk
+manual: []

@@ -14,6 +14,7 @@ away:
   clubId: braatt
   score: 0
   halfTimeScore: 0
+venueId: norvebana
 neutralVenue: false
 referee: Sverre Myklebust
 events:
@@ -37,6 +38,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/c1e956b651c69290665dadce73b72550?page=2
     date: 1951-05-15
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d854f0dbd6fd7ea2338dba626b98bbd8?page=4
+    date: 1951-05-15
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/c1e956b651c69290665dadce73b72550?page=2
@@ -58,6 +62,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1951-05-15, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d854f0dbd6fd7ea2338dba626b98bbd8?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1951-05-15, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

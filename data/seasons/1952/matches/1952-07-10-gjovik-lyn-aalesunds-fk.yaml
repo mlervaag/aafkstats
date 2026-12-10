@@ -9,18 +9,19 @@ competition:
 home:
   clubId: gjovik-lyn
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: Thorleif Håkenstad
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Gjøvik—Lyn vant 3—1 over AaFK
-    date: 1952-07-11
     url: https://www.nb.no/items/a127a05d28e31b9829490c8feb733637?page=4
+    date: 1952-07-11
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/a127a05d28e31b9829490c8feb733637?page=4
@@ -33,6 +34,14 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a127a05d28e31b9829490c8feb733637?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1952-07-11, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

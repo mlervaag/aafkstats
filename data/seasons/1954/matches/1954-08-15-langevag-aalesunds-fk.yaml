@@ -15,6 +15,7 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
+referee: Reidar Borch-Walderhaug
 events:
   - minute: 30
     type: goal
@@ -27,6 +28,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/d93f2ea78716667b71398e91ad07a1fc?page=1
+    date: 1954-08-16
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/12435d620d7fb845836000ec0d651d59?page=1
     date: 1954-08-16
 providers:
   - providerId: nasjonalbiblioteket
@@ -48,6 +52,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1954-08-16, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/12435d620d7fb845836000ec0d651d59?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-08-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

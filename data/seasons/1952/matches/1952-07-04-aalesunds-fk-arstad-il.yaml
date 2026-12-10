@@ -9,18 +9,20 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: arstad-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
+referee: Birger Lied jr.
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: ÅFK. vant 5-1 over Årstad. God innsats av Aalesunds-laget
-    date: 1952-07-05
     url: https://www.nb.no/items/d8a17ff56d2c49d69b2a1efb2ed354dc?page=2
+    date: 1952-07-05
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/d8a17ff56d2c49d69b2a1efb2ed354dc?page=2
@@ -34,6 +36,14 @@ providers:
       - home.score
       - away.score
       - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d8a17ff56d2c49d69b2a1efb2ed354dc?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1952-07-05, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -52,4 +62,3 @@ tags: []
 aliases: {}
 manual: []
 note: Privatkamp mot hovedserielaget Årstad spilt på Aksla stadion fredag 4. juli 1952.
-venueId: aksla-stadion

@@ -9,17 +9,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: rollon
   score: 1
-  halfTimeScore: null
-neutralVenue: false
+  halfTimeScore: 1
 venueId: aksla-stadion
-events: []
+neutralVenue: false
+referee: Olav Bigseth
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: Ørvar Tollås
+  - type: goal
+    team: home
+    player: Sulebust
+  - minute: 50
+    type: goal
+    team: home
+    player: Thomassen
+  - type: goal
+    team: home
+    player: Larsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/bdbe89a504276972dfc3063ea4adaa28?page=1
+    date: 1954-05-24
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f043d48854d960cf472764ee8a986f49?page=1
     date: 1954-05-24
 providers:
   - providerId: nasjonalbiblioteket
@@ -34,11 +52,16 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 24.5.1954 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund og Rollon møttes på Aksla stadion «i går», søndag 23. mai, og at Ålesund vant 3–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f043d48854d960cf472764ee8a986f49?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-05-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -48,3 +71,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–Rollon 3–1 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

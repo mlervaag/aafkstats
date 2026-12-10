@@ -14,12 +14,16 @@ away:
   clubId: clausenengen
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: norvebana
+neutralVenue: false
+referee: Haukeberg
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/e03659efdfa9e58a08f5f2073dfed93b?page=4
+    date: 1951-04-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/93679297fa2b522f625c68865218be71?page=1
     date: 1951-04-30
 providers:
   - providerId: nasjonalbiblioteket
@@ -36,11 +40,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 30.4.1951 s. 5 av en assistent 8. desember 2026. Referatet sier at 1. divisjonskampen mellom Ålesund F.K. og C.F.K. ble spilt på Nørve i Ålesund «igår», søndag 29. april. Ålesund ledet 1–0 ved pause, Enga utlignet seks minutter ut i andre omgang, og Ålesund vant 3–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/93679297fa2b522f625c68865218be71?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1951-04-30, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -50,3 +56,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1951 (s. 13) fører ÅFK–Clausenengen 3–1 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

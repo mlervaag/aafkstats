@@ -9,16 +9,38 @@ competition:
 home:
   clubId: hodd
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: away
+    player: Gunvald Thomassen
+  - minute: 50
+    type: goal
+    team: away
+    player: Norvald Bøe
+  - type: goal
+    team: home
+    player: Myhren
+  - type: goal
+    team: home
+    player: Myhren
+  - minute: 69
+    type: goal
+    team: home
+    player: Sundal
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a1d79ba9212d777fee81e49bd357ac63?page=1
+    date: 1954-09-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e83dfa076c1df022042a8c13d7c05f17?page=1
     date: 1954-09-27
 providers:
   - providerId: nasjonalbiblioteket
@@ -32,11 +54,17 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 27.9.1954 s. 2 av en assistent 8. desember 2026. Omtalen av landsdelsserien sier at Hødd «i går», søndag 26. september, vant over Ålesund, og resultatspalten på samme side fører Hødd–Ålesund 3–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e83dfa076c1df022042a8c13d7c05f17?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-09-27, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -46,3 +74,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–Hødd 2–3 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

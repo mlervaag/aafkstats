@@ -23,6 +23,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/68b0346d4cddbfd85d79e5ad2e4a7140?page=2
     date: 1949-05-23
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c613308f28362cf88f701f9a7608a02f?page=1
+    date: 1949-05-23
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/68b0346d4cddbfd85d79e5ad2e4a7140?page=2
@@ -45,6 +48,12 @@ providers:
     fields:
       - referee
     note: Lest i faksimile av Tidens Krav 1949-05-23, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c613308f28362cf88f701f9a7608a02f?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1949-05-23, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "12"

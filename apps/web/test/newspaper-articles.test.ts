@@ -77,9 +77,10 @@ describe("Avisartikler i webarkivet", () => {
     // kom til med referatet i Sunnmørsposten og 16 referater i åpne aviser: fem i Tidens Krav,
     // tre i Romsdalsposten, tre i Nationen, to i Arbeiderbladet og ett hver i Haugesunds Avis,
     // Varden og Sarpen. Motstandernes aviser 2000–2004 ga 61 referater til 59 kamper, der bare
-    // Åsane–AaFK 2002 manglet artikkel fra før.
-    expect(articles).toHaveLength(1736);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1413);
+    // Åsane–AaFK 2002 manglet artikkel fra før. Sunnmørsposten 1948–1954, lest med innlogget
+    // tilgang, lenket 44 referater til, og fem kamper fikk sin første artikkel.
+    expect(articles).toHaveLength(1780);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1418);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
@@ -127,6 +128,8 @@ describe("Avisartikler i webarkivet", () => {
     const fremad = season.matches.find((match) => match.matchId === "1951-07-13-aalesunds-fk-fremad");
     expect(aksla?.newspaperArticleCount).toBe(1);
     expect(fremad?.newspaperArticleCount).toBe(1);
-    expect(season.matches.some((match) => match.newspaperArticleCount === 0)).toBe(true);
+    // Etter lesingen av Sunnmørsposten 1948–1954 har hver kamp i 1951 en artikkel. Kampene
+    // uten artikkel hentes fra en sesong etter 2009, der avisene ikke er lest.
+    expect(loadSeason(2015)!.matches.some((match) => match.newspaperArticleCount === 0)).toBe(true);
   });
 });

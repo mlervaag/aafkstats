@@ -9,18 +9,19 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aksla
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: norvebana
 neutralVenue: true
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1951-04-16 s. 2
-    date: 1951-04-16
     url: https://www.nb.no/items/eb4e6f74219804db85616d63058298c2?page=1
+    date: 1951-04-16
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/eb4e6f74219804db85616d63058298c2?page=1
@@ -33,8 +34,17 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb4e6f74219804db85616d63058298c2?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1951-04-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19510416-eb4e6f74219804db85616d63058298c2
     page: "2"
     fields:

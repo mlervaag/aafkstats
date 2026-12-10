@@ -9,18 +9,25 @@ competition:
 home:
   clubId: clausenengen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kristiansund-stadion
 neutralVenue: false
-events: []
+attendance: 1000
+referee: Rolf Naess
+events:
+  - minute: 40
+    type: goal
+    team: away
+    player: Karsten Nedregård
 externalReports:
   - publisher: Sunnmørsposten
     title: AaFK i landsdelsseriekampen mot Clausenengen i Kristiansund i går. Seiren ble 1—0
-    date: 1952-05-05
     url: https://www.nb.no/items/5b8959a8ca5ec6b642000e0a06061afa?page=2
+    date: 1952-05-05
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/5b8959a8ca5ec6b642000e0a06061afa?page=2
@@ -34,6 +41,16 @@ providers:
       - home.score
       - away.score
       - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b8959a8ca5ec6b642000e0a06061afa?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1952-05-05, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -52,4 +69,3 @@ tags: []
 aliases: {}
 manual: []
 note: Landsdelsseriekamp (1. divisjon Møre) spilt i Kristiansund søndag 4. mai 1952.
-venueId: kristiansund-stadion
