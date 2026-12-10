@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2261
-  withSmpMention: 1373
-  matchReports: 1274
-  postMatchEvidence: 1283
-  canonicalLinked: 1303
-  ocrCorrelated: 1289
-  facsimileReviewed: 1134
+  canonicalMatchesInScope: 2262
+  withSmpMention: 1374
+  matchReports: 1275
+  postMatchEvidence: 1284
+  canonicalLinked: 1304
+  ocrCorrelated: 1290
+  facsimileReviewed: 1135
   noOcrCandidate: 85
   notFound: 0
   pending: 871
   residualQueue: 1001
-  enrichmentComplete: 1260
+  enrichmentComplete: 1261
   residualNoOcrCandidate: 85
   residualConflictCandidate: 14
   residualPreviewOnly: 17
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1216
-  goalscorers: 1708
-  arenas: 1691
+  goalscorers: 1709
+  arenas: 1692
   attendances: 1307
-  referees: 1643
-  halfTimeScores: 1965
+  referees: 1644
+  halfTimeScores: 1966
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12228
   newGoalscorers: 0
-  newEvents: 3227
+  newEvents: 3232
   newArenas: 646
   newAttendances: 502
-  newReferees: 796
-  newHalfTimeScores: 805
+  newReferees: 797
+  newHalfTimeScores: 806
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2058
-  ocrCandidates: 2018
-  visuallyReviewedPages: 1135
+  searchedIssues: 2059
+  ocrCandidates: 2019
+  visuallyReviewedPages: 1136
   averageCandidatesPerReviewedMatch: 1.45
 seasons:
   "1915":
@@ -1780,45 +1780,45 @@ seasons:
     visuallyReviewedPages: 20
     averageCandidatesPerReviewedMatch: 1.87
   "1964":
-    canonicalMatchesInScope: 31
-    withSmpMention: 25
-    matchReports: 23
-    postMatchEvidence: 24
-    canonicalLinked: 24
-    ocrCorrelated: 24
-    facsimileReviewed: 22
+    canonicalMatchesInScope: 32
+    withSmpMention: 26
+    matchReports: 24
+    postMatchEvidence: 25
+    canonicalLinked: 25
+    ocrCorrelated: 25
+    facsimileReviewed: 23
     noOcrCandidate: 2
     notFound: 0
     pending: 5
     residualQueue: 8
-    enrichmentComplete: 23
+    enrichmentComplete: 24
     residualNoOcrCandidate: 2
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 1
     lineups: 3
-    goalscorers: 18
-    arenas: 13
+    goalscorers: 19
+    arenas: 14
     attendances: 1
-    referees: 16
-    halfTimeScores: 24
+    referees: 17
+    halfTimeScores: 25
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 66
     newGoalscorers: 0
-    newEvents: 64
+    newEvents: 69
     newArenas: 0
     newAttendances: 1
-    newReferees: 13
-    newHalfTimeScores: 18
+    newReferees: 14
+    newHalfTimeScores: 19
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 37
-    ocrCandidates: 36
-    visuallyReviewedPages: 22
-    averageCandidatesPerReviewedMatch: 1.38
+    searchedIssues: 38
+    ocrCandidates: 37
+    visuallyReviewedPages: 23
+    averageCandidatesPerReviewedMatch: 1.37
   "1965":
     canonicalMatchesInScope: 20
     withSmpMention: 8
@@ -26530,6 +26530,58 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1964-10-05, side 3, bekrefter Aalesunds FK–Molde FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-10-11-aalesunds-fk-eid-il
+    date: 1964-10-11
+    season: 1964
+    opponent: Eid IL
+    opponentClubId: eid-il
+    competition: treningskamp
+    homeAway: home
+    score: 2-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 231d220863f2f9f64b9696b27590d4ff
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641012_82_238_1
+      url: https://www.nb.no/items/231d220863f2f9f64b9696b27590d4ff?page=5
+      issued: 1964-10-12
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1964-10-12, side 6, bekrefter Aalesunds FK–Eid IL 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-10-17-aalesunds-fk-velledalen-ringen
     date: 1964-10-17
     season: 1964
