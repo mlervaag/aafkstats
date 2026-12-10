@@ -11,15 +11,86 @@ competition:
 home:
   clubId: stranda
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 8
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: stranda-stadion
 neutralVenue: false
+attendance: 1675
 referee: Helge Roar Åndal
-events: []
-externalReports: []
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Solomon Okoronkwo
+  - minute: 35
+    type: goal
+    team: away
+    player: Magnus Sylling Olsen
+  - minute: 39
+    type: goal
+    team: away
+    player: Magnus Sylling Olsen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Jonathan Parr
+    playerOff: Edvard Skagestad
+  - minute: 69
+    type: substitution
+    team: away
+    player: Kjell Rune Sellin
+    playerOff: Solomon Okoronkwo
+  - minute: 71
+    type: goal
+    team: away
+    player: Michael Barrantes
+  - minute: 72
+    type: goal
+    team: away
+    player: Magnus Sylling Olsen
+  - minute: 80
+    type: substitution
+    team: away
+    player: Christian Myklebust
+    playerOff: Fredrik Ulvestad
+  - minute: 87
+    type: goal
+    team: away
+    player: Michael Barrantes
+  - minute: 90
+    type: goal
+    team: away
+    player: Christian Myklebust
+  - minute: 90
+    type: goal
+    team: away
+    player: Kjell Rune Sellin
+lineups:
+  away:
+    formation: 4-3-3
+    starters:
+      - Jonas Sandqvist
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Robert Sandnes
+      - Fredrik Ulvestad
+      - Amund Skiri
+      - Michael Barrantes
+      - Magnus Sylling Olsen
+      - Lars Fuhre
+      - Solomon Okoronkwo
+    subs:
+      - Jonathan Parr
+      - Christian Myklebust
+      - Kjell Rune Sellin
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9b7488512083e95c56370a4919601da0?page=31
+    date: 2011-05-02
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/stranda-vs-aalesund/1cpyb4#1005620
@@ -41,6 +112,18 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9b7488512083e95c56370a4919601da0?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-05-02, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2011
     page: "36"

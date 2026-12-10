@@ -10,12 +10,14 @@ competition:
 home:
   clubId: skarbovik
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: skarbovik-stadion
 neutralVenue: false
+attendance: 1600
 referee: Sigurd Smehus Kringstad
 events:
   - minute: 11
@@ -38,7 +40,45 @@ events:
     type: goal
     team: home
     player: Jan Ove Austnes
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Ole Christian Rørvik
+      - Lars Olav Vinjevoll
+      - Steffen Moltu
+      - Jan Marius Ringstad
+      - Jan Ove Austnes
+      - Aleksander Aure
+      - Svein Arve Alnes
+      - Johnny Moltubakk
+      - Even Vestavik
+      - Simen Fjørtoft
+      - Aksel Gjøsund
+    subs:
+      - Jesper Bjerknes
+      - Marcus Liavaag
+      - Jared Surendran
+  away:
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Dan Peter Ulvestad
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Sverre Økland
+      - Amund Skiri
+      - Trond Fredriksen
+      - Diego Silva
+      - Tor Hogne Aarøy
+      - Magnus Sylling Olsen
+    subs:
+      - Johan Arneng
+      - Alexander Mathisen
+      - Christian Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c4957a1a36a21eb2b0f89ca1af68a575?page=33
+    date: 2010-05-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2010/Cup.html
@@ -59,6 +99,18 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c4957a1a36a21eb2b0f89ca1af68a575?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2010-05-20, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

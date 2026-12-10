@@ -21,6 +21,8 @@ extraTime:
   away: 1
 venueId: hoddvoll-stadion
 neutralVenue: false
+attendance: 2215
+referee: Per Ivar Staberg
 events:
   - minute: 50
     type: goal
@@ -34,11 +36,45 @@ events:
     type: goal
     team: away
     player: Michael Barrantes
-externalReports: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2011
-    page: "36"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
+lineups:
+  home:
+    starters:
+      - Ørjan Nyland
+      - Akeem Latifu
+      - Fredrik Klock
+      - Steffen Moltu
+      - Ruben Brandal
+      - Sivert Nilsen
+      - Bendik Torset
+      - Erik Sandal
+      - Kazeem Ahmed
+      - Adama Diomande
+      - Christian Mork
+    subs:
+      - Michael Karlsen
+      - Emil Viddal
+      - Vegard Heltne
+  away:
+    starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Amund Skiri
+      - Michael Barrantes
+      - Magnus Sylling Olsen
+      - Kjell Rune Sellin
+      - Lars Fuhre
+    subs:
+      - Christian Myklebust
+      - Solomon Okoronkwo
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/14f194ad5f74c4ba947259ec899b69eb?page=34
+    date: 2011-05-26
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/hodd-vs-aalesund/27i0yj#1011785
@@ -59,6 +95,25 @@ providers:
       - extraTime
       - events
     note: "Kildestatus: AET"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/14f194ad5f74c4ba947259ec899b69eb?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-05-26, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2011
+    page: "36"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []

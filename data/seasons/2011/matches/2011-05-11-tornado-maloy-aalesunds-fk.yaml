@@ -11,15 +11,73 @@ competition:
 home:
   clubId: tornado-maloy
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: refvik-stadion
 neutralVenue: false
+attendance: 1510
 referee: Jon Ophuus
-events: []
-externalReports: []
+events:
+  - minute: 12
+    type: goal
+    team: away
+    player: Solomon Okoronkwo
+  - minute: 20
+    type: goal
+    team: away
+    player: Sander Post
+  - minute: 35
+    type: goal
+    team: away
+    player: Lars Fuhre
+  - minute: 46
+    type: substitution
+    team: away
+    player: Robert Sandnes
+    playerOff: Amund Skiri
+  - minute: 54
+    type: substitution
+    team: away
+    player: Michael Barrantes
+    playerOff: Robert Sandnes
+  - minute: 75
+    type: substitution
+    team: away
+    player: Kjell Rune Sellin
+    playerOff: Solomon Okoronkwo
+  - minute: 86
+    type: goal
+    team: away
+    player: Fredrik Ulvestad
+  - minute: 90
+    type: goal
+    team: away
+    player: Kjell Rune Sellin
+lineups:
+  away:
+    starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jonatan Tollås Nation
+      - Enar Jääger
+      - Peter Orry Larsen
+      - Amund Skiri
+      - Fredrik Ulvestad
+      - Sander Post
+      - Solomon Okoronkwo
+      - Lars Fuhre
+    subs:
+      - Robert Sandnes
+      - Michael Barrantes
+      - Kjell Rune Sellin
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/69f6a5bdd5987b2817d9d19695804a0c?page=33
+    date: 2011-05-12
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/tornado-maloy-vs-aalesund/y8rim#1009489
@@ -41,6 +99,18 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69f6a5bdd5987b2817d9d19695804a0c?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-05-12, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2011
     page: "36"
