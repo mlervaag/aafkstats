@@ -105,8 +105,10 @@ describe("Avisartikler i webarkivet", () => {
     // NM-kampen mot Rollon i mai 1958 kom til med referatene i Sunnmørsposten og Sunnmøre
     // Arbeideravis, og privatkampen mot Eid i juni 1961 med referatet i Fjordabladet.
     // Sommercup-kampen mot Langevåg i juli 1956 kom til med referatene i de to samme avisene.
-    expect(articles).toHaveLength(1967);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1531);
+    // Det samme gjorde treningskampen mot Rollon i april 1956 og seriekampen borte mot Volda i
+    // september 1958.
+    expect(articles).toHaveLength(1971);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1533);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

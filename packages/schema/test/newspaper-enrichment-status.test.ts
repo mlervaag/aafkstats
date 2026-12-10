@@ -514,6 +514,9 @@ describe("newspaper enrichment status", () => {
       "1958-05-23-aalesunds-fk-rollon", "1961-06-18-eid-il-aalesunds-fk",
       // Og Sommercupens 1. runde mot Langevåg 3. juli 1956, der 1965-bladet har 1–5.
       "1956-07-03-aalesunds-fk-langevag",
+      // Og treningskampen mot Rollon 13. april 1956, der 1965-bladet har 1–3, og seriekampen
+      // borte mot Volda 7. september 1958, der Sunnmøre Arbeideravis ga dagen.
+      "1956-04-13-aalesunds-fk-rollon", "1958-09-07-volda-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

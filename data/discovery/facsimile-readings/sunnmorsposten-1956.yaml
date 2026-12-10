@@ -15,6 +15,10 @@
 # først. Avisene er uenige om hvem som scoret 4–0, så målrekka holdes tilbake. «Få sekunder før
 # pause» føres som minutt 45.
 #
+# Så treningskampen Rollon–ÅFK 4–1 på Nørvebana fredag 13.4, der 1965-bladet har «ÅFK—Rollon 1—3».
+# Sunnmøre Arbeideravis har eget referat og avgjør 4–1. ÅFK står som hjemmelag fordi bladet
+# fører kampen uten bortemerke.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1956.yaml
 contract: nb-facsimile-readings@1
@@ -253,3 +257,22 @@ readings:
     note: >-
       Langevåg gikk videre til 2. runde. Magne Fylling la opp 2–0, og 5–0 var et selvmål av en
       ÅFK-spiller etter corner. Einar Aas sto i ÅFKs mål. Ingen laguttak eller tilskuertall.
+  - matchId: 1956-04-13-aalesunds-fk-rollon
+    issueId: "6b9da38ffbcf0f022944e045f59e36dc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560414_74_87_1
+    issued: 1956-04-14
+    page: 7
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 3 }
+    venue: Nørvebana
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { minute: 14, type: goal, team: away, player: Ørvar Tollås }
+      - { type: goal, team: away, player: Ørvar Tollås }
+      - { type: goal, team: away, player: Kalvø }
+      - { type: goal, team: away, player: Ørvar Tollås }
+      - { type: goal, team: home, player: Sverre Strømsheim }
+    note: >-
+      Rollon ledet 3–0 til pause. 1. omgang ble spilt over full tid og 2. omgang over 35 minutter.
+      1–0 kom etter en forsvarstabbe i ÅFK-forsvaret. Ingen laguttak eller tilskuertall.
