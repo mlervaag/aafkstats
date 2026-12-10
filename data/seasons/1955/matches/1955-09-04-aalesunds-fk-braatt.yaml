@@ -15,7 +15,25 @@ away:
   score: 3
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: away
+    note: Ballen traff en AaFK-spiller i hodet og spratt i mål («nærmest et sjølmål»)
+  - minute: 40
+    type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: away
+  - minute: 56
+    type: goal
+    team: away
+    player: Per Løbersli
+  - minute: 75
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/42e04717e0b2d6f1c0b8777270877a6c?page=1
@@ -32,6 +50,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 5.9.1955 s. 2 av en assistent 8. desember 2026. Overskriften sier at Braatt vant 3–2 over Ålesund «i går», søndag 4. september, og referatet er skrevet av avisas korrespondent. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b7fe0c2df83fb7608407daaaa8aa401?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 5.9.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Braatt ledet etter 10 minutter da ballen traff en AaFK-spiller i hodet og gikk i mål, senterløper Finsnes («Finnes» i avisen) utlignet i 40. minutt. Tidlig i 2. omgang scoret Braatts ytre høyre 2–1, senterløper Per Løbersli satte 3–1 i 11. minutt av omgangen (ført som 56.), og Asbjørn Ystenes reduserte etter en halv times spill (ført som 75.).
 confidence: confirmed
 conflicts: []
 tags: []

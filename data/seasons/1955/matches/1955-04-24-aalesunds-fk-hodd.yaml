@@ -15,7 +15,14 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - minute: 60
+    type: goal
+    team: home
+    player: Jan Larsen
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1955-04-25 s. 2
@@ -33,6 +40,12 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7356e8553f2494d1ffa4fb88a7cd7be0?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 25.4.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Arne Finsnes («Finnsnes» i avisen) scoret midt i 1. omgang, og Jan Larsen headet inn en corner fra høyre etter et kvarter av 2. omgang (ført som 60.).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
   - sourceId: sunnmorsposten-19550425-7356e8553f2494d1ffa4fb88a7cd7be0

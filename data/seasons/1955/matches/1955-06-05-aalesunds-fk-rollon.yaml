@@ -15,7 +15,15 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 55
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - minute: 75
+    type: goal
+    team: home
+    player: Per Mogstad
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1955-06-06 s. 2
@@ -33,6 +41,12 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d722a0fd7209e7619b820218ec0cefe8?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 6.6.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Etter 10 minutter av 2. omgang headet Asbjørn Ystenes inn 1–0 (ført som 55.), og etter en halvtime av omgangen økte Per Mogstad til 2–0 med et praktskudd (ført som 75.). AaFKs indre høyre brente et straffespark tidligere i omgangen. Merk at referatet sier kampen i 1. runde ble spilt «lørdag», det vil si 4. juni, ikke 5. juni som arkivet har.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1955
   - sourceId: sunnmorsposten-19550606-d722a0fd7209e7619b820218ec0cefe8

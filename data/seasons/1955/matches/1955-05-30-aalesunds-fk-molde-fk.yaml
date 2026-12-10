@@ -15,7 +15,13 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Kåre Elvsås
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1955-05-31 s. 2
@@ -33,6 +39,12 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dba658412ebb2075db8ee91cb3f1a2d1?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten tirsdag 31.5.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Moldes indre venstre Kåre Elvsås ga gjestene ledelsen 1–0 i 1. omgang, og AaFKs ytre venstre Sverre Strømsheim utlignet til 1–1 i 2. omgang på et hurtig oppløp.
 sources:
   - sourceId: sunnmorsposten-19550531-dba658412ebb2075db8ee91cb3f1a2d1
     page: "2"
