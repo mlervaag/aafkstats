@@ -15,7 +15,28 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Arne Grønvik
+  - type: goal
+    team: home
+    player: Arne Grønvik
+  - type: goal
+    team: home
+    player: Bjørn Hatlø
+  - type: goal
+    team: home
+    player: Bjørn Hatlø
+  - type: goal
+    team: home
+    player: Sveinung Støhle
+  - type: goal
+    team: home
+    player: Roger Holand
+  - type: goal
+    team: away
+    player: Torstein Kringstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/59e01fe4619207e68dbd852a0c8e70bf?page=6
@@ -26,11 +47,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/59e01fe4619207e68dbd852a0c8e70bf?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-04-02, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -47,3 +69,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

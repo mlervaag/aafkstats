@@ -14,8 +14,15 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
+attendance: 400
+referee: Tor Holberg
+events:
+  - minute: 55
+    type: goal
+    team: home
+    player: Arve Aspaas
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5f31dac3eaf873cc59b8eed572fc47ba?page=7
@@ -28,11 +35,15 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f31dac3eaf873cc59b8eed572fc47ba?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-06-18, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -51,3 +62,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -9,23 +9,41 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: strindheim
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 800
+referee: Storm Andresen
+events:
+  - minute: 74
+    type: goal
+    team: away
+    player: Sverre Brandhaug
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/27d29247c3d0707f7ce90a79013d51e1?page=7
+    date: 1979-09-24
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/27d29247c3d0707f7ce90a79013d51e1?page=7
     retrievedAt: 2026-08-23
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+    fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/27d29247c3d0707f7ce90a79013d51e1?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-09-24, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -41,3 +59,8 @@ sources:
     page: "8"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

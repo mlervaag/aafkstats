@@ -14,8 +14,14 @@ away:
   clubId: mjolner
   score: 1
   halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Per-Bjørn Aspehaug
+events:
+  - minute: 32
+    type: goal
+    team: away
+    player: Kjell Larsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0f933cca00653593e7453f6718c337a8?page=7
@@ -30,11 +36,12 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0f933cca00653593e7453f6718c337a8?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-06-11, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -55,5 +62,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-referee: Per-Bjørn Aspehaug
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
