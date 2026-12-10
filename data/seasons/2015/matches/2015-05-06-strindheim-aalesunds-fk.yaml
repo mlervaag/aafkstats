@@ -17,13 +17,38 @@ away:
   score: 5
   halfTimeScore: 0
 neutralVenue: false
+attendance: 276
 referee: Petter Kristiansen Toppe
 events:
+  - minute: 13
+    type: goal
+    team: home
+    player: Joachim Andersen
+  - minute: 17
+    type: goal
+    team: away
+    player: Carl Björk
+  - minute: 44
+    type: goal
+    team: away
+    player: Henrik Rørvik Bjørdal
+  - minute: 52
+    type: goal
+    team: away
+    player: Leke James
   - minute: 58
     type: substitution
     team: home
     player: Andreas Rye
     playerOff: Bjørn Erik Løkås
+  - minute: 64
+    type: goal
+    team: away
+    player: Leke James
+  - minute: 67
+    type: goal
+    team: away
+    player: Jo Nymo Matland
   - minute: 67
     type: substitution
     team: away
@@ -49,6 +74,10 @@ events:
     team: away
     player: Sondre Brunstad Fet
     playerOff: Henrik Rørvik Bjørdal
+  - minute: 83
+    type: goal
+    team: home
+    player: Andreas Rye
 lineups:
   home:
     formation: 3-4-3
@@ -96,7 +125,10 @@ lineups:
       - Tero Mäntylä
       - Torbjørn Grytten
     coach: Trond Fredriksen
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e167ffbe17f22c795abbf0b66de586e4?page=23
+    date: 2015-05-07
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-strindheim/2t2w9v#1958970
@@ -122,6 +154,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e167ffbe17f22c795abbf0b66de586e4?page=23
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-05-07, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Bare målene og tilskuertallet er ført. Målrekka i boksen har feil stilling ved flere mål, men pausestillingen 1–2 og sluttresultatet 2–5 stemmer med målene og lagene. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2015
     page: "33"
@@ -132,7 +172,40 @@ sources:
       - home.score
       - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.halfTimeScore
+    values:
+      - value: 0
+        providerId: fotmob
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 2015-05-07, side 24. Pausestillingen 1–2 stemmer med målminuttene 13, 17 og 44.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: away.halfTimeScore
+    values:
+      - value: 0
+        providerId: fotmob
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 2015-05-07, side 24. Pausestillingen 1–2 stemmer med målminuttene 13, 17 og 44.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: referee
+    values:
+      - value: Petter Kristiansen Toppe
+        providerId: wikipedia
+      - value: Robert Eggen
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 2015-05-07, side 24 (Trønder-Lyn IL).
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1958970"
