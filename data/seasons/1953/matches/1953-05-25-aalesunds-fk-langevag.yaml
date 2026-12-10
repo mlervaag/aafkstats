@@ -17,7 +17,22 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Odd Uri Øverland
-events: []
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Helge Ødegård
+  - minute: 35
+    type: goal
+    team: away
+    player: Strandhaug
+  - minute: 52
+    type: penalty_goal
+    team: home
+    player: Øie
+  - minute: 85
+    type: goal
+    team: away
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/313b892838ead0fcaa0f9f94aa7aa064?page=1
@@ -45,6 +60,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1953-05-26, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/313b892838ead0fcaa0f9f94aa7aa064?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten tirsdag 26.5.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Ødegaard headet AaFK i ledelsen etter et kvarter, indre høyre Strandhaug utlignet etter 35 min., Øie satte straffe 7 min. ut i 2. omgang (ført som 52.), og Langevåg utlignet under klyngespill etter 40 min. av omgangen (ført som 85.; skytter ikke navngitt).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

@@ -17,7 +17,28 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Sverre Myklebust
-events: []
+events:
+  - type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - type: goal
+    team: home
+    player: Asbjørn Korsnes
+  - type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Øie
+  - type: own_goal
+    team: away
+  - type: goal
+    team: home
+    player: Øie
+  - type: goal
+    team: home
+    player: Asbjørn Korsnes
+  - type: goal
+    team: away
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/371c2529160b874c91f3a4c728e00571?page=3
@@ -47,6 +68,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1953-08-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c6387925c7c1fcd2a9a1b371bd87bed6?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 3.8.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Asbjørn Ystenes 1–0 etter framlegg fra Karsten Nedregård, Asbjørn Korsnes 2–0 etter innlegg fra Ystenes, Halsas ytre venstre 1–2, Øie headet inn 3–1 etter innlegg fra ytre høyre Vadseth. I 2. omgang reduserte Halsa på selvmål av AaFKs høyre half, senterløper Øie økte til 4–2, Asbjørn Korsnes satte 5–2, og Halsas indre venstre fastsatte 5–3. Halsas målscorere er ikke navngitt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

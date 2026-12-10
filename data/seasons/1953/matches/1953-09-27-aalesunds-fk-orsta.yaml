@@ -17,7 +17,22 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Arthur Johansen
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: away
+  - minute: 60
+    type: goal
+    team: home
+    player: Svein Grimstad
+  - minute: 80
+    type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 85
+    type: goal
+    team: home
+    player: Trygve Olsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4966260da4e03f8bcf298d7dc173bed3?page=1
@@ -45,6 +60,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1953-09-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4966260da4e03f8bcf298d7dc173bed3?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 28.9.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Ørsta scoret i 20. minutt (uten navn) mens AaFKs senterhalf Sulebust var ute av banen. Etter et kvarter av 2. omgang utlignet venstre half Grimstad (ført som 60.), «i det 35. min.» av omgangen ga Jan Larsen AaFK ledelsen etter forarbeid av Ystenes (ført som 80.), og fem minutter før slutt satte Trygve Olsen 3–1.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

@@ -17,7 +17,32 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Arne Aarøe
-events: []
+events:
+  - type: goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: home
+    player: Karsten Nedregård
+  - minute: 30
+    type: goal
+    team: away
+    player: Høiberg
+  - type: goal
+    team: home
+  - minute: 48
+    type: goal
+    team: home
+    player: Eide
+  - type: goal
+    team: away
+    player: Rotset
+  - type: penalty_goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: away
+    player: Kalvø
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/11d037fcf75ca68c60c6b6334c5ae6bf?page=2
@@ -45,6 +70,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1954-08-12, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11d037fcf75ca68c60c6b6334c5ae6bf?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten torsdag 12.8.1954 s. 3 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Per Mogstad satte inn et langt frispark og Nedregård avsluttet et gjennombrudd, 2–0 etter vel et kvarter. Høiberg reduserte for Rollon ved halvtimen etter et tilbakespill, 3–1 ved pause, Eide økte til 4–1 tre minutter ut i 2. omgang, Rollons ytre venstre Rotset reduserte, Per Mogstad satte straffesparket i nettet, og Rollons ytre høyre Kalvø fastsatte 5–3. Hvem som scoret AaFKs tredje mål før pause sier ikke referatet.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

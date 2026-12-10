@@ -18,7 +18,22 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Roven
-events: []
+events:
+  - minute: 1
+    type: penalty_goal
+    team: home
+    player: Karsten Nedregård
+  - type: goal
+    team: away
+    player: Gripp
+  - type: goal
+    team: away
+    player: Gripp
+  - type: goal
+    team: away
+  - type: penalty_goal
+    team: away
+    player: Gripp
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/06c4aa55a60f08921c473c9cb2e3a994?page=1
@@ -66,6 +81,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1952-07-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/13a9ace257f7bafee58ceec49d28769d?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 28.7.1952 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Trygve Olsen ble hektet i kampens første minutt, og Nedregård satte straffesparket i nettet. Kviks høyre ving Gripp utlignet før pause og satte inn 2–1, Kviks indre venstre (uten navn) økte til 3–1 etter halvtimen av 2. omgang, og Gripp satte inn 4–1 på straffe.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1952
     page: "11"

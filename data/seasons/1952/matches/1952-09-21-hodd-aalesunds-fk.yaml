@@ -17,7 +17,18 @@ away:
 venueId: hoddvoll-stadion
 neutralVenue: false
 referee: Henningsen
-events: []
+events:
+  - type: penalty_goal
+    team: home
+  - type: goal
+    team: away
+  - type: goal
+    team: away
+  - type: goal
+    team: home
+  - type: penalty_goal
+    team: away
+    player: Trygve Olsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8bb32437e6902e32e082206488ff1822?page=1
@@ -45,6 +56,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1952-09-22, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8bb32437e6902e32e082206488ff1822?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 22.9.1952 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Hødd tok ledelsen på straffe, AaFK utlignet etter en møljespill foran mål og tok ledelsen 2–1, Hødd utlignet 2–2, og Trygve Olsen satte inn seiersmålet på straffe. Bare Olsen er navngitt blant målscorerne. Referatet sier også at Ole Walderhaug brant et straffespark i 1. omgang (ikke ført, uten minutt).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
