@@ -1,0 +1,88 @@
+id: 1961-06-25-aalesunds-fk-langevag
+date: 1961-06-25
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1961
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Johan Haukeberg
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Asbjørn Rutgerson
+  - minute: 30
+    type: goal
+    team: home
+    player: Arne Finsnes
+  - type: penalty_goal
+    team: away
+    player: Magne Fylling
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e09f52aec2219c7115f1f7f516abdb61?page=5
+    date: 1961-06-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e09f52aec2219c7115f1f7f516abdb61?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 26.6.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Langevåg ble slått ut av cupen med 1–2, og spalten ved siden av kaller kampen «Cup-dramaet på Aksla i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e09f52aec2219c7115f1f7f516abdb61?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-06-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører «ÅFK—Langevåg 2—1» under Cupen.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "40"
+    fields:
+      - competition
+      - venueId
+    note: "NM 1961 2. runde: ÅFK–Langevåg 2–1 på Aksla stadion."
+  - sourceId: sunnmore-fotballkrets-arsrapport-1961
+    page: "6"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører NM 1961 2. runde, AAFK–Langevåg 2–1, uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

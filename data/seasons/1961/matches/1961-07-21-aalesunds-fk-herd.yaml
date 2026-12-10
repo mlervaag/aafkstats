@@ -1,0 +1,88 @@
+id: 1961-07-21-aalesunds-fk-herd
+date: 1961-07-21
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: sommercupen
+  season: 1961
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Jarle Brandtzæg
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - minute: 85
+    type: goal
+    team: away
+    player: Arne Valldal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a8b2d2873a03098f6acbb796730f1ed2?page=8
+    date: 1961-07-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec86545e63c4cd796864839cc5d0190c?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten torsdag 20.7.1961 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp Sommercupens 2. runde Herd–ÅFK på Aksla stadion fredag 21. juli kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/af8dba8e4f7b037ad78ddeca144d1671?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 21.7.1961 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp Herd–ÅFK på Aksla stadion «i kveld» kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8b2d2873a03098f6acbb796730f1ed2?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 22.7.1961 s. 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd vant 2–1 over ÅFK og gikk til finalen i Sommercupen. Annonsene setter Herd først, men medlemsbladet fører kampen uten bortemerke, så ÅFK står som hjemmelag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8b2d2873a03098f6acbb796730f1ed2?page=8
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-07-22, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Herd 1—2» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

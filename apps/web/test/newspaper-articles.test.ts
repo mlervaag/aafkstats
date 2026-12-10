@@ -77,10 +77,13 @@ describe("Avisartikler i webarkivet", () => {
     // kom til med referatet i Sunnmørsposten og 16 referater i åpne aviser: fem i Tidens Krav,
     // tre i Romsdalsposten, tre i Nationen, to i Arbeiderbladet og ett hver i Haugesunds Avis,
     // Varden og Sarpen. Motstandernes aviser 2000–2004 ga 61 referater til 59 kamper, der bare
-    // Åsane–AaFK 2002 manglet artikkel fra før. Sunnmørsposten 1948–1954, lest med innlogget
-    // tilgang, lenket 44 referater til, og fem kamper fikk sin første artikkel.
-    expect(articles).toHaveLength(1780);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1418);
+    // Åsane–AaFK 2002 manglet artikkel fra før. Sju privat- og turneringskamper fra 1961 kom til med
+    // referatet i Sunnmørsposten, og Rollon-kampen også med referatet i Sunnmøre Arbeideravis. Fire
+    // til fra juni og juli 1961 kom til med referatet i Sunnmørsposten, og to fra oktober 1961.
+    // Sunnmørsposten 1948–1954, lest med innlogget tilgang, lenket 44 referater til, og fem kamper
+    // fikk sin første artikkel.
+    expect(articles).toHaveLength(1794);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1431);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

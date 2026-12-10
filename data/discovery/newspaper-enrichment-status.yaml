@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2176
-  withSmpMention: 1287
-  matchReports: 1188
-  postMatchEvidence: 1197
-  canonicalLinked: 1217
-  ocrCorrelated: 1203
-  facsimileReviewed: 1048
+  canonicalMatchesInScope: 2189
+  withSmpMention: 1300
+  matchReports: 1201
+  postMatchEvidence: 1210
+  canonicalLinked: 1230
+  ocrCorrelated: 1216
+  facsimileReviewed: 1061
   noOcrCandidate: 86
   notFound: 0
   pending: 871
   residualQueue: 1002
-  enrichmentComplete: 1174
+  enrichmentComplete: 1187
   residualNoOcrCandidate: 86
   residualConflictCandidate: 14
   residualPreviewOnly: 17
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1213
-  goalscorers: 1665
-  arenas: 1624
+  goalscorers: 1668
+  arenas: 1633
   attendances: 1306
-  referees: 1577
-  halfTimeScores: 1889
+  referees: 1583
+  halfTimeScores: 1901
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12173
   newGoalscorers: 0
-  newEvents: 3055
+  newEvents: 3065
   newArenas: 616
   newAttendances: 501
-  newReferees: 731
-  newHalfTimeScores: 730
+  newReferees: 736
+  newHalfTimeScores: 741
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1973
-  ocrCandidates: 1933
-  visuallyReviewedPages: 1049
+  searchedIssues: 1986
+  ocrCandidates: 1946
+  visuallyReviewedPages: 1062
   averageCandidatesPerReviewedMatch: 1.48
 seasons:
   "1915":
@@ -1660,45 +1660,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3.5
   "1961":
-    canonicalMatchesInScope: 17
-    withSmpMention: 5
-    matchReports: 5
-    postMatchEvidence: 5
-    canonicalLinked: 5
-    ocrCorrelated: 5
-    facsimileReviewed: 5
+    canonicalMatchesInScope: 30
+    withSmpMention: 18
+    matchReports: 18
+    postMatchEvidence: 18
+    canonicalLinked: 18
+    ocrCorrelated: 18
+    facsimileReviewed: 18
     noOcrCandidate: 4
     notFound: 0
     pending: 8
     residualQueue: 12
-    enrichmentComplete: 5
+    enrichmentComplete: 18
     residualNoOcrCandidate: 4
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 3
-    arenas: 10
+    goalscorers: 6
+    arenas: 19
     attendances: 1
-    referees: 6
-    halfTimeScores: 8
+    referees: 12
+    halfTimeScores: 20
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 10
+    newEvents: 20
     newArenas: 2
     newAttendances: 0
-    newReferees: 4
-    newHalfTimeScores: 5
+    newReferees: 9
+    newHalfTimeScores: 16
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 13
-    ocrCandidates: 13
-    visuallyReviewedPages: 5
-    averageCandidatesPerReviewedMatch: 1.44
+    searchedIssues: 26
+    ocrCandidates: 26
+    visuallyReviewedPages: 18
+    averageCandidatesPerReviewedMatch: 1.18
   "1962":
     canonicalMatchesInScope: 35
     withSmpMention: 28
@@ -17546,6 +17546,156 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1961-04-16-aalesunds-fk-molde-fk
+    date: 1961-04-16
+    season: 1961
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: treningskamp
+    homeAway: home
+    score: 5-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 90b4e9b541115888696aa2a3a852e836
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610417_79_88_1
+      url: https://www.nb.no/items/90b4e9b541115888696aa2a3a852e836?page=5
+      issued: 1961-04-17
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-04-17, side 6, bekrefter Aalesunds FK–Molde FK 5–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-04-18-aalesunds-fk-rollon
+    date: 1961-04-18
+    season: 1961
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 4-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 3704fa384313e3c08c22aa915aef604a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610419_79_90_1
+      url: https://www.nb.no/items/3704fa384313e3c08c22aa915aef604a?page=6
+      issued: 1961-04-19
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-04-19, side 7, bekrefter Aalesunds FK–Rollon 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-04-23-molde-fk-aalesunds-fk
+    date: 1961-04-23
+    season: 1961
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: treningskamp
+    homeAway: away
+    score: 1-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 6030a31e914ccbff09729a691312eb10
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610424_79_94_1
+      url: https://www.nb.no/items/6030a31e914ccbff09729a691312eb10?page=5
+      issued: 1961-04-24
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-04-24, side 6, bekrefter Molde FK–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-04-28-aalesunds-fk-herd
     date: 1961-04-28
     season: 1961
@@ -17791,6 +17941,104 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1961-06-05, side 6, bekrefter Hødd–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-06-08-velledalen-ringen-aalesunds-fk
+    date: 1961-06-08
+    season: 1961
+    opponent: Velledalen/Ringen
+    opponentClubId: velledalen-ringen
+    competition: treningskamp
+    homeAway: away
+    score: 1-7
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7b6d37e97a38e39cb403d196837f9362
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610609_79_130_1
+      url: https://www.nb.no/items/7b6d37e97a38e39cb403d196837f9362?page=5
+      issued: 1961-06-09
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-06-09, side 6, bekrefter Velledalen/Ringen–Aalesunds FK 1–7. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-06-13-aalesunds-fk-rollon
+    date: 1961-06-13
+    season: 1961
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4671f9e0e5220eca7e86cfba1447520f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610614_79_134_1
+      url: https://www.nb.no/items/4671f9e0e5220eca7e86cfba1447520f?page=7
+      issued: 1961-06-14
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-06-14, side 8, bekrefter Aalesunds FK–Rollon 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-06-22-aalesunds-fk-koge-bk
     date: 1961-06-22
     season: 1961
@@ -17832,6 +18080,106 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1961-06-25-aalesunds-fk-langevag
+    date: 1961-06-25
+    season: 1961
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: nm
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: e09f52aec2219c7115f1f7f516abdb61
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610626_79_144_1
+      url: https://www.nb.no/items/e09f52aec2219c7115f1f7f516abdb61?page=5
+      issued: 1961-06-26
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-06-26, side 6, bekrefter Aalesunds FK–Langevåg 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-07-02-aalesunds-fk-brage
+    date: 1961-07-02
+    season: 1961
+    opponent: Sportsklubben Brage
+    opponentClubId: brage
+    competition: tippecupen
+    homeAway: home
+    score: 2-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ca1dc95a3219448e41dd5d5b31450c24
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610703_79_150_1
+      url: https://www.nb.no/items/ca1dc95a3219448e41dd5d5b31450c24?page=5
+      issued: 1961-07-03
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-07-03, side 6, bekrefter Aalesunds FK–Sportsklubben Brage 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-07-06-aalesunds-fk-canto-do-rio
     date: 1961-07-06
     season: 1961
@@ -17873,6 +18221,209 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1961-07-10-aalesunds-fk-aksla
+    date: 1961-07-10
+    season: 1961
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: sommercupen
+    homeAway: home
+    score: 4-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 19a119ea3bd6346ff9b6ab3375df4ecd
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610711_79_157_1
+      url: https://www.nb.no/items/19a119ea3bd6346ff9b6ab3375df4ecd?page=6
+      issued: 1961-07-11
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-07-11, side 7, bekrefter Aalesunds FK–Aksla 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-07-16-langevag-aalesunds-fk
+    date: 1961-07-16
+    season: 1961
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: roald-apningsturnering
+    homeAway: away
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 21d46e629b01c5041ddc05879494c356
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610717_79_162_1
+      url: https://www.nb.no/items/21d46e629b01c5041ddc05879494c356?page=5
+      issued: 1961-07-17
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-07-17, side 6, bekrefter Langevåg–Aalesunds FK 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-07-16-valder-aalesunds-fk
+    date: 1961-07-16
+    season: 1961
+    opponent: Valder
+    opponentClubId: valder
+    competition: roald-apningsturnering
+    homeAway: away
+    score: 1-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 21d46e629b01c5041ddc05879494c356
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610717_79_162_1
+      url: https://www.nb.no/items/21d46e629b01c5041ddc05879494c356?page=5
+      issued: 1961-07-17
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-07-17, side 6, bekrefter Valder–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-07-21-aalesunds-fk-herd
+    date: 1961-07-21
+    season: 1961
+    opponent: Herd
+    opponentClubId: herd
+    competition: sommercupen
+    homeAway: home
+    score: 1-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a8b2d2873a03098f6acbb796730f1ed2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610722_79_167_1
+      url: https://www.nb.no/items/a8b2d2873a03098f6acbb796730f1ed2?page=8
+      issued: 1961-07-22
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-07-22, side 9, bekrefter Aalesunds FK–Herd 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-07-30-clausenengen-aalesunds-fk
     date: 1961-07-30
     season: 1961
@@ -18161,6 +18712,109 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1961-10-07-aalesunds-fk-aksla
+    date: 1961-10-07
+    season: 1961
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: treningskamp
+    homeAway: home
+    score: 4-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 08b18ef1909024aa5b51f8236b0276c1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611009_79_234_1
+      url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+      issued: 1961-10-09
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-10-09, side 6, bekrefter Aalesunds FK–Aksla 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-10-22-aalesunds-fk-ostsiden-il
+    date: 1961-10-22
+    season: 1961
+    opponent: Østsiden Idrettslag
+    opponentClubId: ostsiden-il
+    competition: treningskamp
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 00a015e80c56ee8d29bb9ff12edb0850
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611023_79_246_1
+      url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+      issued: 1961-10-23
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-10-23, side 8, bekrefter Aalesunds FK–Østsiden Idrettslag 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-03-31-brattvag-aalesunds-fk
     date: 1962-03-31
     season: 1962

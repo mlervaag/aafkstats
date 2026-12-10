@@ -1,0 +1,70 @@
+id: 1961-07-10-aalesunds-fk-aksla
+date: 1961-07-10
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: sommercupen
+  season: 1961
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 1
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Sverre Myklebust
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/19a119ea3bd6346ff9b6ab3375df4ecd?page=6
+    date: 1961-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/56ff63ee005905e98b2a6e70e41fe2a9?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 10.7.1961 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Sommercupen setter opp Aa.F.K.–Aksla på Nørve «i kveld» kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19a119ea3bd6346ff9b6ab3375df4ecd?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 11.7.1961 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK gikk videre etter 4–1 over Aksla på Nørvebane «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19a119ea3bd6346ff9b6ab3375df4ecd?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-07-11, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Aksla 4—1» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
