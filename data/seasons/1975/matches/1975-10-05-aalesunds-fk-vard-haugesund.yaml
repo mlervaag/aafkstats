@@ -1,0 +1,86 @@
+id: 1975-10-05-aalesunds-fk-vard-haugesund
+date: 1975-10-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1975
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: vard-haugesund
+  score: 3
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 500
+referee: Bjørn Eriksen
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - type: goal
+    team: away
+    player: Svein Hammerø
+  - type: penalty_goal
+    team: away
+    player: Arne Larsen Økland
+  - type: goal
+    team: home
+    player: Torgeir Skauvik
+  - type: goal
+    team: away
+    player: Rune Ottesen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4c850421b871028c1b4be245c7587ac3?page=6
+    date: 1975-10-06
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/f935f3586b9b2cffa2bbf879f0685ac5?page=7
+    date: 1975-10-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c850421b871028c1b4be245c7587ac3?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 6.10.1975 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om ÅFK–Vard på Aksla har «i går» om kampen, søndag 5. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f935f3586b9b2cffa2bbf879f0685ac5?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 6.10.1975 s. 9 har Aalesund–Vard 2–3 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c850421b871028c1b4be245c7587ac3?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1975-10-06, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f935f3586b9b2cffa2bbf879f0685ac5?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1975-10-06, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

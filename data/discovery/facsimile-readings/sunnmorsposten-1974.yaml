@@ -1,0 +1,137 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1974: de fem
+# seriekampene Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst,
+# ingen bilder.
+#
+# Referatene har ikke faktaboks. Resultat, pause, bane, tilskuere, dommer, målrekke og
+# laguttak er lest ut av referatet. Minuttet står bare når referatet sier det; «etter 5 min.»
+# i andre omgang føres som 50 med det trykte minuttet ved siden av. Et mål uten minutt står i
+# den rekkefølgen referatet gir. Kort uten minutt står her, men ikke i kampfila. Et
+# tilskuertall gitt som et spenn eller med «under» føres ikke.
+#
+# Tre av referatene sier ikke dagen (Steinkjer 11. august, Hødd 15. september og Lyn
+# 6. oktober). Dagen er hentet fra NTB-referatene i Nationen og Tidens Krav, som er lest i
+# nationen-1973-1974.yaml og tidens-krav-1972-1979.yaml.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1974.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Avisa skriver «Nøstdal». Arkivet bruker formen fra Tidens Krav.
+  Helge Nøstdal: Helge Nøstdahl
+  # Laguttakene fra Høddvoll 15. september og Aksla 6. oktober gir bare etternavn og
+  # kallenavn. Fornavnene står i referatene samme høst. Grønningsæter, Giske og Myhre har
+  # ikke fornavn i noen av dem og står som avisa trykte dem. Klubben hadde to spillere
+  # som het Grønningsæter.
+  Nilsen: Bjørn Nilsen
+  Kleive: Jarle Kleive
+  Løvold: Svein Løvold
+  Viddal: Svein Viddal
+  Nedregård: Steinar Nedregård
+  Kallen: Kallen Johannessen
+  Skuggen: Nils Skuggen
+  Rødland: Svein Rødland
+  Røssevold: Kjell Bjørn Røssevold
+  Nøstdal: Helge Nøstdahl
+  Grønvik: Arne Grønvik
+readings:
+  - matchId: 1974-06-20-lyn-aalesunds-fk
+    issueId: "1e1f736feb3e03de69d4765a22b33f4d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740621_92_140_1
+    issued: 1974-06-21
+    page: 6
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 3 }
+    venue: Ullevål stadion
+    attendance: 328
+    events:
+      - { minute: 7, printedMinute: "bare 7 minutter gammel", type: own_goal, team: away, player: Arve Amundsen }
+      - { minute: 23, printedMinute: "i det 23. minuttet", type: goal, team: away, player: Kallen Johannessen }
+      - { printedMinute: "etter en halvtimes spill", type: goal, team: away, player: Arne Grønvik }
+      - { minute: 55, printedMinute: "i det 10. minutt", type: goal, team: home, player: Torbjørn Skjerve }
+      - { minute: 59, printedMinute: "i det 14. minutt", type: goal, team: home, player: Aasmund Sandland }
+    note: >-
+      Torsdagskamp. Et innlegg fra Jarle Kleive gikk i mål via Lyn-keeper Arve Amundsen og
+      stolpen. Arbeiderbladet har en annen målrekke. Ingen dommer eller laguttak.
+  - matchId: 1974-08-11-aalesunds-fk-steinkjer
+    issueId: "6ed716cd3ee15ecff5e70c60986fa614"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740812_92_184_1
+    issued: 1974-08-12
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Karl Gundersen
+    events:
+      - { minute: 70, printedMinute: "etter 25 min. i 2. omgang", type: goal, team: home, player: Nils Skuggen }
+      - { type: yellow_card, team: away, player: Rosenlund }
+    note: >-
+      Referatet sier ikke dagen. Skuggen scoret etter veggspill med Arne Grønvik. Under 600
+      tilskuere. Dommerens klubb står ikke. Ingen laguttak.
+  - matchId: 1974-09-15-hodd-aalesunds-fk
+    issueId: "3326f1de93451a12877e37d103e0e2e2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740916_92_214_1
+    issued: 1974-09-16
+    page: 7
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 0 }
+    venue: Høddvoll
+    referee: Robert Iversen
+    events:
+      - { minute: 20, printedMinute: "20 min.", type: goal, team: home, player: Otto Sundgot }
+      - { minute: 28, printedMinute: "28 min.", type: goal, team: home, player: Otto Sundgot }
+      - { printedMinute: "etter et drøyt kvarter", type: goal, team: away, player: Helge Nøstdal }
+      - { type: goal, team: away, player: Svein Rødland }
+      - { printedMinute: "kvarteret før slutt", type: goal, team: home, player: Roar Breivik }
+      - { printedMinute: "de siste sekunder", type: goal, team: away, player: Jarle Kleive }
+    lineups:
+      - team: away
+        starters: [Nilsen, Kleive, Løvold, Viddal, Nedregård, Grønningsæter, Kallen, Skuggen, Rødland, Røssevold, Nøstdal]
+    note: >-
+      Referatet sier ikke dagen. Nøstdal og Rødland scoret med to minutters mellomrom i andre
+      omgang. Svein Inge Urke kom inn for Åge Hareide hos Hødd. Tilskuertallet er gitt som et
+      spenn. Dommerens klubb står ikke.
+  - matchId: 1974-09-22-aalesunds-fk-henning
+    issueId: "5337087b08b3ee4f4a47180377979b8a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740923_92_220_1
+    issued: 1974-09-23
+    page: 7
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 50, printedMinute: "etter 5 min.", type: goal, team: home, player: Kallen Johannessen }
+      - { minute: 63, printedMinute: "etter 18 min.", type: goal, team: home, player: Helge Nøstdal }
+      - { type: goal, team: home, player: Jarle Kleive }
+    note: >-
+      Alle målene kom etter pause. Kjell Bjørn Røssevold la opp det første. Kleive scoret fra
+      30 meter. Myhre kom inn for Aalesund. Tilskuertallet er gitt som et spenn, 500–600. Ingen
+      dommer eller laguttak.
+  - matchId: 1974-10-06-aalesunds-fk-lyn
+    issueId: "2bd678fd67f1c9b5326094e169a1ab56"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19741007_92_232_1
+    issued: 1974-10-07
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Rune Tittlestad
+    refereeClub: Sandviken
+    events:
+      - { minute: 26, printedMinute: "i det 26. minutt", type: goal, team: home, player: Helge Nøstdal }
+      - { minute: 89, printedMinute: "ett minutt gjensto", type: penalty_goal, team: away, player: Ola Dybwad Olsen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Nilsen, Kleive, Skuggen, Nedregård, Giske, Grønningsæter, Myhre, Rødland, Røssevold, Grønvik, Nøstdal]
+    note: >-
+      Referatet sier ikke dagen. Straffen kom etter at Steinar Nedregård felte Aasmund Sandland.
+      Lyn-keeper Jan R. Pedersen debuterte.

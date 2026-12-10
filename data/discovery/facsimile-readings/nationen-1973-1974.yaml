@@ -1,0 +1,73 @@
+# Lesinger fra faksimilen av Nationen, Aalesunds kamper i 2. divisjon avdeling B 1973 og
+# 1974. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Nationen er brukt der referatet i Sunnmørsposten ikke sier dagen (Sogndal 26. august 1973,
+# Steinkjer 11. august 1974 og Lyn 6. oktober 1974). Alle tre er NTB-referater, og Tidens
+# Krav eller Arbeiderbladet bekrefter resultatet. Sunnmørsposten er lest først. Lest fra
+# faksimilen og OCR-teksten, som er åpen.
+#
+# Referatene teller minuttene i andre omgang fra pause: «i det 25. minutt av omgangen» føres
+# som 70. Et tilskuertall gitt med «vel» eller «snaut» føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/nationen-1973-1974.yaml
+contract: nb-facsimile-readings@1
+newspaper: Nationen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Nationen er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver lesing,
+  så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # NTB skriver «Nøstdal». Arkivet bruker formen fra Tidens Krav.
+  Helge Nøstdal: Helge Nøstdahl
+readings:
+  - matchId: 1973-08-26-aalesunds-fk-sogndal
+    issueId: "464d534039bac89c2367fb76b73bda97"
+    urn: URN:NBN:no-nb_digavis_nationen_null_null_19730827_55_196_1
+    issued: 1973-08-27
+    page: 10
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    events:
+      - { minute: 70, printedMinute: "etter 25 minutter", type: goal, team: home, player: Svein Rødland }
+      - { minute: 80, printedMinute: "10 minutter før slutt", type: penalty_goal, team: away, player: Svein Bakke }
+    note: >-
+      NTB-referat datert Ålesund 26.8. Kampen gikk på Aksla stadion «søndag». Rødland scoret
+      etter pause, og straffen kom etter at Rolf Navarsete ble felt. Vel 1000 tilskuere. Ingen
+      dommer eller laguttak.
+  - matchId: 1974-08-11-aalesunds-fk-steinkjer
+    issueId: "2abb39f249fbbf603389b883ec63e1ae"
+    urn: URN:NBN:no-nb_digavis_nationen_null_null_19740812_56_183_1
+    issued: 1974-08-12
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 70, printedMinute: "i det 25. minutt av omgangen", type: goal, team: home, player: Nils Skuggen }
+    note: >-
+      NTB-referat. Kampen gikk på Aksla stadion «søndag». Skuggen scoret etter veggspill. Ingen
+      dommer, tilskuertall eller laguttak.
+  - matchId: 1974-10-06-aalesunds-fk-lyn
+    issueId: "45d1ecbf6a9b7dc356bb61d654e501ee"
+    urn: URN:NBN:no-nb_digavis_nationen_null_null_19741007_56_231_1
+    issued: 1974-10-07
+    page: 10
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    events:
+      - { minute: 26, printedMinute: "første omgangs 26. minutt", type: goal, team: home, player: Helge Nøstdal }
+      - { minute: 89, printedMinute: "da ett minutt gjensto", type: penalty_goal, team: away, player: Ola Dybwad Olsen }
+    note: >-
+      NTB-referat datert Ålesund 6. oktober. Kampen gikk på Aksla «søndag». Nøstdal scoret
+      etter et tilbakespill fra Jan Rodvang. Snaut 1000 tilskuere. Ingen dommer eller laguttak.

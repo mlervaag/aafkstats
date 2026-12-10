@@ -1,0 +1,74 @@
+id: 1975-06-22-aalesunds-fk-florvag
+date: 1975-06-22
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1975
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 0
+away:
+  clubId: florvag
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Einar Halle
+events:
+  - minute: 54
+    type: goal
+    team: home
+    player: Bjarte Steinsbu
+  - type: goal
+    team: home
+    player: Jan Refsnes
+  - minute: 71
+    type: goal
+    team: home
+    player: Bjarte Steinsbu
+  - minute: 83
+    type: goal
+    team: home
+    player: Arne Grønvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/57deb63d79a4f2f0577b3014abe2c204?page=6
+    date: 1975-06-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/57deb63d79a4f2f0577b3014abe2c204?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 23.6.1975 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om ÅFK–Florvåg på Aksla har «i går» om kampen, søndag 22. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/01ba31f7ed4a6cf69679397000f4bec1?page=13
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 23.6.1975 s. 14 har Aalesund–Florvåg 4–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/57deb63d79a4f2f0577b3014abe2c204?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1975-06-23, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

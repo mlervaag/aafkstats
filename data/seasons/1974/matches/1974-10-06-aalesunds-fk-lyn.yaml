@@ -1,0 +1,98 @@
+id: 1974-10-06-aalesunds-fk-lyn
+date: 1974-10-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1974
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: lyn
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Rune Tittlestad
+events:
+  - minute: 26
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 89
+    type: penalty_goal
+    team: away
+    player: Ola Dybwad Olsen
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Bjørn Nilsen
+      - Jarle Kleive
+      - Nils Skuggen
+      - Steinar Nedregård
+      - Giske
+      - Grønningsæter
+      - Myhre
+      - Svein Rødland
+      - Kjell Bjørn Røssevold
+      - Arne Grønvik
+      - Helge Nøstdahl
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2bd678fd67f1c9b5326094e169a1ab56?page=6
+    date: 1974-10-07
+  - publisher: Nationen
+    url: https://www.nb.no/items/45d1ecbf6a9b7dc356bb61d654e501ee?page=9
+    date: 1974-10-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2bd678fd67f1c9b5326094e169a1ab56?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 7.10.1974 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Aalesund–Lyn sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/45d1ecbf6a9b7dc356bb61d654e501ee?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Nationen 7.10.1974 s. 10 har et NTB-referat datert Ålesund 6. oktober som sier at Lyn spilte 1–1 mot Aalesund på Aksla «søndag», søndag 6. oktober. Nationen er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cb41ef30b4f688e1164104edab11184?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 7.10.1974 s. 8 har Aalesund–Lyn 1–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2bd678fd67f1c9b5326094e169a1ab56?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1974-10-07, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/45d1ecbf6a9b7dc356bb61d654e501ee?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Nationen 1974-10-07, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

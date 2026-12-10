@@ -1,0 +1,74 @@
+id: 1973-10-07-aalesunds-fk-molde-fk
+date: 1973-10-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1973
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: molde-fk
+  score: 2
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 2500
+referee: Karl Gundersen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4297b40a6310e92c51b353fe5e0a8eac?page=8
+    date: 1973-10-08
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/dca05bdf4c49d62a0c2225145b218e5e?page=6
+    date: 1973-10-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4297b40a6310e92c51b353fe5e0a8eac?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 8.10.1973 s. 9 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Aalesund–Molde sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dca05bdf4c49d62a0c2225145b218e5e?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Romsdalsposten 8.10.1973 s. 7 har en egen overskrift om kampen på Aksla stadion «i går» over et NTB-referat datert Ålesund, som sier at Aalesund og Molde spilte 2–2, søndag 7. oktober. Romsdalsposten er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f82e97dfad4d6557b1e24feaaead42c?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 8.10.1973 s. 7 har Aalesund–Molde 2–2 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4297b40a6310e92c51b353fe5e0a8eac?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1973-10-08, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dca05bdf4c49d62a0c2225145b218e5e?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1973-10-08, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

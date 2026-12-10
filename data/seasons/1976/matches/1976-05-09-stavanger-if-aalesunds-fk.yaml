@@ -1,0 +1,75 @@
+id: 1976-05-09-stavanger-if-aalesunds-fk
+date: 1976-05-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: regular_season
+home:
+  clubId: stavanger-if
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+venueId: stavanger-stadion
+neutralVenue: false
+referee: Rolf Klausen
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Geir Eidskrem
+  - minute: 45
+    type: goal
+    team: away
+    player: Hans Akslen
+  - minute: 49
+    type: goal
+    team: home
+    player: Olav Bøe
+  - minute: 59
+    type: goal
+    team: home
+    player: Olav Bøe
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a44d591b384cb6b3e0a963c1b53ba67f?page=5
+    date: 1976-05-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a44d591b384cb6b3e0a963c1b53ba67f?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 10.5.1976 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Stavanger IF–ÅFK på Stavanger stadion har «i går» om kampen, søndag 9. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6d995ffc962e4444c44d7a118247cccc?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 10.5.1976 s. 9 har SIF–Aalesund 2–2 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a44d591b384cb6b3e0a963c1b53ba67f?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-05-10, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

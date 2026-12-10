@@ -1,0 +1,80 @@
+id: 1975-05-19-aalesunds-fk-hodd
+date: 1975-05-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1975
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: hodd
+  score: 3
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Bjørn Eriksen
+events:
+  - type: goal
+    team: away
+    player: Svein Inge Urke
+  - type: goal
+    team: home
+    player: Bjarte Steinsbu
+  - type: goal
+    team: away
+    player: Roar Breivik
+  - type: penalty_goal
+    team: away
+    player: Kjetil Hasund
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/db60bc35a6ff732baf157bb42fd988e2?page=6
+    date: 1975-05-20
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/9dd0ccb8c00b74685ed64c0eca93e0ce?page=6
+    date: 1975-05-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/db60bc35a6ff732baf157bb42fd988e2?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 20.5.1975 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om ÅFK–Hødd på Aksla, 2. pinsedag har «i gårsdagens» om kampen, mandag 19. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9dd0ccb8c00b74685ed64c0eca93e0ce?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 20.5.1975 s. 9 har Aalesund–Hødd 1–3 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/db60bc35a6ff732baf157bb42fd988e2?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1975-05-20, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9dd0ccb8c00b74685ed64c0eca93e0ce?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1975-05-20, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

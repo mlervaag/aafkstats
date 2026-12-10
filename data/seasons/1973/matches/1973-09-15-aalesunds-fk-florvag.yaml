@@ -1,0 +1,67 @@
+id: 1973-09-15-aalesunds-fk-florvag
+date: 1973-09-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1973
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: florvag
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Trygve Storjord
+events:
+  - minute: 29
+    type: goal
+    team: away
+    player: Trygve Johannessen
+  - minute: 74
+    type: goal
+    team: home
+    player: Steinar Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3322246e818d4b20c8bc5c3f7fb46940?page=6
+    date: 1973-09-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3322246e818d4b20c8bc5c3f7fb46940?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 17.9.1973 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om ÅFK–Florvåg på Aksla har «lørdagskampen» om kampen, lørdag 15. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bd51cdf09161d1f150d65776bcb9a9ea?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 17.9.1973 s. 8 har Aalesund–Florvåg 1–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3322246e818d4b20c8bc5c3f7fb46940?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1973-09-17, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

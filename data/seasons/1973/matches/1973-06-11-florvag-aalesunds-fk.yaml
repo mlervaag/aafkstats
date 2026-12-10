@@ -1,0 +1,69 @@
+id: 1973-06-11-florvag-aalesunds-fk
+date: 1973-06-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1973
+  stage: regular_season
+home:
+  clubId: florvag
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: bergheim
+neutralVenue: false
+attendance: 500
+referee: Kåre Lindboe
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Kjell Tynes
+  - minute: 59
+    type: goal
+    team: home
+    player: Atle Bruhjell
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/29be4b471a71fc27bda0ef133d92bca8?page=5
+    date: 1973-06-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29be4b471a71fc27bda0ef133d92bca8?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 12.6.1973 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Florvåg–ÅFK på Bergheim har «2. pinsedag» om kampen, mandag 11. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e4f9f3118e9fc20e54b12159bb5f9b37?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 12.6.1973 s. 8 har Florvåg–Aalesund 1–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/29be4b471a71fc27bda0ef133d92bca8?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1973-06-12, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

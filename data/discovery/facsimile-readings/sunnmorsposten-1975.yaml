@@ -1,0 +1,146 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling A 1975: de sju
+# seriekampene Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst,
+# ingen bilder.
+#
+# Referatene har ikke faktaboks. Resultat, pause, bane, tilskuere, dommer og målrekke er lest
+# ut av referatet. Minuttet står bare når referatet sier det; «12 min. etter pause» føres som
+# 57 med det trykte minuttet ved siden av. «Etter kvarteret», «rundt halvtimen» og «et
+# kvarter før slutt» gir ikke minutt. Et mål uten minutt står i den rekkefølgen referatet
+# gir. Kort uten minutt står her, men ikke i kampfila. Et tilskuertall gitt som et spenn
+# føres ikke. Ingen av referatene har laguttak.
+#
+# Referatet fra Frigg–Aalesund 11. september sier ikke dagen. Den er hentet fra NTB-referatet
+# i Tidens Krav, som er lest i tidens-krav-1972-1979.yaml.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1975.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Avisa skriver «Nøstdal». Arkivet bruker formen fra Tidens Krav.
+  Helge Nøstdal: Helge Nøstdahl
+readings:
+  - matchId: 1975-05-19-aalesunds-fk-hodd
+    issueId: "db60bc35a6ff732baf157bb42fd988e2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750520_93_112_1
+    issued: 1975-05-20
+    page: 7
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    referee: Bjørn Eriksen
+    refereeClub: Brage
+    events:
+      - { printedMinute: "fem min. senere", type: goal, team: away, player: Svein Inge Urke }
+      - { printedMinute: "etter kvarteret", type: goal, team: home, player: Bjarte Steinsbu }
+      - { printedMinute: "et kvarter før slutt", type: goal, team: away, player: Roar Breivik }
+      - { printedMinute: "tre min. senere", type: penalty_goal, team: away, player: Kjetil Hasund }
+    note: >-
+      Kampen gikk 2. pinsedag. Urke scoret rundt ti minutter ut i kampen, og Breivik headet inn
+      et hjørnespark fra Åge Hareide. Hasunds straffe kom etter at Leif Nærø felte Breivik.
+      Karsten Ulstein kom inn hos Hødd. Ingen tilskuertall eller laguttak.
+  - matchId: 1975-06-22-aalesunds-fk-florvag
+    issueId: "57deb63d79a4f2f0577b3014abe2c204"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750623_93_141_1
+    issued: 1975-06-23
+    page: 7
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Einar Halle
+    refereeClub: Rival
+    events:
+      - { minute: 54, printedMinute: "i det niende", type: goal, team: home, player: Bjarte Steinsbu }
+      - { type: goal, team: home, player: Jan Refsnes }
+      - { minute: 71, printedMinute: "i det 26. min.", type: goal, team: home, player: Bjarte Steinsbu }
+      - { minute: 83, printedMinute: "sju min. før slutt", type: goal, team: home, player: Arne Grønvik }
+    note: >-
+      Alle målene kom etter pause. Refsnes scoret fra 20 meter mellom Steinsbus to mål. Grønvik
+      kom inn som innbytter, og Steinar Nedregård la opp målet hans. Ingen laguttak.
+  - matchId: 1975-08-08-lyn-aalesunds-fk
+    issueId: "c439ed8115fe7ecd3c64e9a628ea02d2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750809_93_182_1
+    issued: 1975-08-09
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ullevål stadion
+    attendanceApprox: 350
+    events:
+      - { printedMinute: "kort etter avspark i 2. omgang", type: goal, team: home, player: Ola Dybwad Olsen }
+      - { minute: 57, printedMinute: "etter 12 min", type: goal, team: away }
+      - { printedMinute: "kvarteret før slutt", type: goal, team: home, player: Ola Dybwad Olsen }
+    eventsWithheld: >-
+      Referatet lar Helge Nøstdal og Lyns Bent Hintze dele 1–1-målet. NTB kaller det selvmål av
+      Bent Hinze, og målene føres fra NTB i haugesunds-avis-1975.yaml.
+    note: >-
+      Fredagskamp. Alle målene kom etter pause. Ingen dommer eller laguttak.
+  - matchId: 1975-08-24-aalesunds-fk-steinkjer
+    issueId: "b3f07827838ed826842ed6ee09098c13"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750825_93_195_1
+    issued: 1975-08-25
+    page: 7
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 57, printedMinute: "12 min. etter pause", type: goal, team: home, player: Helge Nøstdal }
+      - { type: yellow_card, team: away, player: Finn Roy Vådal }
+    note: >-
+      Kveldskamp. Vådal fikk gult kort midt i første omgang. Tilskuertallet er gitt som et spenn,
+      700–800. Ingen dommer eller laguttak.
+  - matchId: 1975-09-11-frigg-aalesunds-fk
+    issueId: "1cea50a80198f0daaefe1ff7dc16fd75"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750912_93_211_1
+    issued: 1975-09-12
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bislett stadion
+    attendance: 111
+    events:
+      - { printedMinute: "rundt halvtimen", type: goal, team: home, player: Willy Olsen }
+    note: >-
+      Referatet sier ikke dagen. Olsen scoret fra 15 meter. Tallet er betalende tilskuere. Ingen
+      dommer eller laguttak.
+  - matchId: 1975-09-21-aalesunds-fk-sunndal
+    issueId: "25bce8884d327244d292f08b5af1b722"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750922_93_219_1
+    issued: 1975-09-22
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Ole Venås
+    refereeClub: Leinstrand
+    events: []
+    note: >-
+      Steinar Nedregård ble hedret for 400 A-kamper. Tilskuertallet er gitt som et spenn,
+      500–600. Ingen laguttak.
+  - matchId: 1975-10-05-aalesunds-fk-vard-haugesund
+    issueId: "4c850421b871028c1b4be245c7587ac3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19751006_93_231_1
+    issued: 1975-10-06
+    page: 7
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    referee: Bjørn Eriksen
+    events:
+      - { minute: 7, printedMinute: "etter sju min.", type: goal, team: home, player: Helge Nøstdal }
+      - { printedMinute: "drøye 10 min. seinere", type: goal, team: away, player: Svein Hammerø }
+      - { type: penalty_goal, team: away, player: Arne Larsen Økland }
+      - { type: goal, team: home, player: Torgeir Skauvik }
+      - { type: goal, team: away, player: Rune Ottesen }
+    note: >-
+      Straffen kom like før pause. Skauvik utliknet kort etter pausen, og Ottesen svarte straks
+      etter forarbeid av Åge Risanger. Dommerens klubb står ikke. Ingen tilskuertall eller
+      laguttak.
