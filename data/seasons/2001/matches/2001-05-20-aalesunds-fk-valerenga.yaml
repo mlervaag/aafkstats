@@ -52,9 +52,30 @@ lineups:
       - Nils Ottar Sandø
     subs:
       - Hans Jørgen Andersen
+  away:
+    formation: 4-3-3
+    starters:
+      - Øyvind Bolthof
+      - Pa-Modou Kah
+      - Erik Hagen
+      - Tom Henning Hovi
+      - Freddy dos Santos
+      - Bjørn Viljugrein
+      - Kjetil Rekdal
+      - Steffen Karl
+      - Aasmund Bjørkan
+      - Bjørn Arild Levernes
+      - Rune Hagen
+    subs:
+      - Hai Ngoc Tran
+      - Kristen Viikmäe
+      - Lennart Steffensen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c16b64906b8aee5458aa3f1d702f906b?page=18
+    date: 2001-05-21
+  - publisher: Aftenposten
+    url: https://www.nb.no/items/c5f63a76a8a4f46ef67c3c9faac9ac9b?page=28
     date: 2001-05-21
 providers:
   - providerId: rsssf
@@ -87,6 +108,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-05-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c5f63a76a8a4f46ef67c3c9faac9ac9b?page=28
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Aftenposten 2001-05-21, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

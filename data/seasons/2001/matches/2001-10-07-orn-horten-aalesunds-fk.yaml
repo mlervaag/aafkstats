@@ -40,9 +40,30 @@ events:
     type: penalty_goal
     team: away
     player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Helge Fjeld
+      - Even Eide Eriksen
+      - Sven Pollen Solbakken
+      - Tony Kirkhaug
+      - Geir Ludvigsen
+      - Arvild Bruun
+      - Ronny Andersen
+      - Joakim Hermansen
+      - Jan Dale
+      - Mohammed Idris
+      - Kristian Bye Andersen
+    subs:
+      - Jostein Andersen
+      - Robert Pedersen
+      - Kjetil Kristiansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/57e56683f01f413457abd14b5202189a?page=18
+    date: 2001-10-08
+  - publisher: Tønsbergs Blad
+    url: https://www.nb.no/items/578258a20cf0b54f4c72562ad267f873?page=13
     date: 2001-10-08
 providers:
   - providerId: rsssf
@@ -74,6 +95,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-10-08, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/578258a20cf0b54f4c72562ad267f873?page=13
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Tønsbergs Blad 2001-10-08, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

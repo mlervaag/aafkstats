@@ -1,0 +1,183 @@
+# Lesinger fra faksimilen av Aftenposten, kampene mot Vålerenga, Kjelsås og Skeid i 2001.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Aftenposten trykker oslolaget med oppstilling. Karakterene ved navnene er vurderinger og
+# føres ikke. Innbytteren står under spilleren han erstattet, med minuttet han kom inn
+# («inn 81»). Dagsavisen 21. mai har bare NTB-boksen, uten laguttak.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/aftenposten-2001.yaml
+contract: nb-facsimile-readings@1
+newspaper: Aftenposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Trykkfeil i juni og oktober; arkivets form.
+  Mariu Lifvergren: Marius Lifvergren
+  Marius Liferegren: Marius Lifvergren
+readings:
+  - matchId: 2001-05-20-aalesunds-fk-valerenga
+    issueId: "c5f63a76a8a4f46ef67c3c9faac9ac9b"
+    urn: URN:NBN:no-nb_digavis_aftenposten_null_null_20010521_142_228_2
+    issued: 2001-05-21
+    page: 29
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 2927
+    referee: Ole Kamben
+    refereeClub: Bamble IF
+    events:
+      - { minute: 5, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 28, type: goal, team: away, player: Steffen Karl }
+      - { minute: 62, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 64, type: goal, team: away, player: Aasmund Bjørkan }
+      - { type: yellow_card, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Freddy dos Santos }
+      - { minute: 67, type: red_card, team: home, player: Erling Ytterland }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Øyvind Bolthof, Pa-Modou Kah, Erik Hagen, Tom Henning Hovi, Freddy dos Santos, Bjørn Viljugrein, Kjetil Rekdal, Steffen Karl, Aasmund Bjørkan, Bjørn Arild Levernes, Rune Hagen]
+        substitutes:
+          - { player: Hai Ngoc Tran, minute: 81, replaced: Pa-Modou Kah }
+          - { player: Kristen Viikmäe, minute: 46, replaced: Freddy dos Santos }
+          - { player: Lennart Steffensen, minute: 84, replaced: Bjørn Arild Levernes }
+  - matchId: 2001-06-10-aalesunds-fk-kjelsas
+    issueId: "f0ff83d8d467240989a87ce96c4d1f8d"
+    urn: URN:NBN:no-nb_digavis_aftenposten_null_null_20010611_142_259_2
+    issued: 2001-06-11
+    page: 23
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Skarbøvik stadion
+    attendance: 703
+    referee: Svein Oddvar Moen
+    refereeClub: Haugar
+    events:
+      - { minute: 16, type: goal, team: away, player: Fredrik Henriksen }
+      - { minute: 40, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 51, type: goal, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Pål Henning Albertsen, Norman Misje, Arne Jensen, Bjørn Audun Risøy, Sondre Bråthen, Stian Haglund, Frank R. Svendsen, Stian Theting, Dag Halvorsen, Martin Hansen, Fredrik Henriksen]
+        substitutes:
+          - { player: Viggo Antonsen, minute: 65, replaced: Stian Haglund }
+          - { player: Ole Kristian Lindseth, minute: 82, replaced: Frank R. Svendsen }
+          - { player: Tom Inge Engedal, minute: 46, replaced: Martin Hansen }
+  - matchId: 2001-06-17-skeid-aalesunds-fk
+    issueId: "1f850842390b2c88e0d781fbea85244a"
+    urn: URN:NBN:no-nb_digavis_aftenposten_null_null_20010618_142_271_2
+    issued: 2001-06-18
+    page: 20
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Voldsløkka
+    attendance: 435
+    referee: Stig Rune Krokedal
+    refereeClub: Rosenborg
+    events:
+      - { type: yellow_card, team: home, player: Ronny Løvlien }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [André Ulla, Erik Rudi, Erik Noppi, Stein Petter Eidal, Ronny Løvlien, Thomas Øverby, Ole Martin Johansen, Bjørnar Sund, Børge Hernes, Iver Sletten, Daniel Braaten]
+        substitutes:
+          - { player: Thomas Melum, minute: 46, replaced: Ole Martin Johansen }
+          - { player: Mariu Lifvergren, minute: 75, replaced: Børge Hernes }
+          - { player: Jørgen Isnes, minute: 85, replaced: Daniel Braaten }
+    note: >-
+      Boksen trykker ikke pauseresultatet, men kampen endte 0-0, så det sto 0-0 ved pause.
+  - matchId: 2001-08-27-valerenga-aalesunds-fk
+    issueId: "7caefe816f16c104fbc4725af31669c7"
+    urn: URN:NBN:no-nb_digavis_aftenposten_null_null_20010828_142_393_2
+    issued: 2001-08-28
+    page: 23
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Ullevaal stadion
+    attendance: 3917
+    referee: Stig Are Sørensen
+    refereeClub: Ulfstind
+    events:
+      - { minute: 28, type: goal, team: home, player: Knut Hovel Heiaas }
+      - { minute: 61, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 86, type: goal, team: home, player: Aasmund Bjørkan }
+      - { type: yellow_card, team: away, player: Bjørn Erik Melland }
+      - { type: yellow_card, team: away, player: Frank Mathisen }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Morten Bakke, Freddy dos Santos, Erik Hagen, Andreas Augustsson, Hai Ngoc Tran, Bjørn Arild Levernes, Kjetil Rekdal, Michel Dinzey, Knut Hovel Heiaas, Petter Belsvik, Rune Hagen]
+        substitutes:
+          - { player: Bjørn Viljugrein, minute: 46, replaced: Bjørn Arild Levernes }
+          - { player: Aasmund Bjørkan, minute: 68, replaced: Knut Hovel Heiaas }
+          - { player: Jonas Krogstad, minute: 41, replaced: Petter Belsvik }
+  - matchId: 2001-09-23-kjelsas-aalesunds-fk
+    issueId: "a066643db4a5b3826f04f1baf9155eab"
+    urn: URN:NBN:no-nb_digavis_aftenposten_null_null_20010924_142_439_2
+    issued: 2001-09-24
+    page: 20
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Grefsen stadion
+    attendance: 341
+    referee: Børre Kristensen
+    refereeClub: Vestfossen
+    events:
+      - { minute: 30, type: penalty_goal, team: away, player: Erling Ytterland }
+      - { minute: 66, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 85, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 90, type: penalty_goal, team: home, player: Stian Theting }
+      - { type: yellow_card, team: away, player: Øyvind Gjerde }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Pål Henning Albertsen, Kjetil Berge, Arne Jensen, Normann Misje, Bjørn Audun Risøy, Viggo Anthonsen, Tom Inge Egedahl, Stian Theting, Stian Hagelund, Dag Halvorsen, Kim Edgar Karlsen]
+        substitutes:
+          - { player: Vegard Theting, minute: 70, replaced: Viggo Anthonsen }
+          - { player: Fredrik Henriksen, minute: 46, replaced: Stian Hagelund }
+    note: >-
+      Fire navn står ulikt i juniboksen: Normann/Norman Misje, Anthonsen/Antonsen,
+      Egedahl/Engedal og Hagelund/Haglund. De føres som de står.
+  - matchId: 2001-09-30-aalesunds-fk-skeid
+    issueId: "afb44c73171245c4b679056944d08b94"
+    urn: URN:NBN:no-nb_digavis_aftenposten_null_null_20011001_142_451_2
+    issued: 2001-10-01
+    page: 18
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 754
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+      - { minute: 70, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 90, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Frode Fagermo }
+      - { type: yellow_card, team: away, player: Erik Noppi }
+      - { type: red_card, team: away, player: Ronny Løvlien }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Ragnar Værang, Børge Hernes, Anders Jacobsen, Erik Noppi, Stig Kallestad, Ronny Løvlien, Thomas Melum, Ole Martin Johansen, Thomas Øverby, Daniel Braaten, Knut Jørgen Berg]
+        substitutes:
+          - { player: Tom Erik Breive, minute: 46 }
+          - { player: Marius Liferegren, minute: 72 }
+    note: >-
+      Innbytterne står til slutt i lista, uten at det går fram hvem de erstattet.

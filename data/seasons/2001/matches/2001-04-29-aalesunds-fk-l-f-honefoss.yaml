@@ -55,9 +55,28 @@ lineups:
     subs:
       - Trond Fredriksen
       - Joakim Austnes
+  away:
+    starters:
+      - Steinar Medalen
+      - Christer Ellefsen
+      - Frode Lafton
+      - Vegard Hansen
+      - Ståle Rønningen
+      - Mikael Edvardson
+      - Ståle Bokalrud
+      - Gudni Runar Helgason
+      - Steffen Simonsen
+      - Kenneth Dokken
+      - Simen Fossum
+    subs:
+      - Garret Kusch
+      - Geir Håvard Hjelde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/975670d7344fbbdedf270c44f233ffb5?page=16
+    date: 2001-04-30
+  - publisher: Ringerikes Blad
+    url: https://www.nb.no/items/144fb29bfa88638a37df66c8e4a6820b?page=5
     date: 2001-04-30
 providers:
   - providerId: rsssf
@@ -85,6 +104,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-04-30, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/144fb29bfa88638a37df66c8e4a6820b?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Ringerikes Blad 2001-04-30, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

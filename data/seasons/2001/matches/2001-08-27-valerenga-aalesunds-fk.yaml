@@ -33,6 +33,24 @@ events:
     team: home
     player: Aasmund Bjørkan
 lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Morten Bakke
+      - Freddy dos Santos
+      - Erik Hagen
+      - Andreas Augustsson
+      - Hai Ngoc Tran
+      - Bjørn Arild Levernes
+      - Kjetil Rekdal
+      - Michel Dinzey
+      - Knut Hovel Heiaas
+      - Petter Belsvik
+      - Rune Hagen
+    subs:
+      - Bjørn Viljugrein
+      - Aasmund Bjørkan
+      - Jonas Krogstad
   away:
     starters:
       - Frank Mathiesen
@@ -52,6 +70,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a415438b45a0b21cf55128177ff22262?page=19
+    date: 2001-08-28
+  - publisher: Aftenposten
+    url: https://www.nb.no/items/7caefe816f16c104fbc4725af31669c7?page=22
     date: 2001-08-28
 providers:
   - providerId: rsssf
@@ -84,6 +105,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-08-28, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7caefe816f16c104fbc4725af31669c7?page=22
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Aftenposten 2001-08-28, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

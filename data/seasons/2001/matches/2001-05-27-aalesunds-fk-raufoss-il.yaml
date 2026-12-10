@@ -57,9 +57,29 @@ lineups:
       - Hans Jørgen Andersen
       - Eirik Hoseth
       - Erlend Holm
+  away:
+    starters:
+      - Kim Deinoff
+      - Kai Erik Moen
+      - Mikael Øhrman
+      - Ronny Børthus
+      - Kristin Haflidasson
+      - Marino Rahmberg
+      - Johan Arneng
+      - Jarl Andre Storbæk
+      - Arild Rebne
+      - Terje Olebakken
+      - Gary Hamilton
+    subs:
+      - Thomas Nygård
+      - John Anders Bjørkøy
+      - Albert Cole
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/20a4a144746f09a36939d1851ad94519?page=16
+    date: 2001-05-28
+  - publisher: Oppland Arbeiderblad
+    url: https://www.nb.no/items/e9f2a3a4f5bd3ca2fa58d4d32d257bf4?page=16
     date: 2001-05-28
 providers:
   - providerId: rsssf
@@ -87,6 +107,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-05-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e9f2a3a4f5bd3ca2fa58d4d32d257bf4?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Oppland Arbeiderblad 2001-05-28, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

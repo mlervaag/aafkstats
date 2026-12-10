@@ -72,10 +72,30 @@ events:
     type: goal
     team: away
     player: Nils Ottar Sandø
+lineups:
+  home:
+    starters:
+      - Geir Olav Garli
+      - Erik Høeg
+      - Per Erik Gjelstad
+      - Roger Fuglås
+      - Trond Erik Rønning
+      - Morten Knutsen
+      - Arnt Johny Tanem
+      - Atle Kevin Angvik
+      - Jomar Høiseth
+      - Espen Berg
+      - Ståle Thoresen
+    subs:
+      - Jan Erik Kvingedal
+      - Håvard Lorås
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/37bdb6ef183f0b87b51499f41f104bb3?page=18
     date: 2000-08-21
+  - publisher: Sør-Trøndelag
+    url: https://www.nb.no/items/f3bd32af4436ef1748e2197677d2b4de?page=9
+    date: 2000-08-22
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -107,9 +127,28 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-08-21, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f3bd32af4436ef1748e2197677d2b4de?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sør-Trøndelag 2000-08-22, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 93
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/37bdb6ef183f0b87b51499f41f104bb3?page=18
+      - value: 80
+        providerId: nasjonalbiblioteket
+        note: "Sør-Trøndelag: https://www.nb.no/items/f3bd32af4436ef1748e2197677d2b4de?page=9"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "23120206100"

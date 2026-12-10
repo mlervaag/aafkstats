@@ -33,9 +33,46 @@ events:
     type: goal
     team: away
     player: Tom Gøran Jønsson
+lineups:
+  home:
+    starters:
+      - Jørn Jamtfall
+      - Tor Inge Våge
+      - Kristian Juberg
+      - Are Tronseth
+      - Ståle Stensaas
+      - Robert Varslot
+      - Mads Kristian Skjærvold
+      - Ole Johan Singsdal
+      - Børge Hernes
+      - Martin Høyem
+      - Thomas Rønning
+    subs:
+      - Peder Winsnes
+      - Joachim Eriksen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Herman Ekeberg
+      - Trond Fredriksen
+      - Arnt Vidar Fiskerstrand
+      - Ola Engvik
+      - Roy Magne Sunde
+      - Erling Ytterland
+    subs:
+      - Glenn Hartmann
+      - Ole Johnny Ødegaard
+      - Tom Gøran Jønsson
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a069de8ee6cb253e963b840a0880176f?page=22
+    date: 2000-06-19
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/9ddc9321cc1a30636b2f22dca82a9eab?page=41
     date: 2000-06-19
 providers:
   - providerId: fotball-no
@@ -68,9 +105,29 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-06-19, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ddc9321cc1a30636b2f22dca82a9eab?page=41
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-06-19, side 42, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 85
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/a069de8ee6cb253e963b840a0880176f?page=22
+      - value: 70
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/9ddc9321cc1a30636b2f22dca82a9eab?page=41"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "23120206059"

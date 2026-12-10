@@ -40,10 +40,31 @@ events:
     type: goal
     team: away
     player: Amund Skiri
+lineups:
+  home:
+    starters:
+      - Øystein Holten
+      - Sigbjørn Svisdal
+      - Odd Håkon Bach
+      - Roger Ellevseth
+      - Marius Mellemseter
+      - Ola Furu
+      - Asbjørn Bonde Bakken
+      - Geir Olav Birkestøl
+      - Frode Jensen
+      - Knut Megård
+      - Øyvind Hoås
+    subs:
+      - Anders Bonde Bakken
+      - Anders Nergård
+      - Sondre Holmeide
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9a2e02f39a18b655c1cde1a64327d7d4?page=22
     date: 2000-06-13
+  - publisher: Driva
+    url: https://www.nb.no/items/f895dca152d20547a9efe95b89d68c4b?page=10
+    date: 2000-06-14
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -75,6 +96,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-06-13, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f895dca152d20547a9efe95b89d68c4b?page=10
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Driva 2000-06-14, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

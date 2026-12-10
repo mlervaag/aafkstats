@@ -1,0 +1,80 @@
+# Lesinger fra faksimilen av Tidens Krav, to bortekamper på Atlanten i 2000.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Tidens Krav trykker laget til klubben fra Kristiansund, ikke Aalesunds. «(Navn i 20 min.)»
+# betyr at innbytteren spilte 20 minutter, og byttet føres uten minutt. Et tilskuertall som
+# er rundet av til hele femti eller hundre og ikke stemmer med arkivets telling (450 mot
+# 500), føres i `attendanceApprox`.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form.
+  Nils O. Sandø: Nils Ottar Sandø
+readings:
+  - matchId: 2000-09-03-clausenengen-aalesunds-fk
+    issueId: "7381c0b570b6957ebd44d24b41a2621a"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_20000904_91_203_1
+    issued: 2000-09-04
+    page: 15
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Atlanten stadion
+    attendanceApprox: 450
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 9, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 46, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 76, type: goal, team: home, player: Leonard Totev }
+      - { type: yellow_card, team: home, player: Sindre Bunes }
+      - { type: yellow_card, team: home, player: Jan Erik Hoseth }
+      - { type: yellow_card, team: home, player: Roger Kvarsvik }
+      - { type: yellow_card, team: away, player: Paulo Dos Santos }
+    lineups:
+      - team: home
+        starters: [Espen Ness, Rune Nordhaug, Jan Trygve Pedersen, Sindre Bunes, Stian Edvardsen, Jan Erik Hoseth, Eirik Hoseth, Leonard Totev, Roger Kvarsvik, Christoffer Michelsen, Vidar Fagerheim]
+    note: >-
+      Boksen gir bare Clausenengens lag, uten innbyttere. Målet i 9. minutt står på Nils Ottar
+      Sandø, som i Adresseavisen samme dag; arkivet har selvmål.
+  - matchId: 2000-05-06-dahle-aalesunds-fk
+    issueId: "e5ee2453a2c06693cf825e1006599801"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_20000508_91_104_1
+    issued: 2000-05-08
+    page: 18
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Atlanten stadion
+    attendance: 121
+    referee: Sindre Eikrem
+    refereeClub: Mauseidvåg
+    events:
+      - { minute: 7, type: goal, team: away, player: Nils O. Sandø }
+      - { minute: 28, type: goal, team: away, player: Nils O. Sandø }
+      - { minute: 58, type: own_goal, team: away }
+      - { minute: 90, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Asgeir Sivertsen }
+    lineups:
+      - team: home
+        starters: [Steinar Gjøstøl, Yngve Kruse, Kjell Ivar Gjøstøl, Vegard Skjevling, Øystein Rødsand, Krister Hoel, Per Erik Hoem, Terje Hermundsli, Rune Sundsøy, Jostein Solvang, Ivar Pedersen]
+        substitutes:
+          - { player: Pål Bøe, replaced: Krister Hoel }
+          - { player: Asgeir Sivertsen, replaced: Per Erik Hoem }
+          - { player: Sigurd Riksfjord, replaced: Rune Sundsøy }
+    note: >-
+      Boksen gir bare Dahles lag. Innbytterne står med spilletid («i 45 min.»), ikke minutt.

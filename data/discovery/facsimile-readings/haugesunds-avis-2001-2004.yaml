@@ -1,0 +1,182 @@
+# Lesinger fra faksimilen av Haugesunds Avis, kampene mot FK Haugesund 2001–2004.
+# Bare fakta fra kampfaktaboksene og spillerbørsen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Kampfaktaboksen i Haugesunds Avis gir Aalesunds lag. Haugesunds lag er hentet fra
+# spillerbørsen, med oppstillingen som står over den. Karakterene der er vurderinger og
+# føres ikke; bare navnene føres. Innbyttere børsteksten nevner uten tidspunkt («byttet ut
+# etter 65 minutter», «spilte 2. omgang»), føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/haugesunds-avis-2001-2004.yaml
+contract: nb-facsimile-readings@1
+newspaper: Haugesunds Avis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Haugesunds Avis er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form.
+  Tarje N. Jacobsen: Tarje Nordstrand Jacobsen
+  Amund R. Skiri: Amund Skiri
+  Paulo Dos Santos: Paulo dos Santos
+  Hermann Ekeberg: Herman Ekeberg
+  Johnny Hansen: Jonny Hansen
+  # Avisa skrev Kjetil Rødal i 2002.
+  Kjetil Rødahl: Kjetil Rødal
+readings:
+  - matchId: 2001-05-24-fk-haugesund-aalesunds-fk
+    issueId: "75318372d4a83e5f43a7d445d9eaea57"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_20010525_107_117_1
+    issued: 2001-05-25
+    page: 10
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 3, away: 1 }
+    venue: Haugesund stadion
+    attendance: 2272
+    referee: Knut Ole Myrberg
+    refereeClub: Tjøme
+    events:
+      - { minute: 8, type: goal, team: home, player: Jostein Grindhaug }
+      - { minute: 13, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 31, type: goal, team: home, player: Tarje Nordstrand Jacobsen }
+      - { minute: 44, type: goal, team: home, player: Arild Andersen }
+      - { minute: 54, type: goal, team: home, player: Bala Garba }
+      - { minute: 72, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 79, type: goal, team: home, player: Tarje N. Jacobsen }
+      - { minute: 86, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Kenneth Høie }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Per Andreas Haftorsen, Tor Åge Larsen, Thormod Ness, Odd Arne Espevoll, Arild Andersen, Steinar Lein, Magnus Samuelson, Jostein Grindhaug, Tarje N. Jacobsen, Bala Garba, Hasse Berggren]
+        substitutes:
+          - { player: Kenneth Høie, replaced: Per Andreas Haftorsen }
+          - { player: Gaute Helstrup, replaced: Tor Åge Larsen }
+          - { player: Glenn Atle Larsen }
+    note: >-
+      Børsteksten sier at Glenn Atle Larsen spilte tolv minutter, men ikke hvem han
+      erstattet. Aalesunds lag finnes i arkivet fra før.
+  - matchId: 2001-09-02-aalesunds-fk-fk-haugesund
+    issueId: "1e1246f91398bf6684bc192f4a8df3a9"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_20010903_107_202_1
+    issued: 2001-09-03
+    page: 17
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 874
+    referee: Kjetil Sælen
+    refereeClub: Bjørnar
+    events:
+      - { minute: 7, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 9, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 54, type: goal, team: home, player: Paulo dos Santos }
+      - { minute: 60, type: goal, team: home, player: Øyvind Gjerde }
+      - { minute: 77, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 83, type: goal, team: home, player: Nils Ottar Sandø }
+      - { minute: 87, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: away, player: Hasse Berggren }
+      - { type: yellow_card, team: home, player: Jonny Vattøy }
+      - { type: red_card, team: away, player: Hasse Berggren }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Kenneth Høie, Tor Åge Larsen, Odd Arne Espevoll, Thormod Ness, Tarje N. Jacobsen, Rune Wiken, Steinar Lein, Christian Grindheim, Arild Andersen, Bala Garba, Hasse Berggren]
+        substitutes:
+          - { player: Mustapha Sama, replaced: Thormod Ness }
+          - { player: Jostein Grindhaug, replaced: Christian Grindheim }
+          - { player: Gaute Helstrup, replaced: Rune Wiken }
+    note: Aalesunds lag finnes i arkivet fra før.
+  - matchId: 2002-06-19-fk-haugesund-aalesunds-fk
+    issueId: "e327802887f355587805d1f1178f70a4"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_20020620_108_138_1
+    issued: 2002-06-20
+    page: 23
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Haugesund stadion
+    attendance: 1593
+    referee: Thor Haaversen
+    refereeClub: Våg
+    events:
+      - { minute: 35, type: goal, team: home, player: Jostein Grindhaug }
+      - { minute: 45, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 48, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 49, type: goal, team: away, player: Amund R. Skiri }
+      - { type: yellow_card, team: home, player: Dag Martin Tverborgvik }
+      - { type: yellow_card, team: home, player: Ronny Espedal }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans Jørgen Andersen, Amund Skiri, Bjørn Erik Melland, Marius Aam, Paulo Dos Santos, Trond Fredriksen, Erlend Holm, Nils Ottar Sandø, Tor Hogne Aarøy]
+        substitutes:
+          - { player: Frode Fagermo, minute: 40, replaced: Bjørn Erik Melland }
+          - { player: Joakim Austnes, minute: 58, replaced: Paulo Dos Santos }
+          - { player: Øystein Esjeholm, minute: 81, replaced: Nils Ottar Sandø }
+    note: Haugesunds lag finnes i arkivet fra før.
+  - matchId: 2002-10-06-aalesunds-fk-fk-haugesund
+    issueId: "ace9662be402db514c01c11a870889d4"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_20021007_108_231_1
+    issued: 2002-10-07
+    page: 17
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra Stadion
+    attendance: 3613
+    referee: Bjarne Hansen
+    refereeClub: Namsos IL
+    events:
+      - { minute: 13, type: penalty_goal, team: home, player: Trond Fredriksen }
+      - { minute: 51, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 53, type: goal, team: home, player: Eirik Hoseth }
+      - { minute: 60, type: goal, team: home, player: Frode Fagermo }
+      - { minute: 85, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { minute: 89, type: penalty_goal, team: home, player: Trond Fredriksen }
+      - { minute: 90, type: goal, team: home, player: Hans Jørgen Andersen }
+      - { type: yellow_card, team: away, player: Christian Grindheim }
+      - { type: yellow_card, team: away, player: Kjetil Rødal }
+    lineups:
+      - team: home
+        formation: 4-4-2
+        starters: [Frank Mathiesen, Hermann Ekeberg, Johnny Vattøy, Amund Skiri, Bjørn Erik Melland, Johnny Hansen, Trond Fredriksen, Frode Fagermo, Pål Stadsnes, Tor Hogne Aarøy, Eirik Hoseth]
+        substitutes:
+          - { player: Knut Dørum Lillebakk, minute: 75, replaced: Frank Mathiesen }
+          - { player: Hans Jørgen Andersen, minute: 75, replaced: Johnny Hansen }
+          - { player: Erlend Holm, minute: 84, replaced: Tor Hogne Aarøy }
+          - { player: Jan Arild Austnes, minute: 86, replaced: Eirik Hoseth }
+    note: Haugesunds lag finnes i arkivet fra før.
+  - matchId: 2004-07-11-fk-haugesund-aalesunds-fk
+    issueId: "4adf02ec7cd1573bf7da1511b5af9936"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_20040712_110_157_1
+    issued: 2004-07-12
+    page: 21
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund stadion
+    attendance: 1393
+    referee: Ole Kamben
+    refereeClub: Bamle
+    events:
+      - { minute: 49, type: goal, team: away, player: Erlend Holm }
+      - { type: yellow_card, team: home, player: Paal Chr. Alsaker }
+    lineups:
+      - team: home
+        formation: 5-3-2
+        starters: [Jan Kjell Larsen, Tor Arne Andreassen, Simon Kock, Milan Kojic, Arild Andersen, Trond Erik Bertelsen, Knut Walde, Christian Grindheim, Paal Chr. Alsaker, Rune Wiken, Nikki Budalic]
+        substitutes:
+          - { player: Kjetil Rødahl, minute: 66, replaced: Rune Wiken }
+          - { player: Sten Ove Eike, minute: 66, replaced: Nikki Budalic }
+          - { player: Rolv Magne Olsen, minute: 81, replaced: Trond Erik Bertelsen }
+    note: >-
+      Kampfaktaboksen gir bare Aalesunds lag, som finnes fra før. Haugesunds lag står i
+      spillerbørsen på samme side.

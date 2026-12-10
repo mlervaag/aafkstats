@@ -44,9 +44,28 @@ lineups:
       - Nils Ottar Sandø
     subs:
       - Joakim Austnes
+  away:
+    starters:
+      - Trond Hjelle
+      - Terje Sørbø
+      - Thomas Fraas
+      - Benny Rivedal
+      - Henrik Myklebust
+      - Kjetil Bolsø
+      - Kai Vidar Nygård
+      - Tore Evensen
+      - Halvard Øen
+      - Vidar Toverud
+      - Asbjørn Tenden
+    subs:
+      - Thomas Flatebø
+      - Stian Nedberge
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2caeab31f560833595bb4b691eae9098?page=25
+    date: 2001-06-21
+  - publisher: Firda
+    url: https://www.nb.no/items/61f5488c3a8a02a2f10834c55adfb587?page=11
     date: 2001-06-21
 providers:
   - providerId: rsssf
@@ -73,6 +92,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-06-21, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/61f5488c3a8a02a2f10834c55adfb587?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Firda 2001-06-21, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2001
     page: "15"

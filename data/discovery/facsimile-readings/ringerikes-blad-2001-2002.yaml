@@ -1,0 +1,87 @@
+# Lesinger fra faksimilen av Ringerikes Blad, kampene mot Hønefoss i 2001 og 2002.
+# Bare fakta fra kampfaktaboksene og spillerbørsen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Hønefoss' lag er hentet fra spillerbørsen. Karakterene der er vurderinger og føres ikke;
+# bare navnene føres. «41 minutter for Kenneth Dokken» er spilletid, og byttet føres uten
+# minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/ringerikes-blad-2001-2002.yaml
+contract: nb-facsimile-readings@1
+newspaper: Ringerikes Blad
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Ringerikes Blad er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form.
+  John Kenneth Svendsen: Jon Kenneth Svendsen
+readings:
+  - matchId: 2001-04-29-aalesunds-fk-l-f-honefoss
+    issueId: "144fb29bfa88638a37df66c8e4a6820b"
+    urn: URN:NBN:no-nb_digavis_ringerikesblad_null_null_20010430_157_98_1
+    issued: 2001-04-30
+    page: 6
+    printed: { home: 1, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 1389
+    referee: Stig Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 24, type: goal, team: away, player: Mikael Edvardson }
+      - { minute: 39, type: goal, team: home, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: home, player: Paulo dos Santos }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Christer Ellefsen }
+    lineups:
+      - team: away
+        starters: [Steinar Medalen, Christer Ellefsen, Frode Lafton, Vegard Hansen, Ståle Rønningen, Mikael Edvardson, Ståle Bokalrud, Gudni Runar Helgason, Steffen Simonsen, Kenneth Dokken, Simen Fossum]
+        substitutes:
+          - { player: Garret Kusch, replaced: Kenneth Dokken }
+          - { player: Geir Håvard Hjelde, replaced: Steffen Simonsen }
+  - matchId: 2001-08-01-l-f-honefoss-aalesunds-fk
+    issueId: "694905d52ab17ba31a16b564fe3fea22"
+    urn: URN:NBN:no-nb_digavis_ringerikesblad_null_null_20010802_157_175_1
+    issued: 2001-08-02
+    page: 6
+    printed: { home: 2, away: 1 }
+    venue: Hønefoss idrettspark
+    attendance: 1130
+    referee: Frank Vik
+    refereeClub: Begby
+    events:
+      - { minute: 9, type: goal, team: home, player: John Kenneth Svendsen }
+      - { minute: 87, type: goal, team: home, player: Espen Horsrud }
+      - { minute: 90, type: goal, team: away, player: Erling Ytterland }
+      - { type: yellow_card, team: home, player: Are Pilskog }
+      - { type: yellow_card, team: home, player: Christer Ellefsen }
+    lineups:
+      - team: home
+        starters: [Anders Gilje, Christer Ellefsen, Frode Lafton, Vegard Hansen, Ståle Bokalrud, Tom Gulbrandsen, Mikael Edvardson, Are Pilskog, Ståle Rønningen, John Kenneth Svendsen, Garret Kusch]
+        substitutes:
+          - { player: Geir Håvard Hjelde, replaced: Tom Gulbrandsen }
+          - { player: Steffen Simonsen, replaced: Mikael Edvardson }
+          - { player: Espen Horsrud, replaced: Are Pilskog }
+  - matchId: 2002-05-05-honefoss-aalesunds-fk
+    issueId: "e3c53a72326a034ed0e8043f039b4f8f"
+    urn: URN:NBN:no-nb_digavis_ringerikesblad_null_null_20020506_158_102_1
+    issued: 2002-05-06
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Hønefoss idrettspark
+    attendance: 710
+    referee: Bjørn Hansen
+    refereeClub: Kolbotn
+    note: >-
+      Boksen trykker ikke pauseresultatet, men kampen endte 0-0, så det sto 0-0 ved pause.
+      Begge laguttakene finnes fra før.

@@ -54,9 +54,30 @@ lineups:
       - Bjørnar Hoel
       - Bjørn Erik Melland
       - Nils Ottar Sandø
+  away:
+    formation: 4-4-2
+    starters:
+      - Steinar Medalen
+      - Lars Erik Fremming
+      - Torbjørn Vaadal
+      - Harald Stormoen
+      - Pål Stadsnes
+      - Paul Olausson
+      - Lars Sørlien
+      - Espen Nystuen
+      - Marius Gullerud
+      - Robin Straumbotn
+      - Jørn Karlsrud
+    subs:
+      - Odd Harald Konterud
+      - Kristian Berg
+      - Are Brodtkorb
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/282c3fd8650288b41c728f269530430a?page=16
+    date: 2001-09-17
+  - publisher: Glåmdalen
+    url: https://www.nb.no/items/feeb20258d7c79817760f0905371f72f?page=18
     date: 2001-09-17
 providers:
   - providerId: rsssf
@@ -89,6 +110,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-09-17, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/feeb20258d7c79817760f0905371f72f?page=18
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Glåmdalen 2001-09-17, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
