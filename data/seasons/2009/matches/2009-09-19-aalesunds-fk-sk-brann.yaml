@@ -32,6 +32,36 @@ events:
     type: goal
     team: home
     player: Alexander Mathisen
+  - minute: 62
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Peter Orry Larsen
+  - minute: 76
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Khari Stephenson
+  - minute: 83
+    type: substitution
+    team: home
+    player: Didrik Fløtre
+    playerOff: Fredrik Carlsen
+  - minute: 59
+    type: substitution
+    team: away
+    player: Petter Vaagan Moen
+    playerOff: Diego Guastavino
+  - minute: 76
+    type: substitution
+    team: away
+    player: Gylfi Einarsson
+    playerOff: Eirik Bakke
+  - minute: 83
+    type: substitution
+    team: away
+    player: David Nielsen
+    playerOff: Rodolph Austin
 lineups:
   home:
     starters:
@@ -104,6 +134,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-09-21, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279433/sk-brann-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

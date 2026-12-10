@@ -32,9 +32,44 @@ events:
     type: goal
     team: home
     player: Terje Halvorsen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sverre Engeskar
+      - Johnny Vattøy
+      - Jan Erik Halkjelsvik
+      - Brian Strømsholm
+      - Jan Ove Lange
+      - Arnt Vidar Fiskerstrand
+      - Bjarte Skuseth
+      - Terje Halvorsen
+      - Dag Petter Breivik
+      - Kristian Klausen
+      - Kai Birger Myrold
+    subs:
+      - Bjørn Brungot
+  away:
+    starters:
+      - Petter Strøm
+      - Nils Brå
+      - Torbjørn Lie
+      - Inge Andersen
+      - Jan Magne Bjerkan
+      - Kai Erik Grindskar
+      - Rune Berg
+      - Øyvind Lein
+      - Trond Winge
+      - Vegard Olsen
+      - Ole Magnus Holden
+    subs:
+      - Dag Vidar Hafsås
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b7ce162efbe6deb5ccb20976d45cd9aa?page=14
+    date: 1994-06-13
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/797a900da12c7cdadcf9d9f52f6034ce?page=15
     date: 1994-06-13
 providers:
   - providerId: rsssf
@@ -61,6 +96,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-06-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/797a900da12c7cdadcf9d9f52f6034ce?page=15
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1994-06-13, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

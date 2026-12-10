@@ -36,6 +36,36 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 46
+    type: substitution
+    team: home
+    player: Jonathan Parr
+    playerOff: Peter Kopteff
+  - minute: 83
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Fredrik Carlsen
+  - minute: 90
+    type: substitution
+    team: home
+    player: Peter Orry Larsen
+    playerOff: Alexander Mathisen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Espen Søgård
+    playerOff: Alhassane Dosso
+  - minute: 46
+    type: substitution
+    team: away
+    player: Arild Sundgot
+    playerOff: Edwin Eziyodawe
+  - minute: 61
+    type: substitution
+    team: away
+    player: Ruben Gabrielsen
+    playerOff: Pål Steffen Andresen
 lineups:
   home:
     starters:
@@ -108,6 +138,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-04-06, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/265774/lillestrom-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

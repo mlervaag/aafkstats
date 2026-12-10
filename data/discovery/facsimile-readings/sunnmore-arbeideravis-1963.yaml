@@ -1,0 +1,110 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis, fire ÅFK-kamper i 1963 som medlemsbladet
+# 1965 har uten dato. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten er lest først (sunnmorsposten-1963.yaml). Sunnmøre Arbeideravis har egne
+# referater med minutter og fornavn. Minuttene i 2. omgang er regnet fra pause: «etter ett
+# minutt» etter pause føres som 46, og «i det 41. min.» i 2. omgang som 86. At ÅFK økte fra
+# 1–0 til 4–0 «fra omgangens 8. til 16. minutt», gir 53 for det første og 61 for det siste
+# av de tre målene. Et minutt føres bare der referatet oppgir det.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1963.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Laguttaket 22.4 skriver «Thorbjørn Aarø» og «Arnfinn Gjærde». Referatet samme dag skriver
+  # «Arnfinn Gjerde», som Sunnmørsposten.
+  Thorbjørn Aarø: Torbjørn Aarø
+  Arnfinn Gjærde: Arnfinn Gjerde
+  # Referatet 4.6 skriver «J. Kristoffersen». Sunnmørsposten skriver «Jarle Kristoffersen» om
+  # samme mål.
+  J. Kristoffersen: Jarle Kristoffersen
+readings:
+  - matchId: 1963-03-30-aalesunds-fk-herd
+    issueId: "cc28162d32cbbce44e1c0328c073eb70"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19630401_40_77_1
+    issued: 1963-04-01
+    page: 4
+    printed: { home: 0, away: 2 }
+    venue: Nørvebana
+    attendanceApprox: 300
+    referee: Arne Henningsen
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ikke Herds målscorere.
+    note: >-
+      Treningskamp. Paul Urke kom inn i ÅFK-målet i 2. omgang og holdt nullen. Dommerens klubb
+      står ikke.
+  - matchId: 1963-04-07-aalesunds-fk-rollon
+    issueId: "d854083ef737e315865e631a36d72efb"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19630408_40_83_1
+    issued: 1963-04-08
+    page: 5
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Nørvebana
+    events:
+      - { minute: 40, type: goal, team: home, player: Steinar Nedregård }
+      - { type: goal, team: home, player: Kjell Iversen }
+    eventsWithheld: >-
+      Sunnmørsposten gir det ene målet til Bror Johansen i stedet for Steinar Nedregård, og ingen
+      tredje avis avgjør.
+    note: >-
+      Treningskamp. Iversens mål kom et par minutter etter Nedregårds, før pause. Referatet anslår
+      6–700 tilskuere. Ingen laguttak og ingen dommer.
+  - matchId: 1963-04-21-clausenengen-aalesunds-fk
+    issueId: "869c4fb29569abec2aa6b61989e10180"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19630422_40_91_1
+    issued: 1963-04-22
+    page: 5
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 0, away: 0 }
+    venue: Atlanten
+    events:
+      - { minute: 46, type: goal, team: away, player: Arnfinn Gjerde }
+      - { minute: 55, type: goal, team: away, player: Bror Johansen }
+      - { type: goal, team: away, player: Arne Finsnes }
+      - { type: goal, team: away, player: Arne Finsnes }
+      - { minute: 86, type: goal, team: away, player: Bror Johansen }
+      - { type: penalty_goal, team: home, player: Gussiås }
+    lineups:
+      - team: away
+        starters: [Sigurd Tafjord, Oddmund Pedersen, Jarle Kleive, Harald Johansen, Thorbjørn Aarø, Johan Pedersen, Steinar Nedregård, Torid Fladmark, Arnfinn Gjærde, Arne Finsnes, Kjell Iversen]
+        substitutes: []
+    note: >-
+      Treningskamp. Gussiås' straffe kom kort etter 5–0. Laguttaket skriver Harald Johansen,
+      teksten Bror Johansen, som er kallenavnet hans. Dommeren er stavet Røssand og føres fra
+      Sunnmørsposten. Clausenengens lag er ikke trykt.
+  - matchId: 1963-06-03-aalesunds-fk-clausenengen
+    issueId: "a867894f0c23fbd439974600ceae17cc"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19630604_40_124_1
+    issued: 1963-06-04
+    page: 6
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla
+    attendanceApprox: 1800
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { minute: 3, type: own_goal, team: home }
+      - { minute: 53, type: goal, team: home, player: Steinar Nedregård }
+      - { type: own_goal, team: home }
+      - { minute: 61, type: goal, team: home, player: J. Kristoffersen }
+      - { type: goal, team: away, player: Olaf Bakken }
+      - { type: goal, team: home, player: Arnfinn Gjerde }
+    note: >-
+      NM 1. runde. Bakkens mål kom noen minutter etter 4–0. Gjerdes mål kom i det 36. minutt av
+      2. omgang, men Tidens Krav skriver det 32., så minuttet er ikke ført. Fladmark erstattet
+      Oddmund Pedersen, skadd i 1. omgang. Ingen laguttak.

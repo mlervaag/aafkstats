@@ -1,0 +1,80 @@
+id: 1963-04-07-aalesunds-fk-rollon
+date: 1963-04-07
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1944cb4c0440ffde4669e6b0c30a559e?page=6
+    date: 1963-04-08
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/d854083ef737e315865e631a36d72efb?page=4
+    date: 1963-04-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1944cb4c0440ffde4669e6b0c30a559e?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 8.4.1963 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Rollon 2–0 på Nørvebanen «i går», 7. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d854083ef737e315865e631a36d72efb?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 8.4.1963 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant «gårsdagens» oppgjør mot Rollon 2–0 på Nørvebana. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1944cb4c0440ffde4669e6b0c30a559e?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-04-08, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d854083ef737e315865e631a36d72efb?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1963-04-08, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Rollon 2—0» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

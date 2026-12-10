@@ -28,6 +28,36 @@ events:
     type: goal
     team: home
     player: Alexander Mathisen
+  - minute: 71
+    type: substitution
+    team: home
+    player: Alexander Mathisen
+    playerOff: Khari Stephenson
+  - minute: 80
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Johan Arneng
+  - minute: 86
+    type: substitution
+    team: home
+    player: Glenn Roberts
+    playerOff: Diego Silva
+  - minute: 57
+    type: substitution
+    team: away
+    player: Fredrik Dahm
+    playerOff: Jo Inge Berget
+  - minute: 74
+    type: substitution
+    team: away
+    player: Erling Knudtzon
+    playerOff: Thomas Jacobsen
+  - minute: 78
+    type: substitution
+    team: away
+    player: Lucas Pratto
+    playerOff: Kim Holmen
 lineups:
   home:
     starters:
@@ -99,6 +129,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-05-18, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/266936/lyn-oslo-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

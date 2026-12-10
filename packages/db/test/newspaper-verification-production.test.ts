@@ -25,9 +25,11 @@ describe("produksjonskøen for avisverifisering", () => {
   it("laster manifestet sammen med manuelle saker uten duplikater", () => {
     expect([...archive.issues, ...crossValidate(archive)]).toEqual([]);
     const newspaperCases = archive.verificationCases.filter((item) => item.newspaper);
-    expect(newspaperCases).toHaveLength(214);
-    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(21);
-    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(193);
+    // Den åpne saken om Os 1–2 fra 1963 er trukket: raden er koblet direkte til kampen. Det
+    // samme gjelder seks rader fra 1962, to av dem åpne.
+    expect(newspaperCases).toHaveLength(208);
+    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(18);
+    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(190);
     expect(new Set(archive.verificationCases.map((item) => item.id)).size).toBe(archive.verificationCases.length);
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
       .toBe(archive.verificationCases.length);
@@ -51,9 +53,9 @@ describe("produksjonskøen for avisverifisering", () => {
       const newspaperRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL");
       const publicRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL AND status = 'open'");
       const researchRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE research_task IS NOT NULL");
-      expect(newspaperRows).toHaveLength(214);
-      expect(publicRows).toHaveLength(21);
-      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(193);
+      expect(newspaperRows).toHaveLength(208);
+      expect(publicRows).toHaveLength(18);
+      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(190);
       expect(researchRows).toHaveLength(9);
     } finally {
       db.close();

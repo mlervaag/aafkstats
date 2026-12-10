@@ -1,0 +1,53 @@
+# Lesing fra faksimilen av Avisa Trondheim, Byåsen–AaFK 7. mai 1994.
+# Bare fakta fra faktaboksen ved kampreferatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Avisa Trondheim trykker Byåsens lag med
+# fulle navn. For de andre kampene i Trondheim samme år har avisa bare resultat, eller
+# bare innbytterne, og de er ikke ført.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/avisa-trondheim-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Avisa Trondheim
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for denne utgaven. Utgave og side står ved lesingen,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+readings:
+  - matchId: 1994-05-07-byasen-aalesunds-fk
+    issueId: "5ab50af116f04e38f196067d8d370e63"
+    urn: URN:NBN:no-nb_digavis_avisatrondheim_null_null_19940509_71_105_1
+    issued: 1994-05-09
+    page: 19
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 50
+    referee: Torbjørn Aas
+    refereeClub: Rosenborg
+    events:
+      - { minute: 9, type: goal, team: home, player: Jørn Stave }
+      - { minute: 30, type: goal, team: home, player: Arve Svorkmo }
+    lineups:
+      - team: home
+        starters:
+          - Espen Juel
+          - Trond Nisja
+          - Jørn Stave
+          - Dag Christian Sørum
+          - Knut Kløvvik
+          - Rune Ydstie
+          - Tom Erik Sørum
+          - Ketil Eggan
+          - John Terje Heimstad
+          - Arve Svorkmo
+          - Arild Brovold
+    note: >-
+      Boksen skriver banen bare som «Kunstgressbanen», så den er ikke ført. Laget har ingen
+      innbyttere. Dommeren er trykt «Torbjørn Aas, RBK».

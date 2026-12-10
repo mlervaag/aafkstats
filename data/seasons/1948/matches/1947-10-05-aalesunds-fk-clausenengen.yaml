@@ -14,6 +14,7 @@ away:
   clubId: clausenengen
   score: 1
   halfTimeScore: 0
+venueId: norvebana
 neutralVenue: false
 referee: Bjordal
 events: []
@@ -54,6 +55,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1947-10-06, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/263f3a579ba0ea66eb4ee13948e22293?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1947-10-06, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []

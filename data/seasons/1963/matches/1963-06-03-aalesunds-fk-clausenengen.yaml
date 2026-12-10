@@ -1,0 +1,131 @@
+id: 1963-06-03-aalesunds-fk-clausenengen
+date: 1963-06-03
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1963
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 1
+away:
+  clubId: clausenengen
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannessen
+events:
+  - minute: 3
+    type: own_goal
+    team: home
+  - minute: 53
+    type: goal
+    team: home
+    player: Steinar Nedregård
+  - type: own_goal
+    team: home
+  - minute: 61
+    type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: away
+    player: Olaf Bakken
+  - type: goal
+    team: home
+    player: Arnfinn Gjerde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0ab96f8bf724d9bdd81b6ed10069913d?page=2
+    date: 1963-06-04
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/a867894f0c23fbd439974600ceae17cc?page=5
+    date: 1963-06-04
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/16081dbbfd25150db720faeb5c396cbf?page=7
+    date: 1963-06-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ab96f8bf724d9bdd81b6ed10069913d?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 4.6.1963 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant «gårsdagens» cupkamp mot Clausenengen 5–1, 2. pinsedag 3. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a867894f0c23fbd439974600ceae17cc?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis tirsdag 4.6.1963 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 1. rundekampen mot Clausenengen 5–1 på Aksla stadion «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/16081dbbfd25150db720faeb5c396cbf?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Tidens Krav tirsdag 4.6.1963 s. 8, åpent for alle hos Nasjonalbiblioteket. Referatet sier at Ålesund slo CFK 5–1, og står under resultatene fra 1. runde i NM. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ab96f8bf724d9bdd81b6ed10069913d?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-06-04, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a867894f0c23fbd439974600ceae17cc?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1963-06-04, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/16081dbbfd25150db720faeb5c396cbf?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1963-06-04, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—CFK 5—1» under cupkampene.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1963
+    page: "7"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører 1. runde i NM, AAFK–Clausenengen 5–1, uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

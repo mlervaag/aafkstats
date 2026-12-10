@@ -1,0 +1,72 @@
+id: 1963-07-27-os-aalesunds-fk
+date: 1963-07-27
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: os
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Håkon Lund
+events:
+  - minute: 50
+    type: goal
+    team: home
+    player: K. Bjørø
+  - minute: 51
+    type: goal
+    team: home
+    player: Hagen
+  - minute: 63
+    type: goal
+    team: away
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6ff658e131ae3973e5a47aa896cf202c?page=2
+    date: 1963-07-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ff658e131ae3973e5a47aa896cf202c?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 29.7.1963 s. 3 og 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK tapte 1–2 mot Os «lørdag kveld», 27. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ff658e131ae3973e5a47aa896cf202c?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-07-29, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Os* 1—2» under Tippe-cupen, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -9,18 +9,20 @@ competition:
 home:
   clubId: aksla
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: norvebana
 neutralVenue: false
+referee: Tvedt
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-06-17 s. 2
-    date: 1947-06-17
     url: https://www.nb.no/items/df0e19babdb39bed17297c49680c04ed?page=1
+    date: 1947-06-17
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c3c9bfecd495882ac4d0dc44abc9ae8e?page=4
     date: 1947-06-14
@@ -41,8 +43,18 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c3c9bfecd495882ac4d0dc44abc9ae8e?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1947-06-14, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19470614-c3c9bfecd495882ac4d0dc44abc9ae8e
     page: "5"
     fields:

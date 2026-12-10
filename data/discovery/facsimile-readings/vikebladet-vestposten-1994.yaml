@@ -1,0 +1,60 @@
+# Lesing fra faksimilen av Vikebladet Vestposten, AaFK–Hødd i NM 19. mai 1994.
+# Bare fakta fra faktaboksen ved kampreferatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Vikebladet trykker Hødds lag med fulle navn
+# og innbytterne med forbokstav, i parentes etter spilleren de erstattet. «72. min» er
+# minuttet for byttet. Kampen gikk til ekstraomganger, og avisa trykker sluttresultatet.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/vikebladet-vestposten-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Vikebladet Vestposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for denne utgaven. Utgave og side står ved lesingen,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+names:
+  # Innbytterne har forbokstav i laget. Kortlista i samme boks har de fulle navnene.
+  A. Skotheim: Andre Skotheim
+  H.Aa. Riise: Harald Aasland Riise
+readings:
+  - matchId: 1994-05-19-aalesunds-fk-hodd
+    issueId: "0a45fdca192b34775f6022f4fa725223"
+    urn: URN:NBN:no-nb_digavis_vikebladet_null_null_19940521_66_55_1
+    issued: 1994-05-21
+    page: 8
+    printed: { home: 1, away: 2 }
+    attendance: 800
+    events:
+      - { minute: 59, type: goal, team: home, player: Kristian Klausen }
+      - { minute: 60, type: goal, team: away, player: Geir Televik }
+      - { minute: 98, type: goal, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: away, player: Tor Arild Haddal }
+      - { type: yellow_card, team: away, player: Andre Skotheim }
+      - { type: yellow_card, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: away, player: Harald Aasland Riise }
+    lineups:
+      - team: away
+        starters:
+          - Stig Engen
+          - Ole Petter Fjørtoft
+          - Even Blakstad
+          - Kenneth Trones
+          - Petter Hagen
+          - Tor Arild Haddal
+          - Karl Oskar Fjørtoft
+          - Kenneth Giske
+          - Stein Holsvik
+          - Tommy Sylte
+          - Geir Televik
+        substitutes:
+          - { player: A. Skotheim, minute: 72, replaced: Stein Holsvik }
+          - { player: H.Aa. Riise, minute: 100, replaced: Geir Televik }
+    note: Boksen har verken pauseresultat, bane eller dommer.

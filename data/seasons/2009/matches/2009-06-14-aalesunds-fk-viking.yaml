@@ -24,6 +24,36 @@ events:
     type: goal
     team: away
     player: Martin Fillo
+  - minute: 27
+    type: substitution
+    team: home
+    player: Jonatan Tollås Nation
+    playerOff: Alexander Mathisen
+  - minute: 63
+    type: substitution
+    team: home
+    player: Peter Kopteff
+    playerOff: Peter Orry Larsen
+  - minute: 77
+    type: substitution
+    team: home
+    player: Demar Phillips
+    playerOff: Jonathan Parr
+  - minute: 15
+    type: substitution
+    team: away
+    player: Vidar Nisja
+    playerOff: Jone Samuelsen
+  - minute: 78
+    type: substitution
+    team: away
+    player: Mame Niang
+    playerOff: Peter Ijeh
+  - minute: 85
+    type: substitution
+    team: away
+    player: Tommy Høiland
+    playerOff: Martin Fillo
 lineups:
   home:
     starters:
@@ -96,6 +126,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-06-15, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/267799/viking-fk-aalesund
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

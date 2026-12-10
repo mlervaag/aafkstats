@@ -14,9 +14,18 @@ away:
   clubId: orsta
   score: 0
   halfTimeScore: 0
+venueId: norvebana
 neutralVenue: false
 referee: A. Heen
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Nedregård
+  - minute: 53
+    type: goal
+    team: home
+    player: Nedregård
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1947-06-16 s. 2
@@ -46,6 +55,13 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1947-06-16, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b9f26b17b28591454cc2728abf168881?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1947-06-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []

@@ -18,7 +18,7 @@
 ## Kontrollert
 
 - [ ] `pnpm validate` er grønn
-- [ ] Ny linje i `apps/web/content/nytt/` (ved endringer i arkivinnholdet)
+- [ ] Ny linje i `apps/web/content/nytt/` med `pr:` satt til nummeret på denne PR-en (ved endringer i arkivinnholdet)
 - [ ] `pnpm typecheck`, `pnpm lint` og `pnpm test` er grønne (ved kodeendringer)
 - [ ] Endringen er sett i nettleseren (ved endringer i `apps/web`)
 

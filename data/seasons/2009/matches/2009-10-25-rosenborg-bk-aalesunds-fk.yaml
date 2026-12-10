@@ -32,6 +32,36 @@ events:
     type: goal
     team: home
     player: Rade Prica
+  - minute: 65
+    type: substitution
+    team: home
+    player: Roar Strand
+    playerOff: Trond Olsen
+  - minute: 78
+    type: substitution
+    team: home
+    player: Mushaga Bakenga
+    playerOff: Abdou Razack Traore
+  - minute: 89
+    type: substitution
+    team: home
+    player: Michael Karlsen
+    playerOff: Per Ciljan Skjelbred
+  - minute: 74
+    type: substitution
+    team: away
+    player: Peter Kopteff
+    playerOff: Glenn Roberts
+  - minute: 78
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Amund Skiri
+  - minute: 87
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Johan Arneng
 lineups:
   home:
     formation: 4-2-3-1
@@ -104,6 +134,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-10-26, side 33, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: espn
+    url: https://www.espn.co.uk/football/match/_/gameId/279619/aalesund-rosenborg
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

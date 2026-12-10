@@ -1,0 +1,162 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1962.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Kampene er åtte av dem medlemsbladet 1965 har uten dato: privatkampene mot Brattvåg, Spjelkavik,
+# Rollon, Aksla og Herd i mars og april, NM-kampene mot Måløy og Freidig i juni og danske
+# KFUM Randers i august. Den niende, Mjøndalen 29. april, har annonse og forhåndsomtale, men
+# ikke referat, og har derfor ingen lesing.
+#
+# Referatene fra 1962 har ingen faktaboks. Resultat, målscorere og dommer står i løpende tekst.
+# Et mål «ett kvarter før slutt» føres som minutt 75, «sju minutter før full tid» som 83,
+# «tre min. før slutt» som 87 og «fem minutter før pause» som 40. Der referatet nevner
+# målscorerne uten rekkefølge eller minutter, står målene her uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1962.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1962-03-31-brattvag-aalesunds-fk
+    issueId: "61632919c4b15a192674d18ce33cc4fa"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620402_80_78_1
+    issued: 1962-04-02
+    page: 6
+    printed: { home: 0, away: 4 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen målscorere.
+    note: >-
+      Privatkamp på Brattvågbanen, som arkivet ikke har som bane. Kampen gikk over tre omganger
+      på en halvtime, og ÅFK byttet ti spillere før den siste.
+  - matchId: 1962-04-07-spjelkavik-aalesunds-fk
+    issueId: "b59c614fe99d685b44aef80141a92079"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620409_80_84_1
+    issued: 1962-04-09
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { type: goal, team: home, player: Ola Haugen }
+      - { type: goal, team: away, player: Arnfinn Gjerde }
+    note: >-
+      Privatkamp. Haugen ga Spjelkavik ledelsen, og Gjerde utliknet før pause. ÅFK fikk et
+      straffespark i 1. omgang som ikke ga mål; skytteren er ikke nevnt. Banen er ikke nevnt.
+  - matchId: 1962-04-13-aalesunds-fk-rollon
+    issueId: "0bee04af62f16fcc08fbbbca5e6bc2ca"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620414_80_89_1
+    issued: 1962-04-14
+    page: 13
+    printed: { home: 4, away: 1 }
+    venue: Nørvebana
+    attendanceApprox: 500
+    referee: Trygve Olsen
+    events:
+      - { type: goal, team: away, player: Arne Olsen }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home, player: Finsnes }
+    eventsWithheld: >-
+      Referatet navngir bare første og siste mål, Rollons Arne Olsen og Finsnes. De tre ÅFK-målene
+      imellom har ingen scorer.
+    note: >-
+      Privatkamp. Referatet anslår tilskuerne til i underkant av 500. Annonsen 12.4 s. 10 fører
+      kampen som Rollon–Aa.F.K.
+  - matchId: 1962-04-17-aalesunds-fk-aksla
+    issueId: "e61ec7e2cf3543ca7dd12ef0d6613226"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620418_80_92_1
+    issued: 1962-04-18
+    page: 6
+    printed: { home: 8, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    referee: Hans Ole Sødergren
+    events:
+      - { type: own_goal, team: home }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Steinar Nedregård }
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Rutgersen }
+      - { type: goal, team: home, player: With }
+      - { type: goal, team: home, player: Kjell Iversen }
+    note: >-
+      Privatkamp. Referatet gir rekkefølgen på målene, men ingen minutter. Det første var selvmål
+      av en Aksla-spiller som ikke er navngitt. Dagen står i spalta 17.4 s. 3 og banen i annonsen
+      s. 7.
+  - matchId: 1962-04-25-aalesunds-fk-herd
+    issueId: "f988983e8b02bb530e5ace18d30a4011"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620426_80_96_1
+    issued: 1962-04-26
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Kjell Berentzen
+    refereeClub: ÅFK
+    events:
+      - { minute: 83, type: goal, team: home, player: Arne Finsnes }
+    note: >-
+      Privatkamp. Kampens eneste mål kom sju minutter før full tid. Banen står i spalta 24.4 s. 7.
+  - matchId: 1962-06-08-aalesunds-fk-maloy-il
+    issueId: "fcc2847a418249e097a162c5a1308fcc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620609_80_131_1
+    issued: 1962-06-09
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nørvebana
+    referee: Henningsen
+    refereeClub: Guard
+    events:
+      - { minute: 75, type: goal, team: home, player: Svein Rødland }
+      - { type: goal, team: away, player: Bjørn Mykdebust }
+      - { minute: 87, type: goal, team: home, player: Finsnes }
+    note: >-
+      NM 1. runde, flyttet fra Aksla til grusbanen på Nørve. Måløys utlikning kom mellom 75. og
+      87. minutt. ÅFK fikk et straffespark i 1. omgang som keeperen reddet; skytteren er ikke
+      nevnt.
+  - matchId: 1962-06-24-freidig-aalesunds-fk
+    issueId: "4c05fcb9f7b06b45dd1a4d407a88bea4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620625_80_143_1
+    issued: 1962-06-25
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Lerkendal
+    attendance: 700
+    events:
+      - { minute: 25, type: goal, team: away, player: Nedregård }
+      - { minute: 40, type: goal, team: home, player: Atle Ødegård }
+      - { minute: 75, type: goal, team: away, player: Arnfinn Gjerde }
+    note: >-
+      NM 2. runde. Freidig utliknet fem minutter før pause, og Gjerde avgjorde et kvarter før full
+      tid. Dommeren er ikke nevnt.
+  - matchId: 1962-08-06-aalesunds-fk-kfum-randers
+    issueId: "51686921650b60342ca4762f4eae27b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620807_80_180_1
+    issued: 1962-08-07
+    page: 6
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Steinar Nedregård }
+      - { type: goal, team: home, player: John Johnsen }
+      - { type: goal, team: home, player: Sperre }
+      - { type: goal, team: home, player: Sperre }
+      - { type: goal, team: home, player: Einar With }
+      - { type: goal, team: home, player: Luthentun }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+    eventsWithheld: Referatet lister målscorerne uten rekkefølge og minutter.
+    note: Privatkamp mot danske KFUM fra Randers.

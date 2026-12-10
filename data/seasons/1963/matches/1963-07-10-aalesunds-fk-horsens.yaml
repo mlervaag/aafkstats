@@ -1,0 +1,74 @@
+id: 1963-07-10-aalesunds-fk-horsens
+date: 1963-07-10
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 3
+away:
+  clubId: horsens
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Olaf Bigset
+events:
+  - type: goal
+    team: away
+    player: Kaj Rasmussen
+  - type: goal
+    team: home
+    player: Svein Rødland
+  - type: goal
+    team: home
+    player: Arnfinn Gjerde
+  - type: goal
+    team: home
+    player: Kjell Iversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c8d225c13d1cf216d1ee7b4f23f6fd77?page=5
+    date: 1963-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8d225c13d1cf216d1ee7b4f23f6fd77?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 11.7.1963 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at det danske 2. divisjonslaget Horsens tapte 1–3 for ÅFK på Aksla «i går», 10. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8d225c13d1cf216d1ee7b4f23f6fd77?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-07-11, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Horsens, Danmark, 3—1» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

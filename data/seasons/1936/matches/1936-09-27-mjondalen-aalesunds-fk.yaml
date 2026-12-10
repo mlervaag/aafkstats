@@ -16,10 +16,18 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Kr. Hansen
+events:
+  - minute: 85
+    type: goal
+    team: home
+    player: Kåre Wahl
 externalReports:
   - publisher: Romsdalsposten
     url: https://www.nb.no/items/8dc7a8521ec360a822cec386767fd104?page=1
+    date: 1936-09-28
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5272b6028187015d028b2d573affab7a?page=5
     date: 1936-09-28
 providers:
   - providerId: rsssf
@@ -46,6 +54,14 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1936-09-28, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5272b6028187015d028b2d573affab7a?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1936-09-28, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19360926-731d362d9330ca61c2132bccd407c878
     page: "4"

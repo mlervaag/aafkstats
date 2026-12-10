@@ -9,6 +9,8 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
+| 1936–1947 | Sunnmørsposten | 26 av 39 | Bare kamper som manglet felt. Ni er ikke funnet i avisa, AaFK–Drafn 1947 var mot Drammens Ballklubb en annen dag, to ga ikke noe nytt, og KFK–AaFK 1945 (bare banen mangler) er ikke lest. Se avvikene under 1936–1947 |
+| 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
 | 1983 | Sunnmørsposten | 24 av 24 | |
@@ -174,6 +176,77 @@ Målminutter som skiller med ett minutt: `2001-08-12` Mandalskameratene (flere m
 `2007-04-15` Sandefjord (alle tre), `2007-05-16` Strømsgodset, `2007-05-28` Viking (Soma 80 eller 81,
 Pimpong 81 eller 83), `2007-09-02` Lyn (tre mål) og `2007-09-30` Tromsø (tre mål). Slike
 forskjeller er vanlige mellom kilder. De bør bare rettes når en tredje kilde avgjør.
+
+### 1936–1947
+
+Lesingen fylte bare tomme felt. Disse kampene ble ikke funnet i utgaven som skulle ha
+referatet, og flere av dem kan være feil ført fra medlemsbladet eller OCR-køen. De må
+vurderes mot de andre kildene før noe endres:
+
+- `1938-05-22-aalesunds-fk-hodd`: SMP 23.5.1938 har ingen slik kamp. Hødd spilte
+  NM-kvalifisering mot Langevåg i Ulsteinvik samme søndag.
+- `1938-06-06-fk-sykkylven-aalesunds-fk`: SMP 7.6.1938 har bare Træff–AaFK 1–3 i Molde den dagen.
+- `1945-07-13-aalesunds-fk-rollon`: SMP 14.7.1945 har bare B-turneringen.
+- `1945-08-05-traeff-aalesunds-fk`: SMP 7.8.1945 s. 3 melder at 1. runde i NM spilles søndagen etter.
+- `1945-09-22-aalesunds-fk-rollon`: SMP 24.9.1945 har bare AaFK–Volda 3–1 den lørdagen.
+- `1945-09-30-spjelkavik-aalesunds-fk`: SMP 1.10.1945 s. 2 har bare oldboyskampen AFK–Spjelkavik 5–0.
+- `1947-07-07-aalesunds-fk-drafn`: SMP 27.6.1947 s. 4 har «Ålesund vant 3–2 over Drammens
+  Ballkl.» på Nørve 26. juni, dommer Hans Peter Dalen, Rollon. Medlemsbladet trykte «ÅFK—Dr.
+  Ballklubb 3—2», og det ble koblet til Drafn. Motstander og dato ser begge feil ut.
+- `1947-08-24-aalesunds-fk-molde-fk`: SMP 25.8.1947 s. 2 har ingen slik kamp. Tabellen i SMP
+  26.8 s. 4 gir ÅFK to kamper (én seier, én uavgjort, 6–4) etter søndagen, og uavgjort var 1–1
+  mot Nordlandet samme dag.
+- `1947-09-21-kfk-aalesunds-fk`: SMP 22.9.1947 s. 3 har K.F.K.–Molde F.K. i Molde, og tabellen
+  der gir ÅFK ett tap, mot Clausenengen 7. september. ÅFK spilte A-klassekampen mot Rollon
+  (3–1 på Nørve) samme dag. Kampen ser ut til å være feillest.
+- `1947-10-26-aalesunds-fk-frigg`: SMP 27.10.1947 har seriekampen Mjøndalen–Frigg samme
+  søndag og intet referat fra Ålesund.
+
+Datoer der avisa sier noe annet enn kampfila. Datoene er ikke endret, og lesingene har det i notatet:
+
+- `1945-10-20-aalesunds-fk-kfk` og `1946-09-07-aksla-aalesunds-fk`: mandagsavisa sier «i går»,
+  altså søndag 21. oktober og 8. september.
+- `1947-06-15-aalesunds-fk-rollon`: pokalkampen ble spilt tirsdag 10. juni («i går kveld» i
+  SMP 11.6, «tirsdag» i ukeoversikten 17.6).
+
+KFK–AaFK 2–2 i Kristiansund 16. juni 1946 (SMP 17.6.1946 s. 2) finnes ikke i arkivet. Kampen
+er ikke opprettet.
+
+### 1980
+
+Arkivet hadde én seriekamp fra 3. divisjon avdeling E 1980, CFK–AaFK 8. juni, datert fra
+Tidens Krav. De 21 andre er nå opprettet fra Sunnmørsposten, og resultatene er de samme som i
+spaltene i Tidens Krav. Datoen står med dagordet fra referatet i 17 av dem. I tre står dagen
+ellers i samme utgave: på forsiden (AaFK–Sandane 15. mai), i bildeteksten ved referatet
+(Ranheim–AaFK 10. mai) og i omtalen av runden på samme side (AaFK–Sverre 5. oktober).
+Referatet fra Henning–AaFK oppgir datoen, 7. september. De 21 kampene og CFK–AaFK gir 11-6-5
+og 44–28, som sluttabellen. Ingen kamp er holdt tilbake.
+
+Få referater har faktaboks, og ingen gir laguttak. Innbytterne står derfor bare i lesingens
+`note`. Kortene står uten minutt og er bare i lesefila, og det samme gjelder utvisningen av
+AaFK-trener Eriksen mot Neset 18. mai. Stan Williams' brente straffe mot Skarbøvik 27. april
+står med minutt i kampfila.
+
+- Fire kamper har mål uten minutt: Ranheim–AaFK 10. mai (begge), AaFK–Sandane 15. mai (fire
+  av fem), Neset–AaFK 18. mai (to av tre) og AaFK–Sverre 5. oktober (Holands 1–1). Målene
+  står i den rekkefølgen referatet gir dem.
+- Fem referater teller minuttene fra pause, og 45 er lagt til: AaFK–Sandane 15. mai,
+  AaFK–Ranheim 16. august, Henning–AaFK 7. september, AaFK–Sverre 5. oktober og
+  Ørsta–AaFK 12. oktober.
+- To sjølmål står uten navn: Neset–AaFK 18. mai (en Neset-back) og AaFK–CFK 20. september.
+- `1980-09-13-bergsoy-aalesunds-fk`: siste mål står som «91 min.» og er ført slik.
+- 13 kamper har bare omtrentlige tilskuertall, og de er ikke ført. Blink–AaFK 10. august
+  står med «7–800».
+- Bortebanene Ranheim stadion, Vinnatrøa stadion (Neset), Elberg (Sverre), Sandane stadion
+  og Bergsøy stadion finnes ikke i arkivet. De står i lesingen og er ikke ført i kampfila. AaFK–Ranheim 16. august, Henning–AaFK og Ørsta–AaFK har ingen bane i
+  referatet.
+- Henning–AaFK og Bergsøy–AaFK har ingen dommer i referatet.
+- Navn: dommer Thorbjørn Aas fra Brage er trykt Torbjørn 10. august, og begge står som
+  trykt. Dommeren mot Sverre 5. oktober står bare som Aspehaug, Frei, og fornavnene er fra
+  boksen 14. juni. Åsmund Godø står uten klubb 27. april og med Valder 1. juni og
+  12. oktober. «Kallen» Johannessen står med kallenavnet. Den innbyttede guttespilleren
+  «Erik Foss» 5. oktober kan være Erik Fosse, som står i arkivet fra 1983, men er ført som
+  trykt.
 
 ### 1981
 
@@ -629,6 +702,41 @@ kl. 15.00. Avsparket er ført i kampfila.
   Lien» i Sunndal–AaFK 3. juli. Arkivet skriver Lien i 2000 og 2003. Magne Tøsses klubb er
   trykt «Stordal IL» i AaFK–Ørsta og er ført som Stordal, som i de tre andre boksene.
 
+#### Laguttak fra andre aviser
+
+Sunnmørsposten trykte ikke laguttak i 1994. Alle utgavene med AaFK-kamper er gått gjennom
+på nytt. Der navn står samlet, er det «Stjerner AaFK» i faktaboksen eller referatteksten.
+Stjernene er en vurdering og føres ikke. Lagene er derfor lest i andre aviser:
+
+- Adresseavisen trykker begge lagene under «Lagene» for kampene mot lag fra Trøndelag og
+  Sunndal, til sammen 12 kamper. Innbytteren står i parentes etter spilleren han erstattet,
+  og «75. min.» er minuttet for byttet. Tallet etter navnene og etter dommerens klubb er en
+  karakter, og «Dagens Ivers» og «Karakteristikk» er vurderinger. Ingen av dem føres.
+- Lokalavisene trykker laget til sin egen klubb: Firda (Florø, og AaFKs lag 24. april),
+  Møre (Volda), Møre-Nytt (Ørsta), Trønderbladet (Melhus), Avisa Trondheim (Byåsen 7. mai),
+  Aura Avis og Driva (Sunndal), Vikebladet Vestposten (Hødd i NM) og Tidens Krav
+  (Clausenengen 17. juli).
+- AaFKs lag står nå i 13 av 24 kamper og motstanderens i 20. Ingen av lagene er funnet for
+  AaFK–Clausenengen 1. mai, Brattvåg–AaFK i NM 4. mai og de to kampene mot Langevåg.
+  Adresseavisen har bare resultatet fra CFK-kampen.
+
+Avvik mellom Adresseavisen og arkivet. Ingen av dem er rettet:
+
+- Tilskuere: Sunndal–AaFK 3. juli 119 mot 200 fra Aura Avis, og Orkdal–AaFK 27. august 360
+  mot 150. Begge står som konflikter i kampfila. AaFK–Orkdal 29. mai («ca. 450» mot 570) og
+  Melhus–AaFK 4. juni («ca. 200» mot 100, Trønderbladet 140) står bare i lesingens `note`.
+- `1994-09-10-kolstad-fotball-aalesunds-fk`: Adresseavisen gir 3–4 til Kai Grindskar i
+  72. minutt, mens arkivet har Cato Sundberg i 73. fra Sunnmørsposten. Målrekka står som
+  konflikt.
+- Minuttene avviker med ett til fem minutter i ti kamper, mest for Klausens mål mot Kolstad
+  12. juni (45 mot 41) og mot Orkdal 27. august (32 mot 37). Arkivet beholder Sunnmørspostens
+  minutter.
+- Trykte former som ikke er ført: dommer «Arild Ødegaard» mot Ødegård i AaFK–RBK 2
+  17. september, og «Bård Ove Øyen» mot Øien i AaFK–Melhus 4. september.
+- Motstandernes navn står slik avisa trykker dem i hver kamp, så samme spiller kan ha to
+  former, som «Ketil Eggan» og «Kjetil Eggan» i Byåsen eller «Kai Erik Grindskar» og «Kai
+  Grindskar» i Kolstad.
+
 ### 1995
 
 Alle 25 kampene i 1. divisjon og NM er lest. Boksen heter «fakta» og gir resultat med pause,
@@ -770,11 +878,11 @@ poeng. Kvalifiseringen endte 3–1 hjemme og 1–4 etter ekstraomganger borte, 4
 Tromsdalen rykket opp, slik sesongfila sier.
 
 - `1999-05-05-hodd-aalesunds-fk` (NM): boksen har «2–0 EEO (0–0 ord. tid)», uten pause. Arkivet
-  har resultatet 2–0 og ekstraomgangene 0–0. Etter regelen fra 1990 skal resultatet være 0–0 og
-  ekstraomgangene 2–0. Fila er ikke rettet. Referatet står på side 28, mens arkivets lenke viser
+  hadde resultatet 2–0 og ekstraomgangene 0–0. Rettet til 0–0 og ekstraomgangene 2–0 med
+  unntakene fra #422. Referatet står på side 28, mens arkivets lenke viser
   til side 27.
 - `1999-10-10-tromsdalen-aalesunds-fk`: boksen har «4–1 e.e.o., 3–1 ordinær tid». Arkivet har
-  4–1 uten ekstraomganger, og skulle hatt 3–1 og ekstraomgangene 1–0. Fila er ikke rettet. Banen
+  hadde 4–1 uten ekstraomganger. Rettet til 3–1 og ekstraomgangene 1–0 med unntaket fra #422. Banen
   «Tromsdalen kunstgress» er ikke ført, fordi kampfila sier at banen er utelatt med vilje, mens
   `tuil-arena.yaml` sier at banen het Tromsdalen kunstgress til april 2010. Det må avgjøres før
   kampen får bane. Selvmålet i 74. minutt har ikke navn.
@@ -1006,7 +1114,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 ## Gjenstår
 
-1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1981–2009 er lest. Køen i
+1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
+   1936–1947 for kampene som manglet felt. Kampene fra 1936–1947 som ikke ble funnet, står
+   under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
    [`NB_FAKSIMILE_AGENTOPPDRAG.md`](NB_FAKSIMILE_AGENTOPPDRAG.md). Søket i NB gir utgave, side

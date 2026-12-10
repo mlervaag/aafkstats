@@ -1,0 +1,63 @@
+# Lesing fra faksimilen av Aura Avis, Sunndal–AaFK 3. juli 1994.
+# Bare fakta fra faktaboksen ved kampreferatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Aura Avis trykker Sunndals lag med fulle navn.
+# Innbytteren står i parentes etter spilleren han erstattet, uten minutt. Driva samme dag
+# har også Sunndals lag, men med bare den ene innbytteren, og er ikke ført for denne kampen.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/aura-avis-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Aura Avis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Aura Avis er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved
+  lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+names:
+  # Mållista har bare etternavnet. Kortlista i samme boks har «Bjarte Skuseth, Aalesund».
+  Skuseth: Bjarte Skuseth
+readings:
+  - matchId: 1994-07-03-sunndal-aalesunds-fk
+    issueId: "40315488ee407c20752eabef35337be3"
+    urn: URN:NBN:no-nb_digavis_auraavis_null_null_19940704_48_100_1
+    issued: 1994-07-04
+    page: 12
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: Sande stadion
+    attendance: 200
+    referee: Roe Vidar Lien
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 32, type: penalty_goal, team: away, player: Skuseth }
+      - { minute: 53, type: penalty_goal, team: away, player: Skuseth }
+      - { minute: 56, type: goal, team: away, player: Ytterland }
+      - { minute: 68, type: penalty_goal, team: away, player: Ytterland }
+      - { minute: 90, stoppage: 3, printedMinute: "93", type: goal, team: away, player: Ytterland }
+      - { type: yellow_card, team: away, player: Bjarte Skuseth }
+    lineups:
+      - team: home
+        starters:
+          - Harald Johnsen
+          - Runar Sørvik
+          - Espen Bolstad
+          - Harald Ottem
+          - Eddy Monsøy
+          - Pål Innvik
+          - John Arne Hoås
+          - Rune Volden
+          - Geir Bråten
+          - Øyvind Kårvand
+          - Per Egil Reiten
+        substitutes:
+          - { player: Sigbjørn Svisdal, replaced: Espen Bolstad }
+          - { player: Roar Bersås, replaced: John Arne Hoås }
+    note: >-
+      Minuttene i målrekka og kortet skiller seg fra Sunnmørspostens, som gir gult kort til
+      Kai Birger Myrold.

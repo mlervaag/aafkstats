@@ -44,10 +44,30 @@ events:
     type: goal
     team: home
     player: Dag Petter Breivik
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Sindre Halkjelsvik
+      - Svein Åge Tømmerbakk
+      - Bjarne Austrheim
+      - Stig Osdal
+      - Jan Petter Simonnes
+      - Jetmund Vartdal
+      - Arve Halkjelsvik
+      - Rikken Grevsnes
+      - Tore Brekke Halse
+      - Frode Tømmerbakk
+      - Rolf Fiksdal
+    subs:
+      - Frode Digernes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ea9836a4952d1c487ebab09fe08119d9?page=12
     date: 1994-08-22
+  - publisher: Møre-Nytt
+    url: https://www.nb.no/items/19b69b6bbba1fd101b2be37d6d9ce9b3?page=4
+    date: 1994-08-23
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1994/Second5.html
@@ -73,6 +93,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1994-08-22, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19b69b6bbba1fd101b2be37d6d9ce9b3?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Møre-Nytt 1994-08-23, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: alfheim-stadion
 neutralVenue: false
 attendance: 4743
 referee: Kjell Alseth
@@ -92,6 +93,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-08-25, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: rsssf
+    url: http://www.rsssf.no/2008/18s
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Rundestatistikken oppgir «Alfheim stadion». Feltet var tomt fordi parseren ikke koblet banen.
 sources: []
 confidence: probable
 conflicts: []

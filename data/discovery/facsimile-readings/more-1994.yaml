@@ -1,0 +1,109 @@
+# Lesinger fra faksimilen av Møre (Volda), kampene mellom Volda og AaFK i 1994.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Møre trykker Voldas lag, i juni med bare
+# etternavn og i september med forbokstav og etternavn. Navnene føres slik de står, fordi
+# ingen utgave av Møre fra 1994 gir de fulle navnene. Innbytteren står i parentes etter
+# spilleren han erstattet. «25 min.» har ikke punktum etter tallet og kan være både minuttet
+# og tida på banen, og føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/more-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Møre
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Mållista skriver fullt navn første gang og etternavnet etter det.
+  Fiskerstrand: Arnt Vidar Fiskerstrand
+  Vattøy: Johnny Vattøy
+  Johhny Vattøy: Johnny Vattøy
+readings:
+  - matchId: 1994-06-26-aalesunds-fk-volda
+    issueId: "0f545bdd2d5c444e2b06d19213d02490"
+    urn: URN:NBN:no-nb_digavis_more_null_null_19940628_92_72_1
+    issued: 1994-06-28
+    page: 4
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 444
+    referee: Roe Vidar Lien
+    events:
+      - { minute: 21, type: goal, team: home, player: Bjarte Skuseth }
+      - { minute: 27, type: goal, team: home, player: Johhny Vattøy }
+      - { minute: 60, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { minute: 62, type: goal, team: home, player: Fiskerstrand }
+      - { minute: 72, type: goal, team: home, player: Dag Petter Breivik }
+      - { minute: 75, type: goal, team: home, player: Vattøy }
+      - { minute: 77, type: goal, team: home, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters:
+          - Holstad
+          - Vassbotn
+          - Engeseth
+          - Gjersdal
+          - Egset
+          - Sundgot
+          - Folkestad
+          - Eikrem
+          - Rotevatn
+          - Håvik
+          - Worren
+    note: >-
+      Laget til Volda er trykt med etternavn og uten innbyttere. Boksen har ikke bane.
+      Dommeren er trykt «Roe Vidar Lien», arkivet har «Roe Vidar Lie».
+  - matchId: 1994-09-24-volda-aalesunds-fk
+    issueId: "e055f29adae103e5ff5109520fb88ee7"
+    urn: URN:NBN:no-nb_digavis_more_null_null_19940927_92_108_1
+    issued: 1994-09-27
+    page: 5
+    printed: { home: 1, away: 12 }
+    halfTime: { home: 1, away: 4 }
+    attendance: 80
+    referee: Magne Tøsse
+    refereeClub: Stordal
+    events:
+      - { minute: 6, type: goal, team: home, player: V. Egset }
+      - { minute: 10, type: own_goal, team: away }
+      - { minute: 30, type: goal, team: away, player: E. Ytterland }
+      - { minute: 38, type: goal, team: away, player: D.P. Breivik }
+      - { minute: 44, type: goal, team: away, player: K. Klaussen }
+      - { minute: 49, type: goal, team: away, player: Ytterland }
+      - { minute: 54, type: goal, team: away, player: R. Sunde }
+      - { minute: 65, type: goal, team: away, player: A.V. Fiskerstrand }
+      - { minute: 66, type: goal, team: away, player: Sunde }
+      - { minute: 67, type: goal, team: away, player: Sunde }
+      - { minute: 69, type: goal, team: away, player: Ytterland }
+      - { minute: 85, type: goal, team: away, player: Klaussen }
+      - { minute: 88, type: goal, team: away }
+    eventsWithheld: Boksen gir ingen målscorer for 1-12 i 88. minutt.
+    lineups:
+      - team: home
+        starters:
+          - T. Sørheim
+          - T. Sundgot
+          - S. Gjersdal
+          - H. Nydal
+          - K. Haddal
+          - J. Folkestad
+          - V. Egset
+          - B. Christensen
+          - B. O. Vassbotn
+          - R. Rotevatn
+          - B. R. Rønnestad
+        substitutes:
+          - { player: Ø. Halkjelsvik, replaced: H. Nydal }
+          - { player: A. Driveklepp, replaced: B. R. Rønnestad }
+    note: >-
+      Boksen skriver «80 betalande» tilskodarar og har ikke bane. Byttene er trykt «25 min.»
+      og «25 min» og er ført uten minutt.

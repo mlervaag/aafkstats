@@ -1,0 +1,121 @@
+# Lesinger fra faksimilen av Firda, kampene mellom Florø og AaFK i 1994.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Firda trykker Florøs lag med fulle navn, og
+# i boksen 25. april også AaFKs. Firdaposten har lag for begge kampene, men med etternavn
+# og forbokstaver, og er derfor ikke ført.
+#
+# Innbytteren står i parentes etter spilleren han erstattet. «79. min» er minuttet for
+# byttet. «45 min» uten punktum kan være både minuttet og tida på banen, og føres uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/firda-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Firda
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Firda er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Trykt «Kristan» i mållista. AaFKs lag i samme boks har «Kristian Klausen».
+  Kristan Klausen: Kristian Klausen
+  # Arkivet fører keeperen som Sverre Engeskar.
+  Sverre Engelsskar: Sverre Engeskar
+  Jan Erik Hallkjellsvik: Jan Erik Halkjelsvik
+  Arnt Vidar Fiskarstrand: Arnt Vidar Fiskerstrand
+  Christian Buset: Christian Busæt
+readings:
+  - matchId: 1994-04-24-floro-aalesunds-fk
+    issueId: "fd6cc9570c3c2a8fbdadc4ab8d733ed8"
+    urn: URN:NBN:no-nb_digavis_firda_null_null_19940425_77_93_1
+    issued: 1994-04-25
+    page: 15
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    referee: Erik Røstad
+    refereeClub: Molde
+    events:
+      - { minute: 22, type: goal, team: away, player: Kristan Klausen }
+      - { minute: 90, stoppage: 3, printedMinute: "93", type: goal, team: home, player: Steinar Hopen }
+      - { type: yellow_card, team: home, player: Edvin Førde }
+      - { type: yellow_card, team: home, player: Kjell Gunnar Ildhusøy }
+    lineups:
+      - team: home
+        starters:
+          - Bjørn Henrik Knapstad
+          - Hans Erik Hansen
+          - Dag Rune Nygård
+          - Edvin Førde
+          - Per Øyvind Helle
+          - Arve Sunnarvik
+          - Øyvind Rotnes
+          - Terje Rognsø
+          - Steinar Hopen
+          - Kjell Gunnar Ildhusøy
+          - Bengt Solheim Olsen
+        substitutes:
+          - { player: Arne Petter Grindheim, minute: 79, replaced: Per Øyvind Helle }
+          - { player: Frode Nybø, minute: 60, replaced: Øyvind Rotnes }
+      - team: away
+        starters:
+          - Sverre Engelsskar
+          - Johnny Vattøy
+          - Jan Erik Hallkjellsvik
+          - Brian Strømsholm
+          - Rolf Solnørdal
+          - Christian Buset
+          - Jan Ove Lange
+          - Kai Birger Myrold
+          - Arnt Vidar Fiskarstrand
+          - Kristian Klausen
+          - Erling Ytterland
+        substitutes:
+          - { player: Lennart Clausen, minute: 87, replaced: Erling Ytterland }
+    note: >-
+      Boksen har verken bane eller tilskuertall. Dommeren er trykt «Erik Røstad, Molde».
+      Firdaposten samme dag har en annen dommer.
+  - matchId: 1994-07-10-aalesunds-fk-floro
+    issueId: "0aa443d950c735d8579016ccb436e7a7"
+    urn: URN:NBN:no-nb_digavis_firda_null_null_19940711_77_156_1
+    issued: 1994-07-11
+    page: 14
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Ola Aarheim
+    refereeClub: Stryn
+    events:
+      - { minute: 12, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 34, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 48, type: goal, team: home, player: Jan Ove Lange }
+      - { minute: 61, type: goal, team: away, player: Steinar Hopen }
+      - { minute: 62, type: goal, team: home, player: Brian Strømsholm }
+      - { minute: 65, type: goal, team: home, player: Erling Ytterland }
+      - { type: yellow_card, team: away, player: Dag Rune Nygård }
+    lineups:
+      - team: away
+        starters:
+          - Bjørn Henrik Knapstad
+          - Stig Strømsøy
+          - Frode Byttingsvik
+          - Jan Hallstensen
+          - Per Øyvind Helle
+          - Frode Nybø
+          - Dag Rune Nygård
+          - Terje Rognsøy
+          - Halvor Lidal
+          - Edvin Førde
+          - Steinar Hopen
+        substitutes:
+          - { player: Hans Erik Hansen, replaced: Per Øyvind Helle }
+          - { player: Frank Ove Giil, replaced: Frode Nybø }
+    note: >-
+      Byttene er trykt «45 min» og «25 min» uten punktum og er ført uten minutt. Målrekka
+      skiller seg fra Sunnmørspostens og Firdapostens i minutter og målscorere.

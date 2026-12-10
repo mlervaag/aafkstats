@@ -1,0 +1,101 @@
+# Lesinger fra faksimilen av Trønderbladet, kampene mellom Melhus og AaFK i 1994.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten trykte ikke laguttak i 1994. Trønderbladet trykker Melhus' lag med fulle
+# navn. «(Navn i 23 min.)» etter en spiller betyr at innbytteren spilte 23 minutter, og
+# føres uten minutt. «(fra 20 min.)» sier ikke hvem som gikk ut. Tallet ved hvert navn er
+# en vurdering og føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tronderbladet-1994.yaml
+contract: nb-facsimile-readings@1
+newspaper: Trønderbladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-09
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Trykt «Myrvold» i kortlista. Arkivet fører ham som Kai Birger Myrold.
+  Kai Birger Myrvold: Kai Birger Myrold
+  Arnt V. Fiskerstrand: Arnt Vidar Fiskerstrand
+readings:
+  - matchId: 1994-06-04-melhus-aalesunds-fk
+    issueId: "26f25aaa7089d21d13f0171b7497fe85"
+    urn: URN:NBN:no-nb_digavis_tronderbladetmelhus_null_null_19940607_16_85_1
+    issued: 1994-06-07
+    page: 22
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Gruva stadion
+    attendance: 140
+    referee: Jan Roger Strømsvåg
+    refereeClub: Sunndal
+    events:
+      - { minute: 13, type: goal, team: away, player: Gaute Skuseth }
+      - { minute: 87, type: goal, team: home, player: Odd Inge Olsen }
+    lineups:
+      - team: home
+        starters:
+          - Jon T. Konstad
+          - Jan M. Hokseggen
+          - Per Terje Ler
+          - Rune Langørgen
+          - Jan Tore Klausen
+          - Andreas Leer
+          - Tore Hansen
+          - Stig Enlid
+          - Odd Inge Olsen
+          - Brage Holthe
+          - Rune Dahl
+        substitutes:
+          - { player: Tom Kjeldsberg, replaced: Andreas Leer }
+          - { player: Ola Eggen, replaced: Brage Holthe }
+    note: >-
+      Målscoreren for AaFK er trykt «Gaute Skuseth». Arkivet har 100 tilskuere fra
+      Sunnmørsposten, boksen 140.
+  - matchId: 1994-09-04-aalesunds-fk-melhus
+    issueId: "c73195934339517b7b12cff827c19f4c"
+    urn: URN:NBN:no-nb_digavis_tronderbladetmelhus_null_null_19940906_16_137_1
+    issued: 1994-09-06
+    page: 19
+    printed: { home: 7, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 745
+    referee: Per Worren
+    refereeClub: Bergsløy
+    events:
+      - { minute: 16, type: goal, team: away, player: Stig Enlid }
+      - { minute: 40, type: penalty_goal, team: home, player: Ytterland }
+      - { minute: 43, type: goal, team: home, player: Arnt V. Fiskerstrand }
+      - { minute: 61, type: goal, team: home, player: Ytterland }
+      - { minute: 63, type: goal, team: home, player: Rune Sunde }
+      - { minute: 81, type: goal, team: home, player: Ytterland }
+      - { minute: 88, type: goal, team: away, player: Bård Ove Øien }
+      - { minute: 90, stoppage: 1, type: goal, team: home, player: Ytterland }
+      - { minute: 90, stoppage: 2, type: goal, team: home, player: Kristian Klausen }
+      - { type: yellow_card, team: home, player: Kai Birger Myrvold }
+      - { type: yellow_card, team: away, player: Tore Hansen }
+    lineups:
+      - team: away
+        starters:
+          - John Konstad
+          - John Hokseggen
+          - Tor Arne Bjørnbeth
+          - Jan Tore Klausen
+          - Rune Langørgen
+          - Rune Dahl
+          - Stig Enlid
+          - Tore Hansen
+          - Odd Inge Olsen
+          - Tom Kjeldsberg
+          - Jørgen Kristengård
+        substitutes:
+          - { player: Bård Ove Øien }

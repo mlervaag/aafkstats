@@ -9,6 +9,14 @@ import type { NewspaperEnrichmentStatus } from "../src/historical/newspaper-enri
 // batchen for 1980–1999. De er lest i faksimile og står med gjennomgang, men hører ikke
 // til låsen for batchen.
 const opprettetFraSunnmorsposten = new Set([
+  // 3. divisjon avdeling E 1980. CFK–AaFK 8. juni er datert fra Tidens Krav.
+  "1980-04-27-skarbovik-aalesunds-fk", "1980-05-04-aalesunds-fk-stjordals-blink", "1980-05-10-ranheim-aalesunds-fk",
+  "1980-05-15-aalesunds-fk-sandane", "1980-05-18-neset-aalesunds-fk", "1980-05-26-aalesunds-fk-henning",
+  "1980-06-01-aalesunds-fk-bergsoy", "1980-06-14-aalesunds-fk-tornado", "1980-06-22-sverre-aalesunds-fk",
+  "1980-06-29-aalesunds-fk-orsta", "1980-08-03-aalesunds-fk-skarbovik", "1980-08-10-stjordals-blink-aalesunds-fk",
+  "1980-08-16-aalesunds-fk-ranheim", "1980-08-24-sandane-aalesunds-fk", "1980-08-31-aalesunds-fk-neset",
+  "1980-09-07-henning-aalesunds-fk", "1980-09-13-bergsoy-aalesunds-fk", "1980-09-20-aalesunds-fk-clausenengen",
+  "1980-09-28-tornado-aalesunds-fk", "1980-10-05-aalesunds-fk-sverre", "1980-10-12-orsta-aalesunds-fk",
   // 3. divisjon avdeling E 1981. De fire andre seriekampene er datert fra Tidens Krav.
   "1981-05-03-bryn-aalesunds-fk", "1981-05-06-aalesunds-fk-fram-skatval", "1981-05-16-roros-aalesunds-fk",
   "1981-05-31-aalesunds-fk-stjordals-blink", "1981-06-06-brekken-aalesunds-fk", "1981-06-14-aalesunds-fk-namsos",
@@ -224,14 +232,18 @@ describe("newspaper enrichment status", () => {
     // 3. divisjon Møre 1964 i sunnmorsposten-1964.yaml ble lest etter at batchen ble kjørt, og
     // har fått sin egen gjennomgang. De hører ikke til låsen. AaFK–Braatt 14.6.1964 ble avbrutt
     // og er ute av omfanget, og AaFK–Herd 30.8.1964 ble ikke spilt og er slettet. Det samme
-    // gjelder de ti privatkampene, to NM-kampene og fire turneringskampene fra 1964 som ble lest
-    // senere. VRF–AaFK
+    // gjelder de ti privatkampene, to NM-kampene og fire turneringskampene fra 1964, og de tre
+    // treningskampene, NM-kampen og de sju privatkampene fra 1963, som ble lest senere. VRF–AaFK
     // 19.4.1964 ble ikke spilt og er slettet: 1–3 er NM-kampen 6. juni. De 49 seriekampene fra
     // 2. divisjon 1968–1971 i sunnmorsposten-1968.yaml til -1971.yaml hører heller ikke til låsen.
     const lestILesefil = new Set([
       "1963-05-19-lisleby-aalesunds-fk", "1963-05-23-aalesunds-fk-ostsiden-il", "1963-05-26-aalesunds-fk-rosenborg-bk",
       "1963-06-09-greaker-aalesunds-fk", "1963-06-16-raufoss-il-aalesunds-fk", "1963-08-25-aalesunds-fk-raufoss-il",
       "1963-09-22-aalesunds-fk-lisleby", "1963-10-06-aalesunds-fk-greaker",
+      "1963-03-30-aalesunds-fk-herd", "1963-04-07-aalesunds-fk-rollon", "1963-04-21-clausenengen-aalesunds-fk",
+      "1963-06-03-aalesunds-fk-clausenengen", "1963-04-15-stryn-aalesunds-fk", "1963-04-28-aalesunds-fk-langevag",
+      "1963-05-09-aalesunds-fk-valder", "1963-06-12-aalesunds-fk-sunnmore-juniorkretslag",
+      "1963-07-10-aalesunds-fk-horsens", "1963-07-27-os-aalesunds-fk", "1963-11-03-aalesunds-fk-herd",
       "1964-05-16-herd-aalesunds-fk", "1964-07-04-aalesunds-fk-braatt", "1964-08-16-hodd-aalesunds-fk",
       "1964-08-27-aalesunds-fk-herd", "1964-09-13-langevag-aalesunds-fk", "1964-10-04-aalesunds-fk-molde-fk",
       "1964-03-22-spjelkavik-aalesunds-fk", "1964-04-04-aalesunds-fk-spjelkavik", "1964-04-07-valder-aalesunds-fk",
@@ -299,7 +311,8 @@ describe("newspaper enrichment status", () => {
     // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
     // og 1960 som Tidens Krav daterte etterpå, de åtte som Sunnmørsposten daterte etter dem, og de ti
     // privat- og turneringskampene fra 1959, de elleve cupkampene fra 1960 og de fire privatkampene
-    // fra 1960 som Sunnmørsposten daterte deretter, står i kø; de hører ikke til låsen.
+    // fra 1960 som Sunnmørsposten daterte deretter, står i kø; de hører ikke til låsen. Det gjør heller
+    // ikke privatkampen mot Mjøndalen 1962, som Sunnmørsposten daterer uten referat.
     const datertSenere = new Set([
       "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
       "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
@@ -319,6 +332,7 @@ describe("newspaper enrichment status", () => {
       "1960-07-15-aalesunds-fk-rollon", "1960-07-20-aalesunds-fk-herd",
       "1960-04-03-langevag-aalesunds-fk", "1960-04-10-aalesunds-fk-aksla", "1960-04-24-aalesunds-fk-langevag",
       "1960-07-02-orsta-aalesunds-fk",
+      "1962-04-29-aalesunds-fk-mjondalen",
     ]);
     // De fem seriekampene fra 1961 som Sunnmørsposten daterte, ble lest gjennom lesefila
     // sunnmorsposten-1961.yaml og har fått sin egen gjennomgang. De hører heller ikke til låsen.
@@ -326,7 +340,8 @@ describe("newspaper enrichment status", () => {
     // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
     // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte, og
     // de fem fra 1957 i sunnmorsposten-1957.yaml og de sju fra 1958 i sunnmorsposten-1958.yaml.
-    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch.
+    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch. De åtte kampene fra
+    // 1962 i sunnmorsposten-1962.yaml var ikke i arkivet da batchen ble kjørt.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -340,10 +355,13 @@ describe("newspaper enrichment status", () => {
       "1958-05-15-hodd-aalesunds-fk", "1958-05-18-spjelkavik-aalesunds-fk", "1958-08-03-aalesunds-fk-hodd",
       "1958-08-17-kfk-aalesunds-fk", "1958-08-24-aalesunds-fk-langevag", "1958-08-31-aalesunds-fk-dahle",
       "1958-09-28-clausenengen-aalesunds-fk",
+      "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
+      "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
+      "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(47).fill("pending"));
+      .toEqual(Array(48).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(lestILesefil.size).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
@@ -355,6 +373,7 @@ describe("newspaper enrichment status", () => {
       matchId: string;
       canonicalLinked: boolean;
       fieldsAdded: string[];
+      reviewMethod?: string;
       evidenceIssues?: Array<{ page?: string; url?: string }>;
       page?: string;
       url?: string;
@@ -369,19 +388,24 @@ describe("newspaper enrichment status", () => {
     expect(scaled).toHaveLength(186);
     // Lesingen av Søndmørsposten 1917–1926 og Sunnmørsposten 1927–1935 lenket referater til
     // 15 kamper i batchen som ikke hadde en samtidig Smp-omtale fra før. Kampene blir i
-    // batchen, men nå med omtalen.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(161);
-    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(129);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(117);
-    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(9);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(56);
+    // batchen, men nå med omtalen. Sunnmørsposten 1936–1947, lest med innlogget tilgang, ga én
+    // kamp til omtalen og koblet to gjennomganger til kampfilene. Lesingen ga tre kamper til
+    // referat, fjernet én konfliktkandidat og flyttet fire kamper fra rest til komplett.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(162);
+    expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(131);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(8);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(54);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(117);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(117);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(108);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(78);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(112);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(74);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
-    expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(1);
+    // Bare faksimilegjennomganger legger til felt: OCR-batchen skal aldri gjøre det. De 26 lesingene
+    // av Sunnmørsposten 1936–1947 kom i tillegg til den ene som var her fra før.
+    expect(reviews.filter((entry) => entry.reviewMethod !== "facsimile" && entry.fieldsAdded.length > 0)).toHaveLength(0);
+    expect(reviews.filter((entry) => entry.fieldsAdded.length > 0)).toHaveLength(27);
     expect(scaled.find((entry) => entry.matchId === "1962-09-05-aalesunds-fk-sk-brann")).toMatchObject({
       reviewStatus: "ocr_correlated",
       conflictCandidate: false,
