@@ -1342,8 +1342,8 @@ Lest 10. desember 2026 (`sunnmorsposten-2011-europa-nm-trening.yaml`): AaFKs lag
 Europaliga-kampene mot Ferencváros og Elfsborg, med Elfsborgs lag i hjemmekampen, og i fem
 treningskamper januar–mars 2011. Tilskuere og dommer der arkivet manglet dem.
 
-- AaFK–Start, NM-semifinalen 22.9.2011: begge startellevere står i lesingen, men arkivet har
-  troppene som laguttak, så de er ikke ført inn. Det trenger en rettelse med unntak.
+- AaFK–Start, NM-semifinalen 22.9.2011: arkivet hadde troppene fra FotMob som innbyttere.
+  Begge startellevene og formasjonene fra boksen er ført, med unntak (#515) og rettelse.
 - Treningskampene 2016–2026: faktaboksene i Sunnmørsposten har ikke laguttak (sjekket 2016 og
   2017). NM 2023–2025 har ingen faktaboks.
 
