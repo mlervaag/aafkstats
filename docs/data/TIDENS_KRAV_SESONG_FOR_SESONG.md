@@ -329,7 +329,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | Dato | Kamp | Resultat | Kilde | Hvorfor |
 |---|---|---|---|---|
 | 1948-10-03 | AaFK–KFK | 1–1 | TK 4.10.1948 s. 1 og 6 | bare tipperaden og resultatspalten; arkivet har KFK–AaFK 1–1 22.8 (se «Høsten 1948») |
-| 1958-09-06/07 | Volda–AaFK | 2–2 | TK 8.9.1958 s. 6 | bare spalten (Ålesund først); referatet i SMP 8.9.1958 s. 2 sier Volda stadion, men har ingen dag, og forhåndsomtalen i SMP 5.9 sier bare «i helgen». 1965-bladet sier bortekamp |
 | 1971-05-01/02 | Molde–AaFK | 0–1 | ikke funnet i TK | TK 3.5.1971 finnes ikke hos NB. SMP 1.5 og 3.5.1971 finnes heller ikke, og SMP 4.5 s. 6 har bare et leserinnlegg om kampen, uten dag. Arbeiderbladet, Nationen og Romerikes Blad 3.5 har bare resultatspalter |
 | 1977-04-30/05-01 | Skarbøvik–AaFK | 2–1 | TK 2.5.1977 s. 9 | bare resultatspalten; medlemsbladet 1977 har kampen, men påstanden er koblet til høstkampen (se «1977») |
 | 1977-05-07/08 | AaFK–Bud | 3–0 | TK 10.5.1977 s. 14 | bare resultatspalten i tirsdagsavisa; påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
@@ -436,6 +435,7 @@ Nasjonalbiblioteket.
 | 1958-08-17 | KFK–AaFK | 0–0 | «på Gressbanen i Kristiansund i går» | SMP 18.8.1958 s. 2 | #406 |
 | 1958-08-24 | AaFK–Langevåg | 3–0 | «på Aksla Stadion i går» | SMP 25.8.1958 s. 2 | #406 |
 | 1958-08-31 | AaFK–Dahle | 2–1 | «Søndag 31. august kl. 16,15» | SMP lørdag 30.8.1958 s. 3, annonsen; referatet SMP 1.9.1958 s. 2 | #406 |
+| 1958-09-07 | Volda–AaFK | 2–2 | «i går» | Sunnmøre Arbeideravis 8.9.1958 s. 4; referatet SMP 8.9.1958 s. 2 | #467 |
 | 1958-09-28 | CFK–AaFK | 1–2 | «i Kristiansund i går» | SMP 29.9.1958 s. 2 | #406 |
 | 1961-04-28 | AaFK–Herd | 3–2 | «i kveldens kamp» | SMP fredag 28.4.1961 s. 7; referatet SMP 29.4.1961 s. 6 | #383 |
 | 1961-05-07 | KFK–AaFK | 3–4 | «i går» | SMP 8.5.1961 s. 6 | #383 |
@@ -651,14 +651,16 @@ Nasjonalbiblioteket.
   dag og ingen målscorere. Annonsen i SMP lørdag 30.8 sier søndag 31. august
   kl. 16.15 på Aksla stadion. Community-saken om raden «Dahle 2–1» i
   1965-bladet er tatt ut av køen.
-- **Volda-kampen er fortsatt holdt tilbake, men som Volda–AaFK.** Referatet i
-  SMP 8.9.1958 s. 2 sier at kampen ble spilt på Volda stadion, og kaller ÅFK
-  gjestene. Det har ingen dag. Målene står i notatet til raden: Volda scoret
-  ved senterløper Iversen etter 27 minutter og Kjell Hove etter 37, og Arne
-  Finsnes utlignet for ÅFK fem minutter før pause og tolv minutter etter.
-- **1958/59 går opp når Volda-kampen kommer med.** Høsten 1958 og våren 1959
-  står nå med 13 kamper, 7–4–2 og 20–18. Sluttabellen (7–5–2, 22–20) mangler
-  nøyaktig én 2–2-kamp.
+- **Volda–AaFK 2–2 ble spilt søndag 7.9.1958.** Referatet i SMP 8.9.1958 s. 2
+  sier at kampen ble spilt på Volda stadion, og kaller ÅFK gjestene, men har
+  ingen dag. Sunnmøre Arbeideravis har et eget referat i mandagsutgaven
+  8.9.1958 s. 4 og sier «i går». Volda scoret ved senterløper Iversen etter 27
+  minutter og Kjell Hove etter 37, og Arne Finsnes utlignet for ÅFK fem
+  minutter før pause og tolv minutter etter. Sunnmøre Arbeideravis har femten
+  minutter på 2–2, så det målet står uten minutt. Avisa sier også at ÅFK la
+  ned protest fordi Hove ikke var spilleberettiget for Volda.
+- **1958/59 går opp.** Med Volda-kampen står høsten 1958 og våren 1959 med 14
+  kamper, 7–5–2 og 22–20, som sluttabellen.
 - **Målscorerne for 1958 er ført i lesefila**
   [sunnmorsposten-1958.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1958.yaml).
   Fem av kampene har dem i kampfila, alle med mål uten minutt. KFK–AaFK endte
