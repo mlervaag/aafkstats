@@ -17,7 +17,30 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Hans Sødergren
-events: []
+events:
+  - type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - type: goal
+    team: home
+    player: Odd Svein Kalvø
+  - type: goal
+    team: home
+    player: Karsten Nedregård
+  - type: goal
+    team: home
+  - type: goal
+    team: away
+    player: Oddmund Gjærde
+  - type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - type: goal
+    team: home
+    player: Mindor Sunde
+  - type: goal
+    team: home
+    player: Asbjørn Ystenes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ab6e6e6acca9d6cbf61e7aa8e215a695?page=7
@@ -45,6 +68,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1956-06-19, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab6e6e6acca9d6cbf61e7aa8e215a695?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten tirsdag 19.6.1956 s. 8 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Etter de første 5 minuttene kom tre AaFK-mål på 10 minutter, ved Asbjørn Ystenes, Odd Svein Kalvø og Karsten Nedregård, og et fjerde (uten navn) før pause. I 2. omgang reduserte Oddmund Gjærde for Rollon, Asbjørn Ystenes økte til 5–1 etter forarbeid av Nedregård, og de to siste målene kom ved Mindor Sunde og Asbjørn Ystenes.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

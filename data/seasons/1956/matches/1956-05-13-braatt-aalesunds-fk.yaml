@@ -15,7 +15,14 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Sverre Strømsheim
+  - minute: 70
+    type: goal
+    team: home
+    player: Erling Rodim
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/229bf18755022959aa7e4cbdce889d30?page=1
@@ -26,6 +33,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/229bf18755022959aa7e4cbdce889d30?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 14.5.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Ytre venstre Sverre Strømsheim ga AaFK ledelsen i 1. omgang, og Braatts senterløper Erling Rodim utlignet etter 25 minutter av 2. omgang (ført som 70.).
 confidence: confirmed
 conflicts: []
 tags: []
