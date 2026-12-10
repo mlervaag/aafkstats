@@ -18,6 +18,45 @@
 # en dør som står åpen.
 exceptions:
   - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1963-400c
+    path: seasons/year=1963/results/claimId=srcclaim-139f18d00a8730ae80244ee0a6772043/matchId
+    change: mutate
+    reason: >
+      Påstanden «Rosenborg borte, 0–2 sett fra AaFK» (s. 48) er vårkampen på Aksla 26. mai 1963,
+      som Sunnmørsposten 27.5.1963 fører 0–2. Sesongoversikten fører den blant vårens seriekamper,
+      og høstrekken på samme side slutter 8. september, før kampen i Trondheim 13. oktober. #348
+      fjernet koblingen til høstkampen fordi vårkampen ikke var i arkivet, og #407 førte vårkampen.
+      Mot main er det en ny kobling. Innhøstingsmanifestene som ble høstet før #348, ser den som
+      endret fra 13. oktober til 26. mai, og unntaket dekker det spennet.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1963-400c
+    path: seasons/year=1963/results/claimId=srcclaim-139f18d00a8730ae80244ee0a6772043/date
+    change: remove
+    reason: >
+      Datoen 13. oktober 1963 kom fra terminlisten s. 35 («13. okt. Rosenborg—AFK») og gjelder
+      høstkampen i Trondheim. Sesongoversikten s. 48 trykker ingen dato, og 0–2 er vårkampen 26. mai.
+      Påstanden står uten dato, og koblingen til vårkampen gir dagen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "35"
+  - entity: match
+    id: 1963-10-13-rosenborg-bk-aalesunds-fk
+    path: sources/medlemsblad-for-aalesunds-fotb-1963-400c:48
+    change: remove
+    reason: >
+      Sesongoversikten i medlemsbladet 1963 s. 48 omtaler ikke kampen i Trondheim 13. oktober:
+      høstrekken slutter 8. september, og 0–2 mot Rosenborg er vårkampen på Aksla. Kilden flyttes
+      til 1963-05-26-aalesunds-fk-rosenborg-bk. Terminlisten s. 35 og medlemsbladet 1965 s. 16 står
+      fortsatt som kilder for høstkampen.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "48"
+  - entity: source_result
     id: medlemsblad-for-aalesunds-fotb-1958-5725
     path: seasons/year=1958/results/srcclaim-0add28d1fae17eeaf7204d362a5b38d5
     change: remove
