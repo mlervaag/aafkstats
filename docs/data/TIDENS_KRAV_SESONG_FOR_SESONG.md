@@ -988,7 +988,8 @@ har 33–15 og 17–23, og tabellen følger dem nå. Funnene står under «Kilde
 - **Kvalifiseringen 1976.** Nessegutten–Aalesund 2–2 lørdag 23.10.1976 er
   ført med `stage: relegation_playoff`. Den første kampen, Aalesund–Nessegutten
   0–1 på Aksla, står bare i en NTB-notis uten dag i TK. Den er senere datert
-  til søndag 17.10.1976 fra SMP (se «Datert senere»).
+  til søndag 17.10.1976 fra SMP (se «Datert senere»). Raden i årsrapporten for
+  1976 er koblet til kampen, og forskningssaken om den er trukket.
 
 ## Hvorfor 1979 og 1980 ga lite
 

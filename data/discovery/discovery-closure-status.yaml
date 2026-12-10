@@ -36,8 +36,8 @@ totals:
   legacyAiReviewed: 247
   supersededReview: 109
   canonicalized: 55
-  matchedExisting: 265
-  community: 15
+  matchedExisting: 266
+  community: 14
   rejected: 48
   pendingVisualReview: 365
   requiresRevalidation: 9
@@ -45,9 +45,9 @@ totals:
   candidateExhausted: 0
   noCandidate: 5
   terminal_canonicalized: 55
-  terminal_matched_existing_canonical: 265
+  terminal_matched_existing_canonical: 266
   terminal_visually_reviewed_unresolved: 17
-  terminal_community_research: 15
+  terminal_community_research: 14
   terminal_rejected_different_event: 14
   terminal_rejected_non_senior: 3
   terminal_rejected_source_mismatch: 31
@@ -537,7 +537,6 @@ closureQueue:
     - srcclaim-d319375d8e4179697a07eeadadea96c6
     - srcclaim-63a469ed8519ea4ff07ee64b885cecc0
     - srcclaim-b227025ac3a81b92d2f85a8cf7b21bc4
-    - srcclaim-f3b6a54f71f748b4d0c07a1bf71bd6a4
   exhausted: []
   terminal:
     - srcclaim-7aad49940e6b9bd304b30686808069e6
@@ -31118,14 +31117,14 @@ entries:
       claimResolution: sibling_group_only
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1976-10-17-aalesunds-fk-nessegutten
     community:
       status: published
       caseIds:
         - nb-research-sunnmore-fotballkrets-arsrapport-1976-1976-7-sibling-resolution
-    workflowStatus: community_research
-    terminalStatus: community_research
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-9752aaa77df247831f7a57f9251c7063
     relatedSourceClaimIds: []
     sourceId: sunnmore-fotballkrets-arsrapport-1977

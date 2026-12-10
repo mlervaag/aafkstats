@@ -54,7 +54,15 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Sunnmørsposten 1976-10-18, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1976
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten (s. 12) fører Aalesund–Nessegutten 0–1 under «Kamper om å bli stående i 2. divisjon», uten dato.
 confidence: confirmed
 conflicts: []
 tags: []

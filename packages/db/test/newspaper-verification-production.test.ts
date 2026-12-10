@@ -34,9 +34,11 @@ describe("produksjonskøen for avisverifisering", () => {
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
       .toBe(archive.verificationCases.length);
     expect(newspaperCases.every((item) => item.revision.match(/^sha256:[a-f0-9]{64}$/))).toBe(true);
+    // Forskningssaken om Aalesund–Nessegutten 0–1 i 1976 er trukket: raden i årsrapporten er
+    // koblet til kvalifiseringskampen 17. oktober, som Sunnmørsposten daterer.
     const researchCases = archive.verificationCases.filter((item) => item.researchTask);
-    expect(researchCases).toHaveLength(9);
-    expect(researchCases.filter((item) => item.status === "open")).toHaveLength(9);
+    expect(researchCases).toHaveLength(8);
+    expect(researchCases.filter((item) => item.status === "open")).toHaveLength(8);
     expect(archive.verificationCases.filter((item) => !item.newspaper && !item.researchTask)).toHaveLength(31);
     const casesById = new Map(archive.verificationCases.map((item) => [item.id, item]));
     expect([
@@ -56,7 +58,7 @@ describe("produksjonskøen for avisverifisering", () => {
       expect(newspaperRows).toHaveLength(208);
       expect(publicRows).toHaveLength(18);
       expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(190);
-      expect(researchRows).toHaveLength(9);
+      expect(researchRows).toHaveLength(8);
     } finally {
       db.close();
     }

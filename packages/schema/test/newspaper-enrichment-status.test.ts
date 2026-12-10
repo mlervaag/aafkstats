@@ -106,6 +106,24 @@ const tidensKravSesongForSesong = new Set([
 // Sunnmørsposten er ikke sjekket for den nye datoen, så kampen står i kø utenfor låsen.
 const flyttetEtterTidensKrav = new Set(["1965-05-02-aalesunds-fk-herd"]);
 
+// De 34 seriekampene fra 2. divisjon 1972–1976 og den første kvalifiseringskampen i 1976 ble
+// datert fra Sunnmørsposten etter batchen for 1972–1978, og lest i sunnmorsposten-1972.yaml
+// til -1976.yaml. De har fått sin egen gjennomgang og hører ikke til låsene.
+const datert1972Til1976 = new Set([
+  "1972-06-18-stabaek-aalesunds-fk", "1972-07-30-frigg-aalesunds-fk", "1972-09-06-aalesunds-fk-raufoss-il",
+  "1972-10-08-aalesunds-fk-stabaek", "1973-04-29-bryne-aalesunds-fk", "1973-05-06-aalesunds-fk-hodd",
+  "1973-06-11-florvag-aalesunds-fk", "1973-06-17-aalesunds-fk-steinkjer", "1973-08-05-hodd-aalesunds-fk",
+  "1973-08-15-aalesunds-fk-skarbovik", "1973-08-26-aalesunds-fk-sogndal", "1973-09-15-aalesunds-fk-florvag",
+  "1973-10-07-aalesunds-fk-molde-fk", "1974-06-20-lyn-aalesunds-fk", "1974-08-11-aalesunds-fk-steinkjer",
+  "1974-09-15-hodd-aalesunds-fk", "1974-09-22-aalesunds-fk-henning", "1974-10-06-aalesunds-fk-lyn",
+  "1975-05-19-aalesunds-fk-hodd", "1975-06-22-aalesunds-fk-florvag", "1975-08-08-lyn-aalesunds-fk",
+  "1975-08-24-aalesunds-fk-steinkjer", "1975-09-11-frigg-aalesunds-fk", "1975-09-21-aalesunds-fk-sunndal",
+  "1975-10-05-aalesunds-fk-vard-haugesund", "1976-04-30-aalesunds-fk-varegg-fotball-men", "1976-05-09-stavanger-if-aalesunds-fk",
+  "1976-05-23-fram-larvik-aalesunds-fk", "1976-06-06-odds-ballklubb-aalesunds-fk", "1976-06-20-os-aalesunds-fk",
+  "1976-09-04-hodd-aalesunds-fk", "1976-09-12-aalesunds-fk-odds-ballklubb", "1976-09-19-sarpsborg-aalesunds-fk",
+  "1976-10-03-larvik-turn-aalesunds-fk", "1976-10-17-aalesunds-fk-nessegutten",
+]);
+
 describe("newspaper enrichment status", () => {
   it("partisjonerer alle 39 daterte 1979-kampene deterministisk etter piloten", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
@@ -171,7 +189,10 @@ describe("newspaper enrichment status", () => {
     const inRange = status.entries.filter((entry) => entry.season >= 1972 && entry.season <= 1978);
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))
       .toEqual(Array(39).fill("pending"));
-    const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId));
+    expect(inRange.filter((entry) => datert1972Til1976.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(datert1972Til1976.size).fill("complete"));
+    const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
+      && !datert1972Til1976.has(entry.matchId));
 
     expect([1972, 1973, 1974, 1975, 1976, 1977, 1978].map((year) => scaled.filter((entry) => entry.season === year).length))
       .toEqual([6, 4, 6, 11, 12, 7, 2]);
@@ -294,7 +315,8 @@ describe("newspaper enrichment status", () => {
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(20);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
 
-    const regression1972 = status.entries.filter((entry) => entry.season === 1972 && !tidensKravSesongForSesong.has(entry.matchId));
+    const regression1972 = status.entries.filter((entry) => entry.season === 1972
+      && !tidensKravSesongForSesong.has(entry.matchId) && !datert1972Til1976.has(entry.matchId));
     expect(regression1972).toHaveLength(6);
     expect(regression1972.filter((entry) => entry.hasSmpMention)).toHaveLength(4);
     expect(status.seasons["1979"]).toMatchObject({
