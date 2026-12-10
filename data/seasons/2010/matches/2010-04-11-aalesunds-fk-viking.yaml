@@ -36,7 +36,46 @@ events:
     type: goal
     team: away
     player: Patrik Ingelsten
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Jonatan Tollås
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Fredrik Carlsen
+      - Amund Skiri
+      - Johan Arneng
+      - Pablo Herrera
+      - Tor Hogne Aarøy
+      - Magnus Sylling Olsen
+    subs:
+      - Enar Jääger
+      - Alexander Mathisen
+      - Peter Orry Larsen
+  away:
+    formation: 4-4-2
+    starters:
+      - Rune Almenning Jarstein
+      - Christian Landu Landu
+      - Håkon Skogseid
+      - Stefan Gislason
+      - Trond Erik Bertelsen
+      - Vidar Nisja
+      - André Danielsen
+      - Valon Berisha
+      - Joakim Austnes
+      - Patrik Ingelsten
+      - Andreas Ulland Andersen
+    subs:
+      - Ole Marius Aasen
+      - Alexander Ødegaard
+      - Tommy Høiland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e740e5317f6e10026cd486ca0cad2f4e?page=31
+    date: 2010-04-12
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2010/Premier.html
@@ -61,6 +100,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e740e5317f6e10026cd486ca0cad2f4e?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2010-04-12, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -32,7 +32,45 @@ events:
     type: goal
     team: home
     player: Baye Djiby Fall
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Jan Kjell Larsen
+      - Kristoffer Paulsen Vatshaug
+      - Marcus Andreasson
+      - Vegard Forren
+      - Knut Olav Rindarøy
+      - Thomas Holm
+      - Aksel Berget Skjølsvik
+      - Magne Hoseth
+      - Mattias Moström
+      - Baye Djiby Fall
+      - Emil Johansson
+    subs:
+      - Björn Runström
+      - Magne Simonsen
+  away:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Daniel Arnefjord
+      - Ville Jalasto
+      - Jonathan Parr
+      - Fredrik Carlsen
+      - Amund Skiri
+      - Johan Arneng
+      - Alexander Mathisen
+      - Tor Hogne Aarøy
+      - Magnus Sylling Olsen
+    subs:
+      - Diego Silva
+      - Khari Stephenson
+      - Glenn Roberts
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f4dcfaf2d1be3e8880bb2a75b1358aa3?page=34
+    date: 2010-05-07
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2010/Premier.html
@@ -57,6 +95,14 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4dcfaf2d1be3e8880bb2a75b1358aa3?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2010-05-07, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
