@@ -1,0 +1,82 @@
+id: 1948-10-17-herd-aalesunds-fk
+date: 1948-10-17
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1949
+  stage: regular_season
+home:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 2
+venueId: norvebana
+neutralVenue: false
+referee: A. Heen
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Nedregård
+  - minute: 40
+    type: goal
+    team: away
+    player: Hågensen
+  - type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: away
+    player: Walderhaug
+  - type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: away
+    player: Ødegård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ed49d9cded6dcb632354a787f91f459a?page=1
+    date: 1948-10-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed49d9cded6dcb632354a787f91f459a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 18.10.1948 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mot Herd ble spilt på Nørve «i går», søndag 17. oktober, og at AaFK vant 6–0 etter 2–0 ved pause. Annonsen for kampen i Sunnmørsposten 15.10.1948 s. 3 setter Herd først, så Herd var hjemmelaget. Tidens Krav 18.10.1948 s. 6 har samme resultat, men setter Ålesund først i overskriften. Kampen hører til sesongen 1948–49. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed49d9cded6dcb632354a787f91f459a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1948-10-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1948 (s. 12) fører «ÅFK—Herd 6—0» under «1. divisjon», uten stjerne. Kampen ble spilt på Nørve i Ålesund, så bladet merker den ikke som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

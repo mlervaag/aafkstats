@@ -141,6 +141,14 @@ const datert1952Til1966 = new Set([
   "1966-09-25-clausenengen-aalesunds-fk", "1966-10-02-aalesunds-fk-andalsnes",
 ]);
 
+// Fem seriekamper fra 1948–49 og 1949–50 som Tidens Krav holdt tilbake, ble datert fra Sunnmørsposten
+// og lest i sunnmorsposten-1948.yaml og -1949.yaml. Annonsene i avisa ga hjemmelaget i byoppgjørene.
+// De har fått sin egen gjennomgang og hører ikke til låsene.
+const datert1948Til1949 = new Set([
+  "1948-08-20-aalesunds-fk-herd", "1948-10-17-herd-aalesunds-fk", "1949-05-08-aalesunds-fk-rollon",
+  "1949-08-07-aalesunds-fk-rollon", "1949-08-13-aalesunds-fk-molde-fk",
+]);
+
 describe("newspaper enrichment status", () => {
   it("partisjonerer alle 39 daterte 1979-kampene deterministisk etter piloten", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
@@ -401,7 +409,7 @@ describe("newspaper enrichment status", () => {
     // fire fra juni og juli 1961: VRF, Rollon, NM-kampen mot Langevåg og Tippecupen mot Brage. Så
     // kom privatkampene mot Aksla og Østsiden i oktober 1961, og NM-kampen mot VRF 22. mai 1961, som
     // arkivet hadde som seriekamp 30. april. Så de tre kampene i kretsens vårcup i april 1958, og de
-    // tre i Herds sommercup i juli 1958.
+    // tre i Herds sommercup i juli 1958, og tre privatkamper fra 1958 mot Molde, Måløy og Langevåg.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -416,7 +424,8 @@ describe("newspaper enrichment status", () => {
       "1958-08-17-kfk-aalesunds-fk", "1958-08-24-aalesunds-fk-langevag", "1958-08-31-aalesunds-fk-dahle",
       "1958-09-28-clausenengen-aalesunds-fk", "1958-04-15-aalesunds-fk-aksla", "1958-04-17-aalesunds-fk-rollon",
       "1958-04-19-aalesunds-fk-skarbovik", "1958-07-04-aalesunds-fk-herd", "1958-07-10-aalesunds-fk-aksla",
-      "1958-07-15-aalesunds-fk-langevag",
+      "1958-07-15-aalesunds-fk-langevag", "1958-04-27-molde-fk-aalesunds-fk", "1958-06-14-maloy-il-aalesunds-fk",
+      "1958-10-19-aalesunds-fk-langevag",
       "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
       "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
       "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",
@@ -447,9 +456,11 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(30).fill("ocr_correlated/complete"));
     expect(inRange.filter((entry) => datert1952Til1966.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(16).fill("complete"));
+    expect(inRange.filter((entry) => datert1948Til1949.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(datert1948Til1949.size).fill("complete"));
     const scaled = inRange.filter((entry) =>
       !datertSenere.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId)
-      && !datert1952Til1966.has(entry.matchId));
+      && !datert1952Til1966.has(entry.matchId) && !datert1948Til1949.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{
       matchId: string;
@@ -462,7 +473,8 @@ describe("newspaper enrichment status", () => {
     }> }).entries;
     const reviews = allReviews
       .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962)
-      .filter((entry) => !lestILesefil.has(entry.matchId) && !datert1952Til1966.has(entry.matchId));
+      .filter((entry) => !lestILesefil.has(entry.matchId) && !datert1952Til1966.has(entry.matchId)
+        && !datert1948Til1949.has(entry.matchId));
 
     // VRF–AaFK 1–2 sto i batchen som seriekamp 30.4.1961. Den er flyttet til NM 1. runde 22. mai
     // og lest i lesefila, så batchen har én kamp mindre for 1952–1962.

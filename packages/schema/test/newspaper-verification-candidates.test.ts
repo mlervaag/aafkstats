@@ -72,10 +72,11 @@ describe("generator for avisverifisering", () => {
     // og den åpne saken om Rollon 2–0 i årsrapporten 1958, som er semifinalen i vårcupen. Utkastet om
     // Herd 5–4 i medlemsbladet 1958 er trukket, fordi raden er koblet til kampen 4. juli. De åpne
     // sakene om Ørsta 1952 og Rollon 1953 er også trukket: radene er koblet til kampene som
-    // Sunnmørsposten daterer.
-    expect(generation.cases).toHaveLength(202);
+    // Sunnmørsposten daterer. Utkastet om Måløy 4–1 i 1965-bladet er trukket, fordi raden er koblet
+    // til kampen 14. juni 1958.
+    expect(generation.cases).toHaveLength(201);
     expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(13);
-    expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(189);
+    expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(188);
     for (const id of [
       "nb-avis-1946-23-e5805ff7ec",
       "nb-avis-1947-8-2baa8fe66e",
@@ -84,8 +85,8 @@ describe("generator for avisverifisering", () => {
     ]) {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
-    expect(generation.skipped).toHaveLength(92);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(46);
+    expect(generation.skipped).toHaveLength(93);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(47);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });

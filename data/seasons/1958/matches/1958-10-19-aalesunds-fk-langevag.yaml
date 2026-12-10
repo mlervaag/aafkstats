@@ -1,0 +1,83 @@
+id: 1958-10-19-aalesunds-fk-langevag
+date: 1958-10-19
+dateConfidence: exact
+kickoff: 13:00
+status: played
+competition:
+  id: treningskamp
+  season: 1958
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: langevag
+  score: 3
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: home
+    player: Tori Fladmark
+  - type: goal
+    team: away
+    player: Per Vidar Sandvik
+  - type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: away
+    player: Nils Salen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9aad61a01760157975a08300037c2023?page=1
+    date: 1958-10-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d00c6bb9ef61414ba73e4d74f476de29?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten lørdag 18.10.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp «FOTBALLKAMP ÅFK—Langevåg på Nørve søndag kl. 13». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9aad61a01760157975a08300037c2023?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 20.10.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Langevåg vant 3–1 over ÅFK «i privatkampen på Nørvebanen i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9aad61a01760157975a08300037c2023?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-10-20, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Langevåg 1—3» blant privatkampene.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

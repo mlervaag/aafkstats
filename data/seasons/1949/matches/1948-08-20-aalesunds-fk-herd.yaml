@@ -1,0 +1,79 @@
+id: 1948-08-20-aalesunds-fk-herd
+date: 1948-08-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1949
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 2
+  halfTimeScore: 1
+venueId: norvebana
+neutralVenue: false
+referee: O. Kvenset
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Aasen
+  - minute: 48
+    type: goal
+    team: away
+    player: Kvam
+  - type: goal
+    team: home
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Nedregård
+  - type: penalty_goal
+    team: home
+    player: Edvin Løvold
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0ea813630869f93082af8f0e8f7ea036?page=2
+    date: 1948-08-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ea813630869f93082af8f0e8f7ea036?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 21.8.1948 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mot Herd ble spilt på Nørve «i går kveld», fredag 20. august, og at Ålesund vant 3–2 etter 0–1 ved pause. Annonsen for kampen i Sunnmørsposten 20.8.1948 s. 3 setter AaFK først, så AaFK var hjemmelaget. Tidens Krav 21.8.1948 s. 5 har samme resultat. Kampen hører til sesongen 1948–49. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0ea813630869f93082af8f0e8f7ea036?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1948-08-21, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1948 (s. 12) fører «ÅFK—Herd 3—2» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
