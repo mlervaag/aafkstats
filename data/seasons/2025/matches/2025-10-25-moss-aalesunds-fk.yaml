@@ -19,6 +19,7 @@ away:
 venueId: mellos-stadion
 neutralVenue: false
 referee: Jan Morten Tennøy
+attendance: 1248
 events:
   - minute: 33
     type: penalty_goal
@@ -165,6 +166,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-moss-fk-aalesunds-fk/preview/3603133
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato, resultat og dommer på kampsiden stemmer med arkivet.
 sources: []
 confidence: probable
 conflicts: []

@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 referee: Mischa Huru Kellerhals
+attendance: 3226
 events:
   - minute: 8
     type: goal
@@ -181,6 +182,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-raufoss-fotball/preview/3602950
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato, resultat og dommer på kampsiden stemmer med arkivet.
 sources: []
 confidence: probable
 conflicts: []
