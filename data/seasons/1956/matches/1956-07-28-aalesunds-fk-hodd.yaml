@@ -1,0 +1,98 @@
+id: 1956-07-28-aalesunds-fk-hodd
+date: 1956-07-28
+dateConfidence: exact
+status: played
+competition:
+  id: volda-jubileumsturnering
+  season: 1956
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: hodd
+  score: 2
+  halfTimeScore: 0
+penaltyShootout:
+  home: 4
+  away: 2
+venueId: volda-stadion
+neutralVenue: true
+referee: Reidar Borch Walderhaug
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 10
+    type: goal
+    team: home
+    player: Sverre Strømsheim
+  - type: goal
+    team: away
+    player: Olav K. Saunes
+  - type: goal
+    team: away
+    player: Olav K. Saunes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a1c66990a6d6c8b08f46e9f98abaa882?page=1
+    date: 1956-07-30
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/5711bbd64d87bbce1cd90a339b192271?page=3
+    date: 1956-07-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1c66990a6d6c8b08f46e9f98abaa882?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - penaltyShootout
+    note: Lest i faksimile av Sunnmørsposten mandag 30.7.1956 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Volda TILs jubileumsturnering sier at «Lørdagens annen kamp», 28. juli, mellom ÅFK og Hødd endte 2–2, og at ÅFK vant finaleplassen etter to straffekonkurranser, 2–2 og 2–0. De står samlet som 4–2. Referatet setter Hødd først, men kampen ble spilt i Volda, så ÅFK står først som i 1965-bladet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5711bbd64d87bbce1cd90a339b192271?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 30.7.1956 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at turneringen ble spilt «på Volda Stadion i helga», og at ÅFK og Hødd spilte 2–2 før en straffekonkurranse om finaleplassen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1c66990a6d6c8b08f46e9f98abaa882?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-07-30, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5711bbd64d87bbce1cd90a339b192271?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1956-07-30, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Hødd 2—2 (ÅFK vant straffespark).» under Volda Turn- og Idr.lags jubileumsturnering.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

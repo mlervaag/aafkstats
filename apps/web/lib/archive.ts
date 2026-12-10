@@ -534,6 +534,7 @@ const regionalTournaments = new Set([
   "traeff-jubileumsturnering",
   "stranda-jubileumsturnering",
   "sykkylven-jubileumsturnering",
+  "volda-jubileumsturnering",
 ]);
 
 function competitionPriority(s: SeasonSummary): number {

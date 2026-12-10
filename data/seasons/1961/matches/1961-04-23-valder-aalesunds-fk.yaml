@@ -1,0 +1,107 @@
+id: 1961-04-23-valder-aalesunds-fk
+date: 1961-04-23
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1961
+  stage: regular_season
+  round: 1
+home:
+  clubId: valder
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: true
+events:
+  - type: goal
+    team: home
+    player: Oscar Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6030a31e914ccbff09729a691312eb10?page=6
+    date: 1961-04-24
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/15208adc45e908e3fc82ef0fba25d55f?page=4
+    date: 1961-04-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6030a31e914ccbff09729a691312eb10?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 24.4.1961 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Valder, Vigra, ÅFK og Aksla spilte om plassen i 2. runde av Sunnmørscupen «på Vigra i går», søndag 23. april, og at Valder slo ÅFKs reservelag 1–0 i sin første kamp. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/15208adc45e908e3fc82ef0fba25d55f?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 24.4.1961 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Valder vant 1–0 over ÅFK i den første kampen «på Vigra i går», og at ÅFK bare stilte med reservelaget. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6030a31e914ccbff09729a691312eb10?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-04-24, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/15208adc45e908e3fc82ef0fba25d55f?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1961-04-24, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "32"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører kampen i Sunnmørscupen på Vigra som Valder–ÅFK 1–0 og sier at ÅFK stilte reserver fordi A-laget spilte mot Molde.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Vigra* 0—1» under Sunnmørs-cupen, merket som bortekamp. Motstanderen er ikke ført herfra, se konfliktene.
+confidence: confirmed
+conflicts:
+  - field: home.clubId
+    values:
+      - value: valder
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 24.4.1961 s. 7: Valder–ÅFK 1–0."
+      - value: valder
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 24.4.1961 s. 5: Valder vant 1–0 over ÅFK."
+      - value: vigra-il
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Vigra* 0—1»."
+    resolved: true
+    chosen: valder
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat og sier Valder, som Sunnmørsposten og medlemsbladet for 1961. 1965-bladet fører Vigra, der kampen ble spilt."
+    locked: false
+tags: []
+aliases: {}
+manual: []

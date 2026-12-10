@@ -23,6 +23,9 @@
 # etter Sunnmørsposten 7.12.1961 s. 1, men den siden er en nyhetsforside uten fotball. «Det tok
 # 40 min» føres som minutt 40 og «10 min. ute i 2. omg.» som minutt 55.
 #
+# Så Sunnmørscupkampen Valder–ÅFK 1–0 på Vigra søndag 23.4. ÅFK stilte med reservelaget. Kampen
+# ble spilt over 2 × 20 minutter, så målet tre minutter ut i 2. omgang står uten minutt.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1961.yaml
 contract: nb-facsimile-readings@1
@@ -396,3 +399,16 @@ readings:
       Cupkamp på Straumgjerde, som ikke står i arkivet. Bror Johansen nikket inn 2–1 noen sekunder
       etter utlikningen og står uten minutt. ÅFK fikk et mål annullert for offside. Dommeren står bare
       med etternavn. Tilskuertallet står i overskriften. Ingen laguttak.
+  - matchId: 1961-04-23-valder-aalesunds-fk
+    issueId: "6030a31e914ccbff09729a691312eb10"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610424_79_94_1
+    issued: 1961-04-24
+    page: 7
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { type: goal, team: home, player: Oscar Holm }
+    note: >-
+      Kampene i turneringen varte 2 × 20 minutter. Valders senterløper Oscar Holm scoret tre
+      minutter ut i 2. omgang. Turneringen samlet 500 tilskuere. Banen på Vigra står ikke i arkivet.
+      Ingen dommer for kampen og ingen laguttak.
