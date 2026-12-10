@@ -104,8 +104,9 @@ describe("Avisartikler i webarkivet", () => {
     // Sunnmørsposten 1975 lenket ni, og hjemmekampen mot Lyn og bortekampen mot Vard fikk sin første.
     // NM-kampen mot Rollon i mai 1958 kom til med referatene i Sunnmørsposten og Sunnmøre
     // Arbeideravis, og privatkampen mot Eid i juni 1961 med referatet i Fjordabladet.
-    expect(articles).toHaveLength(1965);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1530);
+    // Sommercup-kampen mot Langevåg i juli 1956 kom til med referatene i de to samme avisene.
+    expect(articles).toHaveLength(1967);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1531);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

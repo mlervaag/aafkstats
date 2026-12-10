@@ -1,0 +1,102 @@
+id: 1956-07-03-aalesunds-fk-langevag
+date: 1956-07-03
+dateConfidence: exact
+kickoff: 19:30
+status: played
+competition:
+  id: sommercupen
+  season: 1956
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 5
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Johnny Walle
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8ed4fc42955619c23dd0447d6fd926e3?page=2
+    date: 1956-07-04
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/bc021723b8928110ed68132ede02a052?page=2
+    date: 1956-07-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/faa108ea8621eac355ba6a2bddecafc2?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 3.7.1956 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Sommercupen 1956 setter opp «Å.F.K.—Langevåg» på Aksla stadion «i dag, tirsdag kl. 19,30». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8ed4fc42955619c23dd0447d6fd926e3?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 4.7.1956 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Langevåg gikk videre til 2. runde i Sommercupen med 5–0 «mot AaFK på Aksla stadion i går». Avisa setter Langevåg først, men annonsen dagen før setter ÅFK først, så ÅFK står som hjemmelag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc021723b8928110ed68132ede02a052?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis onsdag 4.7.1956 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at det ble 5–0 til Langevåg «i gårsdagens kamp mot Aa.F.K. på Aksla Stadion». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8ed4fc42955619c23dd0447d6fd926e3?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-07-04, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bc021723b8928110ed68132ede02a052?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1956-07-04, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Langevåg* 1—5» mellom finalen i Sykkylven 1.7 og Wiener Sportclub 8.7, under overskriften for Sykkylvens jubileumsturnering. Resultatet er ikke ført herfra, se konfliktene.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 4.7.1956 s. 3: Langevåg vant 5–0."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 4.7.1956 s. 3: Langevåg vant 5–0."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 14: «ÅFK—Langevåg* 1—5»."
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat og er enig med Sunnmørsposten om at Langevåg vant 5–0. 50-årsoversikten i 1965 har 1–5."
+    locked: false
+tags: []
+aliases: {}
+manual: []

@@ -512,6 +512,8 @@ describe("newspaper enrichment status", () => {
       // Og NM-kampen mot Rollon 23. mai 1958 og privatkampen borte mot Eid 18. juni 1961, som
       // medlemsbladene førte med ulike resultater til en lokalavis avgjorde.
       "1958-05-23-aalesunds-fk-rollon", "1961-06-18-eid-il-aalesunds-fk",
+      // Og Sommercupens 1. runde mot Langevåg 3. juli 1956, der 1965-bladet har 1–5.
+      "1956-07-03-aalesunds-fk-langevag",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

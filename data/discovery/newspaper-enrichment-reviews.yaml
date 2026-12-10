@@ -7895,6 +7895,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1956-07-02, side 6, bekrefter FK Sykkylven–Aalesunds FK 3–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-07-03-aalesunds-fk-langevag
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 8ed4fc42955619c23dd0447d6fd926e3
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560704_74_152_1
+        url: https://www.nb.no/items/8ed4fc42955619c23dd0447d6fd926e3?page=2
+        issued: 1956-07-04
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 8ed4fc42955619c23dd0447d6fd926e3
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560704_74_152_1
+    url: https://www.nb.no/items/8ed4fc42955619c23dd0447d6fd926e3?page=2
+    issued: 1956-07-04
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1956-07-04, side 3, bekrefter Aalesunds FK–Langevåg 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1956-07-08-aalesunds-fk-wiener-sportclub
     status: ocr_correlated
     reviewMethod: facsimile
