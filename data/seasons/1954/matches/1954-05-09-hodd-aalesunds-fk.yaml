@@ -17,7 +17,17 @@ away:
 venueId: hoddvoll-stadion
 neutralVenue: false
 referee: Reidar Borch Walderhaug
-events: []
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Karsten Nedregård
+  - minute: 75
+    type: goal
+    team: away
+    player: Karsten Vadseth
+  - type: goal
+    team: home
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/dce1b373022c4d9723f8c04bd2d95972?page=5
@@ -47,6 +57,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1954-05-10, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/416dd73e1c7a3f5fe1cdea3884a0fc9a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 10.5.1954 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Indre venstre Karsten Nedregård scoret i 25. minutt, ytre høyre Karsten Vadseth økte til 2–0 «i det 30 minutt» av 2. omgang (ført som 75.), og Hødd reduserte i de siste minuttene (skytter ikke navngitt).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

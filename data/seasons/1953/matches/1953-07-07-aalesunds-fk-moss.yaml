@@ -16,7 +16,13 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    note: Skytter oppgitt som «Kossa» etter samspill mellom Aarøe og Korsnes
+  - type: goal
+    team: home
+    player: Tobben Aarøe
 externalReports:
   - publisher: Sunnmørsposten
     title: Aalesund overrasket og slo Moss 2—0
@@ -42,6 +48,12 @@ providers:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Lest i faksimile av Sunnmørsposten 1953-07-08, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b97694a34074db019578c785cee664dd?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten onsdag 8.7.1953 s. 3 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Før kvarteret var ute kombinerte Aarøe og Korsnes seg gjennom, og «Kossa» satte 1–0 (kallenavnet er ikke ført som navn). I 2. omgang headet Tobben Aarøe inn 2–0 etter corner.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
