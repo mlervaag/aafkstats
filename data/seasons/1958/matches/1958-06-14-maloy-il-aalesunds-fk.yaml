@@ -1,0 +1,57 @@
+id: 1958-06-14-maloy-il-aalesunds-fk
+date: 1958-06-14
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1958
+  stage: friendly
+home:
+  clubId: maloy-il
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/760eed98e1a801061128e35e42561639?page=5
+    date: 1958-06-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/760eed98e1a801061128e35e42561639?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 17.6.1958 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Måløy IL hadde «lørdag» besøk av ÅFK til en privatkamp på grusbanen i Måløy, og at ÅFK vant 4–1. Lørdagen før tirsdagsavisa er 14. juni. Arkivet har ikke banen, så den står bare her. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/760eed98e1a801061128e35e42561639?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-06-17, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Måløy* 4—1» blant privatkampene, med stjerne for bortekamp. Referatet i Sunnmørsposten gir motstanderen som Måløy IL.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
