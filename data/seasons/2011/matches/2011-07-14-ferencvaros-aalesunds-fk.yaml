@@ -18,6 +18,7 @@ away:
   halfTimeScore: 1
 venueId: stadion-albert-florian
 neutralVenue: false
+attendance: 8000
 referee: Marius Avram
 events:
   - minute: 27
@@ -32,7 +33,28 @@ events:
     type: goal
     team: home
     player: Liban Abdi
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Michael Barrantes
+      - Jonathan Parr
+      - Solomon Okoronkwo
+      - Kjell Rune Sellin
+    subs:
+      - Magnus Sylling Olsen
+      - Ville Jalasto
+      - Christian Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dd55b4edf6e8b9999d7632dae52f452b?page=25
+    date: 2011-07-15
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/ferencvaros-vs-aalesund/2aapwv#1030098
@@ -58,6 +80,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd55b4edf6e8b9999d7632dae52f452b?page=25
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-07-15, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
