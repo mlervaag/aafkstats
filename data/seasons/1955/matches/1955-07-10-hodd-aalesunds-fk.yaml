@@ -1,0 +1,95 @@
+id: 1955-07-10-hodd-aalesunds-fk
+date: 1955-07-10
+dateConfidence: exact
+kickoff: "15:00"
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: hodd
+  score: 4
+  halfTimeScore: 4
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: E. Wangsvik
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f94d52bed34743a9070a169a40717e23?page=1
+    date: 1955-07-11
+  - publisher: Vikebladet
+    url: https://www.nb.no/items/c1701b165a91fa7566f922add74d8a40?page=1
+    date: 1955-07-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/94db7ad313b444d54a6f8648e41c3f58?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Vikebladet torsdag 7.7.1955 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen gir «Fotballkamp på Høddvoll sundag 10. juli kl. 15», Hødd–Å.F.K., med juniorkamp etterpå mellom de samme klubbene. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f94d52bed34743a9070a169a40717e23?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 11.7.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Hødd «søndag» slo AaFK 4–1 i et privatoppgjør på Høddvoll i Ulsteinvik, og at alle målene kom i første omgang. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c1701b165a91fa7566f922add74d8a40?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Vikebladet torsdag 14.7.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Hødd vant 4–1 over Aalesund i en privatkamp på Høddvoll «sundag», at alle målene kom i første omgang, og gir dommeren. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f94d52bed34743a9070a169a40717e23?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-07-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c1701b165a91fa7566f922add74d8a40?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Vikebladet 1955-07-14, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Hødd* 1—4» blant privatkampene, med stjerne for bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

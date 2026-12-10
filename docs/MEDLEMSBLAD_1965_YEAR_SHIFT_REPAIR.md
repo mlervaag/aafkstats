@@ -67,6 +67,12 @@ En ekte avisartikkel funnet i en 1955-avis beviser at det fant sted en reell kam
 9. `1955-10-09-aalesunds-fk-kfk` (AaFK – KFK 2–3, Sunnmørsposten 1955-10-10 s. 2)
 10. `1955-11-06-hodd-aalesunds-fk` (Hødd – AaFK 1–2, Sunnmørsposten 1955-11-07 s. 2)
 
+> **Senere rettelse (2026-12-10):** Nr. 5 var ikke en A-lagskamp. Faksimilen av Sunnmørsposten
+> 1955-07-12 s. 3 viser at ÅFK–Hødd 3–1 var juniorkampen i Ulsteinvik søndag 10. juli. Kampfila er
+> slettet etter et unntak i `data/preservation-exceptions-archive.yaml`. A-lagskampen samme dag,
+> Hødd–ÅFK 4–1 på Høddvoll, er ført som `1955-07-10-hodd-aalesunds-fk` og koblet til 1965-bladets
+> linje «ÅFK—Hødd* 1—4» for 1955.
+
 ### Aksjoner utført:
 - **I kildedata (`data/source-results/`):** De 10 feilaktige `matchId`-koblingene på de nå 1954-plasserte radene er fjernet (`KEEP_MATCH_REMOVE_SOURCE_LINK`).
 - **I kanoniske kampfiler (`data/seasons/1955/matches/`):** Referansen `sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9` er fjernet fra de 10 kampene.

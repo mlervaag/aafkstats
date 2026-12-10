@@ -5111,3 +5111,44 @@ exceptions:
     reason: >
       Den uløste konflikten om selvmålet i 44. minutt erstattes av samme konflikt som løst, med ESPN som tredje
       kilde. ESPN-kampsiden (gameId 279324) har selvmålet på Runar Berg, som RSSSF, mot Sunnmørspostens Johan Lædre Bjørdal. Verdien arkivet bruker, endres ikke; begge de gamle konfliktverdiene står.
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1958-5725
+    path: seasons/year=1958/results/srcclaim-0add28d1fae17eeaf7204d362a5b38d5
+    change: remove
+    reason: >
+      Påstanden «Landsdelsserien 1957/58 (vår): ÅFK–KFK 2–1» viser til side 30. Siden er lest i faksimile
+      og omtaler serien uten enkeltresultater. «ÅFK—KFK 2—1» står på side 29 og gjelder første runde i
+      KFKs jubileumsturnering, med 2 × 20 minutters spilletid. A-laget møtte ikke KFK i serien våren 1958.
+      Påstanden trekkes og blir stående under withdrawn med nummeret sitt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+        page: "29"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+        page: "30"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1958-5725
+    path: seasons/year=1958/results/srcclaim-5d4e143a5195147296abf9c1f2d58d9a
+    change: remove
+    reason: >
+      Påstanden «Landsdelsserien 1958/59 (høst): ÅFK–KFK 0–0 på Nørvebanen» viser til side 80. Siden er
+      lest i faksimile og har bare et bilde fra siste seriekamp mot KFK på Nørvebanen, uten resultat.
+      Den kampen er 1958-10-12-aalesunds-fk-kfk (1–0). 0–0-kampen 17.8.1958 ble spilt i Kristiansund.
+      Påstanden trekkes og blir stående under withdrawn med nummeret sitt.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+        page: "80"
+  - entity: match
+    id: 1955-07-11-aalesunds-fk-hodd
+    path: file
+    change: delete_file
+    reason: >
+      Kampen er juniorkampen. Arkivet førte ÅFK–Hødd 3–1 som NM-kamp mandag 11.7.1955 etter
+      Sunnmørsposten 12.7.1955 s. 3, uten at faksimilen var kontrollert. Siden er lest i faksimile
+      og sier at ÅFKs juniorlag slo Hødd 3–1 «søndag» i Ulsteinvik. A-lagene møttes samme søndag
+      10. juli i en privatkamp på Høddvoll, som Hødd vant 4–1 (Sunnmørsposten 11.7.1955 s. 2 og
+      Vikebladet 14.7.1955 s. 2). Den kampen føres som 1955-07-10-hodd-aalesunds-fk.
+    sources:
+      - sourceId: sunnmorsposten-19550712-72ce25c9d52ad9c0c0937ee36af075e5
+        page: "3"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "14"

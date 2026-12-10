@@ -25,7 +25,7 @@ totals:
   postMatchEvidence: 1397
   canonicalLinked: 1411
   ocrCorrelated: 1398
-  facsimileReviewed: 1276
+  facsimileReviewed: 1277
   noOcrCandidate: 61
   notFound: 0
   pending: 826
@@ -38,10 +38,10 @@ totals:
   residualWeakCandidate: 10
   lineups: 1222
   goalscorers: 1776
-  arenas: 1754
+  arenas: 1755
   attendances: 1333
-  referees: 1749
-  halfTimeScores: 2047
+  referees: 1750
+  halfTimeScores: 2048
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12297
@@ -50,13 +50,13 @@ totals:
   newArenas: 684
   newAttendances: 525
   newReferees: 899
-  newHalfTimeScores: 884
+  newHalfTimeScores: 885
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1990
-  ocrCandidates: 1960
-  visuallyReviewedPages: 1277
+  searchedIssues: 1989
+  ocrCandidates: 1959
+  visuallyReviewedPages: 1278
   averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
@@ -1426,7 +1426,7 @@ seasons:
     postMatchEvidence: 21
     canonicalLinked: 21
     ocrCorrelated: 20
-    facsimileReviewed: 13
+    facsimileReviewed: 14
     noOcrCandidate: 1
     notFound: 0
     pending: 7
@@ -1439,10 +1439,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 7
-    arenas: 9
+    arenas: 10
     attendances: 0
-    referees: 12
-    halfTimeScores: 16
+    referees: 13
+    halfTimeScores: 17
     conflictCandidates: 1
     newLineups: 0
     newPlayers: 0
@@ -1451,14 +1451,14 @@ seasons:
     newArenas: 0
     newAttendances: 0
     newReferees: 11
-    newHalfTimeScores: 11
+    newHalfTimeScores: 12
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 39
-    ocrCandidates: 39
-    visuallyReviewedPages: 13
-    averageCandidatesPerReviewedMatch: 1.77
+    searchedIssues: 38
+    ocrCandidates: 38
+    visuallyReviewedPages: 14
+    averageCandidatesPerReviewedMatch: 1.73
   "1956":
     canonicalMatchesInScope: 28
     withSmpMention: 21
@@ -15317,55 +15317,56 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1955-06-20, side 2, bekrefter Aalesunds FK–Langevåg 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
-  - matchId: 1955-07-11-aalesunds-fk-hodd
-    date: 1955-07-11
+  - matchId: 1955-07-10-hodd-aalesunds-fk
+    date: 1955-07-10
     season: 1955
     opponent: Hødd
     opponentClubId: hodd
-    competition: nm
-    homeAway: home
-    score: 3-1
+    competition: treningskamp
+    homeAway: away
+    score: 4-1
     hasSmpMention: true
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
-      issueId: 72ce25c9d52ad9c0c0937ee36af075e5
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550712_73_158_1
-      url: https://www.nb.no/items/72ce25c9d52ad9c0c0937ee36af075e5?page=2
-      issued: 1955-07-12
-      page: "3"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      issueId: f94d52bed34743a9070a169a40717e23
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550711_73_157_1
+      url: https://www.nb.no/items/f94d52bed34743a9070a169a40717e23?page=1
+      issued: 1955-07-11
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - unknown
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1955-07-11, side 2, bekrefter Hødd–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-07-12-aalesunds-fk-snogg
     date: 1955-07-12
     season: 1955

@@ -1,0 +1,43 @@
+# Lesinger fra faksimilen av Vikebladet (Ulsteinvik), sesongen 1955. Bare fakta fra referatet og
+# annonsen. Ingen avistekst, ingen bilder.
+#
+# Medlemsbladet for 1965 fører privatkampen Hødd–ÅFK som «ÅFK—Hødd* 1—4» uten dato. Annonsen
+# torsdag 7.7.1955 s. 3 gir «sundag 10. juli kl. 15» på Høddvoll, med juniorkamp etterpå mellom
+# de samme klubbene. Referatet 14.7 sier «sundag». Sunnmørsposten 11.7 har eget referat med samme
+# resultat. Ingen av avisene navngir målscorerne.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/vikebladet-1955.yaml
+contract: nb-facsimile-readings@1
+newspaper: Vikebladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1955-07-10-hodd-aalesunds-fk
+    issueId: "c1701b165a91fa7566f922add74d8a40"
+    urn: URN:NBN:no-nb_digavis_vikebladet_null_null_19550714_27_28_1
+    issued: 1955-07-14
+    page: 2
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    venue: Høddvoll
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    referee: E. Wangsvik
+    eventsWithheld: Avisa navngir ingen av målscorerne. Den sier at alle målene kom i første omgang, og at to av Hødds mål var særlig fine skudd.
+    note: >-
+      Avisa skriver motstanderen som Aalesund. Dommeren står med forbokstav og uten klubb. Ingen
+      minutter, tilskuertall eller laguttak.
