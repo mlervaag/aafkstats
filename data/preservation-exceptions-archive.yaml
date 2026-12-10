@@ -5111,3 +5111,12 @@ exceptions:
     reason: >
       Den uløste konflikten om selvmålet i 44. minutt erstattes av samme konflikt som løst, med ESPN som tredje
       kilde. ESPN-kampsiden (gameId 279324) har selvmålet på Runar Berg, som RSSSF, mot Sunnmørspostens Johan Lædre Bjørdal. Verdien arkivet bruker, endres ikke; begge de gamle konfliktverdiene står.
+  - entity: match
+    id: 1958-05-15-hodd-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Arne Finsnes’ mål, det eneste i kampen, sto uten minutt. Sunnmøre Arbeideravis 16. mai 1958,
+      side 2, lest i faksimile, fører det i 28. minutt. Sunnmørsposten samme dag, side 6, gir ikke
+      minuttet, men sier at målet kom omtrent midt i første omgang. Målet føres på nytt med minuttet
+      og ellers uendret.
