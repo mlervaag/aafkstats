@@ -9,13 +9,14 @@ competition:
 home:
   clubId: clausenengen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: kristiansund-stadion
 neutralVenue: false
+attendance: 1200
 referee: Einar Halle
 events: []
 externalReports:
@@ -39,6 +40,14 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 1972-05-15, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dacbe2b045e95f7a39bba7702d9fdfc9?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+    note: Lest i faksimile av Sunnmørsposten 1972-05-15, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"

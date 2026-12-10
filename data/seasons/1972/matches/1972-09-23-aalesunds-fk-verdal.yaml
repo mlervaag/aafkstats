@@ -16,6 +16,8 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 400
+referee: Jan Bødtker
 events:
   - minute: 56
     type: goal
@@ -28,6 +30,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/2aafa15f17f7d5542103391ebbacc700?page=5
+    date: 1972-09-25
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ab7317f716a980523ab293df730c6d3c?page=5
     date: 1972-09-25
 providers:
   - providerId: nasjonalbiblioteket
@@ -50,6 +55,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1972-09-25, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab7317f716a980523ab293df730c6d3c?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-09-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

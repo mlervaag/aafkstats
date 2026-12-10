@@ -16,6 +16,8 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 1000
+referee: Einar Halle
 events:
   - type: penalty_goal
     team: away
@@ -24,6 +26,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/5799626ed14e0a81b9e605411080a382?page=7
     date: 1972-08-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d86c16c2dd17365ca3adc10d7449e41d?page=6
+    date: 1972-08-07
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/5799626ed14e0a81b9e605411080a382?page=7
@@ -45,6 +50,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1972-08-08, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d86c16c2dd17365ca3adc10d7449e41d?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-08-07, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

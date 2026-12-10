@@ -9,14 +9,15 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: brumunddal
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
 attendance: 900
+referee: Einar Halle
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -39,6 +40,14 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Tidens Krav 1972-06-26, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c75cc5ba67ef5ae8fa5fdde9a77206b5?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1972-06-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"

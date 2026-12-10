@@ -14,6 +14,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1965–1966 | Sunnmørsposten | 21 av 25 | Bare kamper som manglet felt, og ikke de nye kampene fra dateringen. To ga ikke noe nytt, og for to sto en annen kamp i avisa. Tre kamper har laguttak. Se avvikene under 1965–1966 |
 | 1967 | Sunnmørsposten | 16 av 16 | Bare kamper som manglet felt. Ingen laguttak i referatene. Se avvikene under 1967 |
 | 1968–1971 | Sunnmørsposten | 7 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfilene. Stabæk og Skeid 1971 har ikke referat i avisa. Ingen laguttak. Se avvikene under 1968–1971 |
+| 1972 | Sunnmørsposten | 12 av 14 | Bare kamper som manglet felt og ikke sto i dateringsfila. Utgavene 8.5 og 11.9 mangler hos NB. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1972 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -346,6 +347,27 @@ Sju kamper som manglet felt og ikke er lest i dateringsfilene, står i
   Hofstads vinnermål står «i det 29. min.» i omtalen av 2. omgang og er ført uten minutt.
 
 Myre stadion i Eidsvoll står bare i notatet, siden banen ikke finnes i arkivet.
+
+### 1972
+
+Tolv kamper som manglet felt og ikke er lest i dateringsfila, står i
+`sunnmorsposten-1972-felt.yaml`. Steinkjer–ÅFK 7.5 og Vålerenga–ÅFK 10.9 er ikke lest, fordi
+mandagsutgavene 8.5 og 11.9 mangler hos Nasjonalbiblioteket. Målene sto i arkivet fra Tidens
+Krav. Der de er lest, står de i lesingen. Ellers holdes de tilbake. Disse avvikene står åpne:
+
+- `1972-07-02-verdal-aalesunds-fk`: Sunnmørsposten gir det andre målet til Per Skotte, både i
+  ingressen og i referatet. Tidens Krav har Svein Løvold. Konflikten står i kampfila, og
+  arkivet har fortsatt Løvold.
+- `1972-06-25-aalesunds-fk-brumunddal`: avisa har 883 tilskuere (betalende), og arkivet har 900,
+  som står.
+- `1972-08-27-molde-fk-aalesunds-fk`: avisa har 2600 tilskuere, og arkivet har 2500, som står.
+  Dommeren står som Ole Løseth fra Ranheim, mens avisa skrev Odd Løseth i 1971 og bare Løseth
+  mot Vålerenga i juni 1972.
+- `1972-06-04-raufoss-il-aalesunds-fk`: avisa skriver Erik Østeng, og arkivet har Erik Høsteng.
+  Lesefila fører navnet over til arkivets form. Avisa har 500–600 tilskuere og nevner ikke
+  dommeren.
+- `1972-10-01-brumunddal-aalesunds-fk`: spilt på Sveum. Banen står bare i notatet, siden den ikke
+  finnes i arkivet.
 
 ### 1980
 
@@ -1254,7 +1276,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1971 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1972 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
