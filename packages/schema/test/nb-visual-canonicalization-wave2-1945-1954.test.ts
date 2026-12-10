@@ -270,9 +270,10 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
       maxYear: 1984,
     });
     expect(pilotRes.plan.summary.pr199ReadyInput).toBe(25);
-    // 11 shifted 1955 cases + 1 1976 conflict + Herd 1965, som Tidens Krav flyttet til 2. mai
-    expect(pilotRes.plan.summary.skippedInvalid).toBe(13);
-    expect(pilotRes.plan.summary.alreadyPresent).toBe(12);
+    // 11 shifted 1955 cases + 1 1976 conflict + Herd 1965, som Tidens Krav flyttet til 2. mai,
+    // + NM-kampen mot Rollon 1977, som Sunnmørsposten flyttet til 22. juni
+    expect(pilotRes.plan.summary.skippedInvalid).toBe(14);
+    expect(pilotRes.plan.summary.alreadyPresent).toBe(11);
   }, 30000);
 
   // TEST P: Ingen nye clubs eller competitions opprettes utilsiktet

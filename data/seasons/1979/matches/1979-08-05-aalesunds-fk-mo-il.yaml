@@ -1,5 +1,5 @@
-id: 1979-08-06-aalesunds-fk-mo-il
-date: 1979-08-06
+id: 1979-08-05-aalesunds-fk-mo-il
+date: 1979-08-05
 dateConfidence: exact
 status: played
 competition:
@@ -56,16 +56,16 @@ sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
     fields:
-      - date
       - competition
       - home.clubId
       - away.clubId
       - home.score
       - away.score
-    note: Årsberetningens statistikk for A-laget 1979 (s. 3) fører kampen med dato, motstander og resultat. Stjerne betyr bortekamp.
+    note: Årsberetningens statistikk for A-laget 1979 (s. 3) fører kampen med motstander og resultat, men med datoen 6. august. Sunnmørsposten mandag 6.8.1979 sier at kampen ble spilt «i går», søndag 5. august.
   - sourceId: sunnmorsposten-19790806-1e33d3bcbaa235c312f0f415cb119ffc
     page: "6"
     fields:
+      - date
       - externalReports
       - attendance
       - home.halfTimeScore
