@@ -9,20 +9,39 @@ competition:
 home:
   clubId: mo-il
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+attendance: 1200
+referee: Jens Petter Jensen
+events:
+  - minute: 35
+    type: goal
+    team: home
+    player: Jarle Råum
+  - minute: 41
+    type: goal
+    team: away
+    player: Jan Refsnæs
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/17483918335ab01ae35fe79f283323c1?page=7
+    date: 1979-05-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/17483918335ab01ae35fe79f283323c1?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-05-07, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -33,4 +52,9 @@ sources:
       - away.clubId
       - home.score
       - away.score
-    note: "Årsberetningens statistikk for A-laget 1979 (s. 3) fører kampen med dato, motstander og resultat. Stjerne betyr bortekamp."
+    note: Årsberetningens statistikk for A-laget 1979 (s. 3) fører kampen med dato, motstander og resultat. Stjerne betyr bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
