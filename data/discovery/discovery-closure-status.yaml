@@ -36,16 +36,16 @@ totals:
   legacyAiReviewed: 247
   supersededReview: 109
   canonicalized: 55
-  matchedExisting: 356
+  matchedExisting: 358
   community: 9
   rejected: 47
-  pendingVisualReview: 283
+  pendingVisualReview: 281
   requiresRevalidation: 7
   pendingCanonicalization: 0
   candidateExhausted: 0
   noCandidate: 5
   terminal_canonicalized: 55
-  terminal_matched_existing_canonical: 356
+  terminal_matched_existing_canonical: 358
   terminal_visually_reviewed_unresolved: 17
   terminal_community_research: 9
   terminal_rejected_different_event: 13
@@ -111,10 +111,10 @@ periods:
     candidateCovered: 339
     validReview: 8
     staleReview: 0
-    needsVisualReview: 46
+    needsVisualReview: 44
     requiresRevalidation: 0
     readyForCanonicalization: 0
-    terminal: 298
+    terminal: 300
   1965-1974:
     total: 55
     pilot: 11
@@ -380,9 +380,7 @@ closureQueue:
     - srcclaim-ba111aae0dcce8e73f5fde641d3ad271
     - srcclaim-e1faed3e8f4601bc7d21f87d73a9d7ef
     - srcclaim-245f7cfd37273155dac01b982a6a139c
-    - srcclaim-748033bdb380c4a6117fcfb472b06c96
     - srcclaim-e73d8dfa3c77b881030f888355caa00e
-    - srcclaim-aadec2495670ea11e58cbf79837088a9
     - srcclaim-b8a098613ee1a9f37d28eef6d0ecb880
     - srcclaim-c8e3292165b80ca3b90d0f4d24649639
     - srcclaim-41e30b3a5c052f321964291c02dac259
@@ -812,6 +810,7 @@ closureQueue:
     - srcclaim-493616ee560bd228db12c7597e20434d
     - srcclaim-5c87df958fdecd0f1e63c853aebca083
     - srcclaim-680b2b833be44dc654d47fde4c3ba8de
+    - srcclaim-748033bdb380c4a6117fcfb472b06c96
     - srcclaim-83d3bd5f76c8ab99b904b219af0fed57
     - srcclaim-899a82b7fca2e09ea0a173fb3e32b176
     - srcclaim-95a0ac0a215cb5f3b34170c1a77e38d4
@@ -831,6 +830,7 @@ closureQueue:
     - srcclaim-de9667c214378565192396f1f6384992
     - srcclaim-e0dc1f812c86afc49095a2b18a3eaf07
     - srcclaim-fb3db4e21119323311e410c9ab1c8b45
+    - srcclaim-aadec2495670ea11e58cbf79837088a9
     - srcclaim-01a358ec4044d08068e8f7c1adf53839
     - srcclaim-032c1381452f6e13d6e2d2c1314cd3ec
     - srcclaim-1c5ef08ed94a8af0fa16a1c9afe38b33
@@ -1081,9 +1081,7 @@ closureQueue:
         - srcclaim-ba111aae0dcce8e73f5fde641d3ad271
         - srcclaim-e1faed3e8f4601bc7d21f87d73a9d7ef
         - srcclaim-245f7cfd37273155dac01b982a6a139c
-        - srcclaim-748033bdb380c4a6117fcfb472b06c96
         - srcclaim-e73d8dfa3c77b881030f888355caa00e
-        - srcclaim-aadec2495670ea11e58cbf79837088a9
         - srcclaim-b8a098613ee1a9f37d28eef6d0ecb880
         - srcclaim-c8e3292165b80ca3b90d0f4d24649639
         - srcclaim-41e30b3a5c052f321964291c02dac259
@@ -20096,7 +20094,7 @@ entries:
       canonicalEligibility: insufficient
     canonical:
       status: existing_match
-      matchId: 1958-04-17-aalesunds-fk-rollon
+      matchId: 1958-05-23-aalesunds-fk-rollon
     community:
       status: none
       caseIds: []
@@ -24467,13 +24465,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1961-06-18-eid-il-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-83d3bd5f76c8ab99b904b219af0fed57
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -25255,13 +25253,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1961-06-18-eid-il-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-01a358ec4044d08068e8f7c1adf53839
     relatedSourceClaimIds:
       - srcclaim-922beacbb72b77881a457180de4855ae

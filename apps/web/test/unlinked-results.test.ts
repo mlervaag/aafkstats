@@ -263,18 +263,16 @@ describe("uavklarte historiske resultater og resultatgrupper", () => {
     }
   });
 
-  it("laster 1958-sesongen med NM-kampen som står igjen etter Åpningscupen", () => {
+  it("laster 1958-sesongen uten uavklarte rader fra kretsens årsrapport", () => {
     const season = loadSeason(1958);
     expect(season).toBeDefined();
     const sfkResults = season!.sourceResults.filter(
       (r) => r.sourceId === "sunnmore-fotballkrets-arsrapport-1958",
     );
     // De tre Åpningscup-kampene (15., 17. og 19. april) og NM-kampen mot Molde 22. juni er koblet
-    // til kamper som Sunnmørsposten daterer, så bare NM-kampen mot Rollon står igjen. Den holdes
-    // tilbake fordi medlemsbladet 1958 har et annet resultat enn avisa, og har ingen dato i rapporten.
-    expect(sfkResults).toHaveLength(1);
-    expect(sfkResults.map((r) => r.matchId)).toEqual([null]);
-    expect(sfkResults.map((r) => r.date)).toEqual([null]);
+    // til kamper som Sunnmørsposten daterer. NM-kampen mot Rollon 23. mai sto lenge tilbake fordi
+    // medlemsbladet 1958 har 2–0. Sunnmøre Arbeideravis avgjorde 2–1, så ingen rad står igjen.
+    expect(sfkResults).toHaveLength(0);
   });
 
   it("rangerer Paivas pokal foran generiske privatkamper", () => {

@@ -8882,6 +8882,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1958-05-19, side 2, bekrefter Spjelkavik–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1958-05-23-aalesunds-fk-rollon
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: e662eb0f735a9912bc460b442b67c9e5
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580524_76_117_1
+        url: https://www.nb.no/items/e662eb0f735a9912bc460b442b67c9e5?page=4
+        issued: 1958-05-24
+        page: "5"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: e662eb0f735a9912bc460b442b67c9e5
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580524_76_117_1
+    url: https://www.nb.no/items/e662eb0f735a9912bc460b442b67c9e5?page=4
+    issued: 1958-05-24
+    page: "5"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1958-05-24, side 5, bekrefter Aalesunds FK–Rollon 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-06-14-maloy-il-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -10092,6 +10132,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1961-06-14, side 8, bekrefter Aalesunds FK–Rollon 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-06-18-eid-il-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 25dcce26bfcf4e5b031bc27a526e6e00
+        urn: URN:NBN:no-nb_digavis_fjordabladet_null_null_19610620_87_47_1
+        url: https://www.nb.no/items/25dcce26bfcf4e5b031bc27a526e6e00?page=1
+        issued: 1961-06-20
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 25dcce26bfcf4e5b031bc27a526e6e00
+    urn: URN:NBN:no-nb_digavis_fjordabladet_null_null_19610620_87_47_1
+    url: https://www.nb.no/items/25dcce26bfcf4e5b031bc27a526e6e00?page=1
+    issued: 1961-06-20
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Fjordabladet 1961-06-20, side 2, bekrefter Eid IL–Aalesunds FK 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-06-22-aalesunds-fk-koge-bk
     status: no_ocr_candidate
     reviewMethod: ocr_api

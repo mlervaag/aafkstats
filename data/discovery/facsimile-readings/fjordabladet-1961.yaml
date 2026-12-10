@@ -1,0 +1,41 @@
+# Lesinger fra faksimilen av Fjordabladet, sesongen 1961. Bare fakta fra referatet.
+# Ingen avistekst, ingen bilder.
+#
+# Medlemsbladet for 1961 fører privatkampen mot Eid i midten av juni som Eid IL–ÅFK 4–3,
+# medlemsbladet for 1965 som «ÅFK—Eid* 3—2». Fjordabladet er Eids lokalavis, har eget
+# referat og avgjør resultatet. Avisa gir ikke navn på ÅFKs målscorere, så målrekka holdes
+# tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/fjordabladet-1961.yaml
+contract: nb-facsimile-readings@1
+newspaper: Fjordabladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+readings:
+  - matchId: 1961-06-18-eid-il-aalesunds-fk
+    issueId: "25dcce26bfcf4e5b031bc27a526e6e00"
+    urn: URN:NBN:no-nb_digavis_fjordabladet_null_null_19610620_87_47_1
+    issued: 1961-06-20
+    page: 2
+    printed: { home: 4, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Eid stadion
+    events:
+      - { minute: 25, type: goal, team: home, player: Jetm. Englund }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Tage Hansen }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Sjur Holst }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Jetm. Englund }
+    eventsWithheld: Referatet navngir ingen av ÅFKs tre mål.
+    note: >-
+      Eid ledet etter 25 minutter ved Jetm. Englund, og det sto 1–1 til pause. Tage Hansen og Sjur
+      Holst ga Eid ledelsen igjen i 2. omgang, og Englund avgjorde etter et stolpeskudd av Holst.
+      Ingen dommer, laguttak eller tilskuertall.
