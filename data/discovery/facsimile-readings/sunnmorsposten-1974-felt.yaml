@@ -1,0 +1,213 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1974.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller tomme felt i tretten seriekamper som allerede står i arkivet, og som ikke er lest
+# i dateringsfila sunnmorsposten-1974.yaml.
+#
+# Målene sto i arkivet fra Tidens Krav, bortsett fra bortekampen mot Steinkjer og hjemmekampen
+# mot Moss, som her får målrekka for første gang. Der målrekka er lest, står den her, så den kan
+# sammenlignes. Der den ikke er lest, står målene uten navn og holdes tilbake. Omtrentlige
+# tilskuertall («ca.», «drøye», «nærmere») står i lesingen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1974-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1974-04-28-aalesunds-fk-clausenengen
+    issueId: "087df7c7372fb742fe9f0834f2a51a47"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740429_92_98_1
+    issued: 1974-04-29
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 2000
+    events: []
+    note: >-
+      Avisa skriver «drøye 2000» tilskuere. Dommeren Einar Halle sto i arkivet fra før.
+  - matchId: 1974-05-05-steinkjer-aalesunds-fk
+    issueId: "56ada4c9d6c7079f4326c3294522688e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740506_92_103_1
+    issued: 1974-05-06
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Guldbergaunet stadion
+    attendanceApprox: 2000
+    referee: Einar Nervik
+    refereeClub: Falken
+    events:
+      - { minute: 70, printedMinute: "etter 25 min. spill i 2. omgang", type: goal, team: home }
+      - { minute: 76, printedMinute: "et snaut kvarter før slutt", type: goal, team: away, player: Kallen Johannessen }
+    eventsWithheld: >-
+      Steinkjers mål er ikke ført på spiller. Skuddet fra Ragnar Wist gikk i stolpen og via beina
+      på en ÅFK-forsvarer, og avisa kaller det «et halvt selvmål».
+    note: >-
+      Avisa skriver «nærmere 2000» tilskuere. Kallen Johannessen utlignet fra 25 meter.
+  - matchId: 1974-05-12-aalesunds-fk-moss
+    issueId: "6dedb88fbcb676acf528273727a04f38"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740513_92_109_1
+    issued: 1974-05-13
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    attendance: 1000
+    referee: Reidar Bjørnestad
+    refereeClub: Sandviken
+    events:
+      - { minute: 9, type: goal, team: home, player: Kjell Bjørn Røssevoll }
+      - { minute: 45, stoppage: 3, printedMinute: "48 min.", type: goal, team: home, player: Kjell Bjørn Røssevoll }
+      - { minute: 65, printedMinute: "etter 20 min. i 2. omg.", type: goal, team: away, player: Ole J. Henriksen }
+      - { minute: 84, printedMinute: "6 min. igjen", type: yellow_card, team: away, player: Kjell Magnussen }
+    note: >-
+      Referatet fortsetter på s. 9. Nils Skuggen fikk et mål annullert for offside etter 15 minutter.
+      Henriksen fikk også gult kort for munnbruk, uten minutt.
+  - matchId: 1974-05-19-aalesunds-fk-eidsvold-turn
+    issueId: "bf7a1d8933c42fc527df9c00bbd07635"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740520_92_114_1
+    issued: 1974-05-20
+    page: 7
+    printed: { home: 0, away: 1 }
+    attendanceApprox: 1200
+    referee: Jan Bødtker
+    refereeClub: Varegg
+    events:
+      - { type: goal, team: away }
+    eventsWithheld: Målet sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «om lag 1200» tilskuere.
+  - matchId: 1974-05-26-frigg-aalesunds-fk
+    issueId: "bb55adf047e69bf6bfaac8cbaf2a3e07"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740527_92_119_1
+    issued: 1974-05-27
+    page: 6
+    printed: { home: 1, away: 1 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før. Avisa gir Friggs mål til Egil «Drillo» Olsen, der arkivet har
+      Willy Olsen, og utligningen til Svein Løvold.
+    note: >-
+      Referatet fra Bislett nevner verken dommer eller tilskuertall.
+  - matchId: 1974-06-03-aalesunds-fk-hodd
+    issueId: "2933de88b36573496d46fd8713074dd3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740604_92_125_1
+    issued: 1974-06-04
+    page: 7
+    printed: { home: 1, away: 2 }
+    attendanceApprox: 2500
+    referee: Asbjørn Talsethagen
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «henimot 2500» tilskuere. Linjedommerne var Bjarne Hoff og Tor Olsen.
+  - matchId: 1974-06-08-henning-aalesunds-fk
+    issueId: "fb216c9f312d38279d9104e3970475f4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740610_92_130_1
+    issued: 1974-06-10
+    page: 6
+    printed: { home: 1, away: 0 }
+    attendanceApprox: 1500
+    referee: Bjørn Eriksen
+    refereeClub: Brage
+    events:
+      - { type: goal, team: home }
+    eventsWithheld: Målet sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «ca. 1500» tilskuere. Dommeren var fra Brage i Trondheim og ga gult kort til én
+      spiller på hvert lag, uten at avisa sier hvem.
+  - matchId: 1974-06-16-aalesunds-fk-lillestrom
+    issueId: "065813f83d65a82552023a89d5e9df21"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740617_92_136_1
+    issued: 1974-06-17
+    page: 8
+    printed: { home: 0, away: 3 }
+    attendance: 1300
+    referee: Odd Løseth
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa sier at dommeren kom fra Malvik. I 1973 sto han med klubben Ranheim.
+  - matchId: 1974-08-04-clausenengen-aalesunds-fk
+    issueId: "b59b5c2de7abf61a0d9683e93b769729"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740805_92_178_1
+    issued: 1974-08-05
+    page: 6
+    printed: { home: 0, away: 1 }
+    attendanceApprox: 1000
+    referee: Løseth
+    events:
+      - { type: goal, team: away }
+    eventsWithheld: Målet sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «drøye 1000» tilskuere og gir bare dommerens etternavn.
+  - matchId: 1974-08-25-moss-aalesunds-fk
+    issueId: "60af2fd1573b04babb0fc2205d6c51d9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740826_92_196_1
+    issued: 1974-08-26
+    page: 6
+    printed: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Målet og straffebommen sto i arkivet fra før. Avisa sier at Moss-kapteinen Kjell Magnussen
+      tok straffesparket, og at Nilsen reddet fem minutter før slutt. Arkivet har 82. minutt.
+    note: >-
+      Referatet nevner verken dommer eller tilskuertall.
+  - matchId: 1974-09-01-eidsvold-turn-aalesunds-fk
+    issueId: "f193bba45199cd2fdd320748c4ef7eb2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740902_92_202_1
+    issued: 1974-09-02
+    page: 6
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Referatet fra Myhrer stadion nevner verken dommer eller tilskuertall.
+  - matchId: 1974-09-08-aalesunds-fk-frigg
+    issueId: "357b959b05941a4b3b281573d35f27de"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740909_92_208_1
+    issued: 1974-09-09
+    page: 7
+    printed: { home: 0, away: 1 }
+    referee: Karl Gundersen
+    events:
+      - { minute: 10, printedMinute: "etter 10 min.", type: goal, team: away }
+    eventsWithheld: >-
+      Avisa gir målet til Egil Olsen, etter at keeper Nilsen mistet et løst skudd. Tidens Krav
+      kaller det selvmål. Målet føres ikke på spiller før en tredje avis har avgjort det.
+    note: >-
+      Avisa nevner ikke tilskuertallet.
+  - matchId: 1974-09-29-lillestrom-aalesunds-fk
+    issueId: "be66ccf252b942029353bfa64aad89c8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19740930_92_226_1
+    issued: 1974-09-30
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Gunnar Larsen
+    events:
+      - { minute: 75, printedMinute: "et kvarter før slutt", type: goal, team: home, player: Tom Lund }
+    note: >-
+      Svein Løvold ble utvist like før slutt etter sitt andre gule kort, uten minutt. Avisa nevner
+      ikke tilskuertallet.
