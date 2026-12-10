@@ -18,6 +18,7 @@ away:
   halfTimeScore: 2
 venueId: nammo-stadion
 neutralVenue: false
+attendance: 600
 events:
   - minute: 14
     type: goal
@@ -176,6 +177,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-raufoss-fotball-aalesunds-fk/preview/2285209
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []

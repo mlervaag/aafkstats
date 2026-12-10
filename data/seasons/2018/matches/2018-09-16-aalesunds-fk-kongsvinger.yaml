@@ -18,6 +18,7 @@ away:
   halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 4571
 events:
   - minute: 36
     type: substitution
@@ -135,6 +136,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-kongsvinger-il-toppfotball/preview/1228015
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []

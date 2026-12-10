@@ -53,13 +53,13 @@ leser fra.
 
 | | |
 |---|---|
-| **2 311 kamper** | Kamper registrert totalt i arkivet |
+| **2 328 kamper** | Kamper registrert totalt i arkivet |
 | **2 164 kildedokumenterte resultatoppføringer** | Resultatobservasjoner bevart direkte fra historiske kilder; selve oppføringene teller ikke som kamper. **1 112 mangler fortsatt kobling til en kanonisk kamp.** |
 | **106 år med kanoniske kamper** | 1915–2026, år med minst én registrert kamp. Enkeltkamper tilbake til 1915, cupen til 1917, regionale kretskamper til 1920 og nasjonal serie til 1951 |
 | **108 år med historisk kampinformasjon** | De kanoniske årene over, pluss år som foreløpig bare har kildedokumenterte resultater. Sesongoversikten viser disse |
-| **232 klubber · 143 stadion** | Med tidsavhengige navn, så 1975-kampen viser 1975-navnet |
+| **233 klubber · 143 stadion** | Med tidsavhengige navn, så 1975-kampen viser 1975-navnet |
 | **552 personer** | Registrerte spillere, trenere, ledere, stiftere, prosjektpersoner og hederspersoner med kildeførte detaljer eller avvikende navn |
-| **10 dataleverandører** | Der data hentes digitalt fra, hver med rettighetsstatus som data og ikke som prosa |
+| **11 dataleverandører** | Der data hentes digitalt fra, hver med rettighetsstatus som data og ikke som prosa |
 | **806 historiske kilder** | Bøker, medlemsblad, årsmeldinger, nyhetssaker og andre dokumenter en enkelt opplysning kan peke på, med sidetall der det finnes |
 | **60 historiske observasjoner** | Kildeførte enkeltfakta og hendelser som ikke hører til én bestemt kamp — verv, protester, pokaler, baneåpninger — vist på personen, sesongen, kampen eller banen de gjelder |
 | **107 publikasjoner analysert** | 3 211 ALTO-sider, 513 søkbare sider og 6 028 faktakandidater uten lagret OCR-prosa |
@@ -458,7 +458,7 @@ Kode under [MIT](LICENSE). Egne tekster og arkivets eget redaksjonelle innhold u
 ## Status
 
 Grunnmuren står: datamodell, database, guardrails, portal og datasettdokumentasjon.
-Arkivet dekker 2 311 kamper fra 1915 til i dag. FotMob gir kampdetaljer og hendelser for
+Arkivet dekker 2 328 kamper fra 1915 til i dag. FotMob gir kampdetaljer og hendelser for
 deler av perioden fra 2010, mens kampstatistikk finnes for deler av 2014–2026. For 2001–2009
 har fire av fem kamper målscorere, tilskuertall og pause fra RSSSF, Wikipedia og Dagsavisen.
 Før 2001 er arkivet fortsatt nesten bare resultater. Hovedfeltet
