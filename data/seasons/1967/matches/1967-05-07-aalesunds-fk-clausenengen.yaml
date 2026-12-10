@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Robert Iversen
 events:
   - type: goal
     team: home
@@ -23,6 +24,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/59795571e953006115265fc0ae016c86?page=9
+    date: 1967-05-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aa4b39db60bb9ec7e035e1eb2f2b6dcc?page=2
     date: 1967-05-08
 providers:
   - providerId: nasjonalbiblioteket
@@ -45,6 +49,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1967-05-08, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa4b39db60bb9ec7e035e1eb2f2b6dcc?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-05-08, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

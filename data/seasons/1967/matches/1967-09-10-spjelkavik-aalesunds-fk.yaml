@@ -9,13 +9,25 @@ competition:
 home:
   clubId: spjelkavik
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Sig. Andersen
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Holen
+  - type: goal
+    team: away
+    player: Rødland
+  - minute: 55
+    type: goal
+    team: away
+    player: Rødland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/442e3fe69984bea9f6c6d3f5fc5c25b2?page=1
@@ -26,11 +38,15 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/442e3fe69984bea9f6c6d3f5fc5c25b2?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1967-09-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -52,3 +68,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2257
-  withSmpMention: 1386
-  matchReports: 1287
-  postMatchEvidence: 1296
-  canonicalLinked: 1316
-  ocrCorrelated: 1302
-  facsimileReviewed: 1151
-  noOcrCandidate: 83
+  withSmpMention: 1396
+  matchReports: 1299
+  postMatchEvidence: 1308
+  canonicalLinked: 1326
+  ocrCorrelated: 1312
+  facsimileReviewed: 1167
+  noOcrCandidate: 76
   notFound: 0
-  pending: 856
-  residualQueue: 984
-  enrichmentComplete: 1273
-  residualNoOcrCandidate: 83
+  pending: 853
+  residualQueue: 972
+  enrichmentComplete: 1285
+  residualNoOcrCandidate: 76
   residualConflictCandidate: 14
-  residualPreviewOnly: 17
+  residualPreviewOnly: 15
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1219
-  goalscorers: 1716
-  arenas: 1693
-  attendances: 1308
-  referees: 1651
-  halfTimeScores: 1972
+  goalscorers: 1725
+  arenas: 1697
+  attendances: 1310
+  referees: 1664
+  halfTimeScores: 1978
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12283
   newGoalscorers: 0
-  newEvents: 3273
-  newArenas: 650
-  newAttendances: 503
-  newReferees: 804
-  newHalfTimeScores: 812
+  newEvents: 3314
+  newArenas: 654
+  newAttendances: 505
+  newReferees: 817
+  newHalfTimeScores: 818
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2053
-  ocrCandidates: 2013
-  visuallyReviewedPages: 1152
-  averageCandidatesPerReviewedMatch: 1.44
+  searchedIssues: 2019
+  ocrCandidates: 1984
+  visuallyReviewedPages: 1168
+  averageCandidatesPerReviewedMatch: 1.41
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -1901,44 +1901,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1
   "1967":
     canonicalMatchesInScope: 16
-    withSmpMention: 6
-    matchReports: 4
-    postMatchEvidence: 4
-    canonicalLinked: 6
-    ocrCorrelated: 6
-    facsimileReviewed: 0
-    noOcrCandidate: 7
+    withSmpMention: 16
+    matchReports: 16
+    postMatchEvidence: 16
+    canonicalLinked: 16
+    ocrCorrelated: 16
+    facsimileReviewed: 16
+    noOcrCandidate: 0
     notFound: 0
-    pending: 3
-    residualQueue: 12
-    enrichmentComplete: 4
-    residualNoOcrCandidate: 7
+    pending: 0
+    residualQueue: 0
+    enrichmentComplete: 16
+    residualNoOcrCandidate: 0
     residualConflictCandidate: 0
-    residualPreviewOnly: 2
+    residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 4
-    arenas: 8
-    attendances: 0
-    referees: 3
-    halfTimeScores: 10
+    goalscorers: 13
+    arenas: 12
+    attendances: 2
+    referees: 16
+    halfTimeScores: 16
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
-    newArenas: 0
-    newAttendances: 0
-    newReferees: 0
-    newHalfTimeScores: 0
+    newEvents: 41
+    newArenas: 4
+    newAttendances: 2
+    newReferees: 13
+    newHalfTimeScores: 6
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 50
-    ocrCandidates: 45
-    visuallyReviewedPages: 0
-    averageCandidatesPerReviewedMatch: 3.46
+    searchedIssues: 16
+    ocrCandidates: 16
+    visuallyReviewedPages: 16
+    averageCandidatesPerReviewedMatch: 1
   "1968":
     canonicalMatchesInScope: 15
     withSmpMention: 15
@@ -4506,18 +4506,6 @@ queue:
   - 1965-05-09-nord-gossen-aalesunds-fk
   - 1965-06-20-andalsnes-aalesunds-fk
   - 1965-08-15-langevag-aalesunds-fk
-  - 1967-05-07-aalesunds-fk-clausenengen
-  - 1967-05-15-langevag-aalesunds-fk
-  - 1967-06-04-velledalen-ringen-aalesunds-fk
-  - 1967-06-11-aalesunds-fk-spjelkavik
-  - 1967-06-18-aalesunds-fk-molde-fk
-  - 1967-06-25-kfk-aalesunds-fk
-  - 1967-08-06-clausenengen-aalesunds-fk
-  - 1967-08-13-aalesunds-fk-langevag
-  - 1967-08-27-aalesunds-fk-velledalen-ringen
-  - 1967-09-17-molde-fk-aalesunds-fk
-  - 1967-10-01-aalesunds-fk-kfk
-  - 1967-10-15-falken-aalesunds-fk
   - 1968-06-30-aalesunds-fk-molde-fk
   - 1969-05-26-aalesunds-fk-stabaek
   - 1970-05-03-aalesunds-fk-aurskog
@@ -28145,22 +28133,47 @@ entries:
     competition: andredivisjon
     homeAway: home
     score: 1-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: aa4b39db60bb9ec7e035e1eb2f2b6dcc
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670508_85_104_1
+      url: https://www.nb.no/items/aa4b39db60bb9ec7e035e1eb2f2b6dcc?page=2
+      issued: 1967-05-08
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1967-05-08, side 3, bekrefter Aalesunds FK–Clausenengen 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-05-15-langevag-aalesunds-fk
     date: 1967-05-15
     season: 1967
@@ -28169,39 +28182,50 @@ entries:
     competition: andredivisjon
     homeAway: away
     score: 1-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8d915f08217e63fb2b75545d403d6cd6
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670516_85_110_1
+      url: https://www.nb.no/items/8d915f08217e63fb2b75545d403d6cd6?page=2
+      issued: 1967-05-16
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-05-16, side 3, bekrefter Langevåg–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-05-21-aalesunds-fk-herd
     date: 1967-05-21
     season: 1967
@@ -28214,44 +28238,46 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: b25b5bba1990f2921947dd6c0ecf6be8
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670522_85_114_1
-      url: https://www.nb.no/items/b25b5bba1990f2921947dd6c0ecf6be8?page=1
+      url: https://www.nb.no/items/b25b5bba1990f2921947dd6c0ecf6be8?page=2
       issued: 1967-05-22
-      page: "2"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
         - match_report
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1967-05-22, side 3, bekrefter Aalesunds FK–Herd 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-06-04-velledalen-ringen-aalesunds-fk
     date: 1967-06-04
     season: 1967
@@ -28260,39 +28286,50 @@ entries:
     competition: andredivisjon
     homeAway: away
     score: 0-5
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 0
-      ocrCandidates: 0
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 3309c41656828fa285041263649d1e84
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670605_85_126_1
+      url: https://www.nb.no/items/3309c41656828fa285041263649d1e84?page=5
+      issued: 1967-06-05
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-06-05, side 6, bekrefter Velledalen/Ringen–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-06-11-aalesunds-fk-spjelkavik
     date: 1967-06-11
     season: 1967
@@ -28301,39 +28338,48 @@ entries:
     competition: andredivisjon
     homeAway: home
     score: 5-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 97dcb05b6a02eab9b06e796ef6eeb095
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670612_85_132_1
+      url: https://www.nb.no/items/97dcb05b6a02eab9b06e796ef6eeb095?page=1
+      issued: 1967-06-12
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 5
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-06-12, side 2, bekrefter Aalesunds FK–Spjelkavik 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-06-18-aalesunds-fk-molde-fk
     date: 1967-06-18
     season: 1967
@@ -28342,39 +28388,49 @@ entries:
     competition: andredivisjon
     homeAway: home
     score: 2-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
-    attendance: false
-    referee: false
+    attendance: true
+    referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: d138f11075c48f223616528888361060
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670619_85_138_1
+      url: https://www.nb.no/items/d138f11075c48f223616528888361060?page=1
+      issued: 1967-06-19
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-06-19, side 2, bekrefter Aalesunds FK–Molde FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-06-25-kfk-aalesunds-fk
     date: 1967-06-25
     season: 1967
@@ -28383,22 +28439,47 @@ entries:
     competition: andredivisjon
     homeAway: away
     score: 2-7
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: true
-    attendance: false
+    attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: f56d8bfa585cc5f55ba40f7b7d3322f2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670626_85_144_1
+      url: https://www.nb.no/items/f56d8bfa585cc5f55ba40f7b7d3322f2?page=1
+      issued: 1967-06-26
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - attendance
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1967-06-26, side 2, bekrefter Kristiansund Fotballklubb–Aalesunds FK 2–7. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-08-06-clausenengen-aalesunds-fk
     date: 1967-08-06
     season: 1967
@@ -28407,13 +28488,13 @@ entries:
     competition: andredivisjon
     homeAway: away
     score: 1-3
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
@@ -28421,25 +28502,32 @@ entries:
     attendance: false
     referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 752aad52817fe448725eec17ffa6e5bc
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670807_85_180_1
+      url: https://www.nb.no/items/752aad52817fe448725eec17ffa6e5bc?page=2
+      issued: 1967-08-07
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-08-07, side 3, bekrefter Clausenengen–Aalesunds FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-08-13-aalesunds-fk-langevag
     date: 1967-08-13
     season: 1967
@@ -28448,39 +28536,47 @@ entries:
     competition: andredivisjon
     homeAway: home
     score: 4-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: fa83f9be753df64a33f088d3d6a88494
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670814_85_186_1
+      url: https://www.nb.no/items/fa83f9be753df64a33f088d3d6a88494?page=2
+      issued: 1967-08-14
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-08-14, side 3, bekrefter Aalesunds FK–Langevåg 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-08-20-herd-aalesunds-fk
     date: 1967-08-20
     season: 1967
@@ -28493,44 +28589,45 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 7be953cc92b9aa384d37680809a680c6
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670821_85_192_1
-      url: https://www.nb.no/items/7be953cc92b9aa384d37680809a680c6?page=1
+      url: https://www.nb.no/items/7be953cc92b9aa384d37680809a680c6?page=2
       issued: 1967-08-21
-      page: "2"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
+      fieldsAdded:
+        - venueId
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1967-08-21, side 3, bekrefter Herd–Aalesunds FK 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-08-27-aalesunds-fk-velledalen-ringen
     date: 1967-08-27
     season: 1967
@@ -28539,39 +28636,50 @@ entries:
     competition: andredivisjon
     homeAway: home
     score: 2-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 0
-      ocrCandidates: 0
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 317c0fafe2040263b0ca871d66290205
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670828_85_198_1
+      url: https://www.nb.no/items/317c0fafe2040263b0ca871d66290205?page=1
+      issued: 1967-08-28
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1967-08-28, side 2, bekrefter Aalesunds FK–Velledalen/Ringen 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-09-10-spjelkavik-aalesunds-fk
     date: 1967-09-10
     season: 1967
@@ -28584,22 +28692,22 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 442e3fe69984bea9f6c6d3f5fc5c25b2
@@ -28607,22 +28715,22 @@ entries:
       url: https://www.nb.no/items/442e3fe69984bea9f6c6d3f5fc5c25b2?page=1
       issued: 1967-09-11
       page: "2"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
         - match_report
-        - standings
-        - unknown
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1967-09-11, side 2, bekrefter Spjelkavik–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-09-17-molde-fk-aalesunds-fk
     date: 1967-09-17
     season: 1967
@@ -28631,22 +28739,48 @@ entries:
     competition: andredivisjon
     homeAway: away
     score: 2-6
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
     referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: dd312524d14ee418be95019eda761c51
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670918_85_216_1
+      url: https://www.nb.no/items/dd312524d14ee418be95019eda761c51?page=1
+      issued: 1967-09-18
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 8
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1967-09-18, side 2, bekrefter Molde FK–Aalesunds FK 2–6. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-10-01-aalesunds-fk-kfk
     date: 1967-10-01
     season: 1967
@@ -28656,45 +28790,47 @@ entries:
     homeAway: home
     score: 8-1
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 7a86ad63afa4f1de06f4ec55d0ffa55d
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670930_85_227_1
-      url: https://www.nb.no/items/7a86ad63afa4f1de06f4ec55d0ffa55d?page=5
-      issued: 1967-09-30
+      issueId: d5f859b7c3bcee0b7ef12a08f1a58996
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671002_85_228_1
+      url: https://www.nb.no/items/d5f859b7c3bcee0b7ef12a08f1a58996?page=5
+      issued: 1967-10-02
       page: "6"
       searchedIssues: 1
       ocrCandidates: 1
-      visuallyReviewedPages: 0
+      visuallyReviewedPages: 1
       genres:
-        - preview
-        - fixture_list
-      fieldsAdded: []
+        - match_report
+      fieldsAdded:
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 9
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1967-10-02, side 6, bekrefter Aalesunds FK–Kristiansund Fotballklubb 8–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-10-08-aalesunds-fk-falken
     date: 1967-10-08
     season: 1967
@@ -28707,43 +28843,46 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 27900a530c582e3b4903219c6edb4e38
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671010_85_235_1
-      url: https://www.nb.no/items/27900a530c582e3b4903219c6edb4e38?page=4
-      issued: 1967-10-10
-      page: "5"
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
+      issueId: b677c525f42ee81540ab0a15b3571075
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671009_85_234_1
+      url: https://www.nb.no/items/b677c525f42ee81540ab0a15b3571075?page=1
+      issued: 1967-10-09
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - unknown
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1967-10-09, side 2, bekrefter Aalesunds FK–Falken 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1967-10-15-falken-aalesunds-fk
     date: 1967-10-15
     season: 1967
@@ -28753,47 +28892,46 @@ entries:
     homeAway: away
     score: 0-1
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 019a6c0b38ec8a065e7cac91b9474715
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671014_85_239_1
-      url: https://www.nb.no/items/019a6c0b38ec8a065e7cac91b9474715?page=5
-      issued: 1967-10-14
-      page: "6"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: 249a461206f5b2f9855d01cd13993d1d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671016_85_240_1
+      url: https://www.nb.no/items/249a461206f5b2f9855d01cd13993d1d?page=1
+      issued: 1967-10-16
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - fixture_list
-        - preview
         - match_report
-        - unknown
-      fieldsAdded: []
+      fieldsAdded:
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1967-10-16, side 2, bekrefter Falken–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1968-05-05-aalesunds-fk-raufoss-il
     date: 1968-05-05
     season: 1968

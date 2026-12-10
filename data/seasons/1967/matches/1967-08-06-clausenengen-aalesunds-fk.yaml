@@ -36,6 +36,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/835f712707fa42cf05c43c27042fecbb?page=0
     date: 1967-08-07
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/752aad52817fe448725eec17ffa6e5bc?page=2
+    date: 1967-08-07
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/835f712707fa42cf05c43c27042fecbb?page=0
@@ -48,6 +51,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-08-07, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/752aad52817fe448725eec17ffa6e5bc?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-08-07, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -65,7 +74,19 @@ sources:
       - away.score
     note: Sesongoversiktens seriekamper (s. 5) fører kampen mot Clausenengen borte med 3–1 sett fra AaFK.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 14 Ole Stavrum (h), 15 Kjell Havnevik (b), ? str. Leif Bugge Aarøe (b), ? Terje Refsnes (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/835f712707fa42cf05c43c27042fecbb?page=0
+      - value: "? Ole Stavrum (h), ? Leif Bugge Aarøe (b), 72 str. Leif Bugge Aarøe (b), 86 Terje Refsnes (b)"
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/752aad52817fe448725eec17ffa6e5bc?page=2"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []

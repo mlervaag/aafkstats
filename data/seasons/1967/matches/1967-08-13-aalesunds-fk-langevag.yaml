@@ -16,10 +16,14 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Sigmund Andersen
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/6c9e2d6c9981899998ccd3df9f4fb28a?page=0
+    date: 1967-08-14
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fa83f9be753df64a33f088d3d6a88494?page=2
     date: 1967-08-14
 providers:
   - providerId: nasjonalbiblioteket
@@ -31,6 +35,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-08-14, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fa83f9be753df64a33f088d3d6a88494?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-08-14, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
