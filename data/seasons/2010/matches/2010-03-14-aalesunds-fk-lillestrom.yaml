@@ -32,6 +32,28 @@ events:
     type: goal
     team: home
     player: Diego Silva
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Amund Skiri
+      - Jonatan Tollås Nation
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Magnus Sylling Olsen
+      - Johan Arneng
+      - Jonathan Parr
+      - Demar Phillips
+      - Peter Orry Larsen
+      - Tor Hogne Aarøy
+    subs:
+      - Sten Michael Grytebust
+      - Enar Jääger
+      - Pablo Herrera
+      - Alexander Mathisen
+      - Trond Fredriksen
+      - Diego Silva
+      - Glenn Roberts
 externalReports: []
 providers:
   - providerId: rsssf
@@ -57,6 +79,12 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/289535
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+    note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertall og dommer på siden stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []
