@@ -83,7 +83,7 @@ describe("autoritativ discovery closure-ledger", () => {
     // Sju andre rader fra høsten 1956 er koblet til kamper lest i Tidens Krav.
     // KFK- og Langevåg-radene fra våren 1957 i årets medlemsblad er også koblet. Det samme er to
     // rader fra kretsens vårcup i april 1958, tre fra Herds sommercup i juli 1958 og CFK-raden fra
-    // høsten 1965, koblet til kampen Sunnmørsposten daterer.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(55);
+    // høsten 1965, koblet til kampen Sunnmørsposten daterer, og to av privatkampene fra 1958.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(53);
   }, 120_000);
 });
