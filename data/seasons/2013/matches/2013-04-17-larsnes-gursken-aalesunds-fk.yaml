@@ -11,11 +11,12 @@ competition:
 home:
   clubId: larsnes-gursken
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: river-plate-stadion
 neutralVenue: false
 attendance: 1208
 referee: Even Myrheim
@@ -40,7 +41,29 @@ events:
     type: goal
     team: away
     player: Andreas Nordvik
-externalReports: []
+lineups:
+  away:
+    formation: 4-3-3
+    starters:
+      - Lasse Staw
+      - Hugues Wembangomo
+      - Jonatan Tollås
+      - Andreas Nordvik
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Fredrik Carlsen
+      - Michael Barrantes
+      - Christian Myklebust
+      - Tremaine Stewart
+      - Abderrazzak Hamdallah
+    subs:
+      - Izatullah Ahmadzei
+      - Edvard Skagestad
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/25ca31c83f449b09297c163253f70083?page=33
+    date: 2013-04-18
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-larsnesgursken/ew3j9gq#1435826
@@ -64,6 +87,16 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/25ca31c83f449b09297c163253f70083?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-04-18, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2013
     page: "34"
