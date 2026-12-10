@@ -6281,6 +6281,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1954-10-18, side 2, bekrefter Kristiansund Fotballklubb–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-04-17-aalesunds-fk-aksla
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 4f9995acfbdb1920b71dff04f46422a4
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550418_73_88_1
+        url: https://www.nb.no/items/4f9995acfbdb1920b71dff04f46422a4?page=1
+        issued: 1955-04-18
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 4f9995acfbdb1920b71dff04f46422a4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550418_73_88_1
+    url: https://www.nb.no/items/4f9995acfbdb1920b71dff04f46422a4?page=1
+    issued: 1955-04-18
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 8
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-04-18, side 2, bekrefter Aalesunds FK–Aksla 6–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-04-22-aalesunds-fk-rollon
     status: no_ocr_candidate
     reviewMethod: ocr_api
@@ -6338,6 +6376,46 @@ entries:
       canonical: 2-0
       newspaper: 4-1
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+  - matchId: 1955-04-30-skarbovik-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 931855eb474e88979c0e5f82cff94743
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550502_73_100_1
+        url: https://www.nb.no/items/931855eb474e88979c0e5f82cff94743?page=1
+        issued: 1955-05-02
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 931855eb474e88979c0e5f82cff94743
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550502_73_100_1
+    url: https://www.nb.no/items/931855eb474e88979c0e5f82cff94743?page=1
+    issued: 1955-05-02
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 9
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-05-02, side 2, bekrefter Skarbøvik–Aalesunds FK 2–7. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-05-15-rollon-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -6526,6 +6604,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1955-06-18-aalesunds-fk-langevag
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 052248e241d94084f04dbc2817d187a4
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550620_73_139_1
+        url: https://www.nb.no/items/052248e241d94084f04dbc2817d187a4?page=1
+        issued: 1955-06-20
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 052248e241d94084f04dbc2817d187a4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550620_73_139_1
+    url: https://www.nb.no/items/052248e241d94084f04dbc2817d187a4?page=1
+    issued: 1955-06-20
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 1
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-06-20, side 2, bekrefter Aalesunds FK–Langevåg 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-07-11-aalesunds-fk-hodd
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -6562,6 +6680,119 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1955-07-12-aalesunds-fk-snogg
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: b8a01f4f359acf1b8c0fdc54d7e6a50a
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550713_73_159_1
+        url: https://www.nb.no/items/b8a01f4f359acf1b8c0fdc54d7e6a50a?page=4
+        issued: 1955-07-13
+        page: "5"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: b8a01f4f359acf1b8c0fdc54d7e6a50a
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550713_73_159_1
+    url: https://www.nb.no/items/b8a01f4f359acf1b8c0fdc54d7e6a50a?page=4
+    issued: 1955-07-13
+    page: "5"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-07-13, side 5, bekrefter Aalesunds FK–Snøgg 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-07-19-arstad-il-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 392b66b18dd198e380c408cd97ddabe1
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550720_73_165_1
+        url: https://www.nb.no/items/392b66b18dd198e380c408cd97ddabe1?page=3
+        issued: 1955-07-20
+        page: "4"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 392b66b18dd198e380c408cd97ddabe1
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550720_73_165_1
+    url: https://www.nb.no/items/392b66b18dd198e380c408cd97ddabe1?page=3
+    issued: 1955-07-20
+    page: "4"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-07-20, side 4, bekrefter Årstad IL–Aalesunds FK 5–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-07-21-voss-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 35f38857deb9fd6400490d3d5224cfeb
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550722_73_167_1
+        url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
+        issued: 1955-07-22
+        page: "4"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 35f38857deb9fd6400490d3d5224cfeb
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550722_73_167_1
+    url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
+    issued: 1955-07-22
+    page: "4"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-07-22, side 4, bekrefter Voss–Aalesunds FK 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-07-24-maloy-il-aalesunds-fk
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -6598,6 +6829,85 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1955-07-29-aalesunds-fk-herd
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 453e5793f189242fb9fd3eefb6d66673
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550730_73_174_1
+        url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
+        issued: 1955-07-30
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 453e5793f189242fb9fd3eefb6d66673
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550730_73_174_1
+    url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
+    issued: 1955-07-30
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-07-30, side 6, bekrefter Aalesunds FK–Herd 4–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-08-02-aalesunds-fk-rollon
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 4b4eaab5f3ec83ee3a84cf0b0819dada
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550803_73_177_1
+        url: https://www.nb.no/items/4b4eaab5f3ec83ee3a84cf0b0819dada?page=2
+        issued: 1955-08-03
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 4b4eaab5f3ec83ee3a84cf0b0819dada
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550803_73_177_1
+    url: https://www.nb.no/items/4b4eaab5f3ec83ee3a84cf0b0819dada?page=2
+    issued: 1955-08-03
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-08-03, side 3, bekrefter Aalesunds FK–Rollon 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-08-14-aalesunds-fk-kfk
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -7156,6 +7466,43 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1956-08-27, side 2, bekrefter Hødd–Aalesunds FK 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-04-07-aalesunds-fk-aksla
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 338a87afe28795cb089a1ecd3e343183
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570408_75_83_1
+        url: https://www.nb.no/items/338a87afe28795cb089a1ecd3e343183?page=5
+        issued: 1957-04-08
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 338a87afe28795cb089a1ecd3e343183
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570408_75_83_1
+    url: https://www.nb.no/items/338a87afe28795cb089a1ecd3e343183?page=5
+    issued: 1957-04-08
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-04-08, side 6, bekrefter Aalesunds FK–Aksla 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-04-11-aalesunds-fk-spjelkavik
     status: ocr_correlated
     reviewMethod: facsimile

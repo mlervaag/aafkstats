@@ -1,0 +1,81 @@
+id: 1957-04-07-aalesunds-fk-aksla
+date: 1957-04-07
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1957
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Bjarne Skytterholm
+  - type: goal
+    team: home
+    player: Bjarne Skytterholm
+  - type: goal
+    team: home
+    player: Bjarne Skytterholm
+  - type: goal
+    team: home
+    player: Odd Svein Kalvø
+  - type: goal
+    team: away
+    player: Kjell Woldstad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/338a87afe28795cb089a1ecd3e343183?page=5
+    date: 1957-04-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/338a87afe28795cb089a1ecd3e343183?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 8.4.1957 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder ÅFKs «treningskamp på Nørvebanen i går», søndag 7. april, som ÅFK vant 4–1 over Aksla. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/338a87afe28795cb089a1ecd3e343183?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-04-08, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 44) fører privatkampen ÅFK–Aksla 4–1.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Aksla 4—1».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

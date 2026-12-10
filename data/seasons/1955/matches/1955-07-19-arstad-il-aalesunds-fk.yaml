@@ -1,0 +1,57 @@
+id: 1955-07-19-arstad-il-aalesunds-fk
+date: 1955-07-19
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: arstad-il
+  score: 5
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/392b66b18dd198e380c408cd97ddabe1?page=3
+    date: 1955-07-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/392b66b18dd198e380c408cd97ddabe1?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 20.7.1955 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK spilte «i går», tirsdag 19. juli, sin første kamp på Vestlandsturneen, mot Årstad på Kronsminde stadion i Bergen, og tapte 5–0. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/392b66b18dd198e380c408cd97ddabe1?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-07-20, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Årstad* 0—5», der stjerna merker bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

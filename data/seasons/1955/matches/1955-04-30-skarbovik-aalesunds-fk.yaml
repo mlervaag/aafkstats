@@ -1,0 +1,89 @@
+id: 1955-04-30-skarbovik-aalesunds-fk
+date: 1955-04-30
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: skarbovik
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 7
+  halfTimeScore: 3
+neutralVenue: false
+referee: Reidar Borch-Walderhaug
+events:
+  - type: goal
+    team: away
+    player: Finsnes
+  - type: goal
+    team: away
+    player: Finsnes
+  - type: goal
+    team: away
+    player: Finsnes
+  - type: goal
+    team: away
+    player: Larsen
+  - type: goal
+    team: away
+    player: Larsen
+  - type: goal
+    team: away
+    player: Mogstad
+  - type: goal
+    team: away
+    player: Finsnes
+  - minute: 85
+    type: goal
+    team: home
+    player: Johan Bjerknes
+  - minute: 85
+    type: goal
+    team: home
+    player: Johan Bjerknes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/931855eb474e88979c0e5f82cff94743?page=1
+    date: 1955-05-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/931855eb474e88979c0e5f82cff94743?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 2.5.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder treningskampen mellom ÅFK og Skarbøvik, som ÅFK vant 7–2, og sier at det seirende laget ikke hadde svake punkter «lørdag», 30. april. Overskriften setter ÅFK først, men referatet nevner ikke banen; 1965-bladet merker kampen som bortekamp. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/931855eb474e88979c0e5f82cff94743?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-05-02, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Skarbøvik* 7—2», der stjerna merker bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

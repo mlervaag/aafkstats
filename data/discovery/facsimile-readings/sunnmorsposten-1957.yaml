@@ -13,6 +13,8 @@
 # 11.4 og finale mot Rollon 13.4 på Nørvebanen, NM 1. runde mot Eid 9.6, privatkampen mot Aksla
 # 14.6 og semifinalen i Herds sommercup 16.7, de tre siste på Aksla stadion.
 #
+# Så kommer privatkampen mot Aksla på Nørvebanen 7.4, som medlemsbladene også fører uten dato.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
 contract: nb-facsimile-readings@1
@@ -197,3 +199,20 @@ readings:
     note: >-
       Asbjørn Nilsen scoret kampens eneste mål i slutten av kampen, så pausen var 0–0. Sigurd Tafjord
       reddet Helge Skulstads straffe i 20. minutt. Ingen laguttak eller tilskuertall.
+  - matchId: 1957-04-07-aalesunds-fk-aksla
+    issueId: "338a87afe28795cb089a1ecd3e343183"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570408_75_83_1
+    issued: 1957-04-08
+    page: 6
+    printed: { home: 4, away: 1 }
+    venue: Nørvebanen
+    events:
+      - { type: goal, team: home, player: Bjarne Skytterholm }
+      - { type: goal, team: home, player: Bjarne Skytterholm }
+      - { type: goal, team: home, player: Bjarne Skytterholm }
+      - { type: goal, team: home, player: Odd Svein Kalvø }
+      - { type: goal, team: away, player: Kjell Woldstad }
+    note: >-
+      Omgangene var på 30 minutter. Bjarne Skytterholm scoret tre og Odd Svein Kalvø ett for ÅFK,
+      Kjell Woldstad for Aksla. Referatet gir ikke minuttene, pausestillingen eller dommeren, så
+      rekkefølgen er lesingens. Ingen laguttak eller tilskuertall.
