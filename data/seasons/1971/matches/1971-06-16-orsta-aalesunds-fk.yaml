@@ -1,0 +1,57 @@
+id: 1971-06-16-orsta-aalesunds-fk
+date: 1971-06-16
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1971
+  stage: regular_season
+  round: 1
+home:
+  clubId: orsta
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+venueId: orsta-stadion
+neutralVenue: false
+attendance: 1000
+events:
+  - minute: 35
+    type: goal
+    team: away
+    player: Kallen Johannessen
+  - type: goal
+    team: away
+    player: Jan Refsnes
+  - minute: 87
+    type: goal
+    team: away
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c4878d862349ae4203448aa5360e1f80?page=5
+    date: 1971-06-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c4878d862349ae4203448aa5360e1f80?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten torsdag 17.6.1971 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. «ÅFK vann for stort 3–0 over Ørsta i 1. runde-omkampen» på Ørsta stadion «i går kveld», onsdag 16. juni (omkampen ble fastsatt av NFF, SMP 10.6.1971 s. 6). Over 1000 tilskuere. Pausestillingen var 0–2. Kallen Johannessen scoret i 35. minutt og Jan Refsnes like etter («måla kom i løpet av to minutt»). Tre minutter før slutt satte Svein Rødland inn 0–3 direkte på frispark fra Kallen. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
