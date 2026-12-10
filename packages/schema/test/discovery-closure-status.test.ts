@@ -34,12 +34,16 @@ describe("autoritativ discovery closure-ledger", () => {
     const report = await buildDiscoveryClosureStatus();
     const withdrawn = report.entries.filter((entry) => entry.withdrawn);
 
-    // Medlemsbladet 1960, nr. 1–2 og 4–19: sto ikke i bladet.
-    expect(withdrawn).toHaveLength(18);
-    expect(withdrawn.every((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1960-146a")).toBe(true);
-    expect(withdrawn.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([1, 2, ...Array.from({ length: 16 }, (_, index) => index + 4)]);
+    // Medlemsbladet 1960, nr. 1–2 og 4–19: sto ikke i bladet. Medlemsbladet 1958, nr. 8: siden
+    // raden viste til, har ikke resultatet. Nr. 9 i 1958-bladet er også trukket, men hypotesen den
+    // hørte til, bygger også på 1965-bladets rad for 0–0 i Kristiansund. Den raden står og er koblet,
+    // så hypotesen er ikke avsluttet og nr. 9 får ingen egen oppføring.
+    expect(withdrawn).toHaveLength(19);
+    const from1960 = withdrawn.filter((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1960-146a");
+    expect(from1960.map((entry) => entry.currentCoordinate.no).sort((a, b) => a - b)).toEqual([1, 2, ...Array.from({ length: 16 }, (_, index) => index + 4)]);
+    expect(withdrawn.filter((entry) => entry.sourceId === "medlemsblad-for-aalesunds-fotb-1958-5725").map((entry) => entry.currentCoordinate.no)).toEqual([8]);
     expect(withdrawn.every((entry) => entry.terminalStatus === "rejected_source_mismatch" && entry.canonical.matchId === null && entry.community.status === "none")).toBe(true);
-    expect(report.totals.terminal_rejected_source_mismatch).toBe(31);
+    expect(report.totals.terminal_rejected_source_mismatch).toBe(32);
     const waiting = new Set([...report.closureQueue.needsVisualReview, ...report.closureQueue.readyForCanonicalization, ...report.closureQueue.communityResearch]);
     expect(withdrawn.some((entry) => waiting.has(entry.sourceClaimId))).toBe(false);
     // De tre fellesskapskandidatene som var laget for dem, henger fortsatt på riktig oppføring.
@@ -98,6 +102,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // 1957 er koblet etter at en annonse og Sunnmøre Arbeideravis ga dagen. Det samme gjelder
     // radene for Rollon 4–1 og Aksla 2–2 våren 1957, som avisene daterte til 27.4 og 23.5, og
     // radene for de to Guard-kampene i vår- og sommercupen 1957, der Sunnmøre Arbeideravis avgjorde.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(17);
+    // KFK-raden fra våren 1958 i årets medlemsblad er trukket, fordi siden den viste til ikke har
+    // resultatet.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(16);
   }, 120_000);
 });
