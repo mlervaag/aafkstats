@@ -1,0 +1,131 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1968–1971.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller tomme felt i sju kamper som allerede står i arkivet, og som ikke er lest i
+# dateringsfilene sunnmorsposten-1968.yaml til sunnmorsposten-1971.yaml. Stabæk–ÅFK 23.5.1971
+# og Skeid–ÅFK 19.9.1971 er ikke med, fordi Sunnmørsposten mangler referatet fra dem.
+#
+# Minuttene i 2. omgang er regnet fra pause, så 17. minutt av 2. omgang er 62. Der referatet
+# bare sier at målet kom «rett før pause» eller «i begynnelsen», står det uten minutt, i den
+# rekkefølgen referatet har målene. Omtrentlige tilskuertall («ca.», «nesten») står i lesingen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1968-1971-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1968-06-30-aalesunds-fk-molde-fk
+    issueId: "ef4a36f7aee35868409b81ff964d350e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19680628_86_147_1
+    issued: 1968-06-28
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Bjørgulv Iversen
+    refereeClub: Brann
+    events:
+      - { minute: 49, type: goal, team: away, player: Harry Hestad }
+    note: >-
+      Referatet sto fredag 28.6, så kampen ble spilt før 30.6, som arkivet har. Hestads mål kom
+      fire minutter ut i 2. omgang. Bugge Aarøe brente straffespark etter fire minutter. Banen og
+      tilskuertallet er ikke nevnt.
+  - matchId: 1969-05-26-aalesunds-fk-stabaek
+    issueId: "42efa2f48be02eaba93684048d1f90c7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19690527_87_118_1
+    issued: 1969-05-27
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    attendanceApprox: 1500
+    referee: Einar Nervik
+    refereeClub: Falken
+    events:
+      - { minute: 15, type: goal, team: home, player: Per Skotte }
+      - { minute: 34, type: goal, team: home, player: Per Skotte }
+      - { type: goal, team: home, player: Rebbestad }
+    note: >-
+      Rebbestads mål kom et par sekunder før pause og står uten minutt. Referatet nevner ikke
+      banen.
+  - matchId: 1970-05-03-aalesunds-fk-aurskog
+    issueId: "cdf06e7c33d07d17846a5f9810bd0ae0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19700504_88_101_1
+    issued: 1970-05-04
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Robert Iversen
+    events:
+      - { type: goal, team: home, player: Per Skotte }
+      - { minute: 89, type: goal, team: away, player: Arve Solberg }
+    note: >-
+      Skottes mål kom rett før pause og står uten minutt. Overskriften har 2000 tilskuere, teksten
+      1750 betalende voksne; arkivet har 2000. Dommerens klubb er ikke oppgitt.
+  - matchId: 1971-05-16-eidsvold-turn-aalesunds-fk
+    issueId: "b67b83480fe66aae8861098b30b6ad82"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710518_89_112_1
+    issued: 1971-05-18
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 2800
+    events:
+      - { minute: 62, type: goal, team: away, player: Arnulf Klausen }
+    note: >-
+      Spilt på Myre stadion i Eidsvoll, som ikke står i stadionlista. Klausens mål kom i 2.
+      omgangs 17. minutt. Dommeren er ikke nevnt.
+  - matchId: 1971-05-29-raufoss-il-aalesunds-fk
+    issueId: "21c25ccf81aea816cc9765afe6fd2461"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710601_89_122_1
+    issued: 1971-06-01
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Raufoss stadion
+    referee: Ivar Fredriksen
+    refereeClub: Lillestrøm
+    events:
+      - { type: goal, team: away, player: Arnulf Klausen }
+    note: >-
+      Målet kom etter et hjørnespark ÅFK fikk etter 20 minutter, og står uten minutt; Tidens Krav
+      har 21. minutt. Teksten sier bare at noen hundre så kampen, som ble spilt pinseaften.
+  - matchId: 1971-08-01-aalesunds-fk-bodo-glimt
+    issueId: "524d29987791865ff133fd0f66192ea9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710802_89_175_1
+    issued: 1971-08-02
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 1000
+    referee: Odd Løseth
+    refereeClub: Ranheim
+    events:
+      - { minute: 54, type: goal, team: home, player: Arnulf Klausen }
+    note: >-
+      Klausen headet inn et frispark ni minutter ut i 2. omgang. Banen er ikke navngitt.
+      Linjedommere var Åsmund Godø og Robert Iversen.
+  - matchId: 1971-08-15-mjolner-aalesunds-fk
+    issueId: "0580671b0434ae4f4128a0e2112a0ef6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19710816_89_187_1
+    issued: 1971-08-16
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendanceApprox: 4000
+    referee: Kjell Berg
+    refereeClub: Tromsø
+    events:
+      - { type: goal, team: home, player: Geir Indregard }
+      - { minute: 25, type: goal, team: away, player: Kjell Havnevik }
+      - { type: goal, team: home, player: John Willy Hofstad }
+    note: >-
+      Ved Indregards tidlige mål dyttet keeper Bjørn Nilsen ballen over streken, og ÅFK-oppmannen
+      kaller det selvmål. Hofstads mål står «i det 29. min.» i omtalen av 2. omgang, og føres uten
+      minutt. Spilt i Narvik.
