@@ -9,6 +9,10 @@
 # og i lesingen av Sunnmørsposten. Avisa skriver dommeren «Johnny Valle». Sunnmørsposten og
 # arkivet har Johnny Walle.
 #
+# Treningskampen Rollon–ÅFK 13.4.1956 står i Sunnmørsposten som 4–1 til Rollon, men i 1965-bladet
+# som «ÅFK—Rollon 1—3». Avisa har eget referat og avgjør resultatet. Den nevner ingen målscorere,
+# så målrekka føres fra Sunnmørsposten.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1956.yaml
 contract: nb-facsimile-readings@1
@@ -48,3 +52,23 @@ readings:
       Begge målene i 1. omgang kom de siste fem minuttene. Selvmålet kom direkte etter corner fra
       Nils Salen. Einar Aas sto i ÅFKs mål i 1. omgang og Tafjord i 2. Avisa oppgir noe over 500
       tilskuere.
+  - matchId: 1956-04-13-aalesunds-fk-rollon
+    issueId: "38280802ba18206bc5e5f4d2e0a29159"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19560414_33_86_1
+    issued: 1956-04-14
+    page: 8
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 3 }
+    venue: Nørvebana
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet nevner ingen målscorere. Målrekka føres fra Sunnmørsposten.
+    note: >-
+      Avisa gir 45 minutter i 1. omgang og 35 i 2. Begge lag satte inn nye spillere i pausen, Rollon
+      to og ÅFK tre. Avisa oppgir en god del tilskuere.

@@ -27,6 +27,10 @@
 # 8 minutter» av 2. omgang, Sunnmøre Arbeideravis til det fjerde, så målet står uten minutt.
 # Seiersmålet «7 minutter før full tid» føres som 83.
 #
+# Så seriekampen Volda–ÅFK 2–2 på Volda stadion søndag 7.9. Referatet har ingen dag, men
+# Sunnmøre Arbeideravis sier «i går» samme mandag. Avisene er uenige om minuttet på 2–2 (12 og 15
+# minutter etter pause), så målet står uten minutt.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
 contract: nb-facsimile-readings@1
@@ -362,3 +366,21 @@ readings:
     note: >-
       Arne Jeppesen utliknet for Rollon på et hurtig oppløp, og Arne Finsnes avgjorde. Keeperen Leif
       Otto Jeppesen er en annen spiller enn målscoreren. Ingen laguttak eller tilskuertall.
+  - matchId: 1958-09-07-volda-aalesunds-fk
+    issueId: "4553c756a4c3cdee3a549a47c5da9c40"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580908_76_207_1
+    issued: 1958-09-08
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Volda stadion
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { minute: 27, type: goal, team: home, player: Iversen }
+      - { minute: 37, type: goal, team: home, player: Kjell Hove }
+      - { minute: 40, type: goal, team: away, player: Arne Finsnes }
+      - { type: goal, team: away, player: Arne Finsnes }
+    note: >-
+      Finsnes reduserte etter en soloprestasjon og utliknet på heading etter innlegg fra Luthentun.
+      Iversen er Voldas senterløper. Ingen laguttak eller tilskuertall.

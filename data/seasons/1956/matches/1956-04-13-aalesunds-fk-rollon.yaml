@@ -1,0 +1,112 @@
+id: 1956-04-13-aalesunds-fk-rollon
+date: 1956-04-13
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 4
+  halfTimeScore: 3
+venueId: norvebana
+neutralVenue: false
+referee: Arthur Johannesen
+events:
+  - minute: 14
+    type: goal
+    team: away
+    player: Ørvar Tollås
+  - type: goal
+    team: away
+    player: Ørvar Tollås
+  - type: goal
+    team: away
+    player: Kalvø
+  - type: goal
+    team: away
+    player: Ørvar Tollås
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6b9da38ffbcf0f022944e045f59e36dc?page=6
+    date: 1956-04-14
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/38280802ba18206bc5e5f4d2e0a29159?page=7
+    date: 1956-04-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b9da38ffbcf0f022944e045f59e36dc?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 14.4.1956 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Rollon vant 4–1 over AaFK «i en treningskamp på Nørvebana i går», fredag 13. april. Avisa setter Rollon først, men 1965-bladet fører kampen uten bortemerke, så ÅFK står som hjemmelag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38280802ba18206bc5e5f4d2e0a29159?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis lørdag 14.4.1956 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Rollon vant 4–1 over Aa.F.K. «i en treningskamp på Nørvebana i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b9da38ffbcf0f022944e045f59e36dc?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-04-14, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38280802ba18206bc5e5f4d2e0a29159?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1956-04-14, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Rollon 1—3» først under privatkampene. Resultatet er ikke ført herfra, se konfliktene.
+confidence: confirmed
+conflicts:
+  - field: away.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 14.4.1956 s. 7: Rollon vant 4–1."
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 14.4.1956 s. 8: Rollon vant 4–1 etter 3–0 ved pause."
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 14: «ÅFK—Rollon 1—3»."
+    resolved: true
+    chosen: 4
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat og er enig med Sunnmørsposten om at Rollon vant 4–1. 50-årsoversikten i 1965 har 1–3."
+    locked: false
+tags: []
+aliases: {}
+manual: []
