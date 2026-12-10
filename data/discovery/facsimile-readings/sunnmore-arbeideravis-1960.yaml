@@ -1,0 +1,75 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis, sesongen 1960. Bare fakta fra referatene.
+# Ingen avistekst, ingen bilder.
+#
+# Seriekampen ÅFK–Skarbøvik 3–2 på Aksla torsdag 19.5.1960 står i 1965-bladet som
+# «ÅFK—Spjelkavik 3—2». Avisa har eget referat og sier Skarbøvik, som Sunnmørsposten,
+# Tidens Krav og 1960-bladet. Den har Drønnen på 2–2, der Sunnmørsposten har Arne Walderhaug,
+# så målrekka holdes tilbake her og i lesingen av Sunnmørsposten.
+#
+# Seriekampen ÅFK–Framtid 5–1 på Aksla søndag 2.10.1960 står i 1965-bladet som «ÅFK—Framtid 5—0».
+# Avisa har eget referat med 5–1, som Sunnmørsposten og 1960-bladet. Den har Kjell Iversen på
+# 4–1, der Sunnmørsposten har Strømsheim. Dommeren er Arne Henningsen, Guard, der Sunnmørsposten
+# har Øiv. Haagensen, ÅFK. Tidens Krav 3.10.1960 s. 8 har samme tekst som denne avisa og teller
+# ikke som egen kilde. Målrekka og dommeren holdes derfor tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1960.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1960-05-19-aalesunds-fk-skarbovik
+    issueId: "7cf558213f574094857e9c8949ef16ac"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19600520_37_115_1
+    issued: 1960-05-20
+    page: 2
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    attendanceApprox: 1000
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { type: penalty_goal, team: away, player: Tor Inge Skuseth }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: home, player: Bror Johansen }
+      - { type: goal, team: away, player: Drønnen }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+    eventsWithheld: >-
+      Sunnmørsposten har Arne Walderhaug på 2–2 etter innlegg fra Gjerde. Her scoret y.v. Drønnen
+      etter pasning fra Arnfinn Gjerde. Tidens Krav navngir ingen. Målrekka holdes tilbake til en
+      tredje kilde avgjør.
+    note: >-
+      Avisa skriver om «gårsdagens» seriekamp mot Skarbøvik og kaller laget SIF. Alle målene kom i
+      2. omgang, og avisa teller minuttene fra pause. Tilskuertallet er omtrentlig. Ingen laguttak.
+  - matchId: 1960-10-02-aalesunds-fk-framtid
+    issueId: "75f1cf27cf4d744a71fdd3a7a1f1474e"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19601003_37_229_1
+    issued: 1960-10-03
+    page: 4
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: penalty_goal, team: home, player: Karsten Vadseth }
+    eventsWithheld: >-
+      Sunnmørsposten har Strømsheim på 4–1. Her scoret Kjell Iversen 4–1 med hjelp fra Framtids
+      høyreback. Tidens Krav har samme tekst som denne avisa. Målrekka holdes tilbake til en tredje
+      kilde avgjør.
+    note: >-
+      Avisa sier at ÅFK var under pari «i går». 1–0 kom i siste minutt av 1. omgang, og avisa teller
+      minuttene fra pause. Framtids indre venstre scoret 3–1 og er ikke navngitt. Dommeren står
+      ikke, se hodet. Ingen tilskuertall eller laguttak.

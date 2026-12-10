@@ -14,12 +14,19 @@ away:
   clubId: skarbovik
   score: 2
   halfTimeScore: 0
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannessen
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/c9c9ccff86afae036c46b0664c53454f?page=7
+    date: 1960-05-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0550c1c68e4f60619052f3e07207782f?page=9
+    date: 1960-05-20
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/7cf558213f574094857e9c8949ef16ac?page=1
     date: 1960-05-20
 providers:
   - providerId: nasjonalbiblioteket
@@ -36,11 +43,19 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 20.5.1960 s. 8. Notisen sier at Ålesund slo Skarbøvik 3–2 i en annendivisjonskamp på Aksla stadion «i går», torsdag 19. mai, og at det sto 0–0 ved pause. Kampen var satt opp til 1. mai, men Tidens Krav 2.5.1960 s. 2 melder den avlyst. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0550c1c68e4f60619052f3e07207782f?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1960-05-20, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7cf558213f574094857e9c8949ef16ac?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1960-05-20, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
     page: "60"
@@ -50,3 +65,37 @@ sources:
       - home.score
       - away.score
     note: Resultatlisten (s. 60) fører ÅFK–Skarbøvik 3–2 i vårens seriekamper. Begge terminlistene (s. 5 og s. 16) setter kampen opp som hjemmekamp.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1960 (s. 15) fører «ÅFK—Spjelkavik 3—2» under seriekampene. Motstanderen er ikke ført herfra, se konflikten.
+confidence: confirmed
+conflicts:
+  - field: away.clubId
+    values:
+      - value: skarbovik
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 20.5.1960 s. 8: Ålesund slo Skarbøvik 3–2."
+      - value: skarbovik
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 20.5.1960 s. 2: eget referat fra seriekampen mot Skarbøvik, 3–2."
+      - value: skarbovik
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1960 s. 60: ÅFK–Skarbøvik 3–2."
+      - value: spjelkavik
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Spjelkavik 3—2»."
+    resolved: true
+    chosen: skarbovik
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat og sier Skarbøvik, som Tidens Krav og medlemsbladet for 1960. Sunnmørsposten skriver SIF. Spjelkavik spilte ikke i ÅFKs serie i 1960."
+    locked: false
+tags: []
+aliases: {}
+manual: []
