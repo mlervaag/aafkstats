@@ -9,13 +9,14 @@ competition:
 home:
   clubId: lillestrom
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: arasen-stadion
 neutralVenue: false
+referee: Gunnar Larsen
 events:
   - type: goal
     team: home
@@ -23,6 +24,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/c2f62fe89d5183f9dd4ea367af1da8f6?page=6
+    date: 1974-09-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/be66ccf252b942029353bfa64aad89c8?page=5
     date: 1974-09-30
 providers:
   - providerId: nasjonalbiblioteket
@@ -43,6 +47,15 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1974-09-30, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/be66ccf252b942029353bfa64aad89c8?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-09-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

@@ -9,11 +9,11 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: clausenengen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
 referee: Einar Halle
@@ -24,6 +24,9 @@ externalReports:
     date: 1974-04-29
   - publisher: Tidens Krav
     url: https://www.nb.no/items/db8f43001392c59771681d11d7f07ad9?page=6
+    date: 1974-04-29
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/087df7c7372fb742fe9f0834f2a51a47?page=6
     date: 1974-04-29
 providers:
   - providerId: nasjonalbiblioteket
@@ -39,6 +42,14 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 1974-04-29, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/087df7c7372fb742fe9f0834f2a51a47?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-04-29, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
     page: "9"

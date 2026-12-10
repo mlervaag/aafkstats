@@ -16,6 +16,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1968–1971 | Sunnmørsposten | 7 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfilene. Stabæk og Skeid 1971 har ikke referat i avisa. Ingen laguttak. Se avvikene under 1968–1971 |
 | 1972 | Sunnmørsposten | 12 av 14 | Bare kamper som manglet felt og ikke sto i dateringsfila. Utgavene 8.5 og 11.9 mangler hos NB. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1972 |
 | 1973 | Sunnmørsposten | 9 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Se avvikene under 1973 |
+| 1974 | Sunnmørsposten | 13 av 13 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1974 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -389,6 +390,35 @@ minutter før slutt. De andre målene sto i arkivet fra Tidens Krav. Disse avvik
 - `1973-09-02-vard-haugesund-aalesunds-fk`: avisa skriver bare at kampen ble spilt i Haugesund.
 - `1973-09-30-steinkjer-aalesunds-fk`: avisa nevner verken dommer eller tilskuertall. Det gule
   kortet til Rødland i andre omgang har ikke minutt og er ikke ført.
+
+### 1974
+
+Tretten kamper som manglet felt og ikke er lest i dateringsfila, står i
+`sunnmorsposten-1974-felt.yaml`. ÅFK–Moss 12.5 hadde ingen målrekke, og den kommer herfra: Kjell
+Bjørn Røssevoll scoret i 9. minutt og tre minutter på overtid i første omgang, og Ole J. Henriksen
+reduserte etter 65 minutter. OCR hadde lest 3–1, så kampen sto som konfliktkandidat. Faksimilen har
+2–1. De andre målene sto i arkivet fra Tidens Krav. Disse avvikene står åpne:
+
+- `1974-09-08-aalesunds-fk-frigg`: Sunnmørsposten gir målet etter ti minutter til Egil Olsen, etter
+  at keeper Bjørn Nilsen mistet et løst skudd. Tidens Krav kaller det selvmål. Målrekka i arkivet er
+  tom, og målet føres ikke på spiller før en tredje avis har avgjort det.
+- `1974-05-05-steinkjer-aalesunds-fk`: Steinkjers mål etter 70 minutter var et skudd fra Ragnar Wist
+  i stolpen og via beina på en ÅFK-forsvarer, og avisa kaller det «et halvt selvmål». Kallen
+  Johannessen utlignet etter 76 minutter. Målrekka er holdt tilbake, siden det ene målet ikke har
+  noen målscorer.
+- `1974-05-26-frigg-aalesunds-fk`: avisa gir Friggs mål til Egil «Drillo» Olsen, der arkivet har
+  Willy Olsen. Målene er holdt tilbake, så arkivet er uendret.
+- `1974-08-25-moss-aalesunds-fk`: avisa sier at Moss-kapteinen Kjell Magnussen tok straffesparket
+  Nilsen reddet, fem minutter før slutt. Arkivet har bommen i 82. minutt uten spiller, og det står.
+- `1974-09-29-lillestrom-aalesunds-fk`: avisa har målet til Tom Lund et kvarter før slutt. Arkivet har
+  målet uten minutt, og ingesten fører ikke minuttet inn i et mål som står fra før.
+- `1974-06-16-aalesunds-fk-lillestrom` og `1974-08-04-clausenengen-aalesunds-fk`: dommeren står som
+  Odd Løseth fra Malvik og som bare «Løseth». I 1973 sto han med Ranheim.
+- Tilskuertallene i fem kamper er omtrentlige («drøye», «nærmere», «om lag», «henimot», «ca.») og står
+  bare i lesefila. Moss borte, Eidsvold Turn borte og Frigg borte har verken dommer eller
+  tilskuertall i referatet.
+- Gule kort uten minutt er ikke ført: Henriksen mot ÅFK i mai, ett på hvert lag mot Henning i juni
+  og Svein Løvolds utvisning for to gule mot Lillestrøm i september.
 
 ### 1980
 
@@ -1297,7 +1327,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1973 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1974 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
