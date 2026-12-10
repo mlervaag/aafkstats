@@ -1,0 +1,84 @@
+id: 1964-06-24-langevag-aalesunds-fk
+date: 1964-06-24
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: friendly
+home:
+  clubId: langevag
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+neutralVenue: false
+referee: Bjarne Hoff
+events:
+  - type: goal
+    team: away
+    player: Gunnar Stakkeng
+  - type: goal
+    team: away
+    player: Svein Rødland
+  - type: goal
+    team: away
+    player: John Johnsen
+  - type: goal
+    team: away
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/314248450eaeee4a53054baa3cf42534?page=5
+    date: 1964-06-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/314248450eaeee4a53054baa3cf42534?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 25.6.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om treningskampen mellom Langevåg og ÅFK «i Langevåg i går», onsdag 24. juni, gir 4–0 til ÅFK. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/314248450eaeee4a53054baa3cf42534?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-06-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1964-9418
+    page: "48"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: A-lagets resultater (s. 48) fører «ÅFK—Langevåg* 4—0» mellom Aksla 5–2 og Željezničar 1–5, uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Langevåg* 4—0» som bortekamp, uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
