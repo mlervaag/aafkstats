@@ -7,6 +7,10 @@
 #
 # Avisene er uenige om minuttet på 1–0, så målrekka føres bare fra lesingen av Sunnmørsposten.
 #
+# Seriekampen Volda–ÅFK 2–2 7.9.1958 manglet dagen i Sunnmørsposten. Avisa har eget referat og
+# sier «i går» i mandagsutgaven. Den skriver dommeren «Arthur Johannesen». Sunnmørsposten skriver
+# Johannessen. Målrekka føres fra Sunnmørsposten.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1958.yaml
 contract: nb-facsimile-readings@1
@@ -41,3 +45,22 @@ readings:
       Avisas eget referat gir 2–1 etter 0–0 ved pause og avgjør resultatet mot medlemsbladet for
       1958, som har 2–0. Avisa legger utlikningen til det 27. minuttet av 2. omgang. Dommeren er den
       samme som i Sunnmørsposten.
+  - matchId: 1958-09-07-volda-aalesunds-fk
+    issueId: "f54c5fc3daeb8e05248db1d66c96996a"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19580908_35_206_1
+    issued: 1958-09-08
+    page: 4
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Iversen }
+      - { type: goal, team: home, player: Hove }
+      - { type: goal, team: away, player: Finsnes }
+      - { minute: 60, type: goal, team: away, player: Finsnes }
+    eventsWithheld: Målrekka føres fra Sunnmørsposten. Avisene er uenige om minuttet på 2–2.
+    note: >-
+      Avisa sier at ÅFK la ned protest fordi Hove ikke var spilleberettiget for Volda. Sluttabellen
+      for 1958/59 går bare opp med 2–2. Avisa nevner ikke banen ved navn, bare at Volda spilte
+      hjemme.
