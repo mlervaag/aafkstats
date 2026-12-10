@@ -16,6 +16,7 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
+attendance: 90
 referee: Stig Rune Krokdal
 events:
   - minute: 44
@@ -26,9 +27,45 @@ events:
     type: goal
     team: home
     player: Atle Kevin Angvik
+lineups:
+  home:
+    starters:
+      - Geir Olav Garli
+      - Johan Bernhard Andersen
+      - Lars Vattengård
+      - Knut Arne Bakke
+      - Trond Erik Rønning
+      - Per Erik Gjelstad
+      - Arnt Johny Tanem
+      - Roger Fuglås
+      - Kjetil Steen
+      - John Olav Rædergård
+      - Espen Berg
+    subs:
+      - Nils Helge Garli
+      - Atle Kevin Angvik
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Herman Ekeberg
+      - Joachim Torp
+      - Pål Stadsnes
+      - Glenn Hartmann
+      - Erik Brekken
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Roy Magne Sunde
+      - Ole Johnny Ødegaard
+    subs:
+      - Henrik Arntsen
+      - Johnny Vattøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/32b506cab3a3c4972406efae7c7c1a7b?page=19
+    date: 1999-06-07
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/f3e32e20f36fdb06b00b02fb82eb33e4?page=31
     date: 1999-06-07
 providers:
   - providerId: fotball-no
@@ -54,6 +91,15 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-06-07, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f3e32e20f36fdb06b00b02fb82eb33e4?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-06-07, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

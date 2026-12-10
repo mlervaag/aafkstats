@@ -16,6 +16,7 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
+attendance: 70
 referee: Jan Arild Kleven
 events:
   - minute: 22
@@ -26,9 +27,47 @@ events:
     type: goal
     team: home
     player: Ronny Sundberg
+lineups:
+  home:
+    starters:
+      - Kenneth Flack
+      - Nils Jørgen Brå
+      - Stian Tømmerdal
+      - Frode Monsvoll
+      - Jon Arne Ibbeland
+      - Jørgen Walsøe
+      - Nils Johan Berg
+      - Jan Morten Bjerkan
+      - Trond Winge
+      - Ronny Sundberg
+      - Terje Nyeng
+    subs:
+      - Steffen Sandvær
+      - Oddvar Korsnes
+      - Dag Vidar Hafsås
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Amund Skiri
+      - Herman Ekeberg
+      - Joachim Torp
+      - Erik Brekken
+      - Trond Fredriksen
+      - Arnt Vidar Fiskerstrand
+      - Ole Johnny Ødegaard
+      - Roy Magne Sunde
+      - Pål Stadsnes
+    subs:
+      - Kenneth Ove Sunde
+      - Glenn Hartmann
+      - Christian Busæt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/04f44ef030ccdf35565b98ae6d909a73?page=17
+    date: 1999-04-26
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/c82afee791f2b27f437b8594b32393c3?page=36
     date: 1999-04-26
 providers:
   - providerId: fotball-no
@@ -54,6 +93,15 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-04-26, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c82afee791f2b27f437b8594b32393c3?page=36
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-04-26, side 37, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
