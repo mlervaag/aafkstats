@@ -19,18 +19,18 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2279
-  withSmpMention: 1446
-  matchReports: 1351
-  postMatchEvidence: 1360
-  canonicalLinked: 1377
-  ocrCorrelated: 1364
-  facsimileReviewed: 1230
+  canonicalMatchesInScope: 2280
+  withSmpMention: 1447
+  matchReports: 1352
+  postMatchEvidence: 1361
+  canonicalLinked: 1378
+  ocrCorrelated: 1365
+  facsimileReviewed: 1231
   noOcrCandidate: 70
   notFound: 0
   pending: 830
   residualQueue: 941
-  enrichmentComplete: 1338
+  enrichmentComplete: 1339
   residualNoOcrCandidate: 70
   residualConflictCandidate: 13
   residualPreviewOnly: 14
@@ -38,10 +38,10 @@ totals:
   residualWeakCandidate: 12
   lineups: 1219
   goalscorers: 1746
-  arenas: 1717
+  arenas: 1718
   attendances: 1322
-  referees: 1714
-  halfTimeScores: 2012
+  referees: 1715
+  halfTimeScores: 2013
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
@@ -49,14 +49,14 @@ totals:
   newEvents: 3372
   newArenas: 668
   newAttendances: 517
-  newReferees: 867
-  newHalfTimeScores: 852
+  newReferees: 868
+  newHalfTimeScores: 853
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2015
-  ocrCandidates: 1983
-  visuallyReviewedPages: 1231
+  searchedIssues: 2016
+  ocrCandidates: 1984
+  visuallyReviewedPages: 1232
   averageCandidatesPerReviewedMatch: 1.37
 seasons:
   "1915":
@@ -1460,18 +1460,18 @@ seasons:
     visuallyReviewedPages: 13
     averageCandidatesPerReviewedMatch: 1.77
   "1956":
-    canonicalMatchesInScope: 22
-    withSmpMention: 15
-    matchReports: 15
-    postMatchEvidence: 15
-    canonicalLinked: 15
-    ocrCorrelated: 15
-    facsimileReviewed: 10
+    canonicalMatchesInScope: 23
+    withSmpMention: 16
+    matchReports: 16
+    postMatchEvidence: 16
+    canonicalLinked: 16
+    ocrCorrelated: 16
+    facsimileReviewed: 11
     noOcrCandidate: 0
     notFound: 0
     pending: 7
     residualQueue: 7
-    enrichmentComplete: 15
+    enrichmentComplete: 16
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
@@ -1479,10 +1479,10 @@ seasons:
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 2
-    arenas: 12
+    arenas: 13
     attendances: 0
-    referees: 7
-    halfTimeScores: 8
+    referees: 8
+    halfTimeScores: 9
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -1490,15 +1490,15 @@ seasons:
     newEvents: 16
     newArenas: 0
     newAttendances: 0
-    newReferees: 7
-    newHalfTimeScores: 6
+    newReferees: 8
+    newHalfTimeScores: 7
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 30
-    ocrCandidates: 30
-    visuallyReviewedPages: 10
-    averageCandidatesPerReviewedMatch: 2
+    searchedIssues: 31
+    ocrCandidates: 31
+    visuallyReviewedPages: 11
+    averageCandidatesPerReviewedMatch: 1.94
   "1957":
     canonicalMatchesInScope: 22
     withSmpMention: 14
@@ -16648,6 +16648,57 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1956-07-02, side 6, bekrefter FK Sykkylven–Aalesunds FK 3–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-07-03-aalesunds-fk-langevag
+    date: 1956-07-03
+    season: 1956
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: sommercupen
+    homeAway: home
+    score: 0-5
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8ed4fc42955619c23dd0447d6fd926e3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560704_74_152_1
+      url: https://www.nb.no/items/8ed4fc42955619c23dd0447d6fd926e3?page=2
+      issued: 1956-07-04
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-07-04, side 3, bekrefter Aalesunds FK–Langevåg 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1956-07-08-aalesunds-fk-wiener-sportclub
     date: 1956-07-08
     season: 1956
