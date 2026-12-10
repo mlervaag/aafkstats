@@ -67,6 +67,14 @@ providers:
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1961-04-24, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1961
+    page: "10"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører Sunnmørscupen 1961, avdeling VI, Valder–AAFK 1–0, uten dato.
   - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
     page: "32"
     fields:

@@ -35,6 +35,13 @@
 # lørdag 7.6, der en annonse fredag 6.6 gir dagen og avsparket, og Skarbøvik–ÅFK 1–0 torsdag
 # 26.6. Referatet fra Skarbøvik nevner ikke hvem som scoret.
 #
+# Treningskampen ÅFK–Molde FK 1–4 på Nørvebanen søndag 13.4.1958 har eget referat i både
+# Sunnmørsposten og Sunnmøre Arbeideravis mandag 14.4. Avisene er enige om resultat, pause og
+# dommer, men ikke om hvem som scoret ett av Moldes tre mål etter pause, og ingen av dem gir
+# rekkefølgen. De tre målene står derfor uten navn i kampfilen. Medlemsbladet for 1965 fører
+# en hjemmekamp mot Molde som 2–0 først i oversikten over 1958. Den er ikke koblet hit, fordi
+# resultatet er et helt annet.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
 contract: nb-facsimile-readings@1
@@ -418,3 +425,26 @@ readings:
     note: >-
       Målet kom etter 10 minutter, men referatet nevner ikke hvem som scoret. Ingen dommer,
       tilskuertall eller laguttak.
+  - matchId: 1958-04-13-aalesunds-fk-molde-fk
+    issueId: "48731c6af3e4c2f64557b7f00ab9c2d9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580414_76_85_1
+    issued: 1958-04-14
+    page: 2
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nørvebanen
+    attendanceApprox: 400
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { type: missed_penalty, team: home, player: Arne Finsnes }
+      - { type: goal, team: away, player: Aslak Eikrem }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Tori Fladmark }
+      - { type: goal, team: away }
+    eventsWithheld: Avisene er uenige om hvem som scoret ett av Moldes mål etter pause, og ingen gir rekkefølgen.
+    note: >-
+      Referatet fortsetter på s. 6. Moldes tre mål etter pause kom ved Kåre Elvsås to og Aslak
+      Eikrem ett, og ÅFK reduserte ved «Tori» Fladmark til 1–3 før 1–4. Omgangene var 2 x 35
+      minutter og tilskuertallet «omlag 400». Ingen laguttak.

@@ -16,6 +16,13 @@
 # Avisa gir minuttet for målet, som Sunnmørsposten bare legger omtrent midt i 1. omgang. Minuttet
 # står bare her, fordi kommandoen ikke endrer en målrekke som står.
 #
+# Treningskampen ÅFK–Molde FK 1–4 på Nørvebanen søndag 13.4.1958 har eget referat i både
+# Sunnmørsposten og Sunnmøre Arbeideravis mandag 14.4. Avisene er enige om resultat, pause og
+# dommer, men ikke om hvem som scoret ett av Moldes tre mål etter pause, og ingen av dem gir
+# rekkefølgen. De tre målene står derfor uten navn i kampfilen. Medlemsbladet for 1965 fører
+# en hjemmekamp mot Molde som 2–0 først i oversikten over 1958. Den er ikke koblet hit, fordi
+# resultatet er et helt annet.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1958.yaml
 contract: nb-facsimile-readings@1
@@ -84,3 +91,25 @@ readings:
     note: >-
       Pausen er ikke trykt, men det eneste målet kom i 28. minutt, på hodet etter et innlegg fra Jan
       Larsen. Ingen laguttak, og avisa sier bare at det var mye folk.
+  - matchId: 1958-04-13-aalesunds-fk-molde-fk
+    issueId: "7aaf29cdc72b68e209f4a7ead0f6dbaf"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19580414_35_84_1
+    issued: 1958-04-14
+    page: 4
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nørvebana
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { minute: 18, type: missed_penalty, team: home }
+      - { type: goal, team: away, player: Aslak Eikrem }
+      - { type: goal, team: away, player: Aslak Eikrem }
+      - { type: goal, team: away, player: Kåre Elvsås }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Tori Fladmark }
+    eventsWithheld: Avisene er uenige om hvem som scoret ett av Moldes mål etter pause, og avisa gir ikke rekkefølgen.
+    note: >-
+      Avisa gir Eikrem to mål, Elvsås ett og Moldes ytre høyre ett, uten navn. ÅFKs mål kom i
+      slutten av 2. omgang og gikk via en Molde-spiller, men avisa gir det til «Torild Flatmark».
+      Ingen tilskuertall eller laguttak.
