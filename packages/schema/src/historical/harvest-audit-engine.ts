@@ -209,26 +209,24 @@ export function auditHarvestBatch(context: HarvestAuditContext): HarvestAuditRep
   const settledFindings = new Set(
     (baseManifests?.get(manifest.id)?.findings ?? []).map(settledFindingKey),
   );
-  // En kamp som flyttes til ny dato, får ny ID. Funnet som pekte på den gamle ID-en,
-  // følger med til den nye og er fortsatt det samme funnet: det regnes som avgjort når
-  // BASE har funnet med den gamle ID-en og den gamle kampen ikke lenger finnes i HEAD.
-  const baseFindingsById = new Map(
-    (baseManifests?.get(manifest.id)?.findings ?? []).map((finding) => [finding.id, finding] as const),
-  );
-  const isMovedFrom = (baseFinding: Parameters<typeof settledFindingKey>[0], finding: Parameters<typeof settledFindingKey>[0]) => {
-    if (baseFinding.disposition !== finding.disposition) return false;
-    if (baseFinding.targets.length !== finding.targets.length) return false;
-    return finding.targets.every((target, index) => {
-      const before = baseFinding.targets[index]!;
-      if (before.entity !== target.entity || (before.path ?? "") !== (target.path ?? "")) return false;
-      if (before.id === target.id) return true;
-      return target.entity === "match" && baseMatches.has(before.id) && !headMatches.has(before.id) && !baseMatches.has(target.id);
-    });
-  };
-  const isSettled = (finding: Parameters<typeof settledFindingKey>[0]) => {
-    if (settledFindings.has(settledFindingKey(finding))) return true;
-    const baseFinding = baseFindingsById.get(finding.id);
-    return baseFinding !== undefined && isMovedFrom(baseFinding, finding);
+  const isSettled = (finding: Parameters<typeof settledFindingKey>[0]) =>
+    settledFindings.has(settledFindingKey(finding));
+
+  // En kamp som flyttes til ny dato, får ny ID, og funnet som pekte på den gamle, følger
+  // med til den nye. Kampen fantes likevel i BASE: den gamle ID-en er borte i HEAD, og
+  // BASE hadde en kamp mellom de samme lagene i samme sesong innen en uke. Konkurransen
+  // sammenliknes ikke, for den kan være rettet i mellomtiden.
+  const DAY = 24 * 60 * 60 * 1000;
+  const movedFromBase = (id: string): boolean => {
+    const moved = headMatches.get(id);
+    if (!moved) return false;
+    return [...baseMatches.values()].some((before) =>
+      !headMatches.has(before.id) &&
+      before.home.clubId === moved.home.clubId &&
+      before.away.clubId === moved.away.clubId &&
+      before.competition.season === moved.competition.season &&
+      Math.abs(Date.parse(before.date) - Date.parse(moved.date)) <= 7 * DAY,
+    );
   };
 
   // Proveniens er ikke en formalitet. Et funn som påstår at en opplysning kom
@@ -767,7 +765,7 @@ export function auditHarvestBatch(context: HarvestAuditContext): HarvestAuditRep
               targetId: target.id,
               message: `Funn «${finding.id}» har disposition «canonical_created», men kampen «${target.id}» finnes allerede i BASE (bruk «canonical_enriched»)`,
             });
-          } else if (!isSettled(finding) && finding.disposition === "canonical_enriched" && !baseMatches.has(target.id)) {
+          } else if (!isSettled(finding) && finding.disposition === "canonical_enriched" && !baseMatches.has(target.id) && !movedFromBase(target.id)) {
             issues.push({
               type: "error",
               category: "target",

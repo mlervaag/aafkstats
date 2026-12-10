@@ -1225,10 +1225,8 @@ describe("Cross-Layer Harvest Audit Engine", () => {
     ctx.headMatches.set("1923-06-22-aalesunds-fk-rollon", match("1923-06-22-aalesunds-fk-rollon", "1923-06-22"));
     const message = "finnes ikke i BASE (bruk «canonical_created»)";
 
-    // Uten batchen i BASE er dette et nytt funn, og kampen er ny.
-    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(true);
-
-    // Med funnet i BASE mot den gamle ID-en er det samme funn, og kampen er bare flyttet.
+    // Den gamle kampen er borte i HEAD, og den nye er samme kamp en dag senere.
+    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(false);
     ctx.baseManifests = new Map([[base.id, base]]);
     expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(false);
 
