@@ -95,7 +95,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // for privatkampene mot Spjelkavik og Skarbøvik i juni 1958 er koblet etter at Sunnmørsposten
     // ga dagene. Begge bladenes rader for privatkampen mot Spjelkavik i august 1957 er koblet etter
     // at Sunnmørsposten og Sunnmøre Arbeideravis ga dagen. Raden for privatkampen mot Rollon i juni
-    // 1957 er koblet etter at en annonse og Sunnmøre Arbeideravis ga dagen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(22);
+    // 1957 er koblet etter at en annonse og Sunnmøre Arbeideravis ga dagen. Det samme gjelder
+    // radene for Rollon 4–1 og Aksla 2–2 våren 1957, som avisene daterte til 27.4 og 23.5.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(20);
   }, 120_000);
 });

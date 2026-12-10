@@ -1,0 +1,100 @@
+id: 1957-05-23-aalesunds-fk-aksla
+date: 1957-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1957
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aksla
+  score: 2
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Kjell Berentzen
+events:
+  - type: goal
+    team: away
+    player: Kjell Slinning
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: away
+    player: Kjell Slinning
+  - minute: 88
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a013b651d2d22555935759b011bd2d49?page=9
+    date: 1957-05-24
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/048b2dab85e5e4ba2cbb12dfc4596987?page=1
+    date: 1957-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/048b2dab85e5e4ba2cbb12dfc4596987?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis fredag 24.5.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Aa.F.K. og Aksla spilte 2–2 i en treningskamp på Nørvebana «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a013b651d2d22555935759b011bd2d49?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten fredag 24.5.1957 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat om kampen mellom Aksla og ÅFK på Nørve «i går» gir de samme målscorerne og rekkefølgen på målene. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a013b651d2d22555935759b011bd2d49?page=9
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-05-24, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/048b2dab85e5e4ba2cbb12dfc4596987?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1957-05-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører privatkampen ÅFK–Aksla 2–2 uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

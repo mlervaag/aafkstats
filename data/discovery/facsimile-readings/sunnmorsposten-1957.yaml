@@ -25,6 +25,10 @@
 # 1957 fører uten dato. Referatet 27.6 gir ikke dagen, men annonsen 26.6 gjør det. Rollons andre
 # mål står uten navn i begge avisene, så målrekka står i kampfila og ikke her.
 #
+# Så kommer treningskampen mot Aksla på Nørvebana torsdag 23.5.1957, som medlemsbladet for 1957
+# fører uten dato. Referatet 24.5 gir rekkefølgen på målene, og utligningen kom «to minutter før
+# slutt», som føres som minutt 88. Avisa setter Aksla først, men bladet og SMA har ÅFK først.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
 contract: nb-facsimile-readings@1
@@ -284,3 +288,21 @@ readings:
       Referatet nevner ikke dagen eller banen, men annonsen 26.6 gir Aksla stadion «onsdag 26. juni
       kl. 19». Begge ÅFK-målene kom på langskudd, og ÅFKs mål kom i 1. omgang. Ingen tilskuertall
       eller laguttak.
+  - matchId: 1957-05-23-aalesunds-fk-aksla
+    issueId: "a013b651d2d22555935759b011bd2d49"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570524_75_118_1
+    issued: 1957-05-24
+    page: 10
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nørve
+    referee: Kjell Berentzen
+    events:
+      - { type: goal, team: away, player: Kjell Slinning }
+      - { type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: away, player: Kjell Slinning }
+      - { minute: 88, printedMinute: "to minutter før slutt", type: goal, team: home, player: Asbjørn Ystenes }
+    note: >-
+      Første mål kom etter over 70 minutter, Larsens 4 minutter senere og Slinnings andre 5 minutter
+      etter det. Avisa skriver bare «Ystenes». Fornavnet er fra SMA. Ingen tilskuertall eller
+      laguttak.

@@ -538,6 +538,8 @@ describe("newspaper enrichment status", () => {
       "1957-08-01-aalesunds-fk-spjelkavik",
       // Og privatkampen mot Rollon 26. juni 1957, som 1957-bladet fører uten dato.
       "1957-06-26-aalesunds-fk-rollon",
+      // Og privatkampen mot Aksla 23. mai 1957.
+      "1957-05-23-aalesunds-fk-aksla",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
@@ -559,9 +561,15 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(16).fill("complete"));
     expect(inRange.filter((entry) => datert1948Til1951.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(datert1948Til1951.size).fill("complete"));
+    // ÅFK–Rollon 27.4.1957 er datert fra Sunnmøre Arbeideravis fordi Sunnmørsposten bare hadde
+    // annonsen og ikke noe referat. Uten en SMP-gjennomgang står den som rest, og den hører ikke
+    // til låsen.
+    const utenSmp = new Set(["1957-04-27-aalesunds-fk-rollon"]);
+    expect(inRange.filter((entry) => utenSmp.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(["residual"]);
     const scaled = inRange.filter((entry) =>
       !datertSenere.has(entry.matchId) && !lestILesefil.has(entry.matchId) && !tidensKravSesongForSesong.has(entry.matchId)
-      && !datert1952Til1966.has(entry.matchId) && !datert1948Til1951.has(entry.matchId));
+      && !datert1952Til1966.has(entry.matchId) && !datert1948Til1951.has(entry.matchId) && !utenSmp.has(entry.matchId));
     const reviewRaw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-reviews.yaml"), "utf8");
     const allReviews = (parseYaml(reviewRaw) as { entries: Array<{
       matchId: string;
@@ -575,7 +583,7 @@ describe("newspaper enrichment status", () => {
     const reviews = allReviews
       .filter((entry) => Number(entry.matchId.slice(0, 4)) >= 1915 && Number(entry.matchId.slice(0, 4)) <= 1962)
       .filter((entry) => !lestILesefil.has(entry.matchId) && !datert1952Til1966.has(entry.matchId)
-        && !datert1948Til1951.has(entry.matchId));
+        && !datert1948Til1951.has(entry.matchId) && !utenSmp.has(entry.matchId));
 
     // VRF–AaFK 1–2 sto i batchen som seriekamp 30.4.1961. Den er flyttet til NM 1. runde 22. mai
     // og lest i lesefila, så batchen har én kamp mindre for 1952–1962.
