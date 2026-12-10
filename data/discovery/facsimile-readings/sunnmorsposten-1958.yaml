@@ -14,6 +14,10 @@
 # samme dag. Dommerne i kvart- og semifinalene nevnes to og to uten fordeling på kampene, så
 # de står bare i notatet.
 #
+# Så kommer ÅFKs tre kamper i Herds sommercup i juli 1958 på Aksla stadion. «Ikke mer enn 5 min.»
+# føres som minutt 5. I finalen utliknet Langevåg «etter en halv times spill» etter pause og vant
+# tre minutter senere, «12 min. før kampens slutt», så målene føres som minutt 75 og 78.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
 contract: nb-facsimile-readings@1
@@ -189,3 +193,73 @@ readings:
     note: >-
       Skarbøviks indre venstre Gjerte scoret 0–1 like før pause. ÅFK scoret tre ganger etter pause, to
       av dem ved Fladmark, som er trykt «Tori». Ingen laguttak eller tilskuertall i referatet.
+  - matchId: 1958-07-04-aalesunds-fk-herd
+    issueId: "b39ca17599a32f4eb1b2c65a00bf2ddd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580705_76_152_1
+    issued: 1958-07-05
+    page: 8
+    printed: { home: 5, away: 4 }
+    halfTime: { home: 2, away: 2 }
+    venue: Aksla stadion
+    referee: Jakob Foss
+    refereeClub: Spjelkavik
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet nevner ingen målscorere.
+    note: >-
+      Ingen laguttak eller tilskuertall. ÅFK scoret to mål de tre første minuttene etter pause, og
+      senere i omgangen scoret Herd to og ÅFK ett, så pausen var 2–2. Ett av ÅFKs mål kom på straffe.
+      Dagen, kl. 19.30 og Aksla stadion står i annonsen 3.7 s. 3.
+  - matchId: 1958-07-10-aalesunds-fk-aksla
+    issueId: "7760eb8fd9925e9366cbbdb89f12aeca"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580711_76_157_1
+    issued: 1958-07-11
+    page: 7
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 200
+    referee: Jakob Foss
+    refereeClub: Spjelkavik
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Oddmund Pedersen }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ingen av ÅFKs målscorere og heller ikke Akslas andre.
+    note: >-
+      Oddmund Pedersen utliknet til 1–1 på direkte corner. ÅFK økte til 4–1 på langskudd, og Aksla
+      reduserte til 2–4 like før slutt. Tilskuertallet er trykt som 200 i løpende tekst. Ingen
+      laguttak.
+  - matchId: 1958-07-15-aalesunds-fk-langevag
+    issueId: "9f978e926b62435001dc184ac3dfb192"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580716_76_161_1
+    issued: 1958-07-16
+    page: 7
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 500
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { minute: 5, type: goal, team: home, player: Nærø }
+      - { type: goal, team: home, player: Sperre }
+      - { type: goal, team: away, player: Karsten Molværsmyr }
+      - { minute: 75, type: goal, team: away, player: Per Vidar Sandvik }
+      - { minute: 78, type: goal, team: away, player: Per Vidar Sandvik }
+    note: >-
+      Nærø scoret 1–0 før det var gått 5 min., og Sperre satte inn returen til 2–0 like før pause.
+      Molværsmyr reduserte få minutter etter pause. Sandvik utliknet etter en halv time og scoret
+      vinnermålet tre minutter senere, 12 min. før slutt. Tilskuertallet er trykt som 500. Ingen
+      laguttak.
