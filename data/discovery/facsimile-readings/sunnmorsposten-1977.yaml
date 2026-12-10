@@ -36,9 +36,6 @@ readings:
       - { minute: 53, printedMinute: "8 min.", type: goal, team: home, player: Stan Williams }
       - { type: penalty_goal, team: away, player: Svein Inge Urke }
       - { type: yellow_card, team: away, player: Ytterland }
-    eventsWithheld: >-
-      Urkes straffe til 3–2 kom de siste ti minuttene, men uten minutt, så målene føres ikke i
-      kampfila.
     note: >-
       Pausen er ikke trykt, men følger av målrekka. Urke utliknet to minutter etter Williams'
       straffe. Ytterland fikk gult kort i første omgang. Tilskuertallet er gitt som «over 1000».
@@ -71,9 +68,6 @@ readings:
     events:
       - { minute: 48, printedMinute: "etter 3 min. spill", type: goal, team: home, player: Eivind Syversen }
       - { type: goal, team: away, player: John Erik Fahle }
-    eventsWithheld: >-
-      Referatet gir ikke minuttet for utlikningen ved CFKs innbytter Fahle, så målene føres ikke i
-      kampfila.
     note: >-
       Siste serierunde. Pausen er ikke trykt, men AaFKs mål kom tre minutter ut i andre omgang.
       Tilskuertallet er gitt som et spenn.
@@ -170,3 +164,117 @@ readings:
     note: >-
       NM 1. runde på Bergsøy-banen. Hatlø scoret på direkte frispark etter 25 minutter. Kortene
       står uten minutt. Banen finnes ikke i arkivet. Ingen tilskuertall.
+  - matchId: 1977-06-21-aalesunds-fk-rollon
+    issueId: "9286aae7aa0341499b9da7df218f81ed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770623_95_140_1
+    issued: 1977-06-23
+    page: 8
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 800
+    referee: Terje Nakken
+    refereeClub: Rival
+    events:
+      - { minute: 65, printedMinute: "20 min. var spilt", type: goal, team: home, player: Arne Grønvik }
+    note: >-
+      NM 2. runde. Referatet 23.6.1977 sier at kampen ble spilt på Kråmyra «i går kveld», onsdag
+      22. juni, og forhåndsomtalen 22.6.1977 s. 7 sier «i kveld». Arkivet har 21. juni. Rollon fikk
+      et mål annullert for offside 10 min. ut i 2. omgang. Tilskuertallet er gitt som «Ca. 800».
+  - matchId: 1977-07-27-aalesunds-fk-vard-haugesund
+    issueId: "79d5d00433370bc257cd2307d9a8a503"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770728_95_170_1
+    issued: 1977-07-28
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1022
+    referee: Roald Håvåg
+    refereeClub: Baune
+    events:
+      - { minute: 43, type: goal, team: home, player: Olav Grønningsæter }
+      - { minute: 51, type: goal, team: away, player: Leo Austvik }
+      - { minute: 89, type: goal, team: away, player: Arne Andreassen }
+      - { type: yellow_card, team: home, player: Olav Grønningsæter }
+      - { type: yellow_card, team: away, player: Arne Andreassen }
+    note: >-
+      NM 3. runde. Faktaboksen gir mål med minutt, tilskuere, dommer og gule kort uten minutt.
+      Referatet sier at kampen ble spilt på Kråmyra «i går kveld».
+  - matchId: 1977-07-29-aalesunds-fk-skarbovik
+    issueId: "1d397b37bfa5e9bf738dd3ca146cc479"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770730_95_172_1
+    issued: 1977-07-30
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 800
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 66, type: goal, team: away, player: Steinar Larsen }
+      - { type: yellow_card, team: away, player: Harald Lillevik }
+      - { type: yellow_card, team: away, player: John Jakobsen }
+    note: >-
+      Faktaboksen gir «Ålesund–Skarbøvik 0–1 (0–0)», spilt på Kråmyra «i går kveld». Arkivet har
+      1–2, som er vårkampens resultat i medlemsbladets oversikt; høstsesongen der fører 0–1.
+      Tilskuertallet er gitt som «Ca. 800».
+  - matchId: 1977-08-06-bud-aalesunds-fk
+    issueId: "a4b4cba558dc9a6531ce1d57ab9f9e3c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770808_95_178_1
+    issued: 1977-08-08
+    page: 8
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    referee: Per Berge
+    refereeClub: Goma
+    events:
+      - { minute: 10, type: goal, team: away, player: Stan Williams }
+      - { type: goal, team: home, player: Helge Torhaug }
+      - { minute: 45, printedMinute: "et halvt minutt før pause", type: goal, team: away, player: Stan Williams }
+      - { type: goal, team: home, player: Harald Kleppen }
+    note: >-
+      Overskriften er «Bud klarte 2—2 mot ÅFK». Arkivet har 0–3, som er vårkampen mot Bud i
+      medlemsbladets oversikt; høstsesongen der fører 4–3 til AaFK borte. Kleppen kom inn som
+      innbytter. Dagen står ikke i referatet. Ingen tilskuertall.
+  - matchId: 1977-08-12-aalesunds-fk-rollon
+    issueId: "9ec14e5167baeacdd66df6964f5ea223"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770813_95_183_1
+    issued: 1977-08-13
+    page: 6
+    printed: { home: 6, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    events:
+      - { type: goal, team: home, player: Arne Grønvik }
+      - { type: goal, team: away, player: Eidskrem }
+      - { type: goal, team: home, player: Kjell Tynes }
+      - { type: goal, team: home, player: Rune Eidskrem }
+      - { type: goal, team: away, player: Gunnar Hagen }
+      - { type: goal, team: home, player: Stan Williams }
+      - { type: goal, team: home, player: Bjørn Hatlø }
+      - { type: goal, team: home, player: Stan Williams }
+    note: >-
+      Overskriften er «ÅFK-Rollon 6-2». Arkivet har 1–0, som er vårkampen mot Rollon i
+      medlemsbladets oversikt; høsten der fører 6–2. De tre første målene kom på fire
+      minutter før pause. Rollons første scorer står bare som Eidskrem. Tilskuertallet står
+      som «Henimot 1000». Uten minutter og dommer.
+  - matchId: 1977-08-20-aalesunds-fk-orsta
+    issueId: "43c17379ab23f506d68ab8fcc8722f56"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770822_95_190_1
+    issued: 1977-08-22
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    referee: Arne Thrana
+    refereeClub: Rival
+    events:
+      - { minute: 78, printedMinute: "12 min før slutt", type: penalty_goal, team: home, player: Stan Williams }
+      - { type: penalty_goal, team: away, player: Stein Aam }
+    note: >-
+      Overskriften er «ÅFK—Ørsta 1-1». Arkivet har 0–1, som er vårkampen mot Ørsta i
+      medlemsbladets oversikt; høstsesongen der fører 1–1. Ørsta fikk et mål av Sætre annullert i
+      1. omgang. Aam ble felt og utliknet selv på straffe like etter Williams' straffe.
+      Tilskuertallet er gitt som «henimot tusen».

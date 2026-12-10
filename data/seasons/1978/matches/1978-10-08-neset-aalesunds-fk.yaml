@@ -15,7 +15,12 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Jan Gunnar Kvam
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Bror Blichfeldt
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/94a4f0a6926e32bded400e5af598463d?page=7
@@ -39,6 +44,13 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/94a4f0a6926e32bded400e5af598463d?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1978-10-09, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1978
     page: "20"

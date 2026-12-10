@@ -14,11 +14,29 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 473
+referee: Bjørn Kronborg
+events:
+  - minute: 18
+    type: goal
+    team: home
+    player: Rune Solvåg
+  - minute: 52
+    type: goal
+    team: home
+    player: Joar Thun
+  - minute: 70
+    type: goal
+    team: away
+    player: Bjørn Hatlø
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e8ba1911021746ff066b40693491febb?page=5
+    date: 1979-07-02
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e8ba1911021746ff066b40693491febb?page=6
     date: 1979-07-02
 providers:
   - providerId: nasjonalbiblioteket
@@ -29,11 +47,15 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8ba1911021746ff066b40693491febb?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-07-02, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -53,4 +75,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 473
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
