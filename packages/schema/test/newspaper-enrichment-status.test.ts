@@ -534,6 +534,8 @@ describe("newspaper enrichment status", () => {
       "1958-06-07-aalesunds-fk-spjelkavik", "1958-06-26-skarbovik-aalesunds-fk",
       // Og sesongpremieren mot Molde 13. april 1958, som bare avisene fører.
       "1958-04-13-aalesunds-fk-molde-fk",
+      // Og privatkampen mot Spjelkavik 1. august 1957, som medlemsbladene fører uten dato.
+      "1957-08-01-aalesunds-fk-spjelkavik",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

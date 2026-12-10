@@ -1,0 +1,120 @@
+id: 1957-08-01-aalesunds-fk-spjelkavik
+date: 1957-08-01
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: treningskamp
+  season: 1957
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: spjelkavik
+  score: 2
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannesen
+events:
+  - minute: 4
+    type: penalty_goal
+    team: away
+    player: Odd Haugen
+  - minute: 11
+    type: goal
+    team: home
+    player: Odd Svein Kalvø
+  - minute: 24
+    type: goal
+    team: away
+    player: Reidar Langeland
+  - minute: 77
+    type: goal
+    team: home
+    player: Kjell Karlsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/beda5220455c8d96ffae41da4e7708be?page=1
+    date: 1957-08-02
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/dcb408a7a2fe723edcef9be00ab0ad10?page=4
+    date: 1957-08-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/beda5220455c8d96ffae41da4e7708be?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 2.8.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK og Spjelkavik spilte 2–2 i privatkampen på Aksla stadion «i går», torsdag 1. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/71b4c72ab9aeda5cf838bbc923ffefbe?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten torsdag 1.8.1957 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for kampen Aa.F.K.–Spjelkavik sier Aksla stadion «i dag, torsdag» kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dcb408a7a2fe723edcef9be00ab0ad10?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis fredag 2.8.1957 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at treningskampen på Aksla stadion «i går» endte 2–2. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/beda5220455c8d96ffae41da4e7708be?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-08-02, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dcb408a7a2fe723edcef9be00ab0ad10?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1957-08-02, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører privatkampen ÅFK–Spjelkavik 2–2 uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Spjelkavik 2—2» uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
