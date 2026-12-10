@@ -119,9 +119,9 @@ describe("Avisartikler i webarkivet", () => {
     // Haugesunds Avis lenket to (Kopervik 1982 og Vard 1986), Rogalands Avis og Driva én hver.
     // Sesongpremieren mot Molde i april 1958 kom til med referatene i Sunnmørsposten og Sunnmøre
     // Arbeideravis. Det samme gjorde privatkampene mot Spjelkavik i august og Rollon i juni 1957,
-    // og mot Rollon i april og Aksla i mai samme år.
-    expect(articles).toHaveLength(2009);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1550);
+    // og mot Rollon i april og Aksla i mai samme år, og de to cupkampene mot Guard.
+    expect(articles).toHaveLength(2012);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1552);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

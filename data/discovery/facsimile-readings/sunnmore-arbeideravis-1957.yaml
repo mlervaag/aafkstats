@@ -19,6 +19,11 @@
 # uten dato. Avisa har eget referat med «i går» fredag 24.5. Den nevner målscorerne, men ikke
 # rekkefølgen, så målrekka føres fra Sunnmørsposten.
 #
+# Vårcupkampen ÅFK–Guard 1–0 på Nørvebanen tirsdag 9.4.1957 står i medlemsbladene uten dato.
+# Avisa skriver om «gårsdagens» kamper onsdag 10.4 og avgjør resultatet mot årsrapportens 2–0.
+# Sommercupkampen ÅFK–Guard 11–1 på Aksla torsdag 4.7.1957 har referat fredag 5.7 uten dagord.
+# Dagen kommer fra Sunnmørsposten samme dag, og avisa avgjør resultatet mot SMPs 11–0.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1957.yaml
 contract: nb-facsimile-readings@1
@@ -115,3 +120,45 @@ readings:
     note: >-
       Avisa nevner Kjell Slinning som målscorer for Aksla, og Asbjørn Ystenes og Jan Larsen for
       Aa.F.K., i samsvar med Sunnmørsposten. Ingen tilskuertall eller laguttak.
+  - matchId: 1957-04-09-aalesunds-fk-guard
+    issueId: "a46023cd4a57f2b94b806e50e6287734"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570410_34_85_1
+    issued: 1957-04-10
+    page: 5
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    referee: Rolf Larssen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Hans Petter Osvold }
+    note: >-
+      Avisa sier at målet kom tidlig i 1. omgang, mens Sunnmørsposten sier i slutten av omgangen, så
+      det står uten minutt. Avisa skriver dommeren «Rolf Larsen». Ingen tilskuertall eller laguttak.
+  - matchId: 1957-07-04-aalesunds-fk-guard
+    issueId: "de66c43bec0c825d98bb3471d3890448"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570705_34_151_1
+    issued: 1957-07-05
+    page: 4
+    printed: { home: 11, away: 1 }
+    halfTime: { home: 6, away: 0 }
+    venue: Aksla
+    attendance: 39
+    referee: Jakob Foss
+    refereeClub: Spjelkavik
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Avisa nevner ingen målscorere.
+    note: >-
+      Tilskuertallet er «37 voksne og to barn». Avisa skriver dommeren «Jacob Foss». Kampen ble
+      spilt på en regntung gressbane. Ingen laguttak.

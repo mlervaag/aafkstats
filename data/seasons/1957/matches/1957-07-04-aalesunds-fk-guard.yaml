@@ -1,0 +1,108 @@
+id: 1957-07-04-aalesunds-fk-guard
+date: 1957-07-04
+dateConfidence: exact
+status: played
+competition:
+  id: sommercupen
+  season: 1957
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 11
+  halfTimeScore: 6
+away:
+  clubId: guard
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 39
+referee: Jakob Foss
+events: []
+externalReports:
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/de66c43bec0c825d98bb3471d3890448?page=3
+    date: 1957-07-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/60e842a1d8689d8fa733a463e0e49a3d?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 5.7.1957 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat fra sommercupen sier at ÅFK slo Guard på Aksla stadion «i går», men har 11–0. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/de66c43bec0c825d98bb3471d3890448?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis fredag 5.7.1957 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat fra sommercupen gir Aa.F.K.–Guard 11–1 på Aksla. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/de66c43bec0c825d98bb3471d3890448?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1957-07-05, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører sommercupkampen ÅFK–Guard 11–1 uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører sommercupkampen ÅFK–Guard 11–1 uten dato.
+confidence: confirmed
+conflicts:
+  - field: away.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 5.7.1957 s. 3, lest i faksimile: «Vant 11–0»."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmøre Arbeideravis 5.7.1957 s. 4, lest i faksimile.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1957 s. 44: «ÅFK–Guard 11–1»."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 14: «ÅFK—Guard 11—1»."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmøre Arbeideravis har eget referat 5.7 med 11–1, som begge medlemsbladene. Bare Sunnmørsposten har 11–0.
+    locked: false
+tags: []
+aliases: {}
+manual: []

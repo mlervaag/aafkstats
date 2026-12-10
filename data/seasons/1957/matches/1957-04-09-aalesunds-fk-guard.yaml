@@ -1,0 +1,127 @@
+id: 1957-04-09-aalesunds-fk-guard
+date: 1957-04-09
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1957
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: guard
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: true
+referee: Rolf Larssen
+events:
+  - type: goal
+    team: home
+    player: Hans Petter Osvold
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a9d8b3c3465eb77739df6d5c03d3ce0e?page=4
+    date: 1957-04-10
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/a46023cd4a57f2b94b806e50e6287734?page=4
+    date: 1957-04-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a9d8b3c3465eb77739df6d5c03d3ce0e?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 10.4.1957 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at de innledende kampene i kretsens vårcup ble spilt på Nørvebanen «i går», og fører ÅFK–Guard 1–0. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a46023cd4a57f2b94b806e50e6287734?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+    note: Lest i faksimile av Sunnmøre Arbeideravis onsdag 10.4.1957 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat om «gårsdagens» kamper i cupturneringen gir Aa.F.K.–Guard 1–0 og målscoreren. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a9d8b3c3465eb77739df6d5c03d3ce0e?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-04-10, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a46023cd4a57f2b94b806e50e6287734?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1957-04-10, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører vårcupkampen ÅFK–Guard 1–0 uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører vårcupkampen ÅFK–Guard 1–0 uten dato.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1957
+    page: "8"
+    fields:
+      - status
+      - competition
+    note: Årsrapporten fører kampen i åpningscupen som 2–0. Arkivet følger avisene og medlemsbladene, som har 1–0.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 10.4.1957 s. 5, lest i faksimile.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmøre Arbeideravis 10.4.1957 s. 5, lest i faksimile.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1957 s. 44 og medlemsbladet 1965 s. 14: «ÅFK—Guard 1—0»."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Kretsens årsrapport 1957 s. 8: Guard 2–0 i åpningscupen."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmøre Arbeideravis har eget referat 10.4 med 1–0, som Sunnmørsposten samme dag og begge medlemsbladene. Bare årsrapporten har 2–0.
+    locked: false
+tags: []
+aliases: {}
+manual: []
