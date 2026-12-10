@@ -16,6 +16,9 @@
 # Så kommer privatkampen ÅFK–Eid 2–3 søndag 11.10.1964 på Aksla stadion, som medlemsbladet
 # for 1965 også fører uten dato.
 #
+# Så kommer treningskampen ÅFK–Aksla 5–2 tirsdag 28.4.1964 på Aksla stadion, som medlemsbladet
+# for 1965 også fører uten dato.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1964.yaml
 contract: nb-facsimile-readings@1
@@ -467,3 +470,24 @@ readings:
       skudd fra Einar Magnussen. Nedregårds mål i det 30. minuttet av 2. omgang føres som 75.
       Keeper Listhaug kom inn i pausen, men Einar Aas tok over igjen etter et sammenstøt. Ingen
       laguttak eller tilskuertall.
+  - matchId: 1964-04-28-aalesunds-fk-aksla
+    issueId: "acdae18110910469a6ec00f4207a4c9f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640429_82_99_1
+    issued: 1964-04-29
+    page: 6
+    printed: { home: 5, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { type: goal, team: away, player: Einar Magnussen }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Einar Magnussen }
+      - { type: goal, team: home, player: Odd Inge Jansen }
+    eventsWithheld: Referatet nevner bare Einar Magnussen, som scoret begge Akslas mål, og Odd Inge Jansen, som scoret 5–2. ÅFKs fire første mål står uten navn.
+    note: >-
+      Magnussen ga Aksla 1–0 i 1. omgang, og det sto 1–1 til pause. ÅFK kom foran 4–1 i 2. omgang
+      før Magnussen reduserte, og Jansen scoret sekunder etter. Ingen minutter, dommer, laguttak
+      eller tilskuertall.
