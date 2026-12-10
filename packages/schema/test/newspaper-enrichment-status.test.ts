@@ -543,6 +543,8 @@ describe("newspaper enrichment status", () => {
       // Og privatkampen mot Aksla 23. mai 1957, og vårcupkampen mot Guard 9. april 1957.
       "1957-05-23-aalesunds-fk-aksla",
       "1957-04-09-aalesunds-fk-guard",
+      // Og privatkampen i Volda 27. juli 1958, som 1965-bladet fører uten dato.
+      "1958-07-27-volda-aalesunds-fk",
       // Og seriekampene mot Skarbøvik 19. mai og Framtid 2. oktober 1960, der 1965-bladet fører
       // motstanderen som Spjelkavik og resultatet som 5–0, og Sunnmøre Arbeideravis avgjorde.
       "1960-05-19-aalesunds-fk-skarbovik", "1960-10-02-aalesunds-fk-framtid",

@@ -1,0 +1,138 @@
+id: 1958-07-27-volda-aalesunds-fk
+date: 1958-07-27
+dateConfidence: exact
+kickoff: 14:45
+status: played
+competition:
+  id: treningskamp
+  season: 1958
+  stage: friendly
+home:
+  clubId: volda
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: volda-stadion
+neutralVenue: false
+attendance: 500
+referee: Halvard Nerbøvik
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Per Arne Iversen
+  - minute: 50
+    type: goal
+    team: home
+    player: Per Arne Iversen
+  - minute: 64
+    type: goal
+    team: home
+    player: Sigmund Osvoll
+  - minute: 75
+    type: goal
+    team: away
+    note: SMP gir ÅFKs to mål til Kjell Iversen og Arne Finsnes, SMA gir begge til T. Aarø, og Møre navngir ingen av dem.
+  - minute: 85
+    type: goal
+    team: away
+    note: SMP gir ÅFKs to mål til Kjell Iversen og Arne Finsnes, SMA gir begge til T. Aarø, og Møre navngir ingen av dem.
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6b4a2800446c1569eb56d7e817fb3ca5?page=1
+    date: 1958-07-28
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/590a44b5812818cd5e94a03370d8a648?page=2
+    date: 1958-07-28
+  - publisher: Møre
+    url: https://www.nb.no/items/9108f485a4144f7f59e0bcbf3aeee63a?page=2
+    date: 1958-07-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/999d7266de6cb912eb17f5871c736459?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Møre (Volda) lørdag 26.7.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisa skriver at Ålesund Fotballklubb kommer til Volda «i morgon» for å spille privatkamp, og annonsen for Volda stadion gir «Sundag 27/7 kl. 14.45», Volda–Å.F.K. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b4a2800446c1569eb56d7e817fb3ca5?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 28.7.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Volda vant 3–2 over ÅFK i en privatkamp på Volda stadion «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/590a44b5812818cd5e94a03370d8a648?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 28.7.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Volda hadde ÅFK på besøk «i helga» og vant 3–2, og gir minuttene for alle de fem målene. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9108f485a4144f7f59e0bcbf3aeee63a?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+    note: Lest i faksimile av Møre (Volda) tirsdag 29.7.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Volda vant 3–2 over Å.F.K. «sundag», og navngir Voldas målscorere, men ikke ÅFKs. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b4a2800446c1569eb56d7e817fb3ca5?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-07-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/590a44b5812818cd5e94a03370d8a648?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1958-07-28, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9108f485a4144f7f59e0bcbf3aeee63a?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Møre 1958-07-29, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Volda* 2—3» blant privatkampene, med stjerne for bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
