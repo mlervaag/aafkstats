@@ -20,7 +20,7 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2300
-  withSmpMention: 1478
+  withSmpMention: 1490
   matchReports: 1390
   postMatchEvidence: 1397
   canonicalLinked: 1411
@@ -36,12 +36,12 @@ totals:
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
-  lineups: 1222
+  lineups: 1234
   goalscorers: 1776
-  arenas: 1754
-  attendances: 1333
-  referees: 1749
-  halfTimeScores: 2047
+  arenas: 1761
+  attendances: 1335
+  referees: 1752
+  halfTimeScores: 2053
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12297
@@ -3701,7 +3701,7 @@ seasons:
     averageCandidatesPerReviewedMatch: 0
   "2012":
     canonicalMatchesInScope: 48
-    withSmpMention: 0
+    withSmpMention: 4
     matchReports: 0
     postMatchEvidence: 0
     canonicalLinked: 0
@@ -3717,12 +3717,12 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 34
+    lineups: 38
     goalscorers: 44
-    arenas: 38
-    attendances: 32
-    referees: 35
-    halfTimeScores: 47
+    arenas: 39
+    attendances: 33
+    referees: 38
+    halfTimeScores: 48
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -3741,7 +3741,7 @@ seasons:
     averageCandidatesPerReviewedMatch: 0
   "2013":
     canonicalMatchesInScope: 42
-    withSmpMention: 0
+    withSmpMention: 2
     matchReports: 0
     postMatchEvidence: 0
     canonicalLinked: 0
@@ -3757,12 +3757,12 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 30
+    lineups: 32
     goalscorers: 39
-    arenas: 31
+    arenas: 33
     attendances: 33
     referees: 32
-    halfTimeScores: 39
+    halfTimeScores: 41
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -3781,7 +3781,7 @@ seasons:
     averageCandidatesPerReviewedMatch: 0
   "2014":
     canonicalMatchesInScope: 43
-    withSmpMention: 0
+    withSmpMention: 2
     matchReports: 0
     postMatchEvidence: 0
     canonicalLinked: 0
@@ -3797,12 +3797,12 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 31
+    lineups: 33
     goalscorers: 41
-    arenas: 33
-    attendances: 33
+    arenas: 34
+    attendances: 34
     referees: 33
-    halfTimeScores: 41
+    halfTimeScores: 43
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -3821,7 +3821,7 @@ seasons:
     averageCandidatesPerReviewedMatch: 0
   "2015":
     canonicalMatchesInScope: 42
-    withSmpMention: 0
+    withSmpMention: 1
     matchReports: 0
     postMatchEvidence: 0
     canonicalLinked: 0
@@ -3837,12 +3837,12 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 32
+    lineups: 33
     goalscorers: 41
-    arenas: 31
+    arenas: 32
     attendances: 31
     referees: 33
-    halfTimeScores: 41
+    halfTimeScores: 42
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -3901,7 +3901,7 @@ seasons:
     averageCandidatesPerReviewedMatch: 0
   "2017":
     canonicalMatchesInScope: 42
-    withSmpMention: 0
+    withSmpMention: 2
     matchReports: 0
     postMatchEvidence: 0
     canonicalLinked: 0
@@ -3917,9 +3917,9 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 32
+    lineups: 34
     goalscorers: 41
-    arenas: 32
+    arenas: 33
     attendances: 33
     referees: 33
     halfTimeScores: 42
@@ -3941,7 +3941,7 @@ seasons:
     averageCandidatesPerReviewedMatch: 0
   "2018":
     canonicalMatchesInScope: 40
-    withSmpMention: 0
+    withSmpMention: 1
     matchReports: 0
     postMatchEvidence: 0
     canonicalLinked: 0
@@ -3957,9 +3957,9 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 34
+    lineups: 35
     goalscorers: 38
-    arenas: 34
+    arenas: 35
     attendances: 13
     referees: 9
     halfTimeScores: 38
@@ -86427,19 +86427,19 @@ entries:
     competition: nm
     homeAway: away
     score: 0-1
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -86475,18 +86475,18 @@ entries:
     competition: nm
     homeAway: away
     score: 0-1
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
-    referee: false
+    referee: true
     halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
@@ -86595,14 +86595,14 @@ entries:
     competition: nm
     homeAway: home
     score: 4-0
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -86667,18 +86667,18 @@ entries:
     competition: nm
     homeAway: away
     score: 1-1
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
-    attendance: false
-    referee: false
+    attendance: true
+    referee: true
     halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
@@ -87507,19 +87507,19 @@ entries:
     competition: nm
     homeAway: away
     score: 0-5
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -87579,19 +87579,19 @@ entries:
     competition: nm
     homeAway: away
     score: 0-5
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -88515,19 +88515,19 @@ entries:
     competition: nm
     homeAway: away
     score: 0-5
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -88611,19 +88611,19 @@ entries:
     competition: nm
     homeAway: away
     score: 0-3
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
-    attendance: false
+    attendance: true
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -89523,19 +89523,19 @@ entries:
     competition: nm
     homeAway: away
     score: 1-3
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: false
     referee: true
-    halfTimeScore: false
+    halfTimeScore: true
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
@@ -91707,14 +91707,14 @@ entries:
     competition: nm
     homeAway: away
     score: 0-2
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -91755,16 +91755,16 @@ entries:
     competition: nm
     homeAway: away
     score: 0-1
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
@@ -92451,16 +92451,16 @@ entries:
     competition: nm
     homeAway: away
     score: 2-1
-    hasSmpMention: false
+    hasSmpMention: true
     hasMatchReport: false
     hasPostMatchEvidence: false
     canonicalLinked: false
     facsimileReviewed: false
     ocrCorrelated: false
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: false
