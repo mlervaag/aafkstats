@@ -541,6 +541,8 @@ describe("newspaper enrichment status", () => {
       // Og privatkampen mot Aksla 23. mai 1957, og vårcupkampen mot Guard 9. april 1957.
       "1957-05-23-aalesunds-fk-aksla",
       "1957-04-09-aalesunds-fk-guard",
+      // Og privatkampen i Volda 27. juli 1958, som 1965-bladet fører uten dato.
+      "1958-07-27-volda-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

@@ -42,6 +42,12 @@
 # en hjemmekamp mot Molde som 2–0 først i oversikten over 1958. Den er ikke koblet hit, fordi
 # resultatet er et helt annet.
 #
+# Så privatkampen Volda–ÅFK 3–2 på Volda stadion søndag 27.7.1958, som medlemsbladet for 1965
+# fører som «ÅFK—Volda* 2—3» uten dato. Referatet 28.7 sier «i går». Avisa gir ÅFKs to mål til
+# Kjell Iversen og Arne Finsnes, mens Sunnmøre Arbeideravis gir begge til T. Aarø, så målene står
+# uten navn i kampfila. Voldas tredje mål skriver avisa på «Sigmund Oswold», Møre to ganger på
+# Sigmund Osvoll.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
 contract: nb-facsimile-readings@1
@@ -448,3 +454,24 @@ readings:
       Referatet fortsetter på s. 6. Moldes tre mål etter pause kom ved Kåre Elvsås to og Aslak
       Eikrem ett, og ÅFK reduserte ved «Tori» Fladmark til 1–3 før 1–4. Omgangene var 2 x 35
       minutter og tilskuertallet «omlag 400». Ingen laguttak.
+  - matchId: 1958-07-27-volda-aalesunds-fk
+    issueId: "6b4a2800446c1569eb56d7e817fb3ca5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580728_76_171_1
+    issued: 1958-07-28
+    page: 2
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Volda stadion
+    attendance: 500
+    referee: Halvard Nerbøvik
+    refereeClub: Volda
+    events:
+      - { type: goal, team: home, player: Per Arne Iversen }
+      - { type: goal, team: home, player: Per Arne Iversen }
+      - { type: goal, team: home, player: Sigmund Osvoll }
+      - { type: goal, team: away, player: Kjell Iversen }
+      - { type: goal, team: away, player: Arne Finsnes }
+    eventsWithheld: Sunnmøre Arbeideravis gir begge ÅFK-målene til T. Aarø. Avisa sier ikke hvilket av ÅFK-målene som kom først.
+    note: >-
+      Volda ledet 1–0 ved pause og økte til 3–0 i første kvarter av 2. omgang, og avisa sier at 3–0
+      kom fra offside. Avisa skriver «A. Finnsnes». Ingen laguttak.

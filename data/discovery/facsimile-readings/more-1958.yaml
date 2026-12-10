@@ -1,0 +1,43 @@
+# Lesinger fra faksimilen av Møre (Volda), privatkampen mellom Volda og ÅFK i 1958.
+# Bare fakta fra referatet og annonsen. Ingen avistekst, ingen bilder.
+#
+# Medlemsbladet for 1965 fører kampen som «ÅFK—Volda* 2—3» uten dato. Møre lørdag 26.7.1958 s. 3
+# skriver at ÅFK kommer til Volda «i morgon» for å spille privatkamp, og annonsen samme side gir
+# «Sundag 27/7 kl. 14.45» på Volda stadion. Referatet tirsdag 29.7 sier «sundag». Avisa navngir
+# ikke ÅFKs målscorere, og Sunnmørsposten og Sunnmøre Arbeideravis er uenige om dem, så målene
+# står uten navn i kampfila.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/more-1958.yaml
+contract: nb-facsimile-readings@1
+newspaper: Møre
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1958-07-27-volda-aalesunds-fk
+    issueId: "9108f485a4144f7f59e0bcbf3aeee63a"
+    urn: URN:NBN:no-nb_digavis_more_null_null_19580729_56_86_1
+    issued: 1958-07-29
+    page: 3
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home, player: Per Arne Iversen }
+      - { type: goal, team: home, player: Per Arne Iversen }
+      - { type: goal, team: home, player: Sigmund Osvoll }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Avisa navngir ikke ÅFKs målscorere. Den sier bare at 3–2 kom 10 minutter etter 3–1.
+    note: >-
+      Per Arne Iversen scoret 2–0 på et skudd fra 16-meteren, og Sigmund Osvoll 3–0 like etter.
+      Volda manglet spillere og lånte en av ÅFKs reserver for å få fullt lag. Ingen dommer,
+      tilskuertall eller laguttak.
