@@ -11,6 +11,14 @@
 # uten dato. Avisa har eget referat med «i går» torsdag 27.6. Utligningen kom «sju min. før full
 # tid» og føres som minutt 83. Rollons andre mål står uten navn, så målrekka står i kampfila.
 #
+# Privatkampen ÅFK–Rollon 4–1 på Nørvebana lørdag 27.4.1957 står i medlemsbladet for 1957 uten
+# dato. Avisa har eget referat med «lørdag» mandag 29.4. 3–1 kom «etter fire min.» av 2. omgang
+# og føres som minutt 49. To ÅFK-mål står uten navn, så målrekka står i kampfila.
+#
+# Treningskampen ÅFK–Aksla 2–2 på Nørvebana torsdag 23.5.1957 står i medlemsbladet for 1957
+# uten dato. Avisa har eget referat med «i går» fredag 24.5. Den nevner målscorerne, men ikke
+# rekkefølgen, så målrekka føres fra Sunnmørsposten.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1957.yaml
 contract: nb-facsimile-readings@1
@@ -68,3 +76,42 @@ readings:
       Avisa setter Rollon først i tittelen, men kampen var på Aksla stadion, og annonsen fører den
       som AaFK–Rollon. Avisa skriver dommeren «Robert Hågensen, Aa.F.K.» og oppgir ca. 150
       tilskuere. Ingen laguttak.
+  - matchId: 1957-04-27-aalesunds-fk-rollon
+    issueId: "5c051e7749bc40f5c839aa1cf18c5f14"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570429_34_97_1
+    issued: 1957-04-29
+    page: 4
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Nørvebana
+    referee: Arne Grimstad
+    refereeClub: Hareid
+    events:
+      - { type: goal, team: away, player: Rotset }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { minute: 49, printedMinute: "etter fire min.", type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: home, player: Karsten Vadseth }
+    eventsWithheld: ÅFKs utligning og ledermål før pause står uten navn på målscorerne.
+    note: >-
+      Avisa skriver «Karsten Vadset», som arkivet fører som Karsten Vadseth. Rotset var Rollons ytre
+      venstre. Begge lag stilte med reserver. Ingen tilskuertall eller laguttak.
+  - matchId: 1957-05-23-aalesunds-fk-aksla
+    issueId: "048b2dab85e5e4ba2cbb12dfc4596987"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570524_34_117_1
+    issued: 1957-05-24
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nørvebana
+    referee: Kjell Berentzen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away, player: Kjell Slinning }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Asbjørn Ystenes }
+      - { type: goal, team: home, player: Jan Larsen }
+    eventsWithheld: Avisa nevner målscorerne uten rekkefølge, så målrekka føres fra Sunnmørsposten.
+    note: >-
+      Avisa nevner Kjell Slinning som målscorer for Aksla, og Asbjørn Ystenes og Jan Larsen for
+      Aa.F.K., i samsvar med Sunnmørsposten. Ingen tilskuertall eller laguttak.

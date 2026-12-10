@@ -1,0 +1,98 @@
+id: 1957-04-27-aalesunds-fk-rollon
+date: 1957-04-27
+dateConfidence: exact
+kickoff: 17:30
+status: played
+competition:
+  id: treningskamp
+  season: 1957
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 1
+venueId: norvebana
+neutralVenue: false
+referee: Arne Grimstad
+events:
+  - type: goal
+    team: away
+    player: Rotset
+  - type: goal
+    team: home
+    note: Utligningen i 1. omgang. Avisa nevner ikke målscoreren.
+  - type: goal
+    team: home
+    note: Ledermålet før pause. Avisa nevner ikke målscoreren.
+  - minute: 49
+    type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: home
+    player: Karsten Vadseth
+externalReports:
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/5c051e7749bc40f5c839aa1cf18c5f14?page=3
+    date: 1957-04-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3fb6b1e65a3510d255dc854f17c00ac0?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten lørdag 27.4.1957 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for kampen Å.F.K.–Rollon sier Nørve «lørdag 27. april kl. 17.30». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/978b3a6bfe9f31e635b843d64297d409?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmøre Arbeideravis fredag 26.4.1957 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen sier at Aa.F.K. og Rollon møtes i en treningskamp «lørdag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c051e7749bc40f5c839aa1cf18c5f14?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 29.4.1957 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at privatkampen mellom Aa.F.K. og Rollon på Nørvebana «lørdag» endte 4–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5c051e7749bc40f5c839aa1cf18c5f14?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1957-04-29, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører privatkampen ÅFK–Rollon 4–1 uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
