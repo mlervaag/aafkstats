@@ -94,7 +94,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // mot Hødd i juni 1956 er koblet etter at Vikebladet avgjorde resultatet. 1965-bladets rader
     // for privatkampene mot Spjelkavik og Skarbøvik i juni 1958 er koblet etter at Sunnmørsposten
     // ga dagene. Begge bladenes rader for privatkampen mot Spjelkavik i august 1957 er koblet etter
-    // at Sunnmørsposten og Sunnmøre Arbeideravis ga dagen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(23);
+    // at Sunnmørsposten og Sunnmøre Arbeideravis ga dagen. Raden for privatkampen mot Rollon i juni
+    // 1957 er koblet etter at en annonse og Sunnmøre Arbeideravis ga dagen.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(22);
   }, 120_000);
 });

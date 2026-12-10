@@ -19,29 +19,29 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2291
-  withSmpMention: 1470
-  matchReports: 1381
-  postMatchEvidence: 1388
-  canonicalLinked: 1402
-  ocrCorrelated: 1389
-  facsimileReviewed: 1267
+  canonicalMatchesInScope: 2292
+  withSmpMention: 1471
+  matchReports: 1382
+  postMatchEvidence: 1389
+  canonicalLinked: 1403
+  ocrCorrelated: 1390
+  facsimileReviewed: 1268
   noOcrCandidate: 61
   notFound: 0
   pending: 826
   residualQueue: 923
-  enrichmentComplete: 1368
+  enrichmentComplete: 1369
   residualNoOcrCandidate: 61
   residualConflictCandidate: 13
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
   lineups: 1219
-  goalscorers: 1768
-  arenas: 1746
+  goalscorers: 1769
+  arenas: 1747
   attendances: 1331
-  referees: 1739
-  halfTimeScores: 2037
+  referees: 1740
+  halfTimeScores: 2038
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
@@ -49,14 +49,14 @@ totals:
   newEvents: 3439
   newArenas: 684
   newAttendances: 524
-  newReferees: 892
-  newHalfTimeScores: 877
+  newReferees: 893
+  newHalfTimeScores: 878
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1981
-  ocrCandidates: 1951
-  visuallyReviewedPages: 1268
+  searchedIssues: 1982
+  ocrCandidates: 1952
+  visuallyReviewedPages: 1269
   averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
@@ -1500,29 +1500,29 @@ seasons:
     visuallyReviewedPages: 16
     averageCandidatesPerReviewedMatch: 1.71
   "1957":
-    canonicalMatchesInScope: 23
-    withSmpMention: 15
-    matchReports: 15
-    postMatchEvidence: 15
-    canonicalLinked: 15
-    ocrCorrelated: 15
-    facsimileReviewed: 13
+    canonicalMatchesInScope: 24
+    withSmpMention: 16
+    matchReports: 16
+    postMatchEvidence: 16
+    canonicalLinked: 16
+    ocrCorrelated: 16
+    facsimileReviewed: 14
     noOcrCandidate: 1
     notFound: 0
     pending: 7
     residualQueue: 8
-    enrichmentComplete: 15
+    enrichmentComplete: 16
     residualNoOcrCandidate: 1
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 10
-    arenas: 13
+    goalscorers: 11
+    arenas: 14
     attendances: 1
-    referees: 11
-    halfTimeScores: 16
+    referees: 12
+    halfTimeScores: 17
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -1530,15 +1530,15 @@ seasons:
     newEvents: 26
     newArenas: 0
     newAttendances: 0
-    newReferees: 11
-    newHalfTimeScores: 12
+    newReferees: 12
+    newHalfTimeScores: 13
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 19
-    ocrCandidates: 19
-    visuallyReviewedPages: 13
-    averageCandidatesPerReviewedMatch: 1.19
+    searchedIssues: 20
+    ocrCandidates: 20
+    visuallyReviewedPages: 14
+    averageCandidatesPerReviewedMatch: 1.18
   "1958":
     canonicalMatchesInScope: 28
     withSmpMention: 23
@@ -17823,6 +17823,57 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1957-06-15, side 6, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-26-aalesunds-fk-rollon
+    date: 1957-06-26
+    season: 1957
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 2-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 9086935e32ec4d85d8e7bd8fec9207c3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570627_75_144_1
+      url: https://www.nb.no/items/9086935e32ec4d85d8e7bd8fec9207c3?page=2
+      issued: 1957-06-27
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-06-27, side 3, bekrefter Aalesunds FK–Rollon 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-06-30-stranda-aalesunds-fk
     date: 1957-06-30
     season: 1957

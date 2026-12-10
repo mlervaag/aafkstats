@@ -21,6 +21,10 @@
 # fører uten dato. Sunnmøre Arbeideravis har eget referat med minuttene, så målrekka føres derfra.
 # Avisa skriver dommeren «Johannessen», Arbeideravisa «Johannesen».
 #
+# Så kommer privatkampen mot Rollon på Aksla stadion onsdag 26.6.1957, som medlemsbladet for
+# 1957 fører uten dato. Referatet 27.6 gir ikke dagen, men annonsen 26.6 gjør det. Rollons andre
+# mål står uten navn i begge avisene, så målrekka står i kampfila og ikke her.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
 contract: nb-facsimile-readings@1
@@ -262,3 +266,21 @@ readings:
       Haugen scoret på straffe tidlig i 1. omgang, og alle tre målene før pause kom da. Ytre venstre
       «Kjell Carlsen» utlignet i kampens siste periode. Begge lag stilte med flere reserver. Ingen
       tilskuertall eller laguttak.
+  - matchId: 1957-06-26-aalesunds-fk-rollon
+    issueId: "9086935e32ec4d85d8e7bd8fec9207c3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570627_75_144_1
+    issued: 1957-06-27
+    page: 3
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    referee: Robert Haagensen
+    events:
+      - { type: goal, team: home, player: Sigurd Melsæter }
+      - { type: goal, team: away, player: Arne Jeppesen }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Jan Larsen }
+    eventsWithheld: Rollons andre mål kom på returen etter et straffespark i stanga, uten navn på målscoreren.
+    note: >-
+      Referatet nevner ikke dagen eller banen, men annonsen 26.6 gir Aksla stadion «onsdag 26. juni
+      kl. 19». Begge ÅFK-målene kom på langskudd, og ÅFKs mål kom i 1. omgang. Ingen tilskuertall
+      eller laguttak.

@@ -7,6 +7,10 @@
 # Utligningen kom «i det 32. min.» av 2. omgang og føres som minutt 77, slik lesingene av
 # Sunnmørsposten 1957 regner minutter etter pause.
 #
+# Privatkampen ÅFK–Rollon 2–2 på Aksla stadion onsdag 26.6.1957 står i medlemsbladet for 1957
+# uten dato. Avisa har eget referat med «i går» torsdag 27.6. Utligningen kom «sju min. før full
+# tid» og føres som minutt 83. Rollons andre mål står uten navn, så målrekka står i kampfila.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1957.yaml
 contract: nb-facsimile-readings@1
@@ -42,3 +46,25 @@ readings:
       Avisa skriver «Kjell Carlsen» og sier at han hadde gått inn for Asbjørn Ystenes, uten minutt
       for byttet. ÅFK brukte keeperne Einar Aas og Sigurd Tafjord, Spjelkavik Per Bjørlo og Åge
       Sandvik. Ca. 100 tilskuere. Ingen fullstendige laguttak.
+  - matchId: 1957-06-26-aalesunds-fk-rollon
+    issueId: "c89b68e2beafce9c5eb2f7e0bfd5449c"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570627_34_144_1
+    issued: 1957-06-27
+    page: 3
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 150
+    referee: Robert Haagensen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: home, player: Sigurd Melsæter }
+      - { type: goal, team: away, player: Arne Jeppesen }
+      - { type: missed_penalty, team: away, player: Nils Høiberg }
+      - { type: goal, team: away }
+      - { minute: 83, printedMinute: "sju min. før full tid", type: goal, team: home, player: Jan Larsen }
+    eventsWithheld: Rollons andre mål kom på returen etter Høibergs straffe i stolpen, uten navn på målscoreren.
+    note: >-
+      Avisa setter Rollon først i tittelen, men kampen var på Aksla stadion, og annonsen fører den
+      som AaFK–Rollon. Avisa skriver dommeren «Robert Hågensen, Aa.F.K.» og oppgir ca. 150
+      tilskuere. Ingen laguttak.
