@@ -8678,6 +8678,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1957-06-15, side 6, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-26-aalesunds-fk-rollon
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 9086935e32ec4d85d8e7bd8fec9207c3
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570627_75_144_1
+        url: https://www.nb.no/items/9086935e32ec4d85d8e7bd8fec9207c3?page=2
+        issued: 1957-06-27
+        page: "3"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 9086935e32ec4d85d8e7bd8fec9207c3
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570627_75_144_1
+    url: https://www.nb.no/items/9086935e32ec4d85d8e7bd8fec9207c3?page=2
+    issued: 1957-06-27
+    page: "3"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-06-27, side 3, bekrefter Aalesunds FK–Rollon 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-06-30-stranda-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile

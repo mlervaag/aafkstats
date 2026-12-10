@@ -1,0 +1,109 @@
+id: 1957-06-26-aalesunds-fk-rollon
+date: 1957-06-26
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: treningskamp
+  season: 1957
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: rollon
+  score: 2
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Haagensen
+events:
+  - type: goal
+    team: home
+    player: Sigurd Melsæter
+  - type: goal
+    team: away
+    player: Arne Jeppesen
+  - type: goal
+    team: away
+    note: Returen etter at Nils Høibergs straffe traff stolpen. Ingen av avisene sier hvem som satte den inn.
+  - minute: 83
+    type: goal
+    team: home
+    player: Jan Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9086935e32ec4d85d8e7bd8fec9207c3?page=2
+    date: 1957-06-27
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/c89b68e2beafce9c5eb2f7e0bfd5449c?page=2
+    date: 1957-06-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/064447e164ae68e7c6f989f75029944e?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten onsdag 26.6.1957 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for kampen AaFK–Rollon sier Aksla stadion «onsdag 26. juni kl. 19». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c89b68e2beafce9c5eb2f7e0bfd5449c?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmøre Arbeideravis torsdag 27.6.1957 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at kampen mellom Rollon og Aa.F.K. på Aksla stadion «i går» endte 2–2, og gir minuttet for utligningen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9086935e32ec4d85d8e7bd8fec9207c3?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+    note: Lest i faksimile av Sunnmørsposten torsdag 27.6.1957 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat gir 2–2 og de samme målscorerne, men ikke dagen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9086935e32ec4d85d8e7bd8fec9207c3?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-06-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c89b68e2beafce9c5eb2f7e0bfd5449c?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1957-06-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Bladet fører privatkampen ÅFK–Rollon 2–2 uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
