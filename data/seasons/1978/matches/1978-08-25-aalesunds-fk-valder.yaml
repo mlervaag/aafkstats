@@ -1,0 +1,71 @@
+id: 1978-08-25-aalesunds-fk-valder
+date: 1978-08-25
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1978
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: valder
+  score: 2
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 21
+    type: goal
+    team: away
+    player: Stig Grimstad
+  - minute: 62
+    type: goal
+    team: away
+    player: Arne Hessen
+  - minute: 65
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 90
+    stoppage: 6
+    type: goal
+    team: home
+    player: Reidar Vågnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d2c506119519d66092fda8dc83778ddd?page=5
+    date: 1978-08-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d2c506119519d66092fda8dc83778ddd?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 26.8.1978 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at AaFK utliknet til 2–2 mot Valder på overtid i dramaet på Kråmyra «i går kveld», fredag 25. august. Faktaboksen setter AaFK først og gir 0–1 ved pause, og NTB-spalten på samme side fører kampen under fredag. Tidens Krav 28.8.1978 s. 9 og Sunnmørsposten 28.8.1978 s. 7 har samme resultat. Tidens Krav ga ikke dagen, og kampen ble spilt fredagen før helga. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d2c506119519d66092fda8dc83778ddd?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-08-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

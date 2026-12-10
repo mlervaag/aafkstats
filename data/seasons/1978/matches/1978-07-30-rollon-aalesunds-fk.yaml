@@ -1,0 +1,53 @@
+id: 1978-07-30-rollon-aalesunds-fk
+date: 1978-07-30
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1978
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 700
+referee: Kjartan Mork
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c24ddeb806571abc227141bf5de710e5?page=7
+    date: 1978-07-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c24ddeb806571abc227141bf5de710e5?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 31.7.1978 s. 8 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at AaFK vant 1–0 over Rollon på Moa og «tok begge poengene i går», søndag 30. juli. Rollon står først i overskriften, og AaFK hadde hjemmekampen mot Rollon på Kråmyra i april, så Rollon var hjemmelaget. Tidens Krav 31.7.1978 s. 8 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c24ddeb806571abc227141bf5de710e5?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-07-31, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
