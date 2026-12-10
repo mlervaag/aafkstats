@@ -8,6 +8,10 @@
 # Kampene er de fem seriekampene i landsdelsserien som Tidens Krav holdt tilbake fordi
 # dagen manglet (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
 #
+# De sju neste er kamper som medlemsbladet 1965 har uten dato: Molde to ganger og Rollon i april,
+# Sommercupen mot Aksla og Herd, og åpningsturneringen på Roald stadion på Vigra 16. juli.
+# «Etter et kvarter» føres som minutt 15 og «5 min. før slutt» som minutt 85.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1961.yaml
 contract: nb-facsimile-readings@1
@@ -117,3 +121,137 @@ readings:
       Minuttene er regnet fra 10 og 5 minutter før slutt. Vinnermålet kom i siste minutt og står
       uten minutt. Pausen er ikke trykt, men alle målene falt i 2. omgang. Ingen laguttak, bane
       eller tilskuertall i referatet. Bane og avspark fra annonsen i Tidens Krav 23.9.
+  - matchId: 1961-04-16-aalesunds-fk-molde-fk
+    issueId: "90b4e9b541115888696aa2a3a852e836"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610417_79_88_1
+    issued: 1961-04-17
+    page: 6
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 5, away: 1 }
+    venue: Nørvebana
+    events:
+      - { minute: 3, type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Moldes tre mål står uten målscorer i referatet.
+    note: >-
+      Kjell Iversen scoret alle fem ÅFK-målene, det første etter 3 minutter. Molde reduserte til
+      3–1 før pause og vant 2. omgang 2–0. Dommeren står bare med etternavn. Stakkeng spilte ikke
+      2. omgang. Ingen tilskuertall eller laguttak.
+  - matchId: 1961-04-18-aalesunds-fk-rollon
+    issueId: "3704fa384313e3c08c22aa915aef604a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610419_79_90_1
+    issued: 1961-04-19
+    page: 7
+    printed: { home: 4, away: 3 }
+    halfTime: { home: 3, away: 1 }
+    venue: Nørvebana
+    events:
+      - { minute: 42, type: goal, team: home, player: Gunnar Stakkeng }
+      - { type: goal, team: away, player: Totto Holen }
+      - { type: goal, team: home, player: Svein Holand }
+      - { type: goal, team: home, player: Svein Holand }
+      - { type: goal, team: home, player: Rutgerson }
+      - { type: goal, team: away, player: Totto Holen }
+      - { type: goal, team: away, player: Arne Leira }
+    eventsWithheld: >-
+      Sunnmøre Arbeideravis har 35. minutt på 1–0 og knytter trolig målet til 4–2 til Arne Leira.
+      Målrekka holdes tilbake til en tredje kilde avgjør.
+    note: >-
+      Avisa setter Rollon først i tittelen. Rutgersons mål kom etter corner midt i 2. omgang.
+      Dommeren står bare med etternavn, se lesingen av Sunnmøre Arbeideravis. Ingen tilskuertall
+      eller laguttak.
+  - matchId: 1961-04-23-molde-fk-aalesunds-fk
+    issueId: "6030a31e914ccbff09729a691312eb10"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610424_79_94_1
+    issued: 1961-04-24
+    page: 6
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Reknesbanen
+    events:
+      - { type: goal, team: away, player: Bror Johansen }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Bror Johansen }
+      - { type: goal, team: away, player: Svein Holand }
+    eventsWithheld: Moldes mål står uten målscorer i referatet.
+    note: >-
+      Tilskuertallet er trykt som et spenn, 300 til 400, og føres ikke. Bror Johansens første mål
+      kom etter vel 25 minutter, rett etter et annullert ÅFK-mål. Rutgerson gikk ut skadet etter et
+      halvt minutt. Ingen dommer eller laguttak.
+  - matchId: 1961-07-10-aalesunds-fk-aksla
+    issueId: "19a119ea3bd6346ff9b6ab3375df4ecd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610711_79_157_1
+    issued: 1961-07-11
+    page: 7
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebana
+    referee: Sverre Myklebust
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Finsnes }
+      - { type: goal, team: home, player: Gunnar Stakkeng }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Kjell Slinning }
+      - { minute: 80, type: goal, team: home, player: Finsnes }
+    eventsWithheld: Målet til 3–0, ti minutter etter Stakkengs mål, står uten målscorer i referatet.
+    note: >-
+      Finsnes' siste mål kom 10 minutter før slutt og står som minutt 80. Ingen tilskuertall eller
+      laguttak.
+  - matchId: 1961-07-16-valder-aalesunds-fk
+    issueId: "21d46e629b01c5041ddc05879494c356"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610717_79_162_1
+    issued: 1961-07-17
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet nevner ingen målscorere.
+    note: >-
+      Kampen gikk over 2 × 25 minutter på Roald stadion på Vigra, som ikke står i arkivet. Valder
+      tok ledelsen tidlig, og ÅFK utliknet straks etter. Begge lag fikk annullert ett mål i 2.
+      omgang. ÅFK gikk videre etter loddtrekning. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1961-07-16-langevag-aalesunds-fk
+    issueId: "21d46e629b01c5041ddc05879494c356"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610717_79_162_1
+    issued: 1961-07-17
+    page: 6
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    referee: Freddy Skarpsno
+    events:
+      - { type: own_goal, team: home }
+      - { type: goal, team: away, player: Bror Johansen }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Langevågs fire mål i 2. omgang står uten målscorer i referatet.
+    note: >-
+      Langevågs første mål var et selvmål av en ÅFK-forsvarer uten navn. Bror Johansen utliknet
+      sent i 1. omgang. Finalen gikk over 2 × 35 minutter på Roald stadion, som ikke står i
+      arkivet. Dommerens klubb er utydelig trykt. Ingen tilskuertall eller laguttak.
+  - matchId: 1961-07-21-aalesunds-fk-herd
+    issueId: "a8b2d2873a03098f6acbb796730f1ed2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610722_79_167_1
+    issued: 1961-07-22
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { minute: 15, type: goal, team: away, player: Jarle Brandtzæg }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { minute: 85, type: goal, team: away, player: Arne Valldal }
+    note: >-
+      Finsnes skjøt et straffespark over etter 5–6 minutter. Brandtzægs mål kom etter et kvarter og
+      står som minutt 15, Valldals 5 minutter før slutt som minutt 85. Iversen utliknet like etter
+      pause og står uten minutt. Dommeren står bare med etternavn. Ingen tilskuertall eller laguttak.

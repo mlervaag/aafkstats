@@ -1,0 +1,64 @@
+id: 1961-07-16-valder-aalesunds-fk
+date: 1961-07-16
+dateConfidence: exact
+status: played
+competition:
+  id: roald-apningsturnering
+  season: 1961
+  stage: semi_final
+home:
+  clubId: valder
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/21d46e629b01c5041ddc05879494c356?page=5
+    date: 1961-07-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/03723a094cf0d60cdd39976a6bf0c0ee?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten fredag 14.7.1961 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omtalen av Roald stadion på Vigra sier at banen innvies «søndag» med en åpningsturnering mellom Langevåg, ÅFK, Valder og Roald. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/21d46e629b01c5041ddc05879494c356?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 17.7.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra gressbaneåpningen på Roald «i går» gir ÅFK–Valder 1–1. ÅFK gikk videre til finalen etter loddtrekning. Medlemsbladet merker kampen som bortekamp, så Valder står som hjemmelag. Roald stadion står ikke i arkivet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/21d46e629b01c5041ddc05879494c356?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-07-17, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Valder* 1—1» under baneinnvielse, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
