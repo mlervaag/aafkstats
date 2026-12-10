@@ -1,0 +1,291 @@
+# Lesinger fra faksimilen av Sunnmørsposten: AaFKs lag i to seriekamper 2010 og seks NM-kamper
+# 2010–2011 som manglet laguttak i arkivet. Bare fakta fra faktaboksene og navnene i
+# spillerbørsen. Ingen avistekst, ingen bilder, og karakterene i spillerbørsen føres ikke.
+#
+# Lest av assistenten fra utsnitt av faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# I 2010 og 2011 trykket avisa ofte bare motstanderens lag i faktaboksen og AaFKs lag i
+# spillerbørsen. Der står startelleveren først og innbytterne etter, med minutt og hvem de
+# kom inn for. AaFK–Sarpsborg 08 i NM 2011 har bare Sarpsborgs lag, og ingen spillerbørs.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2010-2011.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen for Sunnmørsposten gjelder 1977–2009; disse kampene står ikke der.
+reviewLog: false
+names:
+  Sten Michael Grytebust: Sten Grytebust
+  Michael Barrantes Rojas: Michael Barrantes
+  Amund R. Skiri: Amund Skiri
+  Fredrik Stensøe Ulvestad: Fredrik Ulvestad
+  Erik Sanddal: Erik Sandal
+readings:
+  - matchId: 2010-04-11-aalesunds-fk-viking
+    issueId: "e740e5317f6e10026cd486ca0cad2f4e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20100412_128_83_1
+    issued: 2010-04-12
+    page: 32
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    venue: Color Line Stadion
+    attendance: 10398
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 20, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 24, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 41, type: goal, team: home, player: Pablo Herrera }
+      - { minute: 51, type: goal, team: away, player: Patrik Ingelsten }
+      - { type: yellow_card, team: away, player: Tommy Høiland }
+    eventsWithheld: Arkivet har målene fra før, med Herreras mål som straffe; boksen sier ikke hvordan det falt.
+    lineups:
+      - team: home
+        starters: [Anders Lindegaard, Ville Jalasto, Jonatan Tollås, Daniel Arnefjord, Jonathan Parr, Fredrik Carlsen, Amund Skiri, Johan Arneng, Pablo Herrera, Tor Hogne Aarøy, Magnus Sylling Olsen]
+        substitutes:
+          - { player: Enar Jääger, minute: 75, replaced: Ville Jalasto }
+          - { player: Alexander Mathisen, minute: 85, replaced: Magnus Sylling Olsen }
+          - { player: Peter Orry Larsen, minute: 89, replaced: Fredrik Carlsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Rune Almenning Jarstein, Christian Landu Landu, Håkon Skogseid, Stefan Gislason, Trond Erik Bertelsen, Vidar Nisja, André Danielsen, Valon Berisha, Joakim Austnes, Patrik Ingelsten, Andreas Ulland Andersen]
+        substitutes:
+          - { player: Ole Marius Aasen, minute: 70, replaced: Valon Berisha }
+          - { player: Alexander Ødegaard, minute: 27, replaced: Joakim Austnes }
+          - { player: Tommy Høiland, minute: 78, replaced: Andreas Ulland Andersen }
+    note: >-
+      AaFKs lag er spillerbørsen på samme side («Sum 11 spillere»); faktaboksen har bare
+      Vikings lag.
+  - matchId: 2010-05-06-molde-fk-aalesunds-fk
+    issueId: "f4dcfaf2d1be3e8880bb2a75b1358aa3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20100507_128_104_1
+    issued: 2010-05-07
+    page: 35
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 11140
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 40, type: goal, team: away, player: Magnus Sylling Olsen }
+      - { minute: 45, type: penalty_goal, team: home, player: Magne Hoseth }
+      - { minute: 53, type: goal, team: home, player: Baye Djiby Fall }
+      - { type: yellow_card, team: home, player: Mattias Moström }
+      - { type: yellow_card, team: away, player: Jonathan Parr }
+      - { type: yellow_card, team: away, player: Ville Jalasto }
+      - { type: yellow_card, team: away, player: Daniel Arnefjord }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Jan Kjell Larsen, Kristoffer Paulsen Vatshaug, Marcus Andreasson, Vegard Forren, Knut Olav Rindarøy, Thomas Holm, Aksel Berget Skjølsvik, Magne Hoseth, Mattias Moström, Baye Djiby Fall, Emil Johansson]
+        substitutes:
+          - { player: Björn Runström, minute: 70, replaced: Baye Djiby Fall }
+          - { player: Magne Simonsen, minute: 81, replaced: Emil Johansson }
+      - team: away
+        starters: [Anders Lindegaard, Enar Jääger, Daniel Arnefjord, Ville Jalasto, Jonathan Parr, Fredrik Carlsen, Amund Skiri, Johan Arneng, Alexander Mathisen, Tor Hogne Aarøy, Magnus Sylling Olsen]
+        substitutes:
+          - { player: Diego Silva, minute: 55, replaced: Alexander Mathisen }
+          - { player: Khari Stephenson, minute: 60, replaced: Magnus Sylling Olsen }
+          - { player: Glenn Roberts, minute: 81, replaced: Amund Skiri }
+    note: >-
+      AaFKs lag er spillerbørsen på side 34 («Poeng 13 spillere»); faktaboksen på side 35 har
+      bare Moldes lag. Boksen oppgir ikke bane.
+  - matchId: 2010-05-13-volda-aalesunds-fk
+    issueId: "ec398ab75b8099a03a42e059de390675"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20100514_128_109_1
+    issued: 2010-05-14
+    page: 34
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Volda stadion
+    attendance: 1697
+    referee: Trond-Erik Julseth
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 34, type: goal, team: away, player: Glenn Roberts }
+    lineups:
+      - team: away
+        starters: [Sten Grytebust, Enar Jääger, Jonatan Tollås, Daniel Arnefjord, Jonathan Parr, Peter Orry Larsen, Trond Fredriksen, Khari Stephenson, Alexander Mathisen, Didrik Fløtre, Glenn Roberts]
+        substitutes:
+          - { player: Dan Peter Ulvestad, minute: 37, replaced: Jonathan Parr }
+          - { player: Sverre Økland, minute: 90, replaced: Peter Orry Larsen }
+          - { player: Tor Hogne Aarøy, minute: 46, replaced: Alexander Mathisen }
+    note: Ingen kort.
+  - matchId: 2010-05-19-skarbovik-aalesunds-fk
+    issueId: "c4957a1a36a21eb2b0f89ca1af68a575"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20100520_128_113_1
+    issued: 2010-05-20
+    page: 34
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: SIF stadion
+    attendance: 1600
+    events:
+      - { minute: 11, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 17, type: goal, team: away, player: Amund Skiri }
+      - { minute: 35, type: own_goal, team: home, player: Sten Michael Grytebust }
+      - { minute: 78, type: goal, team: away, player: Christian Myklebust }
+      - { minute: 79, type: goal, team: home, player: Jan Ove Austnes }
+      - { type: yellow_card, team: home, player: Jan Ove Austnes }
+      - { type: yellow_card, team: home, player: Even Vestavik }
+      - { type: yellow_card, team: home, player: Svein Arve Alnes }
+    lineups:
+      - team: home
+        starters: [Ole Christian Rørvik, Lars Olav Vinjevoll, Steffen Moltu, Jan Marius Ringstad, Jan Ove Austnes, Aleksander Aure, Svein Arve Alnes, Johnny Moltubakk, Even Vestavik, Simen Fjørtoft, Aksel Gjøsund]
+        substitutes:
+          - { player: Jesper Bjerknes, minute: 87, replaced: Aleksander Aure }
+          - { player: Marcus Liavaag, minute: 90, replaced: Even Vestavik }
+          - { player: Jared Surendran, minute: 87, replaced: Aksel Gjøsund }
+      - team: away
+        starters: [Sten Michael Grytebust, Ville Jalasto, Dan Peter Ulvestad, Daniel Arnefjord, Enar Jääger, Sverre Økland, Amund Skiri, Trond Fredriksen, Diego Silva, Tor Hogne Aarøy, Magnus Sylling Olsen]
+        substitutes:
+          - { player: Johan Arneng, minute: 62, replaced: Sverre Økland }
+          - { player: Alexander Mathisen, minute: 62, replaced: Diego Silva }
+          - { player: Christian Myklebust, minute: 73, replaced: Magnus Sylling Olsen }
+    note: >-
+      Dommer Sigurd Kringstad, Valder. Ole Christian Rørvik sto i mål for Skarbøvik.
+  - matchId: 2010-06-09-lov-ham-aalesunds-fk
+    issueId: "d4b08800eeb4fd0b186b76cee3896625"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20100610_128_130_1
+    issued: 2010-06-10
+    page: 34
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Varden Amfi
+    attendance: 1700
+    referee: Tommy Skjerven
+    refereeClub: Kaupanger
+    events:
+      - { minute: 32, type: goal, team: home, player: Sindre Marøy }
+      - { minute: 57, type: goal, team: away, player: Ville Jalasto }
+      - { minute: 59, type: goal, team: home, player: Karl Morten Eek }
+      - { type: yellow_card, team: home, player: Bjørn Dahl }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Anders Lindegaard, Ville Jalasto, Jonatan Tollås Nation, Daniel Arnefjord, Enar Jääger, Johan Arneng, Amund Skiri, Demar Phillips, Pablo Herrera, Tor Hogne Aarøy, Khari Stephenson]
+        substitutes:
+          - { player: Glenn Roberts, minute: 83, replaced: Enar Jääger }
+          - { player: Diego Silva, minute: 40, replaced: Tor Hogne Aarøy }
+          - { player: Magnus Sylling Olsen, minute: 40, replaced: Khari Stephenson }
+    note: Varden Amfi, Bergen.
+  - matchId: 2011-05-01-stranda-aalesunds-fk
+    issueId: "9b7488512083e95c56370a4919601da0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110502_130_100_1
+    issued: 2011-05-02
+    page: 32
+    printed: { home: 0, away: 8 }
+    halfTime: { home: 0, away: 3 }
+    venue: Stranda stadion
+    attendance: 1675
+    events:
+      - { minute: 21, type: goal, team: away, player: Solomon Okoronkwo }
+      - { minute: 35, type: goal, team: away, player: Magnus Sylling Olsen }
+      - { minute: 39, type: goal, team: away, player: Magnus Sylling Olsen }
+      - { minute: 71, type: goal, team: away, player: Michael Barrantes Rojas }
+      - { minute: 72, type: goal, team: away, player: Magnus Sylling Olsen }
+      - { minute: 87, type: goal, team: away, player: Michael Barrantes Rojas }
+      - { minute: 90, type: goal, team: away, player: Christian Myklebust }
+      - { minute: 90, type: goal, team: away, player: Kjell Rune Sellin }
+      - { type: yellow_card, team: away, player: Robert Sandnes }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Jonas Sandqvist, Edvard Skagestad, Jonatan Tollås Nation, Daniel Arnefjord, Robert Sandnes, Fredrik Ulvestad, Amund Skiri, Michael Barrantes Rojas, Magnus Sylling Olsen, Lars Fuhre, Solomon Okoronkwo]
+        substitutes:
+          - { player: Jonathan Parr, minute: 46, replaced: Edvard Skagestad }
+          - { player: Christian Myklebust, minute: 80, replaced: Fredrik Ulvestad }
+          - { player: Kjell Rune Sellin, minute: 69, replaced: Solomon Okoronkwo }
+    note: Dommer Helge Roar Åndal, Malmefjorden.
+  - matchId: 2011-05-11-tornado-maloy-aalesunds-fk
+    issueId: "69f6a5bdd5987b2817d9d19695804a0c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110512_130_109_1
+    issued: 2011-05-12
+    page: 34
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 3 }
+    venue: Refvik stadion
+    attendance: 1510
+    events:
+      - { minute: 12, type: goal, team: away, player: Solomon Okoronkwo }
+      - { minute: 20, type: goal, team: away, player: Sander Post }
+      - { minute: 35, type: goal, team: away, player: Lars Fuhre }
+      - { minute: 86, type: goal, team: away, player: Fredrik Stensøe Ulvestad }
+      - { minute: 90, type: goal, team: away, player: Kjell Rune Sellin }
+      - { type: yellow_card, team: away, player: Jonatan Tollås Nation }
+    lineups:
+      - team: away
+        starters: [Sten Grytebust, Edvard Skagestad, Daniel Arnefjord, Jonatan Tollås Nation, Enar Jääger, Peter Orry Larsen, Amund R. Skiri, Fredrik Stensøe Ulvestad, Sander Post, Solomon Okoronkwo, Lars Fuhre]
+        substitutes:
+          - { player: Robert Sandnes, minute: 46, replaced: Amund R. Skiri }
+          - { player: Michael Barrantes Rojas, minute: 54, replaced: Robert Sandnes }
+          - { player: Kjell Rune Sellin, minute: 75, replaced: Solomon Okoronkwo }
+    note: >-
+      Boksen setter både Robert Sandnes (46.) og Michael Barrantes Rojas (54.) i parentes etter
+      Skiri; Barrantes er ført inn for Sandnes. Dommer Jon Ophuus, Flaktveit.
+  - matchId: 2011-05-25-hodd-aalesunds-fk
+    issueId: "14f194ad5f74c4ba947259ec899b69eb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110526_129_120_1
+    issued: 2011-05-26
+    page: 35
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 2215
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+      - { minute: 50, type: goal, team: home, player: Erik Sandal }
+      - { minute: 90, type: goal, team: away, player: Daniel Arnefjord }
+      - { minute: 120, type: goal, team: away, player: Michael Barrantes Rojas }
+      - { type: yellow_card, team: home, player: Adama Diomande }
+      - { type: yellow_card, team: home, player: Emil Viddal }
+      - { type: yellow_card, team: home, player: Sivert Heltne Nilsen }
+      - { type: yellow_card, team: away, player: Magnus Sylling Olsen }
+      - { type: yellow_card, team: away, player: Solomon Okoronkwo }
+    lineups:
+      - team: home
+        starters: [Ørjan Nyland, Akeem Latifu, Fredrik Klock, Steffen Moltu, Ruben Brandal, Sivert Nilsen, Bendik Torset, Erik Sanddal, Kazeem Ahmed, Adama Diomande, Christian Mork]
+        substitutes:
+          - { player: Michael Karlsen, minute: 46, replaced: Christian Mork }
+          - { player: Emil Viddal, minute: 89, replaced: Erik Sanddal }
+          - { player: Vegard Heltne, minute: 90, replaced: Kazeem Ahmed }
+      - team: away
+        starters: [Sten Grytebust, Edvard Skagestad, Jonatan Tollås, Daniel Arnefjord, Jonathan Parr, Peter Orry Larsen, Amund Skiri, Michael Barrantes, Magnus Sylling Olsen, Kjell Rune Sellin, Lars Fuhre]
+        substitutes:
+          - { player: Christian Myklebust, minute: 54, replaced: Kjell Rune Sellin }
+          - { player: Solomon Okoronkwo, minute: 60, replaced: Lars Fuhre }
+          - { player: Didrik Fløtre, minute: 83, replaced: Magnus Sylling Olsen }
+    note: >-
+      1-2 etter ekstraomganger, 0-0 ved pause. Begge lagene er spillerbørsen under faktaboksen.
+      Bane Høddvoll.
+  - matchId: 2011-06-22-aalesunds-fk-sarpsborg-08
+    issueId: "ebc7564643f7d78132809ede375c7b81"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110623_129_142_1
+    issued: 2011-06-23
+    page: 30
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { minute: 59, type: goal, team: home, player: Fredrik Stensøe Ulvestad }
+      - { minute: 62, type: goal, team: home, player: Daniel Arnefjord }
+      - { minute: 84, type: goal, team: home, player: Michael Barrantes Rojas }
+      - { type: yellow_card, team: away, player: Joackim Jørgensen }
+    lineups:
+      - team: away
+        formation: 4-3-1-2
+        starters: [Magnus Hjulstad, Hugues Wembangomo, Kjetil Berge, Magnar Ødegaard, Jo Nymo Matland, Tom Erik Breive, Joackim Jørgensen, Erik Jonvik, Morten Giæver, Glenn Roberts, Martin Wiig]
+        substitutes:
+          - { player: Berat Jusufi, minute: 80, replaced: Hugues Wembangomo }
+          - { player: Ole Christoffer Heieren Hansen, minute: 73, replaced: Jo Nymo Matland }
+          - { player: Michael Trulsen, minute: 85, replaced: Glenn Roberts }
+    note: >-
+      Faktaboksen har bare Sarpsborgs lag, og utgaven har ingen spillerbørs for AaFK.
+      Color Line stadion, 3415 tilskuere, dommer Brage Sandmoen, Kjelsås, som i arkivet.
