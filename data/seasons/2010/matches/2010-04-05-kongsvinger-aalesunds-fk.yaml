@@ -32,6 +32,27 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+lineups:
+  away:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Enar Jääger
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Magnus Sylling Olsen
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Fredrik Carlsen
+      - Demar Phillips
+      - Tor Hogne Aarøy
+    subs:
+      - Sten Michael Grytebust
+      - Jonatan Tollås Nation
+      - Pablo Herrera
+      - Amund Skiri
+      - Glenn Roberts
+      - Diego Silva
 externalReports: []
 providers:
   - providerId: rsssf
@@ -62,6 +83,12 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/290496
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+    note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Dommeren stemmer med det arkivet har fra før. Siden har 3551 tilskuere, mens arkivet har 3501; tallet i arkivet er ikke endret.
 sources: []
 confidence: probable
 conflicts:

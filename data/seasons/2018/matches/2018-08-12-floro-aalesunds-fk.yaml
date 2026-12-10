@@ -18,6 +18,7 @@ away:
   halfTimeScore: 1
 venueId: floroe-stadion
 neutralVenue: false
+attendance: 1242
 events:
   - minute: 31
     type: goal
@@ -159,6 +160,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-floro-fotball-aalesunds-fk/preview/1227984
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []

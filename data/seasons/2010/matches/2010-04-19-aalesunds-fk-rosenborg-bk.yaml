@@ -28,6 +28,28 @@ events:
     type: goal
     team: away
     player: Rade Prica
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Amund Skiri
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Magnus Sylling Olsen
+      - Johan Arneng
+      - Demar Phillips
+      - Fredrik Carlsen
+      - Tor Hogne Aarøy
+      - Diego Silva
+    subs:
+      - Sten Michael Grytebust
+      - Glenn Roberts
+      - Didrik Fløtre
+      - Dan Peter Ulvestad
+      - Alexander Mathisen
+      - Peter Orry Larsen
+      - Trond Fredriksen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -53,6 +75,12 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/290763
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+    note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertall og dommer på siden stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

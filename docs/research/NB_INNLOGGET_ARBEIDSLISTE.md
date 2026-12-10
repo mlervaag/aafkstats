@@ -1458,16 +1458,17 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    laguttakene. Men av de 59 kampene fikk bare 12 AaFKs lag, mens 54 fikk motstanderens.
    AaFKs eget lag er det viktigste. Motstanderens lag er det minst viktige og føres bare når
    det står i samme boks. Det som fortsatt mangler, i den rekkefølgen det bør leses:
-   - AaFKs lag i 20 kamper:
+   - AaFKs lag i 17 kamper:
      - 2000: Stranda, Træff og Molde 2 (begge kampene), Dahle, Sunndal og Orkla borte og
        Tornado i cupen. Lokalavisene trykker bare hjemmelaget sitt.
      - 2000: de fem sunnmørsoppgjørene mot Skarbøvik og Spjelkavik (to hver) og AaFK–Stranda.
        Klubbenes eneste avis er Sunnmørsposten, som ikke trykte laguttak det året.
-     - Raufoss–AaFK og Ørn-Horten–AaFK 2001, AaFK–Hødd, Åsane–AaFK og Velledalen/Ringen–AaFK
-       2002 og AaFK–Tromsdalen 2004.
-     - Søket i NB peker på bokser med navn fra begge lag tett sammen. Alle er lukket og må leses
-       med innlogging: VG 2001-10-08 side 42 (Ørn-Horten–AaFK), VG 2002-05-18 side 35 (AaFK–Hødd),
-       Sunnmørsposten 2001-09-10 side 18 (Raufoss–AaFK) og 2004-05-21 side 4 (AaFK–Tromsdalen).
+     - Åsane–AaFK og Velledalen/Ringen–AaFK 2002 og AaFK–Tromsdalen 2004.
+     - Lest 10. desember 2026: Ørn-Horten–AaFK 2001 og AaFK–Hødd 2002 i VG (`vg-2001-2002.yaml`)
+       og Raufoss–AaFK 2001 i spillerbørsen i Sunnmørsposten 2001-09-10 side 18, som var
+       oversett. Sunnmørsposten 2004-05-21 side 4 har bare resultat, mål og dommer for
+       AaFK–Tromsdalen; utgaven kom under journaliststreiken og har ingen sportsdel. VG og
+       Dagsavisen samme dag har heller ikke laget.
        For 2000 bør Sunnmørsposten 2000-04-25 side 17 (Stranda–AaFK) sjekkes for et laguttak,
        og Adresseavisen 2000-06-13 side 35 (Sunndal–AaFK) og 2000-08-21 side 39 (Orkla–AaFK)
        for bokser med begge lag, slik Adresseavisen har for de andre trønderkampene.

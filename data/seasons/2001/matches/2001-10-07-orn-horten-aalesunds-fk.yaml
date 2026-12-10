@@ -58,12 +58,32 @@ lineups:
       - Jostein Andersen
       - Robert Pedersen
       - Kjetil Kristiansen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Ole Johnny Ødegaard
+      - Johnny Vattøy
+      - Erling Ytterland
+      - Trond Fredriksen
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Tor Hogne Aarøy
+      - Hans Jørgen Andersen
+    subs:
+      - Herman Ekeberg
+      - Joakim Austnes
+      - Nils Ottar Sandø
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/57e56683f01f413457abd14b5202189a?page=18
     date: 2001-10-08
   - publisher: Tønsbergs Blad
     url: https://www.nb.no/items/578258a20cf0b54f4c72562ad267f873?page=13
+    date: 2001-10-08
+  - publisher: VG
+    url: https://www.nb.no/items/cca1487021f66fe8b080ee7af79b9d99?page=41
     date: 2001-10-08
 providers:
   - providerId: rsssf
@@ -102,6 +122,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Tønsbergs Blad 2001-10-08, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cca1487021f66fe8b080ee7af79b9d99?page=41
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av VG 2001-10-08, side 42, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
