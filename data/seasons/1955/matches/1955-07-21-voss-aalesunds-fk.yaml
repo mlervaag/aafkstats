@@ -15,7 +15,23 @@ away:
   score: 5
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Mindor Sunde
+  - type: goal
+    team: away
+    player: Mindor Sunde
+  - type: goal
+    team: away
+    player: Kjell Carlsen
+  - type: goal
+    team: home
+    player: Gunnar Dahlen
+  - type: goal
+    team: away
+  - type: goal
+    team: away
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
@@ -39,6 +55,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1955-07-22, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten fredag 22.7.1955 s. 4 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. AaFK scoret tre mål i 1. omgang, to ved senterløper Mindor Sunde og det tredje ved Kjell Carlsen. Voss-målet ble scoret av Gunnar Dahlen (eks. Freidig). AaFKs to mål i 2. omgang er ikke navngitt. Rekkefølgen er referatets, ikke nødvendigvis kampens.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

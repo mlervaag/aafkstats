@@ -15,7 +15,14 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Mindor Sunde
+  - minute: 75
+    type: goal
+    team: home
+    player: Trygve Olsen
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1955-08-15 s. 2
@@ -33,6 +40,12 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4d9e84e740e2ec7eabec81360c84b413?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 15.8.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Senterløper Mindor Sunde ga AaFK ledelsen 1–0 i 1. omgang, og etter en halvtimes spill i 2. omgang økte ytre høyre Trygve Olsen til 2–0 (ført som 75.).
 sources:
   - sourceId: sunnmorsposten-19550815-4d9e84e740e2ec7eabec81360c84b413
     page: "2"
