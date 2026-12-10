@@ -593,6 +593,22 @@ er lest i `sunnmorsposten-1982-felt.yaml`, og målene i arkivet er ikke rørt:
   arkivet har 400 fra Tidens Krav. Avisa gir det første målet etter sju minutter, der arkivet
   har 8.
 
+Tre kamper manglet fortsatt tilskuere eller bane etter Sunnmørsposten. Motstandernes aviser
+gir dem, og målene i arkivet er ikke rørt:
+
+- `1982-06-26-aalesunds-fk-kopervik-3`: Haugesunds Avis 28. juni, s. 8, har en boks med 500
+  tilskuere. Banen er trykt «Tråmyra stadion». Lest i `haugesunds-avis-1982-1986.yaml`.
+- `1982-10-10-kopervik-3-aalesunds-fk`: Rogalands Avis 11. oktober, s. 15, gir 347 tilskuere,
+  der Sunnmørsposten skrev «ca. 400». Avisa gir Stan Williams' mål i 50. minutt, der arkivet
+  har 51. Lest i `rogalands-avis-1982.yaml`.
+- `1982-09-19-sunndal-aalesunds-fk`: Driva 21. september, s. 12, sier at kampen ble spilt på
+  Sande stadion. Aura Avis samme dag, s. 8, har en boks med «Ca. 600» tilskuere, men ikke
+  bane. Lest i `driva-1982.yaml`.
+- Lokalavisene gir bare omtrentlige tall for Mo–AaFK 9. mai (Rana Blad, «Ca. 800»), Vidar–AaFK
+  20. mai (Rogalands Avis, «ca. 600») og AaFK–Vidar 29. august (NTB i Rogalands Avis,
+  «1 000»). De er ikke ført. Rogalands Avis gir begge AaFK-målene i Stavanger til Harald
+  Thorsen, der arkivet har Stig Kavli. Målscorerne er ikke endret.
+
 ### 1983
 
 Sunnmørsposten i 1983 har en faktaboks ved referatet med AaFKs lag og innbytterne i
@@ -611,6 +627,12 @@ parentes. Stjernene etter laget er en vurdering og føres ikke.
   eksakt tall fra en tidligere lesing. Tallet er ikke endret.
 - `1983-06-26-bodo-glimt-aalesunds-fk` var lest av Nordlandsposten før. Sunnmørsposten ga
   AaFKs lag.
+- `1983-08-07-molde-fk-aalesunds-fk`: boksen trykker «Molde stadion», som ikke ble ført fordi
+  Aker stadion også har hett det. Banen er ført som Molde idrettspark i
+  `sunnmorsposten-1983-felt.yaml`.
+- Lokalavisene gir bare omtrentlige tall for Stjørdals-Blink–AaFK 12. juni (Stjørdalens Blad,
+  «Ca. 1000») og AaFK–Strømsgodset 21. august (Drammens Tidende, «Ca. 900»). Vikebladet
+  25. mai har referatet fra AaFK–Hødd uten tilskuertall. Ingen av dem er ført.
 - Dommer Terje Klungerbo står med Strindheim IL i mai og Steinkjer i september. Arild
   Ødegårds klubb er trykt «Malmfjorden» i august og Malmefjorden i oktober. Oddmund
   Kaldhussæther er trykt «Kaldhussæter».
@@ -709,6 +731,11 @@ andre boksene samme år, der hvert etternavn hører til én spiller i AaFK.
   Otto Sundgot, og «Øivind Stensøe» fra september som Øyvind Stensøe, slik boksen fra juni
   skriver.
 - Dommer Egil Nervik står med Freidig som klubb i 1986 og Falken i 1985.
+- `1986-05-11-vard-haugesund-aalesunds-fk`: boksen har ikke bane. Haugesunds Avis 12. mai,
+  s. 19, gir Haugesund Stadion og er lest i `haugesunds-avis-1982-1986.yaml`. Den gir Arild
+  Holms mål på straffe i 79. minutt, der arkivet har 80. minutt og ikke straffe.
+- `1986-06-15-aalesunds-fk-djerv-1919`: Haugesunds Avis 16. juni, s. 14, har en boks, men den
+  trykker ikke pausen.
 
 ### 1987
 
@@ -1316,8 +1343,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
   andre kamper på banen ikke vises med den. Valhall (Tromsø), Vallhall Arena (Skeid 2004),
   Raufoss stadion, Storstadion (Sandefjord), Idrettsparken (Mandal), Hønefoss stadion og
   Skarbøvik stadion er egne baner. Raufoss stadion er ikke NAMMO Stadion, som er ny fra 2015.
-- Fortsatt uten bane: «Molde stadion» er den gamle banen i 1983 (i dag Molde idrettspark), men
-  Aker stadion i 2003, og navneoppslaget i berikelsen ser verken på dato eller by. «Tromsø
+- Fortsatt uten bane: «Molde stadion» er Aker stadion i 2003, og navneoppslaget i berikelsen ser
+  verken på dato eller by. Kampen i 1983 er ført med Molde idrettspark i
+  `sunnmorsposten-1983-felt.yaml`. «Tromsø
   stadion» (2003) og «Kunstgressbanen» (Harstad 1985) er for generelle til å bli egne baner.
   Fra 1997 kom «Haukerød Idrettspark» (Runar), «Harstad stadion» og «Seiersten stadion»
   (Drøbak/Frogn) til. «Tønsberg Gressbane» fra 1997 treffer nå `tonsberg-gressbane`. Tidens
@@ -1403,7 +1431,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
    1936–1954 og 1965–1976 for kampene som manglet felt. Banen i tre kamper fra 1982 er lest for
-   seg. Kampene fra 1936–1954 som ikke ble funnet, står
+   seg. Pausen mangler i tolv 0–0-kamper fra 1982–1987, fordi verken Sunnmørsposten eller
+   lokalavisene som er sjekket, trykker den. Fremover 29. juni 1987, s. 14, skriver at Mjølner
+   vant 3–0 på straffer etter 0–0. Arkivet har ikke straffekonkurransen. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
@@ -1413,7 +1443,9 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
    kildene er uenige. Det gjelder blant annet de to kampene fra 2002 som ikke er funnet.
    AaFK–Varegg og AaFK–Hødd 1982 og AaFK–Ham-Kam 1990 er lest i Bergens Arbeiderblad, Tidens
    Krav og Hamar Arbeiderblad. Namsos–AaFK 1986 viste seg å være spilt 13. august og er lest i
-   Sunnmørsposten.
+   Sunnmørsposten. Kopervik- og Sunndal-kampene 1982 og Vard–AaFK 1986 er lest i Haugesunds
+   Avis, Rogalands Avis og Driva for tilskuere og bane. Tilskuertallet mangler fortsatt i
+   femten kamper fra 1982–1983. Lokalavisene som er sjekket, gir bare omtrentlige tall.
 3. Medlemsbladet for Aalesunds fotballklubb 1950–1979, som er lagt ut hos NB. Det er
    særlig verdifullt for laguttak og spilleropplysninger. Se
    [`KILDEKART_OG_INNHENTINGSSTRATEGI.md`](KILDEKART_OG_INNHENTINGSSTRATEGI.md).

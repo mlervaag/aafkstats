@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
 attendance: 897
 referee: Dag Tallaksen
@@ -54,6 +55,9 @@ externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9851b6cfae8562747e2fb80bc09faf8d?page=10
     date: 1986-05-12
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/79f163b44d6e4e7c5a666d44ec2e0fad?page=18
+    date: 1986-05-12
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83043&underside=kamper
@@ -80,6 +84,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1986-05-12, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/79f163b44d6e4e7c5a666d44ec2e0fad?page=18
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 1986-05-12, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

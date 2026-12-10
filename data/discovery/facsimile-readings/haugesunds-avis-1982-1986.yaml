@@ -1,0 +1,50 @@
+# Lesinger fra faksimilen av Haugesunds Avis, to kamper mot klubber fra Haugalandet 1982 og 1986.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Lest for å fylle felt Sunnmørsposten ikke ga: tilskuertallet mot Kopervik på Kråmyra i 1982
+# og banen for Vard–AaFK i 1986. Målene sto i arkivet fra før og holdes tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/haugesunds-avis-1982-1986.yaml
+contract: nb-facsimile-readings@1
+newspaper: Haugesunds Avis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Haugesunds Avis er åpen for alle hos Nasjonalbiblioteket for disse årgangene. Utgave og
+  side står ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+reviewLog: false
+readings:
+  - matchId: 1982-06-26-aalesunds-fk-kopervik-3
+    issueId: "8bbc3fbc9b5b453d6770ca5dfc1e93ba"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_19820628_87_144_1
+    issued: 1982-06-28
+    page: 8
+    printed: { home: 0, away: 0 }
+    attendance: 500
+    referee: Jan Gunnar Kvam
+    refereeClub: Strindheim
+    events: []
+    note: >-
+      Faktaboks. Banen er trykt «Tråmyra stadion», og arkivet har Kråmyra. Boksen gir ikke pause.
+      Gule kort uten minutt til Sigurdkarl Adalsteinson og Bjørn Halvorsen, Kopervik.
+  - matchId: 1986-05-11-vard-haugesund-aalesunds-fk
+    issueId: "79f163b44d6e4e7c5a666d44ec2e0fad"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_19860512_91_107_1
+    issued: 1986-05-12
+    page: 19
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund Stadion
+    referee: Dag Tallaksen
+    refereeClub: Torridal
+    events:
+      - { type: penalty_goal, team: away }
+    eventsWithheld: >-
+      Målet sto i arkivet fra før. Boksen gir «79. min. 0-1 Arild Holm (str.)», der arkivet har
+      80. minutt og ikke straffe.
+    note: >-
+      Faktaboks.

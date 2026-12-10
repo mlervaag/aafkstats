@@ -17,6 +17,7 @@ away:
   halfTimeScore: 0
 venueId: aseboen
 neutralVenue: false
+attendance: 347
 referee: Birger Olsen
 events:
   - minute: 2
@@ -34,6 +35,9 @@ events:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d32894d87691af4a52fc71bae209631f?page=6
+    date: 1982-10-11
+  - publisher: Rogalands Avis
+    url: https://www.nb.no/items/bda60685e428c93918f5c2c860fffeda?page=14
     date: 1982-10-11
 providers:
   - providerId: fotball-no
@@ -65,6 +69,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 1982-10-11, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bda60685e428c93918f5c2c860fffeda?page=14
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - externalReports
+    note: Lest i faksimile av Rogalands Avis 1982-10-11, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
