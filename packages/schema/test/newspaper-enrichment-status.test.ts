@@ -422,6 +422,10 @@ describe("newspaper enrichment status", () => {
       "1955-04-17-aalesunds-fk-aksla", "1955-04-30-skarbovik-aalesunds-fk", "1955-06-18-aalesunds-fk-langevag",
       "1955-07-12-aalesunds-fk-snogg", "1955-07-19-arstad-il-aalesunds-fk", "1955-07-21-voss-aalesunds-fk",
       "1955-07-29-aalesunds-fk-herd", "1955-08-02-aalesunds-fk-rollon", "1957-04-07-aalesunds-fk-aksla",
+      // Og åtte kamper fra 1956: privatkampene våren og sommeren, semifinalen i Sykkylven og to utenlandske besøk.
+      "1956-04-20-aalesunds-fk-aksla", "1956-04-26-spjelkavik-aalesunds-fk", "1956-06-05-aalesunds-fk-spjelkavik",
+      "1956-06-18-aalesunds-fk-rollon", "1956-06-25-aalesunds-fk-aksla", "1956-06-30-fk-sykkylven-aalesunds-fk",
+      "1956-07-08-aalesunds-fk-wiener-sportclub", "1956-07-10-aalesunds-fk-frederikshavn",
       "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
       "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
       "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",

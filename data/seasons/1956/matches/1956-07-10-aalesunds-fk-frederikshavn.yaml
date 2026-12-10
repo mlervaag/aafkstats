@@ -1,0 +1,61 @@
+id: 1956-07-10-aalesunds-fk-frederikshavn
+date: 1956-07-10
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: frederikshavn
+  score: 7
+  halfTimeScore: 4
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Haagensen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a52eeb94d3869a53386a93a14dd4abee?page=4
+    date: 1956-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a52eeb94d3869a53386a93a14dd4abee?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 11.7.1956 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK «i går», tirsdag 10. juli, hadde besøk av det danske laget Fredrikshavn til en kamp på Aksla stadion, og at gjestene vant 7–2. 1965-bladet fører kampen under Sykkylvens jubileumsturnering, men den hørte ikke til turneringen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a52eeb94d3869a53386a93a14dd4abee?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-07-11, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Fredrikshavn, Danmark, 2—7».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

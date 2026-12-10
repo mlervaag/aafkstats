@@ -7,6 +7,10 @@
 # Kampene er de to seriekampene som manglet i landsdelsserien 1956/57
 # (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
 #
+# Så kommer åtte kamper som 1965-bladet fører uten dato: privatkampene mot Aksla 20.4 og 25.6,
+# Spjelkavik 26.4 og 5.6 og Rollon 18.6, semifinalen i Sykkylven ILs jubileumsturnering 30.6,
+# og besøkene fra Wiener Sportclub 8.7 og Fredrikshavn 10.7 på Aksla stadion.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1956.yaml
 contract: nb-facsimile-readings@1
@@ -54,3 +58,172 @@ readings:
     note: >-
       Ingen laguttak eller tilskuertall i referatet. Hødd scoret to ganger i løpet av de første fem
       minuttene etter pause, ÅFK reduserte til 1–3, og Hødd scoret tre til. Banen er trykt «Høddvoll».
+  - matchId: 1956-04-20-aalesunds-fk-aksla
+    issueId: "c637ae97fa9a9a33b5b6beb8dbbf7bc1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560421_74_93_1
+    issued: 1956-04-21
+    page: 7
+    printed: { home: 2, away: 2 }
+    venue: Nørve
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen av målscorerne.
+    note: >-
+      Referatet navngir ingen målscorere. Andre omgang varte bare 35 minutter på grunn av mørket.
+      Ingen dommer, laguttak eller tilskuertall.
+  - matchId: 1956-04-26-spjelkavik-aalesunds-fk
+    issueId: "4f797718526ffaf9d4abf5e2e2f9c3c2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560428_74_99_1
+    issued: 1956-04-28
+    page: 4
+    printed: { home: 3, away: 3 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen av målscorerne.
+    note: >-
+      ÅFK scoret først, Spjelkavik ledet 3–1 til langt ut i andre omgang, og ÅFK utliknet med to mål
+      mot slutten. Referatet navngir ingen målscorere og nevner ikke banen eller dommeren.
+  - matchId: 1956-06-05-aalesunds-fk-spjelkavik
+    issueId: "c23313fb163b751887f1dcea534184c2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560606_74_128_1
+    issued: 1956-06-06
+    page: 5
+    printed: { home: 5, away: 1 }
+    venue: Aksla Stadion
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen av målscorerne.
+    note: >-
+      Referatet navngir ingen målscorere og nevner ikke dommeren. Det kaller kampen en generalprøve
+      før helgens 1. runde-kamp i Ulsteinvik. Ingen laguttak eller tilskuertall.
+  - matchId: 1956-06-18-aalesunds-fk-rollon
+    issueId: "ab6e6e6acca9d6cbf61e7aa8e215a695"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560619_74_139_1
+    issued: 1956-06-19
+    page: 8
+    printed: { home: 7, away: 1 }
+    halfTime: { home: 4, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 200
+    referee: Hans Sødergren
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: home, player: Asbjørn Ystenes }
+      - { type: goal, team: home, player: Odd Svein Kalvø }
+      - { type: goal, team: home, player: Karsten Nedregård }
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Oddmund Gjærde }
+      - { type: goal, team: home, player: Asbjørn Ystenes }
+      - { type: goal, team: home, player: Mindor Sunde }
+      - { type: goal, team: home, player: Asbjørn Ystenes }
+    eventsWithheld: Referatet navngir ikke scoreren av ÅFKs fjerde mål.
+    note: >-
+      ÅFK scoret tre på ti minutter ved Asbjørn Ystenes, Odd Svein Kalvø og Karsten Nedregård og ledet
+      4–0 til pause. Etter pause scoret Oddmund Gjærde for Rollon, og Ystenes to og Mindor Sunde ett
+      for ÅFK. Rundt 200 tilskuere.
+  - matchId: 1956-06-25-aalesunds-fk-aksla
+    issueId: "b12008633c7d8d8063bf536f69a347c1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560626_74_145_1
+    issued: 1956-06-26
+    page: 7
+    printed: { home: 6, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    referee: Arthur Heen
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: home, player: Mindor Sunde }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: away, player: Johnny Eide }
+      - { type: goal, team: home, player: Sverre Strømsheim }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: home, player: Asbjørn Ystenes }
+      - { type: penalty_goal, team: away, player: Kjell Slinning }
+      - { type: goal, team: away, player: Kjell Voldsdal }
+    note: >-
+      Mindor Sunde og Jarle Kristoffersen scoret for ÅFK og Johnny Eide for Aksla på frispark før
+      pause. Etter pause scoret Strømsheim, Kristoffersen, Larsen og Ystenes, og Kjell Slinning
+      (straffe) og Kjell Voldsdal for Aksla. Rekkefølgen er lesingens.
+  - matchId: 1956-06-30-fk-sykkylven-aalesunds-fk
+    issueId: "aeaacbc6f7bdd89410bb3eb653be50b3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560702_74_150_1
+    issued: 1956-07-02
+    page: 6
+    printed: { home: 3, away: 4 }
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ingen av målscorerne.
+    note: >-
+      Kampen var den første i turneringen. Referatet oppgir pausestillingen 2–1 uten å si hvem som
+      ledet, og ÅFKs vinnermål kom to minutter før slutt på et langskudd. Turneringen hadde 300
+      tilskuere lørdag. Ingen bane eller laguttak.
+  - matchId: 1956-07-08-aalesunds-fk-wiener-sportclub
+    issueId: "130e0fa4b5feaae7d658c151769ef3b4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560709_74_156_1
+    issued: 1956-07-09
+    page: 2
+    printed: { home: 0, away: 7 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla Stadion
+    attendanceApprox: 5500
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away, player: Missler }
+      - { type: goal, team: away, player: Hovametz }
+      - { type: goal, team: away, player: Stadelmayer }
+      - { type: goal, team: away, player: Hovametz }
+      - { type: goal, team: away, player: Hovametz }
+      - { type: goal, team: away, player: Hovametz }
+      - { type: goal, team: away, player: Stadelmayer }
+    note: >-
+      Missler og Hovametz ga gjestene 2–0 tidlig i første omgang. Etter pause scoret Stadelmayer,
+      Hovametz tre og Stadelmayer, i den rekkefølgen referatet nevner dem. Referatet gir bare
+      etternavn og ingen minutter. ÅFK stilte et forsterket lag.
+  - matchId: 1956-07-10-aalesunds-fk-frederikshavn
+    issueId: "a52eeb94d3869a53386a93a14dd4abee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560711_74_158_1
+    issued: 1956-07-11
+    page: 5
+    printed: { home: 2, away: 7 }
+    halfTime: { home: 2, away: 4 }
+    venue: Aksla stadion
+    referee: Robert Haagensen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Karsten Nedregård }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ikke danskenes målscorere, bare plassen deres på laget.
+    note: >-
+      Gjestene ledet 3–0 etter få minutter, og det andre målet var nærmest selvmål. Karsten Nedregård
+      reduserte, danskene økte til 4–1, og Jarle Kristoffersen satte 2–4 før pause. Danskene scoret
+      tre etter pause. Ingen laguttak eller tilskuertall.

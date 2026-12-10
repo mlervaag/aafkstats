@@ -1,0 +1,61 @@
+id: 1956-06-18-aalesunds-fk-rollon
+date: 1956-06-18
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 7
+  halfTimeScore: 4
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Hans Sødergren
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ab6e6e6acca9d6cbf61e7aa8e215a695?page=7
+    date: 1956-06-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab6e6e6acca9d6cbf61e7aa8e215a695?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 19.6.1956 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «gårdagens privatkamp mellom ÅFK og Rollon på Aksla stadion», mandag 18. juni, som ÅFK vant 7–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab6e6e6acca9d6cbf61e7aa8e215a695?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-06-19, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Rollon 7—1».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
