@@ -95,11 +95,11 @@ describe("Avisartikler i webarkivet", () => {
     // referater til seriekampene det året, og kampene mot Langevåg i mai og begge mot VRF fikk sin
     // første artikkel. Sunnmørsposten 1968–1971 lenket seks referater, og NM-kampene mot Bodø/Glimt
     // og Mjølner i 1971 fikk sin første artikkel. Tolv seriekamper fra 1977–1979 kom til med
-    // referatet i Sunnmørsposten. Sunnmørsposten 1972 lenket ni referater til seriekamper som
-    // hadde en artikkel fra før. Sunnmørsposten 1973 lenket åtte, og bortetapet mot Skarbøvik
-    // fikk sin første artikkel.
-    expect(articles).toHaveLength(1937);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1522);
+    // referatet i Sunnmørsposten, og det samme gjorde privatkampen mot Eid i oktober 1964.
+    // Sunnmørsposten 1972 lenket ni referater til seriekamper som hadde en artikkel fra før.
+    // Sunnmørsposten 1973 lenket åtte, og bortetapet mot Skarbøvik fikk sin første artikkel.
+    expect(articles).toHaveLength(1938);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1523);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

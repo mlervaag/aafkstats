@@ -13777,6 +13777,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1964-10-05, side 3, bekrefter Aalesunds FK–Molde FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-10-11-aalesunds-fk-eid-il
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 231d220863f2f9f64b9696b27590d4ff
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641012_82_238_1
+        url: https://www.nb.no/items/231d220863f2f9f64b9696b27590d4ff?page=5
+        issued: 1964-10-12
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 231d220863f2f9f64b9696b27590d4ff
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641012_82_238_1
+    url: https://www.nb.no/items/231d220863f2f9f64b9696b27590d4ff?page=5
+    issued: 1964-10-12
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1964-10-12, side 6, bekrefter Aalesunds FK–Eid IL 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-10-17-aalesunds-fk-velledalen-ringen
     status: ocr_correlated
     reviewMethod: facsimile
