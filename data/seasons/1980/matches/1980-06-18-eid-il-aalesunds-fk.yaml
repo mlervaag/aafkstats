@@ -10,14 +10,36 @@ competition:
 home:
   clubId: eid-il
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: eid-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 850
+referee: Jan Andreas Olsen
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Arve Torheim
+  - minute: 8
+    type: goal
+    team: home
+    player: Arve Torheim
+  - minute: 58
+    type: goal
+    team: home
+    player: Arve Torheim
+  - minute: 89
+    type: goal
+    team: home
+    player: Henning Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6b84a3cb2b732bb6e409ac23e645b0b1?page=6
+    date: 1980-06-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1980/Cup.html
@@ -31,14 +53,29 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6b84a3cb2b732bb6e409ac23e645b0b1?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1980-06-19, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1980
+    page: "14"
+    fields:
+      - home.score
+      - away.score
+      - competition.round
+    note: Senior-NM-resultat i eksplisitt årsrapporttabell.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1980-cup-1980-06-18-eid-aalesunds-fk
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1980
-    page: "14"
-    fields: [home.score, away.score, competition.round]
-    note: Senior-NM-resultat i eksplisitt årsrapporttabell.

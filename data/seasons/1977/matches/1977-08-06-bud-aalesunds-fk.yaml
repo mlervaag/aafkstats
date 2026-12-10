@@ -8,17 +8,35 @@ competition:
   stage: regular_season
 home:
   clubId: bud
-  score: 0
-  halfTimeScore: null
+  score: 2
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
-  score: 3
-  halfTimeScore: null
+  score: 2
+  halfTimeScore: 2
 neutralVenue: false
-events: []
+referee: Per Berge
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Stan Williams
+  - type: goal
+    team: home
+    player: Helge Torhaug
+  - minute: 45
+    type: goal
+    team: away
+    player: Stan Williams
+  - type: goal
+    team: home
+    player: Harald Kleppen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=5
+    date: 1977-08-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=7
     date: 1977-08-08
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +44,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-08-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1977-f5fc
     page: "10"
@@ -44,11 +67,20 @@ sources:
     page: "11"
     fields:
       - status
-      - home.score
-      - away.score
-    note: Sesongoversiktens seriekamper (s. 11) fører kampen mot Bud borte med 3–0 sett fra AaFK.
+    note: Sesongoversikten (s. 11) fører høstkampen mot Bud borte med 4–3 sett fra AaFK. Sunnmørsposten 8.8.1977 s. 8 har referatet og 2–2, og s. 6 omtaler Bud som overraskelsen i runden. Avisas resultat er brukt.
   - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
     page: "6"
     fields:
       - externalReports
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+  - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
+    page: "8"
+    fields:
+      - home.score
+      - away.score
+    note: Referatet (s. 8, lest i faksimile 10.12.2026) gir Bud–AaFK 2–2, og s. 6 nevner Bud blant overraskelsene i runden.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

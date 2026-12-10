@@ -16,7 +16,14 @@ away:
   halfTimeScore: 1
 neutralVenue: false
 referee: Edvin Høglien
-events: []
+events:
+  - minute: 9
+    type: own_goal
+    team: away
+  - minute: 87
+    type: goal
+    team: home
+    player: Svein Sørheim
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/58d1493fbe53930eabb068d8c8ae6d45?page=6
@@ -36,9 +43,15 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 25.5.1981 s. 7 av en assistent 8. desember 2026. Faktaboksen fører Åndalsnes–Aalesund 1–1, 0–1 ved pause, og referatet sier at serieleder Aalesund gjestet Øran «lørdag», 23. mai. Aalesund tok ledelsen på selvmål etter ni minutter, og Åndalsnes utlignet tre minutter før slutt. Dommer var Edvin Høglien, Otta. Tilskuertallet er oppgitt omtrentlig og er ikke ført. Arkivet har ingen banefil for Øran, så banen er ikke ført. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/58d1493fbe53930eabb068d8c8ae6d45?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1981-05-25, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []
