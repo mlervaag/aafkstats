@@ -1,0 +1,58 @@
+id: 1978-06-07-aalesunds-fk-kfk
+date: 1978-06-07
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1978
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: kfk
+  score: 1
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+events:
+  - minute: 13
+    type: goal
+    team: away
+    player: Rune Gregersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d959f4d62703b5f2e7224cb40c1f758d?page=7
+    date: 1978-06-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d959f4d62703b5f2e7224cb40c1f758d?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten 1978-06-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at et par hundre ofret første omgang av Østerrike–Sverige i VM for kampen, og den ble spilt 7. juni. Engelsk Wikipedia har 8. juni, og NTBs liste over torsdagskampene i utgaven 9. juni har den ikke.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d959f4d62703b5f2e7224cb40c1f758d?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-06-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: probable
+conflicts: []
+tags: []
+aliases: {}
+manual: []

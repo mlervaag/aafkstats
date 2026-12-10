@@ -9,14 +9,55 @@ competition:
 home:
   clubId: faaberg
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: jorekstad-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 3486
+referee: Svein Inge Thime
+events:
+  - minute: 44
+    type: substitution
+    team: away
+    player: Tore Kristoffersen
+    playerOff: John Helge Aam
+  - minute: 68
+    type: goal
+    team: home
+    player: Øyvind Ahlsen
+  - minute: 78
+    type: substitution
+    team: away
+    player: Hallgeir Austnes
+    playerOff: Olav Aarø
+  - minute: 82
+    type: goal
+    team: home
+    player: Kai Ole Haugstad
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Eivind Syversen
+      - Geir Eidskrem
+      - Steinar Krøvel
+      - John Helge Aam
+      - Jan Erik Sørnes
+      - Olav Aarø
+      - Harald Thorsen
+      - Tore Brogstad
+      - Stig Kavli
+    subs:
+      - Tore Kristoffersen
+      - Hallgeir Austnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bfaa78e2d64044211844e8f70bddc6bf?page=8
+    date: 1985-08-22
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1985/Cup.html
@@ -29,6 +70,20 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bfaa78e2d64044211844e8f70bddc6bf?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-08-22, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

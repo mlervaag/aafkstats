@@ -10,14 +10,53 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: sogndal
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 1800
+referee: Kåre Lindboe
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 13
+    type: goal
+    team: home
+    player: Tore Brogstad
+  - minute: 58
+    type: goal
+    team: away
+    player: Svein Bakke
+  - minute: 58
+    type: substitution
+    team: home
+    player: Jan Erik Sørnes
+    playerOff: Frode Furseth
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Terje Dahl
+      - Geir Eidskrem
+      - Eivind Syversen
+      - Steinar Krøvel
+      - Tore Kristoffersen
+      - Olav Aarø
+      - Frode Furseth
+      - Stig Kavli
+      - Tore Brogstad
+      - Harald Thorsen
+    subs:
+      - Jan Erik Sørnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5da1e3f6b2f5af8d29c8b63405b00bff?page=6
+    date: 1985-08-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1985/Cup.html
@@ -31,6 +70,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5da1e3f6b2f5af8d29c8b63405b00bff?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-08-01, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

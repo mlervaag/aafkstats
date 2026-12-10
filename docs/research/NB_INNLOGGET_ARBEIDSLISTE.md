@@ -50,6 +50,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2007 | Sunnmørsposten | 30 av 30 | |
 | 2008 | Sunnmørsposten | 32 av 32 | |
 | 2009 | Sunnmørsposten | 37 av 37 | |
+| NM 1978 og 1985–1989 | Sunnmørsposten | 16 av 16 | Kampene manglet i arkivet. 1985–1989 er ført inn fra RSSSF (#486), AaFK–KFK 1978 fra lesingen. Fire bokser har AaFKs lag, to av dem bare med etternavn. Tilskuertallet mot Hødd 1987 (906 eller 908) er ikke ført. Se `sunnmorsposten-nm-1978-1989.yaml` |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
 `ingest:nb-facsimile-ledger`, og en ny kjøring endrer ingenting.
