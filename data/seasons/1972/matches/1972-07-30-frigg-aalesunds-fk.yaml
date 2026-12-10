@@ -1,0 +1,70 @@
+id: 1972-07-30-frigg-aalesunds-fk
+date: 1972-07-30
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1972
+  stage: regular_season
+home:
+  clubId: frigg
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: ullevaal
+neutralVenue: false
+attendance: 1023
+events:
+  - minute: 15
+    type: penalty_goal
+    team: home
+    player: Egil Olsen
+  - minute: 30
+    type: goal
+    team: home
+    player: Terje Rørby
+  - type: goal
+    team: away
+    player: Ottar Berild
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8a9e36a660a20c415beca78eaf69bb9e?page=6
+    date: 1972-07-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a9e36a660a20c415beca78eaf69bb9e?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 31.7.1972 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Frigg–ÅFK på Ullevål stadion har «søndag» om kampen, søndag 30. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fe8f45eb3773b249fdf31b30d1c08dbb?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 31.7.1972 s. 10 har Frigg–Aalesund 2–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a9e36a660a20c415beca78eaf69bb9e?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1972-07-31, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

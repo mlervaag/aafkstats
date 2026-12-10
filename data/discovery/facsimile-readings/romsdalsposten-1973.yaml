@@ -1,0 +1,73 @@
+# Lesinger fra faksimilen av Romsdalsposten, Aalesunds kamper i 2. divisjon avdeling B
+# 1973. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Romsdalsposten er brukt der referatet i Sunnmørsposten ikke sier dagen (Hødd 6. mai,
+# Steinkjer 17. juni og Molde 7. oktober). Alle tre er NTB-referater datert Ålesund, og
+# Tidens Krav bekrefter resultatet. Sunnmørsposten er lest først. Lest fra faksimilen og
+# OCR-teksten, som er åpen.
+#
+# Et tilskuertall gitt med «over» eller «vel» føres ikke. Der målscoreren mangler, holdes
+# målene tilbake med `eventsWithheld`.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/romsdalsposten-1973.yaml
+contract: nb-facsimile-readings@1
+newspaper: Romsdalsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Romsdalsposten er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1973-05-06-aalesunds-fk-hodd
+    issueId: "fbd225011fd1a87437bb1010b6ade347"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19730507_98_103_1
+    issued: 1973-05-07
+    page: 10
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 3000
+    events: []
+    note: >-
+      NTB-referat datert Ålesund. Kampen gikk på Aksla stadion «søndag». Over 3000 tilskuere.
+      Ingen dommer eller laguttak.
+  - matchId: 1973-06-17-aalesunds-fk-steinkjer
+    issueId: "4f5c0859d9f0cf0f277745b3926e44e3"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19730618_98_136_1
+    issued: 1973-06-18
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1300
+    events: []
+    note: >-
+      NTB-referat datert Ålesund. Kampen gikk på Aksla stadion «søndag». Vel 1300 tilskuere.
+      Ingen dommer eller laguttak.
+  - matchId: 1973-10-07-aalesunds-fk-molde-fk
+    issueId: "dca05bdf4c49d62a0c2225145b218e5e"
+    urn: URN:NBN:no-nb_digavis_romsdalsposten_null_null_19731008_98_232_1
+    issued: 1973-10-08
+    page: 7
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 2500
+    eventsWithheld: >-
+      NTB lar Steinar Nedregård og Bjørn Hatlø dele 2–2-målet, som Sunnmørsposten. Målene
+      føres derfor ikke.
+    events:
+      - { minute: 50, type: goal, team: home, player: Svein Rødland }
+      - { type: goal, team: away, player: Odd Berg }
+      - { minute: 87, type: goal, team: away, player: Odd Berg }
+      - { type: goal, team: home }
+    note: >-
+      Egen overskrift om kampen på Aksla stadion «i går» over et NTB-referat datert Ålesund.
+      Rødland scoret fem minutter etter pause, og Berg utliknet rett fra avspark. Ingen dommer
+      eller laguttak.

@@ -1,0 +1,89 @@
+id: 1976-09-19-sarpsborg-aalesunds-fk
+date: 1976-09-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: regular_season
+home:
+  clubId: sarpsborg
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: sarpsborg-stadion
+neutralVenue: false
+referee: Arild Sigvaldsen
+events:
+  - minute: 54
+    type: goal
+    team: home
+    player: Knut Spydevold
+  - minute: 62
+    type: goal
+    team: away
+    player: Svein Slinning
+  - minute: 75
+    type: goal
+    team: home
+    player: Knut Spydevold
+  - minute: 85
+    type: goal
+    team: home
+    player: Morten Thommassen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/86e599c807cc653c3ba25cb7bfac95ee?page=5
+    date: 1976-09-20
+  - publisher: Sarpen
+    url: https://www.nb.no/items/d1d707ca01a3de588704fd93fcfe5465?page=7
+    date: 1976-09-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/86e599c807cc653c3ba25cb7bfac95ee?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 20.9.1976 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Sarpsborg–Aalesund sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d1d707ca01a3de588704fd93fcfe5465?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Sarpen 20.9.1976 s. 8 har et eget referat som sier at SFK slo Aalesund 3–1 på Sarpsborg stadion «i går», søndag 19. september. Sarpen er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6babb47b74e394dbf41ed0102181cba3?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 20.9.1976 s. 9 har Sarpsborg–Aalesund 3–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/86e599c807cc653c3ba25cb7bfac95ee?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-09-20, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d1d707ca01a3de588704fd93fcfe5465?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sarpen 1976-09-20, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

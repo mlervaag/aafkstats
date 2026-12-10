@@ -1,0 +1,61 @@
+id: 1976-10-03-larvik-turn-aalesunds-fk
+date: 1976-10-03
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: regular_season
+home:
+  clubId: larvik-turn
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Sigurd Gundersen
+events:
+  - minute: 65
+    type: goal
+    team: away
+    player: Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a8dca32b80943ff5d747702e063c1943?page=5
+    date: 1976-10-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8dca32b80943ff5d747702e063c1943?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 4.10.1976 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Larvik Turn–ÅFK på Lovisenlund har «i går» om kampen, søndag 3. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7a1a2a084a6ab94a438455bd980dc50a?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 4.10.1976 s. 9 har Larvik Turn–Aalesund 0–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8dca32b80943ff5d747702e063c1943?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-10-04, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

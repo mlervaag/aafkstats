@@ -1,0 +1,43 @@
+# Lesing fra faksimilen av Varden, Aalesund–Odd i 2. divisjon avdeling A 1976. Bare fakta
+# fra referatet og faktaboksen. Ingen avistekst, ingen bilder.
+#
+# Varden er brukt fordi referatet i Sunnmørsposten ikke sier dagen. Varden hadde eget
+# referat fra Ålesund, og Tidens Krav bekrefter resultatet. Sunnmørsposten er lest først.
+# Lest fra faksimilen og OCR-teksten, som er åpen.
+#
+# Faktaboksen gir «45. min.» for 3–0-målet, men referatet sier at det sto 2–0 ved pause og
+# at målet kom etter pausen. Minuttet føres derfor ikke. Tilskuertallet føres ikke, fordi NTB
+# har 1000.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/varden-1976.yaml
+contract: nb-facsimile-readings@1
+newspaper: Varden
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Varden er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver lesing,
+  så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1976-09-12-aalesunds-fk-odds-ballklubb
+    issueId: "389396d448b24139690f657173a53b60"
+    urn: URN:NBN:no-nb_digavis_varden_null_null_19760913_102_211_1
+    issued: 1976-09-13
+    page: 14
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 800
+    referee: Bjørn Eriksen
+    events:
+      - { minute: 10, type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 25, type: goal, team: home, player: Sindre Svinø }
+      - { printedMinute: "45. min.", type: goal, team: home, player: Bjørn Hatlø }
+    note: >-
+      Eget referat, datert «Ålesund søndag», med faktaboks. Dommerens klubb står ikke. Ingen
+      laguttak.

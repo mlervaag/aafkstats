@@ -17,6 +17,10 @@
 # Oppgir referatet scorerne uten rekkefølgen målene kom i, står `eventsWithheld`, og mål og
 # kort føres ikke i kampfila.
 #
+# Fem lesinger fra september 1974 til oktober 1975 er lagt til 10. desember 2026. To av dem
+# gir dagen for kamper Sunnmørsposten ikke daterte (Hødd 15. september 1974 og Frigg
+# 11. september 1975).
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1972-1979.yaml
 contract: nb-facsimile-readings@1
@@ -53,6 +57,9 @@ names:
   H. Nøstdal: Helge Nøstdahl
   # KFKs løper. Referatet 31.5.1977 skriver både «Ralf Hoseth» og «Ralf Hoset».
   Ralf Hoset: Ralf Hoseth
+  # Vards spiss. NTB-referatet 6.10.1975 skriver «Arne Larsen», Sunnmørsposten samme dag
+  # «Arne Larsen Økland».
+  Arne Larsen: Arne Larsen Økland
 readings:
   - matchId: 1972-04-29-aalesunds-fk-frigg
     issueId: "54279551426934b2f3cdb4c75a42b99a"
@@ -449,6 +456,39 @@ readings:
     note: >-
       Brogelands andre mål kom etter ett minutt av andre omgang. Ingen dommer, tilskuertall
       eller laguttak.
+  - matchId: 1974-09-15-hodd-aalesunds-fk
+    issueId: "b8f524ac3e4ba504fa28be28fb788a69"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740916_65_213_1
+    issued: 1974-09-16
+    page: 12
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 0 }
+    venue: Høddvoll
+    eventsWithheld: NTB-meldingen nevner ikke målscorerne, bare at Aalesund utliknet til 3–3 minuttet før slutt.
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { minute: 89, type: goal, team: away }
+    note: >-
+      NTB-referat. Kampen gikk på Høddvoll «søndag». Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1974-09-22-aalesunds-fk-henning
+    issueId: "939f5434c6034691b3602bc4c6a372b7"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740923_65_219_1
+    issued: 1974-09-23
+    page: 6
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 50, type: goal, team: home, player: Kallen Johannessen }
+      - { minute: 63, type: goal, team: home, player: Helge Nøstdal }
+      - { minute: 88, type: goal, team: home, player: Jarle Kleive }
+    note: >-
+      Alle målene kom i andre omgang. Kampen gikk på Aksla stadion «søndag». Ingen dommer,
+      tilskuertall eller laguttak.
   - matchId: 1974-09-29-lillestrom-aalesunds-fk
     issueId: "c2f62fe89d5183f9dd4ea367af1da8f6"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19740930_65_225_1
@@ -492,6 +532,23 @@ readings:
       NTB-referat. Det sier søndag, men utgaven er fra fredag 9.5, og arkivet har torsdag 8.5.
       Straffesparket kom «etter et kvarter» og selvmålet like før pause, uten navn. Referatet sier
       «Ca. 1.000 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1975-05-19-aalesunds-fk-hodd
+    issueId: "9dd0ccb8c00b74685ed64c0eca93e0ce"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750520_66_111_1
+    issued: 1975-05-20
+    page: 7
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    eventsWithheld: NTB-meldingen nevner ikke målscorerne, bare at det sto 1–1 ved pause.
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    note: >-
+      NTB-melding. Kampen gikk på Aksla stadion «2. pinsedag». Tallet 1500 gjelder betalende
+      tilskuere. Ingen dommer eller laguttak.
   - matchId: 1975-05-25-varegg-fotball-men-aalesunds-fk
     issueId: "121b186029936c81e0ff9477161ce791"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750526_66_116_1
@@ -583,6 +640,20 @@ readings:
     note: >-
       NTB-referat. Nøstdahls 3–0 kom i det 31. minutt av andre omgang, Johannessens frispark
       sju minutter før slutt. Ingen dommer eller laguttak.
+  - matchId: 1975-09-11-frigg-aalesunds-fk
+    issueId: "12f181bcc00624a61589448b0d8239d3"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750912_66_210_1
+    issued: 1975-09-12
+    page: 16
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bislett stadion
+    attendance: 111
+    events:
+      - { minute: 34, type: goal, team: home, player: Willy Olsen }
+    note: >-
+      NTB-referat datert Oslo. Kampen var «torsdagens» oppgjør på Bislett. Tallet gjelder
+      betalende tilskuere. Ingen dommer eller laguttak.
   - matchId: 1975-09-28-florvag-aalesunds-fk
     issueId: "97a9e4c778c516c0759ef2bc7efe3131"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19750929_66_224_1
@@ -600,6 +671,24 @@ readings:
     note: >-
       NTB-referat. Steinbus 3–0 kom i andre omgang uten minutt, Eidskems 4–0 i det 24. minutt
       av omgangen. Referatet sier «ca 100 tilskuere». Ingen dommer eller laguttak.
+  - matchId: 1975-10-05-aalesunds-fk-vard-haugesund
+    issueId: "f935f3586b9b2cffa2bbf879f0685ac5"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19751006_66_230_1
+    issued: 1975-10-06
+    page: 8
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    attendance: 500
+    events:
+      - { minute: 7, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 18, type: goal, team: away, player: Svein Hammerø }
+      - { type: penalty_goal, team: away, player: Arne Larsen }
+      - { type: goal, team: home, player: Torgeir Skauvik }
+      - { type: goal, team: away, player: Rune Ottesen }
+    note: >-
+      NTB-referat. Kampen gikk på Aksla «søndag». Straffen kom etter en halvtime, Skauviks 2–2
+      kort etter pause. Ingen dommer eller laguttak.
   - matchId: 1976-07-25-folldal-aalesunds-fk
     issueId: "aef719f6b15837cae47b0130fec86a71"
     urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19760726_67_169_1

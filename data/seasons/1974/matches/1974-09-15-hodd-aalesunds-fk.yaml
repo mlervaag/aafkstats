@@ -1,0 +1,104 @@
+id: 1974-09-15-hodd-aalesunds-fk
+date: 1974-09-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1974
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Otto Sundgot
+  - minute: 28
+    type: goal
+    team: home
+    player: Otto Sundgot
+  - type: goal
+    team: away
+    player: Helge Nøstdahl
+  - type: goal
+    team: away
+    player: Svein Rødland
+  - type: goal
+    team: home
+    player: Roar Breivik
+  - type: goal
+    team: away
+    player: Jarle Kleive
+lineups:
+  away:
+    starters:
+      - Bjørn Nilsen
+      - Jarle Kleive
+      - Svein Løvold
+      - Svein Viddal
+      - Steinar Nedregård
+      - Grønningsæter
+      - Kallen Johannessen
+      - Nils Skuggen
+      - Svein Rødland
+      - Kjell Bjørn Røssevold
+      - Helge Nøstdahl
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3326f1de93451a12877e37d103e0e2e2?page=6
+    date: 1974-09-16
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/b8f524ac3e4ba504fa28be28fb788a69?page=11
+    date: 1974-09-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3326f1de93451a12877e37d103e0e2e2?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 16.9.1974 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Hødd–Aalesund sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b8f524ac3e4ba504fa28be28fb788a69?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.score
+      - away.score
+    note: Tidens Krav 16.9.1974 s. 12 har et NTB-referat som sier at Hødd og Aalesund spilte 3–3 på Høddvoll «søndag», søndag 15. september. Det gir også resultatet. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3326f1de93451a12877e37d103e0e2e2?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 1974-09-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b8f524ac3e4ba504fa28be28fb788a69?page=11
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1974-09-16, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,74 @@
+id: 1976-05-23-fram-larvik-aalesunds-fk
+date: 1976-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: regular_season
+home:
+  clubId: fram-larvik
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Roald Håvåg
+events:
+  - minute: 80
+    type: goal
+    team: away
+    player: Hans Akslen
+  - minute: 88
+    type: goal
+    team: home
+    player: Arild Hansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0fa9bcd1b2c900a576d254c1c0fea916?page=5
+    date: 1976-05-24
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/2d3f1500d3ccc1d19ba1acf78df28f62?page=34
+    date: 1976-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0fa9bcd1b2c900a576d254c1c0fea916?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 24.5.1976 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Fram–ÅFK på Fram stadion har «søndag» om kampen, søndag 23. mai. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d3f1500d3ccc1d19ba1acf78df28f62?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 24.5.1976 s. 35 har en NTB-faktaboks datert Larvik med Fram–Aalesund 1–1. Tidens Krav har bare tabellen. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0fa9bcd1b2c900a576d254c1c0fea916?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-05-24, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d3f1500d3ccc1d19ba1acf78df28f62?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1976-05-24, side 35, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

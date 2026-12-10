@@ -1,0 +1,76 @@
+id: 1975-08-08-lyn-aalesunds-fk
+date: 1975-08-08
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1975
+  stage: regular_season
+home:
+  clubId: lyn
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: ullevaal
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Ola Dybwad Olsen
+  - type: own_goal
+    team: away
+    player: Bent Hinze
+  - minute: 78
+    type: goal
+    team: home
+    player: Ola Dybwad Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c439ed8115fe7ecd3c64e9a628ea02d2?page=5
+    date: 1975-08-09
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/4644bee172c4a5a2d517b2651e99d7c9?page=7
+    date: 1975-08-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c439ed8115fe7ecd3c64e9a628ea02d2?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 9.8.1975 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Lyn–ÅFK på Ullevål har «i går» om kampen, fredag 8. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f94d087cb308692157093d0d3eef37a7?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 11.8.1975 s. 10 har Lyn–Aalesund 2–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c439ed8115fe7ecd3c64e9a628ea02d2?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1975-08-09, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4644bee172c4a5a2d517b2651e99d7c9?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 1975-08-09, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

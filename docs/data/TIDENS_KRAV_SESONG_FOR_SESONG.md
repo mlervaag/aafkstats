@@ -350,12 +350,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1966-09-25 (trolig) | CFK–AaFK | 2–2 | TK 26.9.1966 s. 6 | Atlanten, 2–1 ved pause, dommer Harry Elgsås; referatet har ingen dag |
 | 1966-10-02 (trolig) | AaFK–Åndalsnes | 5–1 | TK 3.10.1966 s. 10 | flyttet fra Aksla til grusbanen på Nørve, Åndalsnes protesterte; referatet har ingen dag |
 | 1971-05-01/02 | Molde–AaFK | 0–1 | ikke funnet i TK | TK 3.5.1971 finnes ikke hos NB. SMP 1.5 og 3.5.1971 finnes heller ikke, og SMP 4.5 s. 6 har bare et leserinnlegg om kampen, uten dag. Arbeiderbladet, Nationen og Romerikes Blad 3.5 har bare resultatspalter |
-| 1972 (4 av 18 mangler) | 2. divisjon avd. B | – | TK 4.4–30.10.1972 | Frigg–AaFK 2–1, AaFK–Raufoss og begge Stabæk-kampene står bare i resultatspalter og tabeller; arkivet hadde 6, nå 14 |
-| 1973 (9 av 18 mangler) | 2. divisjon | – | TK 9.4–30.10.1973 | begge Hødd- og Florvåg-kampene, hjemmekampene mot Skarbøvik, Molde, Sogndal og Steinkjer og bortekampen mot Bryne har ikke referat med dag i TK; arkivet hadde 4, nå 9 |
-| 1974 (5 av 18 mangler) | 2. divisjon | – | TK 22.4–29.10.1974 | begge Lyn-kampene, bortekampen mot Hødd og hjemmekampene mot Steinkjer og Henning har ikke referat med dag i TK; arkivet hadde 6, nå 13. Sunndal–Ålesund 0–2 «på Sande stadion lørdag» (TK 29.7.1974 s. 7) var ikke seriekamp, Sunndal var ikke i avdelingen |
-| 1975 (7 av 18 mangler) | 2. divisjon avd. A | – | TK 1.4–28.10.1975 | bortekampene mot Lyn og Frigg og hjemmekampene mot Steinkjer, Vard, Hødd, Sunndal og Florvåg har ikke referat med dag i TK; arkivet hadde 7, nå 11 |
-| 1976 (9 av 18 mangler) | 2. divisjon | – | TK 12.4–25.10.1976 | begge Odd-kampene, hjemmekampen mot Varegg og bortekampene mot Hødd, Sarpsborg, Fram, Larvik Turn, Os og Stavanger har ikke referat med dag i TK. Larvik Turn–AaFK 0–1 står bare som «i helgen» i en kommentar (TK 5.10.1976 s. 4), og tapet for Sarpsborg nevnes uten resultat (TK 21.9.1976 s. 4); arkivet hadde 9, fortsatt 9 |
-| 1976 (kvalifisering) | Aalesund–Nessegutten | 0–1 | TK 18.10.1976 s. 9 | NTB-notis uten dag; den andre kampen er ført inn |
 | 1977-04-30/05-01 | Skarbøvik–AaFK | 2–1 | TK 2.5.1977 s. 9 | bare resultatspalten; medlemsbladet 1977 har kampen, men påstanden er koblet til høstkampen (se «1977») |
 | 1977-05-07/08 | AaFK–Bud | 3–0 | TK 10.5.1977 s. 14 | bare resultatspalten i tirsdagsavisa; påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
 | 1977-05-19 | Rollon–AaFK | 0–1 | TK 20.5.1977 s. 8 | DAG SIKKER («Kr. Himmelfartsdag», på Aksla), men byoppgjør, og påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
@@ -515,6 +509,41 @@ Nasjonalbiblioteket.
 | 1971-09-12 | AaFK–Eidsvold Turn | 0–0 | «søndag» | Arbeiderbladet 13.9.1971 s. 14; referatet SMP 13.9.1971 s. 6 | #417 |
 | 1971-09-19 | AaFK–Skeid | 0–4 | «søndag» | Arbeiderbladet 20.9.1971 s. 18; SMP 20.9 og 21.9.1971 finnes ikke | #421 |
 | 1971-10-03 | Steinkjer–AaFK | 1–0 | «i går» | SMP 4.10.1971 s. 6 | #417 |
+| 1972-06-18 | Stabæk–AaFK | 1–2 | «i går» | SMP 19.6.1972 s. 6 | #PR |
+| 1972-07-30 | Frigg–AaFK | 2–1 | «søndag» | SMP 31.7.1972 s. 7 | #PR |
+| 1972-09-06 | AaFK–Raufoss | 1–1 | «på Aksla i går» | SMP torsdag 7.9.1972 s. 13 | #PR |
+| 1972-10-08 | AaFK–Stabæk | 1–0 | «på Aksla stadion i går» | SMP 9.10.1972 s. 6 | #PR |
+| 1973-04-29 | Bryne–AaFK | 1–0 | «på Bryne stadion i går» | SMP 30.4.1973 s. 6 | #PR |
+| 1973-05-06 | AaFK–Hødd | 0–0 | «på Aksla stadion søndag» | Romsdalsposten 7.5.1973 s. 10; referatet SMP 7.5.1973 s. 6 | #PR |
+| 1973-06-11 | Florvåg–AaFK | 1–1 | «2. pinsedag» | SMP tirsdag 12.6.1973 s. 6 | #PR |
+| 1973-06-17 | AaFK–Steinkjer | 0–0 | «på Aksla stadion søndag» | Romsdalsposten 18.6.1973 s. 6; referatet SMP 18.6.1973 s. 8 | #PR |
+| 1973-08-05 | Hødd–AaFK | 1–2 | «i går» | SMP 6.8.1973 s. 6 | #PR |
+| 1973-08-15 | AaFK–Skarbøvik | 2–1 | «på Aksla i går» | SMP torsdag 16.8.1973 s. 6 | #PR |
+| 1973-08-26 | AaFK–Sogndal | 1–1 | «på Aksla stadion søndag» | Nationen 27.8.1973 s. 10; referatet SMP 27.8.1973 s. 6 | #PR |
+| 1973-09-15 | AaFK–Florvåg | 1–1 | «lørdagskampen» | SMP 17.9.1973 s. 7 | #PR |
+| 1973-10-07 | AaFK–Molde | 2–2 | «på Aksla stadion i går» | Romsdalsposten 8.10.1973 s. 7; referatet SMP 8.10.1973 s. 9 | #PR |
+| 1974-06-20 | Lyn–AaFK | 2–3 | «i går kveld» | SMP fredag 21.6.1974 s. 6 | #PR |
+| 1974-08-11 | AaFK–Steinkjer | 1–0 | «på Aksla stadion søndag» | Nationen 12.8.1974 s. 9; referatet SMP 12.8.1974 s. 6 | #PR |
+| 1974-09-15 | Hødd–AaFK | 3–3 | «på Høddvoll søndag» | TK 16.9.1974 s. 12; referatet SMP 16.9.1974 s. 7 | #PR |
+| 1974-09-22 | AaFK–Henning | 3–0 | «I går» | SMP 23.9.1974 s. 7 | #PR |
+| 1974-10-06 | AaFK–Lyn | 1–1 | «på Aksla søndag» | Nationen 7.10.1974 s. 10; referatet SMP 7.10.1974 s. 7 | #PR |
+| 1975-05-19 | AaFK–Hødd | 1–3 | «i gårsdagens» | SMP tirsdag 20.5.1975 s. 7 | #PR |
+| 1975-06-22 | AaFK–Florvåg | 4–0 | «I går» | SMP 23.6.1975 s. 7 | #PR |
+| 1975-08-08 | Lyn–AaFK | 2–1 | «i går» | SMP lørdag 9.8.1975 s. 6 | #PR |
+| 1975-08-24 | AaFK–Steinkjer | 1–0 | «på Aksla i går kveld» | SMP 25.8.1975 s. 7 | #PR |
+| 1975-09-11 | Frigg–AaFK | 1–0 | «i torsdagens» | TK fredag 12.9.1975 s. 16; referatet SMP 12.9.1975 s. 6 | #PR |
+| 1975-09-21 | AaFK–Sunndal | 0–0 | «i går» | SMP 22.9.1975 s. 7 | #PR |
+| 1975-10-05 | AaFK–Vard | 2–3 | «i går» | SMP 6.10.1975 s. 7 | #PR |
+| 1976-04-30 | AaFK–Varegg | 0–1 | «fredag» | SMP 3.5.1976 s. 6 | #PR |
+| 1976-05-09 | Stavanger–AaFK | 2–2 | «i går» | SMP 10.5.1976 s. 6 | #PR |
+| 1976-05-23 | Fram–AaFK | 1–1 | «i Larvik søndag» | SMP 24.5.1976 s. 6 | #PR |
+| 1976-06-06 | Odd–AaFK | 2–1 | «på Falkum søndag» | Arbeiderbladet tirsdag 8.6.1976 s. 30; referatet SMP 8.6.1976 s. 6 | #PR |
+| 1976-06-20 | Os–AaFK | 2–0 | «på søndag» | SMP 21.6.1976 s. 6 | #PR |
+| 1976-09-04 | Hødd–AaFK | 0–0 | «lørdag» | SMP 6.9.1976 s. 7 | #PR |
+| 1976-09-12 | AaFK–Odd | 3–0 | «Ålesund søndag» | Varden 13.9.1976 s. 14; referatet SMP 13.9.1976 s. 7 | #PR |
+| 1976-09-19 | Sarpsborg–AaFK | 3–1 | «på Sarpsborg stadion i går» | Sarpen 20.9.1976 s. 8; referatet SMP 20.9.1976 s. 6 | #PR |
+| 1976-10-03 | Larvik Turn–AaFK | 0–1 | «på Lovisenlund i går» | SMP 4.10.1976 s. 6 | #PR |
+| 1976-10-17 | AaFK–Nessegutten (kvalifisering) | 0–1 | «I går» | SMP 18.10.1976 s. 7 | #PR |
 
 - **Vårkampene mot Rollon og Sykkylven i 1955 var holdt tilbake fordi arkivet
   hadde to treningskamper mot Rollon de samme dagene,** AaFK–Rollon 2–4 og 3–0,
@@ -691,6 +720,51 @@ Nasjonalbiblioteket.
 - **Tre uenigheter står som uløste konflikter i kampfilene:** tilskuertallet i
   AaFK–Aurskog 1968 (SMP 1500, Arbeiderbladet 2000) og AaFK–Molde 1971 (SMP
   1800, TK 1500), og dommeren i Stabæk–AaFK 1969, som avisene gir ulike navn.
+- **De 35 manglende kampene fra 1972–1976 står i SMP.** Det er 34 seriekamper
+  og hjemmekampen i kvalifiseringen mot Nessegutten. 24 har dagen i referatet.
+  For de elleve andre er dagen hentet fra NTB-referater eller egne referater i
+  Romsdalsposten, Nationen, Tidens Krav, Arbeiderbladet, Varden og Sarpen:
+  AaFK–Hødd, AaFK–Steinkjer, AaFK–Sogndal og AaFK–Molde 1973, AaFK–Steinkjer,
+  Hødd–AaFK og AaFK–Lyn 1974, Frigg–AaFK 1975 og Odd–AaFK, AaFK–Odd og
+  Sarpsborg–AaFK 1976. TK eller en annen avis bekrefter resultatet for alle.
+- **Ti av kampene ble ikke spilt på søndag.** AaFK–Raufoss 1972 og
+  AaFK–Skarbøvik 1973 var onsdagskamper. Florvåg–AaFK 1973 og AaFK–Hødd 1975
+  gikk 2. pinsedag. AaFK–Florvåg 1973 og Hødd–AaFK 1976 gikk lørdag,
+  Lyn–AaFK 1974 og Frigg–AaFK 1975 torsdag, og Lyn–AaFK 1975 og AaFK–Varegg
+  1976 fredag. TK lørdag 9.8.1975 s. 5 satte Lyn–Aalesund på søndagsprogrammet,
+  men kampen gikk fredag kveld.
+- **TK hadde referat med dag for fem av kampene** som raden sa manglet det:
+  Hødd–AaFK og AaFK–Henning 1974 og AaFK–Hødd, Frigg–AaFK og AaFK–Vard 1975.
+  To av dem gir dagen her, Hødd–AaFK 1974 og Frigg–AaFK 1975. TK har bare
+  tabellen for AaFK–Steinkjer 1974 og Fram–AaFK 1976, og resultatene er
+  bekreftet i Arbeiderbladet.
+- **1972–1976 er komplett.** Hver sesong har alle 18 seriekampene, og
+  ÅFK-raden går opp i sluttabellen: 1972 7–4–7 og 16–16, 1973 6–9–3 og 16–12,
+  1974 5–5–8 og 17–23, 1975 5–4–9 og 24–23, og 1976 4–7–7 og 19–30.
+- **Målscorerne for 1972–1976 er ført i lesefilene**
+  [sunnmorsposten-1972.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1972.yaml)
+  til
+  [sunnmorsposten-1976.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1976.yaml),
+  og fra de åpne avisene i egne lesefiler og i
+  [tidens-krav-1972-1979.yaml](../../data/discovery/facsimile-readings/tidens-krav-1972-1979.yaml).
+  30 av de 31 kampene med mål har målene i kampfila, og 15 av dem har mål uten
+  minutt. I AaFK–Molde 1973 deler både SMP og NTB 2–2-målet mellom Bjørn Hatlø
+  og Steinar Nedregård, så målene står bare i lesefilene. I Lyn–AaFK 1975 lar
+  SMP Helge Nøstdal og Lyns Bent Hinze dele 1–1-målet; NTB i Haugesunds Avis
+  kaller det selvmål av Hinze, og målene er ført derfra. Bare referatene fra
+  Hødd–AaFK og AaFK–Lyn 1974 har ÅFKs laguttak, med etternavn.
+- **Avvik mellom avisene, ført bare i lesefilene.** Arbeiderbladet 21.6.1974
+  s. 14 gir en annen målrekke for Lyn–AaFK 1974 enn SMP og NTB i TK.
+  Tilskuertallet er ikke ført der avisene er uenige: AaFK–Sogndal 1973 (SMP
+  1200, NTB vel 1000), Fram–AaFK 1976 (SMP 800, NTB ca. 700) og AaFK–Odd 1976
+  (Varden 800, NTB 1000). Minuttene skiller i Sarpsborg–AaFK 1976 (SMP 54 og
+  62, Sarpen 52 og 61) og Odd–AaFK 1976 (SMP 9, NTB 8). Varden har «45. min.»
+  for 3–0 i AaFK–Odd 1976, men målet kom etter pause.
+- **Navn som skiller fra arkivet.** SMP skriver «Geir Eldskrem» og føres som
+  Geir Eidskrem, som de fleste avisene skriver. Florvåg–AaFK 1975 har «Geir
+  Eidskem» fra TK. Raufoss–AaFK 1972 har «Erik Høsteng» fra TK, mens SMP har
+  Erik Østeng. Kampene er ikke endret. Fram stadion og Lovisenlund finnes ikke
+  i baneregisteret og står bare i lesefilene.
 
 ## Direkte kildekoblinger for 1956 og 1957
 
@@ -913,7 +987,8 @@ har 33–15 og 17–23, og tabellen følger dem nå. Funnene står under «Kilde
   bare NM-kampene var ført; den siste setningen er rettet.
 - **Kvalifiseringen 1976.** Nessegutten–Aalesund 2–2 lørdag 23.10.1976 er
   ført med `stage: relegation_playoff`. Den første kampen, Aalesund–Nessegutten
-  0–1 på Aksla, står bare i en NTB-notis uten dag og er holdt tilbake.
+  0–1 på Aksla, står bare i en NTB-notis uten dag i TK. Den er senere datert
+  til søndag 17.10.1976 fra SMP (se «Datert senere»).
 
 ## Hvorfor 1979 og 1980 ga lite
 
@@ -958,6 +1033,7 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 - 1969: AaFK–Molde 1–1 på Aksla lørdag 26.4 (TK 28.4.1969 s. 6) og Molde–Ålesund 2–1 i «tippekampen» på Molde stadion lørdag 5.7 (TK 7.7.1969 s. 1) er privatkamper; Molde spilte ikke i avdeling B. Ikke ført.
 - 1971: CFK–Ålesund 1–1 «på Aksla stadion i går» (TK 26.4.1971 s. 7) var en privatkamp; CFK spilte i 3. divisjon. Ikke ført.
 - 1973-08-19: TK 20.8.1973 s. 12 har ÅFK–MFK 3–2 «på Aksla stadion i går» under overskriften «Træff videre i cup». Overskriften gjelder juniorcupen, og tipperaden på samme side fører Molde–Raufoss 1–0 for 18. og 19. august. Det var altså ikke seriekampen. Ikke ført.
+- 1974: Sunndal–Ålesund 0–2 «på Sande stadion lørdag» (TK 29.7.1974 s. 7) var ikke seriekamp; Sunndal var ikke i avdelingen. Ikke ført.
 - 1977: Sluttabellen i arkivet (27–23, 18 poeng, nr. 5) stemmer med TK-tabellen 19.9.1977 s. 9 og 1–1 mot CFK i siste runde. Fem kamper er ført inn og tolv holdt tilbake, fire av dem fordi arkivet har dem med feil resultat (se «1977»). AaFK–Bergsøy 3–2 i juni har bare tipperad og spalte. Kampene mot Rollon og Herd er byoppgjør.
 - 1978: TK-tabellen 2.10.1978 s. 9 gir Ålesund 11–4–3, 36–14 og 26 poeng, som sluttabellen i arkivet. Ni kamper er ført inn og ni holdt tilbake. Kretsens årsrapport 1978 har NM 1. runde Aalesund–Kristiansund 0–1 uten dato og uten kampkobling; ikke lest i TK.
 - 1979: Arkivet manglet AaFK–Steinkjer og Mjølner–AaFK, og begge er holdt tilbake. Arkivet fører AaFK–Mo 1–2 mandag 6.8.1979 etter medlemsbladet 1980, men resultatspalten i TK 6.8.1979 s. 8 har alt kampen uten dag, så den ble trolig spilt i helgen 4.–5.8. Ikke endret; oppfølging.

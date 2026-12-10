@@ -1,0 +1,87 @@
+id: 1976-06-06-odds-ballklubb-aalesunds-fk
+date: 1976-06-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: regular_season
+home:
+  clubId: odds-ballklubb
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: skagerak-arena
+neutralVenue: false
+attendance: 3200
+referee: Torbjørn Haugland
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Helge Nøstdahl
+  - minute: 38
+    type: goal
+    team: home
+    player: Leif Romsdalen
+  - minute: 83
+    type: goal
+    team: home
+    player: Kjell Magne Holte
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f67090d982490415afd27940e705dc06?page=5
+    date: 1976-06-08
+  - publisher: Arbeiderbladet
+    url: https://www.nb.no/items/5a2655e3a5fbce9542a4876fdd50c76a?page=29
+    date: 1976-06-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f67090d982490415afd27940e705dc06?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 8.6.1976 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Odd–Aalesund sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a2655e3a5fbce9542a4876fdd50c76a?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Arbeiderbladet 8.6.1976 s. 30 har et NTB-referat med faktaboks som sier at Odd slo Aalesund 2–1 på Falkum «søndag», søndag 6. juni. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85dae2f78f300313a35b64c920e77a6a?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 8.6.1976 s. 9 har Odd–Aalesund 2–1 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f67090d982490415afd27940e705dc06?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-06-08, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a2655e3a5fbce9542a4876fdd50c76a?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Arbeiderbladet 1976-06-08, side 30, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
