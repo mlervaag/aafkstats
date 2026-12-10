@@ -14,12 +14,16 @@ away:
   clubId: frigg
   score: 1
   halfTimeScore: 1
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
+referee: Karl Gundersen
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/fd6eb4324ae69f65902c0ed0deb6fc34?page=7
+    date: 1974-09-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/357b959b05941a4b3b281573d35f27de?page=6
     date: 1974-09-09
 providers:
   - providerId: nasjonalbiblioteket
@@ -36,9 +40,16 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 9.9.1974 s. 8 av en assistent 8. desember 2026. Referatet sier at Frigg vant 1–0 over Aalesund «på Aksla Stadion i går», 8. september. Målet var et selvmål tidlig i første omgang, og det ble sluttresultatet. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/357b959b05941a4b3b281573d35f27de?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-09-09, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

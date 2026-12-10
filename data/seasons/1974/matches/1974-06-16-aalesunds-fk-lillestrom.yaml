@@ -17,6 +17,7 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 attendance: 1300
+referee: Odd Løseth
 events:
   - minute: 50
     type: goal
@@ -33,6 +34,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/dddb35282a8787d8f6e6e4de169bb791?page=5
+    date: 1974-06-17
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/065813f83d65a82552023a89d5e9df21?page=7
     date: 1974-06-17
 providers:
   - providerId: nasjonalbiblioteket
@@ -56,6 +60,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1974-06-17, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/065813f83d65a82552023a89d5e9df21?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-06-17, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
