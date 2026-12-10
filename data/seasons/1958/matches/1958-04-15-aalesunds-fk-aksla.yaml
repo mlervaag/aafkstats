@@ -1,0 +1,72 @@
+id: 1958-04-15-aalesunds-fk-aksla
+date: 1958-04-15
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1958
+  stage: quarter_final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: aksla
+  score: 0
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: true
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/17f3548906670712c6c15412fefd4e7b?page=4
+    date: 1958-04-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cda479528d6a3f5be337c3e0de8a0cfe?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 15.4.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen fra Sunnmøre Fotballkrets sier at cupen «fortsetter i dag kl. 18 på Nørvebanen» med Ålesund–Aksla og Rollon–Spjelkavik. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/17f3548906670712c6c15412fefd4e7b?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 16.4.1958 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Åpningscupen sier at ÅFK slo Aksla 2–0 og tok plass i semifinalen «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/17f3548906670712c6c15412fefd4e7b?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-04-16, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Aksla 2—0» under Vår-cupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1958
+    page: "6"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Aksla 2–0 i Åpningscupen 1958.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

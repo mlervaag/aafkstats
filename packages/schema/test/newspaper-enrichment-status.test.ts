@@ -368,7 +368,8 @@ describe("newspaper enrichment status", () => {
     // de sju privat- og turneringskampene fra 1961 som ble lagt til sunnmorsposten-1961.yaml, og de
     // fire fra juni og juli 1961: VRF, Rollon, NM-kampen mot Langevåg og Tippecupen mot Brage. Så
     // kom privatkampene mot Aksla og Østsiden i oktober 1961, og NM-kampen mot VRF 22. mai 1961, som
-    // arkivet hadde som seriekamp 30. april.
+    // arkivet hadde som seriekamp 30. april. Så de tre kampene i kretsens vårcup i april 1958, og de
+    // tre i Herds sommercup i juli 1958.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -381,7 +382,9 @@ describe("newspaper enrichment status", () => {
       "1957-08-11-langevag-aalesunds-fk", "1957-09-08-aalesunds-fk-spjelkavik",
       "1958-05-15-hodd-aalesunds-fk", "1958-05-18-spjelkavik-aalesunds-fk", "1958-08-03-aalesunds-fk-hodd",
       "1958-08-17-kfk-aalesunds-fk", "1958-08-24-aalesunds-fk-langevag", "1958-08-31-aalesunds-fk-dahle",
-      "1958-09-28-clausenengen-aalesunds-fk",
+      "1958-09-28-clausenengen-aalesunds-fk", "1958-04-15-aalesunds-fk-aksla", "1958-04-17-aalesunds-fk-rollon",
+      "1958-04-19-aalesunds-fk-skarbovik", "1958-07-04-aalesunds-fk-herd", "1958-07-10-aalesunds-fk-aksla",
+      "1958-07-15-aalesunds-fk-langevag",
       "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
       "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
       "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",
