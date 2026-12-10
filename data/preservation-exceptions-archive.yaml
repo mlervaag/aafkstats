@@ -4970,3 +4970,41 @@ exceptions:
     sources:
       - sourceId: sunnmorsposten-19991011-f15e67f870779fca91d9610ad4503a45
         page: "19"
+  - entity: match
+    id: 1961-04-30-velledalen-ringen-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Kampen ble ikke spilt 30. april. Arkivet førte VRF–AaFK 1–2 som seriekamp den dagen etter
+      Sunnmørsposten 7.12.1961 s. 1, men den siden er, lest i faksimile, en nyhetsforside uten
+      fotball. 1–2 er NM 1. runde, som kretsens årsrapport og medlemsbladet 1961 fører uten dato,
+      bladet på Straumgjerde. Sunnmørsposten tirsdag 23.5.1961 s. 6 har referatet fra cupkampen på
+      Straumgjerde «i går», 2. pinsedag 22. mai. Kampen føres som
+      1961-05-22-velledalen-ringen-aalesunds-fk i NM.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1961
+        page: "6"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+        page: "40"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1961
+    path: seasons/year=1961/results/claimId=srcclaim-463c0c37efd3d70131eea4283c25aa95/matchId
+    change: mutate
+    reason: >
+      Påstanden er NM 1. runde V.R.F.–AAFK 1–2, og årsrapporten oppgir ingen dato. Den pekte på en
+      seriekamp 30. april som ikke ble spilt. Sunnmørsposten 23.5.1961 s. 6 daterer cupkampen til
+      mandag 22. mai, og påstanden kobles til 1961-05-22-velledalen-ringen-aalesunds-fk.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1961
+        page: "6"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    path: seasons/year=1961/results/claimId=srcclaim-d2af7e515d40f19c990017e71ae700cd/matchId
+    change: mutate
+    reason: >
+      Påstanden er NM 1. runde VRF–ÅFK 1–2 på Straumgjerde, uten dato. Den pekte på en seriekamp
+      30. april som ikke ble spilt. Sunnmørsposten 23.5.1961 s. 6 daterer cupkampen til mandag
+      22. mai, og påstanden kobles til 1961-05-22-velledalen-ringen-aalesunds-fk.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+        page: "40"

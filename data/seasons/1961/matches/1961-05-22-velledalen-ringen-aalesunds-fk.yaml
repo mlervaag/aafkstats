@@ -1,0 +1,88 @@
+id: 1961-05-22-velledalen-ringen-aalesunds-fk
+date: 1961-05-22
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1961
+  stage: regular_season
+  round: 1
+home:
+  clubId: velledalen-ringen
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 800
+events:
+  - minute: 40
+    type: penalty_goal
+    team: away
+    player: Arne Finsnes
+  - minute: 55
+    type: goal
+    team: home
+    player: Kornberg
+  - type: goal
+    team: away
+    player: Bror Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4956e73a1bf09ad87b3530b31d6ae0da?page=5
+    date: 1961-05-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4956e73a1bf09ad87b3530b31d6ae0da?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 23.5.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir cupkampen VRF–ÅFK 1–2 på Straumgjerde og sier at VRF-keeperen fikk mye å gjøre «i går», 2. pinsedag. Straumgjerde står ikke i arkivet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4956e73a1bf09ad87b3530b31d6ae0da?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-05-23, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1961
+    page: "6"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører NM 1961 1. runde, V.R.F.–AAFK 1–2, uten dato.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "40"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: "NM 1961 1. runde: VRF–ÅFK 1–2 på Straumgjerde."
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører «ÅFK—VRF* 2—1» under Cupen, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
