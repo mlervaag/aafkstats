@@ -84,7 +84,7 @@ export default function ArkivetPage() {
         <div className="prose-stack">
           <p>
             Kampdata kommer blant annet fra RSSSF, NFF Fotballdata og fotball.no,
-            Sunnmøre Fotballkrets, NFF-årbøker i Nasjonalbiblioteket, FotMob og ESPN. Person- og
+            Sunnmøre Fotballkrets, NFF-årbøker i Nasjonalbiblioteket, FotMob, ESPN og Footballcritic. Person- og
             treneropplysninger suppleres fra Wikipedia og Wikidata. Hver kamp viser hvilke
             kilder og leverandører som har levert opplysningene.
           </p>

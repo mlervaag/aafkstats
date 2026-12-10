@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 2000
 events:
   - minute: 53
     type: yellow_card
@@ -148,6 +149,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-sane-fotball/preview/2285261
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []

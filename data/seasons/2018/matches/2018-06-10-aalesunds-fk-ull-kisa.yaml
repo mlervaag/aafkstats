@@ -18,6 +18,7 @@ away:
   halfTimeScore: 2
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 4476
 events:
   - minute: 2
     type: goal
@@ -150,6 +151,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-ullensaker-kisa-fotball/preview/1227928
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []
