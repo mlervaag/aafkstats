@@ -11,19 +11,41 @@ competition:
 home:
   clubId: herd
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: sparebanken-more-arena
 neutralVenue: false
+referee: Christina Pedersen
 events:
   - minute: 56
     type: goal
     team: away
     player: Jonatan Tollås
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Ole Christian Rørvik
+      - Enar Jääger
+      - Ville Jalasto
+      - Jonatan Tollås
+      - Demar Phillips
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Christian Myklebust
+      - Michael Barrantes
+      - Magnus Sylling Olsen
+      - Tremaine Stewart
+    subs:
+      - Fredrik Ulvestad
+      - Lars Fuhre
+      - Sander Post
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9433a0de61388f383e969e87a6d0439c?page=28
+    date: 2012-05-02
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-herd/74usqja#1194478
@@ -46,6 +68,16 @@ providers:
       - venueId
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9433a0de61388f383e969e87a6d0439c?page=28
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-05-02, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2012
     page: "36"

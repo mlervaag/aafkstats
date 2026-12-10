@@ -11,11 +11,12 @@ competition:
 home:
   clubId: stryn
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: stryn-stadion
 neutralVenue: false
 referee: Petter Kristiansen Toppe
 events:
@@ -35,7 +36,27 @@ events:
     type: goal
     team: away
     player: Peter Orry Larsen
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Andreas Lie
+      - Akeem Latifu
+      - Tero Mäntylä
+      - Oddbjørn Lie
+      - Daniel Gretarsson
+      - Henrik Bjørdal
+      - Sakari Mattila
+      - Thomas Skog Martinussen
+      - Michael Barrantes
+      - Mostafa Abdellaoue
+      - Leke James
+    subs:
+      - Torbjørn Grytten
+      - Peter Orry Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4d09a24132d065726abff05d58facd7e?page=23
+    date: 2015-04-23
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/stryn-vs-aalesund/zn5dj#1952980
@@ -58,6 +79,16 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4d09a24132d065726abff05d58facd7e?page=23
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-04-23, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2015
     page: "33"
@@ -68,7 +99,17 @@ sources:
       - home.score
       - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 2 Wie (h), 15 Henrik Bjørdal (b), 62 Mustafa Abdellaoue (b), 80 Peter Orry Larsen (b)
+        providerId: wikipedia
+      - value: 2 Mads Wie (h), 18 Oddbjørn Lie (b), 61 Mos Abdellaoue (b), 82 Peter Orry Larsen (b)
+        providerId: nasjonalbiblioteket
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1952980"

@@ -11,13 +11,14 @@ competition:
 home:
   clubId: traeff
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: reknesbanen
 neutralVenue: false
+attendance: 700
 referee: Kjetil Thorsø Hansen
 events:
   - minute: 53
@@ -32,7 +33,28 @@ events:
     type: goal
     team: away
     player: Jo Nymo Matland
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Jonatan Tollås
+      - Oddbjørn Lie
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Michael Barrantes
+      - Sakari Mattila
+      - Henrik Bjørdal
+      - Tor Hogne Aarøy
+      - Tremaine Stewart
+    subs:
+      - Sondre Brunstad Fet
+      - Elias Dahlberg
+      - Fredrik Ulvestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/60fdbb7f00a3aed8180a4e51fbe709b9?page=41
+    date: 2014-05-08
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/traeff-vs-aalesund/1qrfrs#1696858
@@ -56,6 +78,16 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/60fdbb7f00a3aed8180a4e51fbe709b9?page=41
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2014-05-08, side 42, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2014
     page: "39"

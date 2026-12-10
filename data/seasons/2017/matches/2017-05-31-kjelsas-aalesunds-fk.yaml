@@ -16,6 +16,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: grefsen-stadion
 neutralVenue: false
 attendance: 865
 referee: Sivert Amland
@@ -62,7 +63,28 @@ events:
     team: away
     player: Daniel Gretarsson
     playerOff: Mostafa Abdellaoue
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Pål Vestly Heigre
+      - Adam Örn Arnarson
+      - Kaj Ramsteijn
+      - Oddbjørn Lie
+      - Mikkel Kirkeskov
+      - Sondre Brunstad Fet
+      - Fredrik Carlsen
+      - Vebjørn Hoff
+      - Marlinho
+      - Mostafa Abdellaoue
+      - Lars Veldwijk
+    subs:
+      - Valmir Berisha
+      - Aron Elis Thrándarson
+      - Daniel Gretarsson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/691ec0c6782259651ebf89dd446baf31?page=17
+    date: 2017-06-01
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/kjelsas-vs-aalesund/1uo1na#2503657
@@ -88,6 +110,14 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/691ec0c6782259651ebf89dd446baf31?page=17
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2017-06-01, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2017
     page: "38"
