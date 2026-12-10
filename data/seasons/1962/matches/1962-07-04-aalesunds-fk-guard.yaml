@@ -1,0 +1,67 @@
+id: 1962-07-04-aalesunds-fk-guard
+date: 1962-07-04
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: sommercupen
+  season: 1962
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: null
+away:
+  clubId: guard
+  score: 0
+  halfTimeScore: null
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/85ea40d5fcf9ccd285e442cf07108d52?page=5
+    date: 1962-07-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/faad33f902db0a2695daaed955b1e2be?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 4.7.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Sommercupens 1. runde setter opp ÅFK–Guard på Aksla stadion «i kveld» kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85ea40d5fcf9ccd285e442cf07108d52?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 5.7.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant sommercupkampen mot Guard 6–0 «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85ea40d5fcf9ccd285e442cf07108d52?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-07-05, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Guard 6—0» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

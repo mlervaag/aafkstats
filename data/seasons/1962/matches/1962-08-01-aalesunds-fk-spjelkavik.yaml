@@ -1,0 +1,65 @@
+id: 1962-08-01-aalesunds-fk-spjelkavik
+date: 1962-08-01
+dateConfidence: exact
+kickoff: 19:30
+status: played
+competition:
+  id: sommercupen
+  season: 1962
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 3
+away:
+  clubId: spjelkavik
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/56e71b69a067894eefdc92dd3d8fdaec?page=5
+    date: 1962-08-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0c16f16a0ec23e234bfa1e14f0ea4481?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - competition
+    note: Lest i faksimile av Sunnmørsposten onsdag 1.8.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for finalen i Sommercupen setter opp ÅFK–Spjelkavik «i kveld» kl. 19.30, uten bane. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/56e71b69a067894eefdc92dd3d8fdaec?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten torsdag 2.8.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFKs 6–1-seier over Spjelkavik i finalen i Herds sommercup. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/56e71b69a067894eefdc92dd3d8fdaec?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-08-02, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Spjelkavik 6—1 (Finale)» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
