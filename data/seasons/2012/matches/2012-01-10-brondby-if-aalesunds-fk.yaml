@@ -21,7 +21,27 @@ events:
     type: goal
     team: home
     player: Brent McGrath
-externalReports: []
+lineups:
+  away:
+    formation: 4-4-2
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Thomas Skog Martinussen
+      - Fredrik Ulvestad
+      - Leke James
+      - Christian Myklebust
+      - Adam Sellami Honningsvåg
+      - Sander Post
+    subs:
+      - Ole Christian Rørvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c979ab3f8e0e469f669f20c8b69ac565?page=29
+    date: 2012-01-11
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-brondby-if/2e14zj#1151422
@@ -39,6 +59,13 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c979ab3f8e0e469f669f20c8b69ac565?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-01-11, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -15,7 +15,10 @@ away:
   clubId: molde-fk
   score: 0
   halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
+attendance: 2013
+referee: Svein-Erik Edvartsen
 events:
   - minute: 48
     type: penalty_goal
@@ -33,7 +36,47 @@ events:
     type: goal
     team: home
     player: Leke James
-externalReports: []
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Lars Fuhre
+      - Demar Phillips
+      - Leke James
+    subs:
+      - Jason Morrison
+      - Christian Myklebust
+      - Tremaine Stewart
+      - Fredrik Carlsen
+  away:
+    formation: 4-3-3
+    starters:
+      - Espen Bugge Pettersen
+      - Magnar Ødegaard
+      - Pål Erik Ulvestad
+      - Kristoffer Vatshaug
+      - Magne Simonsen
+      - Etzaz Hussain
+      - Daniel Berg Hestad
+      - Zlatko Tripic
+      - Agnaldo Pinto Moraes
+      - Aliou Coly
+      - Lauri Dalla Valle
+    subs:
+      - Abdou Karim Camara
+      - Sean Cunningham
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/306fa2d0ad45b63773f78cc63c6e2b1c?page=31
+    date: 2013-03-11
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-molde/2rxkt2#1388639
@@ -51,6 +94,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/306fa2d0ad45b63773f78cc63c6e2b1c?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-03-11, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

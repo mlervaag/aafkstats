@@ -1,0 +1,1537 @@
+# Lesinger fra faksimilen av Sunnmørsposten: AaFKs lag i 29 treningskamper 2012–2015 som
+# manglet laguttak i arkivet. Bare fakta fra faktaboksene. Ingen avistekst og ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# Arkivet har målene i alle kampene fra før, så målene holdes tilbake her (eventsWithheld);
+# det som føres er laget, innbytterne, bane, tilskuere og dommer der avisa har dem.
+# Navnene står i arkivets form; avvik i avisas skrivemåte er nevnt i merknaden.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-treningskamper-2012-2015.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen for Sunnmørsposten gjelder 1977–2009; disse kampene står ikke der.
+reviewLog: false
+readings:
+  - matchId: 2012-01-10-brondby-if-aalesunds-fk
+    issueId: c979ab3f8e0e469f669f20c8b69ac565
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120111_129_9_1
+    issued: '2012-01-11'
+    page: 30
+    printed:
+      home: 1
+      away: 0
+    halfTime:
+      home: 1
+      away: 0
+    attendanceApprox: 200
+    events:
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-4-2
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Thomas Skog Martinussen
+      - Fredrik Ulvestad
+      - Leke James
+      - Christian Myklebust
+      - Adam Sellami Honningsvåg
+      - Sander Post
+      substitutes:
+      - player: Ole Christian Rørvik
+        minute: 24
+        replaced: Sten Grytebust
+    note: 'Semifinale i turneringen på Gran Canaria (Maspalomas Cup). Avisa setter AaFK først: «AAFK – BRØNDBY
+      0-1 (0-1)». Ca. 200 tilskuere. Avisa skriver «Thomas Martinussen».'
+  - matchId: 2012-01-30-aalesunds-fk-shakhtar-donetsk
+    issueId: 40f30af6429e1d76673e870cfb840b7e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120131_129_26_1
+    issued: '2012-01-31'
+    page: 30
+    printed:
+      home: 2
+      away: 2
+    halfTime:
+      home: 1
+      away: 1
+    attendanceApprox: 250
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Fredrik Ulvestad
+      - Christian Myklebust
+      - Michael Barrantes
+      - Demar Phillips
+      - Leke James
+      substitutes:
+      - player: Edvard Skagestad
+        minute: 69
+        replaced: Ville Jalasto
+      - player: Peter Orry Larsen
+        minute: 46
+        replaced: Fredrik Carlsen
+      - player: Magnus Sylling Olsen
+        minute: 46
+        replaced: Demar Phillips
+      - player: Sander Post
+        minute: 71
+        replaced: Leke James
+    note: Copa del Sol, La Manga bane 1. Avisa setter Sjakhtar først. Sjakhtar vant 5-3 på straffer. Ca.
+      250 tilskuere. Fernandinhos mål står i 6. minutt i avisa, i 7. i arkivet.
+  - matchId: 2012-02-02-aalesunds-fk-kalmar-ff
+    issueId: e1b05bcbbffcbcf8954ee2f1cb7abee0
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120203_129_29_1
+    issued: '2012-02-03'
+    page: 30
+    printed:
+      home: 3
+      away: 2
+    halfTime:
+      home: 1
+      away: 1
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-3-3
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Michael Barrantes
+      - Peter Orry Larsen
+      - Edvard Skagestad
+      - Magnus Sylling Olsen
+      - Christian Myklebust
+      substitutes:
+      - player: Demar Phillips
+        minute: 69
+        replaced: Jo Nymo Matland
+      - player: Fredrik Ulvestad
+        minute: 62
+        replaced: Michael Barrantes
+      - player: Jason Morrison
+        minute: 86
+        replaced: Edvard Skagestad
+    note: 'Copa del Sol, La Manga. Avisa: 0-1 Papa Diouf 21, 1-1 Barrantes 39, 2-1 Ulvestad 65, 2-2 Erik
+      Israelsson 66, 3-2 Morrison 86.'
+  - matchId: 2012-02-05-anzhi-makhachkala-aalesunds-fk
+    issueId: 191cd91e0ab067d30d22ce26b7ed3b8b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120206_129_31_1
+    issued: '2012-02-06'
+    page: 32
+    printed:
+      home: 3
+      away: 2
+    halfTime:
+      home: 2
+      away: 0
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-3-3
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Christian Myklebust
+      - Magnus Sylling Olsen
+      - Leke James
+      substitutes:
+      - player: Edvard Skagestad
+        minute: 46
+        replaced: Ville Jalasto
+      - player: Demar Phillips
+        minute: 46
+        replaced: Jo Nymo Matland
+      - player: Fredrik Carlsen
+        minute: 46
+        replaced: Fredrik Ulvestad
+      - player: Adam Sellami Honningsvåg
+        minute: 46
+        replaced: Christian Myklebust
+      - player: Jason Morrison
+        minute: 82
+        replaced: Magnus Sylling Olsen
+      - player: Sander Post
+        minute: 82
+        replaced: Leke James
+    note: Copa del Sol. Avisa har 2-1 Leke James 50, 2-2 selvmål av Sjamil Lakhijalov 78 og 3-2 selvmål
+      av Daniel Arnefjord 90; arkivet har andre navn for de to siste.
+  - matchId: 2012-02-10-aalesunds-fk-hodd
+    issueId: 38b019bb2769717cf984b9b9d6ab5dcd
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120211_129_36_1
+    issued: '2012-02-11'
+    page: 47
+    printed:
+      home: 3
+      away: 0
+    halfTime:
+      home: 2
+      away: 0
+    venue: Storhallen
+    attendance: 800
+    referee: Mathias Kringstad
+    refereeClub: Valder
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Ole Christian Rørvik
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Edvard Skagestad
+      - Jason Morrison
+      - Fredrik Carlsen
+      - Michael Barrantes
+      - Demar Phillips
+      - Christian Myklebust
+      - Sander Post
+      substitutes:
+      - player: Thomas Skog Martinussen
+        minute: 65
+        replaced: Edvard Skagestad
+      - player: Vegard Rongve
+        minute: 80
+        replaced: Jason Morrison
+      - player: Leke James
+        minute: 30
+        replaced: Demar Phillips
+      - player: Torbjørn Grytten
+        minute: 78
+        replaced: Christian Myklebust
+      - player: Fredrik Ulvestad
+        minute: 60
+        replaced: Sander Post
+    - team: away
+      starters:
+      - Ørjan Håskjold Nyland
+      - Akeem Latifu
+      - Ørjan Engen Grimstad
+      - Steffen Moltu
+      - Victor Grodås
+      - Sivert Heltne Nilsen
+      - Bendik Torset
+      - Sverre Økland
+      - Pål André Helland
+      - Vegard Heltne
+      - Michael Karlsen
+      substitutes:
+      - player: Thomas Lid Kleppe
+        minute: 70
+        replaced: Steffen Moltu
+      - player: Fredrik Aursnes
+        minute: 70
+        replaced: Sverre Økland
+      - player: Espen Standal
+        minute: 66
+        replaced: Vegard Heltne
+      - player: Didrik Fløtre
+        minute: 46
+        replaced: Michael Karlsen
+    note: 'Avisa: Barrantes 24, Myklebust 37, Barrantes 71. Gult kort til Demar Phillips.'
+  - matchId: 2012-02-17-aalesunds-fk-honefoss
+    issueId: 82c690283d3b5a5d19c3a87071cacce3
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120218_129_42_1
+    issued: '2012-02-18'
+    page: 46
+    printed:
+      home: 4
+      away: 1
+    halfTime:
+      home: 1
+      away: 1
+    venue: Storhallen
+    attendance: 678
+    referee: Even Myrheim
+    refereeClub: Emblem
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Jason Morrison
+      - Fredrik Ulvestad
+      - Magnus Sylling Olsen
+      - Demar Phillips
+      - Sander Post
+      substitutes:
+      - player: Vegard Rongve
+        minute: 84
+        replaced: Ville Jalasto
+      - player: Jonatan Tollås Nation
+        minute: 46
+        replaced: Daniel Arnefjord
+      - player: Thomas Skog Martinussen
+        minute: 84
+        replaced: Jo Nymo Matland
+      - player: Torbjørn Grytten
+        minute: 80
+        replaced: Peter Orry Larsen
+      - player: Fredrik Carlsen
+        minute: 56
+        replaced: Jason Morrison
+      - player: Christian Myklebust
+        minute: 46
+        replaced: Demar Phillips
+      - player: Michael Barrantes
+        minute: 65
+        replaced: Sander Post
+    note: Gult kort til Alexander Groven, Hønefoss.
+  - matchId: 2012-02-26-aalesunds-fk-kongsvinger
+    issueId: 329ee363f77e633047646271fecd19f5
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120227_129_49_1
+    issued: '2012-02-27'
+    page: 34
+    printed:
+      home: 3
+      away: 2
+    venue: Storhallen
+    attendance: 815
+    referee: Even Myrheim
+    refereeClub: Emblem IL
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Jason Morrison
+      - Fredrik Carlsen
+      - Christian Myklebust
+      - Magnus Sylling Olsen
+      - Demar Phillips
+      substitutes:
+      - player: Lars Fuhre
+        minute: 65
+        replaced: Fredrik Carlsen
+      - player: Sander Post
+        minute: 65
+        replaced: Magnus Sylling Olsen
+    note: Avisa har 1-0 ved pause, men arkivet har Magnus Myklebusts utligning i 43. minutt; pausen er ikke
+      ført. Gult kort til Hassane Dosso, Kongsvinger, og Peter Orry Larsen.
+  - matchId: 2012-03-04-viking-aalesunds-fk
+    issueId: 31dc9055547008b87949a377a576870f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120305_130_55_1
+    issued: '2012-03-05'
+    page: 31
+    printed:
+      home: 2
+      away: 2
+    halfTime:
+      home: 1
+      away: 1
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-3-3
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Leke James
+      - Magnus Sylling Olsen
+      - Demar Phillips
+      - Christian Myklebust
+      substitutes:
+      - player: Edvard Skagestad
+        minute: 46
+        replaced: Jonatan Tollås Nation
+      - player: Lars Fuhre
+        minute: 63
+        replaced: Jo Nymo Matland
+      - player: Fredrik Carlsen
+        minute: 46
+        replaced: Fredrik Ulvestad
+      - player: Peter Orry Larsen
+        minute: 46
+        replaced: Jason Morrison
+      - player: Thomas Skog Martinussen
+        minute: 75
+        replaced: Leke James
+    note: Randaberghallen. Avisa mangler komma mellom Demar Phillips og Christian Myklebust; med begge er
+      det elleve.
+  - matchId: 2012-03-07-aalesunds-fk-djurgarden
+    issueId: 96b56fde5da21aa5d45c887c192ba356
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120308_130_58_1
+    issued: '2012-03-08'
+    page: 31
+    printed:
+      home: 2
+      away: 1
+    halfTime:
+      home: 2
+      away: 0
+    venue: Color Line stadion
+    attendance: 1600
+    referee: Kjetil Hansen
+    refereeClub: Charlottenlund
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Jason Morrison
+      - Peter Orry Larsen
+      - Michael Barrantes
+      - Demar Phillips
+      - Lars Fuhre
+      - Leke James
+      substitutes:
+      - player: Ville Jalasto
+        minute: 60
+        replaced: Daniel Arnefjord
+      - player: Fredrik Ulvestad
+        minute: 46
+        replaced: Jason Morrison
+      - player: Fredrik Carlsen
+        minute: 46
+        replaced: Peter Orry Larsen
+      - player: Marius Ødegaard
+        minute: 88
+        replaced: Demar Phillips
+      - player: Christian Myklebust
+        minute: 60
+        replaced: Lars Fuhre
+      - player: Magnus Sylling Olsen
+        minute: 46
+        replaced: Leke James
+    note: Gult kort til Demar Phillips og Fredrik Carlsen, AaFK, og Daniel Sjölund, Djurgården.
+  - matchId: 2012-03-16-molde-fk-aalesunds-fk
+    issueId: 228da66ea036c9914f3edcf65a6d292a
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120317_130_66_1
+    issued: '2012-03-17'
+    page: 46
+    printed:
+      home: 3
+      away: 2
+    halfTime:
+      home: 0
+      away: 0
+    attendance: 1744
+    referee: Per Ivar Staberg
+    refereeClub: Malmefjorden IF
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Michael Barrantes
+      - Christian Myklebust
+      - Tremaine Stewart
+      - Demar Phillips
+      substitutes:
+      - player: Enar Jääger
+        minute: 61
+        replaced: Edvard Skagestad
+      - player: Magnus Sylling Olsen
+        minute: 46
+        replaced: Fredrik Ulvestad
+      - player: Fredrik Carlsen
+        minute: 46
+        replaced: Jason Morrison
+      - player: Peter Orry Larsen
+        minute: 46
+        replaced: Christian Myklebust
+      - player: Lars Fuhre
+        minute: 71
+        replaced: Demar Phillips
+    - team: home
+      starters:
+      - Espen Bugge Pettersen
+      - Martin Linnes
+      - Even Hovland
+      - Vegard Forren
+      - Magne Simonsen
+      - Daniel Berg Hestad
+      - Magnus Wolff Eikrem
+      - Magne Hoseth
+      - Jo Inge Berget
+      - Daniel Chukwu
+      - Zlatko Tripic
+      substitutes:
+      - player: Mattias Moström
+        minute: 46
+        replaced: Daniel Berg Hestad
+      - player: Vini Dantas
+        minute: 82
+        replaced: Magnus Wolff Eikrem
+      - player: Magnus Stamnestrø
+        minute: 81
+        replaced: Magne Hoseth
+      - player: Abdou Karim Camara
+        minute: 71
+        replaced: Jo Inge Berget
+      - player: Davy Claude Angan
+        minute: 47
+        replaced: Daniel Chukwu
+      - player: Emmanuel Ekpo
+        minute: 47
+        replaced: Zlatko Tripic
+    note: Phillips scoret i 50. minutt ifølge avisa, i 49. i arkivet. Gult kort til Magne Hoseth, Molde,
+      og Jason Morrison.
+  - matchId: 2013-01-29-aalesunds-fk-skarbovik
+    issueId: 766ac35e8b6917644e84cc4f8c6545e4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130130_130_25_1
+    issued: '2013-01-30'
+    page: 30
+    printed:
+      home: 7
+      away: 0
+    halfTime:
+      home: 2
+      away: 0
+    venue: Storhallen
+    attendanceApprox: 600
+    referee: Mathias Kringstad
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Kjell Rune Sellin
+      - Michael Barrantes
+      - Christian Myklebust
+      - Leke James
+      substitutes:
+      - player: Mathias Rasmussen
+        minute: 75
+        replaced: Sten Grytebust
+      - player: Izatullah Ahmadzi
+        minute: 60
+        replaced: Hugues Wembangomo
+      - player: Thomas Skog Martinussen
+        minute: 75
+        replaced: Fredrik Carlsen
+      - player: Torbjørn Grytten
+        minute: 75
+        replaced: Peter Orry Larsen
+      - player: Tor Hogne Aarøy
+        minute: 75
+        replaced: Kjell Rune Sellin
+      - player: Magnus Sylling Olsen
+        minute: 60
+        replaced: Christian Myklebust
+      - player: Sander Post
+        minute: 60
+        replaced: Leke James
+    note: 'Avisa gir de to målene arkivet mangler navn på: Magnus Sylling Olsen 77 og Tor Hogne Aarøy 88.
+      Avisa skriver «Izatullah Ahmadzai». Ca. 600 tilskuere.'
+  - matchId: 2013-02-01-aalesunds-fk-kristiansund
+    issueId: 65a12cd03bbff85d5e55efca56fb5258
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130202_130_28_1
+    issued: '2013-02-02'
+    page: 46
+    printed:
+      home: 0
+      away: 0
+    halfTime:
+      home: 0
+      away: 0
+    venue: Storhallen
+    attendanceApprox: 300
+    referee: Øystein Ytterland
+    refereeClub: Valder
+    events: []
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Tremaine Stewart
+      - Peter Orry Larsen
+      - Demar Phillips
+      - Leke James
+      substitutes:
+      - player: Thomas Skog Martinussen
+        minute: 80
+        replaced: Hugues Wembangomo
+      - player: Lars Fuhre
+        minute: 58
+        replaced: Jo Nymo Matland
+      - player: Fredrik Carlsen
+        minute: 80
+        replaced: Jason Morrison
+      - player: Kjell Rune Sellin
+        minute: 65
+        replaced: Tremaine Stewart
+      - player: Sander Post
+        minute: 65
+        replaced: Peter Orry Larsen
+      - player: Didrik Fløtre
+        minute: 58
+        replaced: Leke James
+    note: Avisa trykket «X-X (0-0)»; resultatet kom ikke med. Ca. 300 tilskuere.
+  - matchId: 2013-02-06-aalesunds-fk-sogndal
+    issueId: 4230097628665bf1d76d7105083fed2a
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130207_130_32_1
+    issued: '2013-02-07'
+    page: 34
+    printed:
+      home: 2
+      away: 2
+    halfTime:
+      home: 1
+      away: 1
+    venue: Storhallen
+    attendanceApprox: 300
+    referee: Sigurd Smehus Kringstad
+    refereeClub: Valder
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Thomas Skog Martinussen
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Christian Myklebust
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Lars Fuhre
+      - Leke James
+      - Kjell Rune Sellin
+      substitutes:
+      - player: Torbjørn Grytten
+        minute: 75
+        replaced: Christian Myklebust
+      - player: Henrik Rørvik Bjørdal
+        minute: 68
+        replaced: Fredrik Carlsen
+      - player: Magnus Sylling Olsen
+        minute: 68
+        replaced: Lars Fuhre
+      - player: Didrik Fløtre
+        minute: 75
+        replaced: Leke James
+      - player: Tor Hogne Aarøy
+        minute: 46
+        replaced: Kjell Rune Sellin
+    note: Ca. 300 tilskuere.
+  - matchId: 2013-02-10-nordsjaelland-aalesunds-fk
+    issueId: ee4fd07abdf3a21d7dc78b234c9d873e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130211_130_35_1
+    issued: '2013-02-11'
+    page: 32
+    printed:
+      home: 2
+      away: 3
+    halfTime:
+      home: 2
+      away: 0
+    attendanceApprox: 100
+    referee: Anders Johansen
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Christian Myklebust
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Lars Fuhre
+      - Kjell Rune Sellin
+      - Leke James
+      substitutes:
+      - player: Tremaine Stewart
+        minute: 46
+        replaced: Christian Myklebust
+      - player: Demar Phillips
+        minute: 46
+        replaced: Lars Fuhre
+      - player: Fredrik Carlsen
+        minute: 46
+        replaced: Kjell Rune Sellin
+      - player: Tor Hogne Aarøy
+        minute: 75
+        replaced: Leke James
+    note: 'La Manga Club, bane B. Avisa setter AaFK først. Avisa gir målet arkivet mangler navn på: Joshua
+      John 9. Ca. 100 tilskuere.'
+  - matchId: 2013-02-13-aalesunds-fk-astra-giurgiu
+    issueId: f28315595a9daa4ffb4a4661e344944d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130214_130_38_1
+    issued: '2013-02-14'
+    page: 30
+    printed:
+      home: 0
+      away: 2
+    referee: Kristoffer Helgerud
+    refereeClub: Lier
+    events:
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-4-2
+      starters:
+      - Lasse Staw
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Tremaine Stewart
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Fredrik Carlsen
+      - Demar Phillips
+      - Leke James
+      substitutes:
+      - player: Kjell Rune Sellin
+        minute: 80
+        replaced: Peter Orry Larsen
+      - player: Christian Myklebust
+        minute: 64
+        replaced: Fredrik Carlsen
+      - player: Lars Fuhre
+        minute: 60
+        replaced: Demar Phillips
+      - player: Tor Hogne Aarøy
+        minute: 80
+        replaced: Leke James
+    note: La Manga Cup. Avisa har 0-1 ved pause; arkivet har 0-0, og pausen er ikke endret. Gult kort til
+      Tremaine Stewart.
+  - matchId: 2013-02-18-aalesunds-fk-kalmar-ff
+    issueId: 6c69da8b87fdb14d395b8809dcb22939
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130219_130_42_1
+    issued: '2013-02-19'
+    page: 23
+    printed:
+      home: 2
+      away: 1
+    halfTime:
+      home: 1
+      away: 0
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-3-3
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Thomas Skog Martinussen
+      - Jonatan Tollås Nation
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Peter Orry Larsen
+      - Tremaine Stewart
+      - Demar Phillips
+      - Lars Fuhre
+      - Leke James
+      substitutes:
+      - player: Fredrik Carlsen
+        minute: 78
+        replaced: Fredrik Ulvestad
+      - player: Torbjørn Grytten
+        minute: 86
+        replaced: Demar Phillips
+      - player: Kjell Rune Sellin
+        minute: 63
+        replaced: Lars Fuhre
+      - player: Christian Myklebust
+        minute: 63
+        replaced: Leke James
+    note: La Manga Cup. Gult kort til Peter Orry Larsen og Jonathan McDonald, Kalmar.
+  - matchId: 2013-03-01-aalesunds-fk-valerenga
+    issueId: 3d3197909f99afeac27c419205eb6abe
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130302_130_52_1
+    issued: '2013-03-02'
+    page: 46
+    printed:
+      home: 1
+      away: 1
+    halfTime:
+      home: 1
+      away: 0
+    venue: Color Line stadion
+    attendance: 1710
+    referee: Per Ivar Staberg
+    refereeClub: Malmefjorden
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Lars Fuhre
+      - Leke James
+      - Demar Phillips
+      substitutes:
+      - player: Christian Myklebust
+        minute: 75
+        replaced: Lars Fuhre
+    note: Gult kort til Morten Berre, Vålerenga, og Jo Nymo Matland.
+  - matchId: 2013-03-09-aalesunds-fk-molde-fk
+    issueId: 306fa2d0ad45b63773f78cc63c6e2b1c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130311_130_59_1
+    issued: '2013-03-11'
+    page: 32
+    printed:
+      home: 4
+      away: 0
+    halfTime:
+      home: 0
+      away: 0
+    venue: Color Line stadion
+    attendance: 2013
+    referee: Svein-Erik Edvartsen
+    refereeClub: Hamar IL
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-2-3-1
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Lars Fuhre
+      - Demar Phillips
+      - Leke James
+      substitutes:
+      - player: Jason Morrison
+        minute: 72
+        replaced: Peter Orry Larsen
+      - player: Christian Myklebust
+        minute: 77
+        replaced: Michael Barrantes
+      - player: Tremaine Stewart
+        minute: 29
+        replaced: Lars Fuhre
+      - player: Fredrik Carlsen
+        minute: 77
+        replaced: Demar Phillips
+    - team: away
+      formation: 4-3-3
+      starters:
+      - Espen Bugge Pettersen
+      - Magnar Ødegaard
+      - Pål Erik Ulvestad
+      - Kristoffer Vatshaug
+      - Magne Simonsen
+      - Etzaz Hussain
+      - Daniel Berg Hestad
+      - Zlatko Tripic
+      - Agnaldo Pinto Moraes
+      - Aliou Coly
+      - Lauri Dalla Valle
+      substitutes:
+      - player: Abdou Karim Camara
+        minute: 68
+        replaced: Daniel Berg Hestad
+      - player: Sean Cunningham
+        minute: 46
+        replaced: Agnaldo Pinto Moraes
+    note: Gult kort til Fredrik Ulvestad og Aliou Coly, Molde.
+  - matchId: 2014-02-26-aalesunds-fk-start
+    issueId: c1d7efffbecf5a398822408c3648e9bb
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20140227_132_48_1
+    issued: '2014-02-27'
+    page: 42
+    printed:
+      home: 2
+      away: 4
+    halfTime:
+      home: 1
+      away: 1
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Daniel Arnefjord
+      - Oddbjørn Lie
+      - Demar Phillips
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Tremaine Stewart
+      - Michael Barrantes
+      - Fredrik Carlsen
+      - Leke James
+      substitutes: []
+    note: La Manga bane 1. Boksen har ingen innbyttere.
+  - matchId: 2015-01-30-aalesunds-fk-floro
+    issueId: b4798ed5d8f559d6ce1db365e6ec67a9
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150131_133_26_1
+    issued: '2015-01-31'
+    page: 21
+    printed:
+      home: 4
+      away: 0
+    halfTime:
+      home: 1
+      away: 0
+    venue: Sparebanken Møre Arena
+    attendance: 600
+    referee: Even Myrheim
+    refereeClub: Emblem
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Izatullah Ahmadzi
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Jo Nymo Matland
+      - Thomas Skog Martinussen
+      - Vebjørn Hoff
+      - Michael Barrantes
+      - Henrik Rørvik Bjørdal
+      - Mostafa Abdellaoue
+      - Torbjørn Grytten
+      substitutes: []
+    note: Boksen gir startelleveren med etternavn og ingen innbyttere. Ahmadzei er Izatullah Ahmadzi, Mos
+      er Mostafa Abdellaoue.
+  - matchId: 2015-02-06-aalesunds-fk-ranheim
+    issueId: 803f76c6192cedebcabb373a4e095cb1
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150207_133_32_2
+    issued: '2015-02-07'
+    page: 21
+    printed:
+      home: 1
+      away: 3
+    halfTime:
+      home: 1
+      away: 0
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Jo Nymo Matland
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Daniel Gretarsson
+      - Henrik Rørvik Bjørdal
+      - Sakari Mattila
+      - Vebjørn Hoff
+      - Peter Orry Larsen
+      - Aron Elis Thrándarson
+      - Carl Björk
+      substitutes: []
+    note: Boksen gir startelleveren med etternavn og ingen innbyttere. Gult kort til Bjørdal, Mattila og
+      Gretarsson.
+  - matchId: 2015-02-13-aalesunds-fk-kristiansund
+    issueId: ef399de820bbdf91bf57dbf8398cad8b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150214_133_38_1
+    issued: '2015-02-14'
+    page: 21
+    printed:
+      home: 3
+      away: 1
+    halfTime:
+      home: 1
+      away: 1
+    venue: Color Line Stadion
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Tero Mäntylä
+      - Oddbjørn Lie
+      - Jo Nymo Matland
+      - Aron Elis Thrándarson
+      - Thomas Skog Martinussen
+      - Peter Orry Larsen
+      - Daniel Gretarsson
+      - Carl Björk
+      - Torbjørn Grytten
+      substitutes: []
+    note: Boksen gir bare startelleveren.
+  - matchId: 2015-02-19-aalesunds-fk-tromso
+    issueId: 5b99b48ef7a39b70ad1bd81a2a2eeef6
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150220_133_43_1
+    issued: '2015-02-20'
+    page: 20
+    printed:
+      home: 2
+      away: 0
+    halfTime:
+      home: 1
+      away: 0
+    referee: Trond Ivar Døvle
+    refereeClub: Svarstad IL
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-2-3-1
+      starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Jo Nymo Matland
+      - Henrik Rørvik Bjørdal
+      - Sakari Mattila
+      - Peter Orry Larsen
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Torbjørn Grytten
+      substitutes:
+      - player: Oddbjørn Lie
+        minute: 46
+        replaced: Tero Mäntylä
+      - player: Vebjørn Hoff
+        minute: 63
+        replaced: Peter Orry Larsen
+      - player: Sondre Brunstad Fet
+        minute: 75
+        replaced: Aron Elis Thrándarson
+      - player: Thomas Skog Martinussen
+        minute: 81
+        replaced: Michael Barrantes
+      - player: Carl Björk
+        minute: 63
+        replaced: Torbjørn Grytten
+    note: La Manga.
+  - matchId: 2015-02-23-aalesunds-fk-start
+    issueId: 885ebb5be9eda2ca11fc629a10998080
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150224_133_46_1
+    issued: '2015-02-24'
+    page: 24
+    printed:
+      home: 2
+      away: 2
+    halfTime:
+      home: 1
+      away: 0
+    referee: Anders Johansen
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Mikael Dyrestam
+      - Oddbjørn Lie
+      - Daniel Gretarsson
+      - Henrik Rørvik Bjørdal
+      - Vebjørn Hoff
+      - Sakari Mattila
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Mostafa Abdellaoue
+      substitutes:
+      - player: Andreas Lie
+        minute: 46
+        replaced: Sten Grytebust
+      - player: Tero Mäntylä
+        minute: 46
+        replaced: Mikael Dyrestam
+      - player: Thomas Skog Martinussen
+        minute: 82
+        replaced: Daniel Gretarsson
+      - player: Peter Orry Larsen
+        minute: 67
+        replaced: Vebjørn Hoff
+      - player: Torbjørn Grytten
+        minute: 46
+        replaced: Aron Elis Thrándarson
+    note: La Manga.
+  - matchId: 2015-03-05-bodo-glimt-aalesunds-fk
+    issueId: 9df56cbd72899af06d37fc149e4fe6e3
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150306_133_55_1
+    issued: '2015-03-06'
+    page: 20
+    printed:
+      home: 2
+      away: 1
+    halfTime:
+      home: 2
+      away: 1
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-4-2
+      starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Daniel Gretarsson
+      - Henrik Rørvik Bjørdal
+      - Sakari Mattila
+      - Vebjørn Hoff
+      - Aron Elis Thrándarson
+      - Torbjørn Grytten
+      - Mostafa Abdellaoue
+      substitutes: []
+    note: Nordlandshallen. Boksen har ingen innbyttere, men ingressen sier at Grytebust og Latifu ble byttet
+      ut med skader.
+  - matchId: 2015-03-13-aalesunds-fk-sk-brann
+    issueId: 2f2f0f4fb3cf2a4dedf77be770e3b680
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150314_133_62_1
+    issued: '2015-03-14'
+    page: 21
+    printed:
+      home: 2
+      away: 1
+    halfTime:
+      home: 2
+      away: 0
+    venue: Color Line stadion
+    attendance: 2600
+    referee: Mathias Kringstad
+    refereeClub: IL Valder
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Sten Grytebust
+      - Jo Nymo Matland
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Daniel Gretarsson
+      - Henrik Rørvik Bjørdal
+      - Vebjørn Hoff
+      - Sakari Mattila
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Leke James
+      substitutes:
+      - player: Oddbjørn Lie
+        minute: 46
+        replaced: Mikael Dyrestam
+      - player: Sondre Brunstad Fet
+        minute: 80
+        replaced: Henrik Rørvik Bjørdal
+      - player: Peter Orry Larsen
+        minute: 46
+        replaced: Vebjørn Hoff
+      - player: Thomas Skog Martinussen
+        minute: 61
+        replaced: Aron Elis Thrándarson
+      - player: Carl Björk
+        minute: 78
+        replaced: Michael Barrantes
+      - player: Mostafa Abdellaoue
+        minute: 46
+        replaced: Leke James
+    note: Boksen gir etternavn. Gult kort til Tero Mäntylä, og Barmen og Orlov, Brann.
+  - matchId: 2015-03-20-hodd-aalesunds-fk
+    issueId: 333bf2c1757406776e6afbc3ae4a8336
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150321_133_68_1
+    issued: '2015-03-21'
+    page: 22
+    printed:
+      home: 2
+      away: 1
+    attendance: 647
+    referee: Even Myrheim
+    refereeClub: Emblem
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Tero Mäntylä
+      - Oddbjørn Lie
+      - Daniel Gretarsson
+      - Torbjørn Grytten
+      - Vebjørn Hoff
+      - Henrik Rørvik Bjørdal
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Leke James
+      substitutes:
+      - player: Jo Nymo Matland
+        minute: 46
+        replaced: Torbjørn Grytten
+      - player: Carl Björk
+        minute: 67
+        replaced: Vebjørn Hoff
+      - player: Mostafa Abdellaoue
+        minute: 46
+        replaced: Michael Barrantes
+    note: Tittellinjen har «0-0 (0-0)», men målrekka gir 2-1, med Sveen som scorer i 89. minutt der arkivet
+      har Eirik Ulland Andersen. Nye Høddvoll. Rødt kort til Fredrik Aursnes, Hødd (to gule, 90.). Boksen
+      gir etternavn.
+  - matchId: 2015-03-30-aalesunds-fk-molde-fk
+    issueId: 0c7f151b038f151f09349934982400a5
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150331_133_76_1
+    issued: '2015-03-31'
+    page: 24
+    printed:
+      home: 2
+      away: 2
+    halfTime:
+      home: 0
+      away: 1
+    venue: Color Line stadion
+    attendanceApprox: 1300
+    referee: Ken Henry Johnsen
+    refereeClub: Flint
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      starters:
+      - Andreas Lie
+      - Jo Nymo Matland
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Daniel Gretarsson
+      - Mostafa Abdellaoue
+      - Peter Orry Larsen
+      - Thomas Skog Martinussen
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Leke James
+      substitutes: []
+    note: Boksen gir bare startoppstillingen. Ca. 1300 tilskuere.
+  
+  - matchId: 2012-01-12-aalesunds-fk-fc-twente
+    issueId: 5b0461fa70518d9780f8392ff6a4dcd4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120113_129_11_1
+    issued: '2012-01-13'
+    page: 30
+    printed:
+      home: 1
+      away: 1
+    halfTime:
+      home: 0
+      away: 1
+    venue: Estadio Municipal de Maspalomas
+    referee: Adrián Suárez Betancor
+    events:
+      - { minute: 29, type: goal, team: away, player: Roberto Rosales }
+      - { minute: 88, type: goal, team: home, player: Adam Sellami Honningsvåg }
+    lineups:
+      - team: home
+        formation: 4-2-3-1
+        starters:
+          - Ole Christian Rørvik
+          - Ville Jalasto
+          - Jonatan Tollås Nation
+          - Daniel Arnefjord
+          - Jo Nymo Matland
+          - Peter Orry Larsen
+          - Leke James
+          - Michael Barrantes
+          - Lars Fuhre
+          - Magnus Sylling Olsen
+          - Edvard Skagestad
+        substitutes:
+          - { player: Scott Fellows, minute: 88, replaced: Ville Jalasto }
+          - { player: Adam Sellami Honningsvåg, minute: 60, replaced: Jo Nymo Matland }
+          - { player: Fredrik Carlsen, minute: 46, replaced: Peter Orry Larsen }
+          - { player: Fredrik Ulvestad, minute: 60, replaced: Leke James }
+          - { player: Christian Myklebust, minute: 46, replaced: Lars Fuhre }
+          - { player: Sander Post, minute: 60, replaced: Edvard Skagestad }
+    note: >-
+      Bronsefinale i Maspalomas Cup. Kampen manglet i arkivet. AaFK vant 4–3 på straffer. Avisa
+      skriver «Jonatan Tollås».

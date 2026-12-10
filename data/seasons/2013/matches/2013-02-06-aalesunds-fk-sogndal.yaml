@@ -15,7 +15,9 @@ away:
   clubId: sogndal
   score: 2
   halfTimeScore: 1
+venueId: storhallen
 neutralVenue: false
+referee: Sigurd Smehus Kringstad
 events:
   - minute: 10
     type: goal
@@ -33,7 +35,30 @@ events:
     type: penalty_goal
     team: home
     player: Leke James
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Thomas Skog Martinussen
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Christian Myklebust
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Lars Fuhre
+      - Leke James
+      - Kjell Rune Sellin
+    subs:
+      - Torbjørn Grytten
+      - Henrik Rørvik Bjørdal
+      - Magnus Sylling Olsen
+      - Didrik Fløtre
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4230097628665bf1d76d7105083fed2a?page=33
+    date: 2013-02-07
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-sogndal/2e8smm#1405291
@@ -51,6 +76,15 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4230097628665bf1d76d7105083fed2a?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-02-07, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

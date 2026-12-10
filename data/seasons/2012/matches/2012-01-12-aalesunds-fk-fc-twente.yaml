@@ -1,0 +1,119 @@
+id: 2012-01-12-aalesunds-fk-fc-twente
+date: 2012-01-12
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 2012
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: fc-twente
+  score: 1
+  halfTimeScore: 1
+penaltyShootout:
+  home: 4
+  away: 3
+venueId: estadio-municipal-maspalomas
+neutralVenue: true
+referee: Adrián Suárez Betancor
+events:
+  - minute: 29
+    type: goal
+    team: away
+    player: Roberto Rosales
+  - minute: 46
+    type: substitution
+    team: home
+    player: Fredrik Carlsen
+    playerOff: Peter Orry Larsen
+  - minute: 46
+    type: substitution
+    team: home
+    player: Christian Myklebust
+    playerOff: Lars Fuhre
+  - minute: 60
+    type: substitution
+    team: home
+    player: Adam Sellami Honningsvåg
+    playerOff: Jo Nymo Matland
+  - minute: 60
+    type: substitution
+    team: home
+    player: Fredrik Ulvestad
+    playerOff: Leke James
+  - minute: 60
+    type: substitution
+    team: home
+    player: Sander Post
+    playerOff: Edvard Skagestad
+  - minute: 88
+    type: goal
+    team: home
+    player: Adam Sellami Honningsvåg
+  - minute: 88
+    type: substitution
+    team: home
+    player: Scott Fellows
+    playerOff: Ville Jalasto
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Ole Christian Rørvik
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Leke James
+      - Michael Barrantes
+      - Lars Fuhre
+      - Magnus Sylling Olsen
+      - Edvard Skagestad
+    subs:
+      - Scott Fellows
+      - Adam Sellami Honningsvåg
+      - Fredrik Carlsen
+      - Fredrik Ulvestad
+      - Christian Myklebust
+      - Sander Post
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5b0461fa70518d9780f8392ff6a4dcd4?page=29
+    date: 2012-01-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b0461fa70518d9780f8392ff6a4dcd4?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - penaltyShootout
+    note: Lest i faksimile av Sunnmørsposten fredag 13.1.2012 s. 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Bronsefinalen i Maspalomas Cup på Gran Canaria endte 1–1, og AaFK vant 4–3 på straffer. Avisa skriver at kampen ble spilt i går kveld, torsdag 12. januar. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b0461fa70518d9780f8392ff6a4dcd4?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-01-13, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

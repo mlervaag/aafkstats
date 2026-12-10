@@ -10,14 +10,70 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: kristiansund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: storhallen
 neutralVenue: false
-events: []
-externalReports: []
+referee: Øystein Ytterland
+events:
+  - minute: 58
+    type: substitution
+    team: home
+    player: Lars Fuhre
+    playerOff: Jo Nymo Matland
+  - minute: 58
+    type: substitution
+    team: home
+    player: Didrik Fløtre
+    playerOff: Leke James
+  - minute: 65
+    type: substitution
+    team: home
+    player: Kjell Rune Sellin
+    playerOff: Tremaine Stewart
+  - minute: 65
+    type: substitution
+    team: home
+    player: Sander Post
+    playerOff: Peter Orry Larsen
+  - minute: 80
+    type: substitution
+    team: home
+    player: Thomas Skog Martinussen
+    playerOff: Hugues Wembangomo
+  - minute: 80
+    type: substitution
+    team: home
+    player: Fredrik Carlsen
+    playerOff: Jason Morrison
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Tremaine Stewart
+      - Peter Orry Larsen
+      - Demar Phillips
+      - Leke James
+    subs:
+      - Thomas Skog Martinussen
+      - Lars Fuhre
+      - Fredrik Carlsen
+      - Kjell Rune Sellin
+      - Sander Post
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/65a12cd03bbff85d5e55efca56fb5258?page=45
+    date: 2013-02-02
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-kristiansund/2e4s7a#1388612
@@ -32,6 +88,18 @@ providers:
       - home.score
       - away.score
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/65a12cd03bbff85d5e55efca56fb5258?page=45
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-02-02, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

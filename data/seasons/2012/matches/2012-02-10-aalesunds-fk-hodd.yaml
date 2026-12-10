@@ -15,7 +15,10 @@ away:
   clubId: hodd
   score: 0
   halfTimeScore: 0
+venueId: storhallen
 neutralVenue: false
+attendance: 800
+referee: Mathias Kringstad
 events:
   - minute: 26
     type: goal
@@ -27,7 +30,48 @@ events:
   - minute: 68
     type: goal
     team: home
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Ole Christian Rørvik
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Edvard Skagestad
+      - Jason Morrison
+      - Fredrik Carlsen
+      - Michael Barrantes
+      - Demar Phillips
+      - Christian Myklebust
+      - Sander Post
+    subs:
+      - Thomas Skog Martinussen
+      - Vegard Rongve
+      - Leke James
+      - Torbjørn Grytten
+      - Fredrik Ulvestad
+  away:
+    starters:
+      - Ørjan Håskjold Nyland
+      - Akeem Latifu
+      - Ørjan Engen Grimstad
+      - Steffen Moltu
+      - Victor Grodås
+      - Sivert Heltne Nilsen
+      - Bendik Torset
+      - Sverre Økland
+      - Pål André Helland
+      - Vegard Heltne
+      - Michael Karlsen
+    subs:
+      - Thomas Lid Kleppe
+      - Fredrik Aursnes
+      - Espen Standal
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/38b019bb2769717cf984b9b9d6ab5dcd?page=46
+    date: 2012-02-11
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/hodd-vs-aalesund/27i0yj#1161573
@@ -45,6 +89,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38b019bb2769717cf984b9b9d6ab5dcd?page=46
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-02-11, side 47, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -16,6 +16,7 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
+referee: Kristoffer Helgerud
 events:
   - minute: 59
     type: goal
@@ -25,7 +26,30 @@ events:
     type: goal
     team: away
     player: Gabriel Enache
-externalReports: []
+lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Lasse Staw
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Tremaine Stewart
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Fredrik Carlsen
+      - Demar Phillips
+      - Leke James
+    subs:
+      - Kjell Rune Sellin
+      - Christian Myklebust
+      - Lars Fuhre
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f28315595a9daa4ffb4a4661e344944d?page=29
+    date: 2013-02-14
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/astra-giurgiu-vs-aalesund/yxy31#1388631
@@ -43,6 +67,14 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f28315595a9daa4ffb4a4661e344944d?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-02-14, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

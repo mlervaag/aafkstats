@@ -16,7 +16,10 @@ away:
   clubId: sk-brann
   score: 1
   halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
+attendance: 2600
+referee: Mathias Kringstad
 events:
   - minute: 9
     type: goal
@@ -30,7 +33,31 @@ events:
     type: penalty_goal
     team: away
     player: Kristoffer Barmen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Jo Nymo Matland
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Daniel Gretarsson
+      - Henrik Rørvik Bjørdal
+      - Vebjørn Hoff
+      - Sakari Mattila
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Leke James
+    subs:
+      - Oddbjørn Lie
+      - Sondre Brunstad Fet
+      - Peter Orry Larsen
+      - Thomas Skog Martinussen
+      - Carl Björk
+      - Mostafa Abdellaoue
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2f2f0f4fb3cf2a4dedf77be770e3b680?page=20
+    date: 2015-03-14
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-brann/2cr19k#1892210
@@ -49,6 +76,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2f2f0f4fb3cf2a4dedf77be770e3b680?page=20
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-03-14, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -17,6 +17,8 @@ away:
   halfTimeScore: 0
 venueId: aker-stadion
 neutralVenue: false
+attendance: 1744
+referee: Per Ivar Staberg
 events:
   - minute: 49
     type: goal
@@ -38,7 +40,50 @@ events:
     type: goal
     team: home
     player: Davy Claude Angan
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Espen Bugge Pettersen
+      - Martin Linnes
+      - Even Hovland
+      - Vegard Forren
+      - Magne Simonsen
+      - Daniel Berg Hestad
+      - Magnus Wolff Eikrem
+      - Magne Hoseth
+      - Jo Inge Berget
+      - Daniel Chukwu
+      - Zlatko Tripic
+    subs:
+      - Mattias Moström
+      - Vini Dantas
+      - Magnus Stamnestrø
+      - Abdou Karim Camara
+      - Davy Claude Angan
+      - Emmanuel Ekpo
+  away:
+    starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Michael Barrantes
+      - Christian Myklebust
+      - Tremaine Stewart
+      - Demar Phillips
+    subs:
+      - Enar Jääger
+      - Magnus Sylling Olsen
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Lars Fuhre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/228da66ea036c9914f3edcf65a6d292a?page=45
+    date: 2012-03-17
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-molde/2rxkt2#1161569
@@ -62,6 +107,16 @@ providers:
     fields:
       - venueId
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/228da66ea036c9914f3edcf65a6d292a?page=45
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - lineups.away
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-03-17, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
