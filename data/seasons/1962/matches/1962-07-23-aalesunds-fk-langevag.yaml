@@ -1,0 +1,76 @@
+id: 1962-07-23-aalesunds-fk-langevag
+date: 1962-07-23
+dateConfidence: exact
+kickoff: 19:30
+status: played
+competition:
+  id: sommercupen
+  season: 1962
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Åsmund Godø
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cba6159bd4f3947b6b29622eee90c24c?page=6
+    date: 1962-07-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb39e0b146f0507d4889fbb8c8656057?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten onsdag 18.7.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisen sier at kampen mot Langevåg i Sommercupen, satt opp samme dag, er utsatt til «førstkommende mandag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/34eeb2196907d20a1af351157e03dc24?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 23.7.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for semifinalen i Sommercupen setter opp ÅFK–Langevåg på Aksla stadion «i kveld» kl. 19.30. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cba6159bd4f3947b6b29622eee90c24c?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 24.7.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Langevåg 0–0 i Sommercupen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cba6159bd4f3947b6b29622eee90c24c?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-07-24, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Langevåg 0—0» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
