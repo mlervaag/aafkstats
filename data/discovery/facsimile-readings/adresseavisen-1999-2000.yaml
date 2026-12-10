@@ -1,0 +1,506 @@
+# Lesinger fra faksimilen av Adresseavisen, kampene i 2. divisjon, avdeling 6, i 1999 og to
+# bortekamper i 2000. Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle AaFKs laguttak, som
+# Sunnmørsposten ikke trykket i 1999. Ingen lesing er kontrollert av et menneske.
+#
+# Adresseavisen trykket bokser med begge lag for kampene mot trønderlagene og Sunndal og
+# Averøykameratene. Tallkarakterene etter navnene og «Dagens Ivers» er vurderinger og føres
+# ikke. Et bytte får minutt når avisa skriver tidspunktet («56.min.»).
+#
+# To bytter i parentes etter samme spiller («(A 46.min./B 70.min.)») betyr at A kom inn for
+# spilleren, og at B senere kom inn, trolig for A. B føres uten hvem som gikk ut.
+#
+# Banen føres bare der arkivet kjenner navnet. Et tilskuertall som spriker fra arkivets,
+# føres som det står og blir en uenighet på kampen.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/adresseavisen-1999-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Adresseavisen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+reviewLog: false
+names:
+  # Arkivets form for Aalesunds spillere.
+  Hermann Ekeberg: Herman Ekeberg
+  Frank Mathisen: Frank Mathiesen
+  Joakim Torp: Joachim Torp
+  Pål Stabnes: Pål Stadsnes
+  Pål Skidsnes: Pål Stadsnes
+  Pål Stadnes: Pål Stadsnes
+  Ole Jørgen Ødegård: Ole Johnny Ødegaard
+  Ole Johnny Ødegård: Ole Johnny Ødegaard
+  Ole J. Ødegaard: Ole Johnny Ødegaard
+  Ole J. Ødegård: Ole Johnny Ødegaard
+  Ole-Johnny Ødegaard: Ole Johnny Ødegaard
+  Kenneth Sunde: Kenneth Ove Sunde
+  Kenneth O. Sunde: Kenneth Ove Sunde
+  Roy M. Sunde: Roy Magne Sunde
+  Christian Busæth: Christian Busæt
+  Christian Buset: Christian Busæt
+  Christian Buseth: Christian Busæt
+  Henrik Arntzen: Henrik Arntsen
+  Glen Hartmann: Glenn Hartmann
+  Glenn Hartman: Glenn Hartmann
+  Arnt V. Fiskerstrand: Arnt Vidar Fiskerstrand
+  Arnt V. Fiskarstrand: Arnt Vidar Fiskerstrand
+  Arnt Vidar Fiskarstrand: Arnt Vidar Fiskerstrand
+  Erik Brækken: Erik Brekken
+  Marisu Aam: Marius Aam
+  Jonny Vattøy: Johnny Vattøy
+  Nils O. Sandø: Nils Ottar Sandø
+  Paolo Dos Santos: Paulo dos Santos
+  Tom Gøran Jønsson: Tom Gøran Jønsson
+readings:
+  - matchId: 1999-04-25-kolstad-fotball-aalesunds-fk
+    issueId: "c82afee791f2b27f437b8594b32393c3"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990426_233_94_1
+    issued: 1999-04-26
+    page: 37
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 70
+    referee: Jan Arild Kleven
+    refereeClub: Fram
+    events:
+      - { minute: 21, type: goal, team: away, player: Pål Stadsnes }
+      - { minute: 60, type: goal, team: home, player: Ronny Sundberg }
+      - { type: yellow_card, team: home, player: Jon Arne Ibbeland }
+    lineups:
+      - team: home
+        starters: [Kenneth Flack, Nils Jørgen Brå, Stian Tømmerdal, Frode Monsvoll, Jon Arne Ibbeland, Jørgen Walsøe, Nils Johan Berg, Jan Morten Bjerkan, Trond Winge, Ronny Sundberg, Terje Nyeng]
+        substitutes:
+          - { player: Steffen Sandvær, minute: 65, replaced: Nils Johan Berg }
+          - { player: Oddvar Korsnes, minute: 73, replaced: Ronny Sundberg }
+          - { player: Dag Vidar Hafsås, minute: 79, replaced: Terje Nyeng }
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Amund Skiri, Herman Ekeberg, Joachim Torp, Erik Brekken, Trond Fredriksen, Arnt Vidar Fiskerstrand, Ole Johnny Ødegaard, Roy Magne Sunde, Pål Stadsnes]
+        substitutes:
+          - { player: Kenneth Ove Sunde, minute: 79, replaced: Marius Aam }
+          - { player: Glenn Hartmann, minute: 45, replaced: Erik Brekken }
+          - { player: Christian Busæt, minute: 86, replaced: Roy Magne Sunde }
+    note: >-
+      Banen står som «Storhallen, Sveberg» og er ikke ført. Boksen har Stadsnes' mål i 21.
+      minutt, arkivet i 22.
+  - matchId: 1999-05-02-aalesunds-fk-sunndal
+    issueId: "ffe227940494aaa72fa3b1fd8d05c990"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990503_233_99_1
+    issued: 1999-05-03
+    page: 38
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 590
+    referee: Stig Gule
+    refereeClub: Molde
+    events:
+      - { minute: 20, type: penalty_goal, team: away, player: Sigbjørn Utne }
+      - { minute: 72, type: goal, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Ola Furu }
+      - { type: yellow_card, team: away, player: Harald Johnsen }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Marius Aam, Herman Ekeberg, Amund Skiri, Joachim Torp, Arnt Vidar Fiskerstrand, Erik Brekken, Trond Fredriksen, Ole Johnny Ødegaard, Roy Magne Sunde, Pål Stadsnes]
+        substitutes:
+          - { player: Erling Ytterland, minute: 46, replaced: Erik Brekken }
+          - { player: Kenneth Ove Sunde, minute: 70 }
+          - { player: Glenn Hartmann, minute: 46, replaced: Ole Johnny Ødegaard }
+    note: >-
+      Straffen i 20. minutt og Sundes mål i 72. stemmer med Sunnmørsposten. Tidens Krav har 73.
+      Kenneth Sunde står etter Ytterland i parentesen bak Brekken og kom trolig inn for Ytterland.
+  - matchId: 1999-05-09-aalesunds-fk-ranheim
+    issueId: "4c31a32e011de7c45f93351a4d29449a"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990510_233_105_1
+    issued: 1999-05-10
+    page: 40
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 500
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 22, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 66, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 76, type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Marius Aam, Joachim Torp, Herman Ekeberg, Pål Stadsnes, Henrik Arntsen, Trond Fredriksen, Glenn Hartmann, Arnt Vidar Fiskerstrand, Roy Magne Sunde, Ole Johnny Ødegaard]
+        substitutes:
+          - { player: Rune Dyb, minute: 73, replaced: Frank Mathiesen }
+          - { player: Erik Brekken, minute: 62, replaced: Henrik Arntsen }
+          - { player: Kenneth Ove Sunde, minute: 69, replaced: Roy Magne Sunde }
+      - team: away
+        starters: [Espen Juel, Tom Arild Vanvik, Kenneth Mikkelsen, Øyvind Slåttrem Olsen, Øyvind Albinussen, Fredrik Aakvik, Peder Lesund, Jahn Richard Johnsen, Trygve Wikdahl, Jens Winsnes, Robin Straumbotn]
+        substitutes:
+          - { player: Roald Bjørklund, minute: 75, replaced: Øyvind Slåttrem Olsen }
+          - { player: Lennart Bentsen, minute: 16, replaced: Fredrik Aakvik }
+          - { player: Christian Hoff, minute: 60 }
+    note: Hoff står etter Bentsen i parentesen bak Aakvik og kom trolig inn for Bentsen.
+  - matchId: 1999-05-30-aalesunds-fk-nardo-fk
+    issueId: "7c22a0963ce849012ac0eef692af2e3e"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990531_233_120_1
+    issued: 1999-05-31
+    page: 35
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 360
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 19, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 68, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 75, type: goal, team: home, player: Joachim Torp }
+      - { type: yellow_card, team: away, player: Stig Enlid }
+      - { type: yellow_card, team: away, player: Joakim Øines }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Glenn Hartmann, Trond Fredriksen, Erik Brekken, Ole Johnny Ødegaard, Roy Magne Sunde, Erling Ytterland]
+        substitutes:
+          - { player: Geir Anders Kirkholm, minute: 76, replaced: Christian Busæt }
+          - { player: Kenneth Ove Sunde, minute: 48, replaced: Glenn Hartmann }
+          - { player: Marius Aam, minute: 60, replaced: Ole Johnny Ødegaard }
+      - team: away
+        starters: [Torben Løkås, Tom Håvard Storvik, Terje Kvarme, Roar Stendahl, Hugo Strand, Øyvind Birkeland, Stig Enlid, Frode Lein, Joakim Øines, Martin Solem, Espen Sjøvoll]
+        substitutes:
+          - { player: Trond Haugen, minute: 81, replaced: Hugo Strand }
+          - { player: Kim Postholm, minute: 62, replaced: Joakim Øines }
+          - { player: Kjetil Riise, minute: 84, replaced: Espen Sjøvoll }
+  - matchId: 1999-06-05-orkla-fk-aalesunds-fk
+    issueId: "f3e32e20f36fdb06b00b02fb82eb33e4"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990607_233_126_1
+    issued: 1999-06-07
+    page: 32
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 90
+    referee: Stig-Rune Krokdal
+    refereeClub: Rosenborg
+    events:
+      - { minute: 44, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 61, type: goal, team: home, player: Atle Kevin Angvik }
+      - { type: yellow_card, team: away, player: Erik Brekken }
+      - { type: yellow_card, team: away, player: Joachim Torp }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: home
+        starters: [Geir Olav Garli, Johan Bernhard Andersen, Lars Vattengård, Knut Arne Bakke, Trond Erik Rønning, Per Erik Gjelstad, Arnt Johny Tanem, Roger Fuglås, Kjetil Steen, John Olav Rædergård, Espen Berg]
+        substitutes:
+          - { player: Nils Helge Garli, minute: 52, replaced: Per Erik Gjelstad }
+          - { player: Atle Kevin Angvik, minute: 14, replaced: John Olav Rædergård }
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Glenn Hartmann, Erik Brekken, Trond Fredriksen, Erling Ytterland, Roy Magne Sunde, Ole Johnny Ødegaard]
+        substitutes:
+          - { player: Henrik Arntsen, minute: 68, replaced: Erik Brekken }
+          - { player: Johnny Vattøy, minute: 86, replaced: Ole Johnny Ødegaard }
+    note: Banen står bare som «Idrettsparken» og er ikke ført.
+  - matchId: 1999-06-27-aalesunds-fk-averoykameratene
+    issueId: "be4dde1c69eb7bba790cb4157ca265e7"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990628_233_144_1
+    issued: 1999-06-28
+    page: 32
+    printed: { home: 13, away: 2 }
+    halfTime: { home: 3, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 486
+    referee: Tor Ove Myrseth
+    refereeClub: Hundeidvik
+    events:
+      - { minute: 15, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 17, type: goal, team: away, player: Leif Inge Hoseth }
+      - { minute: 37, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 38, type: goal, team: home, player: Pål Stadsnes }
+      - { minute: 47, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 49, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 50, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 63, type: goal, team: away, player: Kenneth Kvalheim }
+      - { minute: 64, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 66, type: goal, team: home, player: Erik Brekken }
+      - { minute: 70, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 78, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 80, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 82, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 90, type: goal, team: home, player: Roy Magne Sunde }
+      - { type: yellow_card, team: home, player: Marius Aam }
+      - { type: yellow_card, team: away, player: Torkild Røsand }
+      - { minute: 79, type: second_yellow_card, team: away, player: Jøran Sandøy }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Marius Aam, Joachim Torp, Erling Ytterland, Glenn Hartmann, Erik Brekken, Pål Stadsnes, Trond Fredriksen, Ole Johnny Ødegaard, Kenneth Ove Sunde]
+        substitutes:
+          - { player: Henrik Arntsen, minute: 81, replaced: Marius Aam }
+          - { player: Christian Busæt, minute: 81, replaced: Erik Brekken }
+          - { player: Roy Magne Sunde, minute: 80, replaced: Kenneth Ove Sunde }
+      - team: away
+        starters: [Bjørn T. Hoseth, Robert Tidemansen, Chris Totev, Jan Erik Nordseth, Anders Hustad, Malvin Husby, Leif Inge Hoseth, Dan Kronberg, Torkild Røsand, Jøran Sandøy, Kenneth Kvalheim]
+        substitutes:
+          - { player: Martin Ansgard Gustad, minute: 60, replaced: Torkild Røsand }
+    note: >-
+      Målene i 82. og 90. minutt står bare på «Sunde». Roy Magne Sunde hadde kommet inn for
+      Kenneth Sunde i 80., så de er ført på ham. Sandøy fikk rødt kort etter to gule i 79.
+  - matchId: 1999-07-04-aalesunds-fk-kolstad-fotball
+    issueId: "06cd2a9120e34e9ada4e10c34c639acf"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990705_233_150_1
+    issued: 1999-07-05
+    page: 26
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 4, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 649
+    referee: Tor Ove Myrseth
+    refereeClub: Hundeidvik
+    events:
+      - { minute: 8, type: goal, team: home, player: Joachim Torp }
+      - { minute: 34, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 38, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 40, type: penalty_goal, team: home, player: Erling Ytterland }
+      - { minute: 57, type: goal, team: away, player: Tom Frode Wallin }
+      - { minute: 73, type: goal, team: home, player: Ole Johnny Ødegaard }
+      - { minute: 90, stoppage: 1, printedMinute: "91", type: goal, team: home, player: Arnt Vidar Fiskerstrand }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Jon Arild Ibbeland }
+      - { type: yellow_card, team: away, player: Kai Erik Grindskar }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Christian Busæt, Joachim Torp, Herman Ekeberg, Pål Stadsnes, Erik Brekken, Trond Fredriksen, Glenn Hartmann, Ole Johnny Ødegaard, Roy Magne Sunde, Erling Ytterland]
+        substitutes:
+          - { player: Arnt Vidar Fiskerstrand, minute: 65, replaced: Christian Busæt }
+          - { player: Ola Engvik, minute: 78, replaced: Trond Fredriksen }
+          - { player: Kenneth Ove Sunde, minute: 77, replaced: Ole Johnny Ødegaard }
+      - team: away
+        starters: [Kenneth Bårdseng, Thomas Øien, Stian Tømmerdal, Frode Monsvoll, Jon A. Ibbeland, Jørgen Walsøe, Dag Vidar Hafsås, Trond Winge, Kai Erik Grindskar, Vidar Sæther, Tom Frode Wallin]
+        substitutes:
+          - { player: Steffen Sandvær, minute: 52, replaced: Jørgen Walsøe }
+          - { player: Sindre Meling, minute: 86, replaced: Kai Erik Grindskar }
+          - { player: Nils Johan Berg, minute: 46, replaced: Vidar Sæther }
+    note: >-
+      Boksen har ikke dagord, men står i mandagsavisa etter søndagens runde. Siste mål står i
+      91. minutt.
+  - matchId: 1999-07-10-sunndal-aalesunds-fk
+    issueId: "10ef4d7f1b7c4945babbb5ccc1365003"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990712_233_156_1
+    issued: 1999-07-12
+    page: 32
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Sande stadion
+    attendance: 303
+    referee: Svein Ivar Aarskog
+    refereeClub: Vartdal
+    events:
+      - { minute: 12, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 16, type: goal, team: away, player: Ole Johnny Ødegaard }
+      - { minute: 51, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 58, type: goal, team: away, player: Ole Johnny Ødegaard }
+      - { minute: 83, type: goal, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Espen Bolstad }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+    lineups:
+      - team: home
+        starters: [Harald Johnsen, Odd Håkon Bach, Tor Oddvar Torve, Roger Ellevseth, John Solbakk, Ola Furu, Sigbjørn Utne, Geir Olav Birkestøl, Knut Megård, Asbjørn Bonde Bakken, Espen Bolstad]
+        substitutes:
+          - { player: Ronny Andreassen, minute: 67, replaced: Harald Johnsen }
+          - { player: Stian Tangen, minute: 64, replaced: Odd Håkon Bach }
+          - { player: Sigbjørn Svisdal, minute: 64, replaced: Espen Bolstad }
+      - team: away
+        starters: [Frank Mathiesen, Christian Busæt, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Erik Brekken, Trond Fredriksen, Glenn Hartmann, Ole Johnny Ødegaard, Roy Magne Sunde, Erling Ytterland]
+        substitutes:
+          - { player: Rune Dyb, minute: 60, replaced: Frank Mathiesen }
+          - { player: Arnt Vidar Fiskerstrand, minute: 70, replaced: Christian Busæt }
+          - { player: Ola Engvik, minute: 70, replaced: Ole Johnny Ødegaard }
+    note: >-
+      Dommeren står som Svein Ivar Aarskog, som i Sunnmørspostens bokser 12. mai og 10. juli.
+      Tidens Krav har Svein Olav.
+  - matchId: 1999-08-01-ranheim-aalesunds-fk
+    issueId: "6ede776ecbad138b5917ee4003eacab4"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990802_233_174_1
+    issued: 1999-08-02
+    page: 25
+    printed: { home: 1, away: 1 }
+    attendance: 130
+    referee: Jan A. Kleven
+    refereeClub: Fram
+    events:
+      - { minute: 10, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 25, type: goal, team: home, player: Trygve Wikdahl }
+    lineups:
+      - team: home
+        starters: [Espen Juel, Øyvind Albinussen, Tom A. Vanvik, Steinar Lium, Christian Hoff, Trygve Wikdahl, Jan R. Johnsen, Håvard Moen, Fredrik Aakvik, Robin Straumbotn, Christian Sæterhaug]
+        substitutes:
+          - { player: Lars E. Flo, minute: 87, replaced: Fredrik Aakvik }
+          - { player: Lennart Berntsen, minute: 74, replaced: Christian Sæterhaug }
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Kenneth Ove Sunde, Erik Brekken, Glenn Hartmann, Arnt Vidar Fiskerstrand, Roy Magne Sunde, Erling Ytterland]
+        substitutes:
+          - { player: Ola Engvik, minute: 60, replaced: Kenneth Ove Sunde }
+          - { player: Henrik Arntsen, minute: 72, replaced: Erik Brekken }
+    note: >-
+      Banen står som «Ranheim Idrettspark» og er ikke ført. Boksen har ingen pause. Stadsnes
+      står som «Pål Skidsnes».
+  - matchId: 1999-08-29-nardo-fk-aalesunds-fk
+    issueId: "e50ac443853eaffcc15bbafc14f0ace1"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990830_233_198_1
+    issued: 1999-08-30
+    page: 32
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 50
+    referee: Olaus Nyeng
+    refereeClub: Mosvik
+    events:
+      - { minute: 4, type: goal, team: home, player: Øyvind Burkeland }
+      - { minute: 73, type: goal, team: away, player: Joachim Torp }
+      - { type: yellow_card, team: home, player: Terje Kvarme }
+      - { type: yellow_card, team: home, player: Magnus Ressem }
+      - { type: yellow_card, team: away, player: Herman Ekeberg }
+    lineups:
+      - team: home
+        starters: [Torben Løkås, Vegard Olsen, Terje Kvarme, Roar Stendahl, Håvard Ranum, Joakim Øines, Stig Enlid, Frode Lein, Øyvind Burkeland, Geir Holthe, Magnus Ressem]
+        substitutes:
+          - { player: Rune Dahl, minute: 68, replaced: Joakim Øines }
+          - { player: Kim Postholm, minute: 45, replaced: Geir Holthe }
+          - { player: Espen Sjøvold, minute: 80, replaced: Magnus Ressem }
+      - team: away
+        starters: [Rune Dyb, Marius Aam, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Erik Brekken, Trond Fredriksen, Arnt Vidar Fiskerstrand, Erling Ytterland, Roy Magne Sunde, Ole Johnny Ødegaard]
+        substitutes:
+          - { player: Christian Busæt, minute: 34, replaced: Pål Stadsnes }
+          - { player: Kenneth Ove Sunde, minute: 55, replaced: Erik Brekken }
+          - { player: Ola Engvik, minute: 34, replaced: Ole Johnny Ødegaard }
+    note: Banen står som «Rosenborgbanen» og er ikke ført.
+  - matchId: 1999-09-04-aalesunds-fk-orkla-fk
+    issueId: "9634d09f1a54bcf687c0dde92e4a2f1b"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990906_233_204_1
+    issued: 1999-09-06
+    page: 34
+    printed: { home: 5, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 200
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 1, type: goal, team: home, player: Glenn Hartmann }
+      - { minute: 30, type: goal, team: away, player: Arnt Johny Tanem }
+      - { minute: 33, type: goal, team: home, player: Geir Televik }
+      - { minute: 62, type: goal, team: home, player: Joachim Torp }
+      - { minute: 70, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 72, type: goal, team: home, player: Ole Johnny Ødegaard }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Marius Aam, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Erling Ytterland, Glenn Hartmann, Trond Fredriksen, Arnt Vidar Fiskerstrand, Roy Magne Sunde, Geir Televik]
+        substitutes:
+          - { player: Ole Johnny Ødegaard, minute: 70, replaced: Glenn Hartmann }
+          - { player: Erik Brekken, minute: 46, replaced: Trond Fredriksen }
+      - team: away
+        starters: [Geir Olav Garli, Knut Arne Bakke, Yngve Belsvik, Trond Erik Rønning, Erik Høeg, Roger Fuglås, Arnt J. Tanem, Per Erik Gjelstad, Espen Berg, Ketil Steen, Atle Kevin Angvik]
+        substitutes:
+          - { player: Johan Andersen, minute: 75, replaced: Arnt J. Tanem }
+          - { player: Eivind Landrø, minute: 39, replaced: Espen Berg }
+    note: Pausen er ikke lest av. Boksen har 200 tilskuere og ingen gule kort.
+  - matchId: 1999-09-26-averoykameratene-aalesunds-fk
+    issueId: "71b0894eaf597b57bdf8cee063b9106e"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_19990927_233_222_1
+    issued: 1999-09-27
+    page: 30
+    printed: { home: 0, away: 5 }
+    attendance: 85
+    referee: Ole Bjørn Moen
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 26, type: goal, team: away, player: Ole Johnny Ødegaard }
+      - { minute: 49, type: goal, team: away, player: Erik Brekken }
+      - { minute: 71, type: goal, team: away, player: Arnt Vidar Fiskerstrand }
+      - { minute: 80, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 90, type: goal, team: away, player: Geir Televik }
+      - { type: yellow_card, team: home, player: Cristopher Totev }
+      - { type: yellow_card, team: home, player: Jøran Sandøy }
+    lineups:
+      - team: home
+        starters: [Bjørn Tore Hoset, Robert Tidemandsen, Jan Eirik Nordseth, Jan Erik Øksenvåg, Chris Totev, Martin Ansgar Gurstad, Vidar Vassgård, Anders Hustad, Jøran Sandøy, Stig Arne Husby, Kenneth Kvalheim]
+        substitutes:
+          - { player: Kjetil Sundsøy, minute: 65, replaced: Martin Ansgar Gurstad }
+          - { player: Yngve Brevik, minute: 78, replaced: Jøran Sandøy }
+          - { player: Eirik Sivertsen, minute: 65, replaced: Stig Arne Husby }
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Herman Ekeberg, Joachim Torp, Pål Stadsnes, Erik Brekken, Erling Ytterland, Glenn Hartmann, Arnt Vidar Fiskerstrand, Geir Televik, Ole Johnny Ødegaard]
+        substitutes:
+          - { player: Marius Aam, minute: 46, replaced: Joachim Torp }
+          - { player: Trond Fredriksen, minute: 76, replaced: Erik Brekken }
+          - { player: Henrik Arntsen, minute: 75, replaced: Arnt Vidar Fiskerstrand }
+    note: >-
+      Banen står som «Bruhagen stadion» og er ikke ført. Pausen er ikke lest av. Målminuttene
+      skiller seg fra både Sunnmørsposten og Tidens Krav.
+  - matchId: 2000-06-10-sunndal-aalesunds-fk
+    issueId: "125aca175e9097aa761b8b97fb43925e"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000613_233_128_1
+    issued: 2000-06-13
+    page: 44
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 4 }
+    venue: Sande stadion
+    attendance: 87
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 10, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 36, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 37, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 42, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 54, type: goal, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Sigbjørn Svisdal }
+      - { type: yellow_card, team: home, player: Knut Megård }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Marius Aam, Amund Skiri, Arnt Vidar Fiskerstrand, Øyvind Gjerde, Herman Ekeberg, Johnny Vattøy, Trond Fredriksen, Ola Engvik, Roy Magne Sunde, Erling Ytterland]
+        substitutes:
+          - { player: Joachim Torp, minute: 63, replaced: Herman Ekeberg }
+          - { player: Ole Johnny Ødegaard, minute: 75, replaced: Trond Fredriksen }
+          - { player: Tom Gøran Jønsson, minute: 81, replaced: Roy Magne Sunde }
+    note: >-
+      Utgaven er fra tirsdag etter 2. pinsedag. Sunndals lag føres ikke: Asbjørn Bonde Bakken
+      står både fra start og som innbytter.
+  - matchId: 2000-08-19-orkla-fk-aalesunds-fk
+    issueId: "610a8a34f1143421c006bee366e42950"
+    urn: URN:NBN:no-nb_digavis_adresseavisen_null_null_20000821_233_187_1
+    issued: 2000-08-21
+    page: 39
+    printed: { home: 1, away: 12 }
+    halfTime: { home: 1, away: 4 }
+    attendance: 80
+    referee: Jan Arild Kleven
+    refereeClub: Fram/Skatval
+    events:
+      - { minute: 9, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 13, type: goal, team: away, player: Øyvind Gjerde }
+      - { minute: 19, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 34, type: goal, team: home, player: Ståle Thoresen }
+      - { minute: 44, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 51, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 53, type: goal, team: away, player: Amund Skiri }
+      - { minute: 56, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 59, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 67, type: goal, team: away, player: Trond Fredriksen }
+      - { minute: 80, type: goal, team: away, player: Nils Ottar Sandø }
+      - { minute: 83, type: goal, team: away, player: Ole Johnny Ødegaard }
+      - { minute: 90, type: goal, team: away, player: Nils Ottar Sandø }
+    lineups:
+      - team: home
+        starters: [Geir Olav Garli, Erik Høeg, Per Erik Gjelstad, Roger Fuglås, Trond Erik Rønning, Morten Knutsen, Arnt Johny Tanem, Atle Kevin Angvik, Jomar Høiseth, Espen Berg, Ståle Thoresen]
+        substitutes:
+          - { player: Jan Erik Kvingedal, minute: 46, replaced: Trond Erik Rønning }
+          - { player: Håvard Lorås, minute: 70, replaced: Morten Knutsen }
+      - team: away
+        starters: [Frank Mathiesen, Herman Ekeberg, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Arnt Vidar Fiskerstrand, Paulo dos Santos, Trond Fredriksen, Glenn Hartmann, Nils Ottar Sandø, Erling Ytterland]
+        substitutes:
+          - { player: Marius Aam, minute: 77, replaced: Arnt Vidar Fiskerstrand }
+          - { player: Ole Johnny Ødegaard, minute: 62, replaced: Paulo dos Santos }
+          - { player: Roy Magne Sunde, minute: 74, replaced: Erling Ytterland }
+    note: Banen står som «Idrettsparken Orkanger». Boksen har ingen gule kort.

@@ -36,10 +36,10 @@ totals:
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
-  lineups: 1219
-  goalscorers: 1776
+  lineups: 1233
+  goalscorers: 1777
   arenas: 1754
-  attendances: 1333
+  attendances: 1335
   referees: 1749
   halfTimeScores: 2047
   conflictCandidates: 13
@@ -3197,10 +3197,10 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 1
-    goalscorers: 24
+    lineups: 13
+    goalscorers: 25
     arenas: 15
-    attendances: 20
+    attendances: 22
     referees: 25
     halfTimeScores: 23
     conflictCandidates: 0
@@ -3237,7 +3237,7 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 9
+    lineups: 11
     goalscorers: 22
     arenas: 22
     attendances: 21
@@ -4378,8 +4378,8 @@ queue:
   - 1948-05-23-aalesunds-fk-lyn
   - 1948-06-13-traeff-aalesunds-fk
   - 1948-08-22-kfk-aalesunds-fk
-  - 1948-09-12-clausenengen-aalesunds-fk
   - 1948-09-12-aalesunds-fk-rollon
+  - 1948-09-12-clausenengen-aalesunds-fk
   - 1948-10-17-orsta-aalesunds-fk
   - 1949-05-29-kfk-aalesunds-fk
   - 1949-09-18-aalesunds-fk-clausenengen
@@ -10322,30 +10322,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1948-09-12-clausenengen-aalesunds-fk
-    date: 1948-09-12
-    season: 1949
-    opponent: Clausenengen
-    opponentClubId: clausenengen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: true
-    arena: true
-    attendance: true
-    referee: true
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1948-09-12-aalesunds-fk-rollon
     date: 1948-09-12
     season: 1948
@@ -10387,6 +10363,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1948-09-12-clausenengen-aalesunds-fk
+    date: 1948-09-12
+    season: 1949
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1948-10-03-molde-fk-aalesunds-fk
     date: 1948-10-03
     season: 1948
@@ -28206,30 +28206,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1965-06-14, side 2, bekrefter Aalesunds FK–Clausenengen 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
-  - matchId: 1965-06-20-andalsnes-aalesunds-fk
-    date: 1965-06-20
-    season: 1965
-    opponent: Åndalsnes
-    opponentClubId: andalsnes
-    competition: andredivisjon
-    homeAway: away
-    score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: true
-    arena: false
-    attendance: false
-    referee: true
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1965-06-20-aalesunds-fk-herd
     date: 1965-06-20
     season: 1965
@@ -28281,6 +28257,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1965-06-20-andalsnes-aalesunds-fk
+    date: 1965-06-20
+    season: 1965
+    opponent: Åndalsnes
+    opponentClubId: andalsnes
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1965-06-27-aalesunds-fk-herd
     date: 1965-06-27
     season: 1965
@@ -66360,10 +66360,10 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: false
-    attendance: false
+    attendance: true
     referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
@@ -66412,8 +66412,8 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
-    goalscorers: false
+    lineup: true
+    goalscorers: true
     arena: true
     attendance: true
     referee: true
@@ -66513,7 +66513,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -66727,7 +66727,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -66781,10 +66781,10 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: false
-    attendance: false
+    attendance: true
     referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
@@ -66887,7 +66887,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -66941,7 +66941,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -67049,7 +67049,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -67100,7 +67100,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: false
     attendance: true
@@ -67311,7 +67311,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: false
     attendance: true
@@ -67364,7 +67364,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -67522,7 +67522,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: false
     attendance: true
@@ -68153,7 +68153,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -68584,7 +68584,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true

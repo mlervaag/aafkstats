@@ -125,7 +125,7 @@ describe("Avisartikler i webarkivet", () => {
     // referater til i Sunnmørsposten og Sunnmøre Arbeideravis, men hadde artikler fra før.
     // Privatkampen mot Valder i august 1963 og de to mot Langevåg sommeren 1964 kom til med
     // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis.
-    expect(articles).toHaveLength(2022);
+    expect(articles).toHaveLength(2036);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1556);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene

@@ -57,12 +57,32 @@ lineups:
       - Kjetil Sørvik
       - Eirik Sivertsen
       - Ingve Brevik
+  away:
+    starters:
+      - Frank Mathiesen
+      - Amund Skiri
+      - Herman Ekeberg
+      - Joachim Torp
+      - Pål Stadsnes
+      - Erik Brekken
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Geir Televik
+      - Ole Johnny Ødegaard
+    subs:
+      - Marius Aam
+      - Trond Fredriksen
+      - Henrik Arntsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/dae84b67958e42bfa0e9ee170df50563?page=17
     date: 1999-09-27
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/659bd99179fd8a3f910431c8f70be976?page=18
+    date: 1999-09-27
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/71b0894eaf597b57bdf8cee063b9106e?page=29
     date: 1999-09-27
 providers:
   - providerId: fotball-no
@@ -96,9 +116,28 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-09-27, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/71b0894eaf597b57bdf8cee063b9106e?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-09-27, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 86
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/659bd99179fd8a3f910431c8f70be976?page=18
+      - value: 85
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/71b0894eaf597b57bdf8cee063b9106e?page=29"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "15120206132"
