@@ -99,8 +99,9 @@ describe("Avisartikler i webarkivet", () => {
     // Sunnmørsposten 1973 lenket åtte, og bortetapet mot Skarbøvik fikk sin første artikkel.
     // Treningskampen mot Aksla i april 1964 kom til med referatet i Sunnmørsposten.
     // Sunnmørsposten 1974 lenket elleve referater til seriekamper som hadde en artikkel fra før.
-    expect(articles).toHaveLength(1950);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1524);
+    // Sunnmørsposten 1975 lenket ni, og hjemmekampen mot Lyn og bortekampen mot Vard fikk sin første.
+    expect(articles).toHaveLength(1959);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1526);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

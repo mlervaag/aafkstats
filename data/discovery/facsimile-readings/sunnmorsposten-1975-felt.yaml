@@ -1,0 +1,204 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1975.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller tomme felt i elleve kamper som allerede står i arkivet, og som ikke er lest
+# i dateringsfila sunnmorsposten-1975.yaml.
+#
+# Der målene sto i arkivet fra før, står de her uten navn og holdes tilbake. Der avisa ikke gir
+# minuttet for hvert mål, føres ingen mål for kampen. Omtrentlige tilskuertall («om lag»)
+# står i lesingen, og spenn («600—700») føres ikke.
+#
+# Hjemmekampen mot Frigg står i arkivet som 12. juni, men referatet i utgaven 4. juni sier at
+# kampen ble spilt dagen før. Den er ikke lest her før datoen er avklart.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1975-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1975-04-27-bryne-aalesunds-fk
+    issueId: "08359e53bbf8dc83521fa5c7aceaf4fa"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750428_93_97_1
+    issued: 1975-04-28
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 800
+    referee: Sigurd Gundersen
+    refereeClub: Donn
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før. Avisa har Geir Herrem etter to minutter av 2. omgang, Asgeir
+      Kleppa i det tiende og Helge Nøstdal ti minutter før slutt.
+    note: >-
+      Banen er ikke navngitt. Bjørn Hatlø fikk kampens eneste gule kort, uten minutt.
+  - matchId: 1975-05-01-aalesunds-fk-lyn
+    issueId: "4977d80dc21d1aa72d2f562cfd8aa040"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750502_93_100_1
+    issued: 1975-05-02
+    page: 7
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1400
+    referee: Karl Gundersen
+    events:
+      - { minute: 35, printedMinute: "etter 35 min.", type: goal, team: home, player: Hatlø }
+      - { minute: 40, printedMinute: "5 min. seinere", type: goal, team: away, player: Dybwad Olsen }
+      - { minute: 75, printedMinute: "etter halvtimen", type: goal, team: away, player: Tom André Pedersen }
+      - { minute: 88, printedMinute: "et par minutter før slutt", type: goal, team: home, player: Svein Saure }
+    note: >-
+      Avisa skriver «1300—1400» i teksten og «om lag 1400» under bildet. Pedersens mål kom etter
+      halvtimen av 2. omgang. Referatet gir bare etternavnet til Hatlø og Dybwad Olsen.
+  - matchId: 1975-05-08-steinkjer-aalesunds-fk
+    issueId: "59afb070ebc147db97a8c2bfa6b9e387"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750509_93_105_1
+    issued: 1975-05-09
+    page: 8
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Guldbergaunet stadion
+    events:
+      - { type: goal, team: home }
+      - { type: penalty_goal, team: home }
+      - { type: own_goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før. Avisa har straffesparket tre minutter etter det første målet
+      og selvmålet i de siste sekundene av 1. omgang.
+    note: >-
+      Avisa staver banen «Guldbegaunet». Referatet nevner verken dommer eller tilskuertall.
+  - matchId: 1975-05-25-varegg-fotball-men-aalesunds-fk
+    issueId: "00a997054ed87c1a340fb41bb0baea86"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750526_93_117_1
+    issued: 1975-05-26
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { type: penalty_goal, team: home }
+      - { type: penalty_goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før. Avisa sier at Varegg tok ledelsen på straffe to minutter før
+      pause, der arkivet har 40. minutt.
+  - matchId: 1975-05-29-traeff-aalesunds-fk
+    issueId: "0b911b2a223d8848f72e06df3f60df6d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750529_93_120_1
+    issued: 1975-05-29
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Molde idrettspark
+    events:
+      - { minute: 20, printedMinute: "etter 20 min.", type: goal, team: away, player: Bjørn Hatlø }
+    note: >-
+      Avisa skriver «Molde stadion», den gamle banen. Referatet står i utgaven torsdag 29. mai, så
+      kampen kan ha vært spilt kvelden før. Datoen er ikke endret. Dommer og tilskuere er ikke nevnt.
+  - matchId: 1975-06-11-eid-il-aalesunds-fk
+    issueId: "0b5e2ab245509c572d2009ded2071116"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750612_93_132_1
+    issued: 1975-06-12
+    page: 6
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Eid stadion
+    attendanceApprox: 1500
+    events:
+      - { minute: 10, printedMinute: "etter 10 min.", type: goal, team: away, player: Kallen Johannessen }
+      - { minute: 50, printedMinute: "fem minutt seinare", type: goal, team: away, player: Jan Ove Klausen }
+      - { type: goal, team: away, player: Helge Nøstdal }
+    note: >-
+      Avisa skriver «eit og eit halvt tusen» tilskodarar. Nøstdal scoret da 2. omgang var «vel
+      halvspela», uten minutt, så målene føres ikke. Dommeren er ikke nevnt ved navn.
+  - matchId: 1975-06-29-vard-haugesund-aalesunds-fk
+    issueId: "8999c481bc6eae2bff197be21663109a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750630_93_147_1
+    issued: 1975-06-30
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Haugesund Stadion
+    attendance: 2700
+    referee: Sigurd Gundersen
+    refereeClub: Donn
+    events: []
+    note: >-
+      Avisa sier at kampen ble spilt lørdag, altså 28. juni. Arkivet har 29. juni fra terminlisten,
+      og datoen er ikke endret her.
+  - matchId: 1975-08-03-aalesunds-fk-bryne
+    issueId: "4c2c14f848647221339695f5fbe0696a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750804_93_177_1
+    issued: 1975-08-04
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 700
+    referee: Rolf Klausen
+    refereeClub: Åsane
+    events:
+      - { type: own_goal, team: away }
+    eventsWithheld: >-
+      Målet sto i arkivet fra før. Avisa sier at Gabriel Høylands innlegg etter 18 minutter gikk i
+      støvelen på en ÅFK-forsvarer og i mål.
+  - matchId: 1975-08-17-start-aalesunds-fk
+    issueId: "c11c2e4168731cd68985f77c4ad2c19a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750818_93_189_1
+    issued: 1975-08-18
+    page: 6
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 4800
+    referee: Kåre Sirevåg
+    refereeClub: Viking
+    events:
+      - { minute: 29, printedMinute: "etter snaue halvtimen", type: goal, team: home, player: Helge Skuseth }
+      - { type: goal, team: away, player: Bjarte Steinsbu }
+      - { type: goal, team: home, player: Svein Mathisen }
+      - { minute: 60, printedMinute: "Da var det gått en time", type: penalty_goal, team: home, player: Odd Frivold }
+    note: >-
+      Steinsbu utlignet like etter, og Mathisen satte inn et direkte frispark like før straffen.
+      Uten minutt på de to føres ingen mål. Banen i Kristiansand er ikke navngitt.
+  - matchId: 1975-08-30-hodd-aalesunds-fk
+    issueId: "c9308ec83063389868015f3789caa11d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750901_93_201_1
+    issued: 1975-09-01
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 1500
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «om lag 1500» tilskuere på Høddvoll. Dommeren er ikke nevnt.
+  - matchId: 1975-09-07-aalesunds-fk-varegg-fotball-men
+    issueId: "67009964f897536734193dac6e7405c9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19750908_93_207_1
+    issued: 1975-09-08
+    page: 7
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    referee: Thorbjørn Aas
+    refereeClub: Brage
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «6—700» tilskuere, et spenn. Kallen Johannessen fikk sitt tredje gule kort,
+      uten minutt.

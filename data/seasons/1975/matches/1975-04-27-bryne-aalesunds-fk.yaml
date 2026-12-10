@@ -15,6 +15,8 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
+attendance: 800
+referee: Sigurd Gundersen
 events:
   - minute: 47
     type: goal
@@ -34,6 +36,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/6876a2eca7936904bca7ba691a37f01a?page=6
     date: 1975-04-28
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/08359e53bbf8dc83521fa5c7aceaf4fa?page=5
+    date: 1975-04-28
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/08359e53bbf8dc83521fa5c7aceaf4fa?page=0
@@ -49,6 +54,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1975-04-28, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/08359e53bbf8dc83521fa5c7aceaf4fa?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1975-04-28, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"

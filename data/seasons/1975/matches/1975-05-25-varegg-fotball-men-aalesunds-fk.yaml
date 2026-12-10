@@ -17,6 +17,7 @@ away:
 venueId: krohnsminde
 neutralVenue: false
 attendance: 1800
+referee: Kåre Lindboe
 events:
   - minute: 40
     type: penalty_goal
@@ -29,6 +30,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/121b186029936c81e0ff9477161ce791?page=5
+    date: 1975-05-26
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/00a997054ed87c1a340fb41bb0baea86?page=5
     date: 1975-05-26
 providers:
   - providerId: nasjonalbiblioteket
@@ -52,6 +56,13 @@ providers:
       - attendance
       - events
     note: Lest i faksimile av Tidens Krav 1975-05-26, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00a997054ed87c1a340fb41bb0baea86?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1975-05-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
