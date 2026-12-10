@@ -1336,6 +1336,17 @@ faktaboksen og AaFKs lag i spillerbørsen, med startelleveren først. Karakteren
 - Tornado Måløy–AaFK 2011: boksen setter både Robert Sandnes (46.) og Michael Barrantes
   (54.) i parentes etter Skiri; Barrantes er ført inn for Sandnes.
 
+### 2011: Europa, NM-semifinalen og treningskamper
+
+Lest 10. desember 2026 (`sunnmorsposten-2011-europa-nm-trening.yaml`): AaFKs lag i de fire
+Europaliga-kampene mot Ferencváros og Elfsborg, med Elfsborgs lag i hjemmekampen, og i fem
+treningskamper januar–mars 2011. Tilskuere og dommer der arkivet manglet dem.
+
+- AaFK–Start, NM-semifinalen 22.9.2011: begge startellevere står i lesingen, men arkivet har
+  troppene som laguttak, så de er ikke ført inn. Det trenger en rettelse med unntak.
+- Treningskampene 2016–2026: faktaboksene i Sunnmørsposten har ikke laguttak (sjekket 2016 og
+  2017). NM 2023–2025 har ingen faktaboks.
+
 ### NM 2012–2018
 
 Lest 10. desember 2026 (`sunnmorsposten-nm-2012-2018.yaml`): AaFKs lag i tolv NM-kamper fra

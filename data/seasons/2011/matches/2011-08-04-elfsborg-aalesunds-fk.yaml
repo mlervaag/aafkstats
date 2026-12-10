@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: boras-arena
 neutralVenue: false
+attendance: 2685
 referee: Radek Matějek
 events:
   - minute: 49
@@ -28,7 +29,29 @@ events:
     type: goal
     team: home
     player: Martin Ericsson
-externalReports: []
+lineups:
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Demar Phillips
+      - Fredrik Carlsen
+      - Jason Morrison
+      - Fredrik Ulvestad
+      - Magnus Sylling Olsen
+      - Lars Fuhre
+      - Sander Post
+    subs:
+      - Peter Orry Larsen
+      - Didrik Fløtre
+      - Robert Sandnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/59de2e616a059272e2d3df9909db3126?page=29
+    date: 2011-08-05
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/elfsborg-vs-aalesund/28925j#1064492
@@ -54,6 +77,14 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/59de2e616a059272e2d3df9909db3126?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-08-05, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

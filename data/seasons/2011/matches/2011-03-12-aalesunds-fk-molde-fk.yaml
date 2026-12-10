@@ -15,7 +15,9 @@ away:
   clubId: molde-fk
   score: 2
   halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
+referee: Per Ivar Staberg
 events:
   - minute: 2
     type: goal
@@ -33,7 +35,31 @@ events:
     type: goal
     team: away
     player: Pape Pate Diouf
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Michael Barrantes
+      - Fredrik Carlsen
+      - Kjell Rune Sellin
+      - Christian Myklebust
+      - Lars Fuhre
+    subs:
+      - Jonatan Tollås Nation
+      - Amund Skiri
+      - Fredrik Ulvestad
+      - Jason Morrison
+      - Pablo Herrera
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/da4c52c7a4cfb817e489a7bd887d9cf4?page=31
+    date: 2011-03-14
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-molde/2rxkt2#957880
@@ -51,6 +77,15 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/da4c52c7a4cfb817e489a7bd887d9cf4?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-03-14, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
