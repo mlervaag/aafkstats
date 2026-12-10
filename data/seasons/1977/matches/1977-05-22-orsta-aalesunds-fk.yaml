@@ -1,0 +1,54 @@
+id: 1977-05-22-orsta-aalesunds-fk
+date: 1977-05-22
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1977
+  stage: regular_season
+home:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events:
+  - minute: 74
+    type: goal
+    team: home
+    player: John Kåre Stornes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d6cc791b2a12f9008092d30a5050bed3?page=7
+    date: 1977-05-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d6cc791b2a12f9008092d30a5050bed3?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 23.5.1977 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir Ørsta–ÅFK 1–0 på Ørsta stadion «i går», søndag 22. mai, som oversikten over neste runde i utgaven 16.5.1977 s. 8 også fører. Medlemsbladet 1977 nr. 3–4 s. 11 fører Ørsta borte 0–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d6cc791b2a12f9008092d30a5050bed3?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-05-23, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

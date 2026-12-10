@@ -1,0 +1,58 @@
+id: 1977-06-03-aalesunds-fk-herd
+date: 1977-06-03
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1977
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 2
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+events:
+  - type: goal
+    team: away
+    player: Thor Hestholm
+  - type: goal
+    team: away
+    player: Laffen Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/49ba6c9610611ba85f9091b4fbd7dfba?page=6
+    date: 1977-06-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/49ba6c9610611ba85f9091b4fbd7dfba?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 4.6.1977 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Herd 0–2 på Kråmyra, og utgaven fredag 3.6.1977 s. 7 sier at kampen spilles «på Kråmyra i kveld». Medlemsbladet 1977 nr. 3–4 s. 11 fører AaFK–Herd 0–2. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/49ba6c9610611ba85f9091b4fbd7dfba?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-06-04, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

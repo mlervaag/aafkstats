@@ -27,6 +27,28 @@ events:
     type: goal
     team: away
     player: Magnus Sylling Olsen
+lineups:
+  away:
+    starters:
+      - Jonas Sandqvist
+      - Amund Skiri
+      - Edvard Skagestad
+      - Ville Jalasto
+      - Jonathan Parr
+      - Daniel Arnefjord
+      - Magnus Sylling Olsen
+      - Peter Orry Larsen
+      - Demar Phillips
+      - Michael Barrantes
+      - Solomon Okoronkwo
+    subs:
+      - Robert Sandnes
+      - Fredrik Ulvestad
+      - Sten Michael Grytebust
+      - Christian Myklebust
+      - Lars Fuhre
+      - Kjell Rune Sellin
+      - Didrik Fløtre
 externalReports: []
 providers:
   - providerId: fotmob
@@ -52,6 +74,12 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/322443
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+    note: AaFKs startende elleve og benk er lest fra laguttaket på kampsiden og koblet til fulle navn fra AaFKs laguttak i 2011. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Dommeren på siden stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

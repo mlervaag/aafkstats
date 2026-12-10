@@ -19,6 +19,7 @@ away:
 venueId: b-g-banen
 neutralVenue: false
 referee: Herman Holthe
+attendance: 947
 events:
   - minute: 26
     type: yellow_card
@@ -185,6 +186,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-egersunds-ik-aalesunds-fk/preview/3602953
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato, resultat og dommer på kampsiden stemmer med arkivet.
 sources: []
 confidence: probable
 conflicts: []

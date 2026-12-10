@@ -19,8 +19,43 @@ venueId: kramyra-stadion
 neutralVenue: false
 attendance: 590
 referee: Stig Gule
-events: []
+events:
+  - minute: 20
+    type: penalty_goal
+    team: away
+    player: Sigbjørn Utne
+  - minute: 46
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Erik Brekken
+  - minute: 46
+    type: substitution
+    team: home
+    player: Glenn Hartmann
+    playerOff: Ole Johnny Ødegaard
+  - minute: 72
+    type: goal
+    team: home
+    player: Roy Magne Sunde
 lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Herman Ekeberg
+      - Amund Skiri
+      - Joachim Torp
+      - Arnt Vidar Fiskerstrand
+      - Erik Brekken
+      - Trond Fredriksen
+      - Ole Johnny Ødegaard
+      - Roy Magne Sunde
+      - Pål Stadsnes
+    subs:
+      - Erling Ytterland
+      - Kenneth Ove Sunde
+      - Glenn Hartmann
   away:
     starters:
       - Harald Johnsen
@@ -45,6 +80,9 @@ externalReports:
     date: 1999-05-03
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a42bb829256e2dcd2cdba7e5b3a50c5f?page=20
+    date: 1999-05-03
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/ffe227940494aaa72fa3b1fd8d05c990?page=37
     date: 1999-05-03
 providers:
   - providerId: fotball-no
@@ -83,6 +121,14 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-05-03, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ffe227940494aaa72fa3b1fd8d05c990?page=37
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-05-03, side 38, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990503-a42bb829256e2dcd2cdba7e5b3a50c5f
     page: "23"
