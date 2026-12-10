@@ -81,9 +81,10 @@ describe("Avisartikler i webarkivet", () => {
     // referatet i Sunnmørsposten, og Rollon-kampen også med referatet i Sunnmøre Arbeideravis. Fire
     // til fra juni og juli 1961 kom til med referatet i Sunnmørsposten, og to fra oktober 1961.
     // Sunnmørsposten 1948–1954, lest med innlogget tilgang, lenket 44 referater til, og fem kamper
-    // fikk sin første artikkel.
-    expect(articles).toHaveLength(1794);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1431);
+    // fikk sin første artikkel. De tre kampene fra kretsens vårcup i april 1958 kom til med
+    // referatet i Sunnmørsposten.
+    expect(articles).toHaveLength(1797);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1434);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

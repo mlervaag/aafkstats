@@ -1,0 +1,81 @@
+id: 1958-04-17-aalesunds-fk-rollon
+date: 1958-04-17
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1958
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: true
+events:
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/df1cd583aba2a44dcd94070ccd83bed2?page=1
+    date: 1958-04-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e852cda6d5235db8b690321365e9ec00?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten torsdag 17.4.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for Åpnings-cupen setter opp semifinalene ÅFK–Rollon og Herd–Skarbøvik «i kveld kl. 18 på Nørve». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df1cd583aba2a44dcd94070ccd83bed2?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 18.4.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra semifinalene i kretsens vårcup gir ÅFK–Rollon 2–0, men har ikke noe dagord. Dagen er fra annonsen torsdag 17.4. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df1cd583aba2a44dcd94070ccd83bed2?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-04-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Rollon 2—0» under Vår-cupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1958
+    page: "6"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Rollon 2–0 i Åpningscupen 1958.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

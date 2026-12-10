@@ -80,7 +80,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // linjene for høsten 1956 mot Rollon og Hødd, og for 1957 mot Molde, KFK, Langevåg (to)
     // og Spjelkavik, samt 1958-linjene som er koblet til kamper lest i Sunnmørsposten.
     // Sju andre rader fra høsten 1956 er koblet til kamper lest i Tidens Krav.
-    // KFK- og Langevåg-radene fra våren 1957 i årets medlemsblad er også koblet.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(61);
+    // KFK- og Langevåg-radene fra våren 1957 i årets medlemsblad er også koblet. Det samme er to
+    // rader fra kretsens vårcup i april 1958.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(59);
   }, 120_000);
 });
