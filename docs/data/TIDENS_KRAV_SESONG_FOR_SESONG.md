@@ -396,22 +396,22 @@ Nasjonalbiblioteket.
 
 | Dato | Kamp | Resultat | Dagordet | Utgave og side | PR |
 |---|---|---|---|---|---|
-| 1952-06-01 | AaFK–Molde | 0–1 | «søndag» | SMP tirsdag 3.6.1952 s. 2 | #PRNR |
-| 1952-08-03 | AaFK–Træff | 4–0 | «i går» | SMP 4.8.1952 s. 2 | #PRNR |
-| 1952-08-24 | AaFK–Ørsta | 6–2 | «i går» | SMP 25.8.1952 s. 2 | #PRNR |
-| 1952-08-31 | Langevåg–AaFK | 3–3 | «i går» | SMP 1.9.1952 s. 3 | #PRNR |
-| 1952-09-07 | Molde–AaFK | 3–0 | «i går» | SMP 8.9.1952 s. 2 | #PRNR |
-| 1952-09-21 | Hødd–AaFK | 2–3 | «i går» | SMP 22.9.1952 s. 2 | #PRNR |
-| 1952-09-28 | AaFK–Hødd | 4–1 | «i går» | SMP 29.9.1952 s. 3 | #PRNR |
-| 1953-05-25 | AaFK–Langevåg | 2–2 | «annen pinsedags kveld» | SMP tirsdag 26.5.1953 s. 2 | #PRNR |
-| 1953-08-30 | Rollon–AaFK | 0–2 | «i går» | SMP 31.8.1953 s. 2 | #PRNR |
-| 1953-09-20 | Langevåg–AaFK | 2–2 | «i går» | SMP 21.9.1953 s. 2 | #PRNR |
-| 1953-09-27 | AaFK–Ørsta | 3–1 | «i går» | SMP 28.9.1953 s. 2 | #PRNR |
-| 1953-10-04 | Ørsta–AaFK | 1–5 | «i går» | SMP 5.10.1953 s. 2 | #PRNR |
-| 1953-10-11 | Halsa–AaFK | 0–3 | «i går» | SMP 12.10.1953 s. 2 | #PRNR |
-| 1954-05-30 | AaFK–Langevåg | 0–1 | «i går» | Sunnmøre Arbeideravis 31.5.1954 s. 4; referatet SMP 31.5.1954 s. 2 | #PRNR |
-| 1954-08-11 | AaFK–Rollon | 5–3 | «i går» | SMP torsdag 12.8.1954 s. 3 | #PRNR |
-| 1954-10-10 | AaFK–Hødd | 2–1 | «i går» | SMP 11.10.1954 s. 2 | #PRNR |
+| 1952-06-01 | AaFK–Molde | 0–1 | «søndag» | SMP tirsdag 3.6.1952 s. 2 | #444 |
+| 1952-08-03 | AaFK–Træff | 4–0 | «i går» | SMP 4.8.1952 s. 2 | #444 |
+| 1952-08-24 | AaFK–Ørsta | 6–2 | «i går» | SMP 25.8.1952 s. 2 | #444 |
+| 1952-08-31 | Langevåg–AaFK | 3–3 | «i går» | SMP 1.9.1952 s. 3 | #444 |
+| 1952-09-07 | Molde–AaFK | 3–0 | «i går» | SMP 8.9.1952 s. 2 | #444 |
+| 1952-09-21 | Hødd–AaFK | 2–3 | «i går» | SMP 22.9.1952 s. 2 | #444 |
+| 1952-09-28 | AaFK–Hødd | 4–1 | «i går» | SMP 29.9.1952 s. 3 | #444 |
+| 1953-05-25 | AaFK–Langevåg | 2–2 | «annen pinsedags kveld» | SMP tirsdag 26.5.1953 s. 2 | #444 |
+| 1953-08-30 | Rollon–AaFK | 0–2 | «i går» | SMP 31.8.1953 s. 2 | #444 |
+| 1953-09-20 | Langevåg–AaFK | 2–2 | «i går» | SMP 21.9.1953 s. 2 | #444 |
+| 1953-09-27 | AaFK–Ørsta | 3–1 | «i går» | SMP 28.9.1953 s. 2 | #444 |
+| 1953-10-04 | Ørsta–AaFK | 1–5 | «i går» | SMP 5.10.1953 s. 2 | #444 |
+| 1953-10-11 | Halsa–AaFK | 0–3 | «i går» | SMP 12.10.1953 s. 2 | #444 |
+| 1954-05-30 | AaFK–Langevåg | 0–1 | «i går» | Sunnmøre Arbeideravis 31.5.1954 s. 4; referatet SMP 31.5.1954 s. 2 | #444 |
+| 1954-08-11 | AaFK–Rollon | 5–3 | «i går» | SMP torsdag 12.8.1954 s. 3 | #444 |
+| 1954-10-10 | AaFK–Hødd | 2–1 | «i går» | SMP 11.10.1954 s. 2 | #444 |
 | 1955-05-15 | Rollon–AaFK | 2–1 | «på Nørve i går» | SMP 16.5.1955 s. 2 | #392 |
 | 1955-05-19 | AaFK–Sykkylven | 3–0 | «på Aksla stadion i går» | SMP fredag 20.5.1955 s. 2 | #392 |
 | 1955-08-20 | Langevåg–AaFK | 3–1 | «lørdagens serieoppgjør» | SMP 22.8.1955 s. 2 | #392 |
@@ -448,16 +448,16 @@ Nasjonalbiblioteket.
 | 1964-08-16 | Hødd–AaFK | 4–0 | «i går» | SMP 17.8.1964 s. 3 | #410 |
 | 1964-09-13 | Langevåg–AaFK | 2–4 | «utekampen mot Langevåg i går» | SMP 14.9.1964 s. 3 | #410 |
 | 1964-10-04 | AaFK–Molde | 1–1 | «gårsdagens» | SMP 5.10.1964 s. 3 og 11 | #410 |
-| 1965-08-15 | Herd–AaFK | 1–1 | «i går» | SMP 16.8.1965 s. 3 | #PRNR |
-| 1965-09-11 | Langevåg–AaFK | 2–2 | «laurdag» | SMP 13.9.1965 s. 3 | #PRNR |
-| 1965-09-19 | CFK–AaFK | 3–4 | «i går ettermiddag» | SMP 20.9.1965 s. 6 | #PRNR |
-| 1966-05-14 | AaFK–Langevåg | 3–1 | «lørdagskveldens» | SMP 16.5.1966 s. 3 og 6 | #PRNR |
-| 1966-05-19 | Herd–AaFK | 4–1 | «i går» | SMP fredag 20.5.1966 s. 3 | #PRNR |
-| 1966-05-22 | Braatt–AaFK | 0–2 | «i går» | SMP 23.5.1966 s. 2 | #PRNR |
-| 1966-08-06 | AaFK–Molde | 2–0 | «lørdagens» | Sunnmøre Arbeideravis 8.8.1966 s. 7; referatet SMP 8.8.1966 s. 2 | #PRNR |
-| 1966-09-11 | VRF–AaFK | 1–0 | «i går» | SMP 12.9.1966 s. 6 | #PRNR |
-| 1966-09-25 | CFK–AaFK | 2–2 | «i går» | Sunnmøre Arbeideravis 26.9.1966 s. 6; referatet SMP 26.9.1966 s. 6 | #PRNR |
-| 1966-10-02 | AaFK–Åndalsnes | 5–1 | «i går» | SMP 3.10.1966 s. 3 | #PRNR |
+| 1965-08-15 | Herd–AaFK | 1–1 | «i går» | SMP 16.8.1965 s. 3 | #444 |
+| 1965-09-11 | Langevåg–AaFK | 2–2 | «laurdag» | SMP 13.9.1965 s. 3 | #444 |
+| 1965-09-19 | CFK–AaFK | 3–4 | «i går ettermiddag» | SMP 20.9.1965 s. 6 | #444 |
+| 1966-05-14 | AaFK–Langevåg | 3–1 | «lørdagskveldens» | SMP 16.5.1966 s. 3 og 6 | #444 |
+| 1966-05-19 | Herd–AaFK | 4–1 | «i går» | SMP fredag 20.5.1966 s. 3 | #444 |
+| 1966-05-22 | Braatt–AaFK | 0–2 | «i går» | SMP 23.5.1966 s. 2 | #444 |
+| 1966-08-06 | AaFK–Molde | 2–0 | «lørdagens» | Sunnmøre Arbeideravis 8.8.1966 s. 7; referatet SMP 8.8.1966 s. 2 | #444 |
+| 1966-09-11 | VRF–AaFK | 1–0 | «i går» | SMP 12.9.1966 s. 6 | #444 |
+| 1966-09-25 | CFK–AaFK | 2–2 | «i går» | Sunnmøre Arbeideravis 26.9.1966 s. 6; referatet SMP 26.9.1966 s. 6 | #444 |
+| 1966-10-02 | AaFK–Åndalsnes | 5–1 | «i går» | SMP 3.10.1966 s. 3 | #444 |
 | 1968-05-05 | AaFK–Raufoss | 2–1 | «i går» | SMP 6.5.1968 s. 3 og 6 | #417 |
 | 1968-05-12 | Mjøndalen–AaFK | 3–1 | «i går» | SMP 13.5.1968 s. 3 | #417 |
 | 1968-05-19 | AaFK–Hødd | 1–1 | «i går» | SMP 20.5.1968 s. 3 og 6 | #417 |
