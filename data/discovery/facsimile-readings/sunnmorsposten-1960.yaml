@@ -7,6 +7,13 @@
 # Kampen er privatkampen ÅFK–Aksla 3–1 på Nørvebana torsdag 5.5.1960,
 # som medlemsbladene fører uten dato.
 #
+# Seriekampen ÅFK–Skarbøvik 3–2 på Aksla torsdag 19.5.1960 står i 1965-bladet som
+# «ÅFK—Spjelkavik 3—2». Avisa kaller laget SIF, og Sunnmøre Arbeideravis sier Skarbøvik.
+# Avisene er uenige om hvem som scoret 2–2, så målrekka holdes tilbake. Dommeren føres.
+#
+# Seriekampen ÅFK–Framtid 5–1 på Aksla søndag 2.10.1960 står i 1965-bladet som 5–0.
+# Avisene er uenige om hvem som scoret 4–1 og om dommeren, så begge holdes tilbake.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1960.yaml
 contract: nb-facsimile-readings@1
@@ -38,3 +45,48 @@ readings:
       Oddmund Pedersen ga Aksla ledelsen 1–0 før pause. Etter pause scoret Jarle Kristoffersen, Arne
       Finsnes (straffe) og Svein Holand for ÅFK, i den rekkefølgen referatet nevner dem. Ingen
       minutter, laguttak eller tilskuertall.
+  - matchId: 1960-05-19-aalesunds-fk-skarbovik
+    issueId: "0550c1c68e4f60619052f3e07207782f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600520_78_116_1
+    issued: 1960-05-20
+    page: 10
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    referee: Arthur Johannessen
+    refereeClub: Rollon
+    events:
+      - { type: penalty_goal, team: away, player: Tor Inge Skuseth }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: home, player: Bror Johansen }
+      - { type: goal, team: away, player: Arne Walderhaug }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+    eventsWithheld: >-
+      Sunnmøre Arbeideravis har Drønnen på 2–2, etter pasning fra Arnfinn Gjerde. Her scoret Arne
+      Walderhaug etter innlegg fra Gjerde. Tidens Krav navngir ingen. Målrekka holdes tilbake til en
+      tredje kilde avgjør.
+    note: >-
+      Referatet kaller motstanderen SIF. Det sto 0–0 ved pause, og alle fem målene kom i 2. omgang,
+      uten minutter. Straffen for SIF kom etter hands av Karsten Vadseth. Ingen laguttak eller
+      tilskuertall.
+  - matchId: 1960-10-02-aalesunds-fk-framtid
+    issueId: "100d8364807df6350846131d208c9745"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19601003_78_230_1
+    issued: 1960-10-03
+    page: 6
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Strømsheim }
+      - { type: penalty_goal, team: home, player: Karsten Vadseth }
+    eventsWithheld: >-
+      Sunnmøre Arbeideravis har Kjell Iversen på 4–1, med hjelp fra Framtids høyreback, der denne
+      avisa har Strømsheim. Tidens Krav har samme tekst som SMA. Målrekka holdes tilbake til en
+      tredje kilde avgjør.
+    note: >-
+      Kjell Iversen scoret 1–0 i siste minutt av 1. omgang og 2–0 og 3–0 etter pause. Framtids
+      scorer er ikke navngitt. Avisa har dommeren Øiv. Haagensen, ÅFK, mens SMA har Arne Henningsen,
+      Guard, så dommeren føres ikke. Ingen laguttak eller tilskuertall.
