@@ -784,8 +784,8 @@ står uten minutt og er bare i lesefila.
 
 - `1988-05-18-aalesunds-fk-hareid`: boksen har ikke laget.
 - `1988-06-11-aalesunds-fk-clausenengen`: boksen sier «Ca. 300 tilskuere», mens arkivet har
-  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn. Seriekampene
-  gir nå fornavnene til alle, så laget kan føres i en egen endring. Kampen er ikke rørt her.
+  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn. Fornavnene
+  er tatt fra seriekampboksene, og laget er ført.
 - `1988-07-10-mjolner-aalesunds-fk`: boksen gir bare ti spillere i AaFKs lag, og en brett går
   gjennom boksen. Laget er ikke ført, og innbytterne står i lesingens note.
 - `1988-07-03-aalesunds-fk-sunndal`: boksen har ikke tilskuertall.
@@ -1342,8 +1342,8 @@ Lest 10. desember 2026 (`sunnmorsposten-2011-europa-nm-trening.yaml`): AaFKs lag
 Europaliga-kampene mot Ferencváros og Elfsborg, med Elfsborgs lag i hjemmekampen, og i fem
 treningskamper januar–mars 2011. Tilskuere og dommer der arkivet manglet dem.
 
-- AaFK–Start, NM-semifinalen 22.9.2011: begge startellevere står i lesingen, men arkivet har
-  troppene som laguttak, så de er ikke ført inn. Det trenger en rettelse med unntak.
+- AaFK–Start, NM-semifinalen 22.9.2011: arkivet hadde troppene fra FotMob som innbyttere.
+  Begge startellevene og formasjonene fra boksen er ført, med unntak (#515) og rettelse.
 - Treningskampene 2016–2026: faktaboksene i Sunnmørsposten har ikke laguttak (sjekket 2016 og
   2017). NM 2023–2025 har ingen faktaboks.
 
