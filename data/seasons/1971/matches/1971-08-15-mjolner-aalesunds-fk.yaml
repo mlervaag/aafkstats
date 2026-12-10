@@ -10,14 +10,28 @@ competition:
 home:
   clubId: mjolner
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
+referee: Kjell Berg
+events:
+  - type: goal
+    team: home
+    player: Geir Indregard
+  - minute: 25
+    type: goal
+    team: away
+    player: Kjell Havnevik
+  - type: goal
+    team: home
+    player: John Willy Hofstad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0580671b0434ae4f4128a0e2112a0ef6?page=5
+    date: 1971-08-16
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1971/Cup.html
@@ -31,6 +45,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0580671b0434ae4f4128a0e2112a0ef6?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1971-08-16, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1971
     page: "15"

@@ -10,14 +10,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: bodo-glimt
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Odd Løseth
+events:
+  - minute: 54
+    type: goal
+    team: home
+    player: Arnulf Klausen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/524d29987791865ff133fd0f66192ea9?page=5
+    date: 1971-08-02
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1971/Cup.html
@@ -35,6 +43,16 @@ providers:
     url: https://www.nb.no/items/99980ccc4318be062c0f476a4d7758f5?page=11
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/524d29987791865ff133fd0f66192ea9?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1971-08-02, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1971
     page: "15"
