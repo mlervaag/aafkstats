@@ -9,20 +9,38 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: velledalen-ringen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Robert Iversen
+events:
+  - type: goal
+    team: home
+    player: Bugge Aarøe
+  - type: goal
+    team: away
+    player: Kornberg
+  - type: goal
+    team: home
+    player: Kjell Havnevik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/317c0fafe2040263b0ca871d66290205?page=1
+    date: 1967-08-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/317c0fafe2040263b0ca871d66290205?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-08-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -31,11 +49,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «27/8 AFK—VRF»."
+    note: Terminlisten (s. 3) oppgir «27/8 AFK—VRF».
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot VRF hjemme med 2–1 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot VRF hjemme med 2–1 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

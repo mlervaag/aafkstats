@@ -14,14 +14,29 @@ away:
   clubId: aalesunds-fk
   score: 3
   halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+referee: Bjarne Hoff
+events:
+  - minute: 67
+    type: goal
+    team: away
+    player: Kjell Havnevik
+  - type: goal
+    team: away
+    player: Fylling
+  - type: goal
+    team: away
+    player: Bugge Aarøe
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7be953cc92b9aa384d37680809a680c6?page=1
     date: 1967-08-21
   - publisher: Tidens Krav
     url: https://www.nb.no/items/f0cc20d1f889409059d4156a06e67d9a?page=9
+    date: 1967-08-21
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7be953cc92b9aa384d37680809a680c6?page=2
     date: 1967-08-21
 providers:
   - providerId: nasjonalbiblioteket
@@ -37,6 +52,15 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-08-21, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7be953cc92b9aa384d37680809a680c6?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-08-21, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"

@@ -9,20 +9,44 @@ competition:
 home:
   clubId: velledalen-ringen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 4
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Åsmund Godø
+events:
+  - type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: away
+    player: Steinar Nedregård
+  - type: goal
+    team: away
+    player: Svein Rødland
+  - type: goal
+    team: away
+    player: Kjell Tynes
+  - type: penalty_goal
+    team: away
+    player: Bror Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3309c41656828fa285041263649d1e84?page=5
+    date: 1967-06-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3309c41656828fa285041263649d1e84?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-06-05, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -31,11 +55,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «4/6 VRF—AFK»."
+    note: Terminlisten (s. 3) oppgir «4/6 VRF—AFK».
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot VRF borte med 5–0 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot VRF borte med 5–0 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

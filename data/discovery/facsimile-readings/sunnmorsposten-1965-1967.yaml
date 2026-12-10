@@ -9,9 +9,9 @@
 # står det uten minutt, i den rekkefølgen referatet har målene. Omtrentlige tilskuertall
 # («om lag», «ca.», «snart») står i lesingen; spenn («6–700») og «drøyt» føres ikke.
 #
-# Tre kamper fra 1965 er ikke lest inn: Nord-Gossen–ÅFK 9.5 og Åndalsnes–ÅFK 20.6 ga ikke noe
+# Fire kamper fra 1965 er ikke lest inn: Nord-Gossen–ÅFK 9.5 og Åndalsnes–ÅFK 20.6 ga ikke noe
 # nytt, og for ÅFK–Herd 20.6 og Langevåg–ÅFK 15.8 sto det en annen kamp i avisa. Avvikene står
-# i docs/research/NB_INNLOGGET_ARBEIDSLISTE.md.
+# i docs/research/NB_INNLOGGET_ARBEIDSLISTE.md. Alle de 16 kampene fra 1967 som sto i arkivet, er lest.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1965-1967.yaml
@@ -400,3 +400,278 @@ readings:
       - team: home
         starters: [Urke, Kleive, Loe, Øiehaug, Bjørge, H. Aarøe, Oskar Pedersen, Nedregård, Bugge Aarøe, Kristoffersen, Gjerde]
     note: Øiehaug debuterte. Ingen tilskuertall.
+  - matchId: 1967-05-07-aalesunds-fk-clausenengen
+    issueId: "aa4b39db60bb9ec7e035e1eb2f2b6dcc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670508_85_104_1
+    issued: 1967-05-08
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 30, type: goal, team: home, player: Rødland }
+    note: Referatet har «7–800» tilskuere.
+  - matchId: 1967-05-15-langevag-aalesunds-fk
+    issueId: "8d915f08217e63fb2b75545d403d6cd6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670516_85_110_1
+    issued: 1967-05-16
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    referee: Robert Iversen
+    events:
+      - { minute: 18, type: goal, team: away, player: Nedregård }
+      - { type: goal, team: home, player: Ringdal }
+    note: >-
+      Kampen gikk på Langevåg stadion, som ikke står i arkivet. Ringdal utlignet kvarteret før
+      slutt. Referatet har «12–1500» tilskuere og ingen klubb for dommeren.
+  - matchId: 1967-05-21-aalesunds-fk-herd
+    issueId: "b25b5bba1990f2921947dd6c0ecf6be8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670522_85_114_1
+    issued: 1967-05-22
+    page: 3
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 2000
+    referee: Asbjørn Talsethagen
+    refereeClub: MFK
+    events: []
+  - matchId: 1967-06-04-velledalen-ringen-aalesunds-fk
+    issueId: "3309c41656828fa285041263649d1e84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670605_85_126_1
+    issued: 1967-06-05
+    page: 6
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 4 }
+    referee: Åsmund Godø
+    refereeClub: Valder
+    events:
+      - { type: goal, team: away, player: Magne Fylling }
+      - { type: goal, team: away, player: Steinar Nedregård }
+      - { type: goal, team: away, player: Svein Rødland }
+      - { type: goal, team: away, player: Kjell Tynes }
+      - { type: penalty_goal, team: away, player: Bror Johansen }
+    note: >-
+      Kampen gikk på Straumgjerde, som ikke står i arkivet. De fire første målene kom før pause,
+      straffen i det aller siste minutt. Ingen tilskuertall.
+  - matchId: 1967-06-11-aalesunds-fk-spjelkavik
+    issueId: "97dcb05b6a02eab9b06e796ef6eeb095"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670612_85_132_1
+    issued: 1967-06-12
+    page: 2
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    referee: Talsethagen
+    refereeClub: Molde
+    events:
+      - { type: goal, team: home, player: Rødland }
+      - { type: goal, team: home, player: Fylling }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: home, player: Fylling }
+      - { type: goal, team: home, player: Klausen }
+    note: >-
+      Rødland scoret etter få minutter og Fylling etter et kvarter; de tre siste målene kom etter
+      pause. Ingen tilskuertall.
+  - matchId: 1967-06-18-aalesunds-fk-molde-fk
+    issueId: "d138f11075c48f223616528888361060"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670619_85_138_1
+    issued: 1967-06-19
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 1000
+    referee: Hoff
+    refereeClub: Langevåg
+    events:
+      - { type: goal, team: home, player: Bugge Aarøe }
+      - { type: goal, team: away, player: Fuglset }
+      - { type: own_goal, team: home, player: Trønningsdal }
+    note: >-
+      Bugge Aarøe scoret et par minutter ut i 2. omgang, Fuglset på frispark kvarteret før slutt,
+      og selvmålet kom et par minutter før full tid.
+  - matchId: 1967-06-25-kfk-aalesunds-fk
+    issueId: "f56d8bfa585cc5f55ba40f7b7d3322f2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670626_85_144_1
+    issued: 1967-06-26
+    page: 2
+    printed: { home: 2, away: 7 }
+    halfTime: { home: 0, away: 4 }
+    attendance: 500
+    referee: Karl Gundersen
+    refereeClub: Dahle
+    events:
+      - { minute: 22, type: goal, team: away, player: Svein Rødland }
+      - { type: goal, team: away, player: Magne Fylling }
+      - { type: goal, team: away, player: Rødland }
+      - { type: goal, team: away, player: Rødland }
+      - { minute: 58, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 60, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { type: goal, team: away, player: Rødland }
+      - { type: goal, team: home, player: Bjørn Aasprong }
+      - { type: goal, team: home, player: Jan Lyngvær }
+    note: >-
+      Ingressen gir Rødland fire mål. Fylling scoret etter en halvtime, Rødland to ganger før pause
+      med ett minutts mellomrom og så etter halvtimen av 2. omgang. KFKs mål kom i det siste
+      kvarteret. Kampen gikk på KFKs gressbane.
+  - matchId: 1967-08-06-clausenengen-aalesunds-fk
+    issueId: "752aad52817fe448725eec17ffa6e5bc"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670807_85_180_1
+    issued: 1967-08-07
+    page: 3
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Atlanten
+    events:
+      - { type: goal, team: home, player: Ole Stavrum }
+      - { type: goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 72, type: penalty_goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 86, type: goal, team: away, player: Terje Refsnes }
+    note: >-
+      Referatet fortsetter på side 6. Bugge Aarøe utlignet minuttet etter Stavrums mål, på pasning
+      fra Kjell Havnevik. Dommeren står som «Olav Kvenset fra Goma». Ingen tilskuertall.
+  - matchId: 1967-08-13-aalesunds-fk-langevag
+    issueId: "fa83f9be753df64a33f088d3d6a88494"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670814_85_186_1
+    issued: 1967-08-14
+    page: 3
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    referee: Sigmund Andersen
+    events:
+      - { minute: 10, type: goal, team: home, player: Bugge Aarøe }
+      - { minute: 30, type: goal, team: home, player: Fylling }
+      - { minute: 50, type: goal, team: away }
+      - { minute: 65, type: goal, team: home, player: Fylling }
+      - { type: goal, team: home, player: Bugge Aarøe }
+    eventsWithheld: Langevågs mål på heading fem minutter ut i 2. omgang står uten navn.
+    note: Bugge Aarøes andre mål kom kvarteret før slutt. Ingen tilskuertall.
+  - matchId: 1967-08-20-herd-aalesunds-fk
+    issueId: "7be953cc92b9aa384d37680809a680c6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670821_85_192_1
+    issued: 1967-08-21
+    page: 3
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1200
+    referee: Bjarne Hoff
+    refereeClub: Langevåg
+    events:
+      - { minute: 67, type: goal, team: away, player: Kjell Havnevik }
+      - { type: goal, team: away, player: Fylling }
+      - { type: goal, team: away, player: Bugge Aarøe }
+    note: >-
+      Herds 35-årsjubileum. Fylling scoret på frispark snaut et kvarter etter Havnevik, og Bugge
+      Aarøe minuttet før slutt.
+  - matchId: 1967-08-27-aalesunds-fk-velledalen-ringen
+    issueId: "317c0fafe2040263b0ca871d66290205"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670828_85_198_1
+    issued: 1967-08-28
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    referee: Robert Iversen
+    events:
+      - { type: goal, team: home, player: Bugge Aarøe }
+      - { type: goal, team: away, player: Kornberg }
+      - { type: goal, team: home, player: Kjell Havnevik }
+    note: >-
+      De to første målene kom i løpet av de tre første minuttene, Havneviks midt i 1. omgang.
+      Linjedommere var Sigmund Andersen og Åsmund Godø. Banen er ikke navngitt. Ingen tilskuertall.
+  - matchId: 1967-09-10-spjelkavik-aalesunds-fk
+    issueId: "442e3fe69984bea9f6c6d3f5fc5c25b2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670911_85_210_1
+    issued: 1967-09-11
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    referee: Sig. Andersen
+    events:
+      - { minute: 16, type: goal, team: home, player: Holen }
+      - { type: goal, team: away, player: Rødland }
+      - { minute: 55, type: goal, team: away, player: Rødland }
+    note: >-
+      Kampen gikk på Moa, som ikke står i arkivet. Utligningen kom etter halvtimen, og avisa skriver
+      at Rødland «var vel sist på den ballen». ÅFK sikret seg 3. divisjonsmesterskapet. Ingen
+      tilskuertall.
+  - matchId: 1967-09-17-molde-fk-aalesunds-fk
+    issueId: "dd312524d14ee418be95019eda761c51"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19670918_85_216_1
+    issued: 1967-09-18
+    page: 2
+    printed: { home: 2, away: 6 }
+    halfTime: { home: 1, away: 6 }
+    venue: Molde idrettspark
+    attendanceApprox: 800
+    referee: Per Weiseth
+    refereeClub: Nordlandet
+    events:
+      - { minute: 1, type: own_goal, team: away, player: Røstberg }
+      - { minute: 10, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 16, type: goal, team: away, player: Leif Bugge Aarøe }
+      - { minute: 21, type: goal, team: home, player: Magne Arnestad }
+      - { minute: 31, type: goal, team: away, player: Bugge Aarøe }
+      - { minute: 42, type: goal, team: away, player: Magne Fylling }
+      - { type: goal, team: away, player: Bugge Aarøe }
+      - { minute: 74, type: goal, team: home, player: Helge Melsæther }
+    note: >-
+      Referatet kaller banen Molde stadion. Bugge Aarøes fjerde mål kom noen sekunder før pause.
+  - matchId: 1967-10-01-aalesunds-fk-kfk
+    issueId: "d5f859b7c3bcee0b7ef12a08f1a58996"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671002_85_228_1
+    issued: 1967-10-02
+    page: 6
+    printed: { home: 8, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    venue: Aksla stadion
+    referee: Elvsås
+    events:
+      - { minute: 2, type: goal, team: home, player: Leif Bugge Aarøe }
+      - { minute: 11, type: goal, team: home, player: Leif Bugge Aarøe }
+      - { minute: 15, type: goal, team: home, player: Leif Bugge Aarøe }
+      - { minute: 25, type: goal, team: away, player: Torbjørn Tømmervåg }
+      - { type: goal, team: home, player: Havnevik }
+      - { minute: 57, type: goal, team: home, player: Havnevik }
+      - { minute: 58, type: goal, team: home, player: Havnevik }
+      - { type: goal, team: home, player: Svein Rødland }
+      - { type: goal, team: home, player: Havnevik }
+    note: >-
+      Havneviks første mål ga 4–1 før pause. Rødland scoret etter halvspilt 2. omgang og Havnevik sitt
+      fjerde etter halvtimen. Et mål av Fylling like før slutt ble annullert for offside. Referatet
+      har «7–800» tilskuere.
+  - matchId: 1967-10-08-aalesunds-fk-falken
+    issueId: "b677c525f42ee81540ab0a15b3571075"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671009_85_234_1
+    issued: 1967-10-09
+    page: 2
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Jan Leon Larsen
+    refereeClub: Trane
+    events:
+      - { minute: 68, type: goal, team: away }
+      - { type: goal, team: home, player: Bugge Aarøe }
+    eventsWithheld: Falkens mål 23 minutter ut i 2. omgang står uten navn.
+    note: >-
+      Kvalifiseringskamp. Bugge Aarøe utlignet to-tre minutter etter full tid, etter at straffen hans
+      og Bror Johansens omspark i sluttminuttet ble reddet. Forsida anslår publikum til 3003, mens
+      arrangøren kom til noe under 3000.
+  - matchId: 1967-10-15-falken-aalesunds-fk
+    issueId: "249a461206f5b2f9855d01cd13993d1d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19671016_85_240_1
+    issued: 1967-10-16
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Johan Riseth
+    refereeClub: Namsos
+    events:
+      - { minute: 81, type: goal, team: away, player: Leif Bugge Aarøe }
+    note: >-
+      Kvalifiseringskamp på Lerkendal. Bugge Aarøe scoret på heading med ni minutter igjen; ÅFK gikk
+      opp i 2. divisjon. Ingen tilskuertall.

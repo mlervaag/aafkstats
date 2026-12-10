@@ -14,12 +14,47 @@ away:
   clubId: aalesunds-fk
   score: 6
   halfTimeScore: 6
+venueId: molde-idrettspark
 neutralVenue: false
 referee: Per Weiseth
-events: []
+events:
+  - minute: 1
+    type: own_goal
+    team: away
+    player: Røstberg
+  - minute: 10
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 16
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 21
+    type: goal
+    team: home
+    player: Magne Arnestad
+  - minute: 31
+    type: goal
+    team: away
+    player: Bugge Aarøe
+  - minute: 42
+    type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: away
+    player: Bugge Aarøe
+  - minute: 74
+    type: goal
+    team: home
+    player: Helge Melsæther
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/5cb63c6eef2fef989a5eb5f22c22cc27?page=5
+    date: 1967-09-18
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dd312524d14ee418be95019eda761c51?page=1
     date: 1967-09-18
 providers:
   - providerId: nasjonalbiblioteket
@@ -36,9 +71,17 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 18.9.1967 s. 6 av en assistent 8. desember 2026. Referatet sier at Ålesund FK var i Molde «søndag», 17. september, og vant 6–2 over MFK etter 6–1 ved halvtid. Per Weiseth fra Nordlandet dømte kampen. Resultatspalten på samme side fører Molde–Ålesund 2–6. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd312524d14ee418be95019eda761c51?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-09-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -9,16 +9,21 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: herd
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
+referee: Asbjørn Talsethagen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b25b5bba1990f2921947dd6c0ecf6be8?page=1
+    date: 1967-05-22
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b25b5bba1990f2921947dd6c0ecf6be8?page=2
     date: 1967-05-22
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +31,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b25b5bba1990f2921947dd6c0ecf6be8?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-05-22, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
@@ -52,3 +62,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

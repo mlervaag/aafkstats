@@ -16,10 +16,47 @@ away:
   halfTimeScore: 1
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+referee: Elvsås
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 11
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 15
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 25
+    type: goal
+    team: away
+    player: Torbjørn Tømmervåg
+  - type: goal
+    team: home
+    player: Havnevik
+  - minute: 57
+    type: goal
+    team: home
+    player: Havnevik
+  - minute: 58
+    type: goal
+    team: home
+    player: Havnevik
+  - type: goal
+    team: home
+    player: Svein Rødland
+  - type: goal
+    team: home
+    player: Havnevik
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a411e07a18d62490a2d4142e2f30f948?page=7
+    date: 1967-10-02
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d5f859b7c3bcee0b7ef12a08f1a58996?page=5
     date: 1967-10-02
 providers:
   - providerId: nasjonalbiblioteket
@@ -35,6 +72,14 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-10-02, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d5f859b7c3bcee0b7ef12a08f1a58996?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-10-02, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"
