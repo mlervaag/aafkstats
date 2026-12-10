@@ -54,12 +54,13 @@ describe("hva dekningsmerket kan si", () => {
   });
 
   /**
-   * Det merket ikke måler. 1982 er en komplett kampliste der ingen av de 22
-   * kampene har lagoppstilling eller kampreferat — sesongen er hel og
-   * tynn på samme tid, og bare det ene av de to sto på sida.
+   * Det merket ikke måler. 1981 er en komplett kampliste der ingen av de 22
+   * seriekampene har lagoppstilling — sesongen er hel og tynn på samme tid,
+   * og bare det ene av de to sto på sida. (1982 var eksempelet til laget
+   * ble lest i Sunnmøre Arbeideravis.)
    */
   it("finner feltene som mangler på hver eneste kamp i en komplett sesong", () => {
-    const detail = loadSeasonDetailLevel(1982, "forstedivisjon");
+    const detail = loadSeasonDetailLevel(1981, "andredivisjon");
     expect(detail.played).toBe(22);
     expect(detail.missingOnAll).toContain("lineups");
     expect(detail.missingOnAll).not.toContain("referee");

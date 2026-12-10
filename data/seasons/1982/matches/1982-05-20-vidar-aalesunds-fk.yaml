@@ -31,9 +31,28 @@ events:
     type: goal
     team: away
     player: Stig Kavli
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Steinar Krøvel
+      - Gunnar Hagen
+      - Nils Skuggen
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Harald Thorsen
+      - Stig Kavli
+      - Arild Holm
+      - Roger Holand
+    subs:
+      - Bjørn Andersen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/52aebfc1462238ea836ffdd7e523ac5e?page=6
+    date: 1982-05-21
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/942432be9c6881515d5172879b32d7ba?page=7
     date: 1982-05-21
 providers:
   - providerId: fotball-no
@@ -69,6 +88,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 1982-05-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/942432be9c6881515d5172879b32d7ba?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-05-21, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820521-52aebfc1462238ea836ffdd7e523ac5e
     page: "7"
@@ -76,7 +102,19 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Hans Olav Instefjord
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/52aebfc1462238ea836ffdd7e523ac5e?page=6
+      - value: Olav Instefjord
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis: https://www.nb.no/items/942432be9c6881515d5172879b32d7ba?page=7"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99025"

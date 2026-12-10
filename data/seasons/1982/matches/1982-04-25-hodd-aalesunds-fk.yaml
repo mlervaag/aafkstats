@@ -36,9 +36,45 @@ events:
     type: goal
     team: away
     player: Stig Kavli
+lineups:
+  home:
+    starters:
+      - Vidar Ulstein
+      - Einar Warholm
+      - Audun Wingsternes
+      - Otto Sundgot
+      - Tor Hasund
+      - Håvard Hånes
+      - Bjørn Moldskred
+      - Stig Ulstein
+      - Jon Ove Ringstad
+      - Jan Arild Roppen
+      - Jon Åge Sundal
+    subs:
+      - Einar Magne Skeide
+      - Per Rune Tødenes
+  away:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Steinar Krøvel
+      - Nils Skuggen
+      - Bjørn Andersen
+      - Eivind Syversen
+      - Jarle Myking
+      - Stan Williams
+      - John Helge Aam
+      - Harald Thorsen
+      - Arild Holm
+    subs:
+      - Stig Kavli
+      - Jan Erik Sørnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e59945b6ba0cb34aa13e406605d16767?page=6
+    date: 1982-04-26
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/5044369df4558163e90031514ebf69a3?page=11
     date: 1982-04-26
 providers:
   - providerId: fotball-no
@@ -70,6 +106,14 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Sunnmørsposten 1982-04-26, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5044369df4558163e90031514ebf69a3?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-04-26, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820426-e59945b6ba0cb34aa13e406605d16767
     page: "7"
@@ -80,7 +124,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 1500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/e59945b6ba0cb34aa13e406605d16767?page=6
+      - value: 2000
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis: https://www.nb.no/items/5044369df4558163e90031514ebf69a3?page=11"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99002"

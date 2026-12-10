@@ -36,9 +36,29 @@ events:
     type: goal
     team: away
     player: Geir Austvik
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Nils Skuggen
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Bjørn Hatlø
+      - Stan Williams
+      - Harald Thorsen
+      - Stig Kavli
+    subs:
+      - Eivind Syversen
+      - Arild Holm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8d3978ac24526910bb40b3d5c75b4b85?page=7
+    date: 1982-06-14
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/b6ee91f0cff7c42c9b312f20ef24555b?page=12
     date: 1982-06-14
 providers:
   - providerId: fotball-no
@@ -70,6 +90,13 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Sunnmørsposten 1982-06-14, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6ee91f0cff7c42c9b312f20ef24555b?page=12
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-06-14, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820614-8d3978ac24526910bb40b3d5c75b4b85
     page: "8"
@@ -81,7 +108,19 @@ sources:
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 3000
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/8d3978ac24526910bb40b3d5c75b4b85?page=7
+      - value: 3500
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis: https://www.nb.no/items/b6ee91f0cff7c42c9b312f20ef24555b?page=12"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99054"
