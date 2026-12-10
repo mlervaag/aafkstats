@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: fir-park
 neutralVenue: false
+attendance: 7721
 referee: Richard Trutz
 events:
   - minute: 4
@@ -32,6 +33,28 @@ events:
     type: goal
     team: home
     player: Jonathan Page
+lineups:
+  away:
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Jonathan Parr
+      - Trond Fredriksen
+      - Peter Orry Larsen
+      - Johan Arneng
+      - Pablo Herrera
+      - Magnus Sylling Olsen
+      - Alexander Mathisen
+      - Tor Hogne Aarøy
+    subs:
+      - Sten Michael Grytebust
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Fredrik Ulvestad
+      - Dan Peter Ulvestad
+      - Didrik Fløtre
+      - Fredrik Carlsen
 externalReports: []
 providers:
   - providerId: fotmob
@@ -58,6 +81,13 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/300981
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - attendance
+    note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertallet sto tomt i arkivet og er fylt herfra. Dommeren stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []
