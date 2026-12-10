@@ -341,7 +341,8 @@ describe("newspaper enrichment status", () => {
     // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte, og
     // de fem fra 1957 i sunnmorsposten-1957.yaml og de sju fra 1958 i sunnmorsposten-1958.yaml.
     // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch. De åtte kampene fra
-    // 1962 i sunnmorsposten-1962.yaml var ikke i arkivet da batchen ble kjørt.
+    // 1962 i sunnmorsposten-1962.yaml var ikke i arkivet da batchen ble kjørt, og heller ikke de
+    // fem som ble lest der etterpå: Sommercupen og privatkampen mot Herd i august.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -358,6 +359,8 @@ describe("newspaper enrichment status", () => {
       "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
       "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
       "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",
+      "1962-07-04-aalesunds-fk-guard", "1962-07-23-aalesunds-fk-langevag", "1962-07-30-aalesunds-fk-langevag",
+      "1962-08-01-aalesunds-fk-spjelkavik", "1962-08-28-aalesunds-fk-herd",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

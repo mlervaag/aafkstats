@@ -1,0 +1,80 @@
+id: 1962-07-30-aalesunds-fk-langevag
+date: 1962-07-30
+dateConfidence: exact
+kickoff: 19:30
+status: played
+competition:
+  id: sommercupen
+  season: 1962
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Hans Røssevold
+  - type: goal
+    team: home
+    player: Svein Rødland
+  - minute: 88
+    type: goal
+    team: home
+    player: Asbjørn Rutgerson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4fef9d2544d24994360602ef699ab01?page=4
+    date: 1962-07-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c3850dca45330b4a322e72a44188056a?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - competition
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 30.7.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for omkampen i semifinalen setter opp ÅFK–Langevåg på Aksla stadion «i kveld» kl. 19.30. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4fef9d2544d24994360602ef699ab01?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 31.7.1962 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Langevåg 2–1 i den nye kampen, som sendte ÅFK til finalen mot Spjelkavik. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4fef9d2544d24994360602ef699ab01?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-07-31, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Langevåg 2—1 (Omkamp)» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

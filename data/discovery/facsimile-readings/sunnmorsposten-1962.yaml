@@ -6,10 +6,16 @@
 # KFUM Randers i august. Den niende, Mjøndalen 29. april, har annonse og forhåndsomtale, men
 # ikke referat, og har derfor ingen lesing.
 #
+# Fem til er lest av samme grunn: Sommercupen mot Guard 4. juli, Langevåg 23. og 30. juli og
+# Spjelkavik i finalen 1. august, og privatkampen mot Herd 28. august. Dagen står i annonsene
+# for Sommercupen og i Herd-referatet.
+#
 # Referatene fra 1962 har ingen faktaboks. Resultat, målscorere og dommer står i løpende tekst.
 # Et mål «ett kvarter før slutt» føres som minutt 75, «sju minutter før full tid» som 83,
-# «tre min. før slutt» som 87 og «fem minutter før pause» som 40. Der referatet nevner
-# målscorerne uten rekkefølge eller minutter, står målene her uten minutt.
+# «tre min. før slutt» som 87 og «fem minutter før pause» som 40. I Sommercupen er et mål
+# «etter bare 52 sek.» ført som 1, «to min. før full tid» som 88, «i omgangens siste min.» som 45
+# og «3. min. ut i 2. omgang» som 48. Der referatet nevner målscorerne uten rekkefølge eller
+# minutter, står målene her uten minutt.
 #
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1962.yaml
@@ -160,3 +166,82 @@ readings:
       - { type: goal, team: home, player: Jarle Kristoffersen }
     eventsWithheld: Referatet lister målscorerne uten rekkefølge og minutter.
     note: Privatkamp mot danske KFUM fra Randers.
+  - matchId: 1962-07-04-aalesunds-fk-guard
+    issueId: "85ea40d5fcf9ccd285e442cf07108d52"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620705_80_152_1
+    issued: 1962-07-05
+    page: 6
+    printed: { home: 6, away: 0 }
+    events:
+      - { type: goal, team: home, player: Rutgerson }
+      - { type: goal, team: home, player: Rutgerson }
+      - { type: goal, team: home, player: Tori Fladmark }
+      - { type: goal, team: home, player: Tori Fladmark }
+      - { type: goal, team: home, player: Finsnes }
+      - { type: goal, team: home, player: Østrem }
+    eventsWithheld: Referatet lister målscorerne uten rekkefølge og minutter.
+    note: >-
+      Sommercupen, 1. runde. Dommeren er bare nevnt med et kortnavn og er ikke ført. Pausestillingen
+      står ikke.
+  - matchId: 1962-07-23-aalesunds-fk-langevag
+    issueId: "cba6159bd4f3947b6b29622eee90c24c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620724_80_168_1
+    issued: 1962-07-24
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Åsmund Godø
+    refereeClub: Valder
+    note: >-
+      Semifinale i Sommercupen, utsatt fra 18. juli. ÅFKs Karsten Vadset ble hedret for 200 kamper
+      på førstelaget før kampen og gikk skadd av etter 10 minutter.
+  - matchId: 1962-07-30-aalesunds-fk-langevag
+    issueId: "d4fef9d2544d24994360602ef699ab01"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620731_80_174_1
+    issued: 1962-07-31
+    page: 5
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { minute: 1, type: goal, team: away, player: Hans Røssevold }
+      - { type: goal, team: home, player: Svein Rødland }
+      - { minute: 88, type: goal, team: home, player: Asbjørn Rutgerson }
+    note: >-
+      Omkamp i semifinalen. Røssevold scoret etter 52 sekunder, og Rødland utliknet før pause.
+      Dommeren er bare nevnt med et kortnavn og er ikke ført.
+  - matchId: 1962-08-01-aalesunds-fk-spjelkavik
+    issueId: "56e71b69a067894eefdc92dd3d8fdaec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620802_80_176_1
+    issued: 1962-08-02
+    page: 6
+    printed: { home: 6, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    events:
+      - { minute: 2, type: goal, team: home, player: Svein Rødland }
+      - { type: goal, team: home, player: Steinar Nedregård }
+      - { minute: 45, type: goal, team: home, player: Asbjørn Rutgerson }
+      - { minute: 48, type: goal, team: away }
+      - { minute: 78, type: goal, team: home, player: Steinar Nedregård }
+      - { minute: 83, type: goal, team: home, player: Kjell Iversen }
+      - { minute: 87, type: goal, team: home, player: Asbjørn Rutgerson }
+    eventsWithheld: Spjelkaviks mål har ingen scorer i referatet.
+    note: >-
+      Finale i Sommercupen. Nedregårds 2–0 har ingen minutt, og hans 4–1 kom en halvtime etter 3–1.
+      Banen og dommeren er ikke nevnt.
+  - matchId: 1962-08-28-aalesunds-fk-herd
+    issueId: "1b6f367c9f89ddf8d90ba7f5ab5b580b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19620829_80_199_1
+    issued: 1962-08-29
+    page: 6
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    referee: Hans Ole Sødergren
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: home, player: Steinar Nedregård }
+      - { type: goal, team: home, player: Asbjørn Rutgerson }
+    note: >-
+      Privatkamp over 2 × 35 minutter. Nedregård scoret før pause og Rutgerson midtveis i 2. omgang.
+      Sunnmørsposten nevner Herd som arrangør; medlemsbladet fører ÅFK som hjemmelag. Banen er ikke
+      nevnt.
