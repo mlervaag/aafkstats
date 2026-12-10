@@ -10,12 +10,15 @@ competition:
 home:
   clubId: lov-ham
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: varden-amfi
 neutralVenue: false
+attendance: 1700
+referee: Tommy Skjerven
 events:
   - minute: 33
     type: goal
@@ -29,7 +32,29 @@ events:
     type: goal
     team: home
     player: Karl Morten Eek
-externalReports: []
+lineups:
+  away:
+    formation: 4-3-3
+    starters:
+      - Anders Lindegaard
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Johan Arneng
+      - Amund Skiri
+      - Demar Phillips
+      - Pablo Herrera
+      - Tor Hogne Aarøy
+      - Khari Stephenson
+    subs:
+      - Glenn Roberts
+      - Diego Silva
+      - Magnus Sylling Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4b08800eeb4fd0b186b76cee3896625?page=33
+    date: 2010-06-10
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2010/Cup.html
@@ -49,6 +74,18 @@ providers:
     fields:
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4b08800eeb4fd0b186b76cee3896625?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2010-06-10, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

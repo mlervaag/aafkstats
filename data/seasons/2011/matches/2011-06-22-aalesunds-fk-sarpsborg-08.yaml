@@ -33,7 +33,29 @@ events:
     type: goal
     team: home
     player: Michael Barrantes
-externalReports: []
+lineups:
+  away:
+    formation: 4-3-1-2
+    starters:
+      - Magnus Hjulstad
+      - Hugues Wembangomo
+      - Kjetil Berge
+      - Magnar Ødegaard
+      - Jo Nymo Matland
+      - Tom Erik Breive
+      - Joackim Jørgensen
+      - Erik Jonvik
+      - Morten Giæver
+      - Glenn Roberts
+      - Martin Wiig
+    subs:
+      - Berat Jusufi
+      - Ole Christoffer Heieren Hansen
+      - Michael Trulsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ebc7564643f7d78132809ede375c7b81?page=29
+    date: 2011-06-23
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-sarpsborg-08/2d5vpy#1015175
@@ -60,6 +82,13 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ebc7564643f7d78132809ede375c7b81?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-06-23, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2011
     page: "36"

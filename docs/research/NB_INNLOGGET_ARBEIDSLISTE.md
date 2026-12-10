@@ -1326,6 +1326,16 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 (46 eller 48), `2009-10-04` Sandefjord (43 eller 42), `2009-10-25` Rosenborg (62 eller 63) og
 `2009-11-01` Strømsgodset (18 eller 19). Regelen over gjelder også her.
 
+### 2010–2011
+
+Lest 10. desember 2026 (`sunnmorsposten-2010-2011.yaml`): AaFKs lag i AaFK–Viking og
+Molde–AaFK 2010 og i seks NM-kamper 2010–2011. Avisa trykket ofte bare motstanderens lag i
+faktaboksen og AaFKs lag i spillerbørsen, med startelleveren først. Karakterene er ikke ført.
+
+- AaFK–Sarpsborg 08 i NM 2011 har bare Sarpsborgs lag, og ingen spillerbørs for AaFK.
+- Tornado Måløy–AaFK 2011: boksen setter både Robert Sandnes (46.) og Michael Barrantes
+  (54.) i parentes etter Skiri; Barrantes er ført inn for Sandnes.
+
 ### NM 2012–2018
 
 Lest 10. desember 2026 (`sunnmorsposten-nm-2012-2018.yaml`): AaFKs lag i tolv NM-kamper fra
