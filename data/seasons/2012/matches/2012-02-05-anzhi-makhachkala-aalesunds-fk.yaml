@@ -36,7 +36,32 @@ events:
     type: goal
     team: home
     player: Makhach Gadzhiev
-externalReports: []
+lineups:
+  away:
+    formation: 4-3-3
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Christian Myklebust
+      - Magnus Sylling Olsen
+      - Leke James
+    subs:
+      - Edvard Skagestad
+      - Demar Phillips
+      - Fredrik Carlsen
+      - Adam Sellami Honningsvåg
+      - Jason Morrison
+      - Sander Post
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/191cd91e0ab067d30d22ce26b7ed3b8b?page=31
+    date: 2012-02-06
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-anzhi-makhachkala/2f6307#1162113
@@ -54,6 +79,13 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/191cd91e0ab067d30d22ce26b7ed3b8b?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-02-06, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

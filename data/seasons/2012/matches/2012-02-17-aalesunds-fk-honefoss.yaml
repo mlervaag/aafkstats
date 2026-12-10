@@ -15,7 +15,10 @@ away:
   clubId: honefoss
   score: 1
   halfTimeScore: 1
+venueId: storhallen
 neutralVenue: false
+attendance: 678
+referee: Even Myrheim
 events:
   - minute: 34
     type: goal
@@ -37,7 +40,32 @@ events:
     type: own_goal
     team: home
     player: Héiner Mora
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Jason Morrison
+      - Fredrik Ulvestad
+      - Magnus Sylling Olsen
+      - Demar Phillips
+      - Sander Post
+    subs:
+      - Vegard Rongve
+      - Jonatan Tollås Nation
+      - Thomas Skog Martinussen
+      - Torbjørn Grytten
+      - Fredrik Carlsen
+      - Christian Myklebust
+      - Michael Barrantes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/82c690283d3b5a5d19c3a87071cacce3?page=45
+    date: 2012-02-18
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/honefoss-vs-aalesund/28rqo8#1161525
@@ -55,6 +83,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/82c690283d3b5a5d19c3a87071cacce3?page=45
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-02-18, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

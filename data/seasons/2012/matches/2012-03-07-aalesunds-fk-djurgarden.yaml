@@ -15,7 +15,10 @@ away:
   clubId: djurgarden
   score: 1
   halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
+attendance: 1600
+referee: Kjetil Hansen
 events:
   - minute: 29
     type: goal
@@ -29,7 +32,31 @@ events:
     type: goal
     team: away
     player: Christer Youssef
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Jason Morrison
+      - Peter Orry Larsen
+      - Michael Barrantes
+      - Demar Phillips
+      - Lars Fuhre
+      - Leke James
+    subs:
+      - Ville Jalasto
+      - Fredrik Ulvestad
+      - Fredrik Carlsen
+      - Marius Ødegaard
+      - Christian Myklebust
+      - Magnus Sylling Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/96b56fde5da21aa5d45c887c192ba356?page=30
+    date: 2012-03-08
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-djurgarden/2qok2j#1179638
@@ -47,6 +74,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/96b56fde5da21aa5d45c887c192ba356?page=30
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-03-08, side 31, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

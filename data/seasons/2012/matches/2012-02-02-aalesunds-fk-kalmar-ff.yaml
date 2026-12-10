@@ -36,7 +36,29 @@ events:
     type: goal
     team: home
     player: Jason Morrison
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Michael Barrantes
+      - Peter Orry Larsen
+      - Edvard Skagestad
+      - Magnus Sylling Olsen
+      - Christian Myklebust
+    subs:
+      - Demar Phillips
+      - Fredrik Ulvestad
+      - Jason Morrison
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e1b05bcbbffcbcf8954ee2f1cb7abee0?page=29
+    date: 2012-02-03
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-kalmar-ff/2rnrls#1162111
@@ -54,11 +76,18 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e1b05bcbbffcbcf8954ee2f1cb7abee0?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-02-03, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-note: FotMob viser Color Line Stadion som standardspillested for treningskampen; spillestedet er ikke arkivert uten uavhengig bekreftelse.
 conflicts: []
 tags: []
 aliases:
   fotmob: "1162111"
 manual: []
+note: FotMob viser Color Line Stadion som standardspillested for treningskampen; spillestedet er ikke arkivert uten uavhengig bekreftelse.

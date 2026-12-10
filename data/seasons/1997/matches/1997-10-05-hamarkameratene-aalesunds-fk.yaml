@@ -19,6 +19,22 @@ neutralVenue: false
 attendance: 610
 referee: Erik Sannerholt
 events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Brian Strømsholm
+  - minute: 25
+    type: goal
+    team: home
+    player: Rune Burkeland
+  - minute: 34
+    type: goal
+    team: home
+    player: Per Arne Gjerdalen
+  - minute: 61
+    type: goal
+    team: home
+    player: Thomas Øverby
   - minute: 66
     type: substitution
     team: away
@@ -34,6 +50,10 @@ events:
     team: away
     player: John Arne Riise
     playerOff: Erling Ytterland
+  - minute: 84
+    type: goal
+    team: home
+    player: Mads Brannstorph
 lineups:
   away:
     starters:
@@ -81,6 +101,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1997-10-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e834450a878f6af22ff1db4d0c3a8c3b?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: "Målrekka lest i faktaboksen i Sunnmørsposten 1997-10-06, side 17: 0–1 Brian Strømsholm (10), 1–1 Rune Burkeland (25), 2–1 Per Arne Gjerdalen (34), 3–1 Thomas Øverby (61), 4–1 Mads Brannstorph (84). Boksen nevner også rødt kort til Roy Magne Sunde uten minutt; det er ikke ført. Ingen avistekst er lagret."
 sources: []
 confidence: probable
 conflicts: []

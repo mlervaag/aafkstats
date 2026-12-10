@@ -16,7 +16,10 @@ away:
   clubId: floro
   score: 0
   halfTimeScore: 0
+venueId: sparebanken-more-arena
 neutralVenue: false
+attendance: 600
+referee: Even Myrheim
 events:
   - minute: 29
     type: goal
@@ -34,7 +37,25 @@ events:
     type: goal
     team: home
     player: Daniel Gretarsson
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Izatullah Ahmadzi
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Jo Nymo Matland
+      - Thomas Skog Martinussen
+      - Vebjørn Hoff
+      - Michael Barrantes
+      - Henrik Rørvik Bjørdal
+      - Mostafa Abdellaoue
+      - Torbjørn Grytten
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b4798ed5d8f559d6ce1db365e6ec67a9?page=20
+    date: 2015-01-31
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/floro-vs-aalesund/1c732a#1892205
@@ -53,6 +74,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b4798ed5d8f559d6ce1db365e6ec67a9?page=20
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-01-31, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

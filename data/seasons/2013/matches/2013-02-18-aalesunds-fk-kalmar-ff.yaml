@@ -29,7 +29,30 @@ events:
     type: goal
     team: away
     player: Tobias Eriksson
-externalReports: []
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Thomas Skog Martinussen
+      - Jonatan Tollås Nation
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Peter Orry Larsen
+      - Tremaine Stewart
+      - Demar Phillips
+      - Lars Fuhre
+      - Leke James
+    subs:
+      - Fredrik Carlsen
+      - Torbjørn Grytten
+      - Kjell Rune Sellin
+      - Christian Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6c69da8b87fdb14d395b8809dcb22939?page=22
+    date: 2013-02-19
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-kalmar-ff/2rnrls#1388637
@@ -47,6 +70,13 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c69da8b87fdb14d395b8809dcb22939?page=22
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-02-19, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

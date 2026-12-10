@@ -15,6 +15,7 @@ away:
   clubId: kristiansund
   score: 1
   halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
 events:
   - minute: 31
@@ -37,7 +38,25 @@ events:
     type: goal
     team: home
     player: Peter Orry Larsen
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Tero Mäntylä
+      - Oddbjørn Lie
+      - Jo Nymo Matland
+      - Aron Elis Thrándarson
+      - Thomas Skog Martinussen
+      - Peter Orry Larsen
+      - Daniel Gretarsson
+      - Carl Björk
+      - Torbjørn Grytten
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ef399de820bbdf91bf57dbf8398cad8b?page=20
+    date: 2015-02-14
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-kristiansund/2e4s7a#1892198
@@ -55,6 +74,14 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef399de820bbdf91bf57dbf8398cad8b?page=20
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-02-14, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

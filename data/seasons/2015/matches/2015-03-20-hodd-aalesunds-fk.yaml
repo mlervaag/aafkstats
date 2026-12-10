@@ -16,6 +16,8 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
+attendance: 647
+referee: Even Myrheim
 events:
   - minute: 65
     type: goal
@@ -33,7 +35,28 @@ events:
     type: red_card
     team: home
     player: Fredrik Aursnes
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Tero Mäntylä
+      - Oddbjørn Lie
+      - Daniel Gretarsson
+      - Torbjørn Grytten
+      - Vebjørn Hoff
+      - Henrik Rørvik Bjørdal
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Leke James
+    subs:
+      - Jo Nymo Matland
+      - Carl Björk
+      - Mostafa Abdellaoue
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/333bf2c1757406776e6afbc3ae4a8336?page=21
+    date: 2015-03-21
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/hodd-vs-aalesund/27i0yj#1892203
@@ -51,6 +74,15 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/333bf2c1757406776e6afbc3ae4a8336?page=21
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-03-21, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
