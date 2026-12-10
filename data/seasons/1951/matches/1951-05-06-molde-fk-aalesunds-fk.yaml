@@ -1,0 +1,76 @@
+id: 1951-05-06-molde-fk-aalesunds-fk
+date: 1951-05-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1951
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Johan Haukeberg
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/14fe5f99a9275195bd7944022ec2d98d?page=1
+    date: 1951-05-07
+  - publisher: Romsdals Budstikke
+    url: https://www.nb.no/items/aa9616e20a3e877b9ef9da06f2ee19c9?page=3
+    date: 1951-05-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa9616e20a3e877b9ef9da06f2ee19c9?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Romsdals Budstikke mandag 7.5.1951 s. 4 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mellom Ålesund og Molde ble spilt på Idrettsplassen «i går», søndag 6. mai, og endte 0–0, og kaller Molde hjemmelaget. Sunnmørsposten 7.5.1951 s. 2 har samme resultat og legger kampen til Moldebanen, men har ingen dagord. Tidens Krav 7.5.1951 s. 4 har 0–0 i resultatspalten. Kampen hører til sesongen 1950–51. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/14fe5f99a9275195bd7944022ec2d98d?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1951-05-07, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa9616e20a3e877b9ef9da06f2ee19c9?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Romsdals Budstikke 1951-05-07, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1951 (s. 13) fører «ÅFK—Molde 0—0» under «1. divisjon», uten stjerne for bortekamp.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+    page: "25"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1951 (s. 25) har 0–0 i Molde i 1. divisjon 7. distrikt våren 1951.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

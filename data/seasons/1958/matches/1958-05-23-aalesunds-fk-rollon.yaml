@@ -1,0 +1,123 @@
+id: 1958-05-23-aalesunds-fk-rollon
+date: 1958-05-23
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1958
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Jakob Foss
+events:
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    player: Arne Jeppesen
+  - minute: 83
+    type: goal
+    team: home
+    player: Arne Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e662eb0f735a9912bc460b442b67c9e5?page=4
+    date: 1958-05-24
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/aa0a8d05b709ae1bb87a2bbd7f93ce92?page=2
+    date: 1958-05-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e662eb0f735a9912bc460b442b67c9e5?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 24.5.1958 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK sikret 2. runderetten «i kampen mot Rollon på Aksla stadion i går», fredag 23. mai, med 2–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa0a8d05b709ae1bb87a2bbd7f93ce92?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis lørdag 24.5.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at byrivalene møttes til oppgjør i 1. runde «på Aksla stadion i går kveld», og at ÅFK vant 2–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e662eb0f735a9912bc460b442b67c9e5?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-05-24, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa0a8d05b709ae1bb87a2bbd7f93ce92?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1958-05-24, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+    page: "65"
+    fields:
+      - status
+      - competition
+    note: Resultatlisten (s. 65) fører NM 1958 1. runde ÅFK–Rollon 2–0. Resultatet er ikke ført herfra, se konfliktene.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører kampen under Cupen, trykt «ÅFK—Rollon 2—1».
+  - sourceId: sunnmore-fotballkrets-arsrapport-1958
+    page: "7"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Rollon 2–1 i NM 1958 1. runde.
+confidence: confirmed
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 24.5.1958 s. 5: ÅFK vant 2–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 24.5.1958 s. 3: ÅFK vant 2–1 etter 0–0 ved pause."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1958 s. 65: NM 1958 1. runde ÅFK–Rollon 2–0."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat og er enig med Sunnmørsposten, kretsens årsrapport og 1965-bladet om 2–1. Medlemsbladet for 1958 har 2–0."
+    locked: false
+tags: []
+aliases: {}
+manual: []

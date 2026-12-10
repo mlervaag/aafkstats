@@ -141,14 +141,16 @@ const datert1952Til1966 = new Set([
   "1966-09-25-clausenengen-aalesunds-fk", "1966-10-02-aalesunds-fk-andalsnes",
 ]);
 
-// Ti seriekamper fra 1948–49, 1949–50 og 1950–51 som Tidens Krav holdt tilbake, ble datert fra
+// Tolv seriekamper fra 1948–49, 1949–50 og 1950–51 som Tidens Krav holdt tilbake, ble datert fra
 // Sunnmørsposten og lest i sunnmorsposten-1948.yaml til -1951.yaml. Annonsene i avisa ga hjemmelaget
-// i byoppgjørene. De har fått sin egen gjennomgang og hører ikke til låsene.
+// i byoppgjørene. Molde–AaFK 1951 fikk dagen fra Romsdals Budstikke, fordi referatet i Sunnmørsposten
+// mangler dagord. De har fått sin egen gjennomgang og hører ikke til låsene.
 const datert1948Til1951 = new Set([
   "1948-08-20-aalesunds-fk-herd", "1948-10-17-herd-aalesunds-fk", "1949-05-08-aalesunds-fk-rollon",
-  "1949-08-07-aalesunds-fk-rollon", "1949-08-13-aalesunds-fk-molde-fk", "1950-08-13-aalesunds-fk-rollon",
+  "1949-08-07-aalesunds-fk-rollon", "1949-08-13-aalesunds-fk-molde-fk", "1950-05-02-rollon-aalesunds-fk",
+  "1950-08-13-aalesunds-fk-rollon",
   "1950-08-20-aalesunds-fk-molde-fk", "1950-09-03-hodd-aalesunds-fk", "1950-09-10-aalesunds-fk-hodd",
-  "1951-05-20-rollon-aalesunds-fk",
+  "1951-05-06-molde-fk-aalesunds-fk", "1951-05-20-rollon-aalesunds-fk",
 ]);
 
 // Tolv seriekamper fra 3. divisjon Møre 1977–1978 og 2. divisjon 1979 som Tidens Krav holdt
@@ -507,6 +509,9 @@ describe("newspaper enrichment status", () => {
       "1961-06-08-velledalen-ringen-aalesunds-fk", "1961-06-13-aalesunds-fk-rollon", "1961-06-25-aalesunds-fk-langevag",
       "1961-07-02-aalesunds-fk-brage", "1961-10-07-aalesunds-fk-aksla", "1961-10-22-aalesunds-fk-ostsiden-il",
       "1961-05-22-velledalen-ringen-aalesunds-fk",
+      // Og NM-kampen mot Rollon 23. mai 1958 og privatkampen borte mot Eid 18. juni 1961, som
+      // medlemsbladene førte med ulike resultater til en lokalavis avgjorde.
+      "1958-05-23-aalesunds-fk-rollon", "1961-06-18-eid-il-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

@@ -97,11 +97,15 @@ describe("Avisartikler i webarkivet", () => {
     // referatet i Sunnmørsposten, og det samme gjorde privatkampen mot Eid i oktober 1964.
     // Sunnmørsposten 1972 lenket ni referater til seriekamper som hadde en artikkel fra før.
     // Sunnmørsposten 1973 lenket åtte, og bortetapet mot Skarbøvik fikk sin første artikkel.
-    // Treningskampen mot Aksla i april 1964 kom til med referatet i Sunnmørsposten.
+    // Treningskampen mot Aksla i april 1964 kom til med referatet i Sunnmørsposten, Molde–AaFK i
+    // mai 1951 med referatene i Sunnmørsposten og Romsdals Budstikke, og Rollon–AaFK i mai 1950
+    // med referatet i Sunnmørsposten.
     // Sunnmørsposten 1974 lenket elleve referater til seriekamper som hadde en artikkel fra før.
     // Sunnmørsposten 1975 lenket ni, og hjemmekampen mot Lyn og bortekampen mot Vard fikk sin første.
-    expect(articles).toHaveLength(1959);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1526);
+    // NM-kampen mot Rollon i mai 1958 kom til med referatene i Sunnmørsposten og Sunnmøre
+    // Arbeideravis, og privatkampen mot Eid i juni 1961 med referatet i Fjordabladet.
+    expect(articles).toHaveLength(1965);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1530);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
@@ -113,7 +117,8 @@ describe("Avisartikler i webarkivet", () => {
     // har egne referater fra turneringskampene i 1964, der Sunnmørsposten ikke nevner målscorerne.
     // Adresseavisen og lokalavisene på de to linjene etter Romsdals Budstikke har laguttakene fra
     // 1994 og 2000–2004. Haugesunds Avis, Varden og Sarpen har også referater fra 1975 og 1976,
-    // der Sunnmørsposten mangler dagen eller lar to spillere dele et mål.
+    // der Sunnmørsposten mangler dagen eller lar to spillere dele et mål. Fjordabladet er Eids
+    // lokalavis og har referatet fra privatkampen Eid–ÅFK i juni 1961.
     const publishers = [
       "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
       "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
@@ -123,7 +128,7 @@ describe("Avisartikler i webarkivet", () => {
       "Vikebladet Vestposten", "Sør-Trøndelag", "Sunnmøringen", "Fjordenes Tidende", "Bergensavisen",
       "Haugesunds Avis", "Aftenposten", "Romerikes Blad", "Ringerikes Blad", "Sandefjords Blad",
       "Tønsbergs Blad", "Lindesnes", "Fædrelandsvennen",
-      "Varden", "Sarpen",
+      "Varden", "Sarpen", "Fjordabladet",
     ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
