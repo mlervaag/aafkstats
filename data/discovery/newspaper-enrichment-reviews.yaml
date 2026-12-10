@@ -12457,6 +12457,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-08-09-langevag-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 7188cccc9729a51cf2e920f8c8297930
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630810_81_183_1
+        url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+        issued: 1963-08-10
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 7188cccc9729a51cf2e920f8c8297930
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630810_81_183_1
+    url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+    issued: 1963-08-10
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-08-10, side 2, bekrefter Langevåg–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-08-18-lillestrom-aalesunds-fk
     status: conflict_candidate
     reviewMethod: ocr_api
