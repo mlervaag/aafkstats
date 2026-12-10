@@ -1,0 +1,134 @@
+# Lesinger fra faksimilen av Sunnmørsposten, landsdelsserien 1953: de seks seriekampene
+# Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Minuttet står bare når referatet sier det; «etter 4 min.» i andre omgang føres som 49 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» eller et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1953.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  "Nedregård": Karsten Nedregård
+  "Ystenes": Asbjørn Ystenes
+readings:
+  - matchId: 1953-05-25-aalesunds-fk-langevag
+    issueId: "313b892838ead0fcaa0f9f94aa7aa064"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19530526_71_117_1
+    issued: 1953-05-26
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 2500
+    referee: Odd Uri Øverland
+    refereeClub: Rollon
+    events:
+      - { minute: 15, printedMinute: "etter et kvarter", type: goal, team: home, player: Ødegaard }
+      - { minute: 35, printedMinute: "etter 35 min.", type: goal, team: away, player: Strandhaug }
+      - { minute: 52, printedMinute: "Etter 7 min.", type: penalty_goal, team: home, player: Øie }
+      - { minute: 85, printedMinute: "det 40 min.", type: goal, team: away }
+    eventsWithheld: >-
+      Referatet navngir ikke Langevågs målscorer til 2–2.
+    note: >-
+      Annen pinsedag. Spilt på stadion i Ålesund; høstkampen 1952 var i Langevåg. Tidens Krav
+      26.5.1953 s. 4 har 1–1, Romsdalsposten 26.5.1953 s. 2 har 2–2.
+  - matchId: 1953-08-30-rollon-aalesunds-fk
+    issueId: "09bc0709075670857dd727c858c90722"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19530831_71_200_1
+    issued: 1953-08-31
+    page: 2
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1800
+    referee: Olav Bigset
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away, player: Nedregård }
+      - { minute: 70, printedMinute: "etter 25 min.", type: goal, team: away, player: Ystenes }
+    note: >-
+      Byoppgjør. Hjemmelaget følger resultatspalten i Tidens Krav, som setter Rollon først.
+      Sunnmørspostens resultatliste setter AaFK først.
+  - matchId: 1953-09-20-langevag-aalesunds-fk
+    issueId: "d794268cd0b0cbd2933fd517b6add6b4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19530921_71_218_1
+    issued: 1953-09-21
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    referee: Sverre Myklebust
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home }
+      - { minute: 65, printedMinute: "etter 20 minutters spill", type: goal, team: away, player: Karsten Nedregård }
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Referatet navngir ikke Langevågs målscorere.
+    note: >-
+      Spilt i Langevåg; banen er ikke navngitt. Ingen tilskuertall.
+  - matchId: 1953-09-27-aalesunds-fk-orsta
+    issueId: "4966260da4e03f8bcf298d7dc173bed3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19530928_71_224_1
+    issued: 1953-09-28
+    page: 2
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    referee: Arthur Johansen
+    refereeClub: Rollon
+    events:
+      - { minute: 20, printedMinute: "i det 20. min.", type: goal, team: away }
+      - { minute: 60, printedMinute: "Etter et kvarter", type: goal, team: home, player: Grimstad }
+      - { minute: 80, printedMinute: "i det 35. min.", type: goal, team: home, player: Jan Larsen }
+      - { minute: 85, printedMinute: "Fem min. før slutt", type: goal, team: home, player: Trygve Olsen }
+    eventsWithheld: >-
+      Referatet navngir ikke Ørstas målscorer.
+    note: >-
+      Tidens Krav 28.9.1953 s. 2 har 3–0 i spalten. Romsdalsposten 28.9.1953 s. 5 har 3–1, men 1–0
+      til AaFK ved pause. Ingen tilskuertall.
+  - matchId: 1953-10-04-orsta-aalesunds-fk
+    issueId: "9d4b9149b23fec58957e39717c1095a4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19531005_71_230_1
+    issued: 1953-10-05
+    page: 2
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Ørsta stadion
+    referee: Knut Paulsen
+    events:
+      - { type: goal, team: away, player: Asbjørn Ystenes }
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: away, player: Ystenes }
+      - { type: goal, team: away, player: Johny Eide }
+      - { type: goal, team: home, player: Alf Eiken }
+      - { type: goal, team: away, player: Karsten Nedregård }
+    note: >-
+      Ingen minutter. Olsen ble skadet og erstattet av Eide i slutten av første omgang. Dommerens
+      klubb er trykt som AFK. Ingen tilskuertall.
+  - matchId: 1953-10-11-halsa-aalesunds-fk
+    issueId: "3dfd714bd50597970c8d464d82be5b83"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19531012_71_236_1
+    issued: 1953-10-12
+    page: 2
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Gressbanen
+    referee: Edvard Roven
+    events:
+      - { minute: 42, printedMinute: "i det 42 minutt", type: own_goal, team: away }
+      - { minute: 81, printedMinute: "i det 36. minutt", type: goal, team: away, player: Johny Eide }
+      - { type: goal, team: away, player: Karsten Nedregård }
+    note: >-
+      Selvmål av en Halsa-forsvarer. Spilt på Gressbanen i Kristiansund. Dommerens klubb står
+      ikke; Tidens Krav oppgir CFK. Ingen tilskuertall.

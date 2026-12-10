@@ -1,0 +1,70 @@
+id: 1965-08-15-herd-aalesunds-fk
+date: 1965-08-15
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: herd
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arne Henningsen
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 66
+    type: goal
+    team: home
+    player: Arnfinn Espeseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0215d405e84a1ec2f4dfea8e76734305?page=2
+    date: 1965-08-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0215d405e84a1ec2f4dfea8e76734305?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 16.8.1965 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at byrivalene Herd og AaFK spilte uavgjort 1–1 på Aksla «i går», søndag 15. august, etter 0–1 ved pause. Tidens Krav 16.8.1965 s. 8 har samme resultat. Arkivet har også en treningskamp Langevåg–AaFK samme dag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0215d405e84a1ec2f4dfea8e76734305?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-08-16, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–Herd 1–1 som bortekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

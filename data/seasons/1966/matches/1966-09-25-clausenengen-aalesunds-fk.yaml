@@ -1,0 +1,77 @@
+id: 1966-09-25-clausenengen-aalesunds-fk
+date: 1966-09-25
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1966
+  stage: regular_season
+home:
+  clubId: clausenengen
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: atlanten
+neutralVenue: false
+referee: Harry Elvsås
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Jan Nerland
+  - type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Jan Nerland
+  - minute: 80
+    type: goal
+    team: away
+    player: Leif Havnevik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5961ce82cc77f64c6bf9476bf9a27656?page=5
+    date: 1966-09-26
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/c2a64bd0b33a8ea70eb884440883ab10?page=5
+    date: 1966-09-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c2a64bd0b33a8ea70eb884440883ab10?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 26.9.1966 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at kampen på Atlanten stadion ble spilt «i går», søndag 25. september, og endte 2–2 etter 2–1 ved pause. Sunnmørsposten 26.9.1966 s. 6 og Tidens Krav 26.9.1966 s. 6 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5961ce82cc77f64c6bf9476bf9a27656?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-09-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c2a64bd0b33a8ea70eb884440883ab10?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1966-09-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

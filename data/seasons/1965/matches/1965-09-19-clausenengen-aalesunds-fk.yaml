@@ -1,0 +1,88 @@
+id: 1965-09-19-clausenengen-aalesunds-fk
+date: 1965-09-19
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1965
+  stage: regular_season
+home:
+  clubId: clausenengen
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 3
+venueId: atlanten
+neutralVenue: false
+referee: Asbjørn Talsethagen
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Olav Bakken
+  - type: goal
+    team: away
+    player: Oddmund Pedersen
+  - type: goal
+    team: away
+    player: Odd Inge Jansen
+  - minute: 40
+    type: goal
+    team: away
+    player: Oddmund Pedersen
+  - minute: 62
+    type: goal
+    team: home
+    player: Olav Bakken
+  - minute: 68
+    type: goal
+    team: away
+    player: Odd Inge Jansen
+  - minute: 85
+    type: goal
+    team: home
+    player: Kjell Pedersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c98b40c24eccd49ce8409f3564c18cb3?page=5
+    date: 1965-09-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c98b40c24eccd49ce8409f3564c18cb3?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 20.9.1965 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at kampen ble spilt på Atlanten stadion i Kristiansund «i går ettermiddag», søndag 19. september, og at AaFK vant 4–3 etter 3–1 ved pause. Tidens Krav 20.9.1965 s. 6 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c98b40c24eccd49ce8409f3564c18cb3?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-09-20, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "45"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1965 (s. 45) fører ÅFK–CFK 4–3 som bortekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

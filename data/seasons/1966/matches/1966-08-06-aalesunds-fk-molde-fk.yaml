@@ -1,0 +1,98 @@
+id: 1966-08-06-aalesunds-fk-molde-fk
+date: 1966-08-06
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1966
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Weiseth
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: John Johnsen
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+lineups:
+  home:
+    starters:
+      - Paul Urke
+      - Jarle Kleive
+      - Loe
+      - Harald Aarøe
+      - Oskar Pedersen
+      - Anton Huus
+      - Arnfinn Gjerde
+      - Steinar Nedregård
+      - Leif Bugge Aarøe
+      - Terje Refsnes
+      - John Johnsen
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e5f5cb8b86fbfa91ca7015328fc8ad1d?page=1
+    date: 1966-08-08
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/65bb338c9a1e838ddbba062c9eb05b92?page=6
+    date: 1966-08-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/65bb338c9a1e838ddbba062c9eb05b92?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 8.8.1966 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omtalen av runden kaller kampen på Aksla stadion «lørdagens», så den ble spilt lørdag 6. august. AaFK vant 2–0. Referatet i Sunnmørsposten 8.8.1966 s. 2 har samme resultat, men sier ikke dagen. Tidens Krav har ikke kampen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e5f5cb8b86fbfa91ca7015328fc8ad1d?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1966-08-08, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/65bb338c9a1e838ddbba062c9eb05b92?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1966-08-08, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts:
+  - field: referee
+    values:
+      - value: Weiseth
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/e5f5cb8b86fbfa91ca7015328fc8ad1d?page=1
+      - value: Per Waiset
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis: https://www.nb.no/items/65bb338c9a1e838ddbba062c9eb05b92?page=6"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+tags: []
+aliases: {}
+manual: []

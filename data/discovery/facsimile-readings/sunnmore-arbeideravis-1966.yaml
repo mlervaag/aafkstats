@@ -1,0 +1,56 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis 1966: dagen for AaFK–Molde 6. august og
+# CFK–AaFK 25. september. Referatene i Sunnmørsposten (sunnmorsposten-1966.yaml) har
+# resultatet, men ikke dagen. Bare fakta. Ingen avistekst, ingen bilder.
+#
+# Føres inn etter sunnmorsposten-1966.yaml med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1966.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+reviewLog: false
+readings:
+  - matchId: 1966-08-06-aalesunds-fk-molde-fk
+    issueId: "65bb338c9a1e838ddbba062c9eb05b92"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19660808_43_180_1
+    issued: 1966-08-08
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Per Waiset
+    refereeClub: Nordlandet
+    events:
+      - { minute: 15, printedMinute: "Etter et kvarter", type: goal, team: home, player: John Johnsen }
+      - { minute: 80, printedMinute: "da det gjensto ti minutter", type: goal, team: home, player: Leif Bugge Aarøe }
+    eventsWithheld: >-
+      Sunnmørsposten gir en annen tid for 2–0, så målene føres fra Sunnmørsposten, uten minutt for
+      2–0.
+    note: >-
+      Omtalen kaller kampen lørdagens, så den ble spilt lørdag 6. august. Sunnmørsposten skriver
+      dommeren Weiseth.
+  - matchId: 1966-09-25-clausenengen-aalesunds-fk
+    issueId: "c2a64bd0b33a8ea70eb884440883ab10"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19660926_43_222_1
+    issued: 1966-09-26
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Atlanten stadion
+    referee: Harry Elvsås
+    refereeClub: Molde
+    events:
+      - { type: goal, team: home, player: Jan Nerland }
+      - { type: goal, team: away, player: Leif Bugge Aarøe }
+      - { type: goal, team: home, player: Jan Nerland }
+      - { type: goal, team: away, player: Leif Havnevik }
+    eventsWithheld: >-
+      Målene føres fra Sunnmørsposten, som har minuttene.
+    note: >-
+      Referatet sier at kampen på Atlanten stadion ble spilt i går, søndag 25. september.
+      Havnevik, som scoret 2–2, var ytre venstre.

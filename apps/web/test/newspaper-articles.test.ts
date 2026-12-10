@@ -82,11 +82,13 @@ describe("Avisartikler i webarkivet", () => {
     // til fra juni og juli 1961 kom til med referatet i Sunnmørsposten, og to fra oktober 1961.
     // Sunnmørsposten 1948–1954, lest med innlogget tilgang, lenket 44 referater til, og fem kamper
     // fikk sin første artikkel. De tre kampene fra kretsens vårcup i april 1958 kom til med
-    // referatet i Sunnmørsposten, og så de tre kampene i Herds sommercup i juli 1958.
-    // Sunnmørsposten 1965–1966 lenket 18 referater til, og cupkampen mot Vålerenga i 1965 fikk
+    // referatet i Sunnmørsposten, og så de tre kampene i Herds sommercup i juli 1958. De 26
+    // seriekampene fra 1952–1954 og 1965–1966 som Sunnmørsposten daterer, kom til med referatet der,
+    // og tre av dem også med referatet i Sunnmøre Arbeideravis. Sunnmørsposten 1965–1966 lenket
+    // 18 referater til kampene som sto i arkivet fra før, og cupkampen mot Vålerenga i 1965 fikk
     // sin første artikkel.
-    expect(articles).toHaveLength(1818);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1438);
+    expect(articles).toHaveLength(1847);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1464);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

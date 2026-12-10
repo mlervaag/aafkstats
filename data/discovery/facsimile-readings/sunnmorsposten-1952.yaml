@@ -1,0 +1,163 @@
+# Lesinger fra faksimilen av Sunnmørsposten, landsdelsserien 1952: de sju seriekampene
+# Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Minuttet står bare når referatet sier det; «etter 4 min.» i andre omgang føres som 49 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» eller et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1952.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1952-06-01-aalesunds-fk-molde-fk
+    issueId: "86f9a9763caa6dc4bd27e64724c4d4a7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520603_70_125_1
+    issued: 1952-06-03
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1300
+    referee: Birger Lied jr.
+    refereeClub: Rollon
+    events:
+      - { minute: 49, printedMinute: "etter 4 min.", type: penalty_goal, team: away }
+    eventsWithheld: >-
+      Referatet sier bare at Moldes høyre half tok straffesparket, ikke hva han het.
+    note: >-
+      Pausen er ikke trykt, men kampens eneste mål kom i andre omgang. 1. pinsedag.
+  - matchId: 1952-08-03-aalesunds-fk-traeff
+    issueId: "d78da562f79e88359448e3c5d870d393"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520804_70_178_1
+    issued: 1952-08-04
+    page: 2
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 600
+    referee: Sverre Myklebust
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Karsten Nedregård }
+      - { type: goal, team: home, player: Helge Ødegård }
+      - { type: goal, team: home, player: Bernt Sulebust }
+      - { type: goal, team: home, player: Bernt Sulebust }
+    note: >-
+      Ingen minutter. Nedregård og Ødegård scoret før pause, Sulebust begge sine i første kvarter
+      av andre omgang. Referatet i Tidens Krav 4.8.1952 s. 4 sier 3–0.
+  - matchId: 1952-08-24-aalesunds-fk-orsta
+    issueId: "aa2f8f090aa08342f0bc4ffef773eec7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520825_70_196_1
+    issued: 1952-08-25
+    page: 2
+    printed: { home: 6, away: 2 }
+    halfTime: { home: 3, away: 1 }
+    venue: Aksla stadion
+    referee: Reidar Borch Walderhaug
+    events:
+      - { minute: 10, printedMinute: "etter 10 min.", type: goal, team: away }
+      - { minute: 15, printedMinute: "etter et kvarter", type: goal, team: home, player: Ødegård }
+      - { type: goal, team: home, player: Trygve Olsen }
+      - { minute: 38, printedMinute: "I det 38. min.", type: goal, team: home, player: Olsen }
+      - { minute: 51, printedMinute: "Seks min. ut i annen omgang", type: goal, team: home, player: Nedregård }
+      - { type: goal, team: away }
+      - { minute: 80, printedMinute: "I det 35. min.", type: goal, team: home, player: Ystenes }
+      - { minute: 85, printedMinute: "da det gjenstod 5 min.", type: goal, team: home, player: Nedregård }
+    eventsWithheld: >-
+      Referatet navngir ikke Ørstas to målscorere.
+    note: >-
+      Dommerens klubb står ikke. Tilskuertallet er gitt som et spenn.
+  - matchId: 1952-08-31-langevag-aalesunds-fk
+    issueId: "11cf8af3011d74736d01817294c77dd7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520901_70_202_1
+    issued: 1952-09-01
+    page: 3
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Langevågbanen
+    referee: Henningsen
+    refereeClub: Guard
+    events:
+      - { minute: 2, printedMinute: "etter to min.", type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Referatet navngir ingen av målscorerne.
+    note: >-
+      AaFK utliknet like etter Langevågs 1–0 og tok ledelsen i slutten av omgangen. Langevåg
+      snudde til 3–2 etter pause, og AaFK utliknet like før slutt. Ingen tilskuertall.
+  - matchId: 1952-09-07-molde-fk-aalesunds-fk
+    issueId: "3361262da13cb01124db4dda94be6c11"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520908_70_208_1
+    issued: 1952-09-08
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Rivalbanen
+    attendanceApprox: 800
+    referee: Olai Hoel
+    refereeClub: Træff
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Referatet navngir ingen av målscorerne.
+    note: >-
+      Trykt Rivals bane. Ett mål før pause og to etter. AaFK-keeper Skarbøvik ble skadet og byttet
+      med Einar Aas i pausen.
+  - matchId: 1952-09-21-hodd-aalesunds-fk
+    issueId: "8bb32437e6902e32e082206488ff1822"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520922_70_220_1
+    issued: 1952-09-22
+    page: 2
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Høddvoll
+    referee: Henningsen
+    refereeClub: Guard
+    events:
+      - { type: penalty_goal, team: home }
+      - { type: goal, team: away }
+      - { type: missed_penalty, team: away, player: Ole Walderhaug }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: penalty_goal, team: away, player: Trygve Olsen }
+    eventsWithheld: >-
+      Referatet navngir bare målscoreren på AaFKs siste mål.
+    note: >-
+      Walderhaug fikk straffesparket reddet i første omgang. Trygve Olsen avgjorde på straffe i
+      siste del av kampen. Ingen tilskuertall.
+  - matchId: 1952-09-28-aalesunds-fk-hodd
+    issueId: "006475065875c7a53404d4ca1b07c3bf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19520929_70_226_1
+    issued: 1952-09-29
+    page: 3
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    referee: Olav Bigset
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Valderhaug }
+      - { type: goal, team: home, player: Nedregård }
+      - { minute: 55, printedMinute: "etter 10 min.", type: goal, team: home, player: Korsnes }
+      - { minute: 90, printedMinute: "i kampens siste minutt", type: goal, team: home, player: Ødegaard }
+    eventsWithheld: >-
+      Referatet navngir ikke Hødds målscorer.
+    note: >-
+      Hødd tok ledelsen etter de første ti minuttene. Tidens Krav 29.9.1952 har 4–1 i referatet og
+      tabellen, men 5–1 i spalten. Ingen tilskuertall.
