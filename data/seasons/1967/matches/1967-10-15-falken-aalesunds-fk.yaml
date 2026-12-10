@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: lerkendal-stadion
 neutralVenue: false
+referee: Johan Riseth
 events:
   - minute: 85
     type: goal
@@ -27,6 +28,9 @@ externalReports:
     date: 1967-10-14
   - publisher: Tidens Krav
     url: https://www.nb.no/items/62708b1195e68d7f23490d81abc5fccc?page=5
+    date: 1967-10-16
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/249a461206f5b2f9855d01cd13993d1d?page=1
     date: 1967-10-16
 providers:
   - providerId: rsssf
@@ -64,6 +68,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1967-10-16, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/249a461206f5b2f9855d01cd13993d1d?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-10-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1967
     page: "5"
