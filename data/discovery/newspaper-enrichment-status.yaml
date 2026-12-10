@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2187
-  withSmpMention: 1264
-  matchReports: 1162
-  postMatchEvidence: 1171
-  canonicalLinked: 1192
-  ocrCorrelated: 1177
-  facsimileReviewed: 996
+  canonicalMatchesInScope: 2189
+  withSmpMention: 1266
+  matchReports: 1164
+  postMatchEvidence: 1173
+  canonicalLinked: 1194
+  ocrCorrelated: 1179
+  facsimileReviewed: 998
   noOcrCandidate: 92
   notFound: 0
   pending: 901
   residualQueue: 1040
-  enrichmentComplete: 1147
+  enrichmentComplete: 1149
   residualNoOcrCandidate: 92
   residualConflictCandidate: 15
   residualPreviewOnly: 18
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1213
-  goalscorers: 1649
-  arenas: 1605
+  goalscorers: 1650
+  arenas: 1607
   attendances: 1303
-  referees: 1540
-  halfTimeScores: 1859
+  referees: 1542
+  halfTimeScores: 1861
   conflictCandidates: 15
   newLineups: 0
   newPlayers: 12173
   newGoalscorers: 0
-  newEvents: 3008
+  newEvents: 3012
   newArenas: 590
   newAttendances: 498
-  newReferees: 693
-  newHalfTimeScores: 699
+  newReferees: 695
+  newHalfTimeScores: 701
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2040
-  ocrCandidates: 1998
-  visuallyReviewedPages: 997
+  searchedIssues: 2042
+  ocrCandidates: 2000
+  visuallyReviewedPages: 999
   averageCandidatesPerReviewedMatch: 1.55
 seasons:
   "1915":
@@ -1660,45 +1660,45 @@ seasons:
     visuallyReviewedPages: 0
     averageCandidatesPerReviewedMatch: 3.5
   "1961":
-    canonicalMatchesInScope: 28
-    withSmpMention: 16
-    matchReports: 16
-    postMatchEvidence: 16
-    canonicalLinked: 16
-    ocrCorrelated: 16
-    facsimileReviewed: 16
+    canonicalMatchesInScope: 30
+    withSmpMention: 18
+    matchReports: 18
+    postMatchEvidence: 18
+    canonicalLinked: 18
+    ocrCorrelated: 18
+    facsimileReviewed: 18
     noOcrCandidate: 4
     notFound: 0
     pending: 8
     residualQueue: 12
-    enrichmentComplete: 16
+    enrichmentComplete: 18
     residualNoOcrCandidate: 4
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 1
-    goalscorers: 5
-    arenas: 17
+    goalscorers: 6
+    arenas: 19
     attendances: 1
-    referees: 10
-    halfTimeScores: 18
+    referees: 12
+    halfTimeScores: 20
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 16
+    newEvents: 20
     newArenas: 2
     newAttendances: 0
-    newReferees: 7
-    newHalfTimeScores: 14
+    newReferees: 9
+    newHalfTimeScores: 16
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 24
-    ocrCandidates: 24
-    visuallyReviewedPages: 16
-    averageCandidatesPerReviewedMatch: 1.2
+    searchedIssues: 26
+    ocrCandidates: 26
+    visuallyReviewedPages: 18
+    averageCandidatesPerReviewedMatch: 1.18
   "1962":
     canonicalMatchesInScope: 35
     withSmpMention: 28
@@ -17868,6 +17868,109 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1961-10-07-aalesunds-fk-aksla
+    date: 1961-10-07
+    season: 1961
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: treningskamp
+    homeAway: home
+    score: 4-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 08b18ef1909024aa5b51f8236b0276c1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611009_79_234_1
+      url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+      issued: 1961-10-09
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 4
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-10-09, side 6, bekrefter Aalesunds FK–Aksla 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-10-22-aalesunds-fk-ostsiden-il
+    date: 1961-10-22
+    season: 1961
+    opponent: Østsiden Idrettslag
+    opponentClubId: ostsiden-il
+    competition: treningskamp
+    homeAway: home
+    score: 3-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 00a015e80c56ee8d29bb9ff12edb0850
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611023_79_246_1
+      url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+      issued: 1961-10-23
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1961-10-23, side 8, bekrefter Aalesunds FK–Østsiden Idrettslag 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-03-31-brattvag-aalesunds-fk
     date: 1962-03-31
     season: 1962

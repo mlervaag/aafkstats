@@ -1,0 +1,61 @@
+id: 1961-10-22-aalesunds-fk-ostsiden-il
+date: 1961-10-22
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1961
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: ostsiden-il
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannessen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+    date: 1961-10-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 23.10.1961 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Østsiden 3–2 og sier at gjestene slapp inn tre mål på Aksla «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-10-23, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Østsiden 3—2».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

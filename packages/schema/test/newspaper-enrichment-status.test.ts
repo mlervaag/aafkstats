@@ -366,7 +366,8 @@ describe("newspaper enrichment status", () => {
     // 1962 i sunnmorsposten-1962.yaml var ikke i arkivet da batchen ble kjørt, og heller ikke de
     // fem som ble lest der etterpå: Sommercupen og privatkampen mot Herd i august. Det samme gjelder
     // de sju privat- og turneringskampene fra 1961 som ble lagt til sunnmorsposten-1961.yaml, og de
-    // fire fra juni og juli 1961: VRF, Rollon, NM-kampen mot Langevåg og Tippecupen mot Brage.
+    // fire fra juni og juli 1961: VRF, Rollon, NM-kampen mot Langevåg og Tippecupen mot Brage. Så
+    // kom privatkampene mot Aksla og Østsiden i oktober 1961.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -389,7 +390,7 @@ describe("newspaper enrichment status", () => {
       "1961-07-10-aalesunds-fk-aksla", "1961-07-16-valder-aalesunds-fk", "1961-07-16-langevag-aalesunds-fk",
       "1961-07-21-aalesunds-fk-herd",
       "1961-06-08-velledalen-ringen-aalesunds-fk", "1961-06-13-aalesunds-fk-rollon", "1961-06-25-aalesunds-fk-langevag",
-      "1961-07-02-aalesunds-fk-brage",
+      "1961-07-02-aalesunds-fk-brage", "1961-10-07-aalesunds-fk-aksla", "1961-10-22-aalesunds-fk-ostsiden-il",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

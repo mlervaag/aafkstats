@@ -6603,6 +6603,85 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1961-09-25, side 6, bekrefter Kristiansund Fotballklubb–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-10-07-aalesunds-fk-aksla
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 08b18ef1909024aa5b51f8236b0276c1
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611009_79_234_1
+        url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+        issued: 1961-10-09
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 08b18ef1909024aa5b51f8236b0276c1
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611009_79_234_1
+    url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+    issued: 1961-10-09
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-10-09, side 6, bekrefter Aalesunds FK–Aksla 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1961-10-22-aalesunds-fk-ostsiden-il
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 00a015e80c56ee8d29bb9ff12edb0850
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611023_79_246_1
+        url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+        issued: 1961-10-23
+        page: "8"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 00a015e80c56ee8d29bb9ff12edb0850
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611023_79_246_1
+    url: https://www.nb.no/items/00a015e80c56ee8d29bb9ff12edb0850?page=7
+    issued: 1961-10-23
+    page: "8"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1961-10-23, side 8, bekrefter Aalesunds FK–Østsiden Idrettslag 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1962-03-31-brattvag-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile

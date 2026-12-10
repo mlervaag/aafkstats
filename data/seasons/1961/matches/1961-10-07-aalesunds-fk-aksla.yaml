@@ -1,0 +1,81 @@
+id: 1961-10-07-aalesunds-fk-aksla
+date: 1961-10-07
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: treningskamp
+  season: 1961
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: aksla
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Olav Bigset
+events:
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Thorbjørn Østrem
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+    date: 1961-10-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2ef63674120ea3c71c97ebc348708265?page=12
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 7.10.1961 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp ÅFK–Aksla «i dag, lørdag 7. okt.» kl. 16 på Aksla stadion, og forhåndsomtalen på s. 9 sier at kampen spilles «i dag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 9.10.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir privatkampen ÅFK–Aksla 4–0, men har ikke noe dagord. Dagen er fra annonsen og forhåndsomtalen lørdag 7.10. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/08b18ef1909024aa5b51f8236b0276c1?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-10-09, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Aksla 4—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
