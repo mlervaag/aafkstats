@@ -6927,6 +6927,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1955-06-20, side 2, bekrefter Aalesunds FK–Langevåg 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1955-07-10-hodd-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: f94d52bed34743a9070a169a40717e23
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550711_73_157_1
+        url: https://www.nb.no/items/f94d52bed34743a9070a169a40717e23?page=1
+        issued: 1955-07-11
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: f94d52bed34743a9070a169a40717e23
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550711_73_157_1
+    url: https://www.nb.no/items/f94d52bed34743a9070a169a40717e23?page=1
+    issued: 1955-07-11
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1955-07-11, side 2, bekrefter Hødd–Aalesunds FK 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1955-07-11-aalesunds-fk-hodd
     status: ocr_correlated
     reviewMethod: ocr_api

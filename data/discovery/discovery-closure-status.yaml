@@ -36,21 +36,21 @@ totals:
   legacyAiReviewed: 247
   supersededReview: 109
   canonicalized: 55
-  matchedExisting: 390
-  community: 9
-  rejected: 47
-  pendingVisualReview: 249
+  matchedExisting: 391
+  community: 8
+  rejected: 48
+  pendingVisualReview: 248
   requiresRevalidation: 7
   pendingCanonicalization: 0
   candidateExhausted: 0
   noCandidate: 5
   terminal_canonicalized: 55
-  terminal_matched_existing_canonical: 390
+  terminal_matched_existing_canonical: 391
   terminal_visually_reviewed_unresolved: 17
-  terminal_community_research: 9
+  terminal_community_research: 8
   terminal_rejected_different_event: 13
   terminal_rejected_non_senior: 3
-  terminal_rejected_source_mismatch: 31
+  terminal_rejected_source_mismatch: 32
   terminal_candidate_exhausted: 0
   terminal_no_candidate: 5
   terminal_superseded_by_newer_pipeline: 0
@@ -111,10 +111,10 @@ periods:
     candidateCovered: 339
     validReview: 8
     staleReview: 0
-    needsVisualReview: 12
+    needsVisualReview: 11
     requiresRevalidation: 0
     readyForCanonicalization: 0
-    terminal: 332
+    terminal: 333
   1965-1974:
     total: 55
     pilot: 11
@@ -353,7 +353,6 @@ closureQueue:
     - srcclaim-11784ad46531c54f82d9889587061b2c
     - srcclaim-3a8cfcd476a13aa50aba605d0a4a1ce7
     - srcclaim-d49222dfd8c1960a46c6d47b6121a02c
-    - srcclaim-0add28d1fae17eeaf7204d362a5b38d5
     - srcclaim-9174bef2c046d910310efca1a9461c20
     - srcclaim-30762231781aae21e2af772ce886896f
     - srcclaim-ba111aae0dcce8e73f5fde641d3ad271
@@ -410,7 +409,6 @@ closureQueue:
     - srcclaim-b6e2d8b37e0f3b14fdf34798c8ddc730
     - srcclaim-35acc11c998eec8bf7925bc620d7320a
     - srcclaim-009be4bcaf163e66abb07bc0fabf56d3
-    - srcclaim-da1e14dbd8f10d859e6d8eef7fb407ee
     - srcclaim-96e0c358d0316c5951b48f45ace11485
     - srcclaim-63a469ed8519ea4ff07ee64b885cecc0
     - srcclaim-b227025ac3a81b92d2f85a8cf7b21bc4
@@ -669,12 +667,12 @@ closureQueue:
     - srcclaim-e99e91456dfadea42ea52b4bb00618b9
     - srcclaim-ee2bc079f0040f6b519cf7570da70774
     - srcclaim-0352abea071516f43053c02fc25a6f34
+    - srcclaim-0add28d1fae17eeaf7204d362a5b38d5
     - srcclaim-0dfb306489f7c0a216266b28facb89ae
     - srcclaim-19185dcf27d75a1a0a1dcc937db50fbd
     - srcclaim-1abafb89cc58ad29aa53ee60bbba9b5d
     - srcclaim-272ec0a8c28315844615bafa02ad72ca
     - srcclaim-29c01767b0490745b3b2a2b445d79263
-    - srcclaim-5d4e143a5195147296abf9c1f2d58d9a
     - srcclaim-5e9a0e95554ba9e83a21fb33e81ab9e0
     - srcclaim-60216f88ebe8ef2385c204de20113502
     - srcclaim-6037bf8d11d892c68c6c465909ee9dbd
@@ -690,6 +688,7 @@ closureQueue:
     - srcclaim-cf5b2a1a3c1ff748b9e92c5e7431e384
     - srcclaim-d01c730a79a017bbb6e32bd310524533
     - srcclaim-d201e63fca090da40cb3e070a9aba460
+    - srcclaim-d4bc732e12b168f7754aa5122dfb759d
     - srcclaim-e657abb3a63730d4082b5c72fbb7e219
     - srcclaim-f364156874fc415012083d3ae2b14528
     - srcclaim-f56b5f89b2ff7e53a989d6e919276945
@@ -960,7 +959,6 @@ closureQueue:
         - srcclaim-11784ad46531c54f82d9889587061b2c
         - srcclaim-3a8cfcd476a13aa50aba605d0a4a1ce7
         - srcclaim-d49222dfd8c1960a46c6d47b6121a02c
-        - srcclaim-0add28d1fae17eeaf7204d362a5b38d5
         - srcclaim-09d6a174f2efec243d4c8fe94918d88f
         - srcclaim-09ee45e272d9c3f78bff009b126d7e94
         - srcclaim-0f27d99a4728faf0f474ab4555ff2510
@@ -16371,14 +16369,14 @@ entries:
       claimResolution: sibling_group_only
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1955-07-10-hodd-aalesunds-fk
     community:
       status: published
       caseIds:
         - nb-research-medlemsblad-for-aalesunds-fotb-1965-a2c9-1955-30-sibling-resolution
-    workflowStatus: community_research
-    terminalStatus: community_research
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-dc2d6c4cd582dc3caa133756e7220d29
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
@@ -19228,8 +19226,11 @@ entries:
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    withdrawn:
+      withdrawnAt: 2026-12-10
+      reason: "Viste til side 30 som «Landsdelsserien 1957/58 (vår): ÅFK–KFK 2–1». Siden omtaler serien uten enkeltresultater. «ÅFK—KFK 2—1» på side 29 gjelder første runde i KFKs jubileumsturnering, med 2 × 20 minutter. A-laget møtte ikke KFK i serien våren 1958."
+    workflowStatus: rejected_source_mismatch
+    terminalStatus: rejected_source_mismatch
   - sourceClaimId: srcclaim-0dfb306489f7c0a216266b28facb89ae
     relatedSourceClaimIds:
       - srcclaim-4ca1088dd9fd8d5b5db85e501934b51f
@@ -19417,45 +19418,6 @@ entries:
     canonical:
       status: existing_match
       matchId: 1958-06-26-skarbovik-aalesunds-fk
-    community:
-      status: none
-      caseIds: []
-    workflowStatus: matched_existing_canonical
-    terminalStatus: matched_existing_canonical
-  - sourceClaimId: srcclaim-5d4e143a5195147296abf9c1f2d58d9a
-    relatedSourceClaimIds:
-      - srcclaim-d4bc732e12b168f7754aa5122dfb759d
-    sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
-    currentCoordinate:
-      season: 1958
-      no: 9
-      hypothesisId: medlemsblad-for-aalesunds-fotb-1958-5725#1958-009
-    legacyHypothesisIds:
-      - forstedivisjon-1958-kfk-0-0
-    discoveryOrigins:
-      - pr198_wide_retrieval
-      - pr201_wave2
-    reviewUnitId: 1958|kfk
-    retrieval:
-      hasCandidates: true
-      candidateCount: 5
-      candidatePriority: medium
-      bestCandidate:
-        candidateId: nb-cand-medlemsblad-for-aalesunds-fotb-1958-5725-1958-009-f105aaa7-p2
-        rank: 1
-        pageUrl: https://www.nb.no/items/f105aaa718b018a2652a86d99687e16e?page=2
-    selection: wave2
-    review:
-      status: never_reviewed
-      basis: none
-      validity: not_applicable
-      sourceCoordinateAtReview: null
-      actualVisualSource: null
-      claimResolution: insufficient
-      canonicalEligibility: insufficient
-    canonical:
-      status: existing_match
-      matchId: 1958-08-17-kfk-aalesunds-fk
     community:
       status: none
       caseIds: []
@@ -20063,6 +20025,44 @@ entries:
     canonical:
       status: existing_match
       matchId: 1958-05-23-aalesunds-fk-rollon
+    community:
+      status: none
+      caseIds: []
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
+  - sourceClaimId: srcclaim-d4bc732e12b168f7754aa5122dfb759d
+    relatedSourceClaimIds: []
+    sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    currentCoordinate:
+      season: 1958
+      no: 20
+      hypothesisId: medlemsblad-for-aalesunds-fotb-1965-a2c9#1958-020
+    legacyHypothesisIds:
+      - forstedivisjon-1958-kfk-0-0
+    discoveryOrigins:
+      - pr198_wide_retrieval
+      - pr201_wave2
+    reviewUnitId: 1958|kfk
+    retrieval:
+      hasCandidates: true
+      candidateCount: 5
+      candidatePriority: medium
+      bestCandidate:
+        candidateId: nb-cand-medlemsblad-for-aalesunds-fotb-1958-5725-1958-009-f105aaa7-p2
+        rank: 1
+        pageUrl: https://www.nb.no/items/f105aaa718b018a2652a86d99687e16e?page=2
+    selection: wave2
+    review:
+      status: never_reviewed
+      basis: none
+      validity: not_applicable
+      sourceCoordinateAtReview: null
+      actualVisualSource: null
+      claimResolution: insufficient
+      canonicalEligibility: insufficient
+    canonical:
+      status: existing_match
+      matchId: 1958-08-17-kfk-aalesunds-fk
     community:
       status: none
       caseIds: []
