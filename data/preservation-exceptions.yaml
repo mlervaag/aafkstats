@@ -43,3 +43,18 @@ exceptions:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
         page: "80"
+  - entity: match
+    id: 1955-07-11-aalesunds-fk-hodd
+    path: file
+    change: delete_file
+    reason: >
+      Kampen er juniorkampen. Arkivet førte ÅFK–Hødd 3–1 som NM-kamp mandag 11.7.1955 etter
+      Sunnmørsposten 12.7.1955 s. 3, uten at faksimilen var kontrollert. Siden er lest i faksimile
+      og sier at ÅFKs juniorlag slo Hødd 3–1 «søndag» i Ulsteinvik. A-lagene møttes samme søndag
+      10. juli i en privatkamp på Høddvoll, som Hødd vant 4–1 (Sunnmørsposten 11.7.1955 s. 2 og
+      Vikebladet 14.7.1955 s. 2). Den kampen føres som 1955-07-10-hodd-aalesunds-fk.
+    sources:
+      - sourceId: sunnmorsposten-19550712-72ce25c9d52ad9c0c0937ee36af075e5
+        page: "3"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "14"
