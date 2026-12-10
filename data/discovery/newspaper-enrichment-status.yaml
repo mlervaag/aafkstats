@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2260
-  withSmpMention: 1372
-  matchReports: 1273
-  postMatchEvidence: 1282
-  canonicalLinked: 1302
-  ocrCorrelated: 1288
-  facsimileReviewed: 1133
+  canonicalMatchesInScope: 2261
+  withSmpMention: 1373
+  matchReports: 1274
+  postMatchEvidence: 1283
+  canonicalLinked: 1303
+  ocrCorrelated: 1289
+  facsimileReviewed: 1134
   noOcrCandidate: 85
   notFound: 0
   pending: 871
   residualQueue: 1001
-  enrichmentComplete: 1259
+  enrichmentComplete: 1260
   residualNoOcrCandidate: 85
   residualConflictCandidate: 14
   residualPreviewOnly: 17
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1216
-  goalscorers: 1707
+  goalscorers: 1708
   arenas: 1691
   attendances: 1307
-  referees: 1642
-  halfTimeScores: 1964
+  referees: 1643
+  halfTimeScores: 1965
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12228
   newGoalscorers: 0
-  newEvents: 3222
+  newEvents: 3227
   newArenas: 646
   newAttendances: 502
-  newReferees: 795
-  newHalfTimeScores: 804
+  newReferees: 796
+  newHalfTimeScores: 805
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2057
-  ocrCandidates: 2017
-  visuallyReviewedPages: 1134
+  searchedIssues: 2058
+  ocrCandidates: 2018
+  visuallyReviewedPages: 1135
   averageCandidatesPerReviewedMatch: 1.45
 seasons:
   "1915":
@@ -1740,45 +1740,45 @@ seasons:
     visuallyReviewedPages: 13
     averageCandidatesPerReviewedMatch: 2.65
   "1963":
-    canonicalMatchesInScope: 30
-    withSmpMention: 29
-    matchReports: 29
-    postMatchEvidence: 29
-    canonicalLinked: 29
-    ocrCorrelated: 27
-    facsimileReviewed: 19
+    canonicalMatchesInScope: 31
+    withSmpMention: 30
+    matchReports: 30
+    postMatchEvidence: 30
+    canonicalLinked: 30
+    ocrCorrelated: 28
+    facsimileReviewed: 20
     noOcrCandidate: 0
     notFound: 0
     pending: 1
     residualQueue: 3
-    enrichmentComplete: 27
+    enrichmentComplete: 28
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 7
-    goalscorers: 15
+    goalscorers: 16
     arenas: 17
     attendances: 3
-    referees: 14
-    halfTimeScores: 18
+    referees: 15
+    halfTimeScores: 19
     conflictCandidates: 2
     newLineups: 0
     newPlayers: 112
     newGoalscorers: 0
-    newEvents: 33
+    newEvents: 38
     newArenas: 4
     newAttendances: 3
-    newReferees: 12
-    newHalfTimeScores: 16
+    newReferees: 13
+    newHalfTimeScores: 17
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 56
-    ocrCandidates: 55
-    visuallyReviewedPages: 19
-    averageCandidatesPerReviewedMatch: 1.9
+    searchedIssues: 57
+    ocrCandidates: 56
+    visuallyReviewedPages: 20
+    averageCandidatesPerReviewedMatch: 1.87
   "1964":
     canonicalMatchesInScope: 31
     withSmpMention: 25
@@ -24739,6 +24739,58 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-08-09-langevag-aalesunds-fk
+    date: 1963-08-09
+    season: 1963
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: treningskamp
+    homeAway: away
+    score: 1-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7188cccc9729a51cf2e920f8c8297930
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630810_81_183_1
+      url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+      issued: 1963-08-10
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1963-08-10, side 2, bekrefter Langevåg–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-08-18-lillestrom-aalesunds-fk
     date: 1963-08-18
     season: 1963
