@@ -1,0 +1,35 @@
+# Lesinger fra faksimilen av Romsdals Budstikke, Molde–AaFK i 1. divisjon våren 1951. Bare
+# fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten 7.5.1951 s. 2 er lest først og har resultatet, men ingen dagord. Romsdals
+# Budstikke er Molde-avisa og har eget referat med dagen. Tidens Krav 7.5.1951 s. 4 og
+# Sunnmørsposten bekrefter resultatet.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/romsdals-budstikke-1951.yaml
+contract: nb-facsimile-readings@1
+newspaper: Romsdals Budstikke
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing, så den kan
+  etterprøves av andre med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1951-05-06-molde-fk-aalesunds-fk
+    issueId: "aa9616e20a3e877b9ef9da06f2ee19c9"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_19510507_109_102_1
+    issued: 1951-05-07
+    page: 4
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 900
+    events: []
+    note: >-
+      Eget referat. Kampen ble spilt på Idrettsplassen «i går», og referatet kaller Molde
+      hjemmelaget. Tilskuertallet er gitt som «bortimot 900». Ingen dommer i den delen av
+      referatet som står på s. 4.
