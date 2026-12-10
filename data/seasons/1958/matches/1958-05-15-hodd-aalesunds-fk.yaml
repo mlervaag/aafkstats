@@ -49,7 +49,15 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1958-05-16, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+    page: "75"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 75) fører Hødd–ÅFK 0–1 på Høddvoll i landsdelsserien Møre 1957/58.
 confidence: confirmed
 conflicts: []
 tags: []

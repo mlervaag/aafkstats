@@ -1,0 +1,84 @@
+id: 1958-04-19-aalesunds-fk-skarbovik
+date: 1958-04-19
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1958
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 1
+venueId: norvebana
+neutralVenue: true
+referee: Reidar Borch Walderhaug
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8eacf3657a4d8fa20606fc3dc07ddcd1?page=5
+    date: 1958-04-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0e044619f65982bf86c1c5dbb485e8b1?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 19.4.1958 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen sier at ÅFK og Skarbøvik møtes i finalen i vårcupen på Nørvebana «i dag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8eacf3657a4d8fa20606fc3dc07ddcd1?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 21.4.1958 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Skarbøvik 3–1 i finalen i kretsens vårcup «på Nørve lørdag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8eacf3657a4d8fa20606fc3dc07ddcd1?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-04-21, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+    page: "65"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 65) fører ÅFK–Skarbøvik 3–1 i finalen i Vårcupen 1958.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Skarbøvik 3—1 (Finale)» under Vår-cupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1958
+    page: "6"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Skarbøvik 3–1 som finalen i Åpningscupen 1958.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
