@@ -8360,6 +8360,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1957-06-15, side 6, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-30-stranda-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: bb487a3f99fd3f124a45558187bb1547
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570701_75_147_1
+        url: https://www.nb.no/items/bb487a3f99fd3f124a45558187bb1547?page=1
+        issued: 1957-07-01
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: bb487a3f99fd3f124a45558187bb1547
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570701_75_147_1
+    url: https://www.nb.no/items/bb487a3f99fd3f124a45558187bb1547?page=1
+    issued: 1957-07-01
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-07-01, side 2, bekrefter Stranda–Aalesunds FK 3–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-07-16-aalesunds-fk-herd
     status: ocr_correlated
     reviewMethod: facsimile
