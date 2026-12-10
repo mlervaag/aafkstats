@@ -416,6 +416,10 @@ describe("newspaper enrichment status", () => {
       // Cupkampene og privatkampen fra 1957 og NM-kampen mot Molde 1958 er lest i lesefilene.
       "1957-04-11-aalesunds-fk-spjelkavik", "1957-04-13-aalesunds-fk-rollon", "1957-06-09-aalesunds-fk-eid-il",
       "1957-06-14-aalesunds-fk-aksla", "1957-07-16-aalesunds-fk-herd", "1958-06-22-aalesunds-fk-molde-fk",
+      // Det samme gjelder åtte kamper fra 1955 og privatkampen mot Aksla i april 1957.
+      "1955-04-17-aalesunds-fk-aksla", "1955-04-30-skarbovik-aalesunds-fk", "1955-06-18-aalesunds-fk-langevag",
+      "1955-07-12-aalesunds-fk-snogg", "1955-07-19-arstad-il-aalesunds-fk", "1955-07-21-voss-aalesunds-fk",
+      "1955-07-29-aalesunds-fk-herd", "1955-08-02-aalesunds-fk-rollon", "1957-04-07-aalesunds-fk-aksla",
       "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
       "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
       "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",
