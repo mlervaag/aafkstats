@@ -47,6 +47,22 @@ events:
     player: Nils Jørgensen
     playerOff: Hallstein Kvisvik
 lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Frank Austdal
+      - Jarle Ødegård
+      - Eivind Syversen
+      - Sture Fladmark
+      - Petter Hagen
+      - Morten Kristiansen
+      - Erling Ytterland
+      - Lars Johan Bjerknes
+      - Einar Arne Roth
+      - Arild Holm
+    subs:
+      - Axel Martinussen
+      - Flemming Dyrkorn
   away:
     starters:
       - Terje Sjøasæter
@@ -101,6 +117,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Tidens Krav 1988-06-13, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f9e6d728321508b6a6770ed7094401c1?page=13
+    retrievedAt: 2026-12-09
+    fields:
+      - lineups.home
+    note: Lest i faksimile av Sunnmørsposten 1988-06-13, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1988
     page: "16"
