@@ -18,10 +18,31 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 attendance: 2500
-events: []
+referee: Haukeberg
+events:
+  - type: goal
+    team: away
+    player: Paul Fornes
+  - type: goal
+    team: home
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Gjerde
+  - minute: 50
+    type: goal
+    team: away
+    player: Fornes
+  - minute: 52
+    type: goal
+    team: home
+    player: Gjerde
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0fea6edbf021d5eba710ee234fd28360?page=7
+    date: 1965-08-02
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a36875a4e02ea5ab5f3a3384e8a4e9ce?page=2
     date: 1965-08-02
 providers:
   - providerId: rsssf
@@ -56,6 +77,14 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Tidens Krav 1965-08-02, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a36875a4e02ea5ab5f3a3384e8a4e9ce?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-08-02, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1965
     page: "4"

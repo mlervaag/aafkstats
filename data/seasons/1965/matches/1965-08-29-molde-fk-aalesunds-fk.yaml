@@ -9,11 +9,12 @@ competition:
 home:
   clubId: molde-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
+venueId: molde-idrettspark
 neutralVenue: false
 referee: Nils Henriksen
 events:
@@ -39,6 +40,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/297b4a12c2cba6ef8c813afae742d45a?page=9
     date: 1965-08-30
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3542c38133455ea1acdc8739faa362d3?page=2
+    date: 1965-08-30
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/297b4a12c2cba6ef8c813afae742d45a?page=9
@@ -58,6 +62,15 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Tidens Krav 1965-08-30, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3542c38133455ea1acdc8739faa362d3?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-08-30, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
