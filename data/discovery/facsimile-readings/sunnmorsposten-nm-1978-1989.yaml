@@ -1,0 +1,330 @@
+# Lesinger fra faksimilen av Sunnmørsposten: NM-kampene 1978 og 1985–1989 som manglet i arkivet.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Kampene 1985–1989 er ført inn fra RSSSF (#486). AaFK–KFK 1978 sto ikke hos RSSSF og er ført
+# inn fra denne lesingen. Cupboksene har resultat og pause, bane, tilskuere, mål med stilling og
+# minutt, dommer med klubb og gule kort uten minutt. AaFKs lag står bare i noen av dem.
+#
+# Fire bokser (Sogndal 1985 og 1987, Fredrikstad og Bryne 1987 har fullt navn) gir AaFKs lag.
+# Boksene mot Sogndal skriver bare etternavn. Hvert etternavn svarer til én spiller i lagene
+# fra serieboksene samme år (sunnmorsposten-1985.yaml og sunnmorsposten-1987.yaml), og navnet
+# er ført med fullt navn i `names`. Det er leserens avgjørelse.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-nm-1978-1989.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Etternavn i boksene mot Sogndal 1985 og 1987 og i mållistene, se toppen av fila.
+  Engeskar: Sverre Engeskar
+  Dahl: Terje Dahl
+  Eidskrem: Geir Eidskrem
+  Syversen: Eivind Syversen
+  Krøvel: Steinar Krøvel
+  Kristoffersen: Tore Kristoffersen
+  Aarø: Olav Aarø
+  Furseth: Frode Furseth
+  Sørnes: Jan Erik Sørnes
+  Kavli: Stig Kavli
+  Brogstad: Tore Brogstad
+  Thorsen: Harald Thorsen
+  Halkjelsvik: Jan Erik Halkjelsvik
+  Austdal: Frank Austdal
+  Kristiansen: Morten Kristiansen
+  Bjerknes: Lars Johan Bjerknes
+  Lasse Bjerknes: Lars Johan Bjerknes
+  Ytterland: Erling Ytterland
+  Roth: Einar Arne Roth
+  Dyrkorn: Flemming Dyrkorn
+  Ulvestad: Rune Ulvestad
+  Henden: Steinar Henden
+readings:
+  - matchId: 1978-06-07-aalesunds-fk-kfk
+    issueId: "d959f4d62703b5f2e7224cb40c1f758d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780608_96_128_1
+    issued: 1978-06-08
+    page: 8
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra
+    events:
+      - { minute: 13, type: goal, team: away, player: Rune Gregersen }
+    note: >-
+      Boksen gir bare resultat, mål og gule kort (Kjell Wiik og Rune Gregersen, begge KFK).
+      Referatet sier «et par hundre» tilskuere og at kampen gikk samtidig med første omgang av
+      Østerrike–Sverige i VM.
+  - matchId: 1985-05-30-fk-sykkylven-aalesunds-fk
+    issueId: "40626dd366bce012cabae2c4878f6b95"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850531_103_121_1
+    issued: 1985-05-31
+    page: 9
+    printed: { home: 1, away: 1 }
+    venue: Sykkylven stadion
+    attendance: 250
+    referee: Einar Hellevik
+    refereeClub: Herd
+    events:
+      - { minute: 73, type: goal, team: away, player: Tor Øyvind Hummelsund }
+      - { minute: 82, type: goal, team: home, player: Geir Strømme }
+    note: >-
+      «1–1 e.e.o.» Begge målene kom i ordinær tid, så ekstraomgangene endte 0–0. Gule kort:
+      Finn Aamodt, Sykkylven, og Eivind Syversen, AaFK. Ingen pause og ikke noe laguttak i boksen.
+  - matchId: 1985-06-05-aalesunds-fk-fk-sykkylven
+    issueId: "c6126310ebd730aeaddb3948ba0a6f15"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850606_103_126_1
+    issued: 1985-06-06
+    page: 9
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 200
+    referee: Ernst Trulssen
+    refereeClub: Spjelkavik
+    events:
+      - { minute: 6, type: goal, team: home, player: Roger Holand }
+      - { minute: 33, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 47, type: goal, team: away, player: Bjørn Seljeset }
+    note: Omkampen i 1. runde. Ikke noe laguttak i boksen.
+  - matchId: 1985-06-12-orsta-aalesunds-fk
+    issueId: "e7797b252ac4b98e5b68e0ab0b6798e8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850613_103_132_1
+    issued: 1985-06-13
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Ørsta stadion
+    attendance: 400
+    referee: Oddbjørn Aam
+    refereeClub: Åmdal
+    events:
+      - { minute: 87, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 89, type: goal, team: away, player: Harald Thorsen }
+    note: Boksen er på nynorsk («Tilskodarar», «Domar»). Ikke noe laguttak i boksen.
+  - matchId: 1985-06-26-aalesunds-fk-nessegutten
+    issueId: "d5195765f55083baa1d68a57925e561f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850627_103_143_1
+    issued: 1985-06-27
+    page: 9
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra
+    attendance: 300
+    referee: Kåre Erlandsen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 13, type: goal, team: home, player: Frode Furseth }
+      - { minute: 38, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 83, type: penalty_goal, team: away, player: Anders Eggen }
+  - matchId: 1985-07-31-aalesunds-fk-sogndal
+    issueId: "5da1e3f6b2f5af8d29c8b63405b00bff"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850801_103_174_1
+    issued: 1985-08-01
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 1800
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 3, type: goal, team: home, player: Tore Brogstad }
+      - { minute: 13, type: goal, team: home, player: Brogstad }
+      - { minute: 58, type: goal, team: away, player: Svein Bakke }
+    lineups:
+      - team: home
+        starters: [Engeskar, Dahl, Eidskrem, Syversen, Krøvel, Kristoffersen, Aarø, Furseth, Kavli, Brogstad, Thorsen]
+        substitutes:
+          - { player: Sørnes, minute: 58, replaced: Furseth }
+    note: Gult kort til Eivind Syversen, AaFK. Laget står bare med etternavn, se toppen av fila.
+  - matchId: 1985-08-21-faaberg-aalesunds-fk
+    issueId: "bfaa78e2d64044211844e8f70bddc6bf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850822_103_192_1
+    issued: 1985-08-22
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Jorekstad stadion
+    attendance: 3486
+    referee: Svein Inge Thime
+    refereeClub: Randaberg
+    events:
+      - { minute: 68, type: goal, team: home, player: Øyvind Ahlsen }
+      - { minute: 82, type: goal, team: home, player: Kai Ole Haugstad }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Terje Dahl, Eivind Syversen, Geir Eidskrem, Steinar Krøvel, John Helge Aam, Jan Erik Sørnes, Olav Aarø, Harald Thorsen, Tore Brogstad, Stig Kavli]
+        substitutes:
+          - { player: Tore Kristoffersen, minute: 44, replaced: John Helge Aam }
+          - { player: Hallgeir Austnes, minute: 78, replaced: Olav Aarø }
+    note: Kvartfinale.
+  - matchId: 1986-05-28-aalesunds-fk-langevag
+    issueId: "b0b5f6238bb59d3bc5dfe9604ccc5a32"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860529_104_119_1
+    issued: 1986-05-29
+    page: 9
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Guard Park
+    attendance: 400
+    referee: Einar Hellevik
+    refereeClub: Herd
+    events:
+      - { minute: 15, type: goal, team: home, player: Sture Fladmark }
+      - { minute: 42, type: goal, team: away, player: Bjørn Seljeset }
+      - { minute: 80, type: goal, team: home, player: Steinar Henden }
+    note: Referatet sier at kampen ble flyttet fra Kråmyra til Guard Park. Gult kort til Terje Salen, Langevåg.
+  - matchId: 1986-06-25-valder-aalesunds-fk
+    issueId: "fe9eae94076516800cd3ba16dd93ac9e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860626_104_143_1
+    issued: 1986-06-26
+    page: 10
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 1, away: 2 }
+    venue: Valdervoll
+    referee: Ragnar Åmodt
+    refereeClub: Jølster
+    events:
+      - { minute: 1, printedMinute: "20 sek.", type: goal, team: away, player: Steinar Henden }
+      - { minute: 38, type: goal, team: home, player: Idar Blindheim }
+      - { minute: 44, type: goal, team: away, player: Stan Williams }
+      - { minute: 46, type: goal, team: away, player: Henden }
+      - { minute: 65, type: goal, team: away, player: Eivind Syversen }
+      - { minute: 71, type: goal, team: away, player: Geir Eidskrem }
+    note: Boksen har ikke tilskuertall. Første mål kom etter 20 sekunder.
+  - matchId: 1986-07-02-aalesunds-fk-kfk
+    issueId: "0fd6e510d4881f064b819d5f853f7a5e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860703_104_149_1
+    issued: 1986-07-03
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Kråmyra
+    attendanceApprox: 400
+    referee: Einar Halle
+    refereeClub: Molde
+    events:
+      - { minute: 9, type: goal, team: home, player: Einar Arne Roth }
+      - { minute: 20, type: goal, team: away, player: Geir Solem }
+      - { minute: 26, type: goal, team: away, player: Andor Flatsetøy }
+    note: «Ca. 400 tilskuere». Gule kort til Sture Fladmark, AaFK, og Asbjørn Brendskag, KFK.
+  - matchId: 1987-05-30-brattvag-aalesunds-fk
+    issueId: "694bb20737b6cdd9f637f77a4565e41e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870601_105_123_1
+    issued: 1987-06-01
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Brattvåg stadion
+    attendance: 500
+    referee: Erik Mørkeset
+    refereeClub: Hessa
+    events:
+      - { minute: 25, type: goal, team: away, player: Einar Arne Roth }
+      - { minute: 44, type: goal, team: away, player: Roth }
+      - { minute: 50, type: goal, team: home, player: Runar Løndal }
+    note: Spilt lørdag. Gult kort til Terje Skarbø, Brattvåg. Ikke noe laguttak i boksen.
+  - matchId: 1987-06-24-aalesunds-fk-hodd
+    issueId: "d271820b18568f93cc4d48e2b8654ede"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870625_105_143_1
+    issued: 1987-06-25
+    page: 9
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kråmyra stadion
+    referee: Einar Halle
+    refereeClub: Molde FK
+    events:
+      - { minute: 17, type: goal, team: home, player: Steinar Henden }
+      - { minute: 36, type: penalty_goal, team: home, player: Morten Kristiansen }
+      - { minute: 43, type: goal, team: home, player: Kristiansen }
+      - { minute: 46, type: goal, team: away, player: Jan Arild Roppen }
+      - { minute: 62, type: goal, team: home, player: Einar Arne Roth }
+    note: Tilskuertallet står som 906 eller 908, og siste siffer lar seg ikke lese sikkert. Det er ikke ført. Ikke noe laguttak i boksen.
+  - matchId: 1987-07-08-aalesunds-fk-sogndal
+    issueId: "f8ace219254e159e6ec12818eb02c808"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870709_105_155_1
+    issued: 1987-07-09
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra
+    attendance: 1400
+    referee: Einar Halle
+    refereeClub: Molde
+    events:
+      - { minute: 82, type: goal, team: home, player: Rune Ulvestad }
+      - { minute: 89, type: goal, team: home, player: Ulvestad }
+    lineups:
+      - team: home
+        starters: [Engeskar, Kristoffersen, Syversen, Halkjelsvik, Brogstad, Austdal, Kristiansen, Aarø, Bjerknes, Roth, Ulvestad]
+        substitutes:
+          - { player: Ytterland, minute: 80, replaced: Bjerknes }
+          - { player: Dyrkorn, minute: 90, replaced: Roth }
+    note: >-
+      Gule kort til Helge Strypet, Sogndal, og Jan Erik Halkjelsvik og Morten Kristiansen,
+      AaFK. Laget står bare med etternavn, se toppen av fila.
+  - matchId: 1987-08-02-fredrikstad-aalesunds-fk
+    issueId: "55749e6ec4623518d590b95405270407"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870803_105_176_1
+    issued: 1987-08-03
+    page: 9
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Fredrikstad stadion
+    attendance: 2166
+    referee: Harald Hanssen
+    refereeClub: Mjøndalen
+    events:
+      - { minute: 7, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 35, type: penalty_goal, team: home, player: Morten Thomassen }
+      - { minute: 74, type: goal, team: away, player: Jan Erik Halkjelsvik }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Jan Erik Halkjelsvik, Eivind Syversen, Frank Austdal, Erling Ytterland, Morten Kristiansen, Olav Aarø, Tore Brogstad, Einar Arne Roth, Rune Ulvestad]
+        substitutes:
+          - { player: Sture Fladmark, minute: 17, replaced: Frank Austdal }
+          - { player: Arild Holm, minute: 87, replaced: Einar Arne Roth }
+    note: Gule kort til Jan Rafn, FFK, og Jan Erik Halkjelsvik, AaFK.
+  - matchId: 1987-08-19-bryne-aalesunds-fk
+    issueId: "ac50e36fd843b69f021154ada722599a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870820_105_191_1
+    issued: 1987-08-20
+    page: 9
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Bryne stadion
+    attendance: 4102
+    referee: Arild Haugstad
+    refereeClub: Faaberg
+    events:
+      - { minute: 16, type: goal, team: home, player: Kolbjørn Ekker }
+      - { minute: 57, type: goal, team: home, player: Paul Folkvord }
+      - { minute: 77, type: penalty_goal, team: home, player: Børre Meinseth }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Tore Kristoffersen, Eivind Syversen, Jan Erik Halkjelsvik, Sture Fladmark, Lasse Bjerknes, Morten Kristiansen, Olav Aarø, Tore Brogstad, Einar Arne Roth, Arild Holm]
+        substitutes:
+          - { player: Flemming Dyrkorn, minute: 75, replaced: Lasse Bjerknes }
+          - { player: Rune Ulvestad, minute: 46, replaced: Arild Holm }
+    note: Kvartfinale.
+  - matchId: 1989-06-07-hodd-aalesunds-fk
+    issueId: "63a51ba9f8fe923eb89abd14cac1a12d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890608_107_128_1
+    issued: 1989-06-08
+    page: 21
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    attendanceApprox: 1000
+    referee: Erik Mørkeset
+    refereeClub: Hessa
+    events:
+      - { minute: 89, type: goal, team: home, player: Tor Arild Haddal }
+    note: «Ca. 1.000 tilskodarar». Gule kort til Ingolf Røren, AaFK, og Geir Sundal, Hødd. Ikke noe laguttak i boksen.

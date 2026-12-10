@@ -9,14 +9,59 @@ competition:
 home:
   clubId: bryne
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: bryne-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 4102
+referee: Arild Haugstad
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Kolbjørn Ekker
+  - minute: 46
+    type: substitution
+    team: away
+    player: Rune Ulvestad
+    playerOff: Arild Holm
+  - minute: 57
+    type: goal
+    team: home
+    player: Paul Folkvord
+  - minute: 75
+    type: substitution
+    team: away
+    player: Flemming Dyrkorn
+    playerOff: Lars Johan Bjerknes
+  - minute: 77
+    type: penalty_goal
+    team: home
+    player: Børre Meinseth
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Eivind Syversen
+      - Jan Erik Halkjelsvik
+      - Sture Fladmark
+      - Lars Johan Bjerknes
+      - Morten Kristiansen
+      - Olav Aarø
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Arild Holm
+    subs:
+      - Flemming Dyrkorn
+      - Rune Ulvestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ac50e36fd843b69f021154ada722599a?page=8
+    date: 1987-08-20
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1987/Cup.html
@@ -29,6 +74,20 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ac50e36fd843b69f021154ada722599a?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-08-20, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []
