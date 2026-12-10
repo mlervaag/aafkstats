@@ -1,0 +1,133 @@
+id: 1964-08-03-aalesunds-fk-langevag
+date: 1964-08-03
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 4
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Kjell Berentzen
+events:
+  - type: goal
+    team: away
+    player: Hans Røssevold
+  - type: penalty_goal
+    team: away
+    player: Johan Maaseide
+  - type: goal
+    team: away
+    player: Rudi
+  - type: goal
+    team: away
+    player: Ramnefjell
+  - type: penalty_goal
+    team: home
+    player: Bror Johansen
+externalReports:
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/1887329ac8506b801dff8ee6df8d5a9f?page=4
+    date: 1964-08-04
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/331d1c13e5db86ebc2305594c5de48b8?page=2
+    date: 1964-08-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/331d1c13e5db86ebc2305594c5de48b8?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 4.8.1964 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at privatkampen mellom ÅFK og Langevåg på Aksla «i går», mandag 3. august, endte med 4–1 til gjestene. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1887329ac8506b801dff8ee6df8d5a9f?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis tirsdag 4.8.1964 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Langevåg vant 4–1 i privatkampen mot AaFK «på Aksla i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1887329ac8506b801dff8ee6df8d5a9f?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1964-08-04, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/331d1c13e5db86ebc2305594c5de48b8?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-08-04, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Langevåg* 4—1» som ÅFK-seier borte. Arkivet følger Sunnmørsposten og Sunnmøre Arbeideravis, som begge har 1–4 på Aksla.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 4.8.1964 s. 3, lest i faksimile.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Sunnmøre Arbeideravis 4.8.1964 s. 5, lest i faksimile.
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 16: «ÅFK—Langevåg* 4—1», ført som bortekamp."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmøre Arbeideravis har eget referat 4.8 med Langevåg-seier 4–1 på Aksla, som Sunnmørsposten samme dag. Bare medlemsbladet 1965 fører kampen som ÅFK-seier 4–1 borte.
+    locked: false
+  - field: away.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 4.8.1964 s. 3.
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: Sunnmøre Arbeideravis 4.8.1964 s. 5.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: Medlemsbladet 1965 s. 16.
+    resolved: true
+    chosen: 4
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmøre Arbeideravis har eget referat 4.8 med Langevåg-seier 4–1 på Aksla, som Sunnmørsposten samme dag. Bare medlemsbladet 1965 fører kampen som ÅFK-seier 4–1 borte.
+    locked: false
+tags: []
+aliases: {}
+manual: []

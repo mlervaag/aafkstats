@@ -9,6 +9,10 @@
 # I finalen ramser avisa opp ÅFKs målscorere uten rekkefølge. De står slik avisa har dem,
 # og Strandas mål, som kom i 2. omgang, står sist.
 #
+# Privatkampen ÅFK–Langevåg 1–4 mandag 3.8.1964 på Aksla står i medlemsbladet for 1965 som
+# ÅFK-seier 4–1 borte. Sunnmørsposten 4.8 har Langevåg-seier 4–1. Avisas eget referat samme dag
+# avgjør resultatet for Sunnmørsposten og gir fornavnene til to av Langevågs målscorere.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1964.yaml
 contract: nb-facsimile-readings@1
@@ -60,3 +64,23 @@ readings:
     note: >-
       ÅFK ledet 4–0 ved pause, og ett av ÅFKs mål kom i 2. omgang. Avisa sier ikke hvilket, så
       målene står uten rekkefølge. Øivind Eide scoret for Stranda i 2. omgang. Ingen tilskuertall.
+  - matchId: 1964-08-03-aalesunds-fk-langevag
+    issueId: "1887329ac8506b801dff8ee6df8d5a9f"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19640804_41_178_1
+    issued: 1964-08-04
+    page: 5
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla
+    referee: Kjell Berentzen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away, player: Hans Røssevold }
+      - { type: penalty_goal, team: away, player: Johan Maaseide }
+      - { type: goal, team: away, player: Rudi }
+      - { type: goal, team: away, player: Ramnefjell }
+      - { type: penalty_goal, team: home, player: Bror Johansen }
+    note: >-
+      Kampen ble spilt 2 × 35 minutter på en tung bane. Røssevolds 0–1 kom på frispark. Bror
+      Johansens straffe kom i kampens siste minutt. Avisa skriver dommerens klubb «AaFK». Ingen
+      laguttak eller tilskuertall.
