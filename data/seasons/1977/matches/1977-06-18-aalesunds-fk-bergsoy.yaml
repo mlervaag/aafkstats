@@ -1,0 +1,53 @@
+id: 1977-06-18-aalesunds-fk-bergsoy
+date: 1977-06-18
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1977
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: bergsoy
+  score: 2
+  halfTimeScore: 1
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Storm Andresen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/723b5202184caade35c220c4185b10db?page=6
+    date: 1977-06-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/723b5202184caade35c220c4185b10db?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 20.6.1977 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at tilskuerne rundt matta på Kråmyra «fikk lørdag se» AaFK vinne 3–2 over Bergsøy, lørdag 18. juni, og kaller AaFK heimelaget. Tidens Krav 20.6.1977 s. 6 og 9 har samme resultat i tipperaden og resultatspalten. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/723b5202184caade35c220c4185b10db?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-06-20, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

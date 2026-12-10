@@ -34,12 +34,16 @@ menneske har ikke kontrollert lesingen.
   avisen bare har dem i resultatspalter, tipperader eller med «i helga». Fire
   av de fem seriekampene arkivet hadde fra 1977, har resultatet fra vårkampen
   på datoen for høstkampen. De er ikke endret, men samlet under «1977» som
-  forslag til en unntaks-PR.
+  forslag til en unntaks-PR. Ti av de tjueen er senere datert med
+  Sunnmørsposten (#458), fem av dem byoppgjør der referatet gir både dagen og
+  hjemmelaget. Åtte venter på unntaks-PR-en under «1977», og tre holdes
+  fortsatt tilbake fordi heller ikke Sunnmørsposten gir dagen.
 - **Andre runde: 5 kamper fra 1979–1981 er ført inn.** 1979 ga ingen, 1980
   ga 1 og 1981 ga 4. Førtien kamper er holdt tilbake. Tidens Krav dekket 3.
   divisjon avdeling E i 1980 og 1981 nesten bare med resultatspalte og tabell;
   bare kampene mot CFK og Åndalsnes har referat med dag. De to kampene som
-  manglet fra 1979, står bare i resultatspalter.
+  manglet fra 1979, står bare i resultatspalter. Begge er senere datert med
+  Sunnmørsposten (#458), og 1979 er komplett.
 - **De andre manglende kampene er holdt tilbake.** Tidens Krav har som regel
   resultatet, men ofte bare i resultatspalter, tabeller og tipperader uten
   dag. Kampene står under «Holdt tilbake» med utgave og side, så de kan
@@ -136,15 +140,22 @@ dag. Kampene mot Sunnmøre-lagene står ofte bare i resultatspalten.
 - **Banene.** Kråmyra stadion ble tatt i bruk som hjemmebane med KFK-kampen
   28.5.1977, som banefila sier. AaFK–Ørsta i august 1977 ble likevel spilt på
   Aksla. Arkivet har ingen banefil for Gressbanen i Kristiansund, Molde
-  stadion, Sande stadion eller banen på Vigra, så de kampene er ført uten
-  bane.
-- **Byoppgjørene er holdt tilbake** også her: Rollon og Herd i 1977 og 1978.
+  stadion, Sande stadion, banen på Vigra, Ørsta stadion eller Moa, så de
+  kampene er ført uten bane. Herds hjemmekamp mot AaFK i september 1977 gikk
+  på Aksla, og den i juni 1978 på Kråmyra.
+- **Byoppgjørene ble holdt tilbake** også her: Rollon og Herd i 1977 og 1978.
+  Fem av de åtte er senere datert med Sunnmørsposten (#458). Faktaboksen eller
+  overskriften setter hjemmelaget først, og returkampen bekrefter det. De tre
+  som står igjen, er fra 1977: AaFK–Herd 0–2 i juni og de to Rollon-kampene i
+  tabellen under «1977».
 
 ## 1979–1981
 
 - **1979** spilte Aalesund i 2. divisjon avdeling B. Arkivet manglet bare
   AaFK–Steinkjer og Mjølner–AaFK. Begge står bare i resultatspaltene (TK
-  14.8.1979 s. 7 og 17.9.1979 s. 9), og ingen av dem er ført.
+  14.8.1979 s. 7 og 17.9.1979 s. 9), og ingen av dem ble ført herfra. Begge
+  er senere datert med referatene i Sunnmørsposten (#458), se «Datert
+  senere».
 - **1980 og 1981** spilte Aalesund i 3. divisjon avdeling E. Tidens Krav hadde
   referat fra kampene til CFK og noen fra Romsdal, men kampene mot lagene fra
   Sunnmøre og Trøndelag står nesten bare i resultatspalten og tabellen hver
@@ -325,25 +336,13 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | 1977-05-07/08 | AaFK–Bud | 3–0 | TK 10.5.1977 s. 14 | bare resultatspalten i tirsdagsavisa; påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
 | 1977-05-19 | Rollon–AaFK | 0–1 | TK 20.5.1977 s. 8 | DAG SIKKER («Kr. Himmelfartsdag», på Aksla), men byoppgjør, og påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
 | 1977-05-21/22 | Ørsta–AaFK | 1–0 | TK 23.5.1977 s. 9 | bare resultatspalten; påstanden i medlemsbladet er koblet til høstkampen (se «1977») |
-| 1977-06-04/05 | AaFK–Herd | 0–2 | TK 6.6.1977 s. 9 | bare resultatspalten; byoppgjør |
-| 1977-06-18/19 | AaFK–Bergsøy | 3–2 | TK 20.6.1977 s. 6 og 9 | bare tipperaden og resultatspalten |
+| 1977-06-04/05 | AaFK–Herd | 0–2 | TK 6.6.1977 s. 9 | bare resultatspalten; byoppgjør. Referatet i SMP lørdag 4.6.1977 s. 7 sier «På Kråmyra», men har ingen dag; kampen ble spilt senest fredag 3.6. Mandagsspalten SMP 6.6.1977 s. 6 har «(fredag)» etter kampen, men det er uklart hvilke kamper ordet gjelder |
 | 1977-07-29/31 | AaFK–Skarbøvik | 0–1 | TK 1.8.1977 s. 8 | bare resultatspalten; arkivet har kampen som 1–2 (se «1977») |
 | 1977-08-06/07 | Bud–AaFK | 2–2 | TK 8.8.1977 s. 6 og 8 | referatet har ingen dag; dommer Per Berge; arkivet har kampen som 0–3 (se «1977») |
-| 1977-08-12/14 | AaFK–Rollon | 6–2 | TK 15.8.1977 s. 9 | bare resultatspalten; byoppgjør; arkivet har kampen som 1–0 (se «1977») |
+| 1977-08-12/14 | AaFK–Rollon | 6–2 | TK 15.8.1977 s. 9 | bare resultatspalten; byoppgjør; arkivet har kampen som 1–0 (se «1977»). Referatet i SMP 2.5.1978 s. 12 nevner 6–2 mot Rollon «på samme bane i fjor høst», altså Kråmyra |
 | 1977-08-20/21 | AaFK–Ørsta | 1–1 | TK 22.8.1977 s. 7 | «i helga», på Aksla; arkivet har kampen som 0–1 (se «1977») |
-| 1977-09-03/04 | Herd–AaFK | 1–1 | TK 5.9.1977 s. 7 | referatet har ingen dag; byoppgjør |
-| 1977-09-24/25 | AaFK–CFK | 1–1 | TK 26.9.1977 s. 6 | Kråmyra; referatet har ingen dag |
-| 1978-04-29/05-02 | AaFK–Rollon | 1–0 | TK 3.5.1978 s. 7 | bare resultatspalten i onsdagsavisa; byoppgjør |
-| 1978-05-06/07 | Ørsta–AaFK | 0–1 | TK 8.5.1978 s. 9 | «i helga» |
-| 1978-06-10/11 | AaFK–Bergsøy | 4–2 | TK 12.6.1978 s. 9 | bare resultatspalten |
-| 1978-06-17/18 | Herd–AaFK | 1–1 | TK 19.6.1978 s. 9 | bare resultatspalten; byoppgjør |
-| 1978-07-29/30 | Rollon–AaFK | 0–1 | TK 31.7.1978 s. 8 | bare resultatspalten og tipperaden («kampdag 29. og 30. juli»); byoppgjør |
-| 1978-08-12/13 | Skarbøvik–AaFK | 2–1 | TK 14.8.1978 s. 8 og 12 | bare tipperaden og resultatspalten |
-| 1978-08-26/27 | AaFK–Valder | 2–2 | TK 28.8.1978 s. 9 | bare resultatspalten |
-| 1978-09-09/10 | Bergsøy–AaFK | 0–2 | TK 11.9.1978 s. 9 | bare resultatspalten |
-| 1978-09-23/24 | AaFK–Herd | 5–0 | TK 25.9.1978 s. 9 | «i helga»; byoppgjør |
-| 1979-08 (mellom 6.8 og 13.8) | AaFK–Steinkjer | 3–0 | TK 14.8.1979 s. 7 | bare resultatspalten i tirsdagsavisa; runden står ikke i mandagsavisa 13.8 |
-| 1979-09-15/16 | Mjølner–AaFK | 0–0 | TK 17.9.1979 s. 9 | bare resultatspalten |
+| 1978-06-10/11 | AaFK–Bergsøy | 4–2 | TK 12.6.1978 s. 9 | bare resultatspalten. Referatet i SMP 12.6.1978 s. 7 har målrekka og 3–1 ved pause, men bare «helg», ingen dag |
+| 1978-09-09/10 | Bergsøy–AaFK | 0–2 | TK 11.9.1978 s. 9 | bare resultatspalten. Referatet i SMP 11.9.1978 s. 7 sier «På Bergsøy» og 0–0 ved pause, men har ingen dag; SMP lørdag 9.9 har ikke kampen |
 | 1980-04-26/27 | Skarbøvik–AaFK | 1–0 | TK 28.4.1980 s. 10 | bare resultatspalten |
 | 1980-05-03/04 | AaFK–Stjørdals/Blink | 0–0 | TK 5.5.1980 s. 7 | bare resultatspalten |
 | 1980-05-10/11 | Ranheim–AaFK | 0–2 | TK 12.5.1980 s. 14 | bare resultatspalten |
@@ -551,6 +550,18 @@ Nasjonalbiblioteket.
 | 1976-09-19 | Sarpsborg–AaFK | 3–1 | «på Sarpsborg stadion i går» | Sarpen 20.9.1976 s. 8; referatet SMP 20.9.1976 s. 6 | #432 |
 | 1976-10-03 | Larvik Turn–AaFK | 0–1 | «på Lovisenlund i går» | SMP 4.10.1976 s. 6 | #432 |
 | 1976-10-17 | AaFK–Nessegutten (kvalifisering) | 0–1 | «I går» | SMP 18.10.1976 s. 7 | #432 |
+| 1977-06-18 | AaFK–Bergsøy | 3–2 | «fikk lørdag se» | SMP 20.6.1977 s. 7 | #458 |
+| 1977-09-04 | Herd–AaFK | 1–1 | «på Aksla i går» | SMP 5.9.1977 s. 6 | #458 |
+| 1977-09-25 | AaFK–CFK | 1–1 | «på Kråmyra i går» | SMP 26.9.1977 s. 7 | #458 |
+| 1978-04-29 | AaFK–Rollon | 1–0 | «Byderbyen på Kråmyra lørdag» | SMP tirsdag 2.5.1978 s. 12 | #458 |
+| 1978-05-07 | Ørsta–AaFK | 0–1 | «i går» | SMP 8.5.1978 s. 7 | #458 |
+| 1978-06-16 | Herd–AaFK | 1–1 | «i går» | SMP lørdag 17.6.1978 s. 7 | #458 |
+| 1978-07-30 | Rollon–AaFK | 0–1 | «i går» | SMP 31.7.1978 s. 8 | #458 |
+| 1978-08-12 | Skarbøvik–AaFK | 2–1 | «lørdagens store byderby» | SMP 14.8.1978 s. 7; referatet s. 1 og 18 | #458 |
+| 1978-08-25 | AaFK–Valder | 2–2 | «i går kveld» | SMP lørdag 26.8.1978 s. 6 | #458 |
+| 1978-09-23 | AaFK–Herd | 5–0 | «lørdagens avgjørende kamp» | SMP 25.9.1978 s. 7 | #458 |
+| 1979-08-12 | AaFK–Steinkjer | 3–0 | «på Kråmyra i går ettermiddag» | SMP 13.8.1979 s. 7 | #458 |
+| 1979-09-15 | Mjølner–AaFK | 0–0 | «Lørdagens oppgjør» | SMP 17.9.1979 s. 8 | #458 |
 
 - **De 16 manglende seriekampene fra 1952–1954 står i SMP.** 15 har dagen i
   referatet. For AaFK–Langevåg 30.5.1954 har SMP referatet uten dag, og dagen
@@ -833,6 +844,35 @@ Nasjonalbiblioteket.
   Eidskem» fra TK. Raufoss–AaFK 1972 har «Erik Høsteng» fra TK, mens SMP har
   Erik Østeng. Kampene er ikke endret. Fram stadion og Lovisenlund finnes ikke
   i baneregisteret og står bare i lesefilene.
+- **Tolv kamper fra 1977–1979 står i SMP med dag.** Ti er fra 3. divisjon
+  Møre 1977 og 1978, og to er fra 2. divisjon 1979.
+  Alle har dagen i referatet. I byoppgjørene setter faktaboksen eller
+  overskriften hjemmelaget først. AaFK hadde hjemmekampene mot Herd og Rollon
+  på Kråmyra, så Herd og Rollon var hjemmelag i returkampene på Aksla og Moa.
+  Herds hjemmekamp i juni 1978 ble spilt på Kråmyra.
+- **To av kampene gikk fredag,** ikke i helga Tidens Krav pekte mot:
+  Herd–AaFK 16.6.1978 og AaFK–Valder 25.8.1978. Begge har referatet i
+  lørdagsavisa med «i går», og NTB-spalten 26.8 fører Valder-kampen under
+  fredag. Fem av kampene gikk lørdag og fem søndag.
+- **Tre kamper holdes fortsatt tilbake.** SMP har referat, men ingen dag, for
+  AaFK–Herd 0–2 1977, AaFK–Bergsøy 4–2 1978 og Bergsøy–AaFK 0–2 1978. Radene
+  under «Holdt tilbake» sier hva SMP har. De fire vårkampene fra 1977 er ikke
+  ført, fordi de henger sammen med unntaks-PR-en under «1977».
+- **1978 og 1979 går opp.** Med de to Bergsøy-kampene, som er holdt tilbake,
+  gir 1978 11–4–3 og 36–14 som TK-tabellen 2.10.1978. 1979 har alle 22
+  seriekampene, 2–9–11 og 15–24, som sluttabellen. 1977 går opp med de fem
+  vårkampene og de fire høstresultatene under «1977».
+- **Målene for 1977–1979 er ført i lesefilene**
+  [sunnmorsposten-1977.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1977.yaml),
+  [sunnmorsposten-1978.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1978.yaml)
+  og
+  [sunnmorsposten-1979.yaml](../../data/discovery/facsimile-readings/sunnmorsposten-1979.yaml).
+  Sju av de elleve kampene med mål har målene i kampfila. I de fire andre
+  mangler minuttet på minst ett mål. Vinnermålet i Skarbøvik–AaFK ser ut til
+  å være et selvmål av en AaFK-forsvarer som ikke er navngitt. Selvmålet i
+  AaFK–Herd 5–0 er ført uten navn. Dommeren i Skarbøvik-kampen er lest som
+  Åsmund Gode, og i AaFK–Herd 5–0 som Åsmund Godø fra Valder; begge er ført
+  slik de ble lest. Ørsta stadion og Moa står bare i lesefila.
 
 ## Direkte kildekoblinger for 1956 og 1957
 
@@ -952,6 +992,13 @@ Aalesund 0-1)» i kretsens årsrapport 1977. Arkivet har 2. runde 21.6 og
 september. Forslaget er å koble NM-påstanden fra seriekampen i samme
 unntaks-PR.
 
+Sunnmørsposten støtter forslagene (#458). Referatet fra AaFK–Rollon 1–0
+29.4.1978 (SMP 2.5.1978 s. 12) nevner 6–2 mot Rollon «på samme bane i fjor
+høst», altså på Kråmyra, som TK 15.8.1977 har. Referatet fra AaFK–Bergsøy
+3–2 18.6.1977 (SMP 20.6.1977 s. 7) sier at AaFK vant cupkampen mot Bergsøy
+1–0 halvannen uke før, altså i begynnelsen av juni. Det er 1. runde i NM, og
+den var ikke seriekampen i september. Datoen for cupkampen er ikke funnet.
+
 ### Resultat, hjemmelag og kampens art
 
 - **Kildepåstander fra 1948–1951 som ikke er koblet.** Medlemsbladet for 1965
@@ -1061,7 +1108,8 @@ har 33–15 og 17–23, og tabellen følger dem nå. Funnene står under «Kilde
 
 ## Hvorfor 1979 og 1980 ga lite
 
-1979 manglet bare to kamper, og begge står bare i resultatspalter. Av de 22
+1979 manglet bare to kamper, og begge står bare i resultatspalter. Begge er
+senere datert med Sunnmørsposten (#458). Av de 22
 seriekampene i 1980 har bare CFK–AaFK på Atlanten et referat med dag. Tidens
 Krav dekket avdeling E det året med resultatspalte og tabell hver mandag og et
 referat fra CFKs kamper. Hjemmekampen mot CFK (3–2, TK 22.9.1980 s. 6) har
@@ -1104,9 +1152,9 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 - 1971: CFK–Ålesund 1–1 «på Aksla stadion i går» (TK 26.4.1971 s. 7) var en privatkamp; CFK spilte i 3. divisjon. Ikke ført.
 - 1973-08-19: TK 20.8.1973 s. 12 har ÅFK–MFK 3–2 «på Aksla stadion i går» under overskriften «Træff videre i cup». Overskriften gjelder juniorcupen, og tipperaden på samme side fører Molde–Raufoss 1–0 for 18. og 19. august. Det var altså ikke seriekampen. Ikke ført.
 - 1974: Sunndal–Ålesund 0–2 «på Sande stadion lørdag» (TK 29.7.1974 s. 7) var ikke seriekamp; Sunndal var ikke i avdelingen. Ikke ført.
-- 1977: Sluttabellen i arkivet (27–23, 18 poeng, nr. 5) stemmer med TK-tabellen 19.9.1977 s. 9 og 1–1 mot CFK i siste runde. Fem kamper er ført inn og tolv holdt tilbake, fire av dem fordi arkivet har dem med feil resultat (se «1977»). AaFK–Bergsøy 3–2 i juni har bare tipperad og spalte. Kampene mot Rollon og Herd er byoppgjør.
-- 1978: TK-tabellen 2.10.1978 s. 9 gir Ålesund 11–4–3, 36–14 og 26 poeng, som sluttabellen i arkivet. Ni kamper er ført inn og ni holdt tilbake. Kretsens årsrapport 1978 har NM 1. runde Aalesund–Kristiansund 0–1 uten dato og uten kampkobling; ikke lest i TK.
-- 1979: Arkivet manglet AaFK–Steinkjer og Mjølner–AaFK, og begge er holdt tilbake. Arkivet fører AaFK–Mo 1–2 mandag 6.8.1979 etter medlemsbladet 1980, men resultatspalten i TK 6.8.1979 s. 8 har alt kampen uten dag, så den ble trolig spilt i helgen 4.–5.8. Ikke endret; oppfølging.
+- 1977: Sluttabellen i arkivet (27–23, 18 poeng, nr. 5) stemmer med TK-tabellen 19.9.1977 s. 9 og 1–1 mot CFK i siste runde. Fem kamper er ført inn og tolv holdt tilbake, fire av dem fordi arkivet har dem med feil resultat (se «1977»). AaFK–Bergsøy 3–2 i juni har bare tipperad og spalte. Kampene mot Rollon og Herd er byoppgjør. Tre av de tolv er senere datert med Sunnmørsposten (#458): AaFK–Bergsøy lørdag 18.6, Herd–AaFK søndag 4.9 og AaFK–CFK søndag 25.9.
+- 1978: TK-tabellen 2.10.1978 s. 9 gir Ålesund 11–4–3, 36–14 og 26 poeng, som sluttabellen i arkivet. Ni kamper er ført inn og ni holdt tilbake. Sju av de ni er senere datert med Sunnmørsposten (#458); Herd–AaFK og AaFK–Valder ble spilt fredag. De to Bergsøy-kampene holdes fortsatt tilbake. Kretsens årsrapport 1978 har NM 1. runde Aalesund–Kristiansund 0–1 uten dato og uten kampkobling; ikke lest i TK.
+- 1979: Arkivet manglet AaFK–Steinkjer og Mjølner–AaFK, og begge ble holdt tilbake. Begge er senere datert med Sunnmørsposten (#458): AaFK–Steinkjer søndag 12.8 og Mjølner–AaFK lørdag 15.9. Arkivet fører AaFK–Mo 1–2 mandag 6.8.1979 etter medlemsbladet 1980, men resultatspalten i TK 6.8.1979 s. 8 har alt kampen uten dag, så den ble trolig spilt i helgen 4.–5.8. Ikke endret; oppfølging.
 - 1980: TK-tabellen 13.10.1980 s. 9 gir Aalesund 11–6–5, 44–28 og 28 poeng, som sesongfila. Én kamp er ført inn og 21 holdt tilbake. De 21 er senere ført fra Sunnmørsposten. TK 8.7.1980 s. 12 har tipperaden Skarbøvik–Aalesund 2–2, men begge seriekampene mot Skarbøvik står alt i spaltene i april og august. Det var trolig en privatkamp. Ikke kontrollert, ikke ført.
 - 1981: TK-tabellen 12.10.1981 s. 9 gir Aalesund 15–4–3, 36–12 og 34 poeng, som sluttabellen i arkivet. Fire kamper er ført inn og 18 holdt tilbake. De 18 er senere ført fra Sunnmørsposten. CFK–AaFK skulle vært spilt på Atlanten 15.–16.8, men ble utsatt (TK 17.8.1981 s. 8). Kretsens årsrapport 1981 har bare NM-kampene.
 - Vard: arkivet har to klubbfiler, vard og vard-haugesund. Kampfilene bruker nesten alle vard-haugesund, og de nye fra 1973 gjør det samme; tabellene for 1973 og 1975 og en kamp fra 1977 bruker vard. Ikke endret; oppfølging.
@@ -1160,25 +1208,13 @@ Datoen i parentes er den Tidens Krav peker mot.
 | AaFK–Bud (trolig 7.5.1977) | 3–0 | dag | TK 10.5.1977 s. 14 |
 | Rollon–AaFK (torsdag 19.5.1977) | 0–1 | hjemmelag; TK og medlemsbladet 1977 setter Rollon først | TK 20.5.1977 s. 8 |
 | Ørsta–AaFK (trolig 21.5.1977) | 1–0 | dag | TK 23.5.1977 s. 9 |
-| AaFK–Herd (trolig 4.6.1977) | 0–2 | dag og hjemmelag | TK 6.6.1977 s. 9 |
-| AaFK–Bergsøy (trolig 18.6.1977) | 3–2 | dag | TK 20.6.1977 s. 6 og 9 |
+| AaFK–Herd (senest fredag 3.6.1977) | 0–2 | dag; referatet i SMP 4.6.1977 s. 7 sier «På Kråmyra», men har ingen dag | TK 6.6.1977 s. 9 |
 | AaFK–Skarbøvik (terminlisten 29.7.1977) | 0–1 | dag; arkivet har 1–2 | TK 1.8.1977 s. 8 |
 | Bud–AaFK (terminlisten 6.8.1977) | 2–2 | dag; arkivet har 0–3 | TK 8.8.1977 s. 6 og 8 |
 | AaFK–Rollon (terminlisten 12.8.1977) | 6–2 | dag og hjemmelag; arkivet har 1–0 | TK 15.8.1977 s. 9 |
 | AaFK–Ørsta (terminlisten 20.8.1977) | 1–1 | dag; arkivet har 0–1 | TK 22.8.1977 s. 7 |
-| Herd–AaFK (trolig 3.9.1977) | 1–1 | dag og hjemmelag | TK 5.9.1977 s. 7 |
-| AaFK–CFK (trolig 24.9.1977) | 1–1 | dag | TK 26.9.1977 s. 6 |
-| AaFK–Rollon (vår 1978, før 3.5) | 1–0 | dag og hjemmelag | TK 3.5.1978 s. 7 |
-| Ørsta–AaFK (6.–7.5.1978) | 0–1 | dag | TK 8.5.1978 s. 9 |
-| AaFK–Bergsøy (10.–11.6.1978) | 4–2 | dag | TK 12.6.1978 s. 9 |
-| Herd–AaFK (17.–18.6.1978) | 1–1 | dag og hjemmelag | TK 19.6.1978 s. 9 |
-| Rollon–AaFK (29.–30.7.1978) | 0–1 | dag og hjemmelag | TK 31.7.1978 s. 8 |
-| Skarbøvik–AaFK (12.–13.8.1978) | 2–1 | dag | TK 14.8.1978 s. 8 og 12 |
-| AaFK–Valder (26.–27.8.1978) | 2–2 | dag | TK 28.8.1978 s. 9 |
-| Bergsøy–AaFK (9.–10.9.1978) | 0–2 | dag | TK 11.9.1978 s. 9 |
-| AaFK–Herd (23.–24.9.1978) | 5–0 | dag og hjemmelag | TK 25.9.1978 s. 9 |
-| AaFK–Steinkjer (6.–13.8.1979) | 3–0 | dag | TK 14.8.1979 s. 7 |
-| Mjølner–AaFK (15.–16.9.1979) | 0–0 | dag | TK 17.9.1979 s. 9 |
+| AaFK–Bergsøy (10.–11.6.1978) | 4–2 | dag; referatet i SMP 12.6.1978 s. 7 har bare «helg» | TK 12.6.1978 s. 9 |
+| Bergsøy–AaFK (9.–10.9.1978) | 0–2 | dag; referatet i SMP 11.9.1978 s. 7 har ingen dag | TK 11.9.1978 s. 9 |
 | Skarbøvik–AaFK (26.–27.4.1980) | 1–0 | dag | TK 28.4.1980 s. 10 |
 | AaFK–Stjørdals/Blink (3.–4.5.1980) | 0–0 | dag | TK 5.5.1980 s. 7 |
 | Ranheim–AaFK (10.–11.5.1980) | 0–2 | dag | TK 12.5.1980 s. 14 |

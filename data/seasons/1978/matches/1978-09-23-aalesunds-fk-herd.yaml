@@ -1,0 +1,73 @@
+id: 1978-09-23-aalesunds-fk-herd
+date: 1978-09-23
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1978
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Åsmund Godø
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 32
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 63
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 71
+    type: goal
+    team: home
+    player: Bjørn Hatlø
+  - minute: 76
+    type: own_goal
+    team: home
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/19a3f2c967d712cb524c6af093079cfd?page=6
+    date: 1978-09-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19a3f2c967d712cb524c6af093079cfd?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 25.9.1978 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at AaFK tok seriemesterskapet i «lørdagens avgjørende kamp mot Herd», lørdag 23. september. Faktaboksen setter AaFK først, gir 2–0 ved pause og kampen på Kråmyra stadion. Tidens Krav 25.9.1978 s. 9 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19a3f2c967d712cb524c6af093079cfd?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-09-25, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
