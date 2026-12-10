@@ -1,0 +1,40 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1960.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1960 har ingen faktaboks. Resultat, målscorere og dommer står i løpende tekst,
+# uten minutter. Referatene gir ikke laguttak.
+#
+# Kampen er privatkampen ÅFK–Aksla 3–1 på Nørvebana torsdag 5.5.1960,
+# som medlemsbladene fører uten dato.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1960.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1960-05-05-aalesunds-fk-aksla
+    issueId: "c8f627be87ce3c6526e15f21cad71d84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600506_78_105_1
+    issued: 1960-05-06
+    page: 6
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nørvebana
+    referee: Jakob Foss
+    refereeClub: Spjelkavik
+    events:
+      - { type: goal, team: away, player: Oddmund Pedersen }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: penalty_goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Svein Holand }
+    note: >-
+      Oddmund Pedersen ga Aksla ledelsen 1–0 før pause. Etter pause scoret Jarle Kristoffersen, Arne
+      Finsnes (straffe) og Svein Holand for ÅFK, i den rekkefølgen referatet nevner dem. Ingen
+      minutter, laguttak eller tilskuertall.
