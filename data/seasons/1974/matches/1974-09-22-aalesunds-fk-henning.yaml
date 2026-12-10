@@ -1,0 +1,77 @@
+id: 1974-09-22-aalesunds-fk-henning
+date: 1974-09-22
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1974
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: henning
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 50
+    type: goal
+    team: home
+    player: Kallen Johannessen
+  - minute: 63
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - type: goal
+    team: home
+    player: Jarle Kleive
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5337087b08b3ee4f4a47180377979b8a?page=6
+    date: 1974-09-23
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/939f5434c6034691b3602bc4c6a372b7?page=5
+    date: 1974-09-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5337087b08b3ee4f4a47180377979b8a?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 23.9.1974 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om ÅFK–Henning på Aksla har «i går» om kampen, søndag 22. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/939f5434c6034691b3602bc4c6a372b7?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 23.9.1974 s. 8 har Aalesund–Henning 3–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5337087b08b3ee4f4a47180377979b8a?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1974-09-23, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/939f5434c6034691b3602bc4c6a372b7?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1974-09-23, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,71 @@
+id: 1973-08-05-hodd-aalesunds-fk
+date: 1973-08-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1973
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Asbjørn Talsethagen
+events:
+  - minute: 56
+    type: goal
+    team: away
+    player: Kjell Tynes
+  - minute: 79
+    type: penalty_goal
+    team: away
+    player: Kjell Havnevik
+  - minute: 88
+    type: goal
+    team: home
+    player: Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/be5948e6befab1b84f2266afef22d83a?page=5
+    date: 1973-08-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/be5948e6befab1b84f2266afef22d83a?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 6.8.1973 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Hødd–ÅFK på Høddvoll har «i går» om kampen, søndag 5. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0733cb1cda31ce819076d302969f99b5?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 6.8.1973 s. 12 har Hødd–Aalesund 1–2 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/be5948e6befab1b84f2266afef22d83a?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1973-08-06, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,78 @@
+id: 1974-06-20-lyn-aalesunds-fk
+date: 1974-06-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1974
+  stage: regular_season
+home:
+  clubId: lyn
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 3
+venueId: ullevaal
+neutralVenue: false
+attendance: 328
+events:
+  - minute: 7
+    type: own_goal
+    team: away
+    player: Arve Amundsen
+  - minute: 23
+    type: goal
+    team: away
+    player: Kallen Johannessen
+  - type: goal
+    team: away
+    player: Arne Grønvik
+  - minute: 55
+    type: goal
+    team: home
+    player: Torbjørn Skjerve
+  - minute: 59
+    type: goal
+    team: home
+    player: Aasmund Sandland
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1e1f736feb3e03de69d4765a22b33f4d?page=5
+    date: 1974-06-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1e1f736feb3e03de69d4765a22b33f4d?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 21.6.1974 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Lyn–ÅFK på Ullevål stadion har «i går kveld» om kampen, torsdag 20. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f984302d9e921f5e80f9e75c894c2a3b?page=19
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 21.6.1974 s. 20 har et NTB-referat om Aalesunds 3–2 over Lyn. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1e1f736feb3e03de69d4765a22b33f4d?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1974-06-21, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

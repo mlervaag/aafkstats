@@ -1,0 +1,58 @@
+id: 1975-09-21-aalesunds-fk-sunndal
+date: 1975-09-21
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1975
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: sunndal
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Ole Venås
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/25bce8884d327244d292f08b5af1b722?page=6
+    date: 1975-09-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/25bce8884d327244d292f08b5af1b722?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 22.9.1975 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om ÅFK–Sunndal på Aksla har «i går» om kampen, søndag 21. september. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/edcf84efbd652fda21a70a1d89798988?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 22.9.1975 s. 9 har Aalesund–Sunndal 0–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/25bce8884d327244d292f08b5af1b722?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1975-09-22, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

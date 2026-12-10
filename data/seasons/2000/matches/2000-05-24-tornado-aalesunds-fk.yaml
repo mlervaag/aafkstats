@@ -23,10 +23,30 @@ events:
     type: goal
     team: home
     player: Eivind Iversen
+lineups:
+  home:
+    formation: 4-5-1
+    starters:
+      - Tommy Torvanger
+      - Helge Refvik
+      - Kristian Andal
+      - Vidar Eikrem
+      - Kent Rune Bugjerde
+      - Per Jarle Mathisen
+      - Øivin Vabø
+      - Eirik Rutledal
+      - Eivind Iversen
+      - Tor Kåre Myhre
+      - Ronny Jørgensen
+    subs:
+      - Ole Petter Espe
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b2d0265a64d91931b1b4d6d53cfb50ed?page=21
     date: 2000-05-25
+  - publisher: Fjordenes Tidende
+    url: https://www.nb.no/items/2a4d51dae78c359ab47a4739c681f9fb?page=10
+    date: 2000-05-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2000/Cup.html
@@ -56,6 +76,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-05-25, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2a4d51dae78c359ab47a4739c681f9fb?page=10
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Fjordenes Tidende 2000-05-26, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2000
     page: "15"

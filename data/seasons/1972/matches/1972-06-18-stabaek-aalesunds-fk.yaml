@@ -1,0 +1,69 @@
+id: 1972-06-18-stabaek-aalesunds-fk
+date: 1972-06-18
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1972
+  stage: regular_season
+home:
+  clubId: stabaek
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: nadderud-stadion
+neutralVenue: false
+referee: Kåre Abrahamsen
+events:
+  - type: goal
+    team: home
+    player: Ronald Jensen
+  - type: goal
+    team: away
+    player: Bjørn Hatlø
+  - minute: 85
+    type: goal
+    team: away
+    player: Stein Vatne
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ba2957cd5604496389e5ee098db8f6d9?page=5
+    date: 1972-06-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba2957cd5604496389e5ee098db8f6d9?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 19.6.1972 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Stabæk–ÅFK på Nadderud har «i går» om kampen, søndag 18. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7e8ed86b26f0671b227146d80ef47a89?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 19.6.1972 s. 12 har Stabæk–Aalesund 1–2 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba2957cd5604496389e5ee098db8f6d9?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1972-06-19, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

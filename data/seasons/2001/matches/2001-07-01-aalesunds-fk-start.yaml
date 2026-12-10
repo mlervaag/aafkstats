@@ -46,9 +46,29 @@ lineups:
       - Joakim Austnes
       - Tor Hogne Aarøy
       - Johnny Vattøy
+  away:
+    starters:
+      - Rune Nilssen
+      - Sven Kloster
+      - Preben Gundersen
+      - Marek Lemsalu
+      - Helge Bjønsaas
+      - Valdo Nyabaro
+      - Tom Berhus
+      - Roger Risholt
+      - Stian Ohr
+      - Andreas Ottosson
+      - Terje Leonardsen
+    subs:
+      - Harald Lødemel
+      - Tore André Dahlum
+      - Trond Nordseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/aa53658a333f29c2009173366a7c47cc?page=16
+    date: 2001-07-02
+  - publisher: Fædrelandsvennen
+    url: https://www.nb.no/items/229c3435f4e61c23c03c93c5e4f774ca?page=17
     date: 2001-07-02
 providers:
   - providerId: rsssf
@@ -81,6 +101,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-07-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/229c3435f4e61c23c03c93c5e4f774ca?page=17
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Fædrelandsvennen 2001-07-02, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

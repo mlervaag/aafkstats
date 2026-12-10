@@ -65,10 +65,29 @@ lineups:
       - Joakim Austnes
       - Ole Johnny Ødegaard
       - Fredrik Klock
+  away:
+    starters:
+      - Lars Ivar Moldskred
+      - Cato Eiksund Rogne
+      - Sindre Eid
+      - Bjørn Bakken
+      - Henning Nygård
+      - Morten Moldskred
+      - Georg Aursnes
+      - André Nevstad
+      - Dag Roar Ørsal
+      - André Skotheim
+      - Stig Haugland
+    subs:
+      - Rune Frantsen
+      - Øyvind Halkjelsvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d43d8688a9b034e839fb6516d8225aed?page=16
     date: 2001-08-20
+  - publisher: Vikebladet Vestposten
+    url: https://www.nb.no/items/03a5e43f896507a566da79a1776cb6a2?page=7
+    date: 2001-08-21
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2001/First.html
@@ -95,6 +114,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-08-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/03a5e43f896507a566da79a1776cb6a2?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Vikebladet Vestposten 2001-08-21, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

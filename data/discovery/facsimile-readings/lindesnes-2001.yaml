@@ -1,0 +1,87 @@
+# Lesinger fra faksimilen av Lindesnes, kampene mot Mandalskameratene i 2001.
+# Bare fakta fra kampfaktaboksene og spillerbørsen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Mandalskameratenes lag er hentet fra spillerbørsen. Karakterene der er vurderinger og
+# føres ikke; bare navnene føres. «69 for Pål Kristian Økland» er minuttet, «i 25 min. for
+# Gulowsen» er spilletid, og byttet føres da uten minutt.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/lindesnes-2001.yaml
+contract: nb-facsimile-readings@1
+newspaper: Lindesnes
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lindesnes er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver lesing,
+  så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form, som avisa også bruker i august.
+  Frode Fuglesnes: Frode Fugelsnes
+  Erik Hoseth: Eirik Hoseth
+readings:
+  - matchId: 2001-05-13-aalesunds-fk-mandalskameratene
+    issueId: "fbc9d2db6af497c1dc89e4fbe6224e32"
+    urn: URN:NBN:no-nb_digavis_lindesnes_null_null_20010514_113_109_1
+    issued: 2001-05-14
+    page: 5
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Kråmyra stadion
+    attendance: 991
+    referee: Bjørn Gunnar Sælen
+    refereeClub: Bjørnar
+    events:
+      - { minute: 21, type: goal, team: away, player: Pål Kristian Økland }
+      - { type: yellow_card, team: away, player: Tor Olve Fagnastøl }
+      - { type: yellow_card, team: away, player: Ove Rugland }
+    lineups:
+      - team: away
+        starters: [Bjørn Arild Hovstøl, Pål Kristian Økland, Stein Ove Abrahamsen, Atle Roar Håland, Tor Olve Fagnastøl, Ove Rugland, Odd Arild Skonhoft, Tor Henning Hamre, Tore Hansen, Frank Tønnessen, Frode Fuglesnes]
+        substitutes:
+          - { player: Tom Sagebakken, minute: 69, replaced: Pål Kristian Økland }
+          - { player: Jens Petter Toft, minute: 76, replaced: Tor Henning Hamre }
+          - { player: Svein Hansen, minute: 85, replaced: Ove Rugland }
+    note: Avisa skriver «991 betalende».
+  - matchId: 2001-08-12-mandalskameratene-aalesunds-fk
+    issueId: "e6d151a9ee92cf64b799173f2e69e845"
+    urn: URN:NBN:no-nb_digavis_lindesnes_null_null_20010813_113_184_1
+    issued: 2001-08-13
+    page: 7
+    printed: { home: 6, away: 3 }
+    halfTime: { home: 2, away: 0 }
+    venue: Idrettsparken
+    attendance: 1349
+    referee: Erik R. Sannerholt
+    refereeClub: Skotfoss
+    events:
+      - { minute: 28, type: goal, team: home, player: Erlend Falkgjerdet }
+      - { minute: 44, type: goal, team: home, player: Tor Olve Fagnastøl }
+      - { minute: 55, type: goal, team: away, player: Øyvind Gjerde }
+      - { minute: 71, type: goal, team: home, player: Tom Sagebakken }
+      - { minute: 75, type: goal, team: home, player: Tor Henning Hamre }
+      - { minute: 77, type: goal, team: home, player: Atle Roar Håland }
+      - { minute: 87, type: goal, team: home, player: Tor Olve Fagnastøl }
+      - { minute: 90, stoppage: 2, printedMinute: "92", type: goal, team: away, player: Erik Hoseth }
+      - { minute: 90, stoppage: 3, printedMinute: "93", type: goal, team: away, player: Erik Hoseth }
+      - { type: yellow_card, team: home, player: Frode Fugelsnes }
+      - { type: yellow_card, team: away, player: Frank Mathisen }
+      - { type: yellow_card, team: away, player: Trond Fredriksen }
+      - { type: yellow_card, team: away, player: Hans Jørgen Andersen }
+    eventsWithheld: >-
+      Lindesnes merker ikke målet i 77. minutt som straffe, slik arkivet gjør. Målrekka føres
+      derfor ikke mot kampfila, der den ville sett ut som uenighet om målscorer.
+    lineups:
+      - team: home
+        starters: [Bjørn Arild Hovstøl, Tom Sagebakken, Odd Arild Skonhoft, Tore Hansen, Erlend Falkgjerdet, Atle Roar Håland, Frode Fugelsnes, Tor Olve Fagnastøl, Frank Tønnessen, Jens Petter Toft, Lars Gustav Gulowsen]
+        substitutes:
+          - { player: Pål Kristian Økland, replaced: Lars Gustav Gulowsen }
+          - { player: Tor Henning Hamre, replaced: Jens Petter Toft }
+          - { player: Ove Rugland, replaced: Tom Sagebakken }

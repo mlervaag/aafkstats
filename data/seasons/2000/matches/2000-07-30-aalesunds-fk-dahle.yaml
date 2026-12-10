@@ -52,9 +52,30 @@ events:
     type: goal
     team: home
     player: Arnt Vidar Fiskerstrand
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Amund Skiri
+      - Johnny Vattøy
+      - Øyvind Gjerde
+      - Ola Engvik
+      - Trond Fredriksen
+      - Herman Ekeberg
+      - Arnt Vidar Fiskerstrand
+      - Nils Ottar Sandø
+      - Erling Ytterland
+    subs:
+      - Joachim Torp
+      - Glenn Hartmann
+      - Ole Johnny Ødegaard
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f13b1f96f9175b01c29db068e04bc4fc?page=14
+    date: 2000-07-31
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/85fd764be2239f9c0365cfc0b8c03e43?page=30
     date: 2000-07-31
 providers:
   - providerId: fotball-no
@@ -82,6 +103,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-07-31, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85fd764be2239f9c0365cfc0b8c03e43?page=30
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-07-31, side 31, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

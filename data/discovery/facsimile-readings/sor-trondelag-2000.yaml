@@ -1,0 +1,88 @@
+# Lesinger fra faksimilen av Sør-Trøndelag, de to kampene mot Orkla i 2000.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Avisa trykker bare Orklas lag. Et bytte får minutt bare når avisa skriver tidspunktet
+# («79. min.»). «(Navn 46 min.)» uten punktum kan være spilletid, og byttet føres da uten
+# minutt. Et tilskuertall som er rundet av til hele femti eller hundre og ikke stemmer med
+# arkivets telling, føres i `attendanceApprox`; andre tall føres som de står.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sor-trondelag-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sør-Trøndelag
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Sør-Trøndelag er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 2000-05-28-aalesunds-fk-orkla-fk
+    issueId: "5adfa65752c50e60c29d2ca0ee9cd7a5"
+    urn: URN:NBN:no-nb_digavis_sortrondelag_null_null_20000530_92_100_1
+    issued: 2000-05-30
+    page: 16
+    printed: { home: 7, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    referee: Sindre Eikrem
+    refereeClub: Mauseidvåg
+    events:
+      - { minute: 45, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 50, type: goal, team: home, player: Trond Fredriksen }
+      - { minute: 54, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 65, type: goal, team: home, player: Tom Gøran Jønsson }
+      - { minute: 69, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 73, type: goal, team: home, player: Roy Magne Sunde }
+      - { minute: 84, type: goal, team: home, player: Øyvind Gjerde }
+      - { type: yellow_card, team: home, player: Amund Skiri }
+    lineups:
+      - team: away
+        starters: [Geir Olav Garli, Erik Høeg, Espen Berg, Knut Arne Bakke, Trond Erik Rønning, Per Erik Gjelstad, Arnt Johny Tanem, Atle Kevin Angvik, Jomar Høiseth, Eivind Landrø, Ståle Thoresen]
+        substitutes:
+          - { player: Eivind Selven, minute: 79, replaced: Eivind Landrø }
+          - { player: Jan Erik Kvingedal, minute: 76, replaced: Ståle Thoresen }
+    note: Boksen gir ikke tilskuertall.
+  - matchId: 2000-08-19-orkla-fk-aalesunds-fk
+    issueId: "f3bd32af4436ef1748e2197677d2b4de"
+    urn: URN:NBN:no-nb_digavis_sortrondelag_null_null_20000822_92_158_1
+    issued: 2000-08-22
+    page: 10
+    printed: { home: 1, away: 12 }
+    halfTime: { home: 1, away: 4 }
+    attendance: 80
+    referee: Jan Arild Kleven
+    refereeClub: Fram/Skatval
+    events:
+      - { minute: 33, type: goal, team: home, player: Ståle Thoresen }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Avisa gir bare Orklas mål. Aalesunds tolv mål står uten navn og minutt, så målrekka går
+      opp, og arkivets målrekke blir stående.
+    lineups:
+      - team: home
+        starters: [Geir Olav Garli, Erik Høeg, Per Erik Gjelstad, Roger Fuglås, Trond Erik Rønning, Morten Knutsen, Arnt Johny Tanem, Atle Kevin Angvik, Jomar Høiseth, Espen Berg, Ståle Thoresen]
+        substitutes:
+          - { player: Jan Erik Kvingedal, replaced: Trond Erik Rønning }
+          - { player: Håvard Lorås, replaced: Morten Knutsen }
+    note: >-
+      Banen står bare som «Idrettsparken» og føres ikke, siden navnet ellers peker på Mandal.
+      Adresseavisen 21. august har bare resultat og tabell.

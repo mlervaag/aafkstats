@@ -1,0 +1,83 @@
+id: 1976-09-12-aalesunds-fk-odds-ballklubb
+date: 1976-09-12
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1976
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: odds-ballklubb
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Bjørn Eriksen
+events:
+  - type: goal
+    team: home
+    player: Bjørn Hatlø
+  - minute: 25
+    type: goal
+    team: home
+    player: Sindre Svinø
+  - type: goal
+    team: home
+    player: Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8bff3f198cdea39659f1094fb0089948?page=6
+    date: 1976-09-13
+  - publisher: Varden
+    url: https://www.nb.no/items/389396d448b24139690f657173a53b60?page=13
+    date: 1976-09-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8bff3f198cdea39659f1094fb0089948?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 13.9.1976 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Aalesund–Odd sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/389396d448b24139690f657173a53b60?page=13
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Varden 13.9.1976 s. 14 har et eget referat, datert «Ålesund søndag», om Aalesunds 3–0 over Odd på Aksla stadion, søndag 12. september. Varden er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81175858b5c61aae5f3c14fd94bb4d29?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 13.9.1976 s. 9 har Aalesund–Odd 3–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8bff3f198cdea39659f1094fb0089948?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-09-13, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/389396d448b24139690f657173a53b60?page=13
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Varden 1976-09-13, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -42,9 +42,29 @@ lineups:
       - Tor Hogne Aarøy
       - Nils Ottar Sandø
       - Fredrik Klock
+  away:
+    starters:
+      - Bjørn Arild Hovstøl
+      - Pål Kristian Økland
+      - Stein Ove Abrahamsen
+      - Atle Roar Håland
+      - Tor Olve Fagnastøl
+      - Ove Rugland
+      - Odd Arild Skonhoft
+      - Tor Henning Hamre
+      - Tore Hansen
+      - Frank Tønnessen
+      - Frode Fugelsnes
+    subs:
+      - Tom Sagebakken
+      - Jens Petter Toft
+      - Svein Hansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/140dff057ecbbca50b5609bbaf978d51?page=18
+    date: 2001-05-14
+  - publisher: Lindesnes
+    url: https://www.nb.no/items/fbc9d2db6af497c1dc89e4fbe6224e32?page=4
     date: 2001-05-14
 providers:
   - providerId: rsssf
@@ -77,6 +97,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-05-14, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fbc9d2db6af497c1dc89e4fbe6224e32?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Lindesnes 2001-05-14, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -1,0 +1,88 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1972: de fire
+# seriekampene Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst,
+# ingen bilder.
+#
+# Avisa hadde ingen faktaboks i 1972. Resultat, pause, bane, tilskuere, dommer og målrekke er
+# lest ut av selve referatet. Minuttet står bare når referatet sier det; «i det 40 min.» i
+# andre omgang føres som 85 med det trykte minuttet ved siden av. Et mål uten minutt står i
+# den rekkefølgen referatet gir. Et tilskuertall gitt som et spenn føres ikke. Ingen av
+# referatene har laguttak.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1972.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1972-06-18-stabaek-aalesunds-fk
+    issueId: "ba2957cd5604496389e5ee098db8f6d9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720619_90_138_1
+    issued: 1972-06-19
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nadderud stadion
+    referee: Kåre Abrahamsen
+    refereeClub: Slitu
+    events:
+      - { type: goal, team: home, player: Ronald Jensen }
+      - { printedMinute: "fire minutter seinere", type: goal, team: away, player: Bjørn Hatlø }
+      - { minute: 85, printedMinute: "i det 40 min.", type: goal, team: away, player: Stein Vatne }
+    note: >-
+      Alle målene kom de siste 13 minuttene. Jensen kom inn for Børre Hauger, Hatlø for Jan Ove
+      Klausen og Vatne for Ottar Berild. Vatne headet inn et hjørnespark fra Svein Rødland.
+      Tilskuertallet er gitt som et spenn, 400–500. Ingen laguttak.
+  - matchId: 1972-07-30-frigg-aalesunds-fk
+    issueId: "8a9e36a660a20c415beca78eaf69bb9e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720731_90_174_1
+    issued: 1972-07-31
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Ullevål stadion
+    attendance: 1023
+    events:
+      - { minute: 15, printedMinute: "etter bare 15 min.", type: penalty_goal, team: home, player: Egil Olsen }
+      - { minute: 30, printedMinute: "30 min.", type: goal, team: home, player: Terje Rørby }
+      - { printedMinute: "kvarteret før slutt", type: goal, team: away, player: Ottar Berild }
+    note: >-
+      Straffen kom etter hands av Svein Løvold. Rørby headet inn etter forarbeid av Per
+      Pettersen. Berild kom inn for Arnulf Klausen like før målet. Ingen dommer eller laguttak.
+  - matchId: 1972-09-06-aalesunds-fk-raufoss-il
+    issueId: "f443d5ea0cae9fff0140180cd99ceafa"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720907_90_207_1
+    issued: 1972-09-07
+    page: 13
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 600
+    referee: Karl Gundersen
+    refereeClub: Dahle
+    events:
+      - { minute: 42, printedMinute: "tre minutter før pause", type: penalty_goal, team: home, player: Per Skotte }
+      - { minute: 73, printedMinute: "17 min. før full tid", type: goal, team: away, player: Erik Østeng }
+    note: >-
+      Onsdagskamp. Skotte ble felt før straffen. Østeng scoret direkte på hjørnespark. Raufoss
+      byttet keeper Arne Ørbeck, som ble skadet, med Svein Erik Båstad. Ingen laguttak.
+  - matchId: 1972-10-08-aalesunds-fk-stabaek
+    issueId: "561ea69de6d513bebd3ead167f6a6d0d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19721009_90_234_1
+    issued: 1972-10-09
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde
+    events:
+      - { printedMinute: "etter vel halvtimens spill", type: goal, team: home, player: Svein Rødland }
+    note: >-
+      Siste serierunde. Torbjørn Alme kom inn for Ottar Berild etter pause og fikk et mål
+      annullert. Tilskuertallet er gitt som et spenn, 300–400. Ingen laguttak.

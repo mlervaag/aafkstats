@@ -1,0 +1,63 @@
+id: 1973-04-29-bryne-aalesunds-fk
+date: 1973-04-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1973
+  stage: regular_season
+home:
+  clubId: bryne
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: bryne-stadion
+neutralVenue: false
+referee: Sverre Eugen Olsen
+events:
+  - minute: 46
+    type: goal
+    team: home
+    player: Nils Petter Aarrestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ea0b497160dc3ccf56ada551df9f7600?page=5
+    date: 1973-04-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ea0b497160dc3ccf56ada551df9f7600?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 30.4.1973 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Bryne–ÅFK på Bryne stadion har «i går» om kampen, søndag 29. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a2c49fb7e091ae27da93db304354bf90?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tidens Krav 30.4.1973 s. 6 har Bryne–Aalesund 1–0 i resultatspalten, uten dag. Tidens Krav er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ea0b497160dc3ccf56ada551df9f7600?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1973-04-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -17,6 +17,7 @@ away:
   halfTimeScore: 0
 venueId: hoddvoll-stadion
 neutralVenue: false
+attendance: 4975
 referee: Kim Rune Borgersen
 events:
   - minute: 19
@@ -27,10 +28,47 @@ events:
     type: goal
     team: away
     player: Eirik Hoseth
+lineups:
+  home:
+    starters:
+      - Lars Ivar Moldskred
+      - Øyvind Halkjelsvik
+      - Sindre Eid
+      - Glenn Hartmann
+      - Georg Aursnes
+      - Tommy Sylte
+      - Tor Einar Leira
+      - Dag Roar Ørsal
+      - Stig Haugland
+      - André Nevstad
+      - Magnus Myklebust
+    subs:
+      - Mads Andre Værnes
+      - Geir Holm Sundgot
+  away:
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Herman Ekeberg
+      - Christian Steen
+      - Bjørn Erik Melland
+      - Joakim Austnes
+      - Morten Moldskred
+      - Paulo dos Santos
+      - Erlend Holm
+      - Trond Fredriksen
+      - Tor Hogne Aarøy
+    subs:
+      - Eirik Hoseth
+      - Adam Skumawitz
+      - Rune Johansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/30d4c0c3a44f3cb12539ad67c17d0c71?page=6
     date: 2004-05-18
+  - publisher: Vikebladet Vestposten
+    url: https://www.nb.no/items/0f5e895a8e11c2061ef96a4d98927421?page=15
+    date: 2004-05-19
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -55,6 +93,15 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-05-18, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0f5e895a8e11c2061ef96a4d98927421?page=15
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Vikebladet Vestposten 2004-05-19, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

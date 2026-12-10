@@ -1,0 +1,180 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling B 1973: de ni
+# seriekampene Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst,
+# ingen bilder.
+#
+# Bare Bryne–Aalesund har faktaboks. Ellers er resultat, pause, bane, tilskuere, dommer og
+# målrekke lest ut av referatet. Minuttet står bare når referatet sier det; «etter 11 min.» i
+# andre omgang føres som 56 med det trykte minuttet ved siden av. Et mål uten minutt står i
+# den rekkefølgen referatet gir. Kort uten minutt står her, men ikke i kampfila. Et
+# tilskuertall gitt som et spenn føres ikke. Ingen av referatene har laguttak.
+#
+# Fire av referatene sier ikke dagen (Hødd 6. mai, Steinkjer 17. juni, Sogndal 26. august og
+# Molde 7. oktober). Dagen er hentet fra NTB-referatene i Romsdalsposten og Nationen, som er
+# lest i romsdalsposten-1973.yaml og nationen-1973-1974.yaml.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1973.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1973-04-29-bryne-aalesunds-fk
+    issueId: "ea0b497160dc3ccf56ada551df9f7600"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730430_91_99_1
+    issued: 1973-04-30
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Bryne stadion
+    referee: Sverre Eugen Olsen
+    refereeClub: Start
+    events:
+      - { minute: 46, printedMinute: "etter 46 min. spill", type: goal, team: home, player: Nils Petter Aarrestad }
+      - { type: yellow_card, team: away, player: Svein Viddal }
+    note: >-
+      Faktaboks. Per Gidske kom inn for Ottar Berild etter pause, og Leif Nærø for Svein Løvold
+      de siste 25 minuttene. Viddals gule kort står uten minutt. Ingen tilskuertall eller
+      laguttak.
+  - matchId: 1973-05-06-aalesunds-fk-hodd
+    issueId: "162488db07aeda6480c0247b948c771a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730507_91_104_1
+    issued: 1973-05-07
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Ole Venås
+    events: []
+    note: >-
+      Serieåpning. Referatet sier ikke dagen. Over 3000 tilskuere, 2815 av dem betalende, så
+      tallet føres ikke. Dommerens klubb står ikke. Ingen laguttak.
+  - matchId: 1973-06-11-florvag-aalesunds-fk
+    issueId: "29be4b471a71fc27bda0ef133d92bca8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730612_91_132_1
+    issued: 1973-06-12
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Bergheim
+    attendance: 500
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 15, printedMinute: "etter bare 15 min.", type: goal, team: away, player: Kjell Tynes }
+      - { minute: 59, printedMinute: "i det 14. min. av 2. omg.", type: goal, team: home, player: Atle Bruhjell }
+    note: Kampen gikk 2. pinsedag. Ingen laguttak.
+  - matchId: 1973-06-17-aalesunds-fk-steinkjer
+    issueId: "5aebce54a864ac96e9c66a10dc772b57"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730618_91_137_1
+    issued: 1973-06-18
+    page: 8
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Jan Bødtker
+    refereeClub: Varegg
+    events:
+      - { type: yellow_card, team: away, player: Rosenlund }
+    note: >-
+      Referatet sier ikke dagen, og ikke bane eller tilskuertall. Rosenlunds gule kort står uten
+      minutt. Arne Grønvik debuterte som spiss. Ingen laguttak.
+  - matchId: 1973-08-05-hodd-aalesunds-fk
+    issueId: "be5948e6befab1b84f2266afef22d83a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730806_91_179_1
+    issued: 1973-08-06
+    page: 6
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde
+    events:
+      - { minute: 56, printedMinute: "etter 11 min.", type: goal, team: away, player: Kjell Tynes }
+      - { minute: 79, printedMinute: "da det gjensto 11 min.", type: penalty_goal, team: away, player: Kjell Havnevik }
+      - { minute: 88, printedMinute: "med to min. igjen", type: goal, team: home, player: Myklebust }
+    note: >-
+      Alle målene kom etter pause. Havnevik tok straffen etter at Steinar Nedregård ble felt.
+      Myklebust kom inn hos Hødd det siste kvarteret. Tilskuertallet er gitt som et spenn,
+      1500–2000. Ingen laguttak.
+  - matchId: 1973-08-15-aalesunds-fk-skarbovik
+    issueId: "97e41bd5aa4b82f268ce971217d2c2ed"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730816_91_188_1
+    issued: 1973-08-16
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    attendance: 1500
+    referee: Olav Kvendseth
+    refereeClub: Goma
+    events:
+      - { minute: 8, printedMinute: "i det 8. minutt", type: goal, team: home, player: Svein Rødland }
+      - { minute: 19, printedMinute: "etter 19 min.", type: goal, team: home, player: Steinar Nedregård }
+      - { minute: 62, printedMinute: "etter 17 min.", type: goal, team: away, player: Helge Skuseth }
+      - { type: yellow_card, team: home, player: Svein Løvold }
+    note: >-
+      Onsdagskamp. Løvold fikk gult kort før pause, uten minutt. Skarbøvik byttet keeper i
+      pausen. Ingen laguttak.
+  - matchId: 1973-08-26-aalesunds-fk-sogndal
+    issueId: "34de5702578aeab07225af14a564d60e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730827_91_197_1
+    issued: 1973-08-27
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1200
+    referee: Frank Skadal
+    refereeClub: Brann
+    events:
+      - { minute: 70, printedMinute: "25 min.", type: goal, team: home, player: Svein Rødland }
+      - { type: penalty_goal, team: away, player: Svein Bakke }
+    note: >-
+      Referatet sier ikke dagen. Rødland scoret 25 minutter ut i andre omgang. Bakkes straffe
+      kom etter at Rolf Navarsete ble felt. NTB har 1000 tilskuere. Ingen laguttak.
+  - matchId: 1973-09-15-aalesunds-fk-florvag
+    issueId: "3322246e818d4b20c8bc5c3f7fb46940"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730917_91_215_1
+    issued: 1973-09-17
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 29, printedMinute: "etter 29 minutter i 1. omgang", type: goal, team: away, player: Trygve Johannessen }
+      - { minute: 74, printedMinute: "etter 29 min. i 2. omgang", type: goal, team: home, player: Steinar Nedregård }
+      - { type: yellow_card, team: away, player: Sigvartsen }
+    note: >-
+      Lørdagskamp. Referatet fortsetter på s. 10. Sigvartsens gule kort står uten minutt. Ingen
+      tilskuertall eller laguttak.
+  - matchId: 1973-10-07-aalesunds-fk-molde-fk
+    issueId: "4297b40a6310e92c51b353fe5e0a8eac"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19731008_91_233_1
+    issued: 1973-10-08
+    page: 9
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 2500
+    referee: Karl Gundersen
+    refereeClub: Dahle
+    events:
+      - { minute: 50, printedMinute: "5 min. gammel", type: goal, team: home, player: Svein Rødland }
+      - { printedMinute: "rett fra avspark", type: goal, team: away, player: Odd Berg }
+      - { minute: 87, printedMinute: "da minuttviseren viste 42", type: goal, team: away, player: Odd Berg }
+      - { minute: 88, printedMinute: "to min. igjen", type: goal, team: home }
+      - { type: yellow_card, team: away, player: Odd Berg }
+      - { type: yellow_card, team: home, player: Jarle Kleive }
+    eventsWithheld: >-
+      Referatet lar Bjørn Hatlø og Steinar Nedregård dele 2–2-målet, og NTB sier det samme. Målene
+      føres derfor ikke.
+    note: >-
+      Referatet sier ikke dagen. Alle målene kom etter pause. Bergs første mål kom rett fra
+      avspark etter 1–0. Kleives gule kort kom like før slutt. Ingen laguttak.

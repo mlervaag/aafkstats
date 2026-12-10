@@ -1,0 +1,77 @@
+id: 1974-08-11-aalesunds-fk-steinkjer
+date: 1974-08-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1974
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: steinkjer
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Karl Gundersen
+events:
+  - minute: 70
+    type: goal
+    team: home
+    player: Nils Skuggen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6ed716cd3ee15ecff5e70c60986fa614?page=5
+    date: 1974-08-12
+  - publisher: Nationen
+    url: https://www.nb.no/items/2abb39f249fbbf603389b883ec63e1ae?page=8
+    date: 1974-08-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ed716cd3ee15ecff5e70c60986fa614?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 12.8.1974 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Aalesund–Steinkjer sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2abb39f249fbbf603389b883ec63e1ae?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Nationen 12.8.1974 s. 9 har et NTB-referat som sier at Aalesund og Steinkjer spilte på Aksla stadion «søndag», søndag 11. august. Nationen er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/581527261f23f4db9729508ee8d90dd5?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Arbeiderbladet 12.8.1974 s. 12 har Aalesund–Steinkjer 1–0 i resultatspalten. Tidens Krav har bare tabellen. Arbeiderbladet er åpen for alle hos Nasjonalbiblioteket.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ed716cd3ee15ecff5e70c60986fa614?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1974-08-12, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2abb39f249fbbf603389b883ec63e1ae?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Nationen 1974-08-12, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

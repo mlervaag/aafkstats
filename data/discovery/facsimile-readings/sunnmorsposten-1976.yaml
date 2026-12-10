@@ -1,0 +1,201 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 2. divisjon avdeling A 1976: de ni
+# seriekampene og hjemmekampen i kvalifiseringen mot Nessegutten, som Tidens Krav ikke ga
+# dagen for. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Bortekampene mot Stavanger IF, Fram, Odd og Sarpsborg har faktaboks. Ellers er resultat,
+# pause, bane, tilskuere, dommer og målrekke lest ut av referatet. Minuttet står bare når
+# referatet sier det; «etter 20 minutter» av andre omgang føres som 65 med det trykte
+# minuttet ved siden av. «Snaue 10 min.» og «midtveis» gir ikke minutt. Et mål uten minutt
+# står i den rekkefølgen referatet gir. Kort uten minutt står her, men ikke i kampfila.
+# Ingen av referatene har laguttak.
+#
+# Tre av referatene sier ikke dagen (Odd 6. juni, Odd 12. september og Sarpsborg
+# 19. september). Dagen er hentet fra Arbeiderbladet, Varden og Sarpen, som er lest i
+# arbeiderbladet-1976.yaml, varden-1976.yaml og sarpen-1976.yaml.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1976.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Faktaboksen fra Stavanger skriver «Eldskrem». Navnet er Geir Eidskrem, som de fleste
+  # avisene skriver.
+  Geir Eldskrem: Geir Eidskrem
+  # Faktaboksen fra Skien skriver «Kjell Magne Holthe». De fleste avisene skriver «Holte».
+  Kjell Magne Holthe: Kjell Magne Holte
+readings:
+  - matchId: 1976-04-30-aalesunds-fk-varegg-fotball-men
+    issueId: "d540ff6fb18ff60ae85620ff78b51c35"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760503_94_100_1
+    issued: 1976-05-03
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Karl Gundersen
+    events:
+      - { printedMinute: "midtveis i denne periode", type: goal, team: away, player: Bjørn Frantzen }
+      - { type: yellow_card, team: away, player: Martin Mortensen }
+    note: >-
+      Fredagskamp. Frantzen scoret etter pause. Mortensens gule kort står uten minutt.
+      Dommerens klubb står ikke. Ingen tilskuertall eller laguttak.
+  - matchId: 1976-05-09-stavanger-if-aalesunds-fk
+    issueId: "a44d591b384cb6b3e0a963c1b53ba67f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760510_94_106_1
+    issued: 1976-05-10
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    venue: Stavanger stadion
+    attendanceApprox: 1000
+    referee: Rolf Klausen
+    refereeClub: Åsane
+    events:
+      - { minute: 11, type: goal, team: away, player: Geir Eldskrem }
+      - { minute: 45, type: goal, team: away, player: Hans Akslen }
+      - { minute: 49, type: goal, team: home, player: Olav Bøe }
+      - { minute: 59, type: goal, team: home, player: Olav Bøe }
+    note: Faktaboks. Ingen laguttak.
+  - matchId: 1976-05-23-fram-larvik-aalesunds-fk
+    issueId: "0fa9bcd1b2c900a576d254c1c0fea916"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760524_94_117_1
+    issued: 1976-05-24
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Fram stadion
+    attendanceApprox: 800
+    referee: Roald Håvåg
+    refereeClub: Baune
+    events:
+      - { minute: 80, type: goal, team: away, player: Hans Akslen }
+      - { minute: 88, type: goal, team: home, player: Arild Hansen }
+    note: >-
+      Faktaboks. Hansen kom inn som innbytter. Ingen gule kort. NTB har ca. 700 tilskuere, så
+      tallet føres ikke. Ingen laguttak.
+  - matchId: 1976-06-06-odds-ballklubb-aalesunds-fk
+    issueId: "f67090d982490415afd27940e705dc06"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760608_94_128_1
+    issued: 1976-06-08
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 3200
+    referee: Torbjørn Haugland
+    refereeClub: Berger
+    events:
+      - { minute: 9, type: goal, team: away, player: Helge Nøstdahl }
+      - { minute: 38, type: goal, team: home, player: Leif Romsdalen }
+      - { minute: 83, type: goal, team: home, player: Kjell Magne Holthe }
+    note: >-
+      Faktaboks fra Skien. Referatet sier ikke dagen. Kampen gikk 1. pinsedag. NTB har 8
+      minutter for Nøstdahls mål. Ingen laguttak.
+  - matchId: 1976-06-20-os-aalesunds-fk
+    issueId: "152511d8342d7c23744abe6c7ec60ed4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760621_94_139_1
+    issued: 1976-06-21
+    page: 6
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kuventræ stadion
+    referee: Kåre Lindboe
+    refereeClub: Vidar
+    events:
+      - { minute: 37, printedMinute: "det 37. min.", type: goal, team: home, player: Kjell Ove Lunde }
+      - { minute: 39, printedMinute: "to min. seinere", type: goal, team: home, player: Kjell Ove Lunde }
+    note: >-
+      Lunde var 17 år og debuterte for Os. Avisa skriver dommeren «Kaare Lindboe». Ingen
+      tilskuertall eller laguttak.
+  - matchId: 1976-09-04-hodd-aalesunds-fk
+    issueId: "fd23bf2653b110d052915baab72932d2"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760906_94_205_1
+    issued: 1976-09-06
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    attendance: 1300
+    referee: Thorbjørn Aas
+    refereeClub: Brage
+    events:
+      - { type: yellow_card, team: away, player: Svein Slinning }
+    note: >-
+      Lørdagskamp. Slinnings gule kort står uten minutt. NTB har også gult kort til Torgeir
+      Skauvik. Ingen laguttak.
+  - matchId: 1976-09-12-aalesunds-fk-odds-ballklubb
+    issueId: "8bff3f198cdea39659f1094fb0089948"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760913_94_211_1
+    issued: 1976-09-13
+    page: 7
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    referee: Bjørn Eriksen
+    refereeClub: Brage
+    events:
+      - { printedMinute: "etter snaue 10 min.", type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 25, printedMinute: "etter 25 min.", type: goal, team: home, player: Sindre Svinø }
+      - { type: goal, team: home, player: Bjørn Hatlø }
+    note: >-
+      Referatet sier ikke dagen. Hatløs andre mål kom etter pause. Svein Viddal ble skadet og
+      byttet ut etter 40 minutter. Ingen tilskuertall eller laguttak.
+  - matchId: 1976-09-19-sarpsborg-aalesunds-fk
+    issueId: "86e599c807cc653c3ba25cb7bfac95ee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760920_94_217_1
+    issued: 1976-09-20
+    page: 6
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Sarpsborg stadion
+    attendanceApprox: 1000
+    referee: Arild Sigvaldsen
+    refereeClub: OPIL
+    events:
+      - { minute: 54, type: goal, team: home, player: Knut Spydevold }
+      - { minute: 62, type: goal, team: away, player: Svein Slinning }
+      - { minute: 75, type: goal, team: home, player: Knut Spydevold }
+      - { minute: 85, type: goal, team: home, player: Morten Thommassen }
+      - { type: yellow_card, team: home, player: Reino Fredriksen }
+      - { type: yellow_card, team: away, player: Bjørn Andersen }
+      - { type: yellow_card, team: away, player: Steinar Nedregård }
+    note: >-
+      Faktaboks. Referatet sier ikke dagen. De gule kortene står uten minutt. Sarpen har 52 og 61
+      minutter for de to første målene. Ingen laguttak.
+  - matchId: 1976-10-03-larvik-turn-aalesunds-fk
+    issueId: "a8dca32b80943ff5d747702e063c1943"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19761004_94_229_1
+    issued: 1976-10-04
+    page: 6
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Lovisenlund
+    attendanceApprox: 400
+    referee: Sigurd Gundersen
+    refereeClub: Donn
+    events:
+      - { minute: 65, printedMinute: "etter 20 minutter", type: goal, team: away, player: Bjørn Hatlø }
+    note: >-
+      Siste serierunde. Hatlø scoret 20 minutter ut i andre omgang, og NTB har 65 minutter. Ingen
+      laguttak.
+  - matchId: 1976-10-17-aalesunds-fk-nessegutten
+    issueId: "c2b4f5be317a9f977acbcbec38212e81"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19761018_94_241_1
+    issued: 1976-10-18
+    page: 7
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 1000
+    referee: Arthur Johnsen
+    refereeClub: Nymark
+    events:
+      - { type: goal, team: away, player: Tore Hagen }
+    note: >-
+      Første kvalifiseringskamp om plass i 2. divisjon. Hagen scoret på frispark etter pause.
+      Ingen laguttak.

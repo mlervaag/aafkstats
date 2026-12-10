@@ -24,9 +24,29 @@ events:
     type: goal
     team: home
     player: Tom Gøran Jønsson
+lineups:
+  away:
+    formation: 4-3-3
+    starters:
+      - Sebastian Lech
+      - Leif Arne Ness
+      - Roger Svendsen
+      - Are Smørdal
+      - Bernhard Nerheim
+      - Erik Innvik
+      - Kennet Silseth
+      - Inge Virum
+      - Kai Røberg
+      - Svend Jarle Svendsen
+      - Per Olav Inderhaug
+    subs:
+      - Arjan Hulsker
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ae9cd11d8c7f7dab86aa92a4d7d43869?page=18
+    date: 2000-05-02
+  - publisher: Romsdals Budstikke
+    url: https://www.nb.no/items/362e9321125e88f294c0f40b59bf0c82?page=16
     date: 2000-05-02
 providers:
   - providerId: fotball-no
@@ -54,6 +74,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-05-02, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/362e9321125e88f294c0f40b59bf0c82?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Romsdals Budstikke 2000-05-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

@@ -1,0 +1,44 @@
+# Lesing fra faksimilen av Haugesunds Avis, Lyn–Aalesund i 2. divisjon avdeling A 1975.
+# Bare fakta fra referatet. Ingen avistekst, ingen bilder.
+#
+# Sunnmørsposten lar Helge Nøstdal og Lyns Bent Hinze dele 1–1-målet, så målene der holdes
+# tilbake. NTB-referatet her kaller målet selvmål av Hinze, og målene føres herfra.
+# Sunnmørsposten er lest først. Lest fra faksimilen og OCR-teksten, som er åpen.
+#
+# «12 minutter før full tid» føres som 78. Et tilskuertall gitt som «bare 350» føres ikke,
+# fordi Sunnmørsposten har «rundt 350».
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/haugesunds-avis-1975.yaml
+contract: nb-facsimile-readings@1
+newspaper: Haugesunds Avis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Haugesunds Avis er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Ingressen skriver «Ole Dybwad Olsen», referatet «Ola D. Olsen».
+  Ole Dybwad Olsen: Ola Dybwad Olsen
+  Ola D. Olsen: Ola Dybwad Olsen
+readings:
+  - matchId: 1975-08-08-lyn-aalesunds-fk
+    issueId: "4644bee172c4a5a2d517b2651e99d7c9"
+    urn: URN:NBN:no-nb_digavis_haugesundsavis_null_null_19750809_80_182_1
+    issued: 1975-08-09
+    page: 8
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 350
+    events:
+      - { printedMinute: "tidlig i 2. omgang", type: goal, team: home, player: Ole Dybwad Olsen }
+      - { type: own_goal, team: away, player: Bent Hinze }
+      - { minute: 78, printedMinute: "12 minutter før full tid", type: goal, team: home, player: Ola D. Olsen }
+    note: >-
+      NTB-referat. Kampen gikk i Oslo «i går kveld», fredag. Bare 350 tilskuere. Ingen bane,
+      dommer eller laguttak.

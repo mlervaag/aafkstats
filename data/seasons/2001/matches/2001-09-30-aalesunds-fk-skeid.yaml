@@ -45,9 +45,29 @@ lineups:
     subs:
       - Fredrik Klock
       - Joakim Austnes
+  away:
+    formation: 4-3-3
+    starters:
+      - Ragnar Værang
+      - Børge Hernes
+      - Anders Jacobsen
+      - Erik Noppi
+      - Stig Kallestad
+      - Ronny Løvlien
+      - Thomas Melum
+      - Ole Martin Johansen
+      - Thomas Øverby
+      - Daniel Braaten
+      - Knut Jørgen Berg
+    subs:
+      - Tom Erik Breive
+      - Marius Lifvergren
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b78ca378d0335720e89b959ba702a5ff?page=16
+    date: 2001-10-01
+  - publisher: Aftenposten
+    url: https://www.nb.no/items/afb44c73171245c4b679056944d08b94?page=17
     date: 2001-10-01
 providers:
   - providerId: rsssf
@@ -80,6 +100,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-10-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/afb44c73171245c4b679056944d08b94?page=17
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Aftenposten 2001-10-01, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

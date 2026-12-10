@@ -1,0 +1,72 @@
+# Lesinger fra faksimilen av Firda, cupkampene mot Førde i 2001 og Stryn i 2003.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Firda trykker laget fra Sogn og Fjordane. «(Navn i 30 min)» er spilletid, og byttet føres
+# uten minutt. Et tilskuertall som er rundet av til hele femti eller hundre og ikke stemmer
+# med arkivets telling, føres i `attendanceApprox`.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/firda-2001-2003.yaml
+contract: nb-facsimile-readings@1
+newspaper: Firda
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Firda er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver lesing, så
+  den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 2001-06-20-aalesunds-fk-forde
+    issueId: "61f5488c3a8a02a2f10834c55adfb587"
+    urn: URN:NBN:no-nb_digavis_firda_null_null_20010621_84_139_1
+    issued: 2001-06-21
+    page: 12
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Tor Ove Myrseth
+    refereeClub: Hundeidvik
+    events:
+      - { minute: 65, type: penalty_goal, team: home, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Trond Hjelle, Terje Sørbø, Thomas Fraas, Benny Rivedal, Henrik Myklebust, Kjetil Bolsø, Kai Vidar Nygård, Tore Evensen, Halvard Øen, Vidar Toverud, Asbjørn Tenden]
+        substitutes:
+          - { player: Thomas Flatebø, replaced: Henrik Myklebust }
+          - { player: Stian Nedberge, replaced: Halvard Øen }
+    note: Boksen gir ikke tilskuertall.
+  - matchId: 2003-05-21-stryn-aalesunds-fk
+    issueId: "e280248587de36a393685913b1824a4f"
+    urn: URN:NBN:no-nb_digavis_firda_null_null_20030522_86_115_1
+    issued: 2003-05-22
+    page: 20
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Stryn stadion
+    attendanceApprox: 550
+    referee: Sindre Eikrem
+    refereeClub: Mauseidvåg
+    events:
+      - { minute: 5, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 16, type: goal, team: away, player: Eirik Hoseth }
+      - { minute: 53, type: goal, team: away, player: Frode Fagermo }
+      - { minute: 61, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Tor Erik Nygård }
+      - { type: yellow_card, team: home, player: Trond Leirgulen }
+      - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: away, player: Jonny Vattøy }
+    lineups:
+      - team: home
+        starters: [Kjell Petter Opheim, Jonny Hellesø, Arnt Magne Fredheim, Trond Leirgulen, Malvin Sandbakk, Jan Ove Aslaksen, Tor Erik Nygård, Frank Hool, Asbjørn Tenden, Per Ole Tenden, Jon-Terje Tjellaug]
+        substitutes:
+          - { player: Leif Rune Loen, replaced: Jonny Hellesø }
+          - { player: Tore Hellesø, replaced: Malvin Sandbakk }
+          - { player: Thomas Vik, replaced: Frank Hool }
+    note: Avisa skriver «550 tilskodarar»; arkivet har 500.

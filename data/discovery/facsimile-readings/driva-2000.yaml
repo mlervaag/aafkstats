@@ -1,0 +1,51 @@
+# Lesing fra faksimilen av Driva, Sunndal–AaFK 10. juni 2000.
+# Bare fakta fra kampfaktaboksen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Lesingen er ikke kontrollert av et menneske.
+#
+# Boksen gir Sunndals lag med innbyttere og minutt («75. min»), men ikke Aalesunds lag.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/driva-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Driva
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for denne utgaven. Utgave og side står ved lesingen,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+readings:
+  - matchId: 2000-06-10-sunndal-aalesunds-fk
+    issueId: "f895dca152d20547a9efe95b89d68c4b"
+    urn: URN:NBN:no-nb_digavis_driva_null_null_20000614_30_66_1
+    issued: 2000-06-14
+    page: 11
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 4 }
+    venue: Sande stadion
+    attendance: 87
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 10, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 36, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 37, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 42, type: goal, team: away, player: Roy Magne Sunde }
+      - { minute: 54, type: goal, team: away, player: Amund Skiri }
+      - { type: yellow_card, team: home, player: Sigbjørn Svisdal }
+      - { type: yellow_card, team: home, player: Knut Megård }
+    lineups:
+      - team: home
+        starters: [Øystein Holten, Sigbjørn Svisdal, Odd Håkon Bach, Roger Ellevseth, Marius Mellemseter, Ola Furu, Asbjørn Bonde Bakken, Geir Olav Birkestøl, Frode Jensen, Knut Megård, Øyvind Hoås]
+        substitutes:
+          - { player: Anders Bonde Bakken, minute: 75, replaced: Frode Jensen }
+          - { player: Anders Nergård, minute: 75, replaced: Knut Megård }
+          - { player: Sondre Holmeide, minute: 45, replaced: Øyvind Hoås }
+    note: Boksen skriver Aalesunds målscorer bare som «Sunde» tre ganger.

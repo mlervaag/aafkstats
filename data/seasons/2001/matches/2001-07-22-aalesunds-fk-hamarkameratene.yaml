@@ -77,9 +77,30 @@ lineups:
       - Erling Ytterland
       - Tor Hogne Aarøy
       - Eirik Hoseth
+  away:
+    formation: 4-3-3
+    starters:
+      - Svein Inge Haagenrud
+      - Magne Brun
+      - Glenn Ståhl
+      - Per Arne Gjerdalen
+      - Øivind Berg
+      - Per Johansson
+      - Mads Brannstorph
+      - Svein Tore Brandshaug
+      - Atle Maurud
+      - Daniel Novak
+      - Felix Ademola
+    subs:
+      - Vegar Bjerke
+      - Stig Krohn Haaland
+      - Sebastian Wiklander
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7a7f8e0067bea98a40ae1d240c8af1f8?page=6
+    date: 2001-07-23
+  - publisher: Hamar Arbeiderblad
+    url: https://www.nb.no/items/3c4d3c6bc37edcff7a74f83568609f8a?page=18
     date: 2001-07-23
 providers:
   - providerId: rsssf
@@ -112,6 +133,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-07-23, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3c4d3c6bc37edcff7a74f83568609f8a?page=18
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Hamar Arbeiderblad 2001-07-23, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
