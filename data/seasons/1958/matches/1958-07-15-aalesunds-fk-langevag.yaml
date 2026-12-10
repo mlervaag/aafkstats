@@ -1,0 +1,96 @@
+id: 1958-07-15-aalesunds-fk-langevag
+date: 1958-07-15
+dateConfidence: exact
+kickoff: 19:30
+status: played
+competition:
+  id: sommercupen
+  season: 1958
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: langevag
+  score: 3
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Nærø
+  - type: goal
+    team: home
+    player: Sperre
+  - type: goal
+    team: away
+    player: Karsten Molværsmyr
+  - minute: 75
+    type: goal
+    team: away
+    player: Per Vidar Sandvik
+  - minute: 78
+    type: goal
+    team: away
+    player: Per Vidar Sandvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9f978e926b62435001dc184ac3dfb192?page=6
+    date: 1958-07-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/836834399c1b97ba42abc209bb91e5d9?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten mandag 14.7.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for finalen i Sommercupen setter opp Å.F.K.–Langevåg I.L. «på Aksla stadion tirsdag den 15. juli d. å. kl. 19,30». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f978e926b62435001dc184ac3dfb192?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 16.7.1958 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra «gårsdagens finalekamp» i Herds «Sommercup 1958» sier at Langevåg vant 3–2 over ÅFK. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f978e926b62435001dc184ac3dfb192?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-07-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+    page: "65"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 65) fører finalen i Herds sommercup som Langevåg–ÅFK 3–2.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Langevåg 2—3 (Finale)» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

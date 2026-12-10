@@ -28,9 +28,10 @@ describe("produksjonskøen for avisverifisering", () => {
     // Den åpne saken om Os 1–2 fra 1963 er trukket: raden er koblet direkte til kampen. Det
     // samme gjelder seks rader fra 1962, to av dem åpne, og de åpne sakene om Brage 2–1 og Østsiden 3–2 fra 1961.
     // Den åpne saken om Rollon 2–0 i årsrapporten 1958 er også trukket: raden er semifinalen i vårcupen.
-    expect(newspaperCases).toHaveLength(204);
+    // Utkastet om Herd 5–4 i medlemsbladet 1958 er trukket, fordi raden er koblet til kampen 4. juli.
+    expect(newspaperCases).toHaveLength(203);
     expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(15);
-    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(189);
+    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(188);
     expect(new Set(archive.verificationCases.map((item) => item.id)).size).toBe(archive.verificationCases.length);
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
       .toBe(archive.verificationCases.length);
@@ -56,9 +57,9 @@ describe("produksjonskøen for avisverifisering", () => {
       const newspaperRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL");
       const publicRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL AND status = 'open'");
       const researchRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE research_task IS NOT NULL");
-      expect(newspaperRows).toHaveLength(204);
+      expect(newspaperRows).toHaveLength(203);
       expect(publicRows).toHaveLength(15);
-      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(189);
+      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(188);
       expect(researchRows).toHaveLength(8);
     } finally {
       db.close();

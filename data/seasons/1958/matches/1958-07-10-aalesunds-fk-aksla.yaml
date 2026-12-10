@@ -1,0 +1,75 @@
+id: 1958-07-10-aalesunds-fk-aksla
+date: 1958-07-10
+dateConfidence: exact
+status: played
+competition:
+  id: sommercupen
+  season: 1958
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 1
+away:
+  clubId: aksla
+  score: 2
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Jakob Foss
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7760eb8fd9925e9366cbbdb89f12aeca?page=6
+    date: 1958-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5d604df288222f87d66e5ce29501283?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten torsdag 10.7.1958 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen av semifinalen i Herds sommercup har overskriften «Aksla–ÅFK i kveld». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7760eb8fd9925e9366cbbdb89f12aeca?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 11.7.1958 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Aksla 4–2 i kampen om finaleplassen i Sommercupen «på Aksla i går». Omtalen setter Aksla først, men medlemsbladene fører kampen uten bortemerke. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7760eb8fd9925e9366cbbdb89f12aeca?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-07-11, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+    page: "65"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 65) fører ÅFK–Aksla 4–2 som semifinale i Herds sommercup.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Aksla 4—2» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
