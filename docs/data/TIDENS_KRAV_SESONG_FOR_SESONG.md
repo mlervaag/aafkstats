@@ -26,10 +26,10 @@ menneske har ikke kontrollert lesingen.
   er byoppgjør mot Rollon eller Herd, der avisen gir dagen, men ikke
   hjemmelaget. Alle de fire seriekampene arkivet har fra høsten 1948, stemmer
   ikke med Tidens Krav i dato, hjemmelag eller motstander. De er ikke endret,
-  men samlet under «Høsten 1948» som forslag til en unntaks-PR. Ti av de
-  tretten er senere datert med Sunnmørsposten (#447 og #451), der annonsen for
-  kampen ga hjemmelaget i byoppgjørene, og én med Romsdals Budstikke (#463).
-  To holdes fortsatt tilbake.
+  men samlet under «Høsten 1948» som forslag til en unntaks-PR. Tolv av de
+  tretten er senere datert (#447, #451 og #463). Elleve av dem er datert med
+  Sunnmørsposten, der annonsen for kampen ga hjemmelaget i byoppgjørene, og én
+  med Romsdals Budstikke. Én holdes fortsatt tilbake.
 - **Andre runde: 14 kamper fra 3. divisjon Møre 1977 og 1978 er ført inn.**
   1977 ga 5 og 1978 ga 9. Tjueen kamper er holdt tilbake, de fleste fordi
   avisen bare har dem i resultatspalter, tipperader eller med «i helga». Fire
@@ -329,7 +329,6 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 | Dato | Kamp | Resultat | Kilde | Hvorfor |
 |---|---|---|---|---|
 | 1948-10-03 | AaFK–KFK | 1–1 | TK 4.10.1948 s. 1 og 6 | bare tipperaden og resultatspalten; arkivet har KFK–AaFK 1–1 22.8 (se «Høsten 1948») |
-| 1950-05-02 | AaFK–Rollon | 3–1 | TK 3.5.1950 s. 6 | DAG SIKKER («gårsdagens to kamper» i onsdagsavisa, og «i går kveld» i SMP, Sunnmøre Arbeideravis og Romsdalsposten 3.5.1950), men byoppgjør på Nørve; medlemsbladet 1950 sier hjemme på Aksla. Hjemmelaget er ikke avgjort: forhåndsomtalen i SMP 2.5.1950 s. 4 setter AaFK først i overskriften, mens TK 2.5.1950 s. 2 skriver «Rollon mot Ålesund» i samme setning som «KFK mot Braatt», der KFK var hjemmelaget, og AaFK var hjemmelaget i høstkampen 7.8.1949. Ingen annonse funnet i SMP eller Sunnmøre Arbeideravis 2.5 |
 | 1958-09-06/07 | Volda–AaFK | 2–2 | TK 8.9.1958 s. 6 | bare spalten (Ålesund først); referatet i SMP 8.9.1958 s. 2 sier Volda stadion, men har ingen dag, og forhåndsomtalen i SMP 5.9 sier bare «i helgen». 1965-bladet sier bortekamp |
 | 1971-05-01/02 | Molde–AaFK | 0–1 | ikke funnet i TK | TK 3.5.1971 finnes ikke hos NB. SMP 1.5 og 3.5.1971 finnes heller ikke, og SMP 4.5 s. 6 har bare et leserinnlegg om kampen, uten dag. Arbeiderbladet, Nationen og Romerikes Blad 3.5 har bare resultatspalter |
 | 1977-04-30/05-01 | Skarbøvik–AaFK | 2–1 | TK 2.5.1977 s. 9 | bare resultatspalten; medlemsbladet 1977 har kampen, men påstanden er koblet til høstkampen (se «1977») |
@@ -397,6 +396,7 @@ Nasjonalbiblioteket.
 | 1949-05-08 | AaFK–Rollon | 0–0 | «i går» | SMP 9.5.1949 s. 2; hjemmelaget fra annonsen SMP 7.5.1949 s. 3 | #447 |
 | 1949-08-07 | AaFK–Rollon | 2–1 | «i går» | SMP 8.8.1949 s. 3; hjemmelaget fra annonsen SMP 5.8.1949 s. 3 | #447 |
 | 1949-08-13 | AaFK–Molde | 1–1 | «lørdagskvelden» | SMP 15.8.1949 s. 2 | #447 |
+| 1950-05-02 | Rollon–AaFK | 1–3 | «i går kveld» | SMP 3.5.1950 s. 2; hjemmelaget fra annonsen SMP 29.4.1950 s. 3 | #463 |
 | 1950-08-13 | AaFK–Rollon | 1–2 | «gårsdagens resultat» | SMP 14.8.1950 s. 3; hjemmelaget fra annonsen SMP 12.8.1950 s. 3 | #451 |
 | 1950-08-20 | AaFK–Molde | 0–1 | «søndag middag» | SMP 21.8.1950 s. 2; annonsen SMP 19.8.1950 s. 3 | #451 |
 | 1950-09-03 | Hødd–AaFK | 2–2 | «i går» | SMP 4.9.1950 s. 3 | #451 |
@@ -1136,7 +1136,7 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 ## Merknader per sesong
 
 - 1948–49: Sluttabellen i TK 30.5.1949 s. 1 gir Ålesund 4–3–3, 22–17 og 11 poeng, som arkivet. Av de ti kampene er fire ført inn fra Tidens Krav og tre datert senere med Sunnmørsposten (#447). AaFK–KFK 1–1 3.10.1948 er holdt tilbake fordi arkivet har kampen som KFK–AaFK 22.8, og to finnes i arkivet med en annen dato (Rollon 6–3 og Molde 2–1, se «Høsten 1948»). Annonsen i SMP 7.5.1949 s. 3 viser at AaFK var hjemmelaget i vårkampen mot Rollon, så høstkampen 8.8.1948, som arkivet fører som AaFK–Rollon, var trolig Rollons hjemmekamp. Annonsen i SMP 7.8.1948 s. 3 bekrefter det: den setter «Rollon–Aa.F.K.» på Aksla stadion søndag 8. august (#463). AaFK–Rollon 5–1 24.4.1949 (TK 25.4.1949 s. 3) var en «fotballkamp» før serien; tabellen 16.5 teller den ikke. Ikke ført.
-- 1949–50: Sluttabellen i TK 30.5.1950 s. 2 gir Ålesund 5–5–0, 21–13 og 15 poeng, som arkivet. Sju kamper er ført inn, og to er datert senere med Sunnmørsposten (#447): AaFK–Molde 1–1 ble spilt lørdag 13.8.1949, ikke søndag 14.8 som tipperaden tyder på. AaFK–Rollon 3–1 2.5.1950 er fortsatt holdt tilbake. Sunnmørsposten bekrefter at kampen ble spilt på Nørve tirsdag kveld, ikke på Aksla som medlemsbladet 1950 sier, men gir ingen annonse, og referatet setter Rollon først i teksten og AaFK først i overskriften. Referatene i Sunnmøre Arbeideravis 3.5.1950 s. 4 og Romsdalsposten 3.5.1950 s. 5 avgjør det heller ikke (#463). TK 2.5.1950 s. 2 skriver «Rollon mot Ålesund», og AaFK var hjemmelaget i høstkampen 7.8.1949, så kampen var trolig Rollons hjemmekamp, men forhåndsomtalen i SMP setter AaFK først i overskriften. Begge referatene gir Trygve Olsen som scorer av både 1–0 og 2–0; SMP navngir ikke scoreren av 2–0. Annonsene i SMP 29.4.1950 er ikke lest.
+- 1949–50: Sluttabellen i TK 30.5.1950 s. 2 gir Ålesund 5–5–0, 21–13 og 15 poeng, som arkivet. Sju kamper er ført inn, og tre er datert senere med Sunnmørsposten (#447 og #463): AaFK–Molde 1–1 ble spilt lørdag 13.8.1949, ikke søndag 14.8 som tipperaden tyder på. Rollon–AaFK 1–3 ble spilt tirsdag 2.5.1950 på Nørve, ikke på Aksla som medlemsbladet 1950 sier. Annonsen i SMP 29.4.1950 s. 3 setter «Rollon mot Aa.F.K.», så Rollon var hjemmelaget (#463). Det stemmer med TK 2.5.1950 s. 2, som skriver «Rollon mot Ålesund», og med at AaFK var hjemmelaget i høstkampen 7.8.1949. Forhåndsomtalen i SMP 2.5.1950 s. 4 satte AaFK først i overskriften. Sunnmøre Arbeideravis og Romsdalsposten 3.5.1950 gir Trygve Olsen som scorer av både 1–0 og 2–0; SMP navngir ikke scoreren av 2–0, så målene står bare i lesefila. Med den kampen har arkivet alle ti seriekampene, og de gir 5–5–0, 21–13 og 15 poeng, som sluttabellen.
 - 1950–51: Tabellen i TK 18.9.1950 s. 6 går opp med de seks høstkampene (17–5), og sluttabellen 21.5.1951 s. 2 gir Ålesund 6–2–2, 30–7 og 14 poeng, som arkivet. Ingen seriekamper ble spilt i oktober og november. Fire kamper er ført inn fra Tidens Krav og fem datert senere med Sunnmørsposten (#451). AaFK–Molde 0–1 ble spilt søndag 20.8.1950, ikke 8.8 som medlemsbladet 1950 (3b73, s. 1) sier: tabellen i SMP 14.8.1950 s. 3 viser at lagene ennå ikke hadde møttes. Den raden i medlemsbladet er ikke koblet. Molde–AaFK 0–0 ble spilt søndag 6.5.1951 på Idrettsplassen i Molde. Referatet i SMP 7.5.1951 s. 2 har ingen dagord, så dagen og hjemmelaget er hentet fra Romsdals Budstikke 7.5.1951 s. 4 (#463). Med den kampen har arkivet alle ti seriekampene, og de gir 6–2–2, 30–7 og 14 poeng, som sluttabellen. Medlemsbladet 1950 (3b73, s. 8) har privatkampen Eid–AaFK 2–7 på Nordfjordeid 6.8.1950, samme dag som CFK–AaFK 0–7 i Kristiansund. Det kan ha vært to lag fra klubben, eller datoen i bladet kan være feil. Ikke kontrollert. TK 9.10.1950 s. 4 har Ålesund–Rollon om Jangardpokalen «i går»; ikke seriekamp, ikke ført.
 - 1952-08-10: Landsdelsserien 1952/53 går ikke opp for AaFK. De 13 andre kampene gir 6–4–3 og 35–24, og sluttabellen sier 7–4–3 og 35–24. Den går bare opp om CFK–AaFK, ført 3–1 etter TK 11.8.1952 s. 2, telte som seier uten mål. SMP 11.8.1952 s. 2 bekrefter at CFK vant 3–1 på gressbanen i Kristiansund «i går». TK 16.8.1952 s. 4 forteller at AaFK hadde protestert til Norges Fotballforbund fordi CFK brukte en spiller som etter AaFKs syn ikke var spilleberettiget, og TK 5.9.1952 s. 3 at CFK ikke ville anke forbundets avgjørelse i saken. Kampen ble altså trolig tildelt AaFK, og det forklarer tabellen (#463). Selve avgjørelsen er ikke funnet. Medlemsbladet 1965 har en rad ÅFK–Clausenengen 0–0 fra 1952 som ikke er koblet til noen kamp. Ikke endret; et resultat som er tildelt etter protest, krever en unntaks-PR.
 - 1958-05-23 (fredag): NM 1. runde AaFK–Rollon 2–1, TK 27.5.1958 s. 2 («fredag kveld», «Cupkamper»). Ikke i arkivet, ikke seriekamp; oppfølging. resultGroupId nm-1958-rollon-runde-1 i 1965-bladet samler trolig både seriekampen 7.5 (2–0) og cupkampen (2–1).
@@ -1203,7 +1203,6 @@ Datoen i parentes er den Tidens Krav peker mot.
 | Kamp | Resultat | Det som mangler | Tidens Krav |
 |---|---|---|---|
 | AaFK–KFK (3.10.1948) | 1–1 | dag; arkivet har kampen som KFK–AaFK 22.8 | TK 4.10.1948 s. 1 og 6 |
-| AaFK–Rollon (tir 2.5.1950) | 3–1 | hjemmelag; ingen annonse i SMP eller Sunnmøre Arbeideravis 2.5.1950, og referatene 3.5 avgjør det ikke. SMP 29.4.1950 s. 3 har et treff på «Fotballkamp» som ikke er lest | TK 3.5.1950 s. 6 |
 | Skarbøvik–AaFK (trolig 30.4.1977) | 2–1 | dag | TK 2.5.1977 s. 9 |
 | AaFK–Bud (trolig 7.5.1977) | 3–0 | dag | TK 10.5.1977 s. 14 |
 | Rollon–AaFK (torsdag 19.5.1977) | 0–1 | hjemmelag; TK og medlemsbladet 1977 setter Rollon først | TK 20.5.1977 s. 8 |

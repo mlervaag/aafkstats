@@ -36,16 +36,16 @@ totals:
   legacyAiReviewed: 247
   supersededReview: 109
   canonicalized: 55
-  matchedExisting: 355
+  matchedExisting: 356
   community: 9
   rejected: 47
-  pendingVisualReview: 284
+  pendingVisualReview: 283
   requiresRevalidation: 7
   pendingCanonicalization: 0
   candidateExhausted: 0
   noCandidate: 5
   terminal_canonicalized: 55
-  terminal_matched_existing_canonical: 355
+  terminal_matched_existing_canonical: 356
   terminal_visually_reviewed_unresolved: 17
   terminal_community_research: 9
   terminal_rejected_different_event: 13
@@ -99,10 +99,10 @@ periods:
     candidateCovered: 238
     validReview: 77
     staleReview: 17
-    needsVisualReview: 83
+    needsVisualReview: 82
     requiresRevalidation: 7
     readyForCanonicalization: 0
-    terminal: 153
+    terminal: 154
   1955-1964:
     total: 344
     pilot: 8
@@ -287,7 +287,6 @@ closureQueue:
     - srcclaim-9011bd7fa386254a3f5e105ca9df8d08
     - srcclaim-99777ee3995dc90a66a49767ca5bde86
     - srcclaim-a8ad8f58223bc028ea941c54535aded0
-    - srcclaim-a90fcc13fd6ee2e4897b5aad4f02246f
     - srcclaim-bceea59a6dd9d3715b438bf3b5c78bf4
     - srcclaim-ca52eb2a741bd66f4f19d130a5f6896c
     - srcclaim-cfee8299c17c785a2323010c4d1b65c7
@@ -558,6 +557,7 @@ closureQueue:
     - srcclaim-7fc883410d94c0476adc01d113d9cfb8
     - srcclaim-8568199cc7abc3f6926fad2f98e45e3a
     - srcclaim-89a643e243829739857eeec89257cb27
+    - srcclaim-a90fcc13fd6ee2e4897b5aad4f02246f
     - srcclaim-c4800aeacd4b17f377060349b7d4946c
     - srcclaim-e5671f658d767e600956c973ec780f74
     - srcclaim-e94a5f0383934e4d4583619b4e701b09
@@ -1012,7 +1012,6 @@ closureQueue:
         - srcclaim-9011bd7fa386254a3f5e105ca9df8d08
         - srcclaim-99777ee3995dc90a66a49767ca5bde86
         - srcclaim-a8ad8f58223bc028ea941c54535aded0
-        - srcclaim-a90fcc13fd6ee2e4897b5aad4f02246f
         - srcclaim-bceea59a6dd9d3715b438bf3b5c78bf4
         - srcclaim-ca52eb2a741bd66f4f19d130a5f6896c
         - srcclaim-cfee8299c17c785a2323010c4d1b65c7
@@ -10866,13 +10865,13 @@ entries:
       claimResolution: insufficient
       canonicalEligibility: insufficient
     canonical:
-      status: not_canonicalized
-      matchId: null
+      status: existing_match
+      matchId: 1950-05-02-rollon-aalesunds-fk
     community:
       status: none
       caseIds: []
-    workflowStatus: needs_visual_review
-    terminalStatus: null
+    workflowStatus: matched_existing_canonical
+    terminalStatus: matched_existing_canonical
   - sourceClaimId: srcclaim-bceea59a6dd9d3715b438bf3b5c78bf4
     relatedSourceClaimIds: []
     sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9

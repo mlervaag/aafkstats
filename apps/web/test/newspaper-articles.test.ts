@@ -97,10 +97,11 @@ describe("Avisartikler i webarkivet", () => {
     // referatet i Sunnmørsposten, og det samme gjorde privatkampen mot Eid i oktober 1964.
     // Sunnmørsposten 1972 lenket ni referater til seriekamper som hadde en artikkel fra før.
     // Sunnmørsposten 1973 lenket åtte, og bortetapet mot Skarbøvik fikk sin første artikkel.
-    // Treningskampen mot Aksla i april 1964 kom til med referatet i Sunnmørsposten, og Molde–AaFK i
-    // mai 1951 med referatene i Sunnmørsposten og Romsdals Budstikke.
-    expect(articles).toHaveLength(1941);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1525);
+    // Treningskampen mot Aksla i april 1964 kom til med referatet i Sunnmørsposten, Molde–AaFK i
+    // mai 1951 med referatene i Sunnmørsposten og Romsdals Budstikke, og Rollon–AaFK i mai 1950
+    // med referatet i Sunnmørsposten.
+    expect(articles).toHaveLength(1942);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1526);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
