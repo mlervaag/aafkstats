@@ -151,11 +151,22 @@ const datert1948Til1951 = new Set([
   "1951-05-20-rollon-aalesunds-fk",
 ]);
 
+// Tolv seriekamper fra 3. divisjon Møre 1977–1978 og 2. divisjon 1979 som Tidens Krav holdt
+// tilbake, ble datert fra Sunnmørsposten og lest i sunnmorsposten-1977.yaml til -1979.yaml. De har
+// fått sin egen gjennomgang og hører ikke til låsene. Summene for 1979 i statusfila teller likevel
+// de to fra 1979, så de er to høyere enn piloten.
+const datert1977Til1979 = new Set([
+  "1977-06-18-aalesunds-fk-bergsoy", "1977-09-04-herd-aalesunds-fk", "1977-09-25-aalesunds-fk-clausenengen",
+  "1978-04-29-aalesunds-fk-rollon", "1978-05-07-orsta-aalesunds-fk", "1978-06-16-herd-aalesunds-fk",
+  "1978-07-30-rollon-aalesunds-fk", "1978-08-12-skarbovik-aalesunds-fk", "1978-08-25-aalesunds-fk-valder",
+  "1978-09-23-aalesunds-fk-herd", "1979-08-12-aalesunds-fk-steinkjer", "1979-09-15-mjolner-aalesunds-fk",
+]);
+
 describe("newspaper enrichment status", () => {
   it("partisjonerer alle 39 daterte 1979-kampene deterministisk etter piloten", async () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
-    const entries = status.entries.filter((entry) => entry.season === 1979);
+    const entries = status.entries.filter((entry) => entry.season === 1979 && !datert1977Til1979.has(entry.matchId));
 
     expect(status.contract).toBe("newspaper-enrichment-status@3");
     expect(status.searchPolicy).toEqual({
@@ -173,13 +184,15 @@ describe("newspaper enrichment status", () => {
       },
     });
     expect(entries).toHaveLength(39);
-    expect(status.pilot1979.canonicalMatchesInScope).toBe(39);
-    expect(status.pilot1979.withSmpMention).toBe(31);
-    expect(status.pilot1979.matchReports).toBe(23);
-    expect(status.pilot1979.postMatchEvidence).toBe(28);
-    expect(status.pilot1979.ocrCorrelated).toBe(30);
+    expect(status.entries.filter((entry) => entry.season === 1979 && datert1977Til1979.has(entry.matchId))
+      .map((entry) => entry.enrichmentStatus)).toEqual(["complete", "complete"]);
+    expect(status.pilot1979.canonicalMatchesInScope).toBe(41);
+    expect(status.pilot1979.withSmpMention).toBe(33);
+    expect(status.pilot1979.matchReports).toBe(25);
+    expect(status.pilot1979.postMatchEvidence).toBe(30);
+    expect(status.pilot1979.ocrCorrelated).toBe(32);
     expect(status.pilot1979.noOcrCandidate).toBe(8);
-    expect(status.pilot1979.enrichmentComplete).toBe(22);
+    expect(status.pilot1979.enrichmentComplete).toBe(24);
     expect(status.pilot1979.residualQueue).toBe(17);
     expect(status.pilot1979.residualConflictCandidate).toBe(1);
     expect(entries.find((entry) => entry.matchId === "1979-04-29-aalesunds-fk-hodd")).toMatchObject({
@@ -218,8 +231,10 @@ describe("newspaper enrichment status", () => {
       .toEqual(Array(39).fill("pending"));
     expect(inRange.filter((entry) => datert1972Til1976.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(datert1972Til1976.size).fill("complete"));
+    expect(inRange.filter((entry) => datert1977Til1979.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
+      .toEqual(Array(10).fill("complete"));
     const scaled = inRange.filter((entry) => !tidensKravSesongForSesong.has(entry.matchId)
-      && !datert1972Til1976.has(entry.matchId));
+      && !datert1972Til1976.has(entry.matchId) && !datert1977Til1979.has(entry.matchId));
 
     expect([1972, 1973, 1974, 1975, 1976, 1977, 1978].map((year) => scaled.filter((entry) => entry.season === year).length))
       .toEqual([6, 4, 6, 11, 12, 7, 2]);
@@ -251,20 +266,21 @@ describe("newspaper enrichment status", () => {
       "1976-08-21-moss-aalesunds-fk", "1977-09-17-bergsoy-aalesunds-fk", "1978-10-15-aalesunds-fk-neset",
     ]);
 
+    // De to seriekampene fra 1979 i sunnmorsposten-1979.yaml ga pause, tilskuertall, bane og dommer.
     expect(status.seasons["1979"]).toMatchObject({
-      canonicalMatchesInScope: 39,
-      withSmpMention: 31,
-      matchReports: 23,
-      postMatchEvidence: 28,
-      ocrCorrelated: 30,
+      canonicalMatchesInScope: 41,
+      withSmpMention: 33,
+      matchReports: 25,
+      postMatchEvidence: 30,
+      ocrCorrelated: 32,
       noOcrCandidate: 8,
       conflictCandidates: 1,
-      enrichmentComplete: 22,
+      enrichmentComplete: 24,
       residualQueue: 17,
-      newHalfTimeScores: 7,
-      newAttendances: 5,
-      newArenas: 2,
-      newReferees: 1,
+      newHalfTimeScores: 9,
+      newAttendances: 7,
+      newArenas: 4,
+      newReferees: 3,
     });
   });
 
@@ -272,17 +288,21 @@ describe("newspaper enrichment status", () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     const inRange = status.entries.filter((entry) => entry.season >= 1963 && entry.season <= 1971);
-    // Sunnmørsposten 1965–1967, lest med innlogget tilgang, ga 17 av kampene som Tidens Krav
-    // daterte, en gjennomgang, og alle 17 ble komplette. De andre står fortsatt i kø.
-    const ledgerRaw = await readFile(join(repoRoot(), "data", "discovery", "facsimile-readings", "sunnmorsposten-1965-1967.yaml"), "utf8");
-    const lest1965Til1967 = new Set((parseYaml(ledgerRaw) as { readings: Array<{ matchId: string }> }).readings
-      .map((reading) => reading.matchId));
+    // Sunnmørsposten 1965–1967 og 1968–1971, lest med innlogget tilgang, ga 21 av kampene som
+    // Tidens Krav daterte, en gjennomgang, og alle 21 ble komplette. De andre står fortsatt i kø.
+    const lestMedInnlogging = new Set<string>();
+    for (const file of ["sunnmorsposten-1965-1967.yaml", "sunnmorsposten-1968-1971-felt.yaml"]) {
+      const ledgerRaw = await readFile(join(repoRoot(), "data", "discovery", "facsimile-readings", file), "utf8");
+      for (const reading of (parseYaml(ledgerRaw) as { readings: Array<{ matchId: string }> }).readings) {
+        lestMedInnlogging.add(reading.matchId);
+      }
+    }
     const tidensKrav = inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId));
-    expect(tidensKrav.filter((entry) => !lest1965Til1967.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(12).fill("pending"));
-    expect(tidensKrav.filter((entry) => lest1965Til1967.has(entry.matchId))
+    expect(tidensKrav.filter((entry) => !lestMedInnlogging.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(Array(8).fill("pending"));
+    expect(tidensKrav.filter((entry) => lestMedInnlogging.has(entry.matchId))
       .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
-      .toEqual(Array(17).fill("ocr_correlated/complete"));
+      .toEqual(Array(21).fill("ocr_correlated/complete"));
     expect(inRange.filter((entry) => flyttetEtterTidensKrav.has(entry.matchId))
       .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
       .toEqual(["ocr_correlated/complete"]);
@@ -349,15 +369,18 @@ describe("newspaper enrichment status", () => {
     // Cupkampene mot Rosenborg og Vålerenga i 1965 hadde ingen OCR-kandidat. Sunnmørsposten
     // 1965–1966 ga dem referat, og begge gikk fra rest til komplett. Sunnmørsposten 1967 ga sju
     // seriekamper uten OCR-kandidat et referat og gjorde ni av de tretten fra 1967 komplette.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(36);
-    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(34);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(32);
+    // Sunnmørsposten 1968–1971 gjorde NM-kampene mot Bodø/Glimt og Mjølner i 1971 komplette.
+    // NM-kampen mot Molde 1968 står fortsatt som rest: referatet sto 28.6, før datoen 30.6
+    // som arkivet har, og teller derfor ikke som referat etter kampen.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(37);
+    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(35);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(33);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(4);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(31);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(32);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(29);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(9);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(3);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(33);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(34);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(31);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(7);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
 
     const regression1972 = status.entries.filter((entry) => entry.season === 1972
@@ -365,9 +388,9 @@ describe("newspaper enrichment status", () => {
     expect(regression1972).toHaveLength(6);
     expect(regression1972.filter((entry) => entry.hasSmpMention)).toHaveLength(4);
     expect(status.seasons["1979"]).toMatchObject({
-      canonicalMatchesInScope: 39,
-      withSmpMention: 31,
-      enrichmentComplete: 22,
+      canonicalMatchesInScope: 41,
+      withSmpMention: 33,
+      enrichmentComplete: 24,
       residualQueue: 17,
     });
   });

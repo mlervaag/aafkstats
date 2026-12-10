@@ -1,0 +1,58 @@
+id: 1978-04-29-aalesunds-fk-rollon
+date: 1978-04-29
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1978
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: kramyra-stadion
+neutralVenue: false
+referee: Terje Nakken
+events:
+  - minute: 80
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e458c7ed7a1b1ff89220b77c79242392?page=11
+    date: 1978-05-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e458c7ed7a1b1ff89220b77c79242392?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 2.5.1978 s. 12 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om «Byderbyen på Kråmyra lørdag» sier at AaFK vant 1–0 over Rollon lørdag 29. april, etter 0–0 ved pause. Faktaboksen setter AaFK først og kampen på Kråmyra. Tidens Krav 3.5.1978 s. 7 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e458c7ed7a1b1ff89220b77c79242392?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-05-02, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

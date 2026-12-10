@@ -10,13 +10,18 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Bjørgulv Iversen
+events:
+  - minute: 49
+    type: goal
+    team: away
+    player: Harry Hestad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ef4a36f7aee35868409b81ff964d350e?page=5
@@ -37,7 +42,7 @@ providers:
   - providerId: sunnmore-fotballkrets
     url: https://www.fotball.no/globalassets/krets/sunnmore/om-kretsen/arsrapporter/arsrapport-1968.pdf
     retrievedAt: 2026-08-15
-    fields: &a1
+    fields:
       - competition
       - competition.round
       - home.clubId
@@ -49,18 +54,33 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ef4a36f7aee35868409b81ff964d350e?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1968-06-28, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-1968
+    page: "6"
+    fields:
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+  - sourceId: sunnmorsposten-19680628-ef4a36f7aee35868409b81ff964d350e
+    page: "6"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1968-cup-1968-06-30-aalesunds-fk-molde
 manual: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-1968
-    page: "6"
-    fields: *a1
-  - sourceId: sunnmorsposten-19680628-ef4a36f7aee35868409b81ff964d350e
-    page: "6"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

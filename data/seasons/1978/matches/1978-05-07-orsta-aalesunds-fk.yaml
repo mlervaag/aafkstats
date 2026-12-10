@@ -1,0 +1,56 @@
+id: 1978-05-07-orsta-aalesunds-fk
+date: 1978-05-07
+dateConfidence: exact
+status: played
+competition:
+  id: andredivisjon
+  season: 1978
+  stage: regular_season
+home:
+  clubId: orsta
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Arne Thrana
+events:
+  - minute: 54
+    type: goal
+    team: away
+    player: Helge Nøstdahl
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5b620d93bf0718d3ed1bcc634b73cffe?page=6
+    date: 1978-05-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b620d93bf0718d3ed1bcc634b73cffe?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 8.5.1978 s. 7 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at tilskuerne kranset Ørsta stadion til sesongpremieren «i går», søndag 7. mai, og kaller Ørsta heimelaget. Faktaboksen gir 0–1. Tidens Krav 8.5.1978 s. 9 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b620d93bf0718d3ed1bcc634b73cffe?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-05-08, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
