@@ -16,4 +16,40 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1958/results/claimId=srcclaim-8785bc19e11e60bf389725cccbe3ccc4/resultGroupId
+    change: mutate
+    reason: >
+      Raden «ÅFK—Rollon 2—0» står under Vår-cupen og er semifinalen i kretsens vårcup, ikke NM 1. runde.
+      Sunnmørsposten 17.4.1958 s. 3 har annonsen for semifinalene «i kveld kl. 18 på Nørve», og
+      18.4.1958 s. 2 har referatet med ÅFK–Rollon 2–0. Raden flyttes fra gruppa nm-1958-rollon-runde-1
+      til 1958-rollon-2-0-varcup og kobles til 1958-04-17-aalesunds-fk-rollon.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1958
+    path: seasons/year=1958/results/claimId=srcclaim-1dbfaf5803c9c0fdd0eaac7d59f0396c/resultGroupId
+    change: mutate
+    reason: >
+      Årsrapporten fører Rollon 2–0 i Åpningscupen 1958 og NM-kampen mot Rollon for seg, med 2–1.
+      Raden er semifinalen i vårcupen torsdag 17.4.1958, som Sunnmørsposten 17.4 og 18.4.1958 daterer.
+      Den flyttes fra gruppa nm-1958-rollon-runde-1 til 1958-rollon-2-0-varcup og kobles til
+      1958-04-17-aalesunds-fk-rollon.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1958
+        page: "6"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1958/results/claimId=srcclaim-b2714a6f1237673aaf2ee90caff42b65/resultGroupId
+    change: remove
+    reason: >
+      Raden «ÅFK—Rollon 2—0» er den første av fem rader (Rollon, Braatt, Hødd, Spjelkavik, Clausenengen)
+      som følger seriekampene våren 1958 i samme rekkefølge. Tre av de fire andre er alt koblet til
+      seriekamper. Raden er seriekampen ÅFK–Rollon 2–0 onsdag 7.5.1958, ikke NM 1. runde. Den tas ut av
+      gruppa nm-1958-rollon-runde-1 og kobles til 1958-05-07-aalesunds-fk-rollon.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "15"
