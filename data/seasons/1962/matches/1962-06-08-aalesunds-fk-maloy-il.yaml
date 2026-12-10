@@ -1,0 +1,81 @@
+id: 1962-06-08-aalesunds-fk-maloy-il
+date: 1962-06-08
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1962
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: maloy-il
+  score: 1
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Henningsen
+events:
+  - minute: 75
+    type: goal
+    team: home
+    player: Svein Rødland
+  - type: goal
+    team: away
+    player: Bjørn Mykdebust
+  - minute: 87
+    type: goal
+    team: home
+    player: Finsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fcc2847a418249e097a162c5a1308fcc?page=5
+    date: 1962-06-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fcc2847a418249e097a162c5a1308fcc?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 9.6.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Måløy 2–1, og samme side omtaler «gårsdagens NM-kamp», som ble flyttet fra Aksla til Nørve. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8919e9dc9ba28fd2e2ab676cce6d2256?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - competition
+    note: Lest i faksimile av Sunnmørsposten torsdag 7.6.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen av 1. runde i NM sier at Måløy gjester ÅFK «i morgen». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fcc2847a418249e097a162c5a1308fcc?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-06-09, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Måløy 2—1» under Cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

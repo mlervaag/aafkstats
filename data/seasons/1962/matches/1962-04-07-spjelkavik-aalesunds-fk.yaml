@@ -1,0 +1,64 @@
+id: 1962-04-07-spjelkavik-aalesunds-fk
+date: 1962-04-07
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: spjelkavik
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Ola Haugen
+  - type: goal
+    team: away
+    player: Arnfinn Gjerde
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b59c614fe99d685b44aef80141a92079?page=5
+    date: 1962-04-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b59c614fe99d685b44aef80141a92079?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 9.4.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Spjelkavik og ÅFK spilte 1–1 «lørdag», 7. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b59c614fe99d685b44aef80141a92079?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-04-09, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Spjelkavik* 1—1», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

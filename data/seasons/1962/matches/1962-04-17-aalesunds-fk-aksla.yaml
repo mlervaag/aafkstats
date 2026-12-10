@@ -1,0 +1,96 @@
+id: 1962-04-17-aalesunds-fk-aksla
+date: 1962-04-17
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 8
+  halfTimeScore: 3
+away:
+  clubId: aksla
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Hans Ole Sødergren
+events:
+  - type: own_goal
+    team: home
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Steinar Nedregård
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Rutgersen
+  - type: goal
+    team: home
+    player: With
+  - type: goal
+    team: home
+    player: Kjell Iversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e61ec7e2cf3543ca7dd12ef0d6613226?page=5
+    date: 1962-04-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e61ec7e2cf3543ca7dd12ef0d6613226?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 18.4.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Aksla 8–0 og målrekka, men ingen dag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69a2e9432432d9cc330f1362b7ca146c?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten tirsdag 17.4.1962 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Spalta sier at ÅFK stiller et sterkt lag til «kveldens kamp» mot Aksla. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69a2e9432432d9cc330f1362b7ca146c?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 17.4.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter kampen på Nørve 17. april kl. 19.30 og fører den som Aksla–AaFK; medlemsbladet og referatet har ÅFK først. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e61ec7e2cf3543ca7dd12ef0d6613226?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-04-18, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Aksla 8—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

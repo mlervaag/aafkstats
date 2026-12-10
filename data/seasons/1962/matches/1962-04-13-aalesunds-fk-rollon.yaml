@@ -1,0 +1,65 @@
+id: 1962-04-13-aalesunds-fk-rollon
+date: 1962-04-13
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: false
+referee: Trygve Olsen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0bee04af62f16fcc08fbbbca5e6bc2ca?page=12
+    date: 1962-04-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0bee04af62f16fcc08fbbbca5e6bc2ca?page=12
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 14.4.1962 s. 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Rollon 4–1 på Nørve «i går», fredag 13. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c6bea3bfa446f62a07f031c0bb26922?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten torsdag 12.4.1962 s. 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter kampen på Nørvebanen «fredag» og fører den som Rollon–Aa.F.K.; medlemsbladet og referatet har ÅFK som hjemmelag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0bee04af62f16fcc08fbbbca5e6bc2ca?page=12
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-04-14, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Rollon 4—1».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
