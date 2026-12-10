@@ -1,0 +1,55 @@
+id: 1955-07-21-voss-aalesunds-fk
+date: 1955-07-21
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: voss
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
+    date: 1955-07-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten fredag 22.7.1955 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant sin andre kamp på turneen 5–1 over Voss IL «på Voss' gressbane i går», torsdag 21. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/35f38857deb9fd6400490d3d5224cfeb?page=3
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-07-22, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Voss* 5—1», der stjerna merker bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

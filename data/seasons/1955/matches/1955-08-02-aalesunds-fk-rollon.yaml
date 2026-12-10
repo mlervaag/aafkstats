@@ -1,0 +1,75 @@
+id: 1955-08-02-aalesunds-fk-rollon
+date: 1955-08-02
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Kjell Berentzen
+events:
+  - type: goal
+    team: home
+    player: Kjell Karlsen
+  - type: goal
+    team: home
+    player: Kjell Karlsen
+  - type: goal
+    team: home
+    player: Kjell Karlsen
+  - minute: 75
+    type: goal
+    team: home
+    player: Kjell Karlsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4b4eaab5f3ec83ee3a84cf0b0819dada?page=2
+    date: 1955-08-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b4eaab5f3ec83ee3a84cf0b0819dada?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 3.8.1955 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 4–0 over Rollon «i en privatkamp på Aksla stadion i går», tirsdag 2. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b4eaab5f3ec83ee3a84cf0b0819dada?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-08-03, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Rollon 4—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

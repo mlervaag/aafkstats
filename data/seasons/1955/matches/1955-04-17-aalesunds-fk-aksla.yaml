@@ -1,0 +1,84 @@
+id: 1955-04-17-aalesunds-fk-aksla
+date: 1955-04-17
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: null
+away:
+  clubId: aksla
+  score: 2
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: home
+    player: Gunvald Thomassen
+  - type: goal
+    team: home
+    player: Norvald Bee
+  - type: penalty_goal
+    team: away
+    player: Arne Slinning
+  - type: goal
+    team: away
+    player: Kjell Slinning
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4f9995acfbdb1920b71dff04f46422a4?page=1
+    date: 1955-04-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f9995acfbdb1920b71dff04f46422a4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 18.4.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «Treningskampen mellom AFK og Aksla på Nørve i går», søndag 17. april, som ÅFK vant 6–2. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f9995acfbdb1920b71dff04f46422a4?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-04-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Aksla 6—2».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

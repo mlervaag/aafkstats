@@ -9,6 +9,10 @@
 # (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»), og finalen 6. november,
 # som arkivet hadde ført som en seriekamp mot Hødd etter OCR av samme side.
 #
+# Så kommer åtte kamper som medlemsbladene og kretsens årsrapport fører uten dato: privatkampene
+# mot Aksla 17.4 og Skarbøvik 30.4, NM 2. runde mot Langevåg 18.6, Snøgg 12.7, Vestlandsturneen
+# mot Årstad 19.7 og Voss 21.7, og Herd 29.7 og Rollon 2.8 på Aksla stadion.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1955.yaml
 contract: nb-facsimile-readings@1
@@ -109,3 +113,157 @@ readings:
     note: >-
       Finalen i Vikingkameratenes jubileumsturnering. Ingen laguttak eller tilskuertall. Løge
       scoret midt i 1. omgang, og Solbaks straffe kom et stykke ut i 2. omgang.
+  - matchId: 1955-04-17-aalesunds-fk-aksla
+    issueId: "4f9995acfbdb1920b71dff04f46422a4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550418_73_88_1
+    issued: 1955-04-18
+    page: 2
+    printed: { home: 6, away: 2 }
+    venue: Nørve
+    attendanceApprox: 500
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Per Mogstad }
+      - { type: goal, team: home, player: Per Mogstad }
+      - { type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: home, player: Gunvald Thomassen }
+      - { type: goal, team: home, player: Norvald Bee }
+      - { type: penalty_goal, team: away, player: Arne Slinning }
+      - { type: goal, team: away, player: Kjell Slinning }
+    note: >-
+      Referatet gir målscorerne, men ikke minuttene eller pausestillingen, så rekkefølgen er
+      lesingens. Omgangene var på 45 minutter, og tilskuertallet er oppgitt til omkring 500. Ingen
+      laguttak.
+  - matchId: 1955-04-30-skarbovik-aalesunds-fk
+    issueId: "931855eb474e88979c0e5f82cff94743"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550502_73_100_1
+    issued: 1955-05-02
+    page: 2
+    printed: { home: 2, away: 7 }
+    halfTime: { home: 0, away: 3 }
+    referee: Reidar Borch-Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Larsen }
+      - { type: goal, team: away, player: Larsen }
+      - { type: goal, team: away, player: Mogstad }
+      - { type: goal, team: away, player: Finsnes }
+      - { minute: 85, type: goal, team: home, player: Johan Bjerknes }
+      - { minute: 85, type: goal, team: home, player: Johan Bjerknes }
+    note: >-
+      Finsnes scoret tre før pause. Etter pause scoret Larsen to, Mogstad én og Finsnes én, i den
+      rekkefølgen referatet nevner dem. Johan Bjerknes scoret Skarbøviks to mål i de siste fem
+      minuttene, ført som minutt 85. Referatet gir bare etternavn på ÅFKs scorere og nevner ikke
+      banen.
+  - matchId: 1955-06-18-aalesunds-fk-langevag
+    issueId: "052248e241d94084f04dbc2817d187a4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550620_73_139_1
+    issued: 1955-06-20
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    referee: Sverre Myklebust
+    events:
+      - { minute: 15, type: goal, team: away, player: Karsten Molværsmyr }
+    note: >-
+      Karsten Molværsmyr, trykt «Moldværsmyr», scoret kampens eneste mål etter et kvarter. ÅFK bommet
+      på en straffe etter en halvtime; referatet navngir ikke skytteren. Dommeren er oppgitt uten
+      klubb. Ingen laguttak eller tilskuertall.
+  - matchId: 1955-07-12-aalesunds-fk-snogg
+    issueId: "b8a01f4f359acf1b8c0fdc54d7e6a50a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550713_73_159_1
+    issued: 1955-07-13
+    page: 5
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Rolf Larssen
+    refereeClub: Rollon
+    note: >-
+      Referatet gir ingen målsjanser med minutter, ingen laguttak og ikke tilskuertall.
+  - matchId: 1955-07-19-arstad-il-aalesunds-fk
+    issueId: "392b66b18dd198e380c408cd97ddabe1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550720_73_165_1
+    issued: 1955-07-20
+    page: 4
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Kronsminde stadion
+    events:
+      - { minute: 5, type: goal, team: home, player: Jan Sagvåg }
+      - { type: goal, team: home, player: Herfindahl }
+      - { type: goal, team: home, player: Herfindahl }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Referatet navngir ikke scorerne av Årstads to mål i andre omgang.
+    note: >-
+      Jan Sagvåg scoret 1–0 etter fem minutter, og ytre venstre Herfindahl la på to raske mål, så
+      Årstad ledet 3–0 etter et kvarter og til pause. Dommer er ikke nevnt i referatet. Ingen laguttak
+      eller tilskuertall.
+  - matchId: 1955-07-21-voss-aalesunds-fk
+    issueId: "35f38857deb9fd6400490d3d5224cfeb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550722_73_167_1
+    issued: 1955-07-22
+    page: 4
+    printed: { home: 1, away: 5 }
+    venue: Voss' gressbane
+    events:
+      - { type: goal, team: away, player: Mindor Sunde }
+      - { type: goal, team: away, player: Mindor Sunde }
+      - { type: goal, team: away, player: Kjell Carlsen }
+      - { type: goal, team: home, player: Gunnar Dahlen }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Referatet navngir ikke scorerne av ÅFKs to siste mål i andre omgang.
+    note: >-
+      ÅFK scoret tre i første omgang, to ved senterløper Mindor Sunde og ett ved Kjell Carlsen. Gunnar
+      Dahlen scoret for Voss. Referatet gir ikke pausestillingen sikkert, nevner ikke dommer og gir
+      ingen laguttak eller tilskuertall.
+  - matchId: 1955-07-29-aalesunds-fk-herd
+    issueId: "453e5793f189242fb9fd3eefb6d66673"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550730_73_174_1
+    issued: 1955-07-30
+    page: 6
+    printed: { home: 4, away: 3 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    referee: Hans Sødergren
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Per Mogstad }
+      - { type: goal, team: home, player: Jan Larsen }
+      - { type: penalty_goal, team: away, player: Harald Lunde }
+      - { type: goal, team: home, player: Karsten Nedregård }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+    eventsWithheld: Referatet navngir ikke scorerne av Herds to første mål, bare plassen deres på laget.
+    note: >-
+      Per Mogstad reduserte til 1–2 før pause. Etter pause utliknet Jan Larsen, Harald Lunde ga Herd
+      ledelsen på straffe, og Karsten Nedregård og Jarle Kristoffersen snudde kampen de siste ti
+      minuttene. Ingen minutter, laguttak eller tilskuertall.
+  - matchId: 1955-08-02-aalesunds-fk-rollon
+    issueId: "4b4eaab5f3ec83ee3a84cf0b0819dada"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550803_73_177_1
+    issued: 1955-08-03
+    page: 3
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 3, away: 0 }
+    venue: Aksla stadion
+    referee: Kjell Berentzen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: home, player: Kjell Karlsen }
+      - { type: goal, team: home, player: Kjell Karlsen }
+      - { type: goal, team: home, player: Kjell Karlsen }
+      - { minute: 75, type: goal, team: home, player: Kjell Karlsen }
+    note: >-
+      Kjell Karlsen scoret alle fire: tre på ti minutter etter en halvtime, og det fjerde etter en
+      halvtime av andre omgang, ført som minutt 75. Rollon traff tverrliggeren på straffe etter fem
+      minutter av andre omgang; referatet navngir ikke skytteren. Ingen laguttak eller tilskuertall.
