@@ -1,0 +1,59 @@
+id: 1949-08-13-aalesunds-fk-molde-fk
+date: 1949-08-13
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1950
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+referee: Birger Lied jr.
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2b5e71c48d121a324be4483df1d5c83a?page=1
+    date: 1949-08-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2b5e71c48d121a324be4483df1d5c83a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 15.8.1949 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mellom Molde og Aalesund ble spilt «lørdagskvelden», lørdag 13. august, og endte 1–1 etter 1–1 ved pause. Referatet kaller AaFK hjemmelaget. Tipperaden i Tidens Krav 15.8.1949 s. 1 har AaFK–Molde 1–1, men avisen gir ikke dagen. Kampen hører til sesongen 1949–50. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2b5e71c48d121a324be4483df1d5c83a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1949-08-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1949 (s. 12) fører «ÅFK—Molde 1—1» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
