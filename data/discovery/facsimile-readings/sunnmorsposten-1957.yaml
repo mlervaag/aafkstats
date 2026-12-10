@@ -9,6 +9,10 @@
 # Kampene er de fem seriekampene som manglet i landsdelsserien 1956/57 og 1957/58
 # (docs/data/TIDENS_KRAV_SESONG_FOR_SESONG.md, «Datert senere»).
 #
+# Så kommer fem kamper som medlemsbladene fører uten dato: vårcupens semifinale mot Spjelkavik
+# 11.4 og finale mot Rollon 13.4 på Nørvebanen, NM 1. runde mot Eid 9.6, privatkampen mot Aksla
+# 14.6 og semifinalen i Herds sommercup 16.7, de tre siste på Aksla stadion.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
 contract: nb-facsimile-readings@1
@@ -105,3 +109,91 @@ readings:
     note: >-
       Ingen laguttak eller tilskuertall i referatet. Pausen er ikke trykt, men målet kom tidlig i
       2. omgang.
+  - matchId: 1957-04-11-aalesunds-fk-spjelkavik
+    issueId: "eb108a067b4d9427cef8d49688ac13ec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570412_75_87_1
+    issued: 1957-04-12
+    page: 5
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebanen
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Asbjørn Rutgerson }
+      - { type: goal, team: home, player: Jarle Kristoffersen }
+    note: >-
+      Asbjørn Rutgerson ga ÅFK ledelsen i første omgang, og Jarle Kristoffersen økte til 2–0 etter
+      innlegg fra Karsten Vadseth i andre. Referatet oppgir ingen minutter, og det gir ikke laguttak
+      eller tilskuertall.
+  - matchId: 1957-04-13-aalesunds-fk-rollon
+    issueId: "1ee45a2944765a841e2e7d0f8fb41cfb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570415_75_89_1
+    issued: 1957-04-15
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Nørvebanen
+    referee: Olav Bigseth
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: home, player: Bjarne Skytterholm }
+      - { type: goal, team: away, player: Odd Rotset }
+      - { minute: 55, type: penalty_goal, team: home, player: Karsten Vadseth }
+    note: >-
+      Omgangene var på 30 minutter. Skytterholm scoret midt i første omgang, Odd Rotset utliknet etter
+      pause, og Karsten Vadseth avgjorde på straffe fem minutter før full tid, ført som minutt 55.
+      Ingen laguttak eller tilskuertall.
+  - matchId: 1957-06-09-aalesunds-fk-eid-il
+    issueId: "5962b690e16ce80499f948cd46086304"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570611_75_131_1
+    issued: 1957-06-11
+    page: 2
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { minute: 25, type: goal, team: home, player: Jarle Kristoffersen }
+      - { type: goal, team: away }
+      - { type: goal, team: away, player: Knut Osnes }
+    eventsWithheld: Referatet navngir ikke Eids utlikner.
+    note: >-
+      Jarle Kristoffersen scoret 1–0 i 25. minutt, og Eid utliknet etter pause. Knut Osnes avgjorde få
+      minutter før pause i første ekstraomgang. Ingen laguttak eller tilskuertall.
+  - matchId: 1957-06-14-aalesunds-fk-aksla
+    issueId: "dc53a67e36ed0703f711b2a928710e3d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570615_75_135_1
+    issued: 1957-06-15
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Øivind Haagensen
+    refereeClub: ÅFK
+    events:
+      - { minute: 43, type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: away }
+      - { minute: 70, type: goal, team: home, player: Karsten Vadseth }
+    eventsWithheld: Referatet navngir ikke Akslas målscorer, bare plassen hans på laget.
+    note: >-
+      Jan Larsen scoret 1–0 i 43. minutt, og Karsten Vadseth 2–1 i 25. minutt av andre omgang, ført
+      som minutt 70. Dommeren blåste av kampen etter en halvtime av andre omgang fordi banen var
+      ødelagt. Ingen laguttak eller tilskuertall.
+  - matchId: 1957-07-16-aalesunds-fk-herd
+    issueId: "cf2d8609399f0bd0dc61ea0607d9114b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570717_75_161_1
+    issued: 1957-07-17
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla Stadion
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { minute: 20, type: missed_penalty, team: away, player: Helge Skulstad }
+      - { type: goal, team: away, player: Asbjørn Nilsen }
+    note: >-
+      Asbjørn Nilsen scoret kampens eneste mål i slutten av kampen, så pausen var 0–0. Sigurd Tafjord
+      reddet Helge Skulstads straffe i 20. minutt. Ingen laguttak eller tilskuertall.

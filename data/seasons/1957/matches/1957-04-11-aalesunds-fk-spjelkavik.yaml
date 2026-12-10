@@ -1,0 +1,84 @@
+id: 1957-04-11-aalesunds-fk-spjelkavik
+date: 1957-04-11
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1957
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: true
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/eb108a067b4d9427cef8d49688ac13ec?page=4
+    date: 1957-04-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb108a067b4d9427cef8d49688ac13ec?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 12.4.1957 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder vårcupens «semifinalekampene på Nørvebanen» «i går», torsdag 11. april, der ÅFK slo Spjelkavik 2–0 og Rollon slo Langevåg 2–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb108a067b4d9427cef8d49688ac13ec?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-04-12, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 44) fører ÅFK–Spjelkavik 2–0 som semifinale i vårcupen 1957.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Spjelkavik 2—0» under Vår-cupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1957
+    page: "8"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Spjelkavik 2–0 i Åpningscupen 1957.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

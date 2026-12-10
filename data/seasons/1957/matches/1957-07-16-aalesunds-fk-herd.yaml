@@ -1,0 +1,77 @@
+id: 1957-07-16-aalesunds-fk-herd
+date: 1957-07-16
+dateConfidence: exact
+status: played
+competition:
+  id: sommercupen
+  season: 1957
+  stage: semi_final
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - minute: 20
+    type: missed_penalty
+    team: away
+    player: Helge Skulstad
+  - type: goal
+    team: away
+    player: Asbjørn Nilsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cf2d8609399f0bd0dc61ea0607d9114b?page=1
+    date: 1957-07-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cf2d8609399f0bd0dc61ea0607d9114b?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 17.7.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd «i går», tirsdag 16. juli, tok finaleplassen i Sommercupen ved å slå ÅFK 1–0 på Aksla stadion. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cf2d8609399f0bd0dc61ea0607d9114b?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-07-17, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 44) fører ÅFK–Herd 0–1 i Herds sommercup.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Herd 0—1» under Sommer-cupen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

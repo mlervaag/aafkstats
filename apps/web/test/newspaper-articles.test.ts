@@ -86,8 +86,9 @@ describe("Avisartikler i webarkivet", () => {
     // seriekampene fra 1952–1954 og 1965–1966 som Sunnmørsposten daterer, kom til med referatet der,
     // og tre av dem også med referatet i Sunnmøre Arbeideravis. Tre privatkamper fra 1958 kom til
     // med referatet i Sunnmørsposten, og fem seriekamper fra 1948–49 og 1949–50 med referatet der.
-    expect(articles).toHaveLength(1837);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1471);
+    // Det samme gjorde fem cup- og privatkamper fra 1957 og NM-kampen mot Molde i 1958.
+    expect(articles).toHaveLength(1843);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1477);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
