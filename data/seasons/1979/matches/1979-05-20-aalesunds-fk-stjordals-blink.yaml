@@ -9,28 +9,43 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: stjordals-blink
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Per Berge
+events:
+  - minute: 40
+    type: goal
+    team: home
+    player: Reidar Vågnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/246ad4ff8570d6263984bf944e936747?page=6
     date: 1979-05-23
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/92f50dcdf67f246d87059a60b78b1b83?page=6
+    date: 1979-05-21
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/246ad4ff8570d6263984bf944e936747?page=6
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/92f50dcdf67f246d87059a60b78b1b83?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-05-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -47,3 +62,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
