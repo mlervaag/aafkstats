@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: sande-stadion
 neutralVenue: false
 referee: Kåre Erlandsen
 events:
@@ -33,6 +34,9 @@ externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/587f9485217a8c6628993b6edc6d2bab?page=8
     date: 1982-09-20
+  - publisher: Driva
+    url: https://www.nb.no/items/956aba55d79d72257ad5b8ed343224a4?page=11
+    date: 1982-09-21
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -61,6 +65,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Sunnmørsposten 1982-09-20, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/956aba55d79d72257ad5b8ed343224a4?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Driva 1982-09-21, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820920-587f9485217a8c6628993b6edc6d2bab
     page: "9"

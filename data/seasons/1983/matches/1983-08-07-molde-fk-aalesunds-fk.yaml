@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: molde-idrettspark
 neutralVenue: false
 attendance: 2100
 referee: Knut Sydtskow
@@ -124,6 +125,12 @@ providers:
       - lineups.home
       - lineups.away
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1983-08-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9762e781cf5daee08a72b61357dcce84?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
     note: Lest i faksimile av Sunnmørsposten 1983-08-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19830806-6a38c79a97f9b57a9c92cb2be85d753f

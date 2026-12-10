@@ -1,0 +1,36 @@
+# Lesinger fra faksimilen av Driva, 1982.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Lest for å fylle banen i Sunndal–AaFK 19. september 1982, som verken Sunnmørsposten eller
+# Aura Avis oppga. Målene sto i arkivet fra før og holdes tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/driva-1982.yaml
+contract: nb-facsimile-readings@1
+newspaper: Driva
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+reviewLog: false
+readings:
+  - matchId: 1982-09-19-sunndal-aalesunds-fk
+    issueId: "956aba55d79d72257ad5b8ed343224a4"
+    urn: URN:NBN:no-nb_digavis_driva_null_null_19820921_12_106_1
+    issued: 1982-09-21
+    page: 12
+    printed: { home: 2, away: 1 }
+    venue: Sande stadion
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før.
+    note: >-
+      Ingen faktaboks i den delen som er lest. Referatet sier at Sunndal slo Aalesund «med 2-1 på
+      Sande stadion søndag». Aura Avis 21.9 s. 8 har boks med «Ca. 600» tilskuere, men ikke bane.

@@ -1,0 +1,40 @@
+# Lesinger fra faksimilen av Rogalands Avis, 1982.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Lest for å fylle tilskuertallet i Kopervik–AaFK 10. oktober 1982, der Sunnmørsposten bare
+# skrev «ca. 400». Målene sto i arkivet fra før og holdes tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/rogalands-avis-1982.yaml
+contract: nb-facsimile-readings@1
+newspaper: Rogalands Avis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Rogalands Avis er åpen for alle hos Nasjonalbiblioteket for denne årgangen. Utgave og side
+  står ved hver lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+reviewLog: false
+readings:
+  - matchId: 1982-10-10-kopervik-3-aalesunds-fk
+    issueId: "bda60685e428c93918f5c2c860fffeda"
+    urn: URN:NBN:no-nb_digavis_rogalandsavis_null_null_19821011_84_234_1
+    issued: 1982-10-11
+    page: 15
+    printed: { home: 1, away: 2 }
+    venue: Åsebøen stadion
+    attendance: 347
+    referee: Birger Olsen
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før. Boksen gir Rune Kristiansen (2), Stan Williams (50) og Harald
+      Thorsen (81), der arkivet har Williams i 51. minutt.
+    note: >-
+      Faktaboks. Resultatet står som målrekke, 1-0, 1-1 og 1-2. Sunnmørsposten skrev «ca. 400».
+      Gule kort uten minutt til Harald Thorsen og John Helge Aam, Aalesund, og Rune Kristiansen,
+      Kopervik.
