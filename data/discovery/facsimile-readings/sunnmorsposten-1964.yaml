@@ -13,6 +13,9 @@
 # Fire kamper fra jubileumsturneringene til Træff (september) og Stranda (oktober) er lest
 # av samme grunn. Romsdals Budstikke og Sunnmøre Arbeideravis har målscorerne for dem.
 #
+# Så kommer privatkampen ÅFK–Eid 2–3 søndag 11.10.1964 på Aksla stadion, som medlemsbladet
+# for 1965 også fører uten dato.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1964.yaml
 contract: nb-facsimile-readings@1
@@ -443,3 +446,24 @@ readings:
       Finalen i Strandas jubileumsturnering på Ringstadmoa stadion. Ingressen har 5–1, men lenger ned
       står «5—2», se konfliktene i kampfila. Publikumsrekord for Stranda i år, uten tall. Ingen pause
       eller dommer.
+  - matchId: 1964-10-11-aalesunds-fk-eid-il
+    issueId: "231d220863f2f9f64b9696b27590d4ff"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19641012_82_238_1
+    issued: 1964-10-12
+    page: 6
+    printed: { home: 2, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    referee: Olav Bigseth
+    refereeClub: Aksla
+    events:
+      - { minute: 30, type: goal, team: away, player: Sjur Holst }
+      - { type: own_goal, team: home }
+      - { type: goal, team: away, player: Severin Myklebust }
+      - { minute: 75, type: goal, team: home, player: Steinar Nedregård }
+      - { type: goal, team: away, player: Severin Myklebust }
+    note: >-
+      Sjur Holst ga Eid 1–0 etter en halvtime. Eids selvmål til 1–1 kom rett etter pause på et
+      skudd fra Einar Magnussen. Nedregårds mål i det 30. minuttet av 2. omgang føres som 75.
+      Keeper Listhaug kom inn i pausen, men Einar Aas tok over igjen etter et sammenstøt. Ingen
+      laguttak eller tilskuertall.
