@@ -1,0 +1,95 @@
+# Sunnmørsposten 1950: seriekamper i 1. divisjon som Tidens Krav holdt tilbake fordi dagen
+# eller hjemmelaget manglet. Bare fakta er ført: resultat, pause, bane, dommer, målscorere og
+# minutter. Ingen avistekst er lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 8 min.» i andre omgang føres som 53 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag», «vel» eller «hele» føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1950.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1950-08-13-aalesunds-fk-rollon
+    issueId: "ed3429c553ec5a832f5fc39dd3174c61"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19500814_68_186_1
+    issued: 1950-08-14
+    page: 3
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1200
+    referee: Einar Moen
+    refereeClub: Brått
+    events:
+      - { minute: 18, printedMinute: "i det 18. min.", type: goal, team: home, player: Trygve Olsen }
+      - { minute: 32, printedMinute: "i det 32. min.", type: goal, team: away, player: Johan Aasen }
+      - { minute: 60, printedMinute: "Etter et kvarter", type: goal, team: away, player: Johan Aasen }
+    note: >-
+      Aasen avgjorde på frispark etter et kvarter av andre omgang. Banen og hjemmelaget følger av
+      annonsen 12.8.1950 s. 3. Tilskuertallet er gitt som «vel».
+  - matchId: 1950-08-20-aalesunds-fk-molde-fk
+    issueId: "dab11aa9066d4940a6313e0fdc6502bd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19500821_68_192_1
+    issued: 1950-08-21
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 2000
+    referee: Sverre Myklebust
+    events:
+      - { minute: 57, printedMinute: "12 min. ut i annen omgang", type: goal, team: away }
+    eventsWithheld: >-
+      Referatet navngir ikke Moldes målscorer. Referatet navngir ikke alle målscorerne, så målene
+      føres ikke i kampfila.
+    note: >-
+      Søndag middag. Pausen er ikke trykt, men eneste mål kom i andre omgang. Fra det 17. minutt i
+      andre omgang spilte AaFK med ti mann, men referatet sier ikke hvem som ble vist ut, så
+      utvisningen er ikke ført.
+  - matchId: 1950-09-03-hodd-aalesunds-fk
+    issueId: "cde6ff73d2214d3604d2bb65f5e6a30c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19500904_68_204_1
+    issued: 1950-09-04
+    page: 3
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Høddvoll
+    referee: Birger Lied jr.
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: home, player: Ottar Seljeset }
+      - { minute: 30, printedMinute: "i det 30. min.", type: goal, team: away, player: Thor Refsnes }
+      - { type: penalty_goal, team: home, player: Steinar Hofset }
+    note: >-
+      Olsen scoret tidlig og Seljeset utliknet kort etter. Hofset utliknet på straffespark få
+      minutter ut i andre omgang.
+  - matchId: 1950-09-10-aalesunds-fk-hodd
+    issueId: "8512010cd5bbe273d44a7e0c1ebc9d0c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19500911_68_210_1
+    issued: 1950-09-11
+    page: 2
+    printed: { home: 5, away: 0 }
+    halfTime: { home: 4, away: 0 }
+    venue: Aksla stadion
+    referee: Hans Sogge
+    refereeClub: Brått
+    events:
+      - { minute: 2, printedMinute: "etter to min.", type: goal, team: home, player: Thor Refsnes }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: home, player: Trygve Olsen }
+      - { minute: 44, printedMinute: "et minutt før pause", type: goal, team: home, player: Nedregård }
+      - { minute: 85, printedMinute: "det 40 min.", type: goal, team: home, player: Thor Refsnes }
+    note: >-
+      AaFK ledet 3–0 etter et kvarter. Tre av målene kom etter hjørnespark. Tilskuertallet er gitt
+      som «et par hundre» og er ikke ført.
