@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Jan Bødtker
 events:
   - minute: 72
     type: goal
@@ -27,6 +28,9 @@ externalReports:
     date: 1974-05-20
   - publisher: Tidens Krav
     url: https://www.nb.no/items/da210a9d05e751e969407362650cb61c?page=6
+    date: 1974-05-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bf7a1d8933c42fc527df9c00bbd07635?page=6
     date: 1974-05-20
 providers:
   - providerId: nasjonalbiblioteket
@@ -44,6 +48,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1974-05-20, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bf7a1d8933c42fc527df9c00bbd07635?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-05-20, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
     page: "9"

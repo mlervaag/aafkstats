@@ -16,6 +16,7 @@ away:
   halfTimeScore: 1
 venueId: atlanten
 neutralVenue: false
+referee: Løseth
 events:
   - minute: 9
     type: goal
@@ -24,6 +25,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/bbba75850be90e19368c80d5258b2492?page=6
+    date: 1974-08-05
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b59b5c2de7abf61a0d9683e93b769729?page=5
     date: 1974-08-05
 providers:
   - providerId: nasjonalbiblioteket
@@ -46,6 +50,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1974-08-05, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b59b5c2de7abf61a0d9683e93b769729?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-08-05, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
