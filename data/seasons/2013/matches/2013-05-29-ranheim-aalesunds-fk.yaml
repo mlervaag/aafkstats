@@ -22,6 +22,7 @@ extraTime:
 venueId: dnb-nor-arena
 neutralVenue: false
 attendance: 1285
+referee: Per Ivar Staberg
 events:
   - minute: 17
     type: goal
@@ -35,10 +36,20 @@ events:
     type: goal
     team: home
     player: Jo Sondre Aas
+  - minute: 46
+    type: substitution
+    team: away
+    player: Daniel Stensøe
+    playerOff: Christian Myklebust
   - minute: 77
     type: goal
     team: away
     player: Thomas Skog Martinussen
+  - minute: 111
+    type: substitution
+    team: away
+    player: Lars Fuhre
+    playerOff: Leke James
   - minute: 113
     type: goal
     team: home
@@ -53,10 +64,26 @@ lineups:
     subs: []
     coach: ""
   away:
-    starters: []
-    subs: []
+    starters:
+      - Sten Michael Grytebust
+      - Thomas Skog Martinussen
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Jo Nymo Matland
+      - Fredrik Ulvestad
+      - Christian Myklebust
+      - Michael Barrantes
+      - Abderrazak Hamdallah
+      - Tor Hogne Aarøy
+      - Leke James
+    subs:
+      - Daniel Stensøe
+      - Lars Fuhre
     coach: Jan Jönsson
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/62b0b2eec68588acb4936f538cddc557?page=36
+    date: 2013-05-30
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2013
     page: "34"
@@ -83,8 +110,39 @@ providers:
       - events
       - lineups
     note: "Kildestatus: AET"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62b0b2eec68588acb4936f538cddc557?page=36
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: "Lest i kampfakta i Sunnmørsposten 2013-05-30, side 37, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket: Ranheim–AaFK 4–2 e.o., DNB Arena, 1258 tilskuere, dommer Per Ivar Staberg, Malmefjorden. AaFK-laget og byttene er ført herfra. Ingen avistekst er lagret."
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 1285
+        providerId: fotmob
+      - value: 1258
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 2013-05-30, side 37.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: events[7].player
+    values:
+      - value: Jo Sondre Aas
+        providerId: fotmob
+      - value: Bendik Bye
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 2013-05-30, side 37. Målrekka der er 1–0 Daniel Skjølberg Krogstad (17), 1–1 Leke James (21), 2–1 Jo Sondre Aas (28), 2–2 Thomas Martinussen (77), 3–2 Aas (113), 4–2 Bendik Bye (117).
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1450263"
