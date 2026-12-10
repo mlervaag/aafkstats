@@ -21,6 +21,9 @@
 # Langevåg 28. april, Valder 9. mai, Sunnmøres juniorkretslag 12. juni, danske Horsens
 # 10. juli, Os 27. juli og Herd 3. november.
 #
+# Så kommer privatkampen Langevåg–ÅFK 1–4 fredag 9.8.1963 på Langevåg stadion. Referatet
+# lørdag har ikke noe dagord, så dagen er fra annonsen fredag.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1963.yaml
 contract: nb-facsimile-readings@1
@@ -427,3 +430,23 @@ readings:
     note: >-
       Treningskamp. Referatet kaller tredjemålets scorer «Kjell», og nevner Kjell Iversen ved fullt
       navn tidligere. Banen er ikke nevnt, og referatet har ingen dommer, laguttak eller tilskuertall.
+  - matchId: 1963-08-09-langevag-aalesunds-fk
+    issueId: "7188cccc9729a51cf2e920f8c8297930"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630810_81_183_1
+    issued: 1963-08-10
+    page: 2
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 2 }
+    referee: Bjarne Hoff
+    refereeClub: Langevåg
+    events:
+      - { type: goal, team: away, player: Arnfinn Gjerde }
+      - { type: goal, team: home, player: Øyvind Ramnefjell }
+      - { type: missed_penalty, team: home, player: Nils Salen }
+      - { minute: 35, type: goal, team: away, player: Svein Rødland }
+      - { type: goal, team: away, player: Jarle Kristoffersen }
+      - { type: goal, team: away, player: Jarle Kristoffersen }
+    note: >-
+      Svein Rødland scoret ti minutter før pause, ført som minutt 35. Ved 1–1 skjøt Nils Salen
+      straffe utenfor for Langevåg. Kjell Iversen, Oddmund Pedersen og Jarle Kristoffersen kom
+      inn for ÅFK etter pause. Ingen laguttak eller tilskuertall.

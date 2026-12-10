@@ -1,0 +1,83 @@
+id: 1963-08-09-langevag-aalesunds-fk
+date: 1963-08-09
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: treningskamp
+  season: 1963
+  stage: friendly
+home:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+neutralVenue: false
+referee: Bjarne Hoff
+events:
+  - type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - type: goal
+    team: home
+    player: Øyvind Ramnefjell
+  - minute: 35
+    type: goal
+    team: away
+    player: Svein Rødland
+  - type: goal
+    team: away
+    player: Jarle Kristoffersen
+  - type: goal
+    team: away
+    player: Jarle Kristoffersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+    date: 1963-08-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bd827f44de527ac6f1efbe0b119c6981?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten fredag 9.8.1963 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for fotballkampen Langevåg I.L. mot AaFK oppgir «på Langevåg stadion fredag 9. aug. kl. 19.00». Arkivet har ingen bane for Langevåg stadion i 1963, så banen står bare her. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten lørdag 10.8.1963 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 4–1 over Langevåg og kaller ÅFK gjestene. Referatet har ikke noe eget dagord, så dagen er fra annonsen dagen før. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1963-08-10, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1963 (s. 16) fører «ÅFK—Langevåg* 4—1», med stjerne for bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
