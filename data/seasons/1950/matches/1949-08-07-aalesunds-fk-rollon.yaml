@@ -1,0 +1,73 @@
+id: 1949-08-07-aalesunds-fk-rollon
+date: 1949-08-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1950
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Caspar Smith
+events:
+  - minute: 40
+    type: goal
+    team: away
+    player: Nygård-Olsen
+  - minute: 67
+    type: penalty_goal
+    team: home
+    player: Edvin Løvold
+  - type: goal
+    team: home
+    player: Walderhaug
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/95155b7081ed6409db7ffcc7f62812af?page=2
+    date: 1949-08-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/95155b7081ed6409db7ffcc7f62812af?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 8.8.1949 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Aalesund og Rollon åpnet 1. divisjon på Aksla stadion «i går», søndag 7. august, og at AaFK vant 2–1 etter 0–1 ved pause. Annonsen for kampen i Sunnmørsposten 5.8.1949 s. 3 setter AaFK først, så AaFK var hjemmelaget, selv om forhåndsomtalen 6.8 s. 7 setter Rollon først. Tidens Krav 8.8.1949 s. 2 har samme resultat. Kampen hører til sesongen 1949–50. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/95155b7081ed6409db7ffcc7f62812af?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1949-08-08, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1949 (s. 12) fører «ÅFK—Rollon 2—1» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

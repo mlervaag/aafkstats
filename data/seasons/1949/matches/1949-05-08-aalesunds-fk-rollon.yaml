@@ -1,0 +1,61 @@
+id: 1949-05-08-aalesunds-fk-rollon
+date: 1949-05-08
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1949
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+referee: Rolf Naess
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/252ee5e04589784e165c8b77cb8b2c37?page=1
+    date: 1949-05-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/252ee5e04589784e165c8b77cb8b2c37?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 9.5.1949 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mellom Aalesund og Rollon ble spilt på Nørve «i går», søndag 8. mai, og endte 0–0. Annonsen for kampen i Sunnmørsposten 7.5.1949 s. 3 setter AaFK først, så AaFK var hjemmelaget. Tidens Krav 9.5.1949 s. 1 har samme resultat. Kampen hører til sesongen 1948–49. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/252ee5e04589784e165c8b77cb8b2c37?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1949-05-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1949 (s. 12) fører «ÅFK—Rollon 0—0» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

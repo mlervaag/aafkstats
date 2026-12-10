@@ -111,6 +111,11 @@ tabellene i avisen. Ålesunds ti kamper gikk fra 8. august 1948 til 29. mai
 - **Byoppgjørene er holdt tilbake.** Rollon, Herd og AaFK brukte de samme
   banene i Ålesund. Når bare overskriften eller referatet gir rekkefølgen, er
   hjemmelaget ikke sikkert, og kampen er holdt tilbake selv om dagen står.
+- **Annonsene avgjør byoppgjørene.** Sunnmørsposten trykte en annonse for
+  kampen dagen før eller samme dag, med arrangøren først. For fem kamper fra
+  1948–49 og 1949–50 har annonsen gitt hjemmelaget og referatet dagen. Herd–AaFK
+  17.10.1948 var Herds hjemmekamp, selv om Tidens Krav setter Ålesund først. Se
+  «Datert senere».
 
 ## 3. divisjon Møre 1977 og 1978
 
@@ -309,12 +314,7 @@ Kamper der Tidens Krav har resultatet, men ikke sier dagen.
 
 | Dato | Kamp | Resultat | Kilde | Hvorfor |
 |---|---|---|---|---|
-| 1948-08-20 (trolig) | AaFK–Herd | 3–2 | TK 21.8.1948 s. 5 | referatet har ingen dag; 0–1 ved pause; byoppgjør, hjemmelaget ikke sikkert. Tabellen 20.8 viser Ålesund med én kamp |
 | 1948-10-03 | AaFK–KFK | 1–1 | TK 4.10.1948 s. 1 og 6 | bare tipperaden og resultatspalten; arkivet har KFK–AaFK 1–1 22.8 (se «Høsten 1948») |
-| 1948-10-17 | AaFK–Herd | 6–0 | TK 18.10.1948 s. 6 | DAG SIKKER («i går»), 2–0 ved pause, men byoppgjør: bare overskriften gir rekkefølgen |
-| 1949-05-08 | AaFK–Rollon | 0–0 | TK 9.5.1949 s. 1 | DAG SIKKER («i går»), 1200 tilskuere, dommer Rolf Naess; byoppgjør, hjemmelaget ikke sikkert |
-| 1949-08-07 | AaFK–Rollon | 2–1 | TK 8.8.1949 s. 2 | DAG SIKKER («i går» i Ålesund), Rollon ledet 1–0 ved pause; byoppgjør, hjemmelaget ikke sikkert |
-| 1949-08-14 | AaFK–Molde | 1–1 | TK 15.8.1949 s. 1 | bare tipperaden |
 | 1950-05-02 | AaFK–Rollon | 3–1 | TK 3.5.1950 s. 6 | DAG SIKKER («gårsdagens to kamper» i onsdagsavisa), men byoppgjør; medlemsbladet 1950 sier hjemme på Aksla |
 | 1950-08-13 | AaFK–Rollon | 1–2 | TK 14.8.1950 s. 1 | DAG SIKKER («i går» i Ålesund), 1–1 ved pause; byoppgjør, overskriften setter Ålesund først |
 | 1950-08-20 (trolig) | AaFK–Molde | 0–1 | TK 21.8.1950 s. 1 og 3 | bare tipperaden og resultatspalten; medlemsbladet 1950 (3b73, s. 1) daterer kampen 8.8 |
@@ -396,6 +396,11 @@ Nasjonalbiblioteket.
 
 | Dato | Kamp | Resultat | Dagordet | Utgave og side | PR |
 |---|---|---|---|---|---|
+| 1948-08-20 | AaFK–Herd | 3–2 | «i går kveld» | SMP lørdag 21.8.1948 s. 3; hjemmelaget fra annonsen SMP 20.8.1948 s. 3 | #447 |
+| 1948-10-17 | Herd–AaFK | 0–6 | «i går» | SMP 18.10.1948 s. 2; hjemmelaget fra annonsen SMP 15.10.1948 s. 3 | #447 |
+| 1949-05-08 | AaFK–Rollon | 0–0 | «i går» | SMP 9.5.1949 s. 2; hjemmelaget fra annonsen SMP 7.5.1949 s. 3 | #447 |
+| 1949-08-07 | AaFK–Rollon | 2–1 | «i går» | SMP 8.8.1949 s. 3; hjemmelaget fra annonsen SMP 5.8.1949 s. 3 | #447 |
+| 1949-08-13 | AaFK–Molde | 1–1 | «lørdagskvelden» | SMP 15.8.1949 s. 2 | #447 |
 | 1952-06-01 | AaFK–Molde | 0–1 | «søndag» | SMP tirsdag 3.6.1952 s. 2 | #444 |
 | 1952-08-03 | AaFK–Træff | 4–0 | «i går» | SMP 4.8.1952 s. 2 | #444 |
 | 1952-08-24 | AaFK–Ørsta | 6–2 | «i går» | SMP 25.8.1952 s. 2 | #444 |
@@ -1079,8 +1084,8 @@ mot Skarbøvik og KFK. Begge er datert fra Sunnmørsposten og står under
 
 ## Merknader per sesong
 
-- 1948–49: Sluttabellen i TK 30.5.1949 s. 1 gir Ålesund 4–3–3, 22–17 og 11 poeng, som arkivet. Av de ti kampene er fire ført inn, fire holdt tilbake, og to finnes i arkivet med en annen dato (Rollon 6–3 og Molde 2–1, se «Høsten 1948»). AaFK–Rollon 5–1 24.4.1949 (TK 25.4.1949 s. 3) var en «fotballkamp» før serien; tabellen 16.5 teller den ikke. Ikke ført.
-- 1949–50: Sluttabellen i TK 30.5.1950 s. 2 gir Ålesund 5–5–0, 21–13 og 15 poeng, som arkivet. Sju kamper er ført inn og tre holdt tilbake.
+- 1948–49: Sluttabellen i TK 30.5.1949 s. 1 gir Ålesund 4–3–3, 22–17 og 11 poeng, som arkivet. Av de ti kampene er fire ført inn fra Tidens Krav og tre datert senere med Sunnmørsposten (#447). AaFK–KFK 1–1 3.10.1948 er holdt tilbake fordi arkivet har kampen som KFK–AaFK 22.8, og to finnes i arkivet med en annen dato (Rollon 6–3 og Molde 2–1, se «Høsten 1948»). Annonsen i SMP 7.5.1949 s. 3 viser at AaFK var hjemmelaget i vårkampen mot Rollon, så høstkampen 8.8.1948, som arkivet fører som AaFK–Rollon, var trolig Rollons hjemmekamp. AaFK–Rollon 5–1 24.4.1949 (TK 25.4.1949 s. 3) var en «fotballkamp» før serien; tabellen 16.5 teller den ikke. Ikke ført.
+- 1949–50: Sluttabellen i TK 30.5.1950 s. 2 gir Ålesund 5–5–0, 21–13 og 15 poeng, som arkivet. Sju kamper er ført inn, og to er datert senere med Sunnmørsposten (#447): AaFK–Molde 1–1 ble spilt lørdag 13.8.1949, ikke søndag 14.8 som tipperaden tyder på. AaFK–Rollon 2.5.1950 er fortsatt holdt tilbake.
 - 1950–51: Tabellen i TK 18.9.1950 s. 6 går opp med de seks høstkampene (17–5), og sluttabellen 21.5.1951 s. 2 gir Ålesund 6–2–2, 30–7 og 14 poeng, som arkivet. Ingen seriekamper ble spilt i oktober og november. Fire kamper er ført inn og seks holdt tilbake. Medlemsbladet 1950 (3b73, s. 8) har privatkampen Eid–AaFK 2–7 på Nordfjordeid 6.8.1950, samme dag som CFK–AaFK 0–7 i Kristiansund. Det kan ha vært to lag fra klubben, eller datoen i bladet kan være feil. Ikke kontrollert. TK 9.10.1950 s. 4 har Ålesund–Rollon om Jangardpokalen «i går»; ikke seriekamp, ikke ført.
 - 1952-08-10: Landsdelsserien 1952/53 går ikke opp for AaFK. De 13 andre kampene gir 6–4–3 og 35–24, og sluttabellen sier 7–4–3 og 35–24. Den går bare opp om CFK–AaFK, ført 3–1 etter TK 11.8.1952 s. 2, telte som seier uten mål. Medlemsbladet 1965 har en rad ÅFK–Clausenengen 0–0 fra 1952 som ikke er koblet til noen kamp. Ikke endret; oppfølging.
 - 1958-05-23 (fredag): NM 1. runde AaFK–Rollon 2–1, TK 27.5.1958 s. 2 («fredag kveld», «Cupkamper»). Ikke i arkivet, ikke seriekamp; oppfølging. resultGroupId nm-1958-rollon-runde-1 i 1965-bladet samler trolig både seriekampen 7.5 (2–0) og cupkampen (2–1).
@@ -1146,12 +1151,7 @@ Datoen i parentes er den Tidens Krav peker mot.
 
 | Kamp | Resultat | Det som mangler | Tidens Krav |
 |---|---|---|---|
-| AaFK–Herd (trolig fre 20.8.1948) | 3–2 | dag og hjemmelag | TK 21.8.1948 s. 5 |
 | AaFK–KFK (3.10.1948) | 1–1 | dag; arkivet har kampen som KFK–AaFK 22.8 | TK 4.10.1948 s. 1 og 6 |
-| AaFK–Herd (17.10.1948) | 6–0 | hjemmelag | TK 18.10.1948 s. 6 |
-| AaFK–Rollon (8.5.1949) | 0–0 | hjemmelag | TK 9.5.1949 s. 1 |
-| AaFK–Rollon (7.8.1949) | 2–1 | hjemmelag | TK 8.8.1949 s. 2 |
-| AaFK–Molde (14.8.1949) | 1–1 | dag | TK 15.8.1949 s. 1 |
 | AaFK–Rollon (tir 2.5.1950) | 3–1 | hjemmelag | TK 3.5.1950 s. 6 |
 | AaFK–Rollon (13.8.1950) | 1–2 | hjemmelag | TK 14.8.1950 s. 1 |
 | AaFK–Molde (trolig 20.8.1950) | 0–1 | dag | TK 21.8.1950 s. 1 og 3 |

@@ -1,0 +1,74 @@
+# Sunnmørsposten 1949: seriekamper i 1. divisjon som Tidens Krav holdt tilbake fordi dagen
+# eller hjemmelaget manglet. Bare fakta er ført: resultat, pause, bane, dommer, målscorere og
+# minutter. Ingen avistekst er lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 3 min.» i andre omgang føres som 48 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1949.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1949-05-08-aalesunds-fk-rollon
+    issueId: "252ee5e04589784e165c8b77cb8b2c37"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19490509_67_105_1
+    issued: 1949-05-09
+    page: 2
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Nørvebana
+    attendanceApprox: 2000
+    referee: Rolf Naess
+    refereeClub: KFK
+    events: []
+    note: >-
+      Pausen er ikke trykt, men kampen endte målløs. Tilskuertallet er gitt som «henimot»; Tidens
+      Krav sier 1200. Hjemmelaget følger av annonsen 7.5.1949 s. 3.
+  - matchId: 1949-08-07-aalesunds-fk-rollon
+    issueId: "95155b7081ed6409db7ffcc7f62812af"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19490808_67_180_1
+    issued: 1949-08-08
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Caspar Smith
+    refereeClub: Molde
+    events:
+      - { minute: 40, printedMinute: "det 40. min.", type: goal, team: away, player: Nygård-Olsen }
+      - { minute: 67, printedMinute: "I det 22. min.", type: penalty_goal, team: home, player: Edvin Løvold }
+      - { type: goal, team: home, player: Walderhaug }
+    note: >-
+      Walderhaug avgjorde et par minutter før slutt. AaFKs høyre ving ble utvist i andre omgang,
+      men referatet sier ikke hva han het, så utvisningen er ikke ført. Hjemmelaget følger av
+      annonsen 5.8.1949 s. 3.
+  - matchId: 1949-08-13-aalesunds-fk-molde-fk
+    issueId: "2b5e71c48d121a324be4483df1d5c83a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19490815_67_186_1
+    issued: 1949-08-15
+    page: 2
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendanceApprox: 2000
+    referee: Birger Lied jr.
+    refereeClub: Rollon
+    events:
+      - { minute: 15, printedMinute: "Etter et kvarters spill", type: goal, team: away }
+      - { type: goal, team: home, player: Nedregård }
+    eventsWithheld: >-
+      Referatet navngir ikke Moldes målscorer. Referatet navngir ikke alle målscorerne, så målene
+      føres ikke i kampfila.
+    note: >-
+      Lørdag kveld. Nedregård utliknet etter halvtimen. Banen er ikke navngitt, men Molde var
+      uvant med gressbanen.

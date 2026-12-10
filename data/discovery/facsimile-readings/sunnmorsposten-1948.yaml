@@ -1,0 +1,61 @@
+# Sunnmørsposten 1948: seriekamper i 1. divisjon som Tidens Krav holdt tilbake fordi dagen
+# eller hjemmelaget manglet. Bare fakta er ført: resultat, pause, bane, dommer, målscorere og
+# minutter. Ingen avistekst er lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 3 min.» i andre omgang føres som 48 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1948.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1948-08-20-aalesunds-fk-herd
+    issueId: "0ea813630869f93082af8f0e8f7ea036"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19480821_66_193_1
+    issued: 1948-08-21
+    page: 3
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Nørvebana
+    referee: O. Kvenset
+    refereeClub: Brann, Kristiansund
+    events:
+      - { minute: 1, printedMinute: "etter første minuttet", type: goal, team: away, player: Aasen }
+      - { minute: 48, printedMinute: "etter 3 min.", type: goal, team: away, player: Kvam }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: penalty_goal, team: home, player: Edvin Løvold }
+    note: >-
+      Fredag kveld. Nedregård utliknet to ganger i andre omgang uten minutt, og Løvold avgjorde på
+      straffespark. Hjemmelaget følger av annonsen 20.8.1948 s. 3.
+  - matchId: 1948-10-17-herd-aalesunds-fk
+    issueId: "ed49d9cded6dcb632354a787f91f459a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19481018_66_242_1
+    issued: 1948-10-18
+    page: 2
+    printed: { home: 0, away: 6 }
+    halfTime: { home: 0, away: 2 }
+    venue: Nørvebana
+    attendanceApprox: 1000
+    referee: A. Heen
+    refereeClub: Aksla
+    events:
+      - { minute: 25, printedMinute: "Det var gått 25 min.", type: goal, team: away, player: Nedregård }
+      - { minute: 40, printedMinute: "i kampens 40. min.", type: goal, team: away, player: Hågensen }
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: away, player: Walderhaug }
+      - { type: goal, team: away, player: Trygve Olsen }
+      - { type: goal, team: away, player: Ødegård }
+    note: >-
+      Målene i andre omgang har ingen minutter. Hjemmelaget følger av annonsen 15.10.1948 s. 3.
+      AaFKs siste kamp for året.
