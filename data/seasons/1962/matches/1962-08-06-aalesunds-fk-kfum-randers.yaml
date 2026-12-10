@@ -1,0 +1,67 @@
+id: 1962-08-06-aalesunds-fk-kfum-randers
+date: 1962-08-06
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 7
+  halfTimeScore: 2
+away:
+  clubId: kfum-randers
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/51686921650b60342ca4762f4eae27b3?page=5
+    date: 1962-08-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/51686921650b60342ca4762f4eae27b3?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 7.8.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo KFUM, Randers 7–0 på Aksla stadion «i går kveld». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b09f7ba71f1a3d0a05aa408320917b0?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten mandag 6.8.1962 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter kampen på Aksla stadion «mandag 6. aug.» kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/51686921650b60342ca4762f4eae27b3?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-08-07, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—KFUM, Randers, 7—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

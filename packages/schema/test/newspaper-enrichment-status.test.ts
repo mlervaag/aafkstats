@@ -311,7 +311,8 @@ describe("newspaper enrichment status", () => {
     // Batchen er de 189 kampene som fantes da den ble kjørt. De fjorten seriekampene fra 1959
     // og 1960 som Tidens Krav daterte etterpå, de åtte som Sunnmørsposten daterte etter dem, og de ti
     // privat- og turneringskampene fra 1959, de elleve cupkampene fra 1960 og de fire privatkampene
-    // fra 1960 som Sunnmørsposten daterte deretter, står i kø; de hører ikke til låsen.
+    // fra 1960 som Sunnmørsposten daterte deretter, står i kø; de hører ikke til låsen. Det gjør heller
+    // ikke privatkampen mot Mjøndalen 1962, som Sunnmørsposten daterer uten referat.
     const datertSenere = new Set([
       "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
       "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
@@ -331,6 +332,7 @@ describe("newspaper enrichment status", () => {
       "1960-07-15-aalesunds-fk-rollon", "1960-07-20-aalesunds-fk-herd",
       "1960-04-03-langevag-aalesunds-fk", "1960-04-10-aalesunds-fk-aksla", "1960-04-24-aalesunds-fk-langevag",
       "1960-07-02-orsta-aalesunds-fk",
+      "1962-04-29-aalesunds-fk-mjondalen",
     ]);
     // De fem seriekampene fra 1961 som Sunnmørsposten daterte, ble lest gjennom lesefila
     // sunnmorsposten-1961.yaml og har fått sin egen gjennomgang. De hører heller ikke til låsen.
@@ -338,7 +340,8 @@ describe("newspaper enrichment status", () => {
     // OCR-kamper fra massebatchen som faksimilen viste var feil ført, og de tre er ute av låsen.
     // De to seriekampene fra høsten 1956 i sunnmorsposten-1956.yaml er lest på samme måte, og
     // de fem fra 1957 i sunnmorsposten-1957.yaml og de sju fra 1958 i sunnmorsposten-1958.yaml.
-    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch.
+    // De fire NM-kampene fra 1930–1931 ble datert i en egen kildekoblingsbatch. De åtte kampene fra
+    // 1962 i sunnmorsposten-1962.yaml var ikke i arkivet da batchen ble kjørt.
     const lestILesefil = new Set([
       "1930-08-10-kfk-aalesunds-fk", "1930-08-17-aalesunds-fk-skeid",
       "1931-08-09-aalesunds-fk-ny-solheim", "1931-08-16-gjovik-lyn-aalesunds-fk",
@@ -352,10 +355,13 @@ describe("newspaper enrichment status", () => {
       "1958-05-15-hodd-aalesunds-fk", "1958-05-18-spjelkavik-aalesunds-fk", "1958-08-03-aalesunds-fk-hodd",
       "1958-08-17-kfk-aalesunds-fk", "1958-08-24-aalesunds-fk-langevag", "1958-08-31-aalesunds-fk-dahle",
       "1958-09-28-clausenengen-aalesunds-fk",
+      "1962-03-31-brattvag-aalesunds-fk", "1962-04-07-spjelkavik-aalesunds-fk", "1962-04-13-aalesunds-fk-rollon",
+      "1962-04-17-aalesunds-fk-aksla", "1962-04-25-aalesunds-fk-herd", "1962-06-08-aalesunds-fk-maloy-il",
+      "1962-06-24-freidig-aalesunds-fk", "1962-08-06-aalesunds-fk-kfum-randers",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(47).fill("pending"));
+      .toEqual(Array(48).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(lestILesefil.size).fill("complete"));
     expect(inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId)).map((entry) => entry.reviewStatus))

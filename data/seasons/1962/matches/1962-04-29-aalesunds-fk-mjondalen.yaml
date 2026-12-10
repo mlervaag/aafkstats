@@ -1,0 +1,58 @@
+id: 1962-04-29-aalesunds-fk-mjondalen
+date: 1962-04-29
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: mjondalen
+  score: 0
+  halfTimeScore: null
+venueId: norvebana
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dbfea18ffdc56e5d41bdb6bb177e327c?page=14
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 28.4.1962 s. 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter Mjøndalen mot Aa.F.K. på Nørvebana «søndag 29. april» kl. 12.30. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f988983e8b02bb530e5ace18d30a4011?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten torsdag 26.4.1962 s. 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen sier at Mjøndalen kommer til Nørve «søndag». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c0659be82ea245bd8c80e278cba36248?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+    note: Lest i faksimile av Sunnmørsposten mandag 30.4.1962 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Helgespalta sier at ÅFK ordnet opp med Mjøndalen «i helga», uten resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Mjøndalen 2—0».
+note: Privatkamp på Nørvebana søndag 29. april 1962. Sunnmørsposten har annonse, forhåndsomtale og en omtale mandagen etter, men ikke referat; resultatet er medlemsbladets.
