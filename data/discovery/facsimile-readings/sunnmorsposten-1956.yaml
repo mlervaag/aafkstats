@@ -11,6 +11,10 @@
 # Spjelkavik 26.4 og 5.6 og Rollon 18.6, semifinalen i Sykkylven ILs jubileumsturnering 30.6,
 # og besøkene fra Wiener Sportclub 8.7 og Fredrikshavn 10.7 på Aksla stadion.
 #
+# Så Sommercupens 1. runde ÅFK–Langevåg 0–5 på Aksla stadion tirsdag 3.7, der annonsen setter ÅFK
+# først. Avisene er uenige om hvem som scoret 4–0, så målrekka holdes tilbake. «Få sekunder før
+# pause» føres som minutt 45.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1956.yaml
 contract: nb-facsimile-readings@1
@@ -227,3 +231,25 @@ readings:
       Gjestene ledet 3–0 etter få minutter, og det andre målet var nærmest selvmål. Karsten Nedregård
       reduserte, danskene økte til 4–1, og Jarle Kristoffersen satte 2–4 før pause. Danskene scoret
       tre etter pause. Ingen laguttak eller tilskuertall.
+  - matchId: 1956-07-03-aalesunds-fk-langevag
+    issueId: "8ed4fc42955619c23dd0447d6fd926e3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560704_74_152_1
+    issued: 1956-07-04
+    page: 3
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla stadion
+    referee: Johnny Walle
+    refereeClub: Aksla
+    events:
+      - { minute: 40, type: goal, team: away, player: Harry Hauknes }
+      - { minute: 45, type: goal, team: away, player: Karsten Moldværsmyr }
+      - { minute: 48, type: goal, team: away, player: Arne Fylling }
+      - { type: goal, team: away, player: Arild Sandvik }
+      - { type: own_goal, team: away }
+    eventsWithheld: >-
+      Sunnmøre Arbeideravis har Nils Salen på 4–0 og 4. minutt etter pause på 3–0. Målrekka holdes
+      tilbake til en tredje kilde avgjør.
+    note: >-
+      Langevåg gikk videre til 2. runde. Magne Fylling la opp 2–0, og 5–0 var et selvmål av en
+      ÅFK-spiller etter corner. Einar Aas sto i ÅFKs mål. Ingen laguttak eller tilskuertall.

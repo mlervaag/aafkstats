@@ -1,0 +1,50 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis, sesongen 1956. Bare fakta fra referatet.
+# Ingen avistekst, ingen bilder.
+#
+# Sommercupens 1. runde ÅFK–Langevåg 3.7.1956 står i Sunnmørsposten som 0–5, men i
+# medlemsbladet for 1965 som «ÅFK—Langevåg* 1—5». Sunnmøre Arbeideravis har eget referat og
+# avgjør resultatet.
+#
+# Avisene er uenige om hvem som scoret 4–0 og om minuttet på 3–0, så målrekka holdes tilbake her
+# og i lesingen av Sunnmørsposten. Avisa skriver dommeren «Johnny Valle». Sunnmørsposten og
+# arkivet har Johnny Walle.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1956.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1956-07-03-aalesunds-fk-langevag
+    issueId: "bc021723b8928110ed68132ede02a052"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19560704_33_151_1
+    issued: 1956-07-04
+    page: 3
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 500
+    referee: Johnny Walle
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away, player: Harry Hauknes }
+      - { type: goal, team: away, player: Karsten Moldværsmyr }
+      - { minute: 49, type: goal, team: away, player: Arne Fylling }
+      - { minute: 58, type: goal, team: away, player: Nils Salen }
+      - { minute: 71, type: own_goal, team: away }
+    eventsWithheld: >-
+      Sunnmørsposten har Arild Sandvik på 4–0 og 3. minutt etter pause på 3–0. Målrekka holdes
+      tilbake til en tredje kilde avgjør.
+    note: >-
+      Begge målene i 1. omgang kom de siste fem minuttene. Selvmålet kom direkte etter corner fra
+      Nils Salen. Einar Aas sto i ÅFKs mål i 1. omgang og Tafjord i 2. Avisa oppgir noe over 500
+      tilskuere.
