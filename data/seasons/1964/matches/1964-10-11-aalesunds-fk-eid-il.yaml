@@ -1,0 +1,86 @@
+id: 1964-10-11-aalesunds-fk-eid-il
+date: 1964-10-11
+dateConfidence: exact
+kickoff: 15:30
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: eid-il
+  score: 3
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Olav Bigseth
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Sjur Holst
+  - type: own_goal
+    team: home
+  - type: goal
+    team: away
+    player: Severin Myklebust
+  - minute: 75
+    type: goal
+    team: home
+    player: Steinar Nedregård
+  - type: goal
+    team: away
+    player: Severin Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/231d220863f2f9f64b9696b27590d4ff?page=5
+    date: 1964-10-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/36720ec9115ea16d70d24b0f4bd05847?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - kickoff
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten lørdag 10.10.1964 s. 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen setter opp ÅFK–Eid «på Aksla stadion søndag 11. okt. kl. 15.30». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/231d220863f2f9f64b9696b27590d4ff?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 12.10.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Eid slo ÅFK 3–2 i «kampen mot ÅFK på Aksla i går», søndag 11. oktober. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/231d220863f2f9f64b9696b27590d4ff?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-10-12, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Eid 2—3» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

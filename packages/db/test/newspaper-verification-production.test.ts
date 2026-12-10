@@ -33,8 +33,9 @@ describe("produksjonskøen for avisverifisering", () => {
     // er koblet til kampen 4. juli. Det samme gjelder utkastet om Måløy 4–1 i 1965-bladet, som er
     // koblet til kampen 14. juni 1958. Den åpne saken om Eid 1–2 i årsrapporten 1957 og utkastet om
     // Herd 0–1 i medlemsbladet 1957 er trukket, fordi radene er koblet til kampene 9. juni og 16. juli.
-    expect(newspaperCases).toHaveLength(198);
-    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(12);
+    // Den åpne saken om Eid 2–3 i 1965-bladet er trukket, fordi raden er koblet til kampen 11. oktober 1964.
+    expect(newspaperCases).toHaveLength(197);
+    expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(11);
     expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(186);
     expect(new Set(archive.verificationCases.map((item) => item.id)).size).toBe(archive.verificationCases.length);
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
@@ -63,8 +64,8 @@ describe("produksjonskøen for avisverifisering", () => {
       const newspaperRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL");
       const publicRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL AND status = 'open'");
       const researchRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE research_task IS NOT NULL");
-      expect(newspaperRows).toHaveLength(198);
-      expect(publicRows).toHaveLength(12);
+      expect(newspaperRows).toHaveLength(197);
+      expect(publicRows).toHaveLength(11);
       expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(186);
       expect(researchRows).toHaveLength(6);
     } finally {
