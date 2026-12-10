@@ -1,0 +1,43 @@
+# Lesinger fra faksimilen av Vikebladet, sesongen 1956. Bare fakta fra referatet.
+# Ingen avistekst, ingen bilder.
+#
+# NM 1. runde Hødd–ÅFK 10.6.1956 står i medlemsbladet for 1956 som 2–1, men i Sunnmørsposten,
+# 1965-bladet og kretsens årsrapport som 5–1. Sunnmørsposten mangler dagen. Vikebladet er Hødds
+# lokalavis, har eget referat, sier søndag og avgjør resultatet. Avisa og Sunnmørsposten er
+# uenige om minuttene, så målrekka føres fra Sunnmørsposten.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/vikebladet-1956.yaml
+contract: nb-facsimile-readings@1
+newspaper: Vikebladet
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1956-06-10-hodd-aalesunds-fk
+    issueId: "c5d7e15251b87f4782408edf63a76fcd"
+    urn: URN:NBN:no-nb_digavis_vikebladet_null_null_19560614_28_24_1
+    issued: 1956-06-14
+    page: 1
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Høddvoll
+    events:
+      - { type: goal, team: home, player: Inge Seljeseth }
+      - { type: goal, team: home, player: Olav K. Saunes }
+      - { type: goal, team: away, player: Asbjørn Ystenes }
+      - { type: penalty_goal, team: home, player: Inge Seljeseth }
+      - { type: goal, team: home, player: Olav K. Saunes }
+      - { type: goal, team: home, player: Inge Seljeseth }
+    eventsWithheld: Målrekka føres fra Sunnmørsposten. Avisene er uenige om minuttene.
+    note: >-
+      Avisa gir målene i 1., 3., 7., 15. (straffe), 18. og 24. minutt av 2. omgang. Sunnmørsposten
+      har 4 og 7 minutter for de to første og legger de to siste innenfor fem minutter etter
+      straffen. Ingen dommer, tilskuertall eller laguttak.

@@ -527,6 +527,8 @@ describe("newspaper enrichment status", () => {
       // Og de to kampene i Voldas jubileumsturnering 28.–29. juli 1956 og Sunnmørscupkampen mot
       // Valder 23. april 1961, der 1965-bladet fører motstanderen som Vigra.
       "1956-07-28-aalesunds-fk-hodd", "1956-07-29-volda-aalesunds-fk", "1961-04-23-valder-aalesunds-fk",
+      // Og NM-kampen borte mot Hødd 10. juni 1956, der Vikebladet ga dagen og avgjorde resultatet.
+      "1956-06-10-hodd-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))

@@ -28,6 +28,10 @@
 # 1. minutt. Finalens 1–0 står uten minutt fordi Sunnmøre Arbeideravis sier 13. minutt og
 # Sunnmørsposten midt i omgangen.
 #
+# NM 1. runde Hødd–ÅFK 5–1 10.6.1956 på Høddvoll. Referatet har ingen dag, men Vikebladet sier
+# søndag. Avisene er enige om målscorerne, men ikke om minuttene, så bare straffesparket i 15.
+# minutt av 2. omgang, som begge har, står med minutt.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1956.yaml
 contract: nb-facsimile-readings@1
@@ -341,3 +345,23 @@ readings:
     note: >-
       Egset scoret midt i 1. omgang, og Kornberg og ytre venstre Iversen scoret i de siste fem
       minuttene. Nesten 1500 tilskuere. Avisa skriver dommeren «Øyvind Hågensen». Ingen laguttak.
+  - matchId: 1956-06-10-hodd-aalesunds-fk
+    issueId: "cb5ae9a2c09f8c1583bf08820dce4a05"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560611_74_132_1
+    issued: 1956-06-11
+    page: 2
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    referee: Sverre Myklebust
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Inge Seljeseth }
+      - { type: goal, team: home, player: Olav K. Saunes }
+      - { type: goal, team: away, player: Asbjørn Ystenes }
+      - { minute: 60, type: penalty_goal, team: home, player: Inge Seljeseth }
+      - { type: goal, team: home, player: Olav K. Saunes }
+      - { type: goal, team: home, player: Inge Seljeseth }
+    note: >-
+      Alle seks mål kom de første 20 minuttene av 2. omgang. Referatet har Seljeseths 1–0 etter fire
+      minutter, 2–0 tre minutter senere og straffen etter 15. Det var 6–700 tilskuere. Ingen
+      laguttak.
