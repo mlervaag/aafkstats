@@ -1,0 +1,93 @@
+id: 1956-07-01-aalesunds-fk-langevag
+date: 1956-07-01
+dateConfidence: exact
+status: played
+competition:
+  id: sykkylven-jubileumsturnering
+  season: 1956
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 4
+  halfTimeScore: 2
+neutralVenue: true
+referee: Reidar Borch Walderhaug
+events:
+  - type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aeaacbc6f7bdd89410bb3eb653be50b3?page=5
+    date: 1956-07-02
+  - publisher: Sykkylvsbladet
+    url: https://www.nb.no/items/13a2d686fd8b3fe017c0edea38e8ee6f?page=1
+    date: 1956-07-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/13a2d686fd8b3fe017c0edea38e8ee6f?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sykkylvsbladet onsdag 4.7.1956 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat fra Sykkylven Idrottslags jubileumsturnering sier «Sundag vart det spela finale», søndag 1. juli, og at Langevåg vant finalen over ÅFK 4–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aeaacbc6f7bdd89410bb3eb653be50b3?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 2.7.1956 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra jubileumsturneringen i helgen sier at Langevåg vant finalen over ÅFK 4–1, men gir ikke finalen en egen dag. Kampen ble spilt i Sykkylven, så ÅFK står først som i 1965-bladet. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aeaacbc6f7bdd89410bb3eb653be50b3?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-07-02, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/13a2d686fd8b3fe017c0edea38e8ee6f?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sykkylvsbladet 1956-07-04, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Langevåg 1—4 (Finale).» under Sykkylvens jubileumsturnering, uten stjernen som merker bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
