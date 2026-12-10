@@ -28,9 +28,29 @@ events:
     type: penalty_goal
     team: away
     player: Joar Vaadal
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Nils Skuggen
+      - Steinar Krøvel
+      - Bjørn Andersen
+      - Eivind Syversen
+      - Jarle Myking
+      - John Helge Aam
+      - Stan Williams
+      - Arild Holm
+      - Harald Thorsen
+    subs:
+      - Stig Kavli
+      - Jan Erik Sørnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/1ee913e82809210c87ce8ad582f37dbe?page=8
+    date: 1982-05-03
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/3e01fb7b987c576bbbfde9f31a277c66?page=11
     date: 1982-05-03
 providers:
   - providerId: fotball-no
@@ -62,6 +82,13 @@ providers:
       - venueId
       - events
     note: Lest i faksimile av Sunnmørsposten 1982-05-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3e01fb7b987c576bbbfde9f31a277c66?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-05-03, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820503-1ee913e82809210c87ce8ad582f37dbe
     page: "9"

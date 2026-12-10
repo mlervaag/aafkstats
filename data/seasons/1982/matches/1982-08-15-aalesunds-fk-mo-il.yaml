@@ -24,9 +24,29 @@ events:
     type: goal
     team: home
     player: Harald Thorsen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Nils Skuggen
+      - Gunnar Hagen
+      - Geir Sandal
+      - Stig Kavli
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Bjørn Andersen
+      - Harald Thorsen
+      - Jarle Myking
+    subs:
+      - Stan Williams
+      - Bjørn Hatlø
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7b120d97b3f9818ad918e7daf9e6ee9f?page=7
+    date: 1982-08-16
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/a5b6ff054cef8f0b9b17e5fdff800b14?page=8
     date: 1982-08-16
 providers:
   - providerId: fotball-no
@@ -54,9 +74,28 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1982-08-16, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5b6ff054cef8f0b9b17e5fdff800b14?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-08-16, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 1500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/7b120d97b3f9818ad918e7daf9e6ee9f?page=7
+      - value: 1200
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis: https://www.nb.no/items/a5b6ff054cef8f0b9b17e5fdff800b14?page=8"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99081"
