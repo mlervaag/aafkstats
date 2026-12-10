@@ -97,7 +97,8 @@ describe("Medlemsblad 1965 Scan 14 Year Shift Guardrails - PR 204", () => {
       // i faksimilen av Sunnmørsposten og ført på nytt. Rollon og Sykkylven er koblet til linjene
       // for 1955 i medlemsbladet.
       "1955-05-30-aalesunds-fk-molde-fk",
-      "1955-07-11-aalesunds-fk-hodd",
+      // ÅFK–Hødd 3–1 11. juli var juniorkampen og er slettet. A-lagskampen er Hødd–ÅFK 4–1
+      // søndag 10. juli, som er koblet til linja i 1965-bladet og derfor ikke står her.
       // De to KFK-kampene hadde feil hjemmelag og er ført på nytt. Kampen mot Langevåg
       // 25. september ble aldri spilt og er fjernet.
       "1955-08-14-aalesunds-fk-kfk",

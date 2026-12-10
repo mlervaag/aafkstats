@@ -124,13 +124,16 @@ describe("Avisartikler i webarkivet", () => {
     // Arbeideravis og Møre. Seriekampene mot Skarbøvik i mai og Framtid i oktober 1960 fikk tre
     // referater til i Sunnmørsposten og Sunnmøre Arbeideravis, men hadde artikler fra før.
     // Privatkampen mot Valder i august 1963 og de to mot Langevåg sommeren 1964 kom til med
-    // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis.
+    // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis. Privatkampen på Høddvoll
+    // i juli 1955 kom til med referatene i Sunnmørsposten og Vikebladet, og juniorkampen dagen etter,
+    // som hadde ett referat, er slettet.
     // VG lenket to referater til kamper som hadde en artikkel fra før (Ørn-Horten–AaFK 2001 og
     // AaFK–Hødd 2002). Sju seriekamper fra 1977 og 1978 og cupkampen mot Bergsøy i 1977 kom til
     // med referatene i Sunnmørsposten.
-    // Sunnmørsposten lenket tolv faktabokser til NM-kamper 2012–2018 (sunnmorsposten-nm-2012-2018.yaml).
-    expect(articles).toHaveLength(2058);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1576);
+    // Sunnmørsposten lenket tolv faktabokser til NM-kamper 2012–2018 (sunnmorsposten-nm-2012-2018.yaml),
+    // og ni faktabokser og spillerbørser til kamper 2010–2011 (sunnmorsposten-2010-2011.yaml).
+    expect(articles).toHaveLength(2068);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1585);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

@@ -1,6 +1,7 @@
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
+import { DatabaseSync } from "node:sqlite";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { loadSeason, loadSeasonCoverage, loadSeasonDetailLevel, loadSeasonYears } from "../lib/archive.js";
@@ -91,14 +92,25 @@ describe("hele sesongen, ikke bare serien", () => {
   });
 
   /**
-   * 1955 er det som står igjen av samme slag: siste NM-kamp i arkivet er en
-   * seier, så neste runde mangler. Serien er også ufullstendig og meldes
-   * først, men cuprekka skal fortsatt stå som åpen.
+   * 1955 var lenge eksempelet på en åpen cuprekke, fordi arkivet hadde en NM-seier over Hødd
+   * 11. juli. Den kampen var juniorkampen og er slettet, og NM 1955 slutter med tapet mot
+   * Langevåg i 2. runde. Ingen avsluttet sesong har en åpen cuprekke lenger, så seieren lages
+   * her i testens egen kopi av databasen. Serien er også ufullstendig og meldes først, men
+   * cuprekka skal fortsatt stå som åpen.
    */
   it("kaller ikke cuprekka ferdig når siste kamp er en seier", () => {
-    const coverage = loadSeasonCoverage(1955)!;
-    expect(coverage.cupClosed).toBe(false);
-    expect(coverage.status).toBe("partial");
+    const lastCupMatch = "1955-06-18-aalesunds-fk-langevag";
+    expect(loadSeasonCoverage(1955)!.cupClosed).toBe(true);
+    const db = new DatabaseSync(process.env.AAFK_DB_PATH!);
+    try {
+      db.prepare("UPDATE core_matches SET result = 'S' WHERE id = ?").run(lastCupMatch);
+      const coverage = loadSeasonCoverage(1955)!;
+      expect(coverage.cupClosed).toBe(false);
+      expect(coverage.status).toBe("partial");
+    } finally {
+      db.prepare("UPDATE core_matches SET result = 'T' WHERE id = ?").run(lastCupMatch);
+      db.close();
+    }
   });
 
   /**
