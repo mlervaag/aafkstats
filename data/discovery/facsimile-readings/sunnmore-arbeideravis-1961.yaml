@@ -8,6 +8,10 @@
 # Avisene er uenige om minuttet på 1–0 og trolig om hvem som scoret 4–2, så målrekka holdes
 # tilbake her og i lesingen av Sunnmørsposten.
 #
+# Sunnmørscupkampen Valder–ÅFK 23.4.1961 på Vigra står i 1965-bladet som «ÅFK—Vigra* 0—1».
+# Avisa har eget referat og sier Valder, som Sunnmørsposten og 1961-bladet. Den navngir ikke
+# målscoreren, så målrekka føres fra Sunnmørsposten.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1961.yaml
 contract: nb-facsimile-readings@1
@@ -50,3 +54,15 @@ readings:
     note: >-
       Avisa kaller kampen en publikumskamp på Nørvebana. Rutgersens mål kom direkte etter corner fra
       venstre. Ingen tilskuertall eller laguttak.
+  - matchId: 1961-04-23-valder-aalesunds-fk
+    issueId: "15208adc45e908e3fc82ef0fba25d55f"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19610424_38_93_1
+    issued: 1961-04-24
+    page: 5
+    printed: { home: 1, away: 0 }
+    events:
+      - { type: goal, team: home }
+    eventsWithheld: Referatet navngir ikke målscoreren. Målrekka føres fra Sunnmørsposten.
+    note: >-
+      Avisa sier at tilskuerne var skuffet over at ÅFK bare stilte reservelaget. Valder gikk videre
+      fra gruppa. Ingen pause, dommer eller laguttak.

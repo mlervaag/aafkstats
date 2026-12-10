@@ -1,0 +1,91 @@
+id: 1956-07-29-volda-aalesunds-fk
+date: 1956-07-29
+dateConfidence: exact
+status: played
+competition:
+  id: volda-jubileumsturnering
+  season: 1956
+  stage: final
+home:
+  clubId: volda
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: volda-stadion
+neutralVenue: false
+referee: Øyvind Haagensen
+events:
+  - type: goal
+    team: home
+    player: Olai Egset
+  - type: goal
+    team: home
+    player: Lars Kornberg
+  - type: goal
+    team: home
+    player: Iversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a1c66990a6d6c8b08f46e9f98abaa882?page=1
+    date: 1956-07-30
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/5711bbd64d87bbce1cd90a339b192271?page=3
+    date: 1956-07-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1c66990a6d6c8b08f46e9f98abaa882?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 30.7.1956 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet av finalen begynner med «Søndag», 29. juli, og sier at hjemmelaget Volda slo ÅFK 3–0 og vant pokalen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5711bbd64d87bbce1cd90a339b192271?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 30.7.1956 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisas eget referat sier at Volda slo ÅFK 3–0 i «finalekampen søndag» på Volda Stadion. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1c66990a6d6c8b08f46e9f98abaa882?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-07-30, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5711bbd64d87bbce1cd90a339b192271?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1956-07-30, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Volda 0—3 (Finale).» under Volda Turn- og Idr.lags jubileumsturnering, uten stjernen som merker bortekamp. Avisene sier at Volda spilte hjemme.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

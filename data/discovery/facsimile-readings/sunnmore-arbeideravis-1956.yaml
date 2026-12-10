@@ -13,6 +13,10 @@
 # som «ÅFK—Rollon 1—3». Avisa har eget referat og avgjør resultatet. Den nevner ingen målscorere,
 # så målrekka føres fra Sunnmørsposten.
 #
+# Volda TILs jubileumsturnering på Volda stadion 28.–29.7.1956: avisa har eget referat fra begge
+# ÅFK-kampene. Den skriver «Olav Saunes», «Lay Egseth» og dommeren «Haagensen». Målrekka føres
+# fra Sunnmørsposten.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1956.yaml
 contract: nb-facsimile-readings@1
@@ -72,3 +76,38 @@ readings:
     note: >-
       Avisa gir 45 minutter i 1. omgang og 35 i 2. Begge lag satte inn nye spillere i pausen, Rollon
       to og ÅFK tre. Avisa oppgir en god del tilskuere.
+  - matchId: 1956-07-28-aalesunds-fk-hodd
+    issueId: "5711bbd64d87bbce1cd90a339b192271"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19560730_33_173_1
+    issued: 1956-07-30
+    page: 4
+    printed: { home: 2, away: 2 }
+    venue: Volda stadion
+    referee: Reidar Borch Walderhaug
+    events:
+      - { type: goal, team: home, player: Jan Larsen }
+      - { type: goal, team: home, player: Sverre Strømsheim }
+      - { type: goal, team: away, player: Olav K. Saunes }
+      - { type: goal, team: away, player: Olav K. Saunes }
+    eventsWithheld: Målrekka føres fra Sunnmørsposten, som har minuttene.
+    note: >-
+      Larsen og Strømsheim scoret i 1. omgang, Saunes to ganger etter pause. Avisa sier at det måtte
+      to straffekonkurranser til før ÅFK var i finalen. Ingen pause, laguttak eller tilskuertall.
+  - matchId: 1956-07-29-volda-aalesunds-fk
+    issueId: "5711bbd64d87bbce1cd90a339b192271"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19560730_33_173_1
+    issued: 1956-07-30
+    page: 4
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Volda stadion
+    referee: Øyvind Haagensen
+    refereeClub: ÅFK
+    events:
+      - { minute: 13, type: goal, team: home, player: Olai Egset }
+      - { type: goal, team: home, player: Lars Kornberg }
+      - { type: goal, team: home }
+    eventsWithheld: Målrekka føres fra Sunnmørsposten. Avisene er uenige om minuttet på 1–0.
+    note: >-
+      Avisa sier at Egseth scoret i 13. minutt etter innlegg fra ytre høyre, og at Kornberg scoret
+      2–0 etter et hjørnespark. Den navngir ikke scoreren av 3–0. Ingen laguttak eller tilskuertall.

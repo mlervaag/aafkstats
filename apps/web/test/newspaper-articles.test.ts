@@ -109,8 +109,10 @@ describe("Avisartikler i webarkivet", () => {
     // september 1958.
     // Finalen i Sykkylvens jubileumsturnering i juli 1956 kom til med referatene i Sunnmørsposten
     // og Sykkylvsbladet, og semifinalen dagen før fikk referatet i Sykkylvsbladet.
-    expect(articles).toHaveLength(1974);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1534);
+    // De to kampene i Voldas jubileumsturnering i juli 1956 og Sunnmørscupkampen mot Valder i
+    // april 1961 kom til med referatene i Sunnmørsposten og Sunnmøre Arbeideravis.
+    expect(articles).toHaveLength(1980);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1537);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

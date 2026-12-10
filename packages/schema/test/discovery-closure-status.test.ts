@@ -89,7 +89,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // og for åtte kamper fra 1956 og privatkampen mot Stranda 1957. Raden for Sommercup-kampen mot
     // Langevåg i juli 1956 er koblet etter at Sunnmøre Arbeideravis avgjorde resultatet.
     // Raden for Volda-kampen i september 1958 er koblet etter at samme avis ga dagen, og raden for
-    // finalen i Sykkylven i juli 1956 etter at Sykkylvsbladet ga dagen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(30);
+    // finalen i Sykkylven i juli 1956 etter at Sykkylvsbladet ga dagen. Radene fra
+    // Sunnmørscupen på Vigra i april 1961 er koblet til kampen mot Valder.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(28);
   }, 120_000);
 });

@@ -519,6 +519,9 @@ describe("newspaper enrichment status", () => {
       "1956-04-13-aalesunds-fk-rollon", "1958-09-07-volda-aalesunds-fk",
       // Og finalen i Sykkylvens jubileumsturnering 1. juli 1956, der Sykkylvsbladet ga dagen.
       "1956-07-01-aalesunds-fk-langevag",
+      // Og de to kampene i Voldas jubileumsturnering 28.–29. juli 1956 og Sunnmørscupkampen mot
+      // Valder 23. april 1961, der 1965-bladet fører motstanderen som Vigra.
+      "1956-07-28-aalesunds-fk-hodd", "1956-07-29-volda-aalesunds-fk", "1961-04-23-valder-aalesunds-fk",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
