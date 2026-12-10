@@ -31,6 +31,10 @@
 # Sunnmøre Arbeideravis sier «i går» samme mandag. Avisene er uenige om minuttet på 2–2 (12 og 15
 # minutter etter pause), så målet står uten minutt.
 #
+# Så to privatkamper som medlemsbladet for 1965 fører uten dato: ÅFK–Spjelkavik 3–0 på Aksla
+# lørdag 7.6, der en annonse fredag 6.6 gir dagen og avsparket, og Skarbøvik–ÅFK 1–0 torsdag
+# 26.6. Referatet fra Skarbøvik nevner ikke hvem som scoret.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
 contract: nb-facsimile-readings@1
@@ -384,3 +388,33 @@ readings:
     note: >-
       Finsnes reduserte etter en soloprestasjon og utliknet på heading etter innlegg fra Luthentun.
       Iversen er Voldas senterløper. Ingen laguttak eller tilskuertall.
+  - matchId: 1958-06-07-aalesunds-fk-spjelkavik
+    issueId: "3152c8856cffc774e17a8e1c9e10741d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580609_76_129_1
+    issued: 1958-06-09
+    page: 2
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 9, type: goal, team: home, player: Jan Nære }
+      - { type: own_goal, team: home }
+      - { type: goal, team: home, player: Kjell Iversen }
+    note: >-
+      Nære scoret 1–0 i 1. omgang. Etter pause traff ballen en Spjelkavik-forsvarer og gikk i mål,
+      og Iversen økte senere. Begge lag stilte med flere reserver. Ingen dommer, tilskuertall eller
+      laguttak.
+  - matchId: 1958-06-26-skarbovik-aalesunds-fk
+    issueId: "524037b78bdb5ce18d89afc6ebcab61a"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580627_76_145_1
+    issued: 1958-06-27
+    page: 3
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Skarbøvik stadion
+    events:
+      - { minute: 10, type: goal, team: home }
+    eventsWithheld: Referatet nevner ikke hvem som scoret.
+    note: >-
+      Målet kom etter 10 minutter, men referatet nevner ikke hvem som scoret. Ingen dommer,
+      tilskuertall eller laguttak.

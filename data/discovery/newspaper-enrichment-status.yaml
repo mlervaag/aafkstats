@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2287
-  withSmpMention: 1466
-  matchReports: 1377
-  postMatchEvidence: 1384
-  canonicalLinked: 1398
-  ocrCorrelated: 1385
-  facsimileReviewed: 1263
+  canonicalMatchesInScope: 2289
+  withSmpMention: 1468
+  matchReports: 1379
+  postMatchEvidence: 1386
+  canonicalLinked: 1400
+  ocrCorrelated: 1387
+  facsimileReviewed: 1265
   noOcrCandidate: 61
   notFound: 0
   pending: 826
   residualQueue: 923
-  enrichmentComplete: 1364
+  enrichmentComplete: 1366
   residualNoOcrCandidate: 61
   residualConflictCandidate: 13
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
   lineups: 1219
-  goalscorers: 1765
-  arenas: 1739
+  goalscorers: 1766
+  arenas: 1741
   attendances: 1329
   referees: 1737
-  halfTimeScores: 2033
+  halfTimeScores: 2035
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
   newGoalscorers: 0
-  newEvents: 3436
+  newEvents: 3439
   newArenas: 684
   newAttendances: 524
   newReferees: 890
-  newHalfTimeScores: 873
+  newHalfTimeScores: 875
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1977
-  ocrCandidates: 1947
-  visuallyReviewedPages: 1264
+  searchedIssues: 1979
+  ocrCandidates: 1949
+  visuallyReviewedPages: 1266
   averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
@@ -1540,45 +1540,45 @@ seasons:
     visuallyReviewedPages: 12
     averageCandidatesPerReviewedMatch: 1.2
   "1958":
-    canonicalMatchesInScope: 25
-    withSmpMention: 20
-    matchReports: 20
-    postMatchEvidence: 20
-    canonicalLinked: 20
-    ocrCorrelated: 20
-    facsimileReviewed: 19
+    canonicalMatchesInScope: 27
+    withSmpMention: 22
+    matchReports: 22
+    postMatchEvidence: 22
+    canonicalLinked: 22
+    ocrCorrelated: 22
+    facsimileReviewed: 21
     noOcrCandidate: 0
     notFound: 0
     pending: 5
     residualQueue: 5
-    enrichmentComplete: 20
+    enrichmentComplete: 22
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 11
-    arenas: 21
+    goalscorers: 12
+    arenas: 23
     attendances: 1
     referees: 15
-    halfTimeScores: 17
+    halfTimeScores: 19
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 34
+    newEvents: 37
     newArenas: 0
     newAttendances: 1
     newReferees: 15
-    newHalfTimeScores: 16
+    newHalfTimeScores: 18
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 22
-    ocrCandidates: 22
-    visuallyReviewedPages: 19
-    averageCandidatesPerReviewedMatch: 1.1
+    searchedIssues: 24
+    ocrCandidates: 24
+    visuallyReviewedPages: 21
+    averageCandidatesPerReviewedMatch: 1.09
   "1959":
     canonicalMatchesInScope: 28
     withSmpMention: 19
@@ -18690,6 +18690,57 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1958-06-07-aalesunds-fk-spjelkavik
+    date: 1958-06-07
+    season: 1958
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: treningskamp
+    homeAway: home
+    score: 3-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 3152c8856cffc774e17a8e1c9e10741d
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580609_76_129_1
+      url: https://www.nb.no/items/3152c8856cffc774e17a8e1c9e10741d?page=1
+      issued: 1958-06-09
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 3
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1958-06-09, side 2, bekrefter Aalesunds FK–Spjelkavik 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-06-14-maloy-il-aalesunds-fk
     date: 1958-06-14
     season: 1958
@@ -18792,6 +18843,56 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1958-06-23, side 2, bekrefter Aalesunds FK–Molde FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1958-06-26-skarbovik-aalesunds-fk
+    date: 1958-06-26
+    season: 1958
+    opponent: Skarbøvik
+    opponentClubId: skarbovik
+    competition: treningskamp
+    homeAway: away
+    score: 1-0
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 524037b78bdb5ce18d89afc6ebcab61a
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580627_76_145_1
+      url: https://www.nb.no/items/524037b78bdb5ce18d89afc6ebcab61a?page=2
+      issued: 1958-06-27
+      page: "3"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1958-06-27, side 3, bekrefter Skarbøvik–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-07-04-aalesunds-fk-herd
     date: 1958-07-04
     season: 1958

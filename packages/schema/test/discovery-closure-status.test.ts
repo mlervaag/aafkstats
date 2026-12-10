@@ -91,7 +91,9 @@ describe("autoritativ discovery closure-ledger", () => {
     // Raden for Volda-kampen i september 1958 er koblet etter at samme avis ga dagen, og raden for
     // finalen i Sykkylven i juli 1956 etter at Sykkylvsbladet ga dagen. Radene fra
     // Sunnmørscupen på Vigra i april 1961 er koblet til kampen mot Valder. Radene for NM-kampen
-    // mot Hødd i juni 1956 er koblet etter at Vikebladet avgjorde resultatet.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(25);
+    // mot Hødd i juni 1956 er koblet etter at Vikebladet avgjorde resultatet. 1965-bladets rader
+    // for privatkampene mot Spjelkavik og Skarbøvik i juni 1958 er koblet etter at Sunnmørsposten
+    // ga dagene.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(24);
   }, 120_000);
 });

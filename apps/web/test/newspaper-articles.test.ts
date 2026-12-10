@@ -115,8 +115,9 @@ describe("Avisartikler i webarkivet", () => {
     // Fram og Os hjemme og Varegg borte. Sunnmørsposten 1982 lenket tre til, mot Varegg og KFK.
     // NM-kampen borte mot Hødd i juni 1956 kom til med referatene i Sunnmørsposten og Vikebladet,
     // og seriekampen på Høddvoll i mai 1958 fikk referatet i Sunnmøre Arbeideravis.
-    expect(articles).toHaveLength(1994);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1543);
+    // Privatkampene mot Spjelkavik og Skarbøvik i juni 1958 kom til med referatene i Sunnmørsposten.
+    expect(articles).toHaveLength(1996);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1545);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
