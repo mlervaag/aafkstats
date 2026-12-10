@@ -54,6 +54,23 @@ lineups:
       - Ronny Børthus
       - Thomas Nygård
       - Amund Sørumshagen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Erlend Holm
+      - Hans Jørgen Andersen
+      - Joakim Austnes
+    subs:
+      - Bjørn Erik Melland
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d330b1e99af54f323a647ea92379004a?page=17
@@ -103,6 +120,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Oppland Arbeiderblad 2001-09-10, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d330b1e99af54f323a647ea92379004a?page=17
+    retrievedAt: 2026-12-07
+    fields:
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 2001-09-10, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

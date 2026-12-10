@@ -36,7 +36,7 @@ totals:
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
-  lineups: 1219
+  lineups: 1222
   goalscorers: 1776
   arenas: 1754
   attendances: 1333
@@ -44,7 +44,7 @@ totals:
   halfTimeScores: 2047
   conflictCandidates: 13
   newLineups: 0
-  newPlayers: 12283
+  newPlayers: 12297
   newGoalscorers: 0
   newEvents: 3451
   newArenas: 684
@@ -3277,7 +3277,7 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 31
+    lineups: 33
     goalscorers: 32
     arenas: 32
     attendances: 32
@@ -3285,7 +3285,7 @@ seasons:
     halfTimeScores: 33
     conflictCandidates: 0
     newLineups: 0
-    newPlayers: 447
+    newPlayers: 461
     newGoalscorers: 0
     newEvents: 90
     newArenas: 23
@@ -3317,7 +3317,7 @@ seasons:
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
-    lineups: 33
+    lineups: 34
     goalscorers: 33
     arenas: 34
     attendances: 35
@@ -4378,8 +4378,8 @@ queue:
   - 1948-05-23-aalesunds-fk-lyn
   - 1948-06-13-traeff-aalesunds-fk
   - 1948-08-22-kfk-aalesunds-fk
-  - 1948-09-12-clausenengen-aalesunds-fk
   - 1948-09-12-aalesunds-fk-rollon
+  - 1948-09-12-clausenengen-aalesunds-fk
   - 1948-10-17-orsta-aalesunds-fk
   - 1949-05-29-kfk-aalesunds-fk
   - 1949-09-18-aalesunds-fk-clausenengen
@@ -10322,30 +10322,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
-  - matchId: 1948-09-12-clausenengen-aalesunds-fk
-    date: 1948-09-12
-    season: 1949
-    opponent: Clausenengen
-    opponentClubId: clausenengen
-    competition: forstedivisjon
-    homeAway: away
-    score: 3-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: true
-    arena: true
-    attendance: true
-    referee: true
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1948-09-12-aalesunds-fk-rollon
     date: 1948-09-12
     season: 1948
@@ -10387,6 +10363,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1948-09-12-clausenengen-aalesunds-fk
+    date: 1948-09-12
+    season: 1949
+    opponent: Clausenengen
+    opponentClubId: clausenengen
+    competition: forstedivisjon
+    homeAway: away
+    score: 3-0
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1948-10-03-molde-fk-aalesunds-fk
     date: 1948-10-03
     season: 1948
@@ -28206,30 +28206,6 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1965-06-14, side 2, bekrefter Aalesunds FK–Clausenengen 6–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
-  - matchId: 1965-06-20-andalsnes-aalesunds-fk
-    date: 1965-06-20
-    season: 1965
-    opponent: Åndalsnes
-    opponentClubId: andalsnes
-    competition: andredivisjon
-    homeAway: away
-    score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
-    conflictCandidate: false
-    lineup: false
-    goalscorers: true
-    arena: false
-    attendance: false
-    referee: true
-    halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
   - matchId: 1965-06-20-aalesunds-fk-herd
     date: 1965-06-20
     season: 1965
@@ -28281,6 +28257,30 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1965-06-20-andalsnes-aalesunds-fk
+    date: 1965-06-20
+    season: 1965
+    opponent: Åndalsnes
+    opponentClubId: andalsnes
+    competition: andredivisjon
+    homeAway: away
+    score: 1-2
+    hasSmpMention: false
+    hasMatchReport: false
+    hasPostMatchEvidence: false
+    canonicalLinked: false
+    facsimileReviewed: false
+    ocrCorrelated: false
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: pending
+    enrichmentStatus: residual
+    residualReason: pending
   - matchId: 1965-06-27-aalesunds-fk-herd
     date: 1965-06-27
     season: 1965
@@ -70204,7 +70204,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -70234,7 +70234,8 @@ entries:
         - events
         - externalReports
         - venueId
-      newPlayers: 0
+        - lineups.away
+      newPlayers: 14
       newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
@@ -70404,7 +70405,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true
@@ -70930,7 +70931,7 @@ entries:
     facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
-    lineup: false
+    lineup: true
     goalscorers: true
     arena: true
     attendance: true

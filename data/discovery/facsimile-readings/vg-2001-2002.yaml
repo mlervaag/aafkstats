@@ -1,0 +1,83 @@
+# Lesinger fra faksimilen av VG, to bortekamper og hjemmekamper 2001–2002 der Sunnmørsposten
+# ikke har AaFKs lag. Bare fakta fra faktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# Tallene ved navnene er vurderinger og føres ikke; bare navnene føres. «Navn 25 min. for
+# NN» er spilletid, og byttet føres uten minutt, som i de andre lesefilene for 2001–2004.
+# Motstanderens lag står i arkivet fra før og er ikke ført her.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/vg-2001-2002.yaml
+contract: nb-facsimile-readings@1
+newspaper: VG
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+reviewLog: false
+names:
+  Ole J. Ødegaard: Ole Johnny Ødegaard
+  Hermann Ekeberg: Herman Ekeberg
+  Hans J. Andersen: Hans Jørgen Andersen
+  Bjørn E. Melland: Bjørn Erik Melland
+  Thor H. Aarøy: Tor Hogne Aarøy
+readings:
+  - matchId: 2001-10-07-orn-horten-aalesunds-fk
+    issueId: "cca1487021f66fe8b080ee7af79b9d99"
+    urn: URN:NBN:no-nb_digavis_verdensgang_null_null_20011008_1_272_1
+    issued: 2001-10-08
+    page: 42
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 1, away: 3 }
+    venue: Lystlunden
+    attendance: 344
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 8, type: goal, team: away, player: Paulo dos Santos }
+      - { minute: 12, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 36, type: goal, team: away, player: Hans Jørgen Andersen }
+      - { minute: 44, type: penalty_goal, team: home, player: Mohammed Idris }
+      - { minute: 86, type: penalty_goal, team: away, player: Erling Ytterland }
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Amund Skiri, Øyvind Gjerde, Ole J. Ødegaard, Johnny Vattøy, Erling Ytterland, Trond Fredriksen, Bjørn Erik Melland, Paulo dos Santos, Tor Hogne Aarøy, Hans Jørgen Andersen]
+        substitutes:
+          - { player: Hermann Ekeberg, replaced: Ole J. Ødegaard }
+          - { player: Joakim Austnes, replaced: Øyvind Gjerde }
+          - { player: Nils Ottar Sandø, replaced: Tor Hogne Aarøy }
+    note: >-
+      Idris' straffe står i 44. minutt i VG og i 43. i Sunnmørsposten. Boksen viser Aalesunds
+      elleve med «Sum 11 spillere». Hjemmelaget står i arkivet fra før.
+  - matchId: 2002-05-16-aalesunds-fk-hodd
+    issueId: "882f0224ecd495ed85482b00fa4ffcd7"
+    urn: URN:NBN:no-nb_digavis_verdensgang_null_null_20020518_1_130_1
+    issued: 2002-05-18
+    page: 35
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 2839
+    referee: Bjarne Hansen
+    refereeClub: Namsos
+    events:
+      - { minute: 72, type: goal, team: away, player: Tommy Sylte }
+      - { type: yellow_card, team: home, player: Trond Fredriksen }
+      - { type: yellow_card, team: home, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Lars Ivar Moldskred }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Herman Ekeberg, Hans J. Andersen, Amund Skiri, Bjørn E. Melland, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Joakim Austnes, Thor H. Aarøy, Øystein Esjeholm]
+        substitutes:
+          - { player: Erlend Holm, replaced: Joakim Austnes }
+          - { player: Nils Ottar Sandø, replaced: Øystein Esjeholm }
+          - { player: Jonny Hansen, replaced: Frode Fagermo }
+    note: >-
+      Bortelaget står i arkivet fra før, og VG gir samme elleve og innbyttere som Vikebladet
+      Vestposten.

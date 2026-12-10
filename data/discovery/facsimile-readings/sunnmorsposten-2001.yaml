@@ -366,7 +366,16 @@ readings:
       - { type: yellow_card, team: home, player: Mikael Øhrman }
       - { type: yellow_card, team: away, player: Paulo dos Santos }
       - { type: yellow_card, team: away, player: Tor Hogne Aarøy }
-    note: Selvmålet til 3–1 står på Johnny Vattøy i faktaboksen.
+    lineups:
+      - team: away
+        starters: [Frank Mathiesen, Hermann Ekeberg, Johnny Vattøy, Amund Skiri, Øyvind Gjerde, Paulo dos Santos, Trond Fredriksen, Frode Fagermo, Erlend Holm, Hans Jørgen Andersen, Joakim Austnes]
+        substitutes:
+          - { player: Bjørn Erik Melland, minute: 87, replaced: Erlend Holm }
+          - { player: Nils Ottar Sandø, minute: 79, replaced: Hans Jørgen Andersen }
+          - { player: Tor Hogne Aarøy, minute: 62, replaced: Joakim Austnes }
+    note: >-
+      Selvmålet til 3–1 står på Johnny Vattøy i faktaboksen. Spillerbørsen øverst til høyre på
+      siden er lest 10. desember 2026; den ble oversett ved første lesing.
   - matchId: 2001-10-07-orn-horten-aalesunds-fk
     issueId: "57e56683f01f413457abd14b5202189a"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20011008_119_233_1

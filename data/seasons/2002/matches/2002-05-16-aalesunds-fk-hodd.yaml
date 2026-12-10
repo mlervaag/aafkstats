@@ -25,6 +25,23 @@ events:
     team: away
     player: Tommy Sylte
 lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Joakim Austnes
+      - Tor Hogne Aarøy
+      - Øystein Esjeholm
+    subs:
+      - Erlend Holm
+      - Nils Ottar Sandø
+      - Jonny Hansen
   away:
     starters:
       - Lars Ivar Moldskred
@@ -48,6 +65,9 @@ externalReports:
     date: 2002-05-18
   - publisher: Vikebladet Vestposten
     url: https://www.nb.no/items/c0d0fddace531d9eaae63f6812c6989a?page=8
+    date: 2002-05-18
+  - publisher: VG
+    url: https://www.nb.no/items/882f0224ecd495ed85482b00fa4ffcd7?page=34
     date: 2002-05-18
 providers:
   - providerId: rsssf
@@ -86,6 +106,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Vikebladet Vestposten 2002-05-18, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/882f0224ecd495ed85482b00fa4ffcd7?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av VG 2002-05-18, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
