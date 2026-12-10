@@ -10,13 +10,33 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: molde-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Jon Kjell Johansen
+events:
+  - minute: 43
+    type: goal
+    team: away
+    player: Rune Ulvestad
+  - minute: 52
+    type: goal
+    team: away
+    player: Åge Hareide
+  - minute: 68
+    type: goal
+    team: away
+    player: Rune Ulvestad
+  - type: goal
+    team: home
+    player: Roger Holand
+  - minute: 90
+    type: goal
+    team: home
+    player: Steinar Krøvel
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/96f73e040cb62728c7e9c5efa6e31ddf?page=6
@@ -39,19 +59,31 @@ providers:
     retrievedAt: 2026-08-24
     fields:
       - externalReports
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1981-cup-1981-07-08-aalesunds-fk-molde
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/96f73e040cb62728c7e9c5efa6e31ddf?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1981-07-09, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1981
     page: "14"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
     note: Omkampens senior-NM-resultat i eksplisitt årsrapporttabell.
   - sourceId: sunnmorsposten-19810709-96f73e040cb62728c7e9c5efa6e31ddf
     page: "7"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1981-cup-1981-07-08-aalesunds-fk-molde
+manual: []

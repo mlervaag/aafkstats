@@ -1,0 +1,104 @@
+# Lesinger fra faksimilen av Tidens Krav, AaFKs kamper i 1980–1981 mot klubbene på Nordmøre og i
+# Romsdal som arkivet mangler målscorere for. Bare fakta fra referatene. Ingen avistekst, ingen
+# bilder.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/tidens-krav-1980-1981.yaml
+contract: nb-facsimile-readings@1
+newspaper: Tidens Krav
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver
+  lesing, så den kan etterprøves av hvem som helst.
+openAccess: true
+reviewLog: false
+readings:
+  - matchId: 1980-06-08-clausenengen-aalesunds-fk
+    issueId: "6886d13b166bf561a8e677d7451179a2"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19800609_71_129_1
+    issued: 1980-06-09
+    page: 8
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 3 }
+    venue: Atlanten
+    referee: Werner Strand
+    refereeClub: Nordlandet
+    events:
+      - { minute: 5, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 11, type: goal, team: away, player: Bjørn Hatlø }
+      - { minute: 40, type: goal, team: away, player: Terje Eriksen }
+      - { minute: 52, type: goal, team: away, player: Stan Williams }
+    note: >-
+      Kampfaktaboksen gir mål og dommer. Avisa skriver «Harald Toresen» for Harald Thorsen.
+      Tilskuertallet og laget er ikke oppgitt.
+  - matchId: 1981-05-10-aalesunds-fk-clausenengen
+    issueId: "c6aa2fd6c6d06c168360d34708591862"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19810511_72_106_1
+    issued: 1981-05-11
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 800
+    referee: Terje Nakken
+    refereeClub: Rival
+    events:
+      - { minute: 22, type: goal, team: home, player: Stig Kavli }
+      - { minute: 90, stoppage: 1, printedMinute: "91. min.", type: goal, team: home, player: Jonn Kåre Storås }
+      - { type: yellow_card, team: away, player: Roy Blakstad }
+    note: >-
+      Faktaboksen gir mål, kort, dommer og tilskuere. Det siste målet kom på overtid. Avisa
+      skriver «Jonn Kåre Storås». Laget er ikke trykt.
+  - matchId: 1981-05-23-andalsnes-aalesunds-fk
+    issueId: "58d1493fbe53930eabb068d8c8ae6d45"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19810525_72_118_1
+    issued: 1981-05-25
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    attendanceApprox: 800
+    referee: Edvin Høglien
+    refereeClub: Otta
+    events:
+      - { minute: 9, type: own_goal, team: away }
+      - { minute: 87, type: goal, team: home, player: Svein Sørheim }
+    note: >-
+      Spilt på Øran. Kampfaktaboksen gir selvmål etter 9 minutter, en ÅIF-forsvarer som ikke er
+      navngitt, etter et skudd fra Bjørn Andersen. Den trykker Åndalsnes' lag, men ikke AaFKs.
+      Tilskuertallet er gitt som «ca. 800».
+  - matchId: 1981-08-19-clausenengen-aalesunds-fk
+    issueId: "ad3d1c7d16dafb827b241d6962b64267"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19810820_72_191_1
+    issued: 1981-08-20
+    page: 20
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Idrettsplassen
+    referee: Kåre Erlandsen
+    refereeClub: Isfjorden
+    events:
+      - { minute: 26, type: goal, team: home, player: Hallgeir Berget }
+      - { minute: 60, type: goal, team: home, player: Ole Nilsen }
+      - { minute: 83, type: goal, team: away, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+    note: >-
+      Kampfaktaboksen gir mål, kort og dommer. Roger Holand erstattet Odd E. Nøstdahl etter 22
+      minutter, og Stig Kavli erstattet John K. Storås etter 13 minutter (omgang ikke oppgitt).
+      Tilskuertallet og laget er ikke oppgitt.
+  - matchId: 1981-08-29-aalesunds-fk-andalsnes
+    issueId: "7c2492b59ddfe75306f9ba2ca8e7f83b"
+    urn: URN:NBN:no-nb_digavis_tidenskrav_null_null_19810831_72_200_1
+    issued: 1981-08-31
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    referee: Harald Fahle
+    refereeClub: Nordlandet
+    events:
+      - { minute: 8, type: goal, team: home, player: Jens Skarbø }
+      - { minute: 15, type: penalty_goal, team: home, player: Harald Thorsen }
+      - { minute: 62, printedMinute: "17 minutter ut i 2. omgang", type: penalty_goal, team: away, player: Asbjørn Mjelva }
+    note: >-
+      Ingen faktaboks. Tilskuertallet og laget er ikke oppgitt.

@@ -10,14 +10,43 @@ competition:
 home:
   clubId: valder
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: valdervoll
 neutralVenue: false
-events: []
-externalReports: []
+referee: Ragnar Åmodt
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Steinar Henden
+  - minute: 38
+    type: goal
+    team: home
+    player: Idar Blindheim
+  - minute: 44
+    type: goal
+    team: away
+    player: Stan Williams
+  - minute: 46
+    type: goal
+    team: away
+    player: Steinar Henden
+  - minute: 65
+    type: goal
+    team: away
+    player: Eivind Syversen
+  - minute: 71
+    type: goal
+    team: away
+    player: Geir Eidskrem
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/fe9eae94076516800cd3ba16dd93ac9e?page=9
+    date: 1986-06-26
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1986/Cup.html
@@ -31,6 +60,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fe9eae94076516800cd3ba16dd93ac9e?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1986-06-26, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

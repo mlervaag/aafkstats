@@ -10,14 +10,39 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Einar Halle
+events:
+  - minute: 17
+    type: goal
+    team: home
+    player: Steinar Henden
+  - minute: 36
+    type: penalty_goal
+    team: home
+    player: Morten Kristiansen
+  - minute: 43
+    type: goal
+    team: home
+    player: Morten Kristiansen
+  - minute: 46
+    type: goal
+    team: away
+    player: Jan Arild Roppen
+  - minute: 62
+    type: goal
+    team: home
+    player: Einar Arne Roth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d271820b18568f93cc4d48e2b8654ede?page=8
+    date: 1987-06-25
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1987/Cup.html
@@ -31,6 +56,18 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d271820b18568f93cc4d48e2b8654ede?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-06-25, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

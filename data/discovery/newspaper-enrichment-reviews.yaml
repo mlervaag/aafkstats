@@ -23147,140 +23147,167 @@ entries:
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1977-07-28, side 6, bekrefter Aalesunds FK–Vard Haugesund 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1977-07-29-aalesunds-fk-skarbovik
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 75651e9433166714a59915e86fc4ea16
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770801_95_173_1
-        url: https://www.nb.no/items/75651e9433166714a59915e86fc4ea16?page=5
-        issued: 1977-08-01
+      - issueId: 1d397b37bfa5e9bf738dd3ca146cc479
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770730_95_172_1
+        url: https://www.nb.no/items/1d397b37bfa5e9bf738dd3ca146cc479?page=5
+        issued: 1977-07-30
         page: "6"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a188
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-    issueId: 75651e9433166714a59915e86fc4ea16
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770801_95_173_1
-    url: https://www.nb.no/items/75651e9433166714a59915e86fc4ea16?page=5
-    issued: 1977-08-01
+    issueId: 1d397b37bfa5e9bf738dd3ca146cc479
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770730_95_172_1
+    url: https://www.nb.no/items/1d397b37bfa5e9bf738dd3ca146cc479?page=5
+    issued: 1977-07-30
     page: "6"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a188
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 1
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 1-2
-      newspaper: 0-1
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1977-07-30, side 6, bekrefter Aalesunds FK–Skarbøvik 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1977-08-06-bud-aalesunds-fk
-    status: conflict_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: a4b4cba558dc9a6531ce1d57ab9f9e3c
         urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770808_95_178_1
-        url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=5
+        url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=7
         issued: 1977-08-08
-        page: "6"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        page: "8"
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a189
-          - results_board
-          - fixture_list
-          - unknown
-          - standings
+        confidence: medium
+        genres:
           - match_report
     issueId: a4b4cba558dc9a6531ce1d57ab9f9e3c
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770808_95_178_1
-    url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=5
+    url: https://www.nb.no/items/a4b4cba558dc9a6531ce1d57ab9f9e3c?page=7
     issued: 1977-08-08
-    page: "6"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a189
-    fieldsAdded: []
+    page: "8"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    conflict:
-      field: score
-      canonical: 0-3
-      newspaper: 2-2
-    note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+    note: Faktaboksen i Sunnmørsposten 1977-08-08, side 8, bekrefter Bud–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1977-08-12-aalesunds-fk-rollon
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
-      - issueId: 9ea1547ddaa2d4647e13216bad368402
-        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770812_95_182_1
-        url: https://www.nb.no/items/9ea1547ddaa2d4647e13216bad368402?page=5
-        issued: 1977-08-12
+      - issueId: 9ec14e5167baeacdd66df6964f5ea223
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770813_95_183_1
+        url: https://www.nb.no/items/9ec14e5167baeacdd66df6964f5ea223?page=5
+        issued: 1977-08-13
         page: "6"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a190
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-    issueId: 9ea1547ddaa2d4647e13216bad368402
-    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770812_95_182_1
-    url: https://www.nb.no/items/9ea1547ddaa2d4647e13216bad368402?page=5
-    issued: 1977-08-12
+    issueId: 9ec14e5167baeacdd66df6964f5ea223
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770813_95_183_1
+    url: https://www.nb.no/items/9ec14e5167baeacdd66df6964f5ea223?page=5
+    issued: 1977-08-13
     page: "6"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a190
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 8
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1977-08-13, side 6, bekrefter Aalesunds FK–Rollon 6–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1977-08-20-aalesunds-fk-orsta
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 43c17379ab23f506d68ab8fcc8722f56
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770822_95_190_1
+        url: https://www.nb.no/items/43c17379ab23f506d68ab8fcc8722f56?page=5
+        issued: 1977-08-22
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 43c17379ab23f506d68ab8fcc8722f56
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19770822_95_190_1
+    url: https://www.nb.no/items/43c17379ab23f506d68ab8fcc8722f56?page=5
+    issued: 1977-08-22
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1977-08-22, side 6, bekrefter Aalesunds FK–Ørsta 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1977-09-04-herd-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -23520,6 +23547,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1978-05-16, side 11, bekrefter Aalesunds FK–Skarbøvik 7–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1978-06-07-aalesunds-fk-kfk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d959f4d62703b5f2e7224cb40c1f758d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780608_96_128_1
+        url: https://www.nb.no/items/d959f4d62703b5f2e7224cb40c1f758d?page=7
+        issued: 1978-06-08
+        page: "8"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d959f4d62703b5f2e7224cb40c1f758d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19780608_96_128_1
+    url: https://www.nb.no/items/d959f4d62703b5f2e7224cb40c1f758d?page=7
+    issued: 1978-06-08
+    page: "8"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 1
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1978-06-08, side 8, bekrefter Aalesunds FK–Kristiansund Fotballklubb 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1978-06-10-aalesunds-fk-bergsoy
     status: ocr_correlated
     reviewMethod: facsimile
@@ -25600,9 +25667,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1980-05-27, side 9, bekrefter Aalesunds FK–Henning 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-05-29-hodd-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 55041ac502669ad62fbad09cadaf1782
@@ -25610,34 +25677,35 @@ entries:
         url: https://www.nb.no/items/55041ac502669ad62fbad09cadaf1782?page=6
         issued: 1980-05-30
         page: "7"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a225
-          - results_board
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - unknown
     issueId: 55041ac502669ad62fbad09cadaf1782
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800530_98_121_1
     url: https://www.nb.no/items/55041ac502669ad62fbad09cadaf1782?page=6
     issued: 1980-05-30
     page: "7"
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: *a225
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
     fieldsAdded:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
+      - venueId
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 1
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1980-05-30, side 7, bekrefter Hødd–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-06-01-aalesunds-fk-bergsoy
     status: ocr_correlated
     reviewMethod: facsimile
@@ -25721,23 +25789,47 @@ entries:
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1980-06-16, side 9, bekrefter Aalesunds FK–Tornado 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-06-18-eid-il-aalesunds-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 6
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 6b84a3cb2b732bb6e409ac23e645b0b1
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800619_98_138_1
+        url: https://www.nb.no/items/6b84a3cb2b732bb6e409ac23e645b0b1?page=6
+        issued: 1980-06-19
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 6b84a3cb2b732bb6e409ac23e645b0b1
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19800619_98_138_1
+    url: https://www.nb.no/items/6b84a3cb2b732bb6e409ac23e645b0b1?page=6
+    issued: 1980-06-19
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
     newPlayers: 0
-    newEvents: 0
+    newEvents: 4
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1980-06-19, side 7, bekrefter Eid IL–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1980-06-22-sverre-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -26390,9 +26482,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1981-05-18, side 8, bekrefter Røros–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-05-28-aalesunds-fk-tornado
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 69bc396d769ecba6ccaf207ddb012b66
@@ -26400,31 +26492,32 @@ entries:
         url: https://www.nb.no/items/69bc396d769ecba6ccaf207ddb012b66?page=8
         issued: 1981-05-29
         page: "9"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a226
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
-          - unknown
     issueId: 69bc396d769ecba6ccaf207ddb012b66
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810529_99_121_1
     url: https://www.nb.no/items/69bc396d769ecba6ccaf207ddb012b66?page=8
     issued: 1981-05-29
     page: "9"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a226
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - venueId
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 2
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1981-05-29, side 9, bekrefter Aalesunds FK–Tornado 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-05-31-aalesunds-fk-stjordals-blink
     status: ocr_correlated
     reviewMethod: facsimile
@@ -26710,9 +26803,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1981-07-06, side 8, bekrefter Sverre–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-07-08-aalesunds-fk-molde-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 96f73e040cb62728c7e9c5efa6e31ddf
@@ -26720,30 +26813,33 @@ entries:
         url: https://www.nb.no/items/96f73e040cb62728c7e9c5efa6e31ddf?page=6
         issued: 1981-07-09
         page: "7"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a228
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
-          - unknown
     issueId: 96f73e040cb62728c7e9c5efa6e31ddf
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19810709_99_155_1
     url: https://www.nb.no/items/96f73e040cb62728c7e9c5efa6e31ddf?page=6
     issued: 1981-07-09
     page: "7"
-    searchedIssues: 5
-    ocrCandidates: 5
-    visuallyReviewedPages: 0
-    genres: *a228
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
     newPlayers: 0
-    newEvents: 0
+    newEvents: 5
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1981-07-09, side 7, bekrefter Aalesunds FK–Molde FK 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1981-08-02-fram-skatval-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -30391,6 +30487,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1985-05-28, side 9, bekrefter Harstad–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1985-05-30-fk-sykkylven-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 40626dd366bce012cabae2c4878f6b95
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850531_103_121_1
+        url: https://www.nb.no/items/40626dd366bce012cabae2c4878f6b95?page=8
+        issued: 1985-05-31
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 40626dd366bce012cabae2c4878f6b95
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850531_103_121_1
+    url: https://www.nb.no/items/40626dd366bce012cabae2c4878f6b95?page=8
+    issued: 1985-05-31
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 2
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1985-05-31, side 9, bekrefter FK Sykkylven–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-02-aalesunds-fk-baerum
     status: ocr_correlated
     reviewMethod: facsimile
@@ -30433,6 +30569,48 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1985-06-03, side 9, bekrefter Aalesunds FK–Bærum 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1985-06-05-aalesunds-fk-fk-sykkylven
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: c6126310ebd730aeaddb3948ba0a6f15
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850606_103_126_1
+        url: https://www.nb.no/items/c6126310ebd730aeaddb3948ba0a6f15?page=8
+        issued: 1985-06-06
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: c6126310ebd730aeaddb3948ba0a6f15
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850606_103_126_1
+    url: https://www.nb.no/items/c6126310ebd730aeaddb3948ba0a6f15?page=8
+    issued: 1985-06-06
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1985-06-06, side 9, bekrefter Aalesunds FK–FK Sykkylven 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-09-hodd-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -30476,6 +30654,48 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1985-06-10, side 9, bekrefter Hødd–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1985-06-12-orsta-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: e7797b252ac4b98e5b68e0ab0b6798e8
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850613_103_132_1
+        url: https://www.nb.no/items/e7797b252ac4b98e5b68e0ab0b6798e8?page=8
+        issued: 1985-06-13
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: e7797b252ac4b98e5b68e0ab0b6798e8
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850613_103_132_1
+    url: https://www.nb.no/items/e7797b252ac4b98e5b68e0ab0b6798e8?page=8
+    issued: 1985-06-13
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 2
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1985-06-13, side 9, bekrefter Ørsta–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-16-aalesunds-fk-tromso
     status: ocr_correlated
     reviewMethod: facsimile
@@ -30560,6 +30780,48 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1985-06-24, side 9, bekrefter Mjølner–Aalesunds FK 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1985-06-26-aalesunds-fk-nessegutten
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d5195765f55083baa1d68a57925e561f
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850627_103_143_1
+        url: https://www.nb.no/items/d5195765f55083baa1d68a57925e561f?page=8
+        issued: 1985-06-27
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d5195765f55083baa1d68a57925e561f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850627_103_143_1
+    url: https://www.nb.no/items/d5195765f55083baa1d68a57925e561f?page=8
+    issued: 1985-06-27
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1985-06-27, side 9, bekrefter Aalesunds FK–Nessegutten 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-06-30-aalesunds-fk-strommen
     status: ocr_correlated
     reviewMethod: facsimile
@@ -30602,6 +30864,49 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1985-07-01, side 9, bekrefter Aalesunds FK–Strømmen 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1985-07-31-aalesunds-fk-sogndal
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 5da1e3f6b2f5af8d29c8b63405b00bff
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850801_103_174_1
+        url: https://www.nb.no/items/5da1e3f6b2f5af8d29c8b63405b00bff?page=6
+        issued: 1985-08-01
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 5da1e3f6b2f5af8d29c8b63405b00bff
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850801_103_174_1
+    url: https://www.nb.no/items/5da1e3f6b2f5af8d29c8b63405b00bff?page=6
+    issued: 1985-08-01
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 12
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1985-08-01, side 7, bekrefter Aalesunds FK–Sogndal 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-04-aalesunds-fk-grand-bodo
     status: ocr_correlated
     reviewMethod: facsimile
@@ -30721,6 +31026,49 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1985-08-19, side 9, bekrefter Steinkjer–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1985-08-21-faaberg-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: bfaa78e2d64044211844e8f70bddc6bf
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850822_103_192_1
+        url: https://www.nb.no/items/bfaa78e2d64044211844e8f70bddc6bf?page=8
+        issued: 1985-08-22
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: bfaa78e2d64044211844e8f70bddc6bf
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19850822_103_192_1
+    url: https://www.nb.no/items/bfaa78e2d64044211844e8f70bddc6bf?page=8
+    issued: 1985-08-22
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1985-08-22, side 9, bekrefter Faaberg–Aalesunds FK 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1985-08-25-aalesunds-fk-alvdal
     status: ocr_correlated
     reviewMethod: facsimile
@@ -31270,6 +31618,130 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1986-05-20, side 9, bekrefter Aalesunds FK–Vidar 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1986-05-28-aalesunds-fk-langevag
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: b0b5f6238bb59d3bc5dfe9604ccc5a32
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860529_104_119_1
+        url: https://www.nb.no/items/b0b5f6238bb59d3bc5dfe9604ccc5a32?page=8
+        issued: 1986-05-29
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: b0b5f6238bb59d3bc5dfe9604ccc5a32
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860529_104_119_1
+    url: https://www.nb.no/items/b0b5f6238bb59d3bc5dfe9604ccc5a32?page=8
+    issued: 1986-05-29
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1986-05-29, side 9, bekrefter Aalesunds FK–Langevåg 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1986-06-25-valder-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: fe9eae94076516800cd3ba16dd93ac9e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860626_104_143_1
+        url: https://www.nb.no/items/fe9eae94076516800cd3ba16dd93ac9e?page=9
+        issued: 1986-06-26
+        page: "10"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: fe9eae94076516800cd3ba16dd93ac9e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860626_104_143_1
+    url: https://www.nb.no/items/fe9eae94076516800cd3ba16dd93ac9e?page=9
+    issued: 1986-06-26
+    page: "10"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 6
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1986-06-26, side 10, bekrefter Valder–Aalesunds FK 1–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1986-07-02-aalesunds-fk-kfk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 0fd6e510d4881f064b819d5f853f7a5e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860703_104_149_1
+        url: https://www.nb.no/items/0fd6e510d4881f064b819d5f853f7a5e?page=8
+        issued: 1986-07-03
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 0fd6e510d4881f064b819d5f853f7a5e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19860703_104_149_1
+    url: https://www.nb.no/items/0fd6e510d4881f064b819d5f853f7a5e?page=8
+    issued: 1986-07-03
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1986-07-03, side 9, bekrefter Aalesunds FK–Kristiansund Fotballklubb 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1986-08-13-namsos-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -32181,6 +32653,48 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1987-05-25, side 9, bekrefter Aalesunds FK–Namsos 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1987-05-30-brattvag-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 694bb20737b6cdd9f637f77a4565e41e
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870601_105_123_1
+        url: https://www.nb.no/items/694bb20737b6cdd9f637f77a4565e41e?page=8
+        issued: 1987-06-01
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 694bb20737b6cdd9f637f77a4565e41e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870601_105_123_1
+    url: https://www.nb.no/items/694bb20737b6cdd9f637f77a4565e41e?page=8
+    issued: 1987-06-01
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1987-06-01, side 9, bekrefter Brattvåg–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-06-08-strommen-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -32307,6 +32821,47 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1987-06-22, side 9, bekrefter Ørn-Horten–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1987-06-24-aalesunds-fk-hodd
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d271820b18568f93cc4d48e2b8654ede
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870625_105_143_1
+        url: https://www.nb.no/items/d271820b18568f93cc4d48e2b8654ede?page=8
+        issued: 1987-06-25
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d271820b18568f93cc4d48e2b8654ede
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870625_105_143_1
+    url: https://www.nb.no/items/d271820b18568f93cc4d48e2b8654ede?page=8
+    issued: 1987-06-25
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1987-06-25, side 9, bekrefter Aalesunds FK–Hødd 4–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-06-27-mjolner-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -32389,6 +32944,49 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1987-07-06, side 9, bekrefter Aalesunds FK–Skeid 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1987-07-08-aalesunds-fk-sogndal
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: f8ace219254e159e6ec12818eb02c808
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870709_105_155_1
+        url: https://www.nb.no/items/f8ace219254e159e6ec12818eb02c808?page=8
+        issued: 1987-07-09
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: f8ace219254e159e6ec12818eb02c808
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870709_105_155_1
+    url: https://www.nb.no/items/f8ace219254e159e6ec12818eb02c808?page=8
+    issued: 1987-07-09
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.home
+      - externalReports
+    newPlayers: 13
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1987-07-09, side 9, bekrefter Aalesunds FK–Sogndal 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-07-12-lyn-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -32474,6 +33072,49 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1987-07-20, side 9, bekrefter Strindheim–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1987-08-02-fredrikstad-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 55749e6ec4623518d590b95405270407
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870803_105_176_1
+        url: https://www.nb.no/items/55749e6ec4623518d590b95405270407?page=8
+        issued: 1987-08-03
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 55749e6ec4623518d590b95405270407
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870803_105_176_1
+    url: https://www.nb.no/items/55749e6ec4623518d590b95405270407?page=8
+    issued: 1987-08-03
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1987-08-03, side 9, bekrefter Fredrikstad FK–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-08-08-aalesunds-fk-eik-tonsberg
     status: ocr_correlated
     reviewMethod: facsimile
@@ -32560,6 +33201,49 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1987-08-17, side 11, bekrefter Hødd–Aalesunds FK 0–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1987-08-19-bryne-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: ac50e36fd843b69f021154ada722599a
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870820_105_191_1
+        url: https://www.nb.no/items/ac50e36fd843b69f021154ada722599a?page=8
+        issued: 1987-08-20
+        page: "9"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: ac50e36fd843b69f021154ada722599a
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19870820_105_191_1
+    url: https://www.nb.no/items/ac50e36fd843b69f021154ada722599a?page=8
+    issued: 1987-08-20
+    page: "9"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    newPlayers: 13
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1987-08-20, side 9, bekrefter Bryne–Aalesunds FK 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1987-08-22-aalesunds-fk-sunndal
     status: ocr_correlated
     reviewMethod: facsimile
@@ -34171,6 +34855,47 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1989-06-05, side 14, bekrefter Bryne–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1989-06-07-hodd-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 63a51ba9f8fe923eb89abd14cac1a12d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890608_107_128_1
+        url: https://www.nb.no/items/63a51ba9f8fe923eb89abd14cac1a12d?page=20
+        issued: 1989-06-08
+        page: "21"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 63a51ba9f8fe923eb89abd14cac1a12d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19890608_107_128_1
+    url: https://www.nb.no/items/63a51ba9f8fe923eb89abd14cac1a12d?page=20
+    issued: 1989-06-08
+    page: "21"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 1
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1989-06-08, side 21, bekrefter Hødd–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1989-06-11-aalesunds-fk-vidar
     status: ocr_correlated
     reviewMethod: facsimile
