@@ -112,8 +112,8 @@ describe("Avisartikler i webarkivet", () => {
     // De to kampene i Voldas jubileumsturnering i juli 1956 og Sunnmørscupkampen mot Valder i
     // april 1961 kom til med referatene i Sunnmørsposten og Sunnmøre Arbeideravis.
     // Sunnmørsposten 1976 lenket åtte, og fem kamper fikk sin første: Larvik Turn, Stavanger,
-    // Fram og Os hjemme og Varegg borte.
-    expect(articles).toHaveLength(1988);
+    // Fram og Os hjemme og Varegg borte. Sunnmørsposten 1982 lenket tre til, mot Varegg og KFK.
+    expect(articles).toHaveLength(1991);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1542);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene

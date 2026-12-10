@@ -21,7 +21,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1976 | Sunnmørsposten | 11 av 11 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Én konflikt om målscorer og én dato. Se avvikene under 1976 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
-| 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
+| 1982 | Sunnmørsposten | 23 av 24 | AaFK–Hødd 1. august (bare referat, uten minutter), lest i Tidens Krav i stedet. AaFK–Varegg og de to KFK-kampene står fra Bergens Arbeiderblad og Tidens Krav, og banen er lest i Sunnmørsposten. Se 1982 |
 | 1983 | Sunnmørsposten | 24 av 24 | |
 | 1984 | Sunnmørsposten | 26 av 26 | |
 | 1985 | Sunnmørsposten | 22 av 22 | |
@@ -579,6 +579,19 @@ som «ca. 2000» er ikke ført som tilskuertall, bare i lesingen.
 - `1982-06-26-aalesunds-fk-kopervik-3`: ingen faktaboks. Bane og dommer er lest av
   referatet, som skriver «Jan G. Kvam». Fornavnet følger boksen fra Steinkjer–AaFK.
 - Dommer Per Berge står med Goma som klubb i mai og Kristiansund FK i august.
+
+AaFK–Varegg 16. mai og de to KFK-kampene manglet bare banen etter lesingene i Bergens
+Arbeiderblad og Tidens Krav. Referatene i Sunnmørsposten har ingen faktaboks, men gir banen. Den
+er lest i `sunnmorsposten-1982-felt.yaml`, og målene i arkivet er ikke rørt:
+
+- `1982-05-16-aalesunds-fk-varegg-fotball-men`: Kråmyra, etter ingressen. Avisa skriver «over
+  2000» tilskuere, der arkivet har 1500 fra Bergens Arbeiderblad. Målscorerne er de samme, men
+  avisa skriver Bjørn Frantsen der arkivet har Frantzen.
+- `1982-05-31-kfk-aalesunds-fk`: Gressbanen, etter ingressen, som sier at kampen ble spilt
+  «i går», altså mandag 31. mai.
+- `1982-09-12-aalesunds-fk-kfk`: Kråmyra, etter bildeteksten. Den sier «bare rundt 300», der
+  arkivet har 400 fra Tidens Krav. Avisa gir det første målet etter sju minutter, der arkivet
+  har 8.
 
 ### 1983
 
@@ -1389,7 +1402,8 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1976 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1976 for kampene som manglet felt. Banen i tre kamper fra 1982 er lest for
+   seg. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i

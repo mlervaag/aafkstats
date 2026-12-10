@@ -20,25 +20,25 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2286
-  withSmpMention: 1462
-  matchReports: 1373
-  postMatchEvidence: 1380
-  canonicalLinked: 1394
-  ocrCorrelated: 1381
-  facsimileReviewed: 1259
-  noOcrCandidate: 64
+  withSmpMention: 1465
+  matchReports: 1376
+  postMatchEvidence: 1383
+  canonicalLinked: 1397
+  ocrCorrelated: 1384
+  facsimileReviewed: 1262
+  noOcrCandidate: 61
   notFound: 0
   pending: 826
-  residualQueue: 926
-  enrichmentComplete: 1360
-  residualNoOcrCandidate: 64
+  residualQueue: 923
+  enrichmentComplete: 1363
+  residualNoOcrCandidate: 61
   residualConflictCandidate: 13
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
   lineups: 1219
   goalscorers: 1764
-  arenas: 1735
+  arenas: 1738
   attendances: 1329
   referees: 1736
   halfTimeScores: 2032
@@ -47,17 +47,17 @@ totals:
   newPlayers: 12283
   newGoalscorers: 0
   newEvents: 3430
-  newArenas: 681
+  newArenas: 684
   newAttendances: 524
   newReferees: 889
   newHalfTimeScores: 872
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1981
-  ocrCandidates: 1951
-  visuallyReviewedPages: 1260
-  averageCandidatesPerReviewedMatch: 1.34
+  searchedIssues: 1976
+  ocrCandidates: 1946
+  visuallyReviewedPages: 1263
+  averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2501,25 +2501,25 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.48
   "1982":
     canonicalMatchesInScope: 24
-    withSmpMention: 20
-    matchReports: 20
-    postMatchEvidence: 20
-    canonicalLinked: 20
-    ocrCorrelated: 20
-    facsimileReviewed: 20
-    noOcrCandidate: 4
+    withSmpMention: 23
+    matchReports: 23
+    postMatchEvidence: 23
+    canonicalLinked: 23
+    ocrCorrelated: 23
+    facsimileReviewed: 23
+    noOcrCandidate: 1
     notFound: 0
     pending: 0
-    residualQueue: 4
-    enrichmentComplete: 20
-    residualNoOcrCandidate: 4
+    residualQueue: 1
+    enrichmentComplete: 23
+    residualNoOcrCandidate: 1
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
     goalscorers: 22
-    arenas: 20
+    arenas: 23
     attendances: 15
     referees: 24
     halfTimeScores: 21
@@ -2528,17 +2528,17 @@ seasons:
     newPlayers: 0
     newGoalscorers: 0
     newEvents: 50
-    newArenas: 19
+    newArenas: 22
     newAttendances: 11
     newReferees: 19
     newHalfTimeScores: 17
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 33
-    ocrCandidates: 33
-    visuallyReviewedPages: 20
-    averageCandidatesPerReviewedMatch: 1.38
+    searchedIssues: 28
+    ocrCandidates: 28
+    visuallyReviewedPages: 23
+    averageCandidatesPerReviewedMatch: 1.17
   "1983":
     canonicalMatchesInScope: 24
     withSmpMention: 24
@@ -4554,10 +4554,7 @@ queue:
   - 1981-06-24-molde-fk-aalesunds-fk
   - 1981-08-19-clausenengen-aalesunds-fk
   - 1981-08-29-aalesunds-fk-andalsnes
-  - 1982-05-16-aalesunds-fk-varegg-fotball-men
-  - 1982-05-31-kfk-aalesunds-fk
   - 1982-08-01-aalesunds-fk-hodd
-  - 1982-09-12-aalesunds-fk-kfk
   - 1990-06-10-aalesunds-fk-hamarkameratene
   - 1991-05-29-stranda-aalesunds-fk
   - 2002-05-29-velledalen-ringen-aalesunds-fk
@@ -43537,39 +43534,47 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 5-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 45af2a1ebbe1d97ee7bfe2a840acbcc0
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820518_100_112_1
+      url: https://www.nb.no/items/45af2a1ebbe1d97ee7bfe2a840acbcc0?page=10
+      issued: 1982-05-18
+      page: "11"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1982-05-18, side 11, bekrefter Aalesunds FK–Varegg Fotball - MEN 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1982-05-20-vidar-aalesunds-fk
     date: 1982-05-20
     season: 1982
@@ -43735,39 +43740,47 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 0-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: fbce50230ecd032dae7190ada0e346ec
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820601_100_122_1
+      url: https://www.nb.no/items/fbce50230ecd032dae7190ada0e346ec?page=8
+      issued: 1982-06-01
+      page: "9"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1982-06-01, side 9, bekrefter Kristiansund Fotballklubb–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1982-06-06-aalesunds-fk-sunndal
     date: 1982-06-06
     season: 1982
@@ -44345,39 +44358,47 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 1-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
-    arena: false
+    arena: true
     attendance: true
     referee: true
     halfTimeScore: true
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8c02a08f36ecf1915eb163a67ff5ecaf
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820913_100_210_1
+      url: https://www.nb.no/items/8c02a08f36ecf1915eb163a67ff5ecaf?page=6
+      issued: 1982-09-13
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - venueId
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1982-09-13, side 7, bekrefter Aalesunds FK–Kristiansund Fotballklubb 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1982-09-19-sunndal-aalesunds-fk
     date: 1982-09-19
     season: 1982
