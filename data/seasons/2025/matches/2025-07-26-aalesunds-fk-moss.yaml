@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 referee: Harald Vollstad Sletner
+attendance: 3587
 events:
   - minute: 10
     type: yellow_card
@@ -178,6 +179,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-moss-fk/preview/3603023
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato, resultat og dommer på kampsiden stemmer med arkivet.
 sources: []
 confidence: probable
 conflicts: []

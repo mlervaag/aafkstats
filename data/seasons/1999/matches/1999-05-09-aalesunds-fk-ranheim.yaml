@@ -32,9 +32,47 @@ events:
     type: goal
     team: home
     player: Arnt Vidar Fiskerstrand
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Joachim Torp
+      - Herman Ekeberg
+      - Pål Stadsnes
+      - Henrik Arntsen
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Roy Magne Sunde
+      - Ole Johnny Ødegaard
+    subs:
+      - Rune Dyb
+      - Erik Brekken
+      - Kenneth Ove Sunde
+  away:
+    starters:
+      - Espen Juel
+      - Tom Arild Vanvik
+      - Kenneth Mikkelsen
+      - Øyvind Slåttrem Olsen
+      - Øyvind Albinussen
+      - Fredrik Aakvik
+      - Peder Lesund
+      - Jahn Richard Johnsen
+      - Trygve Wikdahl
+      - Jens Winsnes
+      - Robin Straumbotn
+    subs:
+      - Roald Bjørklund
+      - Lennart Bentsen
+      - Christian Hoff
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/df8d1b790cfb83971840f178e9b58720?page=21
+    date: 1999-05-10
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/4c31a32e011de7c45f93351a4d29449a?page=39
     date: 1999-05-10
 providers:
   - providerId: fotball-no
@@ -66,6 +104,14 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Sunnmørsposten 1999-05-10, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c31a32e011de7c45f93351a4d29449a?page=39
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-05-10, side 40, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990510-df8d1b790cfb83971840f178e9b58720
     page: "22"

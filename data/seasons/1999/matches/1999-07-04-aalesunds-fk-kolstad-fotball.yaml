@@ -49,9 +49,47 @@ events:
     type: goal
     team: home
     player: Arnt Vidar Fiskerstrand
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Christian Busæt
+      - Joachim Torp
+      - Herman Ekeberg
+      - Pål Stadsnes
+      - Erik Brekken
+      - Trond Fredriksen
+      - Glenn Hartmann
+      - Ole Johnny Ødegaard
+      - Roy Magne Sunde
+      - Erling Ytterland
+    subs:
+      - Arnt Vidar Fiskerstrand
+      - Ola Engvik
+      - Kenneth Ove Sunde
+  away:
+    starters:
+      - Kenneth Bårdseng
+      - Thomas Øien
+      - Stian Tømmerdal
+      - Frode Monsvoll
+      - Jon A. Ibbeland
+      - Jørgen Walsøe
+      - Dag Vidar Hafsås
+      - Trond Winge
+      - Kai Erik Grindskar
+      - Vidar Sæther
+      - Tom Frode Wallin
+    subs:
+      - Steffen Sandvær
+      - Sindre Meling
+      - Nils Johan Berg
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/882fb92875d07cf5e59162d938b65084?page=14
+    date: 1999-07-05
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/06cd2a9120e34e9ada4e10c34c639acf?page=25
     date: 1999-07-05
 providers:
   - providerId: fotball-no
@@ -79,6 +117,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-07-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/06cd2a9120e34e9ada4e10c34c639acf?page=25
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-07-05, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
