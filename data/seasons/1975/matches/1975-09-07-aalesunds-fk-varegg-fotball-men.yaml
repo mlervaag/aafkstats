@@ -17,6 +17,7 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 attendance: 600
+referee: Thorbjørn Aas
 events:
   - minute: 13
     type: goal
@@ -37,6 +38,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/69f927808da599911278323cfeac44d4?page=6
+    date: 1975-09-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/67009964f897536734193dac6e7405c9?page=6
     date: 1975-09-08
 providers:
   - providerId: nasjonalbiblioteket
@@ -60,6 +64,13 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1975-09-08, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/67009964f897536734193dac6e7405c9?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1975-09-08, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

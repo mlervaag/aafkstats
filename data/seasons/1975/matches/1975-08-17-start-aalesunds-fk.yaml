@@ -10,13 +10,29 @@ competition:
 home:
   clubId: start
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+attendance: 4800
+referee: Kåre Sirevåg
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Helge Skuseth
+  - type: goal
+    team: away
+    player: Bjarte Steinsbu
+  - type: goal
+    team: home
+    player: Svein Mathisen
+  - minute: 60
+    type: penalty_goal
+    team: home
+    player: Odd Frivold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c11c2e4168731cd68985f77c4ad2c19a?page=5
@@ -39,6 +55,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c11c2e4168731cd68985f77c4ad2c19a?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1975-08-18, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1975
     page: "22"

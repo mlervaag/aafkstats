@@ -17,6 +17,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1972 | Sunnmørsposten | 12 av 14 | Bare kamper som manglet felt og ikke sto i dateringsfila. Utgavene 8.5 og 11.9 mangler hos NB. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1972 |
 | 1973 | Sunnmørsposten | 9 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Se avvikene under 1973 |
 | 1974 | Sunnmørsposten | 13 av 13 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1974 |
+| 1975 | Sunnmørsposten | 11 av 16 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Tre datoer er ikke avklart. Se avvikene under 1975 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -419,6 +420,40 @@ reduserte etter 65 minutter. OCR hadde lest 3–1, så kampen sto som konfliktka
   tilskuertall i referatet.
 - Gule kort uten minutt er ikke ført: Henriksen mot ÅFK i mai, ett på hvert lag mot Henning i juni
   og Svein Løvolds utvisning for to gule mot Lillestrøm i september.
+
+### 1975
+
+Elleve kamper som manglet felt og ikke er lest i dateringsfila, står i
+`sunnmorsposten-1975-felt.yaml`. ÅFK–Lyn 1.5 hadde ingen målrekke, og den kommer herfra: Hatlø
+scoret etter 35 minutter, Dybwad Olsen utlignet fem minutter senere, Tom André Pedersen ga Lyn
+ledelsen etter en halvtime av 2. omgang, og innbytter Svein Saure utlignet et par minutter før slutt.
+Bjørn Hatlø ga ÅFK seieren mot Træff i cupen etter 20 minutter. Disse avvikene står åpne:
+
+- `1975-06-12-aalesunds-fk-frigg`: kampen ble ikke spilt 12. juni. ÅFK spilte cup på Eid 11. juni, og
+  Frigg spilte cup mot Ørn 11. og 17. juni. Referatet står i utgaven 4. juni og sier at kampen ble
+  spilt dagen før, altså tirsdag 3. juni på Aksla. Der står 0–1, mål av Tom Emanuelsen etter ti
+  minutter, pause 0–1 og dommer Trygve Storjord fra Steinkjer. Kampen er ikke lest, fordi utgaven er
+  eldre enn datoen i arkivet. Å flytte datoen krever eierens ja.
+- `1975-06-29-vard-haugesund-aalesunds-fk`: avisa sier at kampen ble spilt lørdag, altså 28. juni.
+  Arkivet har 29. juni fra terminlisten i medlemsbladet. Datoen er ikke endret.
+- `1975-05-29-traeff-aalesunds-fk`: referatet står i utgaven torsdag 29. mai, så kampen kan ha vært
+  spilt kvelden før. Avisa gir ingen ukedag. Datoen er ikke endret. Avisa skriver «Molde stadion»,
+  som er navn både på Molde idrettspark og Aker stadion, så lesingen bruker Molde idrettspark.
+- `1975-06-11-eid-il-aalesunds-fk` og `1975-08-17-start-aalesunds-fk`: avisa gir ikke minutt for
+  Helge Nøstdals mål på Eid og for Bjarte Steinsbus og Svein Mathisens mål i Kristiansand. Målene står
+  i rekkefølge, de to uten minutt.
+- `1975-05-25-varegg-fotball-men-aalesunds-fk`: avisa sier at Vareggs straffe kom to minutter før
+  pause. Arkivet har 40. minutt, og det står.
+- Træff og Eid hadde fra før en lenke til samme utgave, men én side for langt. Lesingen la til en
+  lenke til siden der referatet står.
+- `1975-05-08-steinkjer-aalesunds-fk`, `1975-06-15-sunndal-aalesunds-fk`,
+  `1975-06-25-aalesunds-fk-molde-fk` og `1975-09-28-florvag-aalesunds-fk`: referatene gir ikke
+  dommer eller tilskuertall der arkivet mangler dem. Mot Molde og hjemme mot Varegg i september sto
+  tilskuertallet som et spenn («600—700», «6—700»), og det føres ikke. Steinkjer fikk banen.
+- Tilskuertallet er omtrentlig mot Lyn, Eid og Hødd («om lag», «eit og eit halvt tusen») og står bare
+  i lesefila.
+- Gule kort uten minutt er ikke ført: Bjørn Hatlø mot Bryne i april og Kallen Johannessens tredje
+  mot Varegg i september.
 
 ### 1980
 
@@ -1327,7 +1362,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1974 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1975 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i
