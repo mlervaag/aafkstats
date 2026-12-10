@@ -21,6 +21,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/7bbca64f36b471453c42e91a700d2221?page=13
     date: 1973-10-01
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/23277bf554ac8c295f54cc7c8d07b4d1?page=6
+    date: 1973-10-01
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/7bbca64f36b471453c42e91a700d2221?page=13
@@ -41,6 +44,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Tidens Krav 1973-10-01, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23277bf554ac8c295f54cc7c8d07b4d1?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-10-01, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

@@ -1,0 +1,150 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1973.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller tomme felt i ni seriekamper som allerede står i arkivet, og som ikke er lest i
+# dateringsfila sunnmorsposten-1973.yaml.
+#
+# Målene sto i arkivet fra Tidens Krav, bortsett fra bortetapet mot Skarbøvik, som her får
+# målrekka for første gang. Der målrekka er lest, står den her, så den kan sammenlignes. Der
+# den ikke er lest, står målene uten navn og holdes tilbake. Omtrentlige tilskuertall («ca.»,
+# «rundt») står i lesingen. Er arkivets tall et annet, står avisas i noten.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1973-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1973-05-13-skarbovik-aalesunds-fk
+    issueId: "2e1b864663a221e4a37794bc7b96d8ee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730514_91_110_1
+    issued: 1973-05-14
+    page: 3
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    attendanceApprox: 1000
+    referee: Jan Bødtker
+    refereeClub: Varegg
+    events:
+      - { minute: 37, type: goal, team: home, player: Helge Skuseth }
+      - { minute: 44, type: goal, team: home, player: Helge Skuseth }
+      - { type: missed_penalty, team: home, player: Kallen Johannessen }
+      - { minute: 88, printedMinute: "to min. gjensto", type: goal, team: away, player: Svein Rødland }
+    note: >-
+      Avisa kaller banen «SIF-matta» uten å navngi den. ÅFKs mål står på kallenavnet «Boble»,
+      som er Svein Rødland. Bjørn Nilsen reddet straffesparket. Fortsettelsen på s. 9 er ikke funnet.
+  - matchId: 1973-05-20-sogndal-aalesunds-fk
+    issueId: "0f1f2faef37b8c7949d073b0fa262eee"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730521_91_115_1
+    issued: 1973-05-21
+    page: 6
+    printed: { home: 0, away: 0 }
+    venue: Fosshaugane stadion
+    referee: Rolf Haugen
+    events: []
+    note: >-
+      Avisa har ca. 1400 tilskuere, og arkivets 1500 står. Dommeren kom fra Lillehammer.
+  - matchId: 1973-05-27-aalesunds-fk-vard-haugesund
+    issueId: "45a9d48ded13bc703f1f15f94308519c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730528_91_121_1
+    issued: 1973-05-28
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Odd Løseth
+    refereeClub: Ranheim
+    events:
+      - { minute: 72, printedMinute: "etter 27 min. av 2. omg.", type: penalty_goal, team: home, player: Kjell Havnevik }
+    note: >-
+      Avisa nevner ikke tilskuertallet.
+  - matchId: 1973-06-03-aalesunds-fk-clausenengen
+    issueId: "8f2a53d73c1314f858dec79c5818520d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730604_91_126_1
+    issued: 1973-06-04
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Lars Storjord
+    refereeClub: Brage
+    events: []
+    note: >-
+      Dommeren var fra Brage i Trondheim. Avisa sier at han delte ut tre gule kort, men ikke hvem
+      som fikk dem.
+  - matchId: 1973-06-23-molde-fk-aalesunds-fk
+    issueId: "b6c63650b7fb855e2ab9ca46e10b6cea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730625_91_143_1
+    issued: 1973-06-25
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    referee: Reidar Bjørnestad
+    refereeClub: Sandviken
+    events:
+      - { type: goal, team: home, player: Odd Berg }
+    note: >-
+      Målet kom like før pause. Avisa nevner ikke tilskuertallet.
+  - matchId: 1973-07-29-aalesunds-fk-bryne
+    issueId: "a44790dccf0d9ee5ccba24ef3a137329"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730730_91_173_1
+    issued: 1973-07-30
+    page: 7
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 1000
+    referee: Einar Halle
+    refereeClub: Træff
+    events:
+      - { type: goal, team: home }
+    eventsWithheld: Målet sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa skriver «rundt tusen» tilskuere. Kampen ble spilt i tett tåke.
+  - matchId: 1973-09-02-vard-haugesund-aalesunds-fk
+    issueId: "51942388df3dce9bc2f86d99d22dd663"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730903_91_203_1
+    issued: 1973-09-03
+    page: 6
+    printed: { home: 0, away: 2 }
+    attendance: 2600
+    referee: Kåre Sirevaag
+    refereeClub: Viking
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Målene sto i arkivet fra før; avisa nevner Nedregård og Havnevik som målscorere.
+    note: >-
+      Avisa skriver bare at kampen ble spilt i Haugesund, og banen er ikke ført.
+  - matchId: 1973-09-09-clausenengen-aalesunds-fk
+    issueId: "e9141ab2ace89f648566bdcaea150dcd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19730910_91_209_1
+    issued: 1973-09-10
+    page: 6
+    printed: { home: 1, away: 2 }
+    referee: Ole Venås
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før. Avisa gir utlikningen i 23. minutt til Rødland, der arkivet
+      har selvmål av keeper Finn Andersen.
+    note: >-
+      Avisa nevner ikke tilskuertallet.
+  - matchId: 1973-09-30-steinkjer-aalesunds-fk
+    issueId: "23277bf554ac8c295f54cc7c8d07b4d1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19731001_91_227_1
+    issued: 1973-10-01
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    events:
+      - { type: yellow_card, team: away, player: Svein Rødland }
+    note: >-
+      Avisa nevner verken dommer eller tilskuertall. Rødland fikk det gule kortet i andre omgang.
