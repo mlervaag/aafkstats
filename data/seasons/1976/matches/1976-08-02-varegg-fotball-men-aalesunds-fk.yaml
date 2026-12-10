@@ -9,20 +9,39 @@ competition:
 home:
   clubId: varegg-fotball-men
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: krohnsminde
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Trygve Ringen
+events:
+  - minute: 35
+    type: goal
+    team: away
+    player: Bjørn Andersen
+  - minute: 46
+    type: goal
+    team: home
+    player: Rolf Andersen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/58d5a01c53a2a843d95f5e3885ce3469?page=5
+    date: 1976-08-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/58d5a01c53a2a843d95f5e3885ce3469?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-08-03, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
     page: "3"
@@ -31,11 +50,16 @@ sources:
       - competition
       - home.clubId
       - away.clubId
-    note: "Terminlisten (s. 3) oppgir «2. august Varegg—AAFK»."
+    note: Terminlisten (s. 3) oppgir «2. august Varegg—AAFK».
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-3cb7
     page: "5"
     fields:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 5) fører kampen mot Varegg borte med 1–1 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 5) fører kampen mot Varegg borte med 1–1 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

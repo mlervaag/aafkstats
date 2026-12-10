@@ -16,14 +16,34 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 900
 referee: Karl Gundersen
-events: []
+events:
+  - minute: 24
+    type: goal
+    team: home
+    player: Hans Akslen
+  - minute: 52
+    type: goal
+    team: away
+    player: Ole Johnny Henriksen
+  - minute: 61
+    type: goal
+    team: away
+    player: Ole Johnny Henriksen
+  - minute: 90
+    type: goal
+    team: away
+    player: Geir Henæs
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f40d9fa2d00da5f577c52ea4d52a7251?page=5
     date: 1976-05-14
   - publisher: Moss Dagblad
     url: https://www.nb.no/items/9c531de09dc2742a95af0fc1a1c1eae2?page=7
+    date: 1976-05-18
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2b96e574eac423912ead2626f24039bf?page=6
     date: 1976-05-18
 providers:
   - providerId: nasjonalbiblioteket
@@ -41,6 +61,14 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Moss Dagblad 1976-05-18, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2b96e574eac423912ead2626f24039bf?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-05-18, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-2c84
     page: "4"

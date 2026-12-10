@@ -36,6 +36,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/9ea94886d128854e822c771328e35398?page=5
     date: 1976-10-25
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/70384e0568e495fbe490f2ad2ac6b2a7?page=5
+    date: 1976-10-25
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/9ea94886d128854e822c771328e35398?page=5
@@ -56,6 +59,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1976-10-25, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/70384e0568e495fbe490f2ad2ac6b2a7?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-10-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1976
     page: "12"

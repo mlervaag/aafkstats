@@ -9,24 +9,45 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: stavanger-if
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 750
+referee: Trygve Storjord
+events:
+  - minute: 30
+    type: goal
+    team: home
+    player: Olav Grønningsæter
+  - minute: 50
+    type: goal
+    team: away
+    player: Charles Dickenson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/61f826c64730e751920ef282f34f20a3?page=6
+    date: 1976-08-09
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/61f826c64730e751920ef282f34f20a3?page=5
     retrievedAt: 2026-08-23
     fields: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/61f826c64730e751920ef282f34f20a3?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-08-09, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
     page: "3"
@@ -47,3 +68,8 @@ sources:
     page: "6"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

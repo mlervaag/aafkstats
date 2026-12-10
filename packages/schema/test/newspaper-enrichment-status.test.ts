@@ -229,10 +229,10 @@ describe("newspaper enrichment status", () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     const inRange = status.entries.filter((entry) => entry.season >= 1972 && entry.season <= 1978);
-    // Sunnmørsposten 1972–1975, lest med innlogget tilgang, ga tjueto av kampene som Tidens Krav
-    // daterte, en gjennomgang, og alle tjueto ble komplette. De andre står fortsatt i kø.
+    // Sunnmørsposten 1972–1976, lest med innlogget tilgang, ga tjuetre av kampene som Tidens Krav
+    // daterte, en gjennomgang, og alle tjuetre ble komplette. De andre står fortsatt i kø.
     const lestSmp = new Set<string>();
-    for (const year of [1972, 1973, 1974, 1975]) {
+    for (const year of [1972, 1973, 1974, 1975, 1976]) {
       const ledger = await readFile(
         join(repoRoot(), "data", "discovery", "facsimile-readings", `sunnmorsposten-${year}-felt.yaml`), "utf8");
       for (const reading of (parseYaml(ledger) as { readings: Array<{ matchId: string }> }).readings) {
@@ -241,10 +241,10 @@ describe("newspaper enrichment status", () => {
     }
     const tidensKrav = inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId));
     expect(tidensKrav.filter((entry) => !lestSmp.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(17).fill("pending"));
+      .toEqual(Array(16).fill("pending"));
     expect(tidensKrav.filter((entry) => lestSmp.has(entry.matchId))
       .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
-      .toEqual(Array(22).fill("ocr_correlated/complete"));
+      .toEqual(Array(23).fill("ocr_correlated/complete"));
     expect(inRange.filter((entry) => datert1972Til1976.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(datert1972Til1976.size).fill("complete"));
     expect(inRange.filter((entry) => datert1977Til1979.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
@@ -263,23 +263,25 @@ describe("newspaper enrichment status", () => {
     // konfliktkandidat fordi OCR leste 3–1. Faksimilen har 2–1, så kampen ble komplett. Den og
     // Clausenengen og Steinkjer fikk pauseresultatet. Sunnmørsposten 1975 ga åtte av de elleve
     // kampene fra 1975 en gjennomgang. Tre av dem, Varegg og Vard borte og Eid i cupen, hadde ingen
-    // OCR-kandidat. Lyn, Træff, Eid, Vard og Start fikk pauseresultatet.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(44);
-    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(44);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(42);
+    // OCR-kandidat. Lyn, Træff, Eid, Vard og Start fikk pauseresultatet. Sunnmørsposten 1976 ga ti
+    // av de tolv kampene fra 1976 en gjennomgang. Tre av dem, Varegg borte og Fram og Os hjemme,
+    // hadde ingen OCR-kandidat. Åtte fikk pauseresultatet, alle unntatt Moss og Hødd hjemme.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(47);
+    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(47);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(45);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(4);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(39);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(40);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(37);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(11);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(1);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(45);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(45);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(43);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(5);
     // OCR-løypa for Sunnmørsposten skrev tre pauseresultater og ingen andre fakta. De to
     // kampene mot Moss i 1976 har siden fått pause, bane, dommer og mer fra faktaboksene i
     // Moss Dagblad, lest i faksimile. Lesingen av Tidens Krav i faksimile
     // (tidens-krav-1972-1979.yaml) ga 22 kamper til i batchen målscorere, bane, tilskuertall
     // eller dommer, og 16 av dem pauseresultatet.
     const withFacts = scaled.filter((entry) => entry.lineup || entry.goalscorers || entry.arena || entry.attendance || entry.referee);
-    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(33);
+    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(41);
     expect(withFacts.map((entry) => entry.matchId).sort()).toEqual([
       "1972-04-29-aalesunds-fk-frigg", "1972-05-07-steinkjer-aalesunds-fk", "1972-05-14-clausenengen-aalesunds-fk",
       "1972-05-22-aalesunds-fk-molde-fk", "1972-06-11-aalesunds-fk-valerenga", "1972-06-25-aalesunds-fk-brumunddal",
@@ -290,8 +292,11 @@ describe("newspaper enrichment status", () => {
       "1975-05-08-steinkjer-aalesunds-fk", "1975-05-25-varegg-fotball-men-aalesunds-fk", "1975-05-29-traeff-aalesunds-fk",
       "1975-06-11-eid-il-aalesunds-fk", "1975-06-15-sunndal-aalesunds-fk", "1975-06-25-aalesunds-fk-molde-fk",
       "1975-06-29-vard-haugesund-aalesunds-fk", "1975-08-17-start-aalesunds-fk",
-      "1976-05-16-aalesunds-fk-moss", "1976-07-25-folldal-aalesunds-fk", "1976-08-15-aalesunds-fk-sk-brann",
-      "1976-08-21-moss-aalesunds-fk", "1977-09-17-bergsoy-aalesunds-fk", "1978-10-15-aalesunds-fk-neset",
+      "1976-05-16-aalesunds-fk-moss", "1976-05-30-aalesunds-fk-hodd", "1976-06-13-aalesunds-fk-sarpsborg",
+      "1976-06-27-aalesunds-fk-larvik-turn", "1976-07-25-folldal-aalesunds-fk", "1976-07-29-aalesunds-fk-folldal",
+      "1976-08-02-varegg-fotball-men-aalesunds-fk", "1976-08-08-aalesunds-fk-stavanger-if",
+      "1976-08-15-aalesunds-fk-sk-brann", "1976-08-21-moss-aalesunds-fk", "1976-08-29-aalesunds-fk-fram-larvik",
+      "1976-09-26-aalesunds-fk-os", "1977-09-17-bergsoy-aalesunds-fk", "1978-10-15-aalesunds-fk-neset",
     ]);
 
     // De to seriekampene fra 1979 i sunnmorsposten-1979.yaml ga pause, tilskuertall, bane og dommer.

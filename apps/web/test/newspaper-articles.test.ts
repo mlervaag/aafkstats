@@ -107,8 +107,10 @@ describe("Avisartikler i webarkivet", () => {
     // Sommercup-kampen mot Langevåg i juli 1956 kom til med referatene i de to samme avisene.
     // Det samme gjorde treningskampen mot Rollon i april 1956 og seriekampen borte mot Volda i
     // september 1958.
-    expect(articles).toHaveLength(1971);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1533);
+    // Sunnmørsposten 1976 lenket åtte, og fem kamper fikk sin første: Larvik Turn, Stavanger,
+    // Fram og Os hjemme og Varegg borte.
+    expect(articles).toHaveLength(1979);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1538);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
