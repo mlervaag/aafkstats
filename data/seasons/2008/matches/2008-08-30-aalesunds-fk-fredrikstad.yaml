@@ -122,10 +122,16 @@ conflicts:
         providerId: rsssf
       - value: 9731
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 9741
+        providerId: espn
+        note: ESPN-kampsiden gameId 251160, lest 9. desember 2026.
+    resolved: true
+    chosen: 9741
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: ESPN har 9741 tilskuere, som RSSSF. To av tre kilder har 9741, og Wikipedias 9731 er trolig en skrivefeil.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 note: Pausen 0–0 er utledet fordi kampen endte 0–0.
 tags: []
 aliases:
