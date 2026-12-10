@@ -1,0 +1,80 @@
+id: 1958-06-07-aalesunds-fk-spjelkavik
+date: 1958-06-07
+dateConfidence: exact
+kickoff: 19:00
+status: played
+competition:
+  id: treningskamp
+  season: 1958
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: spjelkavik
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Jan Nære
+  - type: own_goal
+    team: home
+  - type: goal
+    team: home
+    player: Kjell Iversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3152c8856cffc774e17a8e1c9e10741d?page=1
+    date: 1958-06-09
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3152c8856cffc774e17a8e1c9e10741d?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 9.6.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant privatkampen mot Spjelkavik 3–0 på Aksla stadion «lørdag», 7. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f39fc26bf848f0548c4765eb67413786?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 6.6.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen for kampen ÅFK–Spjelkavik sier Aksla stadion «lørdag 7.» kl. 19. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3152c8856cffc774e17a8e1c9e10741d?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-06-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Spjelkavik 3—O» uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
