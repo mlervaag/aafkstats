@@ -5732,3 +5732,16 @@ exceptions:
       NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
       Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
       flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 1982-08-08-steinkjer-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Kampen ble spilt lørdag 7. august 1982. Trønder-Avisa 7.8.1982 s. 19 og
+      Adresseavisen 7.8.1982 s. 11 omtaler kampen mot Aalesund på Guldbergaunet som
+      «ettermiddagens kamp» og «i ettermiddag», og Sunnmøre Arbeideravis 9.8.1982 s. 13 kaller den
+      lørdagens oppgjør. Arkivet hadde søndag 8.8 fra fotball.no. Datoen er en del av ID-en, så kampen
+      føres på nytt som 1982-08-07-steinkjer-aalesunds-fk med alt annet uendret.
+    sources:
+      - sourceId: sunnmorsposten-19820809-3ef7ef99bf971c17e9acd6f571141368
+        page: "7"
