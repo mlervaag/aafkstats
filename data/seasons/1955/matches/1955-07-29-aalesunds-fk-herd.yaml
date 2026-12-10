@@ -1,0 +1,61 @@
+id: 1955-07-29-aalesunds-fk-herd
+date: 1955-07-29
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 1
+away:
+  clubId: herd
+  score: 3
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Hans Sødergren
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
+    date: 1955-07-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 30.7.1955 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Herd 4–3 «I en privatkamp på Aksla stadion i går», fredag 29. juli. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-07-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Herd 4—3».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

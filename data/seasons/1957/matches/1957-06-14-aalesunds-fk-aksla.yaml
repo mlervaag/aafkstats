@@ -1,0 +1,69 @@
+id: 1957-06-14-aalesunds-fk-aksla
+date: 1957-06-14
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1957
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Øivind Haagensen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dc53a67e36ed0703f711b2a928710e3d?page=5
+    date: 1957-06-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc53a67e36ed0703f711b2a928710e3d?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 15.6.1957 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «privatkampen på Aksla stadion i går», fredag 14. juni, som ÅFK vant 2–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc53a67e36ed0703f711b2a928710e3d?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-06-15, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 44) fører privatkampen ÅFK–Aksla 2–1.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Aksla 2—1».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

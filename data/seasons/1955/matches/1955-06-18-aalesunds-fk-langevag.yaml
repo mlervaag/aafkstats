@@ -1,0 +1,83 @@
+id: 1955-06-18-aalesunds-fk-langevag
+date: 1955-06-18
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1955
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Sverre Myklebust
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Karsten Molværsmyr
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/052248e241d94084f04dbc2817d187a4?page=1
+    date: 1955-06-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/052248e241d94084f04dbc2817d187a4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 20.6.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «2. rundekampen mellom ÅFK og Langevåg på Aksla stadion lørdag», 18. juni, som Langevåg vant 1–0. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/052248e241d94084f04dbc2817d187a4?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-06-20, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1955-8ccc
+    page: "29"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1955 (s. 29) fører NM 2. runde ÅFK–Langevåg 0–1 på Aksla stadion.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Langevåg 0—1» under Cupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1955
+    page: "11"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Langevåg 0–1 i NM 1955 2. runde.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

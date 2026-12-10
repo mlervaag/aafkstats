@@ -1,0 +1,88 @@
+id: 1957-04-13-aalesunds-fk-rollon
+date: 1957-04-13
+dateConfidence: exact
+status: played
+competition:
+  id: sunnmorscupen
+  season: 1957
+  stage: final
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: true
+referee: Olav Bigseth
+events:
+  - type: goal
+    team: home
+    player: Bjarne Skytterholm
+  - type: goal
+    team: away
+    player: Odd Rotset
+  - minute: 55
+    type: penalty_goal
+    team: home
+    player: Karsten Vadseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1ee45a2944765a841e2e7d0f8fb41cfb?page=1
+    date: 1957-04-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1ee45a2944765a841e2e7d0f8fb41cfb?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 15.4.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK og Rollon møttes i finalen i Fotballkretsens vårcup «på Nørve lørdag», 13. april, og at ÅFK vant 2–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1ee45a2944765a841e2e7d0f8fb41cfb?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-04-15, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 44) fører ÅFK–Rollon 2–1 som finale i vårcupen 1957.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Rollon 2—1 (Finale).» under Vår-cupen.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1957
+    page: "8"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Rollon 2–1 som finale i Åpningscupen 1957.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

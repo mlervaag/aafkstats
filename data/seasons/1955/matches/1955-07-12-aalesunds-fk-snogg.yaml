@@ -1,0 +1,61 @@
+id: 1955-07-12-aalesunds-fk-snogg
+date: 1955-07-12
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1955
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: snogg
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Rolf Larssen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b8a01f4f359acf1b8c0fdc54d7e6a50a?page=4
+    date: 1955-07-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b8a01f4f359acf1b8c0fdc54d7e6a50a?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten onsdag 13.7.1955 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «gårsdagens privatkamp mellom ÅFK og Snøgg, Notodden» på Aksla stadion, tirsdag 12. juli, som endte 0–0. Forhåndsomtalen i mandagsavisa 11. juli varslet kampen til «Tirsdag kveld». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b8a01f4f359acf1b8c0fdc54d7e6a50a?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-07-13, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Snøgg 0—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

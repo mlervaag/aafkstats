@@ -1,0 +1,85 @@
+id: 1957-06-09-aalesunds-fk-eid-il
+date: 1957-06-09
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1957
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: eid-il
+  score: 1
+  halfTimeScore: 0
+extraTime:
+  home: 0
+  away: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5962b690e16ce80499f948cd46086304?page=1
+    date: 1957-06-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5962b690e16ce80499f948cd46086304?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - extraTime
+    note: Lest i faksimile av Sunnmørsposten tirsdag 11.6.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «1. rundekampen mellom AaFK og Eid på Aksla stadion søndag», 9. juni, som Eid vant 2–1 etter ekstraomganger. Medlemsbladet 1957 legger kampen til Nordfjordeid, men referatet og 1965-bladet har den på Aksla stadion. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5962b690e16ce80499f948cd46086304?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-06-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - extraTime
+    note: Resultatlisten (s. 44) fører Eid–ÅFK 2–1 etter ekstraomganger i NM 1957 1. runde, på Nordfjordeid.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - extraTime
+    note: Oversikten over 1957 (s. 15) fører «ÅFK—Eid 1—2 (Ekstraomganger).» under Cupen, uten bortemerke.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1957
+    page: "9"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+      - extraTime
+    note: Årsrapporten fører ÅFK–Eid 1–2 etter ekstraomganger i NM 1957 1. runde.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
