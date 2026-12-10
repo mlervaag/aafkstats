@@ -1,0 +1,198 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1972.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller tomme felt i tolv seriekamper som allerede står i arkivet, og som ikke er lest i
+# dateringsfila sunnmorsposten-1972.yaml. Steinkjer–ÅFK 7.5 og Vålerenga–ÅFK 10.9 er ikke med,
+# fordi mandagsutgavene 8.5 og 11.9 mangler hos Nasjonalbiblioteket.
+#
+# Målene sto i arkivet fra Tidens Krav. Der målrekka er lest, står den her, så den kan
+# sammenlignes. Der den ikke er lest, står målene uten navn og holdes tilbake. Omtrentlige
+# tilskuertall («over», «ca.») står i lesingen. Er arkivets tall et annet, står avisas i noten.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1972-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  # Raufoss-spilleren står som Østeng i Sunnmørsposten og som Høsteng i arkivet.
+  Erik Østeng: Erik Høsteng
+readings:
+  - matchId: 1972-04-29-aalesunds-fk-frigg
+    issueId: "002f89f098db9d26927f113ff3fadf7f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720502_90_100_1
+    issued: 1972-05-02
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 1500
+    referee: Trygve Storjord
+    events:
+      - { type: goal, team: away, player: Willy Olsen }
+      - { minute: 46, type: goal, team: away, player: Terje Rørby }
+    note: >-
+      Tilskuertallet står i overskriften. Olsens mål kom i det siste kvarteret før pause, Rørbys
+      minuttet etter avspark i 2. omgang. Dommerens klubb er ikke oppgitt. Linjedommere var Asmund
+      Godø og Robert Iversen.
+  - matchId: 1972-05-14-clausenengen-aalesunds-fk
+    issueId: "dacbe2b045e95f7a39bba7702d9fdfc9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720515_90_110_1
+    issued: 1972-05-15
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 1200
+    referee: Einar Halle
+    refereeClub: Træff
+    events: []
+    note: Kampen endte 0–0, så pausen var også 0–0.
+  - matchId: 1972-05-22-aalesunds-fk-molde-fk
+    issueId: "d8ced555ed8710884051a4fb81dfc4a4"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720523_90_115_1
+    issued: 1972-05-23
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 2000
+    referee: Einar Nervik
+    events:
+      - { minute: 75, type: goal, team: away, player: Odd Berg }
+      - { type: goal, team: away, player: Asle Arntsen }
+    note: >-
+      Referatet fortsetter på side 10, der dommeren nevnes. Avisa skriver «over 2000», og 1890
+      betalende. Berg skallet inn etter 30 minutter av 2. omgang, Arntsen scoret i det siste
+      kvarteret. Dommerens klubb er ikke oppgitt.
+  - matchId: 1972-06-04-raufoss-il-aalesunds-fk
+    issueId: "e4d9ec419e6782fb3f50e09ec94bd13f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720605_90_126_1
+    issued: 1972-06-05
+    page: 6
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    events:
+      - { minute: 19, type: goal, team: home, player: Erik Østeng }
+      - { minute: 34, type: goal, team: home, player: Johnny Bekkelien }
+      - { type: goal, team: home, player: Johnny Bekkelien }
+      - { type: goal, team: home, player: Johnny Bekkelien }
+    note: >-
+      Avisa har 500–600 tilskuere og nevner ikke dommeren. Kampen ble spilt «på Raufoss», uten
+      at banen er navngitt. Bekkeliens to siste mål står uten minutt i referatet.
+  - matchId: 1972-06-11-aalesunds-fk-valerenga
+    issueId: "bd0cd1c7d6a33dbb6656eef9842164df"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720612_90_132_1
+    issued: 1972-06-12
+    page: 6
+    printed: { home: 3, away: 0 }
+    referee: Løseth
+    refereeClub: Ranheim
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: >-
+      Avisa gir bare dommerens etternavn. Tilskuertallet er ikke nevnt i referatet.
+  - matchId: 1972-06-25-aalesunds-fk-brumunddal
+    issueId: "c75cc5ba67ef5ae8fa5fdde9a77206b5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720626_90_144_1
+    issued: 1972-06-26
+    page: 6
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Einar Halle
+    refereeClub: Træff
+    events: []
+    note: >-
+      Avisa har 883 tilskuere (betalende); arkivet har 900, som står. Kampen endte 0–0, så pausen
+      var også 0–0. Linjedommere var Robert Iversen og Olai Egset.
+  - matchId: 1972-07-02-verdal-aalesunds-fk
+    issueId: "31a39c0f8f5cd0ee3535d27ab08894f1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720703_90_150_1
+    issued: 1972-07-03
+    page: 6
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 2 }
+    attendance: 700
+    referee: Otto Larsson
+    refereeClub: Svorkmo
+    events:
+      - { minute: 8, type: goal, team: away, player: Arnulf Klausen }
+      - { minute: 20, type: goal, team: away, player: Per Skotte }
+    note: >-
+      Avisa gir det andre målet til Per Skotte, både i ingressen og i referatet; arkivet har Svein
+      Løvold fra Tidens Krav. Kampen ble spilt «i Verdal», uten at banen er navngitt.
+  - matchId: 1972-08-05-aalesunds-fk-steinkjer
+    issueId: "d86c16c2dd17365ca3adc10d7449e41d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720807_90_180_1
+    issued: 1972-08-07
+    page: 7
+    printed: { home: 0, away: 1 }
+    attendance: 1000
+    referee: Einar Halle
+    refereeClub: Træff
+    events:
+      - { type: goal, team: away }
+    eventsWithheld: Målet sto i arkivet fra før og er ikke lest på nytt.
+  - matchId: 1972-08-13-aalesunds-fk-clausenengen
+    issueId: "c3cbdbc3bca8922fa1995daa9c95192b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720814_90_187_1
+    issued: 1972-08-14
+    page: 7
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 1000
+    referee: Frank Skadal
+    refereeClub: Brann
+    events:
+      - { minute: 35, type: goal, team: home, player: Ottar Berild }
+      - { minute: 42, type: goal, team: home, player: Arnulf Klausen }
+    note: >-
+      Berild skallet inn etter 35 minutter, Klausen nikket inn tre minutter før pause. Spilt på
+      Aksla.
+  - matchId: 1972-08-27-molde-fk-aalesunds-fk
+    issueId: "35f11fdf5d1bfe818b2bc8d9bf106d77"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720828_90_198_1
+    issued: 1972-08-28
+    page: 6
+    printed: { home: 1, away: 0 }
+    referee: Ole Løseth
+    refereeClub: Ranheim
+    events:
+      - { type: goal, team: home }
+    eventsWithheld: Målet sto i arkivet fra før; avisa skriver målscoreren Bjørnar Oshaug.
+    note: >-
+      Avisa har 2600 tilskuere på Molde stadion, både i overskriften og i teksten; arkivet har
+      2500, som står. Dommeren står som Ole Løseth; i 1971 skrev avisa Odd Løseth fra Ranheim.
+  - matchId: 1972-09-23-aalesunds-fk-verdal
+    issueId: "ab7317f716a980523ab293df730c6d3c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720925_90_222_1
+    issued: 1972-09-25
+    page: 6
+    printed: { home: 2, away: 0 }
+    attendance: 400
+    referee: Jan Bødtker
+    refereeClub: Varegg
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Målene sto i arkivet fra før og er ikke lest på nytt.
+    note: Begge målene kom i begynnelsen av 2. omgang. Spilt på Aksla stadion.
+  - matchId: 1972-10-01-brumunddal-aalesunds-fk
+    issueId: "a9429683b0e83a436ce593e2cbb3f3ca"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19721002_90_228_1
+    issued: 1972-10-02
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Jan Erik Olsen
+    refereeClub: Drammens Ballklubb
+    events: []
+    note: >-
+      Kampen ble spilt på Sveum, som ikke står i stadionlista. Tilskuertallet er ikke nevnt.
+      Kampen endte 0–0, så pausen var også 0–0.

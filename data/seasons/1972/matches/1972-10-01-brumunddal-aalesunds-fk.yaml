@@ -9,17 +9,21 @@ competition:
 home:
   clubId: brumunddal
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: Jan Erik Olsen
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0706b9d37ecf0166129ddd21cc1bced5?page=5
     date: 1972-10-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a9429683b0e83a436ce593e2cbb3f3ca?page=6
+    date: 1972-10-02
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/0706b9d37ecf0166129ddd21cc1bced5?page=5
@@ -32,9 +36,18 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 3.10.1972 s. 6 av en assistent 8. desember 2026. Notisen sier at Brumunddal bare fikk ett poeng «mot Aalesund søndag», 1. oktober, med 0–0 som resultat. Resultatspalten i Tidens Krav 2.10.1972 s. 10 fører Brumunddal–Aalesund, så Brumunddal hadde hjemmebane. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a9429683b0e83a436ce593e2cbb3f3ca?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-10-02, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -15,6 +15,8 @@ away:
   score: 2
   halfTimeScore: 2
 neutralVenue: false
+attendance: 700
+referee: Otto Larsson
 events:
   - minute: 8
     type: goal
@@ -27,6 +29,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/7c81f8b999e335faf2692a7d8d01e2c2?page=5
+    date: 1972-07-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/31a39c0f8f5cd0ee3535d27ab08894f1?page=5
     date: 1972-07-03
 providers:
   - providerId: nasjonalbiblioteket
@@ -48,9 +53,29 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1972-07-03, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/31a39c0f8f5cd0ee3535d27ab08894f1?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-07-03, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 8 Arnulf Klausen (b), 20 Svein Løvold (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/7c81f8b999e335faf2692a7d8d01e2c2?page=5
+      - value: 8 Arnulf Klausen (b), 20 Per Skotte (b)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/31a39c0f8f5cd0ee3535d27ab08894f1?page=5"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []

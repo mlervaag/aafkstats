@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Løseth
 events:
   - minute: 49
     type: goal
@@ -32,6 +33,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/ef10a8b71f72b42d2670cfcc3811b3be?page=1
     date: 1972-06-13
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bd0cd1c7d6a33dbb6656eef9842164df?page=5
+    date: 1972-06-12
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/ef10a8b71f72b42d2670cfcc3811b3be?page=1
@@ -43,6 +47,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1972-06-13, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bd0cd1c7d6a33dbb6656eef9842164df?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-06-12, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"

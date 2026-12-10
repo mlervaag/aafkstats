@@ -16,6 +16,8 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 1000
+referee: Frank Skadal
 events:
   - type: goal
     team: home
@@ -27,6 +29,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/279d754569056ddcca8596f60dd212fc?page=6
+    date: 1972-08-14
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c3cbdbc3bca8922fa1995daa9c95192b?page=6
     date: 1972-08-14
 providers:
   - providerId: nasjonalbiblioteket
@@ -49,6 +54,14 @@ providers:
       - away.halfTimeScore
       - events
     note: Lest i faksimile av Tidens Krav 1972-08-14, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c3cbdbc3bca8922fa1995daa9c95192b?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-08-14, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
