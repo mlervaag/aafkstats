@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2244
-  withSmpMention: 1373
-  matchReports: 1274
-  postMatchEvidence: 1283
-  canonicalLinked: 1303
-  ocrCorrelated: 1289
-  facsimileReviewed: 1138
+  canonicalMatchesInScope: 2252
+  withSmpMention: 1381
+  matchReports: 1282
+  postMatchEvidence: 1291
+  canonicalLinked: 1311
+  ocrCorrelated: 1297
+  facsimileReviewed: 1146
   noOcrCandidate: 83
   notFound: 0
   pending: 856
   residualQueue: 984
-  enrichmentComplete: 1260
+  enrichmentComplete: 1268
   residualNoOcrCandidate: 83
   residualConflictCandidate: 14
   residualPreviewOnly: 17
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1219
-  goalscorers: 1710
-  arenas: 1682
+  goalscorers: 1712
+  arenas: 1688
   attendances: 1308
-  referees: 1641
-  halfTimeScores: 1963
+  referees: 1646
+  halfTimeScores: 1967
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12283
   newGoalscorers: 0
-  newEvents: 3239
+  newEvents: 3255
   newArenas: 645
   newAttendances: 503
-  newReferees: 794
-  newHalfTimeScores: 803
+  newReferees: 799
+  newHalfTimeScores: 807
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2040
-  ocrCandidates: 2000
-  visuallyReviewedPages: 1139
+  searchedIssues: 2048
+  ocrCandidates: 2008
+  visuallyReviewedPages: 1147
   averageCandidatesPerReviewedMatch: 1.44
 seasons:
   "1915":
@@ -1460,45 +1460,45 @@ seasons:
     visuallyReviewedPages: 13
     averageCandidatesPerReviewedMatch: 1.77
   "1956":
-    canonicalMatchesInScope: 14
-    withSmpMention: 7
-    matchReports: 7
-    postMatchEvidence: 7
-    canonicalLinked: 7
-    ocrCorrelated: 7
-    facsimileReviewed: 2
+    canonicalMatchesInScope: 22
+    withSmpMention: 15
+    matchReports: 15
+    postMatchEvidence: 15
+    canonicalLinked: 15
+    ocrCorrelated: 15
+    facsimileReviewed: 10
     noOcrCandidate: 0
     notFound: 0
     pending: 7
     residualQueue: 7
-    enrichmentComplete: 7
+    enrichmentComplete: 15
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 0
-    arenas: 6
+    goalscorers: 2
+    arenas: 12
     attendances: 0
-    referees: 2
-    halfTimeScores: 4
+    referees: 7
+    halfTimeScores: 8
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 0
+    newEvents: 16
     newArenas: 0
     newAttendances: 0
-    newReferees: 2
-    newHalfTimeScores: 2
+    newReferees: 7
+    newHalfTimeScores: 6
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 22
-    ocrCandidates: 22
-    visuallyReviewedPages: 2
-    averageCandidatesPerReviewedMatch: 3.14
+    searchedIssues: 30
+    ocrCandidates: 30
+    visuallyReviewedPages: 10
+    averageCandidatesPerReviewedMatch: 2
   "1957":
     canonicalMatchesInScope: 21
     withSmpMention: 13
@@ -15780,6 +15780,102 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1955-11-07, side 2, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-04-20-aalesunds-fk-aksla
+    date: 1956-04-20
+    season: 1956
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: treningskamp
+    homeAway: home
+    score: 2-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: c637ae97fa9a9a33b5b6beb8dbbf7bc1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560421_74_93_1
+      url: https://www.nb.no/items/c637ae97fa9a9a33b5b6beb8dbbf7bc1?page=6
+      issued: 1956-04-21
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-04-21, side 7, bekrefter Aalesunds FK–Aksla 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-04-26-spjelkavik-aalesunds-fk
+    date: 1956-04-26
+    season: 1956
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: treningskamp
+    homeAway: away
+    score: 3-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 4f797718526ffaf9d4abf5e2e2f9c3c2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560428_74_99_1
+      url: https://www.nb.no/items/4f797718526ffaf9d4abf5e2e2f9c3c2?page=3
+      issued: 1956-04-28
+      page: "4"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-04-28, side 4, bekrefter Spjelkavik–Aalesunds FK 3–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1956-05-05-aalesunds-fk-langevag
     date: 1956-05-05
     season: 1956
@@ -16028,6 +16124,309 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1956-06-05-aalesunds-fk-spjelkavik
+    date: 1956-06-05
+    season: 1956
+    opponent: Spjelkavik
+    opponentClubId: spjelkavik
+    competition: treningskamp
+    homeAway: home
+    score: 5-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: false
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: c23313fb163b751887f1dcea534184c2
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560606_74_128_1
+      url: https://www.nb.no/items/c23313fb163b751887f1dcea534184c2?page=4
+      issued: 1956-06-06
+      page: "5"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-06-06, side 5, bekrefter Aalesunds FK–Spjelkavik 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-06-18-aalesunds-fk-rollon
+    date: 1956-06-18
+    season: 1956
+    opponent: Rollon
+    opponentClubId: rollon
+    competition: treningskamp
+    homeAway: home
+    score: 7-1
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: ab6e6e6acca9d6cbf61e7aa8e215a695
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560619_74_139_1
+      url: https://www.nb.no/items/ab6e6e6acca9d6cbf61e7aa8e215a695?page=7
+      issued: 1956-06-19
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-06-19, side 8, bekrefter Aalesunds FK–Rollon 7–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-06-25-aalesunds-fk-aksla
+    date: 1956-06-25
+    season: 1956
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: treningskamp
+    homeAway: home
+    score: 6-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b12008633c7d8d8063bf536f69a347c1
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560626_74_145_1
+      url: https://www.nb.no/items/b12008633c7d8d8063bf536f69a347c1?page=6
+      issued: 1956-06-26
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 9
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-06-26, side 7, bekrefter Aalesunds FK–Aksla 6–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-06-30-fk-sykkylven-aalesunds-fk
+    date: 1956-06-30
+    season: 1956
+    opponent: FK Sykkylven
+    opponentClubId: fk-sykkylven
+    competition: sykkylven-jubileumsturnering
+    homeAway: away
+    score: 3-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: true
+    halfTimeScore: false
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: aeaacbc6f7bdd89410bb3eb653be50b3
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560702_74_150_1
+      url: https://www.nb.no/items/aeaacbc6f7bdd89410bb3eb653be50b3?page=5
+      issued: 1956-07-02
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-07-02, side 6, bekrefter FK Sykkylven–Aalesunds FK 3–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-07-08-aalesunds-fk-wiener-sportclub
+    date: 1956-07-08
+    season: 1956
+    opponent: Wiener Sportclub
+    opponentClubId: wiener-sportclub
+    competition: treningskamp
+    homeAway: home
+    score: 0-7
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 130e0fa4b5feaae7d658c151769ef3b4
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560709_74_156_1
+      url: https://www.nb.no/items/130e0fa4b5feaae7d658c151769ef3b4?page=1
+      issued: 1956-07-09
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 7
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-07-09, side 2, bekrefter Aalesunds FK–Wiener Sportclub 0–7. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1956-07-10-aalesunds-fk-frederikshavn
+    date: 1956-07-10
+    season: 1956
+    opponent: Frederikshavn
+    opponentClubId: frederikshavn
+    competition: treningskamp
+    homeAway: home
+    score: 2-7
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: a52eeb94d3869a53386a93a14dd4abee
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19560711_74_158_1
+      url: https://www.nb.no/items/a52eeb94d3869a53386a93a14dd4abee?page=4
+      issued: 1956-07-11
+      page: "5"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1956-07-11, side 5, bekrefter Aalesunds FK–Frederikshavn 2–7. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1956-08-03-aalesunds-fk-rollon
     date: 1956-08-03
     season: 1956

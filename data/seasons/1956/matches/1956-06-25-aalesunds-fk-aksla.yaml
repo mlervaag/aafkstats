@@ -1,0 +1,89 @@
+id: 1956-06-25-aalesunds-fk-aksla
+date: 1956-06-25
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1956
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 2
+away:
+  clubId: aksla
+  score: 3
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Heen
+events:
+  - type: goal
+    team: home
+    player: Mindor Sunde
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: away
+    player: Johnny Eide
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - type: penalty_goal
+    team: away
+    player: Kjell Slinning
+  - type: goal
+    team: away
+    player: Kjell Voldsdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b12008633c7d8d8063bf536f69a347c1?page=6
+    date: 1956-06-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b12008633c7d8d8063bf536f69a347c1?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 26.6.1956 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «privatkampen på Stadion i går» mellom ÅFK og Aksla, mandag 25. juni, som ÅFK vant 6–3. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b12008633c7d8d8063bf536f69a347c1?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-06-26, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Aksla 6—3».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

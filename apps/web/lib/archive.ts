@@ -533,6 +533,7 @@ const regionalTournaments = new Set([
   "vikingkameratenes-jubileumsturnering",
   "traeff-jubileumsturnering",
   "stranda-jubileumsturnering",
+  "sykkylven-jubileumsturnering",
 ]);
 
 function competitionPriority(s: SeasonSummary): number {
