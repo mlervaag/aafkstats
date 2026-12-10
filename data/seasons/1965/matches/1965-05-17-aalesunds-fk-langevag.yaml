@@ -9,18 +9,26 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: langevag
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Åsmund Godø
+events:
+  - type: goal
+    team: away
+    player: Per Vidar Sandvik
+  - minute: 55
+    type: goal
+    team: away
+    player: Arne Aakre
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1965-05-18 s. 2
-    date: 1965-05-18
     url: https://www.nb.no/items/07ddd40c04152b51b259cf3c46e8d152?page=2
+    date: 1965-05-18
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/07ddd40c04152b51b259cf3c46e8d152?page=2
@@ -33,8 +41,18 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/07ddd40c04152b51b259cf3c46e8d152?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1965-05-18, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    fields: []
   - sourceId: sunnmorsposten-19650518-07ddd40c04152b51b259cf3c46e8d152
     page: "2"
     fields:

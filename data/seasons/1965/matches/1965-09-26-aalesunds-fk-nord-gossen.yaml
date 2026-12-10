@@ -9,16 +9,42 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 3
 away:
   clubId: nord-gossen
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+referee: Bjarne Hoff
+events:
+  - type: goal
+    team: home
+    player: Odda Pedersen
+  - type: goal
+    team: home
+    player: Odda Pedersen
+  - type: goal
+    team: home
+    player: Jansen
+  - type: goal
+    team: home
+    player: Jansen
+  - type: goal
+    team: away
+    player: Solem
+  - type: goal
+    team: home
+    player: Odda Pedersen
+  - type: goal
+    team: home
+    player: Odda Pedersen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0181109ad6db0fb481054a11bcf01de1?page=5
+    date: 1965-09-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f6978cd9fde0f01443da997e8feb6adb?page=2
     date: 1965-09-27
 providers:
   - providerId: nasjonalbiblioteket
@@ -32,11 +58,17 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 27.9.1965 s. 6 av en assistent 8. desember 2026. Notisen sier at Ålesund vant 6–1 over Nord-Gossen i en utsatt 3. divisjonskamp «i Ålesund søndag», altså 26. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f6978cd9fde0f01443da997e8feb6adb?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1965-09-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "45"
@@ -46,3 +78,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1965 (s. 45) fører ÅFK–Nord-Gossen 6–1 som hjemmekamp i 3. divisjon avd. Møre.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
