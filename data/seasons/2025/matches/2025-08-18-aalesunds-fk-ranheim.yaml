@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 referee: Anders Bodding
+attendance: 3584
 events:
   - minute: 6
     type: yellow_card
@@ -203,6 +204,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-ranheim-fotball/preview/3603063
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato, resultat og dommer på kampsiden stemmer med arkivet.
 sources: []
 confidence: probable
 conflicts: []

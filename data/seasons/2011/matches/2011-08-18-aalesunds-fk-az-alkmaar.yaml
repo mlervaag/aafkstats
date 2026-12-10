@@ -18,6 +18,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 referee: Stephan Studer
+attendance: 5646
 events:
   - minute: 14
     type: penalty_goal
@@ -31,6 +32,28 @@ events:
     type: goal
     team: home
     player: Michael Barrantes
+lineups:
+  home:
+    starters:
+      - Sten Michael Grytebust
+      - Jo Nymo Matland
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Enar Jääger
+      - Jason Morrison
+      - Fredrik Carlsen
+      - Magnus Sylling Olsen
+      - Demar Phillips
+      - Christian Myklebust
+      - Michael Barrantes
+    subs:
+      - Kjell Rune Sellin
+      - Jonas Sandqvist
+      - Ville Jalasto
+      - Sander Post
+      - Fredrik Ulvestad
+      - Lars Fuhre
+      - Solomon Okoronkwo
 externalReports: []
 providers:
   - providerId: fotmob
@@ -56,6 +79,13 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/327634
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - attendance
+    note: AaFKs startende elleve og benk er lest fra laguttaket på kampsiden og koblet til fulle navn fra AaFKs laguttak i 2011. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Dommeren på siden stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []
