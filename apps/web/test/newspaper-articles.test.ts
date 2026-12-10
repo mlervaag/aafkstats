@@ -101,6 +101,7 @@ describe("Avisartikler i webarkivet", () => {
     // mai 1951 med referatene i Sunnmørsposten og Romsdals Budstikke, og Rollon–AaFK i mai 1950
     // med referatet i Sunnmørsposten.
     // Sunnmørsposten 1974 lenket elleve referater til seriekamper som hadde en artikkel fra før.
+    // Sunnmørsposten 1975 lenket ni, og hjemmekampen mot Lyn og bortekampen mot Vard fikk sin første.
     // NM-kampen mot Rollon i mai 1958 kom til med referatene i Sunnmørsposten og Sunnmøre
     // Arbeideravis, og privatkampen mot Eid i juni 1961 med referatet i Fjordabladet.
     // Sommercup-kampen mot Langevåg i juli 1956 kom til med referatene i de to samme avisene.
@@ -108,8 +109,8 @@ describe("Avisartikler i webarkivet", () => {
     // september 1958.
     // Finalen i Sykkylvens jubileumsturnering i juli 1956 kom til med referatene i Sunnmørsposten
     // og Sykkylvsbladet, og semifinalen dagen før fikk referatet i Sykkylvsbladet.
-    expect(articles).toHaveLength(1965);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1532);
+    expect(articles).toHaveLength(1974);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1534);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

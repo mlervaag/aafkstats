@@ -9,20 +9,32 @@ competition:
 home:
   clubId: vard-haugesund
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: haugesund-stadion
 neutralVenue: false
+attendance: 2700
+referee: Sigurd Gundersen
 events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8999c481bc6eae2bff197be21663109a?page=5
+    date: 1975-06-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8999c481bc6eae2bff197be21663109a?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1975-06-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
@@ -38,4 +50,9 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 7) fører kampen mot Vard borte med 0–0 sett fra AaFK."
+    note: Sesongoversiktens seriekamper (s. 7) fører kampen mot Vard borte med 0–0 sett fra AaFK.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -14,6 +14,7 @@ away:
   clubId: aalesunds-fk
   score: 0
   halfTimeScore: 0
+venueId: guldbergaunet-stadion
 neutralVenue: false
 events:
   - minute: 2
@@ -51,6 +52,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1975-05-09, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/59afb070ebc147db97a8c2bfa6b9e387?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1975-05-09, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
     page: "4"
