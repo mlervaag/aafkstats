@@ -3,7 +3,7 @@
 #
 # NM-kampene: boksen er som i 1987: resultat og pause, bane, tilskuere, mål med stilling og
 # minutt, dommer med klubb og gule kort uten minutt. Boksen fra Hareid har ikke laget. Boksen
-# fra Clausenengen gir AaFKs lag bare med etternavn, så laget er ikke ført der.
+# fra Clausenengen gir AaFKs lag bare med etternavn; fornavnene er tatt fra seriekampboksene.
 #
 # Seriekampene i 2. divisjon avdeling B: boksen gir i tillegg AaFKs lag med innbytterne i
 # parentes, med minutt, og kort uten minutt. Kortene blir derfor stående her, ikke i kampfila.
@@ -73,11 +73,17 @@ readings:
       - { minute: 68, type: goal, team: away, player: Ola Lyngvær }
       - { minute: 84, type: goal, team: away, player: Øyvind Leonhardsen }
       - { type: yellow_card, team: home, player: Frank Austdal }
+    lineups:
+      - team: home
+        starters: [Frank Mathiesen, Frank Austdal, Jarle Ødegård, Eivind Syversen, Sture Fladmark, Petter Hagen, Morten Kristiansen, Erling Ytterland, Lars Johan Bjerknes, Einar Arne Roth, Arild Holm]
+        substitutes:
+          - { player: Axel Martinussen, minute: 46, replaced: Lars Johan Bjerknes }
+          - { player: Flemming Dyrkorn, minute: 65, replaced: Petter Hagen }
     note: >-
       Boksen sier «Ca. 300 tilskuere». AaFKs lag står bare med etternavn: Mathiesen, Austdal,
       Ødegård, Syversen, Fladmark, Hagen (Dyrkorn 65.), Kristiansen, Ytterland, Bjerknes
-      (Martinussen 46.), Roth og Holm. Ingen annen boks fra 1988 gir fornavnene, så laget er
-      ikke ført.
+      (Martinussen 46.), Roth og Holm. Fornavnene er tatt fra seriekampboksene 1988, der hvert
+      etternavn hører til én AaFK-spiller.
   - matchId: 1988-05-01-aalesunds-fk-stromsgodset
     issueId: "91f7dad94ba2d9435aceb2964f1d0632"
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19880502_106_100_1
