@@ -17,6 +17,10 @@
 #
 # Så kommer privatkampen borte mot Stranda 30.6.1957, som medlemsbladene fører uten dato.
 #
+# Så kommer privatkampen mot Spjelkavik på Aksla stadion torsdag 1.8.1957, som medlemsbladene
+# fører uten dato. Sunnmøre Arbeideravis har eget referat med minuttene, så målrekka føres derfra.
+# Avisa skriver dommeren «Johannessen», Arbeideravisa «Johannesen».
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1957.yaml
 contract: nb-facsimile-readings@1
@@ -238,3 +242,23 @@ readings:
     note: >-
       Kampen ble spilt på Stranda, uten oppgitt bane. Pausestillingen var 2–2. Referatet navngir ingen
       målscorere og nevner ikke dommer, tilskuertall eller laguttak.
+  - matchId: 1957-08-01-aalesunds-fk-spjelkavik
+    issueId: "beda5220455c8d96ffae41da4e7708be"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570802_75_176_1
+    issued: 1957-08-02
+    page: 2
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { type: penalty_goal, team: away, player: Odd Haugen }
+      - { type: goal, team: home, player: Odd Svein Kalvø }
+      - { type: goal, team: away, player: Reidar Langeland }
+      - { type: goal, team: home, player: Kjell Karlsen }
+    eventsWithheld: Målrekka føres fra Sunnmøre Arbeideravis, som gir minuttene.
+    note: >-
+      Haugen scoret på straffe tidlig i 1. omgang, og alle tre målene før pause kom da. Ytre venstre
+      «Kjell Carlsen» utlignet i kampens siste periode. Begge lag stilte med flere reserver. Ingen
+      tilskuertall eller laguttak.

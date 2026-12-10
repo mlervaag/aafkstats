@@ -93,7 +93,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // Sunnmørscupen på Vigra i april 1961 er koblet til kampen mot Valder. Radene for NM-kampen
     // mot Hødd i juni 1956 er koblet etter at Vikebladet avgjorde resultatet. 1965-bladets rader
     // for privatkampene mot Spjelkavik og Skarbøvik i juni 1958 er koblet etter at Sunnmørsposten
-    // ga dagene.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(24);
+    // ga dagene. Begge bladenes rader for privatkampen mot Spjelkavik i august 1957 er koblet etter
+    // at Sunnmørsposten og Sunnmøre Arbeideravis ga dagen.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(23);
   }, 120_000);
 });

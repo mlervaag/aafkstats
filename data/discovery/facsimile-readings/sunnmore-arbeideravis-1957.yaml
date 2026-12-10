@@ -1,0 +1,44 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis, sesongen 1957. Bare fakta fra referatet.
+# Ingen avistekst, ingen bilder.
+#
+# Privatkampen ÅFK–Spjelkavik 2–2 på Aksla stadion torsdag 1.8.1957 står i medlemsbladene for
+# 1957 og 1965 uten dato. Avisa har eget referat med «i går» fredag 2.8 og gir minuttene på tre
+# av målene. Kalvøs mål kom «sju min.» etter Haugens straffe i 4. minutt og føres som minutt 11.
+# Utligningen kom «i det 32. min.» av 2. omgang og føres som minutt 77, slik lesingene av
+# Sunnmørsposten 1957 regner minutter etter pause.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1957.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål. Utgave og side står ved hver lesing, så den kan etterprøves av andre
+  med samme tilgang.
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 1957-08-01-aalesunds-fk-spjelkavik
+    issueId: "dcb408a7a2fe723edcef9be00ab0ad10"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19570802_34_175_1
+    issued: 1957-08-02
+    page: 5
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 100
+    referee: Arthur Johannesen
+    refereeClub: Rollon
+    events:
+      - { minute: 4, type: penalty_goal, team: away, player: Odd Haugen }
+      - { minute: 11, type: goal, team: home, player: Odd Svein Kalvø }
+      - { minute: 24, type: goal, team: away, player: Reidar Langeland }
+      - { minute: 77, printedMinute: "32. min.", type: goal, team: home, player: Kjell Karlsen }
+    note: >-
+      Avisa skriver «Kjell Carlsen» og sier at han hadde gått inn for Asbjørn Ystenes, uten minutt
+      for byttet. ÅFK brukte keeperne Einar Aas og Sigurd Tafjord, Spjelkavik Per Bjørlo og Åge
+      Sandvik. Ca. 100 tilskuere. Ingen fullstendige laguttak.
