@@ -1,0 +1,360 @@
+# Lesinger fra faksimilen av Sunnmørsposten: AaFKs lag i NM-kamper 2012–2018 som manglet
+# laguttak i arkivet. Bare fakta fra faktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# Målene står i arkivet fra før og blir ikke endret. Der boksen ikke gir hele målrekka, er
+# målene holdt tilbake. Dommer og tilskuere er bare tatt med der arkivet mangler dem, eller
+# der tallet er det samme. Avvik står i merknaden. Spillerbørs føres ikke.
+#
+# Boksene i 2019 (Bergsøy) har ikke laguttak, og i utgavene for NM-kampene 2024–2025 fant
+# vi ingen faktaboks.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-nm-2012-2018.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen for Sunnmørsposten gjelder 1977–2009; disse kampene står ikke der.
+reviewLog: false
+names:
+  Ole-Christian Rørvik: Ole Christian Rørvik
+  Tramaine Stewart: Tremaine Stewart
+  Aron Thrandarson: Aron Elis Thrándarson
+  Pål Heigre: Pål Vestly Heigre
+  Vestly Heigre: Pål Vestly Heigre
+  Adam Arnarson: Adam Örn Arnarson
+  Arnarson: Adam Örn Arnarson
+  Mustafa Abdellaoue: Mostafa Abdellaoue
+  Mos: Mostafa Abdellaoue
+  Tarjei Omenås: Tarjei Aase Omenås
+  Tobias Heggem: Tobias Aarseth Heggem
+  Sondre B. Fet: Sondre Brunstad Fet
+  Grytebust: Sten Grytebust
+  Wembangomo: Hugues Wembangomo
+  Martinussen: Thomas Skog Martinussen
+  Tollås: Jonatan Tollås
+  Lie: Oddbjørn Lie
+  O. Lie: Oddbjørn Lie
+  A. Lie: Andreas Lie
+  Matland: Jo Nymo Matland
+  Latifu: Akeem Latifu
+  Dahlberg: Elias Dahlberg
+  Mattila: Sakari Mattila
+  Barrantes: Michael Barrantes
+  Bjørdal: Henrik Bjørdal
+  James: Leke James
+  Stewart: Tremaine Stewart
+  Aarøy: Tor Hogne Aarøy
+  Mäntylä: Tero Mäntylä
+  Gretarsson: Daniel Gretarsson
+  Grytten: Torbjørn Grytten
+  Orry Larsen: Peter Orry Larsen
+  Ramsteijn: Kaj Ramsteijn
+  Kirkeskov: Mikkel Kirkeskov
+  Gyasi: Edwin Gyasi
+  Hoff: Vebjørn Hoff
+  Berisha: Valmir Berisha
+  Veldwijk: Lars Veldwijk
+readings:
+  - matchId: 2012-05-01-herd-aalesunds-fk
+    issueId: "9433a0de61388f383e969e87a6d0439c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120502_130_101_1
+    issued: 2012-05-02
+    page: 29
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 1400
+    referee: Christina Pedersen
+    refereeClub: Åndalsnes
+    events:
+      - { minute: 56, type: goal, team: away, player: Jonatan Tollås }
+      - { type: yellow_card, team: away, player: Lars Fuhre }
+      - { type: yellow_card, team: away, player: Magnus Sylling Olsen }
+      - { type: yellow_card, team: home, player: Jonas Ingebrigtsen }
+      - { type: yellow_card, team: home, player: Petter Holand }
+    lineups:
+      - team: away
+        starters: [Ole-Christian Rørvik, Enar Jääger, Ville Jalasto, Jonatan Tollås, Demar Phillips, Fredrik Carlsen, Peter Orry Larsen, Christian Myklebust, Michael Barrantes, Magnus Sylling Olsen, Tremaine Stewart]
+        substitutes:
+          - { player: Fredrik Ulvestad, minute: 63, replaced: Fredrik Carlsen }
+          - { player: Lars Fuhre, minute: 46, replaced: Christian Myklebust }
+          - { player: Sander Post, minute: 85, replaced: Tremaine Stewart }
+    note: >-
+      Boksen oppgir banen som Storhallen i Ålesund; arkivet har Sparebanken Møre Arena, og
+      banen er ikke ført herfra.
+  - matchId: 2012-05-10-skarbovik-aalesunds-fk
+    issueId: "d73f26a55791c740efcbf9e94746a29c"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120511_130_109_1
+    issued: 2012-05-11
+    page: 29
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: SIF stadion
+    referee: Trond-Erik Julseth
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 58, type: goal, team: away, player: Demar Phillips }
+      - { type: yellow_card, team: home, player: Joakim Melingen }
+      - { type: yellow_card, team: home, player: Svein-Arve Alnes }
+      - { type: yellow_card, team: away, player: Jason Morrison }
+    lineups:
+      - team: home
+        formation: 4-5-1
+        starters: [Per-Espen Thorsen, Preben Torvanger, Henrik Synnes, Jimmy Monsen, Jørgen Sørnes, Nicolai Rud, Oddvar Aarsæther, Joakim Melingen, Svein-Arve Alnes, Johan Stormyr, Kenneth Kjevik]
+        substitutes:
+          - { player: Svein-Egil Løseth, minute: 63, replaced: Preben Torvanger }
+          - { player: Peter Daniel Baade, minute: 66, replaced: Nicolai Rud }
+          - { player: Jesper Bjerknes, minute: 77, replaced: Joakim Melingen }
+      - team: away
+        formation: 4-2-3-1
+        starters: [Ole-Christian Rørvik, Edvard Skagestad, Ville Jalasto, Daniel Arnefjord, Hugues Wembangomo, Amund Skiri, Jason Morrison, Christian Myklebust, Tremaine Stewart, Lars Fuhre, Sander Post]
+        substitutes:
+          - { player: Fredrik Ulvestad, minute: 57, replaced: Amund Skiri }
+          - { player: Demar Phillips, minute: 46, replaced: Christian Myklebust }
+          - { player: Michael Barrantes, minute: 46, replaced: Lars Fuhre }
+    note: >-
+      Boksen har 1200 tilskuere; arkivet har 1100 fra før, så tallet er ikke endret.
+  - matchId: 2012-06-20-aalesunds-fk-byasen
+    issueId: "b9e518f291ab845c3bc13faad13189db"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120621_130_142_1
+    issued: 2012-06-21
+    page: 30
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 1340
+    events:
+      - { minute: 59, type: goal, team: home, player: Sander Post }
+      - { minute: 76, type: goal, team: home, player: Kjell Rune Sellin }
+      - { minute: 89, type: goal, team: home, player: Fredrik Ulvestad }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Boksen lister bare tre av de fire målene, og Ulvestads mål står i 89. minutt mot 86. i
+      arkivet.
+    lineups:
+      - team: home
+        starters: [Ole-Christian Rørvik, Ville Jalasto, Jonatan Tollås Nation, Daniel Arnefjord, Hugues Wembangomo, Fredrik Ulvestad, Fredrik Carlsen, Lars Fuhre, Michael Barrantes, Tremaine Stewart, Sander Post]
+        substitutes:
+          - { player: Kjell Rune Sellin, minute: 46, replaced: Lars Fuhre }
+          - { player: Demar Phillips, minute: 46, replaced: Tremaine Stewart }
+          - { player: Jason Morrison, minute: 75, replaced: Sander Post }
+    note: >-
+      Dommer Petter Toppe, Bergen Nord. Gult kort til Torgeir Dahle og Adrian Andersen, Byåsen.
+  - matchId: 2012-07-05-sandefjord-aalesunds-fk
+    issueId: "3d7dedd7df6173f5ffc2b64adce534b5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20120706_130_155_1
+    issued: 2012-07-06
+    page: 31
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 1512
+    referee: Espen Berntsen
+    refereeClub: Fart
+    events:
+      - { minute: 33, type: goal, team: away, player: Jason Morrison }
+      - { minute: 35, type: penalty_goal, team: home, player: Panajotis Dimitriadis }
+      - { minute: 104, type: goal, team: home, player: Eirik Lamøy }
+    lineups:
+      - team: away
+        formation: 4-2-3-1
+        starters: [Sten Grytebust, Ville Jalasto, Jonatan Tollås Nation, Daniel Arnefjord, Jo Nymo Matland, Jason Morrison, Fredrik Carlsen, Tramaine Stewart, Michael Barrantes, Demar Phillips, Sander Post]
+        substitutes:
+          - { player: Fredrik Ulvestad, minute: 52, replaced: Fredrik Carlsen }
+          - { player: Christian Myklebust, minute: 53, replaced: Tramaine Stewart }
+          - { player: Amund Skiri, minute: 83, replaced: Demar Phillips }
+    note: >-
+      1-1 etter full tid, 2-1 etter ekstraomganger. Gult kort til Dieng, Torp, Aas og Bindia (Sandefjord) og Stewart, Matland og
+      Ulvestad (Aalesund).
+  - matchId: 2013-04-17-larsnes-gursken-aalesunds-fk
+    issueId: "25ca31c83f449b09297c163253f70083"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130418_131_89_1
+    issued: 2013-04-18
+    page: 34
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 1 }
+    venue: River Plate stadion
+    attendance: 1208
+    events:
+      - { minute: 36, type: goal, team: away, player: Abderrazzak Hamdallah }
+      - { minute: 57, type: goal, team: away, player: Jonatan Tollås }
+      - { minute: 66, type: goal, team: away, player: Abderrazzak Hamdallah }
+      - { minute: 75, type: goal, team: away, player: Abderrazzak Hamdallah }
+      - { minute: 86, type: goal, team: away, player: Andreas Nordvik }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Lasse Staw, Hugues Wembangomo, Jonatan Tollås, Andreas Nordvik, Jo Nymo Matland, Fredrik Ulvestad, Fredrik Carlsen, Michael Barrantes, Christian Myklebust, Tramaine Stewart, Abderrazzak Hamdallah]
+        substitutes:
+          - { player: Izatullah Ahmadzei, minute: 79, replaced: Jo Nymo Matland }
+          - { player: Edvard Skagestad, minute: 71, replaced: Fredrik Ulvestad }
+          - { player: Tor Hogne Aarøy, minute: 64, replaced: Tramaine Stewart }
+    note: >-
+      Gult kort til Christoffer Rekdal, Aleksander Rekdal og Ronny Jørgensen, Larsnes/Gursken.
+  - matchId: 2013-05-01-floro-aalesunds-fk
+    issueId: "96a9f19b63664d0bcd110853ff90899f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20130502_131_100_1
+    issued: 2013-05-02
+    page: 46
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 0 }
+    venue: Florø stadion
+    attendance: 1100
+    events:
+      - { minute: 52, type: goal, team: away, player: Leke James }
+      - { minute: 55, type: penalty_goal, team: away, player: Fredrik Ulvestad }
+      - { minute: 80, type: goal, team: away, player: Leke James }
+      - { minute: 84, type: goal, team: away, player: Christian Myklebust }
+      - { minute: 86, type: goal, team: away, player: Abderrazak Hamdallah }
+      - { minute: 64, type: red_card, team: home, player: Aksel Knapstad }
+    lineups:
+      - team: away
+        starters: [Lasse Staw, Hugues Wembangomo, Jonatan Tollås, Edvard Skagestad, Andreas Nordvik, Christian Myklebust, Michael Barrantes, Fredrik Ulvestad, Fredrik Carlsen, Leke James, Abderrazak Hamdallah]
+        substitutes:
+          - { player: Daniel Stensøe, minute: 71, replaced: Hugues Wembangomo }
+          - { player: Lars Fuhre, minute: 46, replaced: Andreas Nordvik }
+          - { player: Marius Ødegaard, minute: 83, replaced: Fredrik Ulvestad }
+    note: >-
+      Dommer Jon Ophuus, Flaktveit. Gult kort til Christer Husa, Florø, og Wembangomo, Ulvestad
+      og Barrantes, Aalesund.
+  - matchId: 2014-04-24-bergsoy-aalesunds-fk
+    issueId: "d4c9c6bc12431f4e6629ca429d951fb6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20140425_132_95_1
+    issued: 2014-04-25
+    page: 46
+    printed: { home: 0, away: 5 }
+    halfTime: { home: 0, away: 2 }
+    venue: Havila stadion
+    attendance: 1247
+    events:
+      - { minute: 18, type: goal, team: away, player: Akeem Latifu }
+      - { minute: 22, type: goal, team: away, player: Michael Barrantes }
+      - { minute: 49, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { minute: 66, type: goal, team: away, player: Henrik Bjørdal }
+      - { minute: 76, type: goal, team: away, player: Tor Hogne Aarøy }
+      - { type: yellow_card, team: home, player: Isak Husøy }
+    lineups:
+      - team: away
+        starters: [Grytebust, Wembangomo, Tollås, Lie, Matland, Latifu, Mattila, Barrantes, Bjørdal, James, Aarøy]
+        substitutes:
+          - { player: Martinussen, minute: 65, replaced: Wembangomo }
+          - { player: Dahlberg, minute: 75, replaced: Latifu }
+          - { player: Stewart, minute: 66, replaced: James }
+    note: >-
+      Boksen gir bare etternavn. Lie er Oddbjørn Lie (forsvar); keeperen Andreas Lie står ikke i
+      laget. Dommer Even Myrheim, Emblem.
+  - matchId: 2014-05-07-traeff-aalesunds-fk
+    issueId: "60fdbb7f00a3aed8180a4e51fbe709b9"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20140508_132_104_1
+    issued: 2014-05-08
+    page: 42
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 700
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: Boksen har ingen målrekke.
+    lineups:
+      - team: away
+        starters: [Sten Grytebust, Akeem Latifu, Jonatan Tollås, Oddbjørn Lie, Jo Nymo Matland, Fredrik Carlsen, Michael Barrantes, Sakari Mattila, Henrik Bjørdal, Tor Hogne Aarøy, Tramaine Stewart]
+        substitutes:
+          - { player: Sondre B. Fet, minute: 83, replaced: Sakari Mattila }
+          - { player: Elias Dahlberg, minute: 76, replaced: Henrik Bjørdal }
+          - { player: Fredrik Ulvestad, minute: 64, replaced: Tor Hogne Aarøy }
+    note: >-
+      Rødt kort til Michael Barrantes, Aalesund, i 86. minutt. Gult kort til Tobias Rødseth og
+      Simon Markeng, Træff. Dommer Kjetil Thorsø Hansen, Charlottenlund.
+  - matchId: 2015-04-22-stryn-aalesunds-fk
+    issueId: "4d09a24132d065726abff05d58facd7e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20150423_133_93_1
+    issued: 2015-04-23
+    page: 24
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 1 }
+    venue: Stryn stadion
+    attendanceApprox: 800
+    events:
+      - { minute: 2, type: goal, team: home, player: Mads Wie }
+      - { minute: 18, type: goal, team: away, player: Oddbjørn Lie }
+      - { minute: 61, type: goal, team: away, player: Mos Abdellaoue }
+      - { minute: 82, type: goal, team: away, player: Peter Orry Larsen }
+      - { type: yellow_card, team: home, player: Karl Aarsheim }
+    lineups:
+      - team: away
+        starters: [A. Lie, Latifu, Mäntylä, O. Lie, Gretarsson, Bjørdal, Mattila, Martinussen, Barrantes, Mos, James]
+        substitutes:
+          - { player: Grytten, minute: 84, replaced: Bjørdal }
+          - { player: Orry Larsen, minute: 70, replaced: Mos }
+    note: >-
+      Boksen gir bare etternavn. Dommer Petter K. Toppe, Bergen Nord. Målrekka avviker fra
+      arkivet (Lie 18 mot Bjørdal 15); arkivets mål er ikke endret.
+  - matchId: 2017-05-24-byasen-aalesunds-fk
+    issueId: "64591af802acfc407f9c91f8860ae4f6"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20170526_135_119_1
+    issued: 2017-05-26
+    page: 20
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 215
+    events:
+      - { minute: 36, type: goal, team: away, player: Valmir Berisha }
+      - { minute: 86, type: goal, team: away, player: Lars Veldwijk }
+      - { type: yellow_card, team: away, player: Kaj Ramsteijn }
+      - { type: yellow_card, team: away, player: Valmir Berisha }
+    lineups:
+      - team: away
+        starters: [Vestly Heigre, Arnarson, Ramsteijn, Lie, Kirkeskov, Gyasi, Hoff, Gretarsson, Marlinho, Berisha, Veldwijk]
+        substitutes: []
+    note: >-
+      Boksen gir bare etternavn og ingen innbyttere. Dommer Kent Gomo Hammer, Kolstad.
+  - matchId: 2017-05-31-kjelsas-aalesunds-fk
+    issueId: "691ec0c6782259651ebf89dd446baf31"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20170601_135_124_1
+    issued: 2017-06-01
+    page: 18
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Grefsen stadion
+    attendance: 865
+    events:
+      - { minute: 11, type: goal, team: away, player: Marlinho }
+      - { type: yellow_card, team: away, player: Mikkel Kirkeskov }
+      - { type: yellow_card, team: away, player: Adam Arnarson }
+    lineups:
+      - team: away
+        starters: [Pål Heigre, Adam Arnarson, Kaj Ramsteijn, Oddbjørn Lie, Mikkel Kirkeskov, Sondre Brunstad Fet, Fredrik Carlsen, Vebjørn Hoff, Marlinho, Mustafa Abdellaoue, Lars Veldwijk]
+        substitutes:
+          - { player: Valmir Berisha, minute: 60, replaced: Sondre Brunstad Fet }
+          - { player: Aron Thrandarson, minute: 81, replaced: Marlinho }
+          - { player: Daniel Gretarsson, minute: 88, replaced: Mustafa Abdellaoue }
+    note: >-
+      Dommer Sivert Amland, Kringlebotten.
+  - matchId: 2018-04-18-bergsoy-aalesunds-fk
+    issueId: "ebecf7c15341988b6f2d051d7d18d68e"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20180419_136_78_1
+    issued: 2018-04-19
+    page: 22
+    printed: { home: 2, away: 1 }
+    venue: Havila stadion
+    attendance: 1029
+    events:
+      - { minute: 29, type: goal, team: away, player: Jernade Meade }
+      - { minute: 75, type: goal, team: home, player: Franjo Tepuric }
+      - { minute: 86, type: goal, team: home, player: Craig Rogers }
+    lineups:
+      - team: away
+        starters: [Tarjei Omenås, Kaj Ramsteijn, Sonni Nattestad, Robert Sandnes, Tobias Heggem, Sondre Brunstad Fet, Bjørn Helge Riise, Emil Solnørdal, Jernade Meade, Anders Waagan, Torbjørn Agdestein]
+        substitutes:
+          - { player: Nenass, minute: 80, replaced: Bjørn Helge Riise }
+          - { player: Jørgen Hatlehol, minute: 74, replaced: Jernade Meade }
+    note: >-
+      Dommer Even Myrheim, Emblem. Boksen har 1-1 ved pause, men målrekka har bare Meades mål
+      før pause, så pausestillingen er ikke ført.

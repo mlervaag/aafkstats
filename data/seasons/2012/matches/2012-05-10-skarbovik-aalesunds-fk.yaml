@@ -16,14 +16,56 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 0
+venueId: skarbovik-stadion
 neutralVenue: false
 attendance: 1100
+referee: Trond-Erik Julseth
 events:
   - minute: 58
     type: goal
     team: away
     player: Demar Phillips
-externalReports: []
+lineups:
+  home:
+    formation: 4-5-1
+    starters:
+      - Per-Espen Thorsen
+      - Preben Torvanger
+      - Henrik Synnes
+      - Jimmy Monsen
+      - Jørgen Sørnes
+      - Nicolai Rud
+      - Oddvar Aarsæther
+      - Joakim Melingen
+      - Svein-Arve Alnes
+      - Johan Stormyr
+      - Kenneth Kjevik
+    subs:
+      - Svein-Egil Løseth
+      - Peter Daniel Baade
+      - Jesper Bjerknes
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Ole Christian Rørvik
+      - Edvard Skagestad
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Hugues Wembangomo
+      - Amund Skiri
+      - Jason Morrison
+      - Christian Myklebust
+      - Tremaine Stewart
+      - Lars Fuhre
+      - Sander Post
+    subs:
+      - Fredrik Ulvestad
+      - Demar Phillips
+      - Michael Barrantes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d73f26a55791c740efcbf9e94746a29c?page=28
+    date: 2012-05-11
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/skarbovik-vs-aalesund/1ugcqy#1200395
@@ -48,6 +90,16 @@ providers:
     fields:
       - attendance
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d73f26a55791c740efcbf9e94746a29c?page=28
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-05-11, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2012
     page: "36"

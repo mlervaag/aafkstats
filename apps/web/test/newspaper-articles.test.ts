@@ -127,10 +127,12 @@ describe("Avisartikler i webarkivet", () => {
     // referatene i Sunnmørsposten, den siste også i Sunnmøre Arbeideravis.
     // VG lenket to referater til kamper som hadde en artikkel fra før (Ørn-Horten–AaFK 2001 og
     // AaFK–Hødd 2002). Sju seriekamper fra 1977 og 1978 og cupkampen mot Bergsøy i 1977 kom til
-    // med referatene i Sunnmørsposten. Ni referater til i Sunnmørsposten 1977–1979 ga målscorere;
-    // to av dem, NM-kampen mot Rollon 1977 og Mo–AaFK 1979, var de første artiklene til kampen.
-    expect(articles).toHaveLength(2055);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1566);
+    // med referatene i Sunnmørsposten.
+    // Sunnmørsposten lenket tolv faktabokser til NM-kamper 2012–2018 (sunnmorsposten-nm-2012-2018.yaml).
+    // Ni referater til i Sunnmørsposten 1977–1979 ga målscorere; to av dem, NM-kampen mot Rollon
+    // 1977 og Mo–AaFK 1979, var de første artiklene til kampen.
+    expect(articles).toHaveLength(2067);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1578);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre

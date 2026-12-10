@@ -11,11 +11,12 @@ competition:
 home:
   clubId: floro
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: floroe-stadion
 neutralVenue: false
 attendance: 1100
 referee: Jon Ophuus
@@ -40,7 +41,28 @@ events:
     type: goal
     team: away
     player: Abderrazak Hamdallah
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Lasse Staw
+      - Hugues Wembangomo
+      - Jonatan Tollås
+      - Edvard Skagestad
+      - Andreas Nordvik
+      - Christian Myklebust
+      - Michael Barrantes
+      - Fredrik Ulvestad
+      - Fredrik Carlsen
+      - Leke James
+      - Abderrazak Hamdallah
+    subs:
+      - Daniel Stensøe
+      - Lars Fuhre
+      - Marius Ødegaard
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/96a9f19b63664d0bcd110853ff90899f?page=45
+    date: 2013-05-02
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/floro-vs-aalesund/1c732a#1442801
@@ -64,6 +86,16 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/96a9f19b63664d0bcd110853ff90899f?page=45
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-05-02, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2013
     page: "34"
