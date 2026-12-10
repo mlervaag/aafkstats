@@ -1,0 +1,63 @@
+id: 1961-07-02-aalesunds-fk-brage
+date: 1961-07-02
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1961
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: brage
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ca1dc95a3219448e41dd5d5b31450c24?page=5
+    date: 1961-07-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ca1dc95a3219448e41dd5d5b31450c24?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 3.7.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Brage 2–1 og sier at Brages indre venstre var solospiller «i går». Avisa nevner verken konkurransen eller banen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ca1dc95a3219448e41dd5d5b31450c24?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-07-03, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 15) fører «ÅFK—Brage 2—1» under Tippe-cupen.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+    page: "43"
+    fields:
+      - competition
+      - venueId
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: "Tippecupen på Aksla stadion: ÅFK–Brage 2–1, 2–0 til pause."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

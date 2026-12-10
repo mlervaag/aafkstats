@@ -12,6 +12,10 @@
 # Sommercupen mot Aksla og Herd, og åpningsturneringen på Roald stadion på Vigra 16. juli.
 # «Etter et kvarter» føres som minutt 15 og «5 min. før slutt» som minutt 85.
 #
+# De fire siste er fra juni og juli: privatkampene mot VRF og Rollon, NM 2. runde mot Langevåg
+# og Tippecupen mot Brage. «ÅFK leder etter 5 min.» føres som minutt 5 og «Etter halvtimen» som
+# minutt 30.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1961.yaml
 contract: nb-facsimile-readings@1
@@ -29,6 +33,9 @@ names:
   Finsnes: Arne Finsnes
   Rutgerson: Asbjørn Rutgerson
   Luthentun: Kjell Luthentun
+  # Langevågs Fylling er Magne Fylling, som laguttaket mot Canto do Rio har som gjestespiller
+  # fra Langevåg.
+  Fylling: Magne Fylling
 readings:
   - matchId: 1961-04-28-aalesunds-fk-herd
     issueId: "27612f30d89175790a1c36b10a0ea45e"
@@ -255,3 +262,75 @@ readings:
       Finsnes skjøt et straffespark over etter 5–6 minutter. Brandtzægs mål kom etter et kvarter og
       står som minutt 15, Valldals 5 minutter før slutt som minutt 85. Iversen utliknet like etter
       pause og står uten minutt. Dommeren står bare med etternavn. Ingen tilskuertall eller laguttak.
+  - matchId: 1961-06-08-velledalen-ringen-aalesunds-fk
+    issueId: "7b6d37e97a38e39cb403d196837f9362"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610609_79_130_1
+    issued: 1961-06-09
+    page: 6
+    printed: { home: 1, away: 7 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Finsnes }
+      - { type: goal, team: away, player: Fladmark }
+      - { type: goal, team: away, player: Fladmark }
+      - { type: goal, team: away, player: Iversen }
+      - { type: goal, team: away, player: Bror Johansen }
+    eventsWithheld: >-
+      VRFs mål står uten målscorer, og referatet sier ikke hvem av de sju som utliknet fem minutter
+      før pause.
+    note: >-
+      VRF ledet 1–0 til 5 minutter før pause. Finsnes scoret tre og la opp tre til Fladmark og
+      Iversen. Bror Johansen satte inn det sjuende fra langt hold. Kampen ble spilt på Straumgjerde,
+      som ikke står i arkivet. Ingen dommer, tilskuertall eller laguttak.
+  - matchId: 1961-06-13-aalesunds-fk-rollon
+    issueId: "4671f9e0e5220eca7e86cfba1447520f"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610614_79_134_1
+    issued: 1961-06-14
+    page: 8
+    printed: { home: 3, away: 2 }
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: penalty_goal, team: away, player: Perry Myren }
+    eventsWithheld: Referatet nevner bare Rollons siste mål, Perry Myrens straffe rett før slutt.
+    note: >-
+      Straffen kom etter at Totto Holen ble hektet foran Einar Aas. Dommeren står bare med
+      etternavn og klubb (Aksla). Ingen pause, bane, tilskuertall eller laguttak.
+  - matchId: 1961-06-25-aalesunds-fk-langevag
+    issueId: "e09f52aec2219c7115f1f7f516abdb61"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610626_79_144_1
+    issued: 1961-06-26
+    page: 6
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    referee: Johan Haukeberg
+    events:
+      - { minute: 5, type: goal, team: home, player: Rutgerson }
+      - { minute: 30, type: goal, team: home, player: Finsnes }
+      - { type: penalty_goal, team: away, player: Fylling }
+    note: >-
+      Fyllings straffe kom etter 2–0 og før pause. 2. omgang endte 0–0, og ÅFK spilte med ti mann
+      etter en utvisning uten navn. Dommeren var fra Åndalsnes. Tilskuertallet nådde ikke tusen og
+      er ikke trykt. Ingen laguttak.
+  - matchId: 1961-07-02-aalesunds-fk-brage
+    issueId: "ca1dc95a3219448e41dd5d5b31450c24"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19610703_79_150_1
+    issued: 1961-07-03
+    page: 6
+    printed: { home: 2, away: 1 }
+    attendanceApprox: 1000
+    events:
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: own_goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Brages mål står uten målscorer i referatet.
+    note: >-
+      Iversen scoret etter et godt kvarter på pasning fra Fladmark. Målet til 2–0 var selvmål av en
+      Brage-forsvarer uten navn. ÅFK spilte 2. omgang med ti mann etter at Fladmark ble skadet.
+      Tilskuertallet er trykt som drøyt tusen. Dommeren står bare med etternavn. Ingen laguttak.

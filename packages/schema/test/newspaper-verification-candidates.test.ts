@@ -68,9 +68,9 @@ describe("generator for avisverifisering", () => {
     const generation = generateNewspaperVerificationCases(raw);
     // Tre utkast gjaldt kamper som fikk kamp-ID i kildekoblingen for 1930–1931. Den åpne
     // saken om Os 1–2 fra 1963 er trukket, fordi raden er koblet direkte til kampen. Det samme
-    // gjelder seks rader fra 1962, to av dem åpne.
-    expect(generation.cases).toHaveLength(208);
-    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(18);
+    // gjelder seks rader fra 1962, to av dem åpne, og den åpne saken om Brage 2–1 fra 1961.
+    expect(generation.cases).toHaveLength(207);
+    expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(17);
     expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(190);
     for (const id of [
       "nb-avis-1946-23-e5805ff7ec",
@@ -80,8 +80,8 @@ describe("generator for avisverifisering", () => {
     ]) {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
-    expect(generation.skipped).toHaveLength(86);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(40);
+    expect(generation.skipped).toHaveLength(87);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(41);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });
