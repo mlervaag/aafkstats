@@ -92,9 +92,9 @@ describe("Avisartikler i webarkivet", () => {
     // Sunnmørsposten, og så privatkampene mot Aksla i 1959 og 1960 og mot Langevåg i august 1963.
     // Sunnmørsposten 1965–1966 lenket 18 referater til kampene som sto i arkivet fra før, og
     // cupkampen mot Vålerenga i 1965 fikk sin første artikkel. Privatkampen mot Eid i oktober 1964
-    // kom til med referatet i Sunnmørsposten.
-    expect(articles).toHaveLength(1888);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1505);
+    // kom til med referatet i Sunnmørsposten, og det samme gjorde treningskampen mot Aksla i april 1964.
+    expect(articles).toHaveLength(1889);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1506);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
