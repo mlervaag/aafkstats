@@ -11,11 +11,12 @@ competition:
 home:
   clubId: bergsoy
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 2
+venueId: havila-stadion
 neutralVenue: false
 attendance: 1247
 referee: Even Myrheim
@@ -40,7 +41,28 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås
+      - Oddbjørn Lie
+      - Jo Nymo Matland
+      - Akeem Latifu
+      - Sakari Mattila
+      - Michael Barrantes
+      - Henrik Bjørdal
+      - Leke James
+      - Tor Hogne Aarøy
+    subs:
+      - Thomas Skog Martinussen
+      - Elias Dahlberg
+      - Tremaine Stewart
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d4c9c6bc12431f4e6629ca429d951fb6?page=45
+    date: 2014-04-25
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/bergsoy-vs-aalesund/1c1d2d#1687973
@@ -64,6 +86,16 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4c9c6bc12431f4e6629ca429d951fb6?page=45
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2014-04-25, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2014
     page: "39"

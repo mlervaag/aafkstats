@@ -16,6 +16,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: null
+venueId: havila-stadion
 neutralVenue: false
 attendance: 1029
 referee: Even Myrheim
@@ -32,7 +33,27 @@ events:
     type: goal
     team: home
     player: Rogers
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Tarjei Aase Omenås
+      - Kaj Ramsteijn
+      - Sonni Nattestad
+      - Robert Sandnes
+      - Tobias Aarseth Heggem
+      - Sondre Brunstad Fet
+      - Bjørn Helge Riise
+      - Emil Solnørdal
+      - Jernade Meade
+      - Anders Waagan
+      - Torbjørn Agdestein
+    subs:
+      - Nenass
+      - Jørgen Hatlehol
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ebecf7c15341988b6f2d051d7d18d68e?page=21
+    date: 2018-04-19
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/bergsoy-vs-aalesund/1c1d2d#2746124
@@ -56,6 +77,14 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ebecf7c15341988b6f2d051d7d18d68e?page=21
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2018-04-19, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

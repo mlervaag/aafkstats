@@ -37,7 +37,28 @@ events:
     type: goal
     team: home
     player: Demar Phillips
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Ole Christian Rørvik
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Hugues Wembangomo
+      - Fredrik Ulvestad
+      - Fredrik Carlsen
+      - Lars Fuhre
+      - Michael Barrantes
+      - Tremaine Stewart
+      - Sander Post
+    subs:
+      - Kjell Rune Sellin
+      - Demar Phillips
+      - Jason Morrison
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b9e518f291ab845c3bc13faad13189db?page=29
+    date: 2012-06-21
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-byasen/2qo60s#1205026
@@ -64,6 +85,13 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b9e518f291ab845c3bc13faad13189db?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-06-21, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2012
     page: "36"

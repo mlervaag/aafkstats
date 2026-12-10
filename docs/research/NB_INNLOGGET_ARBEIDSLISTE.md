@@ -1325,6 +1325,22 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 (46 eller 48), `2009-10-04` Sandefjord (43 eller 42), `2009-10-25` Rosenborg (62 eller 63) og
 `2009-11-01` Strømsgodset (18 eller 19). Regelen over gjelder også her.
 
+### NM 2012–2018
+
+Lest 10. desember 2026 (`sunnmorsposten-nm-2012-2018.yaml`): AaFKs lag i tolv NM-kamper fra
+faktaboksene i Sunnmørsposten, og Skarbøviks lag i 2012. Bortelagets boks i 2014, 2015 og
+2017 (Byåsen) gir bare etternavn; de er løst mot laguttakene samme sesong.
+
+- `2015-04-22-stryn-aalesunds-fk`: avisa har Oddbjørn Lie 18 der arkivet har Henrik
+  Bjørdal 15. Arkivets mål er ikke endret.
+- `2012-05-10-skarbovik-aalesunds-fk`: avisa har 1200 tilskuere, arkivet 1100.
+- `2012-05-01-herd-aalesunds-fk`: avisa har Storhallen i Ålesund, arkivet Sparebanken Møre
+  Arena. Banen er ikke endret.
+- `2018-04-18-bergsoy-aalesunds-fk`: boksen har 1-1 ved pause, men målrekka bare Meades mål
+  før pause. Pausen er ikke ført.
+- Uten laguttak i avisa: Bergsøy–AaFK 2019 (boksen har ikke lag). For NM-kampene 2024 og
+  2025 fant søket ingen faktaboks i Sunnmørsposten, og Langevåg–AaFK 2026 er ikke hos NB.
+
 ## Andre funn
 
 - Spillerbørsen har innbytteren «Jan Arild Austnes» i to kamper (`2002-09-15` og `2002-10-06`).

@@ -67,7 +67,25 @@ events:
     type: yellow_card
     team: away
     player: Valmir Berisha
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Pål Vestly Heigre
+      - Adam Örn Arnarson
+      - Kaj Ramsteijn
+      - Oddbjørn Lie
+      - Mikkel Kirkeskov
+      - Edwin Gyasi
+      - Vebjørn Hoff
+      - Daniel Gretarsson
+      - Marlinho
+      - Valmir Berisha
+      - Lars Veldwijk
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/64591af802acfc407f9c91f8860ae4f6?page=19
+    date: 2017-05-26
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-byasen/2qo60s#2494771
@@ -94,6 +112,13 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/64591af802acfc407f9c91f8860ae4f6?page=19
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2017-05-26, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2017
     page: "38"

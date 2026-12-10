@@ -16,4 +16,13 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1958-05-15-hodd-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Arne Finsnes’ mål, det eneste i kampen, sto uten minutt. Sunnmøre Arbeideravis 16. mai 1958,
+      side 2, lest i faksimile, fører det i 28. minutt. Sunnmørsposten samme dag, side 6, gir ikke
+      minuttet, men sier at målet kom omtrent midt i første omgang. Målet føres på nytt med minuttet
+      og ellers uendret.

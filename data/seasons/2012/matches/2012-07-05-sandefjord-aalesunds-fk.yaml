@@ -21,6 +21,8 @@ extraTime:
   away: 0
 venueId: komplett-no-arena
 neutralVenue: false
+attendance: 1512
+referee: Espen Berntsen
 events:
   - minute: 33
     type: goal
@@ -34,11 +36,29 @@ events:
     type: goal
     team: home
     player: Erik Lamøy
-externalReports: []
-sources:
-  - sourceId: sunnmore-fotballkrets-arsrapport-2012
-    page: "36"
-    fields: [competition, home.clubId, away.clubId, home.score, away.score]
+lineups:
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Jason Morrison
+      - Fredrik Carlsen
+      - Tremaine Stewart
+      - Michael Barrantes
+      - Demar Phillips
+      - Sander Post
+    subs:
+      - Fredrik Ulvestad
+      - Christian Myklebust
+      - Amund Skiri
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3d7dedd7df6173f5ffc2b64adce534b5?page=30
+    date: 2012-07-06
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-sandefjord/2e68pk#1235805
@@ -59,6 +79,24 @@ providers:
       - extraTime
       - events
     note: "Kildestatus: AET"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3d7dedd7df6173f5ffc2b64adce534b5?page=30
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-07-06, side 31, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmore-fotballkrets-arsrapport-2012
+    page: "36"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
 confidence: probable
 conflicts: []
 tags: []
