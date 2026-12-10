@@ -1,0 +1,134 @@
+id: 1956-06-10-hodd-aalesunds-fk
+date: 1956-06-10
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1956
+  stage: regular_season
+  round: 1
+home:
+  clubId: hodd
+  score: 5
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Sverre Myklebust
+events:
+  - type: goal
+    team: home
+    player: Inge Seljeseth
+  - type: goal
+    team: home
+    player: Olav K. Saunes
+  - type: goal
+    team: away
+    player: Asbjørn Ystenes
+  - minute: 60
+    type: penalty_goal
+    team: home
+    player: Inge Seljeseth
+  - type: goal
+    team: home
+    player: Olav K. Saunes
+  - type: goal
+    team: home
+    player: Inge Seljeseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cb5ae9a2c09f8c1583bf08820dce4a05?page=1
+    date: 1956-06-11
+  - publisher: Vikebladet
+    url: https://www.nb.no/items/c5d7e15251b87f4782408edf63a76fcd?page=0
+    date: 1956-06-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c5d7e15251b87f4782408edf63a76fcd?page=0
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Vikebladet torsdag 14.6.1956 s. 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Lokalavisa i Ulsteinvik har eget referat og sier at kampen ble spilt «på Høddvoll sundag», 10. juni, og at Hødd vant 5–1 og gikk til 2. runde. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb5ae9a2c09f8c1583bf08820dce4a05?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 11.6.1956 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Hødd gikk til 2. runde i cupmesterskapet med 5–1 over ÅFK, men har ingen dag. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cb5ae9a2c09f8c1583bf08820dce4a05?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-06-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c5d7e15251b87f4782408edf63a76fcd?page=0
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Vikebladet 1956-06-14, side 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1956-3e52
+    page: "82"
+    fields:
+      - status
+      - competition
+    note: Bladet fører NM-kampen i 1. runde som Hødd–AaFK 2–1 i Ulsteinvik. Resultatet er ikke ført herfra, se konfliktene.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Hødd* 1—5» under cupkampene, merket som bortekamp.
+  - sourceId: sunnmore-fotballkrets-arsrapport-1956
+    page: "9"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Kretsens årsrapport for 1956 (s. 9) har Hødd–AaFK 5–1 i NM 1. runde.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: "Vikebladet 14.6.1956 s. 1: Hødd vant 5–1 på Høddvoll."
+      - value: 5
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 11.6.1956 s. 2: Hødd vant 5–1 over ÅFK."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1956 s. 82: Hødd–AaFK 2–1 i Ulsteinvik."
+    resolved: true
+    chosen: 5
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Vikebladet avgjør: Hødds lokalavis har eget referat og er enig med Sunnmørsposten, 1965-bladet og kretsens årsrapport om at Hødd vant 5–1. Medlemsbladet for 1956 har 2–1."
+    locked: false
+tags: []
+aliases: {}
+manual: []

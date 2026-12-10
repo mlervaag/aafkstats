@@ -11,6 +11,11 @@
 # sier «i går» i mandagsutgaven. Den skriver dommeren «Arthur Johannesen». Sunnmørsposten skriver
 # Johannessen. Målrekka føres fra Sunnmørsposten.
 #
+# Seriekampen Hødd–ÅFK 0–1 15.5.1958 står i medlemsbladet for 1965 som 1–1. Avisa har eget
+# referat med «i går», er enig med Sunnmørsposten og medlemsbladet for 1958 og avgjør resultatet.
+# Avisa gir minuttet for målet, som Sunnmørsposten bare legger omtrent midt i 1. omgang. Minuttet
+# står bare her, fordi kommandoen ikke endrer en målrekke som står.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1958.yaml
 contract: nb-facsimile-readings@1
@@ -64,3 +69,18 @@ readings:
       Avisa sier at ÅFK la ned protest fordi Hove ikke var spilleberettiget for Volda. Sluttabellen
       for 1958/59 går bare opp med 2–2. Avisa nevner ikke banen ved navn, bare at Volda spilte
       hjemme.
+  - matchId: 1958-05-15-hodd-aalesunds-fk
+    issueId: "9aa009ced69ed2a8fa41ea6661eb9907"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19580516_35_110_1
+    issued: 1958-05-16
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Høddvoll
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { minute: 28, type: goal, team: away, player: Arne Finsnes }
+    note: >-
+      Pausen er ikke trykt, men det eneste målet kom i 28. minutt, på hodet etter et innlegg fra Jan
+      Larsen. Ingen laguttak, og avisa sier bare at det var mye folk.
