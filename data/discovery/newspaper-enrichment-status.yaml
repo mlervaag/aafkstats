@@ -19,44 +19,44 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2218
-  withSmpMention: 1330
-  matchReports: 1231
-  postMatchEvidence: 1240
-  canonicalLinked: 1260
-  ocrCorrelated: 1246
-  facsimileReviewed: 1091
+  canonicalMatchesInScope: 2221
+  withSmpMention: 1333
+  matchReports: 1234
+  postMatchEvidence: 1243
+  canonicalLinked: 1263
+  ocrCorrelated: 1249
+  facsimileReviewed: 1094
   noOcrCandidate: 85
   notFound: 0
   pending: 871
   residualQueue: 1001
-  enrichmentComplete: 1217
+  enrichmentComplete: 1220
   residualNoOcrCandidate: 85
   residualConflictCandidate: 14
   residualPreviewOnly: 17
   residualFixtureOnly: 0
   residualWeakCandidate: 12
   lineups: 1216
-  goalscorers: 1685
-  arenas: 1657
+  goalscorers: 1686
+  arenas: 1660
   attendances: 1307
-  referees: 1609
-  halfTimeScores: 1930
+  referees: 1612
+  halfTimeScores: 1933
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12228
   newGoalscorers: 0
-  newEvents: 3122
+  newEvents: 3127
   newArenas: 637
   newAttendances: 502
-  newReferees: 762
-  newHalfTimeScores: 770
+  newReferees: 765
+  newHalfTimeScores: 773
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2015
-  ocrCandidates: 1975
-  visuallyReviewedPages: 1092
+  searchedIssues: 2018
+  ocrCandidates: 1978
+  visuallyReviewedPages: 1095
   averageCandidatesPerReviewedMatch: 1.47
 seasons:
   "1915":
@@ -1540,45 +1540,45 @@ seasons:
     visuallyReviewedPages: 5
     averageCandidatesPerReviewedMatch: 1.38
   "1958":
-    canonicalMatchesInScope: 16
-    withSmpMention: 11
-    matchReports: 11
-    postMatchEvidence: 11
-    canonicalLinked: 11
-    ocrCorrelated: 11
-    facsimileReviewed: 10
+    canonicalMatchesInScope: 19
+    withSmpMention: 14
+    matchReports: 14
+    postMatchEvidence: 14
+    canonicalLinked: 14
+    ocrCorrelated: 14
+    facsimileReviewed: 13
     noOcrCandidate: 0
     notFound: 0
     pending: 5
     residualQueue: 5
-    enrichmentComplete: 11
+    enrichmentComplete: 14
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 6
-    arenas: 13
+    goalscorers: 7
+    arenas: 16
     attendances: 1
-    referees: 8
-    halfTimeScores: 9
+    referees: 11
+    halfTimeScores: 12
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 16
+    newEvents: 21
     newArenas: 0
     newAttendances: 1
-    newReferees: 8
-    newHalfTimeScores: 8
+    newReferees: 11
+    newHalfTimeScores: 11
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 13
-    ocrCandidates: 13
-    visuallyReviewedPages: 10
-    averageCandidatesPerReviewedMatch: 1.18
+    searchedIssues: 16
+    ocrCandidates: 16
+    visuallyReviewedPages: 13
+    averageCandidatesPerReviewedMatch: 1.14
   "1959":
     canonicalMatchesInScope: 27
     withSmpMention: 18
@@ -16564,6 +16564,160 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1958-07-04-aalesunds-fk-herd
+    date: 1958-07-04
+    season: 1958
+    opponent: Herd
+    opponentClubId: herd
+    competition: sommercupen
+    homeAway: home
+    score: 5-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: b39ca17599a32f4eb1b2c65a00bf2ddd
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580705_76_152_1
+      url: https://www.nb.no/items/b39ca17599a32f4eb1b2c65a00bf2ddd?page=7
+      issued: 1958-07-05
+      page: "8"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1958-07-05, side 8, bekrefter Aalesunds FK–Herd 5–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1958-07-10-aalesunds-fk-aksla
+    date: 1958-07-10
+    season: 1958
+    opponent: Aksla
+    opponentClubId: aksla
+    competition: sommercupen
+    homeAway: home
+    score: 4-2
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 7760eb8fd9925e9366cbbdb89f12aeca
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580711_76_157_1
+      url: https://www.nb.no/items/7760eb8fd9925e9366cbbdb89f12aeca?page=6
+      issued: 1958-07-11
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1958-07-11, side 7, bekrefter Aalesunds FK–Aksla 4–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1958-07-15-aalesunds-fk-langevag
+    date: 1958-07-15
+    season: 1958
+    opponent: Langevåg
+    opponentClubId: langevag
+    competition: sommercupen
+    homeAway: home
+    score: 2-3
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 9f978e926b62435001dc184ac3dfb192
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580716_76_161_1
+      url: https://www.nb.no/items/9f978e926b62435001dc184ac3dfb192?page=6
+      issued: 1958-07-16
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
+        - externalReports
+      newPlayers: 0
+      newEvents: 5
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1958-07-16, side 7, bekrefter Aalesunds FK–Langevåg 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-08-03-aalesunds-fk-hodd
     date: 1958-08-03
     season: 1958
