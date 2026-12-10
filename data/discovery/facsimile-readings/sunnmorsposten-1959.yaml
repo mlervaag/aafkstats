@@ -1,0 +1,38 @@
+# Lesinger fra faksimilen av Sunnmørsposten, sesongen 1959.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Referatene fra 1959 har ingen faktaboks. Resultat, målscorere og dommer står i løpende tekst,
+# uten minutter. Referatene gir ikke laguttak.
+#
+# Kampen er privatkampen ÅFK–Aksla 3–0 på Aksla stadion torsdag 25.6.1959,
+# som medlemsbladene fører uten dato.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1959.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1959-06-25-aalesunds-fk-aksla
+    issueId: "0f394cb7437e5f23ee03ff9d96d16fb5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19590626_77_145_1
+    issued: 1959-06-26
+    page: 4
+    printed: { home: 3, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    venue: Aksla stadion
+    referee: Reidar Borch Walderhaug
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Kjell Iversen }
+    note: >-
+      Arne Finsnes scoret begge målene i første omgang, og Kjell Iversen det tredje etter pause.
+      Referatet gir ingen minutter, laguttak eller tilskuertall.
