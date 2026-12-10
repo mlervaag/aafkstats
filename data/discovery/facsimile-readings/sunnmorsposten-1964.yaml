@@ -19,6 +19,10 @@
 # Så kommer treningskampen ÅFK–Aksla 5–2 tirsdag 28.4.1964 på Aksla stadion, som medlemsbladet
 # for 1965 også fører uten dato.
 #
+# Så kommer to privatkamper mot Langevåg som medlemsbladet for 1965 fører uten dato: 4–0 i
+# Langevåg onsdag 24.6.1964 og 1–4 på Aksla mandag 3.8.1964. Bladet fører den siste som
+# ÅFK-seier 4–1 borte. Sunnmøre Arbeideravis har eget referat med 1–4, som denne avisa.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1964.yaml
 contract: nb-facsimile-readings@1
@@ -490,4 +494,41 @@ readings:
     note: >-
       Magnussen ga Aksla 1–0 i 1. omgang, og det sto 1–1 til pause. ÅFK kom foran 4–1 i 2. omgang
       før Magnussen reduserte, og Jansen scoret sekunder etter. Ingen minutter, dommer, laguttak
+      eller tilskuertall.
+  - matchId: 1964-06-24-langevag-aalesunds-fk
+    issueId: "314248450eaeee4a53054baa3cf42534"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640625_82_145_1
+    issued: 1964-06-25
+    page: 6
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    referee: Bjarne Hoff
+    events:
+      - { type: goal, team: away, player: Gunnar Stakkeng }
+      - { type: goal, team: away, player: Svein Rødland }
+      - { type: goal, team: away, player: John Johnsen }
+      - { type: goal, team: away, player: Arne Finsnes }
+    note: >-
+      Stakkeng og Rødland scoret før pause, John Johnsen og Finsnes etter. Referatet skriver «Gunnar
+      Stakkeng» og «Svein Rødland» i omtalen av spillerne. Banen i Langevåg er ikke navngitt. Ingen
+      minutter, laguttak eller tilskuertall.
+  - matchId: 1964-08-03-aalesunds-fk-langevag
+    issueId: "331d1c13e5db86ebc2305594c5de48b8"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640804_82_179_1
+    issued: 1964-08-04
+    page: 3
+    printed: { home: 1, away: 4 }
+    halfTime: { home: 0, away: 2 }
+    venue: Aksla
+    referee: Kjell Berentzen
+    refereeClub: ÅFK
+    events:
+      - { type: goal, team: away, player: Røssevold }
+      - { type: penalty_goal, team: away, player: Maaseide }
+      - { type: goal, team: away, player: Rudi }
+      - { type: goal, team: away, player: Ramnefjell }
+      - { type: penalty_goal, team: home, player: Bror Johansen }
+    note: >-
+      Røssevolds 0–1 kom på frispark, og Bror Johansens straffe kom like før slutt. Medlemsbladet
+      1965 fører kampen som ÅFK-seier 4–1 borte, se konfliktene i kampfila. Ingen minutter, laguttak
       eller tilskuertall.
