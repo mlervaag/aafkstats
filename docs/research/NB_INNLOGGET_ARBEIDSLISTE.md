@@ -18,6 +18,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1973 | Sunnmørsposten | 9 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Se avvikene under 1973 |
 | 1974 | Sunnmørsposten | 13 av 13 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1974 |
 | 1975 | Sunnmørsposten | 11 av 16 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Tre datoer er ikke avklart. Se avvikene under 1975 |
+| 1976 | Sunnmørsposten | 11 av 11 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Én konflikt om målscorer og én dato. Se avvikene under 1976 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -454,6 +455,32 @@ Bjørn Hatlø ga ÅFK seieren mot Træff i cupen etter 20 minutter. Disse avvike
   i lesefila.
 - Gule kort uten minutt er ikke ført: Bjørn Hatlø mot Bryne i april og Kallen Johannessens tredje
   mot Varegg i september.
+
+### 1976
+
+Elleve kamper som manglet felt og ikke er lest i dateringsfila, står i
+`sunnmorsposten-1976-felt.yaml`. Åtte av dem fikk målrekka herfra, de fleste fra referatet og ikke
+fra en faktaboks. Der avisa teller fra starten av 2. omgang, er minuttet regnet om, og det trykte
+står i lesingen. Disse avvikene står åpne:
+
+- `1976-06-13-aalesunds-fk-sarpsborg`: avisa sier «På Aksla stadion lørdag», altså 12. juni.
+  Arkivet har søndag 13. juni fra terminlisten. Datoen er ikke endret. Avisa navngir heller ikke
+  den som tok Sarpsborgs straffespark, så målrekka er holdt tilbake.
+- `1976-10-23-nessegutten-aalesunds-fk`: avisa gir det første målet til Geir Eidskrem etter 24
+  minutter og sier at ballen var over streken før Steinar Nedregård traff den. Arkivet har
+  Nedregård i 21. minutt fra Tidens Krav. Avisa skriver Asle Sundal, der arkivet har Atle Sundal.
+  Målene står, og avviket må avgjøres av en tredje avis, helst Trønder-Avisa.
+- `1976-05-16-aalesunds-fk-moss`: Sunnmørspostens faktaboks har minuttene 24, 52, 61 og på
+  overtid. Moss Dagblad har 20, 52, 65 og 89 og navngir ikke ÅFKs målscorer. Arkivet fikk
+  Sunnmørspostens målrekke.
+- `1976-06-27-aalesunds-fk-larvik-turn`: Christian Thaulows mål har ikke minutt.
+- `1976-07-25-folldal-aalesunds-fk`: dommeren er trykt Bjørn Aas, Brage. Mot Larvik Turn sto
+  Thorbjørn Aas, Brage. Banen er ikke navngitt.
+- Nessegutten borte ble spilt på Levangernesset, og banen er ikke ført.
+- Tilskuertallet er omtrentlig mot Sarpsborg, Larvik Turn, Folldal hjemme og Os og står bare i
+  lesefila. Mot Stavanger står «ca. 1000 (750 betalende)», og 750 er ført. Varegg borte, Fram og
+  Nessegutten har ikke tilskuertall.
+- Kort uten minutt er ikke ført, heller ikke utvisningen av Vareggs Terje Rolland.
 
 ### 1980
 
@@ -1362,7 +1389,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1975 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1976 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i

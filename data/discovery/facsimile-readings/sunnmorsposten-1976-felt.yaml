@@ -1,0 +1,224 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1976.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller tomme felt i elleve kamper som allerede står i arkivet, og som ikke er lest
+# i dateringsfila sunnmorsposten-1976.yaml.
+#
+# Der målene sto i arkivet fra før, står de her uten navn og holdes tilbake. Der avisa ikke gir
+# minuttet for et mål, står målet uten minutt, i den rekkefølgen referatet gir. Der avisa teller
+# minuttene fra starten av 2. omgang, er minuttet regnet om og det trykte står ved siden av.
+# Omtrentlige tilskuertall («ca.», «rundt») står bare i lesingen.
+#
+# Hjemmekampen mot Sarpsborg står i arkivet som søndag 13. juni, men referatet sier at den ble
+# spilt lørdag. Datoen er ikke endret her.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1976-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1976-05-16-aalesunds-fk-moss
+    issueId: "2b96e574eac423912ead2626f24039bf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760518_94_112_1
+    issued: 1976-05-18
+    page: 7
+    printed: { home: 1, away: 3 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 900
+    referee: Karl Gundersen
+    refereeClub: Dale
+    events:
+      - { minute: 24, type: goal, team: home, player: Hans Akslen }
+      - { minute: 52, type: goal, team: away, player: Ole Johnny Henriksen }
+      - { minute: 61, type: goal, team: away, player: Ole Johnny Henriksen }
+      - { minute: 90, printedMinute: "på overtid", type: goal, team: away, player: Geir Henæs }
+    note: >-
+      Faktaboks. Moss Dagblad (moss-dagblad-1976-1995.yaml) har minuttene 20, 52, 65 og 89 og
+      navngir ikke ÅFKs målscorer. Gule kort uten minutt: Bjørn Strøm, Moss, og Torgeir Skauvik, ÅFK.
+  - matchId: 1976-05-30-aalesunds-fk-hodd
+    issueId: "215fc85ea29191350b3e3dbad6a1d2eb"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760531_94_122_1
+    issued: 1976-05-31
+    page: 7
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendance: 1600
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 58, type: goal, team: home, player: Torgeir Skauvik }
+      - { minute: 63, type: goal, team: home, player: Helge Nøstdahl }
+      - { minute: 86, type: goal, team: away, player: Kjetil Hasund }
+    note: >-
+      Faktaboks. Tilskuertallet står som «1600 betalende». Navnet er trykt Nøstdahl.
+  - matchId: 1976-06-13-aalesunds-fk-sarpsborg
+    issueId: "4168abf2efb85c783876940384be99fd"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760614_94_133_1
+    issued: 1976-06-14
+    page: 7
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1200
+    referee: Ole Venås
+    events:
+      - { type: penalty_goal, team: away }
+      - { type: goal, team: home, player: Helge Nøstdahl }
+      - { type: goal, team: home, player: Svein Slinning }
+      - { minute: 88, printedMinute: "2 min. før slutt", type: goal, team: away, player: Knut Spydevold }
+    eventsWithheld: >-
+      Avisa navngir ikke den som tok Sarpsborgs straffespark etter en snau halvtime. Nøstdahl
+      utliknet fem minutter senere, og Slinning ga ÅFK ledelsen et kvarter før slutt.
+    note: >-
+      Ingen faktaboks. Avisa sier at kampen ble spilt lørdag, altså 12. juni. Begge målene i 1.
+      omgang kom før pause. «Rundt 1200 tilskuere».
+  - matchId: 1976-06-27-aalesunds-fk-larvik-turn
+    issueId: "ee0129c832067e4d46ca2563b49b4c20"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760628_94_145_1
+    issued: 1976-06-28
+    page: 7
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 500
+    referee: Thorbjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 49, printedMinute: "2. omgang var bare fire min. gammel", type: goal, team: away, player: Arne Pedersen }
+      - { type: goal, team: away, player: Christian Thaulow }
+    note: >-
+      Ingen faktaboks. Referatet fortsetter på s. 9. Pedersen scoret direkte på et indirekte
+      frispark, og dommeren godkjente målet. Thaulows mål har ikke minutt. Rolf Tanum fikk gult
+      kort, uten minutt.
+  - matchId: 1976-07-25-folldal-aalesunds-fk
+    issueId: "e6f17e09ddbc2f2c3983b7367528dd47"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760726_94_169_1
+    issued: 1976-07-26
+    page: 6
+    printed: { home: 3, away: 3 }
+    halfTime: { home: 2, away: 1 }
+    attendance: 732
+    referee: Bjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 6, type: goal, team: away, player: Hans Akslen }
+      - { minute: 19, type: goal, team: home, player: Vidar Nyheim }
+      - { minute: 30, type: goal, team: home, player: Harald Holden }
+      - { minute: 71, type: goal, team: away, player: Hans Akslen }
+      - { minute: 113, type: goal, team: away, player: Steinar Nedregaard }
+      - { minute: 117, type: goal, team: home, player: Rolf Einar Dahlen }
+    note: >-
+      Faktaboks. 3–3 etter ekstraomganger. Banen er ikke navngitt, bare «I Folldal». Dommeren er
+      trykt Bjørn Aas, Brage; mot Larvik Turn i juni sto Thorbjørn Aas, Brage. Gult kort til
+      Torgeir Skauvik, uten minutt.
+  - matchId: 1976-07-29-aalesunds-fk-folldal
+    issueId: "a780635f4e111c01794f9ccabed36ddf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760730_94_173_1
+    issued: 1976-07-30
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 300
+    referee: Einar Halle
+    refereeClub: Rival
+    events:
+      - { minute: 35, printedMinute: "et kvarter seinere (enn sjansen etter 20 min.)", type: goal, team: home, player: Svein Slinning }
+    note: >-
+      Ingen faktaboks. Omkamp i 3. runde, spilt dagen før utgaven. «Ca. 300 tilskuere». Målet kom
+      før pause.
+  - matchId: 1976-08-02-varegg-fotball-men-aalesunds-fk
+    issueId: "58d5a01c53a2a843d95f5e3885ce3469"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760803_94_176_1
+    issued: 1976-08-03
+    page: 6
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Krohnsminde
+    referee: Trygve Ringen
+    refereeClub: Vard
+    events:
+      - { minute: 35, printedMinute: "35 min.", type: goal, team: away, player: Bjørn Andersen }
+      - { minute: 46, printedMinute: "etter ett minutts spill (2. omgang)", type: goal, team: home, player: Rolf Andersen }
+    note: >-
+      Ingen faktaboks. Mandagskamp. Avisa gir ikke tilskuertall, bare «en håndfull mennesker».
+      Vareggs midtstopper Terje Rolland ble utvist de siste sju minuttene, uten minutt.
+  - matchId: 1976-08-08-aalesunds-fk-stavanger-if
+    issueId: "61f826c64730e751920ef282f34f20a3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760809_94_181_1
+    issued: 1976-08-09
+    page: 7
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendance: 750
+    referee: Trygve Storjord
+    refereeClub: Steinkjer
+    events:
+      - { minute: 30, printedMinute: "etter halvtimen", type: goal, team: home, player: Olav Grønningsæter }
+      - { minute: 50, printedMinute: "bare 5 min. (2. omgang)", type: goal, team: away, player: Charles Dickenson }
+    note: >-
+      Ingen faktaboks. Referatet fortsetter på s. 8. Avisa skriver «ca. 1000 (750 betalende)».
+      Navnet står både som Dickenson og Dickinson. Gule kort til Skauvik og Rolf Bjørnsen mot
+      slutten, uten minutt.
+  - matchId: 1976-08-29-aalesunds-fk-fram-larvik
+    issueId: "95689646ed6080866b720190a76b7ab7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760830_94_199_1
+    issued: 1976-08-30
+    page: 7
+    printed: { home: 0, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Rune Titlestad
+    refereeClub: Florø
+    events: []
+    note: >-
+      Ingen faktaboks. Avisa gir ikke tilskuertall. Jan Sommerfelt fikk kampens eneste gule kort,
+      uten minutt.
+  - matchId: 1976-09-26-aalesunds-fk-os
+    issueId: "8c66601d3a672a0d6caba503e4cda6ce"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760927_94_223_1
+    issued: 1976-09-27
+    page: 7
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 800
+    referee: Odd Løseth
+    refereeClub: Malvik
+    events:
+      - { minute: 19, printedMinute: "Tid: 19 min.", type: goal, team: home, player: Bjørn Hatlø }
+      - { minute: 55, printedMinute: "etter 10 min (2. omgang)", type: goal, team: away, player: Svein Gunnar Rein }
+      - { minute: 71, printedMinute: "etter 26 min. (2. omgang)", type: goal, team: home, player: Svein Slinning }
+      - { minute: 84, printedMinute: "Seks min. før slutt", type: goal, team: home, player: Olav Grønningsæter }
+    note: >-
+      Ingen faktaboks. Forsiden sier at kampen ble spilt på Aksla dagen før. «De ca. 800
+      tilskuerne». Svein G. Rein fikk gult kort, uten minutt.
+  - matchId: 1976-10-23-nessegutten-aalesunds-fk
+    issueId: "70384e0568e495fbe490f2ad2ac6b2a7"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19761025_94_247_1
+    issued: 1976-10-25
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før, fra Tidens Krav. Avisa gir det første målet til Geir Eidskrem
+      etter 24 minutter, der arkivet har Steinar Nedregård i 21., og skriver Asle Sundal der
+      arkivet har Atle Sundal.
+    note: >-
+      Ingen faktaboks. Spilt på Levangernesset lørdag. Referatet gir verken dommer eller
+      tilskuertall. Avisa sier at ballen var over streken før Nedregård traff den.

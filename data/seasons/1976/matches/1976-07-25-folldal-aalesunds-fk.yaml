@@ -10,17 +10,42 @@ competition:
 home:
   clubId: folldal
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 extraTime:
   home: 0
   away: 0
 neutralVenue: false
 attendance: 732
-events: []
+referee: Bjørn Aas
+events:
+  - minute: 6
+    type: goal
+    team: away
+    player: Hans Akslen
+  - minute: 19
+    type: goal
+    team: home
+    player: Vidar Nyheim
+  - minute: 30
+    type: goal
+    team: home
+    player: Harald Holden
+  - minute: 71
+    type: goal
+    team: away
+    player: Hans Akslen
+  - minute: 113
+    type: goal
+    team: away
+    player: Steinar Nedregaard
+  - minute: 117
+    type: goal
+    team: home
+    player: Rolf Einar Dahlen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e6f17e09ddbc2f2c3983b7367528dd47?page=5
@@ -54,6 +79,15 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Tidens Krav 1976-07-26, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e6f17e09ddbc2f2c3983b7367528dd47?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-07-26, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1976
     page: "12"
