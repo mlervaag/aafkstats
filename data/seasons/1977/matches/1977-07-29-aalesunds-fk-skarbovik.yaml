@@ -8,29 +8,44 @@ competition:
   stage: regular_season
 home:
   clubId: aalesunds-fk
-  score: 1
-  halfTimeScore: null
+  score: 0
+  halfTimeScore: 0
 away:
   clubId: skarbovik
-  score: 2
-  halfTimeScore: null
+  score: 1
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Robert Iversen
+events:
+  - minute: 66
+    type: goal
+    team: away
+    player: Steinar Larsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/75651e9433166714a59915e86fc4ea16?page=5
     date: 1977-08-01
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1d397b37bfa5e9bf738dd3ca146cc479?page=5
+    date: 1977-07-30
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/75651e9433166714a59915e86fc4ea16?page=5
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1d397b37bfa5e9bf738dd3ca146cc479?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-07-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1977-f5fc
     page: "10"
@@ -46,9 +61,14 @@ sources:
       - status
       - home.score
       - away.score
-    note: Sesongoversiktens seriekamper (s. 11) fører kampen mot Skarbøvik hjemme med 1–2 sett fra AaFK.
+    note: Sesongoversikten (s. 11) fører høstkampen mot Skarbøvik hjemme med 0–1 sett fra AaFK. Sunnmørsposten 30.7.1977 s. 6 har samme resultat.
   - sourceId: sunnmorsposten-19770801-75651e9433166714a59915e86fc4ea16
     page: "6"
     fields:
       - externalReports
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

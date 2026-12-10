@@ -14,10 +14,22 @@ away:
   clubId: andalsnes
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: kramyra-stadion
+neutralVenue: false
 referee: Harald Fahle
-events: []
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Jens Skarbø
+  - minute: 15
+    type: penalty_goal
+    team: home
+    player: Harald Thorsen
+  - minute: 62
+    type: penalty_goal
+    team: away
+    player: Asbjørn Mjelva
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/7c2492b59ddfe75306f9ba2ca8e7f83b?page=6
@@ -38,9 +50,15 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 31.8.1981 s. 7 av en assistent 8. desember 2026. Referatet sier at Åndalsnes tapte 2–1 for Aalesund på Kråmyra «lørdag», 29. august. Aalesund ledet 2–0 etter et kvarter, og Åndalsnes reduserte på straffespark 17 minutter ut i andre omgang, så det sto 2–0 ved pause. Dommer var Harald Fahle, Nordlandet. Tilskuertallet er ikke oppgitt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c2492b59ddfe75306f9ba2ca8e7f83b?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1981-08-31, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

@@ -134,8 +134,8 @@ describe("Avisartikler i webarkivet", () => {
     // og ni faktabokser og spillerbørser til kamper 2010–2011 (sunnmorsposten-2010-2011.yaml).
     // Ni referater til i Sunnmørsposten 1977–1979 ga målscorere; to av dem, NM-kampen mot Rollon
     // 1977 og Mo–AaFK 1979, var de første artiklene til kampen.
-    expect(articles).toHaveLength(2077);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1587);
+    expect(articles).toHaveLength(2082);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1589);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
