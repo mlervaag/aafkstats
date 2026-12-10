@@ -9630,6 +9630,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1958-07-16, side 7, bekrefter Aalesunds FK–Langevåg 2–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1958-07-27-volda-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 6b4a2800446c1569eb56d7e817fb3ca5
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580728_76_171_1
+        url: https://www.nb.no/items/6b4a2800446c1569eb56d7e817fb3ca5?page=1
+        issued: 1958-07-28
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 6b4a2800446c1569eb56d7e817fb3ca5
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580728_76_171_1
+    url: https://www.nb.no/items/6b4a2800446c1569eb56d7e817fb3ca5?page=1
+    issued: 1958-07-28
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1958-07-28, side 2, bekrefter Volda–Aalesunds FK 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-08-03-aalesunds-fk-hodd
     status: ocr_correlated
     reviewMethod: facsimile
