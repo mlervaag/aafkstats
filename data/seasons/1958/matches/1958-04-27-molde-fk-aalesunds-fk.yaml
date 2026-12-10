@@ -1,0 +1,59 @@
+id: 1958-04-27-molde-fk-aalesunds-fk
+date: 1958-04-27
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1958
+  stage: friendly
+home:
+  clubId: molde-fk
+  score: 4
+  halfTimeScore: 4
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+venueId: rivalbanen
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bb598b9b2fea16c2b19fe4fc6d397e69?page=1
+    date: 1958-04-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bb598b9b2fea16c2b19fe4fc6d397e69?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 28.4.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «privatkampen mellom Molde og ÅFK på Rivalbanen i Molde i går», søndag 27. april, og Molde vant 4–3. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bb598b9b2fea16c2b19fe4fc6d397e69?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-04-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Molde* 3—4» blant privatkampene, med stjerne for bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

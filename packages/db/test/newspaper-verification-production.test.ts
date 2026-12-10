@@ -30,10 +30,11 @@ describe("produksjonskøen for avisverifisering", () => {
     // Den åpne saken om Rollon 2–0 i årsrapporten 1958 er også trukket: raden er semifinalen i vårcupen.
     // Det samme gjelder de åpne sakene om Ørsta 1952 og Rollon 1953: radene er koblet til kampene
     // som Sunnmørsposten daterer. Utkastet om Herd 5–4 i medlemsbladet 1958 er trukket, fordi raden
-    // er koblet til kampen 4. juli.
-    expect(newspaperCases).toHaveLength(201);
+    // er koblet til kampen 4. juli. Det samme gjelder utkastet om Måløy 4–1 i 1965-bladet, som er
+    // koblet til kampen 14. juni 1958.
+    expect(newspaperCases).toHaveLength(200);
     expect(newspaperCases.filter((item) => item.status === "open")).toHaveLength(13);
-    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(188);
+    expect(newspaperCases.filter((item) => item.status === "draft")).toHaveLength(187);
     expect(new Set(archive.verificationCases.map((item) => item.id)).size).toBe(archive.verificationCases.length);
     expect(new Set(archive.verificationCases.map((item) => `${item.target.type}|${item.target.id}|${item.target.field}`)).size)
       .toBe(archive.verificationCases.length);
@@ -61,9 +62,9 @@ describe("produksjonskøen for avisverifisering", () => {
       const newspaperRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL");
       const publicRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE newspaper IS NOT NULL AND status = 'open'");
       const researchRows = all<{ status: string }>(db, "SELECT status FROM verification_cases WHERE research_task IS NOT NULL");
-      expect(newspaperRows).toHaveLength(201);
+      expect(newspaperRows).toHaveLength(200);
       expect(publicRows).toHaveLength(13);
-      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(188);
+      expect(newspaperRows.filter((item) => item.status === "draft")).toHaveLength(187);
       expect(researchRows).toHaveLength(6);
     } finally {
       db.close();
