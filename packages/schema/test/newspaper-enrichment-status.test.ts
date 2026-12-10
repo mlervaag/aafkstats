@@ -436,16 +436,18 @@ describe("newspaper enrichment status", () => {
     // og 1960 som Tidens Krav daterte etterpå, de åtte som Sunnmørsposten daterte etter dem, og de ti
     // privat- og turneringskampene fra 1959, de elleve cupkampene fra 1960 og de fire privatkampene
     // fra 1960 som Sunnmørsposten daterte deretter, står i kø; de hører ikke til låsen. Det gjør heller
-    // ikke privatkampen mot Mjøndalen 1962, som Sunnmørsposten daterer uten referat.
+    // ikke privatkampen mot Mjøndalen 1962, som Sunnmørsposten daterer uten referat. To av
+    // seriekampene, mot Skarbøvik 19.5.1960 og Framtid 2.10.1960, er senere lest i lesefilene og
+    // står der i stedet.
     const datertSenere = new Set([
       "1959-08-02-kfk-aalesunds-fk", "1959-08-11-aalesunds-fk-langevag", "1959-08-16-clausenengen-aalesunds-fk",
       "1959-08-23-aalesunds-fk-molde-fk", "1959-08-30-aalesunds-fk-braatt", "1959-09-27-aalesunds-fk-kfk",
-      "1959-10-04-langevag-aalesunds-fk", "1960-05-19-aalesunds-fk-skarbovik", "1960-05-29-aalesunds-fk-clausenengen",
+      "1959-10-04-langevag-aalesunds-fk", "1960-05-29-aalesunds-fk-clausenengen",
       "1960-07-31-framtid-aalesunds-fk", "1960-08-06-aalesunds-fk-molde-fk", "1960-09-11-braatt-aalesunds-fk",
       "1960-10-09-molde-fk-aalesunds-fk", "1960-10-16-aalesunds-fk-hodd",
       "1959-06-14-kvik-trondheim-aalesunds-fk", "1959-09-06-hodd-aalesunds-fk", "1959-09-20-skarbovik-aalesunds-fk",
       "1960-06-03-herd-aalesunds-fk", "1960-08-12-herd-aalesunds-fk", "1960-08-21-aalesunds-fk-kfk",
-      "1960-09-04-langevag-aalesunds-fk", "1960-10-02-aalesunds-fk-framtid",
+      "1960-09-04-langevag-aalesunds-fk",
       "1959-04-05-spjelkavik-aalesunds-fk", "1959-04-09-skarbovik-aalesunds-fk", "1959-04-13-aalesunds-fk-aksla",
       "1959-04-16-aalesunds-fk-langevag", "1959-04-26-aalesunds-fk-hodd", "1959-05-18-aalesunds-fk-skarbovik",
       "1959-06-07-orsta-aalesunds-fk", "1959-07-03-aalesunds-fk-spjelkavik", "1959-07-15-aalesunds-fk-skarbovik",
@@ -541,10 +543,13 @@ describe("newspaper enrichment status", () => {
       // Og privatkampen mot Aksla 23. mai 1957, og vårcupkampen mot Guard 9. april 1957.
       "1957-05-23-aalesunds-fk-aksla",
       "1957-04-09-aalesunds-fk-guard",
+      // Og seriekampene mot Skarbøvik 19. mai og Framtid 2. oktober 1960, der 1965-bladet fører
+      // motstanderen som Spjelkavik og resultatet som 5–0, og Sunnmøre Arbeideravis avgjorde.
+      "1960-05-19-aalesunds-fk-skarbovik", "1960-10-02-aalesunds-fk-framtid",
     ]);
     const inRange = status.entries.filter((entry) => entry.season >= 1915 && entry.season <= 1962);
     expect(inRange.filter((entry) => datertSenere.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(48).fill("pending"));
+      .toEqual(Array(46).fill("pending"));
     expect(inRange.filter((entry) => lestILesefil.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(lestILesefil.size).fill("complete"));
     // Sunnmørsposten 1948–1954, lest med innlogget tilgang, ga 30 av kampene som Tidens Krav
