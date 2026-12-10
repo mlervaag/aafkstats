@@ -88,7 +88,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // Det samme er 1965-bladets rader for åtte kamper fra 1955 og privatkampen mot Aksla 1957,
     // og for åtte kamper fra 1956 og privatkampen mot Stranda 1957. Raden for Sommercup-kampen mot
     // Langevåg i juli 1956 er koblet etter at Sunnmøre Arbeideravis avgjorde resultatet.
-    // Raden for Volda-kampen i september 1958 er koblet etter at samme avis ga dagen.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(31);
+    // Raden for Volda-kampen i september 1958 er koblet etter at samme avis ga dagen, og raden for
+    // finalen i Sykkylven i juli 1956 etter at Sykkylvsbladet ga dagen.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(30);
   }, 120_000);
 });

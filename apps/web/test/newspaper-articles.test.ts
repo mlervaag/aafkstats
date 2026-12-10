@@ -107,10 +107,12 @@ describe("Avisartikler i webarkivet", () => {
     // Sommercup-kampen mot Langevåg i juli 1956 kom til med referatene i de to samme avisene.
     // Det samme gjorde treningskampen mot Rollon i april 1956 og seriekampen borte mot Volda i
     // september 1958.
+    // Finalen i Sykkylvens jubileumsturnering i juli 1956 kom til med referatene i Sunnmørsposten
+    // og Sykkylvsbladet, og semifinalen dagen før fikk referatet i Sykkylvsbladet.
     // Sunnmørsposten 1976 lenket åtte, og fem kamper fikk sin første: Larvik Turn, Stavanger,
     // Fram og Os hjemme og Varegg borte.
-    expect(articles).toHaveLength(1979);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1538);
+    expect(articles).toHaveLength(1982);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1539);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
@@ -123,7 +125,8 @@ describe("Avisartikler i webarkivet", () => {
     // Adresseavisen og lokalavisene på de to linjene etter Romsdals Budstikke har laguttakene fra
     // 1994 og 2000–2004. Haugesunds Avis, Varden og Sarpen har også referater fra 1975 og 1976,
     // der Sunnmørsposten mangler dagen eller lar to spillere dele et mål. Fjordabladet er Eids
-    // lokalavis og har referatet fra privatkampen Eid–ÅFK i juni 1961.
+    // lokalavis og har referatet fra privatkampen Eid–ÅFK i juni 1961. Sykkylvsbladet har
+    // referatene fra jubileumsturneringen i Sykkylven i juli 1956.
     const publishers = [
       "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
       "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
@@ -133,7 +136,7 @@ describe("Avisartikler i webarkivet", () => {
       "Vikebladet Vestposten", "Sør-Trøndelag", "Sunnmøringen", "Fjordenes Tidende", "Bergensavisen",
       "Haugesunds Avis", "Aftenposten", "Romerikes Blad", "Ringerikes Blad", "Sandefjords Blad",
       "Tønsbergs Blad", "Lindesnes", "Fædrelandsvennen",
-      "Varden", "Sarpen", "Fjordabladet",
+      "Varden", "Sarpen", "Fjordabladet", "Sykkylvsbladet",
     ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
