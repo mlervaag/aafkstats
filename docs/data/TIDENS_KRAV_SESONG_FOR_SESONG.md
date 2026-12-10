@@ -655,8 +655,8 @@ Nasjonalbiblioteket.
   sier at kampen ble spilt på Volda stadion, og kaller ÅFK gjestene, men har
   ingen dag. Sunnmøre Arbeideravis har et eget referat i mandagsutgaven
   8.9.1958 s. 4 og sier «i går». Volda scoret ved senterløper Iversen etter 27
-  minutter og Kjell Hove etter 37, og Arne Finsnes utlignet for ÅFK fem
-  minutter før pause og tolv minutter etter. Sunnmøre Arbeideravis har femten
+  minutter og Kjell Hove etter 37. Arne Finsnes reduserte for ÅFK fem minutter
+  før pause og utlignet tolv minutter etter. Sunnmøre Arbeideravis har femten
   minutter på 2–2, så det målet står uten minutt. Avisa sier også at ÅFK la
   ned protest fordi Hove ikke var spilleberettiget for Volda.
 - **1958/59 går opp.** Med Volda-kampen står høsten 1958 og våren 1959 med 14
