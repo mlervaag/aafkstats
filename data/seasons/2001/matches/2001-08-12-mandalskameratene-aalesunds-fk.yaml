@@ -57,6 +57,23 @@ events:
     team: away
     player: Eirik Hoseth
 lineups:
+  home:
+    starters:
+      - Bjørn Arild Hovstøl
+      - Tom Sagebakken
+      - Odd Arild Skonhoft
+      - Tore Hansen
+      - Erlend Falkgjerdet
+      - Atle Roar Håland
+      - Frode Fugelsnes
+      - Tor Olve Fagnastøl
+      - Frank Tønnessen
+      - Jens Petter Toft
+      - Lars Gustav Gulowsen
+    subs:
+      - Pål Kristian Økland
+      - Tor Henning Hamre
+      - Ove Rugland
   away:
     starters:
       - Frank Mathiesen
@@ -77,6 +94,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14
+    date: 2001-08-13
+  - publisher: Lindesnes
+    url: https://www.nb.no/items/e6d151a9ee92cf64b799173f2e69e845?page=6
     date: 2001-08-13
 providers:
   - providerId: rsssf
@@ -119,6 +139,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-08-13, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e6d151a9ee92cf64b799173f2e69e845?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Lindesnes 2001-08-13, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -130,6 +157,18 @@ conflicts:
       - value: 28 Erlend Falkgjerdet (h), 45 Tor Olve Fagnastøl (h), 55 Øyvind Gjerde (b), 70 Tom Sagebakken (h), 73 Tom Henning Hamre (h), 75 Atle Roar Håland (h), 85 Tor Olve Fagnastøl (h), 86 Eirik Hoseth (b), 90 Eirik Hoseth (b)
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/4de094c40bac6e4101c16564c2d705eb?page=14"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: attendance
+    values:
+      - value: 1379
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/ba6d749a5262cca5aca0f5ed599704ae?page=26
+      - value: 1349
+        providerId: nasjonalbiblioteket
+        note: "Lindesnes: https://www.nb.no/items/e6d151a9ee92cf64b799173f2e69e845?page=6"
     resolved: false
     decision: unresolved
     locked: false

@@ -56,6 +56,25 @@ events:
     player: Bjørnar Hoel
     playerOff: Frank Mathiesen
 lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Lars Carlsson
+      - Christian Gulbrandsen
+      - Lorenzo Caroprese
+      - Bjørn Audun Risøy
+      - Torje Sulland
+      - Lars Løkstad
+      - Richard van Schijndel
+      - Marius Johannessen
+      - Kenneth Borgen
+      - Stefan Amundsen
+      - Per Ivar Steinbakk
+    subs:
+      - Leif Harboe Ree
+      - Fredrik Gilbert
+      - Thomas Melby
+      - Kristian Nilsen
   away:
     starters:
       - Frank Mathiesen
@@ -77,6 +96,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c57e76bf4f0a91305d27bff0359adf92?page=14
+    date: 2002-08-05
+  - publisher: Romerikes Blad
+    url: https://www.nb.no/items/19819b45bedad19931950dd36fa1b555?page=8
     date: 2002-08-05
 providers:
   - providerId: rsssf
@@ -109,6 +131,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-08-05, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19819b45bedad19931950dd36fa1b555?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Romerikes Blad 2002-08-05, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

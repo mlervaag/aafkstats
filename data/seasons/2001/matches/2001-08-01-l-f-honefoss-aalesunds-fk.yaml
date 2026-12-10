@@ -33,6 +33,23 @@ events:
     team: away
     player: Erling Ytterland
 lineups:
+  home:
+    starters:
+      - Anders Gilje
+      - Christer Ellefsen
+      - Frode Lafton
+      - Vegard Hansen
+      - Ståle Bokalrud
+      - Tom Gulbrandsen
+      - Mikael Edvardson
+      - Are Pilskog
+      - Ståle Rønningen
+      - Jon Kenneth Svendsen
+      - Garret Kusch
+    subs:
+      - Geir Håvard Hjelde
+      - Steffen Simonsen
+      - Espen Horsrud
   away:
     starters:
       - Frank Mathiesen
@@ -53,6 +70,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20
+    date: 2001-08-02
+  - publisher: Ringerikes Blad
+    url: https://www.nb.no/items/694905d52ab17ba31a16b564fe3fea22?page=5
     date: 2001-08-02
 providers:
   - providerId: rsssf
@@ -95,6 +115,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-08-02, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/694905d52ab17ba31a16b564fe3fea22?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Ringerikes Blad 2001-08-02, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

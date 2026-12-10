@@ -33,6 +33,23 @@ events:
     team: away
     player: Frode Fagermo
 lineups:
+  home:
+    starters:
+      - Espen Isaksen
+      - Ole Johan Singsdal
+      - Terje Bye
+      - Roger Sagen
+      - Geir Olav Birkestøl
+      - Lasse Holanger
+      - Kim Rune Skjervstad
+      - Trond Viggo Toresen
+      - Daniel Johnsen
+      - Thomas Dahle
+      - Arne Winsnes
+    subs:
+      - Tom Eskil Grande
+      - Thomas Rønning
+      - Sølve Fottland
   away:
     starters:
       - Frank Mathiesen
@@ -52,6 +69,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6827765bb0ee80301be34843d6183fc7?page=6
+    date: 2001-07-16
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/d9cceaefa31e9443bf7862b97e6144db?page=23
     date: 2001-07-16
 providers:
   - providerId: rsssf
@@ -94,6 +114,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-07-16, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d9cceaefa31e9443bf7862b97e6144db?page=23
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2001-07-16, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

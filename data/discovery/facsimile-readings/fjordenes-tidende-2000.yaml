@@ -1,0 +1,45 @@
+# Lesing fra faksimilen av Fjordenes Tidende, Tornado–AaFK i 1. runde av cupen 24. mai 2000.
+# Bare fakta fra kampfaktaboksen. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Lesingen er ikke kontrollert av et menneske.
+#
+# Boksen gir Tornados lag med oppstilling og innbytteren med minutt («85. min»), men ikke
+# Aalesunds lag, banen eller tilskuertallet.
+#
+# Føres inn i kampfila med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/fjordenes-tidende-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Fjordenes Tidende
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Fjordenes Tidende er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved
+  lesingen, så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingen her skal ikke bytte ut den.
+reviewLog: false
+readings:
+  - matchId: 2000-05-24-tornado-aalesunds-fk
+    issueId: "2a4d51dae78c359ab47a4739c681f9fb"
+    urn: URN:NBN:no-nb_digavis_fjordenestidende_null_null_20000526_91_59_1
+    issued: 2000-05-26
+    page: 11
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    referee: Terje Holvik
+    refereeClub: Sandane
+    events:
+      - { minute: 61, type: goal, team: home, player: Eivind Iversen }
+      - { type: yellow_card, team: home, player: Kent Rune Bugjerde }
+      - { type: yellow_card, team: home, player: Ole Petter Espe }
+      - { type: yellow_card, team: away, player: Johnny Vattøy }
+      - { type: yellow_card, team: away, player: Ola Engvik }
+    lineups:
+      - team: home
+        formation: 4-5-1
+        starters: [Tommy Torvanger, Helge Refvik, Kristian Andal, Vidar Eikrem, Kent Rune Bugjerde, Per Jarle Mathisen, Øivin Vabø, Eirik Rutledal, Eivind Iversen, Tor Kåre Myhre, Ronny Jørgensen]
+        substitutes:
+          - { player: Ole Petter Espe, minute: 85, replaced: Ronny Jørgensen }

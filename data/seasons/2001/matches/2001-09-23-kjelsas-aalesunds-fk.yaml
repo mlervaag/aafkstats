@@ -37,6 +37,23 @@ events:
     team: home
     player: Stian Theting
 lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Pål Henning Albertsen
+      - Kjetil Berge
+      - Arne Jensen
+      - Normann Misje
+      - Bjørn Audun Risøy
+      - Viggo Anthonsen
+      - Tom Inge Egedahl
+      - Stian Theting
+      - Stian Hagelund
+      - Dag Halvorsen
+      - Kim Edgar Karlsen
+    subs:
+      - Vegard Theting
+      - Fredrik Henriksen
   away:
     starters:
       - Frank Mathiesen
@@ -57,6 +74,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17
+    date: 2001-09-24
+  - publisher: Aftenposten
+    url: https://www.nb.no/items/a066643db4a5b3826f04f1baf9155eab?page=19
     date: 2001-09-24
 providers:
   - providerId: rsssf
@@ -99,6 +119,13 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2001-09-24, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a066643db4a5b3826f04f1baf9155eab?page=19
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Aftenposten 2001-09-24, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:

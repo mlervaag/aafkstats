@@ -1,0 +1,138 @@
+# Lesinger fra faksimilen av Romsdals Budstikke, kampene mot Træff og Molde 2 i 2000.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Avisa trykker bare laget fra Molde. Innbytterne står som «(Navn 41)», og tallet kan være
+# både minuttet og spilletiden. Byttet føres da uten minutt. Et tilskuertall som er rundet
+# av til hele femti eller hundre og ikke stemmer med arkivets telling, føres i
+# `attendanceApprox`.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/romsdals-budstikke-2000.yaml
+contract: nb-facsimile-readings@1
+newspaper: Romsdals Budstikke
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+names:
+  # Arkivets form. Sunnmørsposten skriver Tom Gøran Jønsson ved samme mål.
+  Tom Erik Jønsson: Tom Gøran Jønsson
+  Arnt Vidar Fiskarstrand: Arnt Vidar Fiskerstrand
+  Paolo dos Santos: Paulo dos Santos
+  Leif A. Ness: Leif Arne Ness
+  Hallvor Viken: Halvor Viken
+  # Fullt navn fra boksen 2. juni, samme avis.
+  Lasse Belsvik: Lasse Heggheim Belsvik
+  Nils G. Thomle: Nils Gunnar Thomle
+  Sturla M. Åkre: Sturla Myklebust Åkre
+  Jørn A. Gaupset: Jørn André Gaupseth
+readings:
+  - matchId: 2000-04-30-aalesunds-fk-traeff
+    issueId: "362e9321125e88f294c0f40b59bf0c82"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_20000502_158_99_1
+    issued: 2000-05-02
+    page: 17
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Kråmyra stadion
+    attendanceApprox: 700
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 25, type: goal, team: home, player: Tom Erik Jønsson }
+      - { type: yellow_card, team: away, player: Leif Arne Ness }
+      - { type: yellow_card, team: away, player: Kai Røberg }
+    lineups:
+      - team: away
+        formation: 4-3-3
+        starters: [Sebastian Lech, Leif A. Ness, Roger Svendsen, Are Smørdal, Bernhard Nerheim, Erik Innvik, Kennet Silseth, Inge Virum, Kai Røberg, Svend Jarle Svendsen, Per Olav Inderhaug]
+        substitutes:
+          - { player: Arjan Hulsker, replaced: Svend Jarle Svendsen }
+  - matchId: 2000-06-01-molde-2-aalesunds-fk
+    issueId: "289a7e7f3dd3249f0846f6bc8fcf003a"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_20000602_158_124_1
+    issued: 2000-06-02
+    page: 14
+    printed: { home: 0, away: 4 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 150
+    referee: Modolf Holm
+    refereeClub: Isfjorden
+    events:
+      - { minute: 2, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 53, type: goal, team: away, player: Erling Ytterland }
+      - { minute: 85, type: goal, team: away, player: Herman Ekeberg }
+      - { minute: 90, type: goal, team: away, player: Ole Johnny Ødegaard }
+      - { type: yellow_card, team: home, player: Jonny Hansen }
+      - { type: yellow_card, team: home, player: Bernt Hulsker }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Knut Dørum Lillebakk, Jørn André Gaupseth, Lasse Heggheim Belsvik, Joar Harøy, Ståle Rønningen, Jonny Hansen, Hallvor Viken, Nils Gunnar Thomle, Sturla Myklebust Åkre, Bernt Hulsker, Thomas Melgårdsbakken]
+        substitutes:
+          - { player: Tommy Møster Eide, replaced: Jørn André Gaupseth }
+          - { player: Truls Norstrand Jakobsen, replaced: Sturla Myklebust Åkre }
+          - { player: Øystein Guvåg, replaced: Thomas Melgårdsbakken }
+    note: >-
+      Banen står som «Molde stadion». Navnet er brukt om både Aker stadion og Molde
+      idrettspark, så banen føres ikke.
+  - matchId: 2000-07-23-traeff-aalesunds-fk
+    issueId: "47c70ed0b26c44f74d9adcada1533fc6"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_20000724_158_167_1
+    issued: 2000-07-24
+    page: 17
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 2 }
+    venue: Molde Idrettspark
+    attendanceApprox: 150
+    referee: Tor Sannes
+    refereeClub: Isfjorden IL
+    events:
+      - { minute: 5, type: goal, team: home, player: Svend Jarle Svendsen }
+      - { minute: 10, type: goal, team: home, player: Øystein Sletvold }
+      - { minute: 12, type: goal, team: away, player: Arnt Vidar Fiskarstrand }
+      - { minute: 32, type: goal, team: away, player: Nils Ottar Sandø }
+      - { type: yellow_card, team: away, player: Joachim Horn Torp }
+      - { type: yellow_card, team: away, player: Ola Engvik }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Kristian Stranden, Sturla Fostervold, Roger Svendsen, Are Smørdal, Per Olav Inderhaug, Øystein Sletvold, Erik Innvik, Stig Arne Solheim, Kai Røberg, Svend Jarle Svendsen, Knut Erik Rekdal]
+        substitutes:
+          - { player: Morten Devold, replaced: Per Olav Inderhaug }
+          - { player: Inge Virum, replaced: Stig Arne Solheim }
+    note: Aalesunds første mål står på Arnt Vidar Fiskarstrand; arkivet har Trond Fredriksen.
+  - matchId: 2000-08-26-aalesunds-fk-molde-2
+    issueId: "9f0c8ccb5184389e443cd426c272e457"
+    urn: URN:NBN:no-nb_digavis_romsdalsbudstikke_null_null_20000828_158_197_1
+    issued: 2000-08-28
+    page: 17
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Kråmyra stadion
+    attendanceApprox: 600
+    referee: Tor Sannes
+    refereeClub: Isfjorden IL
+    events:
+      - { minute: 17, type: own_goal, team: home }
+      - { minute: 22, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 37, type: goal, team: away, player: Thomas Melgårdsbakken }
+      - { minute: 60, type: goal, team: home, player: Paolo dos Santos }
+      - { minute: 89, type: goal, team: home, player: Trond Fredriksen }
+    lineups:
+      - team: away
+        starters: [Vagn Scheide Mork, Joar Harøy, Lasse Belsvik, Terje Sørbø, Erlend Ormbostad, Ole Jacob Strandhagen, Tor Einar Leira, Nils G. Thomle, Sturla M. Åkre, Halvor Viken, Thomas Melgårdsbakken]
+        substitutes:
+          - { player: Stian Haukø, replaced: Sturla M. Åkre }
+          - { player: Øystein Guvåg, replaced: Halvor Viken }
+          - { player: Jørn A. Gaupset, replaced: Thomas Melgårdsbakken }

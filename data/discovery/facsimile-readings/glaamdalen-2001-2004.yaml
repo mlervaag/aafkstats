@@ -1,0 +1,81 @@
+# Lesinger fra faksimilen av Glåmdalen, kampene mot Kongsvinger i 2001 og 2004.
+# Bare fakta fra kampfaktaboksene. Ingen avistekst, ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen, for å fylle laguttak og andre tomme felt
+# i kampene 2000–2004. Ingen lesing er kontrollert av et menneske.
+#
+# Tallene ved navnene i 2001 er vurderinger og føres ikke. «(45 min. for Olausson)» er
+# spilletid, og byttet føres uten minutt. I 2004 står innbytterne med «fra 73.», som er
+# minuttet.
+#
+# Bortekampen 4. juni 2001 er lest, men føres ikke: én KIL-spiller står bare som «Karim».
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/glaamdalen-2001-2004.yaml
+contract: nb-facsimile-readings@1
+newspaper: Glåmdalen
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Glåmdalen er åpen for alle hos Nasjonalbiblioteket. Utgave og side står ved hver lesing,
+  så den kan etterprøves av hvem som helst.
+openAccess: true
+# Gjennomgangsloggen følger avisløypa for Sunnmørsposten og har én oppføring per kamp.
+# Lesingene her skal ikke bytte ut dem.
+reviewLog: false
+readings:
+  - matchId: 2001-09-16-aalesunds-fk-kongsvinger
+    issueId: "feeb20258d7c79817760f0905371f72f"
+    urn: URN:NBN:no-nb_digavis_glaamdalen_null_null_20010917_76_214_1
+    issued: 2001-09-17
+    page: 19
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    venue: Kråmyra stadion
+    attendance: 932
+    referee: Brage Sandmoen
+    refereeClub: Kjelsås
+    events:
+      - { minute: 25, type: goal, team: home, player: Erling Ytterland }
+      - { minute: 31, type: goal, team: home, player: Tor Hogne Aarøy }
+      - { minute: 63, type: goal, team: away, player: Odd Harald Konterud }
+      - { minute: 83, type: goal, team: home, player: Amund Skiri }
+    lineups:
+      - team: away
+        formation: 4-4-2
+        starters: [Steinar Medalen, Lars Erik Fremming, Torbjørn Vaadal, Harald Stormoen, Pål Stadsnes, Paul Olausson, Lars Sørlien, Espen Nystuen, Marius Gullerud, Robin Straumbotn, Jørn Karlsrud]
+        substitutes:
+          - { player: Odd Harald Konterud, replaced: Paul Olausson }
+          - { player: Kristian Berg, replaced: Robin Straumbotn }
+          - { player: Are Brodtkorb, replaced: Marius Gullerud }
+    note: Boksen gir ingen gule kort.
+  - matchId: 2004-06-09-kongsvinger-aalesunds-fk
+    issueId: "7d58a94ca6935702ba68232dc2d789d0"
+    urn: URN:NBN:no-nb_digavis_glaamdalen_null_null_20040610_120_130_1
+    issued: 2004-06-10
+    page: 24
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    venue: Gjemselund stadion
+    attendance: 952
+    referee: Tom Henning Øvrebø
+    refereeClub: Nordstrand
+    events:
+      - { minute: 26, type: goal, team: away, player: Christian Steen }
+      - { minute: 37, type: own_goal, team: home }
+      - { minute: 66, type: goal, team: home, player: Are Brodtkorb }
+      - { minute: 73, type: goal, team: away, player: Morten Moldskred }
+      - { type: yellow_card, team: home, player: Kim Roger Strand }
+      - { type: yellow_card, team: away, player: Eirik Hoseth }
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [André Ulla, Vegar Landro, Jaakko Nyberg, Kai Olav Ryen, Kjetil Byfuglien, Espen Nystuen, Harald Stormoen, Are Brodtkorb, Paul Olausson, Einar Kalsæg, Patrick Holtet]
+        substitutes:
+          - { player: John Reidar Jensen, minute: 73, replaced: Vegar Landro }
+          - { player: Ole Marius Hansen, minute: 114, replaced: Are Brodtkorb }
+          - { player: Kim Roger Strand, minute: 78, replaced: Paul Olausson }
+    note: >-
+      Resultatet står som «5-2 (e. str.)»: 2-2 etter ekstraomgangene og 3-0 i straffene.
+      Aalesunds lag finnes i arkivet fra før.

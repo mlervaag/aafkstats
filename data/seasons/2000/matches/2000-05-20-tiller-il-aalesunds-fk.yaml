@@ -10,11 +10,11 @@ competition:
 home:
   clubId: tiller-il
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 venueId: heimdal-gressbane
 neutralVenue: false
 attendance: 62
@@ -24,9 +24,45 @@ events:
     type: goal
     team: away
     player: Trond Fredriksen
+lineups:
+  home:
+    starters:
+      - Christian Johansen
+      - Frode Vikhals
+      - Cato Sundberg
+      - Frode Bergmann
+      - Yngve Dalquist
+      - Torkil Finnanger
+      - Øyvind Heggvik
+      - Pål Nyheim
+      - Terje Olufsen
+      - Ronny Sundberg
+      - Sigurd Stiles
+    subs:
+      - Thomas Jensen
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Trond Fredriksen
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Ola Engvik
+      - Nils Ottar Sandø
+      - Ole Johnny Ødegaard
+    subs:
+      - Herman Ekeberg
+      - Tom Gøran Jønsson
+      - Roy Magne Sunde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/010e8878048d85bc68ad3a6ed0379fd1?page=19
+    date: 2000-05-22
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/df719d76de0abdb3f2b3040d3503bcea?page=34
     date: 2000-05-22
 providers:
   - providerId: fotball-no
@@ -57,9 +93,31 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2000-05-22, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/df719d76de0abdb3f2b3040d3503bcea?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-05-22, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 62
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/010e8878048d85bc68ad3a6ed0379fd1?page=19
+      - value: 30
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/df719d76de0abdb3f2b3040d3503bcea?page=34"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "23120206025"

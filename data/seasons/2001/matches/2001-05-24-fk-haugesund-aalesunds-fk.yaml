@@ -68,6 +68,24 @@ events:
     player: Fredrik Klock
     playerOff: Nils Ottar Sandø
 lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Per Andreas Haftorsen
+      - Tor Åge Larsen
+      - Thormod Ness
+      - Odd Arne Espevoll
+      - Arild Andersen
+      - Steinar Lein
+      - Magnus Samuelson
+      - Jostein Grindhaug
+      - Tarje Nordstrand Jacobsen
+      - Bala Garba
+      - Hasse Berggren
+    subs:
+      - Kenneth Høie
+      - Gaute Helstrup
+      - Glenn Atle Larsen
   away:
     starters:
       - Frank Mathiesen
@@ -88,6 +106,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/40b191ce80e42cd64822816dfccf9e10?page=22
+    date: 2001-05-25
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/75318372d4a83e5f43a7d445d9eaea57?page=9
     date: 2001-05-25
 providers:
   - providerId: rsssf
@@ -115,6 +136,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-05-25, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/75318372d4a83e5f43a7d445d9eaea57?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 2001-05-25, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

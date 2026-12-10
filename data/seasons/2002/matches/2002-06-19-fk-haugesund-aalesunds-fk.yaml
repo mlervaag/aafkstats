@@ -56,9 +56,30 @@ lineups:
       - Trond Erik Bertelsen
       - Kent Michael Bøe
       - Ørjan Birkeland
+  away:
+    formation: 4-4-2
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Hans Jørgen Andersen
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Marius Aam
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Erlend Holm
+      - Nils Ottar Sandø
+      - Tor Hogne Aarøy
+    subs:
+      - Frode Fagermo
+      - Joakim Austnes
+      - Øystein Esjeholm
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/a520defb27b4311ababf12a72dbdb08b?page=19
+    date: 2002-06-20
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/e327802887f355587805d1f1178f70a4?page=22
     date: 2002-06-20
 providers:
   - providerId: rsssf
@@ -91,6 +112,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-06-20, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e327802887f355587805d1f1178f70a4?page=22
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 2002-06-20, side 23, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

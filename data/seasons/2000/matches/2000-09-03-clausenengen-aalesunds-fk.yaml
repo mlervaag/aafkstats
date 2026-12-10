@@ -31,9 +31,47 @@ events:
     type: goal
     team: home
     player: Leonard Totev
+lineups:
+  home:
+    starters:
+      - Espen Ness
+      - Rune Nordhaug
+      - Jan Trygve Pedersen
+      - Sindre Bunes
+      - Stian Edvardsen
+      - Jan Erik Hoseth
+      - Eirik Hoseth
+      - Leonard Totev
+      - Roger Kvarsvik
+      - Christoffer Michelsen
+      - Vidar Fagerheim
+    subs: []
+  away:
+    starters:
+      - Frank Mathiesen
+      - Erling Ytterland
+      - Amund Skiri
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Glenn Hartmann
+      - Arnt Vidar Fiskerstrand
+      - Nils Ottar Sandø
+      - Paulo dos Santos
+      - Trond Fredriksen
+      - Øyvind Gjerde
+    subs:
+      - Rune Dyb
+      - Roy Magne Sunde
+      - Joachim Torp
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/35105aee753cfd6caf6a0d493fe2b16c?page=16
+    date: 2000-09-04
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/7381c0b570b6957ebd44d24b41a2621a?page=14
+    date: 2000-09-04
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/22b18973cebd168e08e22949c0ea43ad?page=29
     date: 2000-09-04
 providers:
   - providerId: fotball-no
@@ -61,9 +99,50 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-09-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7381c0b570b6957ebd44d24b41a2621a?page=14
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 2000-09-04, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/22b18973cebd168e08e22949c0ea43ad?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-09-04, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 9 selvmål ukjent (b), 46 Arnt Vidar Fiskerstrand (b), 75 Leonard Totev (h)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/35105aee753cfd6caf6a0d493fe2b16c?page=16
+      - value: 9 Nils Ottar Sandø (b), 46 Arnt Vidar Fiskerstrand (b), 76 Leonard Totev (h)
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/7381c0b570b6957ebd44d24b41a2621a?page=14"
+      - value: 9 Nils Ottar Sandø (b), 46 Arnt Vidar Fiskerstrand (b), 77 Leonard Totev (h)
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/22b18973cebd168e08e22949c0ea43ad?page=29"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: attendance
+    values:
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/35105aee753cfd6caf6a0d493fe2b16c?page=16
+      - value: 341
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen: https://www.nb.no/items/22b18973cebd168e08e22949c0ea43ad?page=29"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "23120206113"

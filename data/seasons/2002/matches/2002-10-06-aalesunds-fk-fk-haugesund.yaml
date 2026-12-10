@@ -50,6 +50,25 @@ events:
     team: home
     player: Hans Jørgen Andersen
 lineups:
+  home:
+    formation: 4-4-2
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Bjørn Erik Melland
+      - Jonny Hansen
+      - Trond Fredriksen
+      - Frode Fagermo
+      - Pål Stadsnes
+      - Tor Hogne Aarøy
+      - Eirik Hoseth
+    subs:
+      - Knut Dørum Lillebakk
+      - Hans Jørgen Andersen
+      - Erlend Holm
+      - Jan Arild Austnes
   away:
     formation: 4-4-2
     starters:
@@ -69,6 +88,9 @@ lineups:
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/907bb4f1b6fcc2d48b80223a54e45b4b?page=16
+    date: 2002-10-07
+  - publisher: Haugesunds Avis
+    url: https://www.nb.no/items/ace9662be402db514c01c11a870889d4?page=16
     date: 2002-10-07
 providers:
   - providerId: rsssf
@@ -101,6 +123,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-10-07, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ace9662be402db514c01c11a870889d4?page=16
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Haugesunds Avis 2002-10-07, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

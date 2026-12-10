@@ -32,9 +32,43 @@ events:
     type: goal
     team: home
     player: Roy Magne Sunde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Amund Skiri
+      - Øyvind Gjerde
+      - Arnt Vidar Fiskerstrand
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Ola Engvik
+      - Nils Ottar Sandø
+      - Roy Magne Sunde
+    subs: []
+  away:
+    starters:
+      - Christian Johansen
+      - Børge Hernes
+      - Lasse Strand
+      - Are Tronseth
+      - Øyvind Svenning
+      - Mads Skjærvold
+      - Kenneth Storvik
+      - Jarle Steinsland
+      - Robert Boateng
+      - Christer George
+      - Thomas Rønning
+    subs:
+      - Martin Høyem
+      - Peder Winsnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ca6b1317c6e58e540b3f8b8d5e757f57?page=22
+    date: 2000-09-18
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/4c2eb063238eeb2d1c9026101abef07b?page=25
     date: 2000-09-18
 providers:
   - providerId: fotball-no
@@ -62,6 +96,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-09-18, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c2eb063238eeb2d1c9026101abef07b?page=25
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-09-18, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

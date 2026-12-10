@@ -36,10 +36,31 @@ events:
     type: goal
     team: away
     player: Erling Ytterland
+lineups:
+  home:
+    starters:
+      - Steinar Gjøstøl
+      - Yngve Kruse
+      - Kjell Ivar Gjøstøl
+      - Vegard Skjevling
+      - Øystein Rødsand
+      - Krister Hoel
+      - Per Erik Hoem
+      - Terje Hermundsli
+      - Rune Sundsøy
+      - Jostein Solvang
+      - Ivar Pedersen
+    subs:
+      - Pål Bøe
+      - Asgeir Sivertsen
+      - Sigurd Riksfjord
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8d0cc19f9d8caa5e576166aee1bfeecf?page=33
     date: 2000-05-10
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/e5ee2453a2c06693cf825e1006599801?page=17
+    date: 2000-05-08
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -66,6 +87,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2000-05-10, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e5ee2453a2c06693cf825e1006599801?page=17
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 2000-05-08, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

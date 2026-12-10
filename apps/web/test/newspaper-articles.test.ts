@@ -73,8 +73,10 @@ describe("Avisartikler i webarkivet", () => {
     // kom til med referatet i Sunnmørsposten. Åtte kamper fra 1962 kom til med referatet i
     // Sunnmørsposten; den niende, mot Mjøndalen, har ikke referat. Fem til fra 1962, fire i
     // Sommercupen og privatkampen mot Herd i august, kom til med referatet i Sunnmørsposten.
-    expect(articles).toHaveLength(1624);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1377);
+    // Motstandernes aviser 2000–2004 ga 61 referater til 59 kamper, der bare Åsane–AaFK 2002
+    // manglet artikkel fra før.
+    expect(articles).toHaveLength(1685);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1378);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
@@ -84,14 +86,16 @@ describe("Avisartikler i webarkivet", () => {
     // siste har referater fra seriekampene 1968–1971, der Sunnmørsposten mangler dagen eller
     // minuttene, eller der referatet viser et avvik. Romsdals Budstikke og Sunnmøre Arbeideravis
     // har egne referater fra turneringskampene i 1964, der Sunnmørsposten ikke nevner målscorerne.
-    // Adresseavisen og lokalavisene på siste linje har laguttakene fra 1994.
+    // Adresseavisen og lokalavisene på de to siste linjene har laguttakene fra 1994 og 2000–2004.
     const publishers = [
       "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
       "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
       "Arbeiderbladet", "Oppland Arbeiderblad", "Indre Akershus Blad", "Asker og Bærums Budstikke", "Drammens Tidende",
       "Glåmdalen", "Nationen", "Romsdalsposten", "Romsdals Budstikke", "Sunnmøre Arbeideravis",
       "Adresseavisen", "Avisa Trondheim", "Aura Avis", "Driva", "Firda", "Møre", "Møre-Nytt", "Trønderbladet",
-      "Vikebladet Vestposten",
+      "Vikebladet Vestposten", "Sør-Trøndelag", "Sunnmøringen", "Fjordenes Tidende", "Bergensavisen",
+      "Haugesunds Avis", "Aftenposten", "Romerikes Blad", "Ringerikes Blad", "Sandefjords Blad",
+      "Tønsbergs Blad", "Lindesnes", "Fædrelandsvennen",
     ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
