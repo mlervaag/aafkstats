@@ -1,0 +1,66 @@
+id: 1962-08-28-aalesunds-fk-herd
+date: 1962-08-28
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1962
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Hans Ole Sødergren
+events:
+  - type: goal
+    team: home
+    player: Steinar Nedregård
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1b6f367c9f89ddf8d90ba7f5ab5b580b?page=5
+    date: 1962-08-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b6f367c9f89ddf8d90ba7f5ab5b580b?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 29.8.1962 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Herd 2–0 i privatkampen «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b6f367c9f89ddf8d90ba7f5ab5b580b?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1962-08-29, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1962 (s. 16) fører «ÅFK—Herd 2—0».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -71,9 +71,10 @@ describe("Avisartikler i webarkivet", () => {
     // Fire kamper fra 1963 kom til med ti referater: Sunnmørsposten og Sunnmøre Arbeideravis
     // til alle fire, og Tidens Krav til de to mot Clausenengen. Sju privatkamper til fra 1963
     // kom til med referatet i Sunnmørsposten. Åtte kamper fra 1962 kom til med referatet i
-    // Sunnmørsposten; den niende, mot Mjøndalen, har ikke referat.
-    expect(articles).toHaveLength(1619);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1372);
+    // Sunnmørsposten; den niende, mot Mjøndalen, har ikke referat. Fem til fra 1962, fire i
+    // Sommercupen og privatkampen mot Herd i august, kom til med referatet i Sunnmørsposten.
+    expect(articles).toHaveLength(1624);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1377);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
