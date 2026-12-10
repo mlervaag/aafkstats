@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+referee: Einar Nervik
 events:
   - minute: 75
     type: goal
@@ -28,6 +29,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/9210c01c24cf13816546f7e2532c1d5c?page=6
     date: 1972-05-23
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d8ced555ed8710884051a4fb81dfc4a4?page=6
+    date: 1972-05-23
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/9210c01c24cf13816546f7e2532c1d5c?page=6
@@ -39,6 +43,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Tidens Krav 1972-05-23, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d8ced555ed8710884051a4fb81dfc4a4?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-05-23, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-4638
     page: "2"

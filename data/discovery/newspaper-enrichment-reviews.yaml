@@ -18021,9 +18021,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1971-10-04, side 6, bekrefter Steinkjer–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-04-29-aalesunds-fk-frigg
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: 002f89f098db9d26927f113ff3fadf7f
@@ -18031,15 +18031,12 @@ entries:
         url: https://www.nb.no/items/002f89f098db9d26927f113ff3fadf7f?page=5
         issued: 1972-05-02
         page: "6"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a158
-          - unknown
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - results_board
     issueId: 002f89f098db9d26927f113ff3fadf7f
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720502_90_100_1
     url: https://www.nb.no/items/002f89f098db9d26927f113ff3fadf7f?page=5
@@ -18047,15 +18044,18 @@ entries:
     page: "6"
     searchedIssues: 1
     ocrCandidates: 1
-    visuallyReviewedPages: 0
-    genres: *a158
-    fieldsAdded: []
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1972-05-02, side 6, bekrefter Aalesunds FK–Frigg 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-05-07-steinkjer-aalesunds-fk
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -18094,9 +18094,9 @@ entries:
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
   - matchId: 1972-05-14-clausenengen-aalesunds-fk
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: dacbe2b045e95f7a39bba7702d9fdfc9
@@ -18104,67 +18104,142 @@ entries:
         url: https://www.nb.no/items/dacbe2b045e95f7a39bba7702d9fdfc9?page=5
         issued: 1972-05-15
         page: "6"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a160
-          - unknown
-          - results_board
-          - fixture_list
+        confidence: medium
+        genres:
           - match_report
     issueId: dacbe2b045e95f7a39bba7702d9fdfc9
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720515_90_110_1
     url: https://www.nb.no/items/dacbe2b045e95f7a39bba7702d9fdfc9?page=5
     issued: 1972-05-15
     page: "6"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a160
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1972-05-15, side 6, bekrefter Clausenengen–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-05-22-aalesunds-fk-molde-fk
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 4
-    ocrCandidates: 4
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d8ced555ed8710884051a4fb81dfc4a4
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720523_90_115_1
+        url: https://www.nb.no/items/d8ced555ed8710884051a4fb81dfc4a4?page=6
+        issued: 1972-05-23
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d8ced555ed8710884051a4fb81dfc4a4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720523_90_115_1
+    url: https://www.nb.no/items/d8ced555ed8710884051a4fb81dfc4a4?page=6
+    issued: 1972-05-23
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - referee
+      - externalReports
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1972-05-23, side 7, bekrefter Aalesunds FK–Molde FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-06-04-raufoss-il-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: e4d9ec419e6782fb3f50e09ec94bd13f
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720605_90_126_1
+        url: https://www.nb.no/items/e4d9ec419e6782fb3f50e09ec94bd13f?page=5
+        issued: 1972-06-05
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: e4d9ec419e6782fb3f50e09ec94bd13f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720605_90_126_1
+    url: https://www.nb.no/items/e4d9ec419e6782fb3f50e09ec94bd13f?page=5
+    issued: 1972-06-05
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-06-05, side 6, bekrefter Raufoss IL–Aalesunds FK 4–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-06-11-aalesunds-fk-valerenga
-    status: no_ocr_candidate
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: low
-    canonicalLinked: false
-    evidenceIssues: []
-    searchedIssues: 2
-    ocrCandidates: 2
-    visuallyReviewedPages: 0
-    genres: []
-    fieldsAdded: []
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: bd0cd1c7d6a33dbb6656eef9842164df
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720612_90_132_1
+        url: https://www.nb.no/items/bd0cd1c7d6a33dbb6656eef9842164df?page=5
+        issued: 1972-06-12
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: bd0cd1c7d6a33dbb6656eef9842164df
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720612_90_132_1
+    url: https://www.nb.no/items/bd0cd1c7d6a33dbb6656eef9842164df?page=5
+    issued: 1972-06-12
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - referee
+      - externalReports
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+    note: Faktaboksen i Sunnmørsposten 1972-06-12, side 6, bekrefter Aalesunds FK–Vålerenga 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-06-18-stabaek-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -18207,9 +18282,9 @@ entries:
     note: Faktaboksen i Sunnmørsposten 1972-06-19, side 6, bekrefter Stabæk–Aalesunds FK 1–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-06-25-aalesunds-fk-brumunddal
     status: ocr_correlated
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    confidence: high
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
     canonicalLinked: true
     evidenceIssues:
       - issueId: c75cc5ba67ef5ae8fa5fdde9a77206b5
@@ -18217,30 +18292,70 @@ entries:
         url: https://www.nb.no/items/c75cc5ba67ef5ae8fa5fdde9a77206b5?page=5
         issued: 1972-06-26
         page: "6"
-        reviewMethod: ocr_api
-        facsimileReviewed: false
+        reviewMethod: facsimile
+        facsimileReviewed: true
         canonicalLinked: true
-        confidence: high
-        genres: &a161
+        confidence: medium
+        genres:
           - match_report
-          - fixture_list
-          - standings
     issueId: c75cc5ba67ef5ae8fa5fdde9a77206b5
     urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720626_90_144_1
     url: https://www.nb.no/items/c75cc5ba67ef5ae8fa5fdde9a77206b5?page=5
     issued: 1972-06-26
     page: "6"
-    searchedIssues: 3
-    ocrCandidates: 3
-    visuallyReviewedPages: 0
-    genres: *a161
-    fieldsAdded: []
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
     newPlayers: 0
     newEvents: 0
     newHistoricalObservations: 0
     falsePositive: false
     differentMatch: false
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+    note: Faktaboksen i Sunnmørsposten 1972-06-26, side 6, bekrefter Aalesunds FK–Brumunddal 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-07-02-verdal-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 31a39c0f8f5cd0ee3535d27ab08894f1
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720703_90_150_1
+        url: https://www.nb.no/items/31a39c0f8f5cd0ee3535d27ab08894f1?page=5
+        issued: 1972-07-03
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 31a39c0f8f5cd0ee3535d27ab08894f1
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720703_90_150_1
+    url: https://www.nb.no/items/31a39c0f8f5cd0ee3535d27ab08894f1?page=5
+    issued: 1972-07-03
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-07-03, side 6, bekrefter Verdal–Aalesunds FK 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-07-30-frigg-aalesunds-fk
     status: ocr_correlated
     reviewMethod: facsimile
@@ -18281,6 +18396,119 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1972-07-31, side 7, bekrefter Frigg–Aalesunds FK 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-08-05-aalesunds-fk-steinkjer
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: d86c16c2dd17365ca3adc10d7449e41d
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720807_90_180_1
+        url: https://www.nb.no/items/d86c16c2dd17365ca3adc10d7449e41d?page=6
+        issued: 1972-08-07
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: d86c16c2dd17365ca3adc10d7449e41d
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720807_90_180_1
+    url: https://www.nb.no/items/d86c16c2dd17365ca3adc10d7449e41d?page=6
+    issued: 1972-08-07
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-08-07, side 7, bekrefter Aalesunds FK–Steinkjer 0–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-08-13-aalesunds-fk-clausenengen
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: c3cbdbc3bca8922fa1995daa9c95192b
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720814_90_187_1
+        url: https://www.nb.no/items/c3cbdbc3bca8922fa1995daa9c95192b?page=6
+        issued: 1972-08-14
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: c3cbdbc3bca8922fa1995daa9c95192b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720814_90_187_1
+    url: https://www.nb.no/items/c3cbdbc3bca8922fa1995daa9c95192b?page=6
+    issued: 1972-08-14
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-08-14, side 7, bekrefter Aalesunds FK–Clausenengen 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-08-27-molde-fk-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 35f11fdf5d1bfe818b2bc8d9bf106d77
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720828_90_198_1
+        url: https://www.nb.no/items/35f11fdf5d1bfe818b2bc8d9bf106d77?page=5
+        issued: 1972-08-28
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 35f11fdf5d1bfe818b2bc8d9bf106d77
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720828_90_198_1
+    url: https://www.nb.no/items/35f11fdf5d1bfe818b2bc8d9bf106d77?page=5
+    issued: 1972-08-28
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-08-28, side 6, bekrefter Molde FK–Aalesunds FK 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-09-06-aalesunds-fk-raufoss-il
     status: ocr_correlated
     reviewMethod: facsimile
@@ -18322,6 +18550,83 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1972-09-07, side 13, bekrefter Aalesunds FK–Raufoss IL 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-09-23-aalesunds-fk-verdal
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: ab7317f716a980523ab293df730c6d3c
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720925_90_222_1
+        url: https://www.nb.no/items/ab7317f716a980523ab293df730c6d3c?page=5
+        issued: 1972-09-25
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: ab7317f716a980523ab293df730c6d3c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19720925_90_222_1
+    url: https://www.nb.no/items/ab7317f716a980523ab293df730c6d3c?page=5
+    issued: 1972-09-25
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - attendance
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-09-25, side 6, bekrefter Aalesunds FK–Verdal 2–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1972-10-01-brumunddal-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: a9429683b0e83a436ce593e2cbb3f3ca
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19721002_90_228_1
+        url: https://www.nb.no/items/a9429683b0e83a436ce593e2cbb3f3ca?page=6
+        issued: 1972-10-02
+        page: "7"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: a9429683b0e83a436ce593e2cbb3f3ca
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19721002_90_228_1
+    url: https://www.nb.no/items/a9429683b0e83a436ce593e2cbb3f3ca?page=6
+    issued: 1972-10-02
+    page: "7"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1972-10-02, side 7, bekrefter Brumunddal–Aalesunds FK 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1972-10-08-aalesunds-fk-stabaek
     status: ocr_correlated
     reviewMethod: facsimile

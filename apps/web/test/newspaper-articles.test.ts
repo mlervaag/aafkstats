@@ -94,9 +94,10 @@ describe("Avisartikler i webarkivet", () => {
     // cupkampen mot Vålerenga i 1965 fikk sin første artikkel. Sunnmørsposten 1967 lenket 15
     // referater til seriekampene det året, og kampene mot Langevåg i mai og begge mot VRF fikk sin
     // og Mjølner i 1971 fikk sin første artikkel. Tolv seriekamper fra 1977–1979 kom til med
-    // referatet i Sunnmørsposten, og det samme gjorde privatkampen mot Eid i oktober 1964 og
-    // treningskampen mot Aksla i april 1964.
-    expect(articles).toHaveLength(1922);
+    // referatet i Sunnmørsposten, og det samme gjorde privatkampen mot Eid i oktober 1964.
+    // Sunnmørsposten 1972 lenket ni referater til seriekamper som hadde en artikkel fra før, og
+    // treningskampen mot Aksla i april 1964 kom til med referatet i Sunnmørsposten.
+    expect(articles).toHaveLength(1931);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1523);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
