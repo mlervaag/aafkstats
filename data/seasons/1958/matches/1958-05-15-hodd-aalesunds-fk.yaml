@@ -25,6 +25,9 @@ externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c0f5fe5576f852fb0945305fa2593cb2?page=5
     date: 1958-05-16
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/9aa009ced69ed2a8fa41ea6661eb9907?page=1
+    date: 1958-05-16
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/c0f5fe5576f852fb0945305fa2593cb2?page=1
@@ -49,6 +52,19 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1958-05-16, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9aa009ced69ed2a8fa41ea6661eb9907?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis fredag 16.5.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK slo Hødd 1–0 i seriekampen på Høddvoll «i går». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9aa009ced69ed2a8fa41ea6661eb9907?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1958-05-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
     page: "75"
@@ -58,8 +74,31 @@ sources:
       - home.score
       - away.score
     note: Resultatlisten (s. 75) fører Hødd–ÅFK 0–1 på Høddvoll i landsdelsserien Møre 1957/58.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Hødd* 1—1» under Sommer-cupen, merket som bortekamp, mellom kampene 11. og 18. mai. Resultatet er ikke ført herfra, se konfliktene.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 16.5.1958 s. 6: Hødd–ÅFK 0–1."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 16.5.1958 s. 2: ÅFK slo Hødd 1–0 på Høddvoll."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Hødd* 1—1»."
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat og sier at ÅFK vant 1–0, som Sunnmørsposten og medlemsbladet for 1958. 1965-bladet har 1–1."
+    locked: false
 tags: []
 aliases: {}
 manual: []
