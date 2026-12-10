@@ -10,17 +10,20 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: framtid
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    date: 1960-10-03
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/75f1cf27cf4d744a71fdd3a7a1f1474e?page=3
     date: 1960-10-03
 providers:
   - providerId: nasjonalbiblioteket
@@ -41,11 +44,19 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Sunnmørsposten mandag 3.10.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla sier at ÅFK ledet 3–0 før Framtid reduserte, og at det endte 5–1. Tidens Krav 3.10.1960 s. 8 har resultatet, men ikke dagen. Ingen avistekst er lagret.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Sunnmørsposten 1960-10-03, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/75f1cf27cf4d744a71fdd3a7a1f1474e?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1960-10-03, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
     page: "60"
@@ -55,3 +66,35 @@ sources:
       - home.score
       - away.score
     note: Resultatlisten (s. 60) fører ÅFK–Framtid 5–1 i høstens seriekamper. Medlemsbladet 1965 s. 15 fører samme rad som 5–0, og det er feil.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - home.score
+    note: Oversikten over 1960 (s. 15) fører «ÅFK—Framtid 5—0» under høsten. Framtids mål er ikke ført herfra, se konflikten.
+confidence: confirmed
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 3.10.1960 s. 6: ÅFK–Framtid 5–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 3.10.1960 s. 4: eget referat, ÅFK–Framtid 5–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1960 s. 60: ÅFK–Framtid 5–1."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Framtid 5—0»."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat med 5–1, som Sunnmørsposten og medlemsbladet for 1960. 50-årsoversikten i 1965 har 5–0."
+    locked: false
+tags: []
+aliases: {}
+manual: []

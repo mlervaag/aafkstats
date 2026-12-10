@@ -20,17 +20,17 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2300
-  withSmpMention: 1477
-  matchReports: 1388
-  postMatchEvidence: 1395
-  canonicalLinked: 1409
-  ocrCorrelated: 1396
-  facsimileReviewed: 1274
+  withSmpMention: 1478
+  matchReports: 1390
+  postMatchEvidence: 1397
+  canonicalLinked: 1411
+  ocrCorrelated: 1398
+  facsimileReviewed: 1276
   noOcrCandidate: 61
   notFound: 0
-  pending: 828
-  residualQueue: 925
-  enrichmentComplete: 1375
+  pending: 826
+  residualQueue: 923
+  enrichmentComplete: 1377
   residualNoOcrCandidate: 61
   residualConflictCandidate: 13
   residualPreviewOnly: 11
@@ -40,8 +40,8 @@ totals:
   goalscorers: 1776
   arenas: 1754
   attendances: 1333
-  referees: 1748
-  halfTimeScores: 2046
+  referees: 1749
+  halfTimeScores: 2047
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
@@ -49,14 +49,14 @@ totals:
   newEvents: 3451
   newArenas: 684
   newAttendances: 525
-  newReferees: 898
-  newHalfTimeScores: 883
+  newReferees: 899
+  newHalfTimeScores: 884
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1988
-  ocrCandidates: 1958
-  visuallyReviewedPages: 1275
+  searchedIssues: 1990
+  ocrCandidates: 1960
+  visuallyReviewedPages: 1277
   averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
@@ -1621,17 +1621,17 @@ seasons:
     averageCandidatesPerReviewedMatch: 3.57
   "1960":
     canonicalMatchesInScope: 32
-    withSmpMention: 25
-    matchReports: 5
-    postMatchEvidence: 5
-    canonicalLinked: 5
-    ocrCorrelated: 3
-    facsimileReviewed: 1
+    withSmpMention: 26
+    matchReports: 7
+    postMatchEvidence: 7
+    canonicalLinked: 7
+    ocrCorrelated: 5
+    facsimileReviewed: 3
     noOcrCandidate: 0
     notFound: 0
-    pending: 27
-    residualQueue: 29
-    enrichmentComplete: 3
+    pending: 25
+    residualQueue: 27
+    enrichmentComplete: 5
     residualNoOcrCandidate: 0
     residualConflictCandidate: 2
     residualPreviewOnly: 0
@@ -1641,8 +1641,8 @@ seasons:
     goalscorers: 1
     arenas: 13
     attendances: 0
-    referees: 3
-    halfTimeScores: 18
+    referees: 4
+    halfTimeScores: 19
     conflictCandidates: 2
     newLineups: 0
     newPlayers: 0
@@ -1650,15 +1650,15 @@ seasons:
     newEvents: 4
     newArenas: 0
     newAttendances: 0
-    newReferees: 1
-    newHalfTimeScores: 1
+    newReferees: 2
+    newHalfTimeScores: 2
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 17
-    ocrCandidates: 15
-    visuallyReviewedPages: 1
-    averageCandidatesPerReviewedMatch: 3
+    searchedIssues: 19
+    ocrCandidates: 17
+    visuallyReviewedPages: 3
+    averageCandidatesPerReviewedMatch: 2.43
   "1961":
     canonicalMatchesInScope: 32
     withSmpMention: 20
@@ -4448,7 +4448,6 @@ queue:
   - 1960-04-24-aalesunds-fk-langevag
   - 1960-04-27-aalesunds-fk-spjelkavik
   - 1960-05-15-braatt-aalesunds-fk
-  - 1960-05-19-aalesunds-fk-skarbovik
   - 1960-05-22-aalesunds-fk-hodd
   - 1960-05-29-aalesunds-fk-clausenengen
   - 1960-06-03-herd-aalesunds-fk
@@ -4466,7 +4465,6 @@ queue:
   - 1960-08-21-aalesunds-fk-kfk
   - 1960-09-04-langevag-aalesunds-fk
   - 1960-09-11-braatt-aalesunds-fk
-  - 1960-10-02-aalesunds-fk-framtid
   - 1960-10-09-molde-fk-aalesunds-fk
   - 1960-10-16-aalesunds-fk-hodd
   - 1961-05-14-aalesunds-fk-langevag
@@ -21001,22 +20999,47 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 3-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
     arena: true
     attendance: false
-    referee: false
+    referee: true
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 0550c1c68e4f60619052f3e07207782f
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600520_78_116_1
+      url: https://www.nb.no/items/0550c1c68e4f60619052f3e07207782f?page=9
+      issued: 1960-05-20
+      page: "10"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1960-05-20, side 10, bekrefter Aalesunds FK–Skarbøvik 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1960-05-22-aalesunds-fk-hodd
     date: 1960-05-22
     season: 1960
@@ -21512,21 +21535,46 @@ entries:
     homeAway: home
     score: 5-1
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
     arena: true
     attendance: false
     referee: false
-    halfTimeScore: false
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 100d8364807df6350846131d208c9745
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19601003_78_230_1
+      url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+      issued: 1960-10-03
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1960-10-03, side 6, bekrefter Aalesunds FK–Framtid 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1960-10-09-molde-fk-aalesunds-fk
     date: 1960-10-09
     season: 1960

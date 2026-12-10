@@ -10282,6 +10282,43 @@ entries:
       canonical: 1-4
       newspaper: 1-2
     note: OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.
+  - matchId: 1960-05-19-aalesunds-fk-skarbovik
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 0550c1c68e4f60619052f3e07207782f
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600520_78_116_1
+        url: https://www.nb.no/items/0550c1c68e4f60619052f3e07207782f?page=9
+        issued: 1960-05-20
+        page: "10"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 0550c1c68e4f60619052f3e07207782f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600520_78_116_1
+    url: https://www.nb.no/items/0550c1c68e4f60619052f3e07207782f?page=9
+    issued: 1960-05-20
+    page: "10"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1960-05-20, side 10, bekrefter Aalesunds FK–Skarbøvik 3–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1960-05-22-aalesunds-fk-hodd
     status: conflict_candidate
     reviewMethod: ocr_api
@@ -10358,6 +10395,43 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1960-10-02-aalesunds-fk-framtid
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 100d8364807df6350846131d208c9745
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19601003_78_230_1
+        url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+        issued: 1960-10-03
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 100d8364807df6350846131d208c9745
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19601003_78_230_1
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    issued: 1960-10-03
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1960-10-03, side 6, bekrefter Aalesunds FK–Framtid 5–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1961-04-16-aalesunds-fk-molde-fk
     status: ocr_correlated
     reviewMethod: facsimile
