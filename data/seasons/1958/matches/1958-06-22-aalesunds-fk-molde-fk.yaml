@@ -1,0 +1,86 @@
+id: 1958-06-22-aalesunds-fk-molde-fk
+date: 1958-06-22
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1958
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: molde-fk
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Trønningdal
+  - type: goal
+    team: away
+    player: Aslak Eikrem
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/360a5a818e533c0aade8a83e5f2d3f31?page=1
+    date: 1958-06-23
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/360a5a818e533c0aade8a83e5f2d3f31?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 23.6.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder oppgjøret «mellom ÅFK og Molde om 3. runderetten på Aksla stadion i går», søndag 22. juni, og Molde vant 2–0 i cupens 2. runde. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/360a5a818e533c0aade8a83e5f2d3f31?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-06-23, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
+    page: "65"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 65) fører ÅFK–Molde 0–2 i NM 1958 2. runde på Aksla stadion.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører kampen under Cupen, trykt «GFK—Molde 0—2».
+  - sourceId: sunnmore-fotballkrets-arsrapport-1958
+    page: "7"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Årsrapporten fører ÅFK–Molde 0–2 i NM 1958 2. runde.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
