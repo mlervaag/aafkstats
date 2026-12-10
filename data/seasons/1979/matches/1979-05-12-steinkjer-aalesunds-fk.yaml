@@ -9,13 +9,24 @@ competition:
 home:
   clubId: steinkjer
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: guldbergaunet-stadion
 neutralVenue: false
-events: []
+referee: Einar Halle
+events:
+  - minute: 13
+    type: goal
+    team: away
+    player: Arne Grønvik
+  - minute: 45
+    stoppage: 1
+    type: goal
+    team: home
+    player: Svein Bragstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2d377b6c6039ea0acc97346a80161152?page=6
@@ -26,11 +37,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2d377b6c6039ea0acc97346a80161152?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-05-14, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -47,3 +63,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
