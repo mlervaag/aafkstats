@@ -16,6 +16,9 @@
 # og Tippecupen mot Brage. «ÅFK leder etter 5 min.» føres som minutt 5 og «Etter halvtimen» som
 # minutt 30.
 #
+# De to siste er privatkampene i oktober mot Aksla og Østsiden. Aksla-referatet har ikke noe dagord,
+# så dagen er fra annonsen og forhåndsomtalen lørdag 7.10. «Etter 5 min.» føres som minutt 5.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1961.yaml
 contract: nb-facsimile-readings@1
@@ -334,3 +337,42 @@ readings:
       Iversen scoret etter et godt kvarter på pasning fra Fladmark. Målet til 2–0 var selvmål av en
       Brage-forsvarer uten navn. ÅFK spilte 2. omgang med ti mann etter at Fladmark ble skadet.
       Tilskuertallet er trykt som drøyt tusen. Dommeren står bare med etternavn. Ingen laguttak.
+  - matchId: 1961-10-07-aalesunds-fk-aksla
+    issueId: "08b18ef1909024aa5b51f8236b0276c1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611009_79_234_1
+    issued: 1961-10-09
+    page: 6
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    referee: Olav Bigset
+    events:
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: goal, team: home, player: Thorbjørn Østrem }
+    note: >-
+      Referatet har ingen minutter. Finsnes satte inn 2–0 i slutten av 1. omgang, og Iversen og Østrem
+      scoret i 2. omgang. Østrem er trykt Torbjørn. Dato, avspark kl. 16 og Aksla stadion er fra
+      annonsen lørdag 7.10 s. 13. Ingen laguttak eller tilskuertall.
+  - matchId: 1961-10-22-aalesunds-fk-ostsiden-il
+    issueId: "00a015e80c56ee8d29bb9ff12edb0850"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19611023_79_246_1
+    issued: 1961-10-23
+    page: 8
+    printed: { home: 3, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1500
+    referee: Arthur Johannessen
+    events:
+      - { minute: 5, type: own_goal, team: home, player: Svedberg }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Kjell Iversen }
+      - { type: own_goal, team: away, player: Aarø }
+      - { type: missed_penalty, team: home, player: Johan Pedersen }
+      - { type: goal, team: home, player: Bror Johansen }
+    eventsWithheld: Østsidens første mål står uten målscorer i referatet.
+    note: >-
+      Svedberg, tidligere FFK, gjorde selvmål til 1–0 etter 5 min. Iversen nikket inn 2–1 før pause.
+      Aarø gjorde selvmål til 2–2, og Johan Pedersen skjøt en straffe utenfor før Bror Johansen nikket
+      inn 3–2. Tilskuertallet er trykt som omlag 1500. Ingen laguttak.
