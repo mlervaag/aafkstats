@@ -1,0 +1,58 @@
+id: 1951-09-09-kfk-aalesunds-fk
+date: 1951-09-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events:
+- minute: 38
+  type: goal
+  team: away
+  player: Gustav Ringdal
+- type: goal
+  team: away
+  player: Thor Refsnes
+- minute: 82
+  type: goal
+  team: home
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/1cc0689fe6a71e7f4e50a3f70bf59336?page=1
+  date: 1951-09-10
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/1cc0689fe6a71e7f4e50a3f70bf59336?page=1
+  retrievedAt: 2026-12-10
+  fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - externalReports
+  - events
+  note: Lest i faksimile av Sunnmørsposten 1951-09-10, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. KFK–AaFK 1–2 på gressbanen i Kristiansund. Gustav Ringdal scoret i 38. minutt, Thor Refsnes headet inn det andre, og KFK reduserte etter 82 minutter. Ingen avistekst er lagret.
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bd3ffb9b678d4fa0868f393e2d4c1b3a?page=2
+  retrievedAt: 2026-12-10
+  fields:
+  - competition
+  note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+manual: []

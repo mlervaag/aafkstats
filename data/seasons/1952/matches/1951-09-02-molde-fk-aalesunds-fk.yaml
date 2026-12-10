@@ -1,0 +1,54 @@
+id: 1951-09-02-molde-fk-aalesunds-fk
+date: 1951-09-02
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+attendance: 1000
+events:
+- minute: 5
+  type: goal
+  team: away
+  player: Karsten Nedregård
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/774bc35b44bd9f79d47884747293ce8b?page=1
+  date: 1951-09-03
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/774bc35b44bd9f79d47884747293ce8b?page=1
+  retrievedAt: 2026-12-10
+  fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - externalReports
+  - attendance
+  - events
+  note: Lest i faksimile av Sunnmørsposten 1951-09-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Molde–AaFK 0–1 på Idrettsplassen i Molde, omlag 1000 tilskuere. Karsten Nedregård headet inn kampens eneste mål etter 5 minutter, etter innlegg fra Ole Walderhaug. Ingen avistekst er lagret.
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bd3ffb9b678d4fa0868f393e2d4c1b3a?page=2
+  retrievedAt: 2026-12-10
+  fields:
+  - competition
+  note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+manual: []
