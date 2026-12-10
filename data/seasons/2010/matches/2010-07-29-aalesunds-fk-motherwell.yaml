@@ -29,6 +29,28 @@ events:
     type: penalty_goal
     team: home
     player: Alexander Mathisen
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Ville Jalasto
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Johan Arneng
+      - Peter Orry Larsen
+      - Magnus Sylling Olsen
+      - Pablo Herrera
+      - Demar Phillips
+      - Tor Hogne Aarøy
+    subs:
+      - Sten Michael Grytebust
+      - Jonatan Tollås Nation
+      - Fredrik Ulvestad
+      - Didrik Fløtre
+      - Trond Fredriksen
+      - Alexander Mathisen
+      - Fredrik Carlsen
 externalReports: []
 providers:
   - providerId: fotmob
@@ -56,6 +78,12 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/304505
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+    note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertall og dommer på siden stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

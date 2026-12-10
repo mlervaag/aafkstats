@@ -36,6 +36,27 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+lineups:
+  home:
+    starters:
+      - Anders Lindegaard
+      - Enar Jääger
+      - Daniel Arnefjord
+      - Ville Jalasto
+      - Amund Skiri
+      - Jonathan Parr
+      - Alexander Mathisen
+      - Trond Fredriksen
+      - Johan Arneng
+      - Khari Stephenson
+      - Tor Hogne Aarøy
+    subs:
+      - Sten Michael Grytebust
+      - Jonatan Tollås Nation
+      - Dan Peter Ulvestad
+      - Fredrik Ulvestad
+      - Diego Silva
+      - Glenn Roberts
 externalReports: []
 providers:
   - providerId: rsssf
@@ -61,6 +82,12 @@ providers:
       - referee
       - events
     note: Lest med rsssf-round-stats@1. Bare felt som sto tomme er fylt.
+  - providerId: espn
+    url: https://www.espn.co.cr/futbol/partido/_/juegoId/292619
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+    note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertall og dommer på siden stemmer med det arkivet har fra før.
 sources: []
 confidence: probable
 conflicts: []

@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: notodden-stadion
 neutralVenue: false
+attendance: 678
 events:
   - minute: 10
     type: red_card
@@ -134,6 +135,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-notodden-fk-aalesunds-fk/preview/1227972
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []

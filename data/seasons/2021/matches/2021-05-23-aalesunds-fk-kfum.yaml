@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 300
 events:
   - minute: 18
     type: substitution
@@ -147,6 +148,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-kfum-kameratene-oslo/preview/2285218
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
 sources: []
 confidence: probable
 conflicts: []
