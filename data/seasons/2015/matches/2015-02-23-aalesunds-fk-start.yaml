@@ -16,6 +16,7 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
+referee: Anders Johansen
 events:
   - minute: 19
     type: goal
@@ -37,7 +38,30 @@ events:
     type: goal
     team: home
     player: Henrik Rørvik Bjørdal
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Mikael Dyrestam
+      - Oddbjørn Lie
+      - Daniel Gretarsson
+      - Henrik Rørvik Bjørdal
+      - Vebjørn Hoff
+      - Sakari Mattila
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Mostafa Abdellaoue
+    subs:
+      - Andreas Lie
+      - Tero Mäntylä
+      - Thomas Skog Martinussen
+      - Peter Orry Larsen
+      - Torbjørn Grytten
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/885ebb5be9eda2ca11fc629a10998080?page=23
+    date: 2015-02-24
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-start/2ryd31#1892208
@@ -55,6 +79,14 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/885ebb5be9eda2ca11fc629a10998080?page=23
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-02-24, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

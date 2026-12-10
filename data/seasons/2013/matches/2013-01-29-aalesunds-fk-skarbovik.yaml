@@ -15,7 +15,9 @@ away:
   clubId: skarbovik
   score: 0
   halfTimeScore: 0
+venueId: storhallen
 neutralVenue: false
+referee: Mathias Kringstad
 events:
   - minute: 25
     type: penalty_goal
@@ -43,7 +45,32 @@ events:
   - minute: 89
     type: goal
     team: home
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Peter Orry Larsen
+      - Kjell Rune Sellin
+      - Michael Barrantes
+      - Christian Myklebust
+      - Leke James
+    subs:
+      - Mathias Rasmussen
+      - Izatullah Ahmadzi
+      - Thomas Skog Martinussen
+      - Torbjørn Grytten
+      - Tor Hogne Aarøy
+      - Magnus Sylling Olsen
+      - Sander Post
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/766ac35e8b6917644e84cc4f8c6545e4?page=29
+    date: 2013-01-30
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/skarbovik-vs-aalesund/1ugcqy#1403778
@@ -61,6 +88,15 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/766ac35e8b6917644e84cc4f8c6545e4?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-01-30, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

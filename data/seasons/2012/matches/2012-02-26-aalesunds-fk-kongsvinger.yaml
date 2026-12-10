@@ -15,7 +15,10 @@ away:
   clubId: kongsvinger
   score: 2
   halfTimeScore: 1
+venueId: storhallen
 neutralVenue: false
+attendance: 815
+referee: Even Myrheim
 events:
   - minute: 7
     type: goal
@@ -37,7 +40,27 @@ events:
     type: goal
     team: home
     player: Lars Fuhre
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Jason Morrison
+      - Fredrik Carlsen
+      - Christian Myklebust
+      - Magnus Sylling Olsen
+      - Demar Phillips
+    subs:
+      - Lars Fuhre
+      - Sander Post
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/329ee363f77e633047646271fecd19f5?page=33
+    date: 2012-02-27
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/kongsvinger-vs-aalesund/29vez4#1161535
@@ -55,6 +78,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/329ee363f77e633047646271fecd19f5?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-02-27, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

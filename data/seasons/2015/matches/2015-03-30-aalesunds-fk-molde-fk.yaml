@@ -16,7 +16,9 @@ away:
   clubId: molde-fk
   score: 2
   halfTimeScore: 1
+venueId: color-line-stadion
 neutralVenue: false
+referee: Ken Henry Johnsen
 events:
   - minute: 21
     type: goal
@@ -34,7 +36,25 @@ events:
     type: goal
     team: home
     player: Leke James
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Andreas Lie
+      - Jo Nymo Matland
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Daniel Gretarsson
+      - Mostafa Abdellaoue
+      - Peter Orry Larsen
+      - Thomas Skog Martinussen
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Leke James
+    subs: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0c7f151b038f151f09349934982400a5?page=23
+    date: 2015-03-31
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-molde/2rxkt2#1892204
@@ -53,6 +73,15 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0c7f151b038f151f09349934982400a5?page=23
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-03-31, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

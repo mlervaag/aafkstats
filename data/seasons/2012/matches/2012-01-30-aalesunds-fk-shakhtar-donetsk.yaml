@@ -36,7 +36,29 @@ events:
     type: goal
     team: away
     player: Yevhen Seleznyov
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Fredrik Carlsen
+      - Fredrik Ulvestad
+      - Christian Myklebust
+      - Michael Barrantes
+      - Demar Phillips
+      - Leke James
+    subs:
+      - Edvard Skagestad
+      - Peter Orry Larsen
+      - Magnus Sylling Olsen
+      - Sander Post
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/40f30af6429e1d76673e870cfb840b7e?page=29
+    date: 2012-01-31
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-shakhtar-donetsk/2pvqk2#1161481
@@ -55,11 +77,18 @@ providers:
       - penaltyShootout
       - events
     note: "Kildestatus: Pen"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40f30af6429e1d76673e870cfb840b7e?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2012-01-31, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
-note: FotMob viser Color Line Stadion som standardspillested for treningskampen; spillestedet er ikke arkivert uten uavhengig bekreftelse.
 conflicts: []
 tags: []
 aliases:
   fotmob: "1161481"
 manual: []
+note: FotMob viser Color Line Stadion som standardspillested for treningskampen; spillestedet er ikke arkivert uten uavhengig bekreftelse.

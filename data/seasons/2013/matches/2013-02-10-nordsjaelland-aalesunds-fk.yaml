@@ -16,6 +16,7 @@ away:
   score: 3
   halfTimeScore: 0
 neutralVenue: false
+referee: Anders Johansen
 events:
   - minute: 9
     type: goal
@@ -36,7 +37,29 @@ events:
     type: goal
     team: away
     player: Leke James
-externalReports: []
+lineups:
+  away:
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Christian Myklebust
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Lars Fuhre
+      - Kjell Rune Sellin
+      - Leke James
+    subs:
+      - Tremaine Stewart
+      - Demar Phillips
+      - Fredrik Carlsen
+      - Tor Hogne Aarøy
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ee4fd07abdf3a21d7dc78b234c9d873e?page=31
+    date: 2013-02-11
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-nordsjaelland/2v2c0d#1389853
@@ -54,6 +77,14 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ee4fd07abdf3a21d7dc78b234c9d873e?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-02-11, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
