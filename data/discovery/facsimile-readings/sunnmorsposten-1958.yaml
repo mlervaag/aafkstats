@@ -23,6 +23,10 @@
 #
 # Så NM 2. runde ÅFK–Molde 0–2 på Aksla stadion 22.6, som SMP 23.6 kaller oppgjøret om 3. runderetten.
 #
+# Så NM 1. runde ÅFK–Rollon 2–1 på Aksla stadion fredag 23.5. Sunnmørsposten legger 1–0 til «etter
+# 8 minutter» av 2. omgang, Sunnmøre Arbeideravis til det fjerde, så målet står uten minutt.
+# Seiersmålet «7 minutter før full tid» føres som 83.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1958.yaml
 contract: nb-facsimile-readings@1
@@ -341,3 +345,20 @@ readings:
     note: >-
       Trønningdal scoret etter 25 minutter, og Aslak Eikrem økte til 0–2 på et hurtig oppløp i andre
       omgang. Avisa kaller kampen oppgjøret om 3. runderetten. Ingen laguttak eller tilskuertall.
+  - matchId: 1958-05-23-aalesunds-fk-rollon
+    issueId: "e662eb0f735a9912bc460b442b67c9e5"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580524_76_117_1
+    issued: 1958-05-24
+    page: 5
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    referee: Jakob Foss
+    refereeClub: Spjelkavik
+    events:
+      - { type: goal, team: home, player: Arne Finsnes }
+      - { type: goal, team: away, player: Arne Jeppesen }
+      - { minute: 83, type: goal, team: home, player: Arne Finsnes }
+    note: >-
+      Arne Jeppesen utliknet for Rollon på et hurtig oppløp, og Arne Finsnes avgjorde. Keeperen Leif
+      Otto Jeppesen er en annen spiller enn målscoreren. Ingen laguttak eller tilskuertall.
