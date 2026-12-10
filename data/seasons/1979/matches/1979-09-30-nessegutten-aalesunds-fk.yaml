@@ -9,23 +9,45 @@ competition:
 home:
   clubId: nessegutten
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Thorbjørn Aas
+events:
+  - minute: 28
+    type: goal
+    team: home
+    player: Ola Augdal
+  - minute: 65
+    type: goal
+    team: home
+    player: Trond Sundal
+  - minute: 72
+    type: goal
+    team: away
+    player: Eivind Syversen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/30d2ab4c190e5d578dbe9cd5498cfe85?page=8
+    date: 1979-10-01
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/9c55cd5bdb658cedc4a562dfb3c277e7?page=6
     retrievedAt: 2026-08-23
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+    fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/30d2ab4c190e5d578dbe9cd5498cfe85?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-10-01, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -41,3 +63,8 @@ sources:
     page: "7"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

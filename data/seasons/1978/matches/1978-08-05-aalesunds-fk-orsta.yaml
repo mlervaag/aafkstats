@@ -14,13 +14,36 @@ away:
   clubId: orsta
   score: 0
   halfTimeScore: 0
-neutralVenue: false
 venueId: kramyra-stadion
+neutralVenue: false
 referee: Per Bjørn Aspehaug
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Jan Refsnæs
+  - minute: 41
+    type: goal
+    team: home
+    player: Arne Grønvik
+  - minute: 52
+    type: goal
+    team: home
+    player: Bjørn Hatlø
+  - minute: 55
+    type: goal
+    team: home
+    player: Terje Eriksen
+  - minute: 60
+    type: goal
+    team: home
+    player: Eivind Syversen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a69aea210e0a2f6a61b0c1409cf67555?page=7
+    date: 1978-08-07
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8dbf853c575b1a25e57afeb191b49f13?page=6
     date: 1978-08-07
 providers:
   - providerId: nasjonalbiblioteket
@@ -38,9 +61,16 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 7.8.1978 s. 8 av en assistent 8. desember 2026. Notisen sier at Aalesund slo Ørsta 5–0 på Kråmyra «lørdag», 5. august, og at det sto 2–0 ved pause. Dommer var Per Bjørn Aspehaug, Frei. Tilskuertallet er ikke oppgitt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8dbf853c575b1a25e57afeb191b49f13?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-08-07, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []
