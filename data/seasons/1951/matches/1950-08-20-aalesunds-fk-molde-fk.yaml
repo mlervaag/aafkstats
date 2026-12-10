@@ -1,0 +1,61 @@
+id: 1950-08-20-aalesunds-fk-molde-fk
+date: 1950-08-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1951
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Sverre Myklebust
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/dab11aa9066d4940a6313e0fdc6502bd?page=1
+    date: 1950-08-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dab11aa9066d4940a6313e0fdc6502bd?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 21.8.1950 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Molde vant 1–0 over AaFK på Aksla stadion «søndag middag», søndag 20. august, med målet i andre omgang. Annonsen for kampen i Sunnmørsposten 19.8.1950 s. 3 setter AaFK først. Tidens Krav 21.8.1950 s. 1 og 3 har samme resultat. Medlemsbladet 1950 (3b73, s. 1) daterer kampen 8.8, men tabellen i Sunnmørsposten 14.8.1950 s. 3 viser at lagene ennå ikke hadde møttes. Kampen hører til sesongen 1950–51. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dab11aa9066d4940a6313e0fdc6502bd?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1950-08-21, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1950 (s. 13) fører «ÅFK—Molde 0—1», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

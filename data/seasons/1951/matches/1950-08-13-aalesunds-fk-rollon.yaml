@@ -1,0 +1,74 @@
+id: 1950-08-13-aalesunds-fk-rollon
+date: 1950-08-13
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1951
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: rollon
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Einar Moen
+events:
+  - minute: 18
+    type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 32
+    type: goal
+    team: away
+    player: Johan Aasen
+  - minute: 60
+    type: goal
+    team: away
+    player: Johan Aasen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ed3429c553ec5a832f5fc39dd3174c61?page=2
+    date: 1950-08-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed3429c553ec5a832f5fc39dd3174c61?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 14.8.1950 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Rollon vant høstens første byoppgjør mot AaFK 2–1 etter 1–1 ved pause, og omtaler «gårsdagens resultat», altså søndag 13. august. Annonsen for kampen i Sunnmørsposten 12.8.1950 s. 3 setter AaFK først og kampen på Aksla stadion, så AaFK var hjemmelaget. Tidens Krav 14.8.1950 s. 1 har samme resultat. Kampen hører til sesongen 1950–51. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed3429c553ec5a832f5fc39dd3174c61?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1950-08-14, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1950 (s. 13) fører «ÅFK—Rollon 1—2», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,91 @@
+id: 1951-05-20-rollon-aalesunds-fk
+date: 1951-05-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1951
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Roven
+events:
+  - type: goal
+    team: away
+    player: Valderhaug
+  - type: goal
+    team: away
+    player: Nedregård
+  - type: goal
+    team: home
+    player: Thor Larsen
+  - minute: 53
+    type: goal
+    team: away
+    player: Thor Refsnes
+  - minute: 65
+    type: goal
+    team: away
+    player: Valderhaug
+  - minute: 90
+    type: goal
+    team: away
+    player: Thor Refsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6f1ae3429339ffe6b090d07dd0982dc0?page=1
+    date: 1951-05-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f1ae3429339ffe6b090d07dd0982dc0?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 21.5.1951 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 1. divisjonskampen mellom Rollon og AaFK ble spilt på Aksla stadion «i går ettermiddag», søndag 20. mai, og at AaFK vant 5–1 etter 2–1 ved pause. Annonsen for kampen i Sunnmørsposten 19.5.1951 s. 3 setter Rollon først, så Rollon var hjemmelaget. Tidens Krav 21.5.1951 s. 1 og 2 har samme resultat. Kampen hører til sesongen 1950–51. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f1ae3429339ffe6b090d07dd0982dc0?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1951-05-21, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1951 (s. 13) fører «ÅFK—Rollon 5—1» under «1. divisjon», uten stjerne.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+    page: "25"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1951 (s. 25) har seieren 5–1 over Rollon i 1. divisjon 7. distrikt våren 1951.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,43 @@
+# Sunnmørsposten 1951: seriekamper i 1. divisjon som Tidens Krav holdt tilbake fordi dagen
+# eller hjemmelaget manglet. Bare fakta er ført: resultat, pause, bane, dommer, målscorere og
+# minutter. Ingen avistekst er lagret utover dagordet i kampfilas note.
+#
+# Minuttet står bare når referatet sier det; «etter 8 min.» i andre omgang føres som 53 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag», «vel» eller «hele» føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1951.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1951-05-20-rollon-aalesunds-fk
+    issueId: "6f1ae3429339ffe6b090d07dd0982dc0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19510521_69_113_1
+    issued: 1951-05-21
+    page: 2
+    printed: { home: 1, away: 5 }
+    halfTime: { home: 1, away: 2 }
+    venue: Aksla stadion
+    attendanceApprox: 2600
+    referee: Roven
+    refereeClub: Clausenengen
+    events:
+      - { type: goal, team: away, player: Valderhaug }
+      - { type: goal, team: away, player: Nedregård }
+      - { type: goal, team: home, player: Thor Larsen }
+      - { minute: 53, printedMinute: "etter 8 min.", type: goal, team: away, player: Thor Refsnes }
+      - { minute: 65, printedMinute: "etter 20 min.", type: goal, team: away, player: Valderhaug }
+      - { minute: 90, printedMinute: "det siste minuttet", type: goal, team: away, player: Thor Refsnes }
+    note: >-
+      Valderhaug scoret etter halvtimen, Nedregård et par minutter senere, og Larsen reduserte
+      like før pausen. Hjemmelaget følger av annonsen 19.5.1951 s. 3. Dommeren er bare gitt med
+      etternavn.
