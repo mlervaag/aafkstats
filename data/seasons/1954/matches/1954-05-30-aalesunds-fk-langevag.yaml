@@ -1,0 +1,75 @@
+id: 1954-05-30-aalesunds-fk-langevag
+date: 1954-05-30
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Rolf Bjerknes
+events:
+  - minute: 87
+    type: goal
+    team: away
+    player: Arild Sandvik
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a315499445db889fe79f60768244618b?page=1
+    date: 1954-05-31
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/422cae42a89d2ba8bf3f2e2828a17151?page=3
+    date: 1954-05-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/422cae42a89d2ba8bf3f2e2828a17151?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 31.5.1954 s. 4 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omtalen sier at Langevåg slo AaFK på Aksla stadion «i går», søndag 30. mai, 1–0. Referatet i Sunnmørsposten 31.5.1954 s. 2 og spalten i Tidens Krav 31.5.1954 s. 2 har samme resultat, men sier ikke dagen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a315499445db889fe79f60768244618b?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-05-31, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/422cae42a89d2ba8bf3f2e2828a17151?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1954-05-31, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1954 (s. 14) fører «ÅFK—Langevåg 0—1» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

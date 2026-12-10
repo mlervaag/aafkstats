@@ -1,0 +1,174 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 3. divisjon Møre 1966: de sju seriekampene
+# Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# AaFK–Molde 6. august og CFK–AaFK 25. september har dagen fra Sunnmøre Arbeideravis,
+# lest i sunnmore-arbeideravis-1966.yaml.
+#
+# Minuttet står bare når referatet sier det; «etter 4 min.» i andre omgang føres som 49 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» eller et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1966.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  "Urke": Paul Urke
+  "Kleive": Jarle Kleive
+  "Bjørge": Arild Bjørge
+  "Johnsen": John Johnsen
+  "Nedregård": Steinar Nedregård
+  "Havnevik": Kjell Havnevik
+  "Bugge Aarøe": Leif Bugge Aarøe
+  "Gjerde": Arnfinn Gjerde
+  "Huus": Anton Huus
+  "Refsnes": Terje Refsnes
+  "Engvik": Odd Arne Engvik
+  "Iversen": Knut Iversen
+  "Espeseth": Arnfinn Espeseth
+  "Nerland": Jan Nerland
+readings:
+  - matchId: 1966-05-14-aalesunds-fk-langevag
+    issueId: "e3d93c0f651d1e51ff50feed7ae15d29"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19660516_84_112_1
+    issued: 1966-05-16
+    page: 3
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 400
+    referee: Sigmund Andersen
+    events:
+      - { minute: 4, printedMinute: "etter 4 min", type: goal, team: home, player: Kjell Havnevik }
+      - { minute: 13, printedMinute: "Ni minutter seinere", type: goal, team: home, player: Gjerde }
+      - { type: goal, team: away, player: Ramnefjell }
+      - { minute: 52, printedMinute: "Alt etter sju minutter", type: goal, team: home, player: Havnevik }
+    lineups:
+      - team: home
+        starters: [Urke, Kleive, Bjørge, Kristoffersen, Johnsen, Harald Aarøe, Dagfinn Ruud-Olsen, Nedregård, Havnevik, Bugge Aarøe, Gjerde]
+      - team: away
+        starters: [Vestre, Sæther, Kipperberg, Aakre, P. V. Sandvik, H. Drågen, K. Kristiansen, Rudi, Grøndal, Ramnefjell, Røssevoll]
+    note: >-
+      Spilt lørdag. Referatet fortsetter på s. 6. Ramnefjell nikket inn et hjørnespark etter
+      halvtimen. Dommerens klubb står ikke. Tidens Krav 16.5.1966 s. 10 har 1–0 ved pause.
+  - matchId: 1966-05-19-herd-aalesunds-fk
+    issueId: "b4911643c01609b4277c7312db97bc17"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19660520_84_114_1
+    issued: 1966-05-20
+    page: 3
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    venue: Aksla stadion
+    events:
+      - { minute: 35, printedMinute: "Etter 35 min.", type: goal, team: away, player: Bugge Aarøe }
+      - { minute: 40, printedMinute: "fem min. etterpå", type: goal, team: home, player: Engvik }
+      - { minute: 47, printedMinute: "Annen omgang var bare to min. gammel", type: goal, team: home, player: Iversen }
+      - { minute: 62, printedMinute: "i det 17. min", type: goal, team: home, player: Espeseth }
+      - { minute: 85, printedMinute: "Fem min. før slutt", type: goal, team: home, player: Iversen }
+    lineups:
+      - team: home
+        starters: [Petter Rødsethol, Leidulf Dahle, Knut Istad, Bjørn Jørgensen, Helge Skulstad, Harald Drønnen, Arnfinn Espeseth, Knut Iversen, Kallen Johannessen, Odd Arne Engvik, Olaf Larsen]
+      - team: away
+        starters: [Paul Urke, Jarle Kleive, Arild Bjørge, Anton Huus, John Johnsen, Harald Aarøe, Dagfinn Ruud Olsen, Leif Bugge Aarøe, Steinar Nedregård, Kjell Havnevik, Arnfinn Gjerde]
+    note: >-
+      Kristi himmelfartsdag. Byoppgjør på Aksla med Herd som hjemmelag. Dommer og tilskuertall er
+      ikke funnet. Tidens Krav 20.5.1966 s. 1 sier søndag og 1–0 til Herd ved pause.
+  - matchId: 1966-05-22-braatt-aalesunds-fk
+    issueId: "afb500e786c060524b2749abb39bcf05"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19660523_84_116_1
+    issued: 1966-05-23
+    page: 2
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    venue: Gressbanen
+    attendanceApprox: 500
+    referee: Bjarne Frostad
+    refereeClub: Olymp
+    events:
+      - { minute: 17, printedMinute: "1. omgangens 17. minutt", type: goal, team: away, player: Kjell Havnevik }
+      - { minute: 49, printedMinute: "Allerede etter 4 min.", type: goal, team: away, player: Leif Bugge Aarøe }
+    note: >-
+      Trykt KFK's grasbane, Kristiansund.
+  - matchId: 1966-08-06-aalesunds-fk-molde-fk
+    issueId: "e5f5cb8b86fbfa91ca7015328fc8ad1d"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19660808_84_181_1
+    issued: 1966-08-08
+    page: 2
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Weiseth
+    events:
+      - { minute: 15, printedMinute: "Etter 15 min.", type: goal, team: home, player: John Johnsen }
+      - { type: goal, team: home, player: Bugge Aarøe }
+    lineups:
+      - team: home
+        starters: [Urke, Kleive, Loe, Harald Aarøe, Oskar Pedersen, Huus, Gjerde, Nedregård, Bugge Aarøe, Refsnes, John Johnsen]
+    note: >-
+      Referatet sier ikke dagen; den er hentet fra Sunnmøre Arbeideravis, lest i
+      sunnmore-arbeideravis-1966.yaml. Minuttet for 2–0 er uklart og føres ikke. Tilskuertallet er
+      gitt som et spenn.
+  - matchId: 1966-09-11-velledalen-ringen-aalesunds-fk
+    issueId: "4d6e43e3a3e2fc6d3471dfc7bf3f94ea"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19660912_84_211_1
+    issued: 1966-09-12
+    page: 6
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    venue: Straumgjerde
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { type: goal, team: home, player: Bård Erstad }
+    note: >-
+      Målet kom i andre omgang, etter pasning fra Lars Kornberg. Banen på Straumgjerde har ingen
+      arenafil. Ingen tilskuertall.
+  - matchId: 1966-09-25-clausenengen-aalesunds-fk
+    issueId: "5961ce82cc77f64c6bf9476bf9a27656"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19660926_84_223_1
+    issued: 1966-09-26
+    page: 6
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    venue: Atlanten stadion
+    referee: Harry Elvsås
+    refereeClub: Molde FK
+    events:
+      - { minute: 6, printedMinute: "Etter seks minutter", type: goal, team: home, player: Nerland }
+      - { type: goal, team: away, player: Bugge Aarøe }
+      - { type: goal, team: home, player: Nerland }
+      - { minute: 80, printedMinute: "10 min. før full tid", type: goal, team: away, player: Leif Havnevik }
+      - { type: missed_penalty, team: away, player: Arild Bjørge }
+    note: >-
+      Referatet sier bare at runden ble spilt i går; dagen er bekreftet av Sunnmøre Arbeideravis.
+      Havnevik er trykt Leif her og i Arbeideravisa, men Kjell om våren. Bjørge brente straffe
+      helt på slutten.
+  - matchId: 1966-10-02-aalesunds-fk-andalsnes
+    issueId: "ae8e0cdab64e958d55ef954a4a67ac56"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19661003_84_279_1
+    issued: 1966-10-03
+    page: 3
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 1 }
+    venue: Nørvebana
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 6, printedMinute: "etter 6 min.", type: goal, team: away, player: Dagfinn Svendsson }
+      - { minute: 15, printedMinute: "etter et kvarter", type: goal, team: home, player: Bugge Aarøe }
+      - { type: goal, team: home, player: Kjell Røhmen }
+      - { minute: 46, printedMinute: "I 2. omg. første minutt", type: goal, team: home, player: Steinar Nedregård }
+      - { minute: 60, printedMinute: "Etter kvarteret", type: goal, team: home, player: Nedregård }
+      - { minute: 61, printedMinute: "minuttet etter", type: goal, team: home, player: Nedregård }
+    note: >-
+      Flyttet fra Aksla til Nørve fordi Aksla var ubrukelig. Røhmen nikket inn midt i omgangen.
+      Åndalsnes-keeper Per Monge ble skadet tidlig i andre omgang og erstattet av Edmund Wiik.
+      Ingen linjedommere.

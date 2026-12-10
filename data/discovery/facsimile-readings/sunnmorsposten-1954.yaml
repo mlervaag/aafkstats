@@ -1,0 +1,81 @@
+# Lesinger fra faksimilen av Sunnmørsposten, landsdelsserien 1954: de tre seriekampene
+# Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Minuttet står bare når referatet sier det; «etter 4 min.» i andre omgang føres som 49 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» eller et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1954.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1954-05-30-aalesunds-fk-langevag
+    issueId: "a315499445db889fe79f60768244618b"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19540531_72_121_1
+    issued: 1954-05-31
+    page: 2
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Rolf Bjerknes
+    refereeClub: SIF
+    events:
+      - { minute: 87, printedMinute: "tre min. før slutt", type: goal, team: away }
+    eventsWithheld: >-
+      Referatet navngir ikke målscoreren. Målet føres fra Sunnmøre Arbeideravis, som gir ham.
+    note: >-
+      Referatet sier ikke dagen; den er hentet fra Sunnmøre Arbeideravis, lest i
+      sunnmore-arbeideravis-1954.yaml.
+  - matchId: 1954-08-11-aalesunds-fk-rollon
+    issueId: "11d037fcf75ca68c60c6b6334c5ae6bf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19540812_72_184_1
+    issued: 1954-08-12
+    page: 3
+    printed: { home: 5, away: 3 }
+    halfTime: { home: 3, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 800
+    referee: Arne Aarøe
+    refereeClub: Molde FK
+    events:
+      - { type: goal, team: home, player: Per Mogstad }
+      - { type: goal, team: home, player: Nedregård }
+      - { type: goal, team: away, player: Heiberg }
+      - { type: goal, team: home }
+      - { minute: 48, printedMinute: "annen omgangs 3. min.", type: goal, team: home, player: Eide }
+      - { type: goal, team: away, player: Rotset }
+      - { type: penalty_goal, team: home, player: Per Mogstad }
+      - { type: goal, team: away, player: Kalvø }
+    eventsWithheld: >-
+      Referatet navngir ikke målscoreren til AaFKs 3–1.
+    note: >-
+      Onsdagskamp. AaFK ledet 2–0 etter vel et kvarter; Heiberg reduserte ved halvtimen.
+  - matchId: 1954-10-10-aalesunds-fk-hodd
+    issueId: "6274f6817ef666fcf4a3875a2eab32b1"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19541011_72_235_1
+    issued: 1954-10-11
+    page: 2
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    venue: Aksla stadion
+    referee: Olav Bigset
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: home, player: Tobben Aarøe }
+      - { type: goal, team: away }
+      - { type: goal, team: home, player: Per Mogstad }
+    eventsWithheld: >-
+      Referatet navngir ikke Hødds målscorer.
+    note: >-
+      Venstreback Tobben Aarøe scoret omgangens eneste mål. Hødd utliknet etter en misforståelse
+      ved AaFK-keeper Aas, og Mogstad avgjorde da et kvarter var gått. Ingen tilskuertall.

@@ -1,0 +1,83 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 3. divisjon Møre 1965: de tre seriekampene
+# Tidens Krav ikke ga dagen for. Bare fakta fra referatene. Ingen avistekst, ingen bilder.
+#
+# Minuttet står bare når referatet sier det; «etter 4 min.» i andre omgang føres som 49 med det
+# trykte minuttet ved siden av. Et mål uten minutt står i den rekkefølgen referatet gir. Navngir
+# referatet ikke alle målscorerne, står målene her, men ikke i kampfila. Et tilskuertall gitt
+# som «om lag» eller et spenn føres ikke.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1965.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+names:
+  "Bugge Aarøe": Leif Bugge Aarøe
+  "Espeseth": Arnfinn Espeseth
+  "Jansen": Odd Inge Jansen
+  "Odda Pedersen": Oddmund Pedersen
+  "Bakken": Olav Bakken
+readings:
+  - matchId: 1965-08-15-herd-aalesunds-fk
+    issueId: "0215d405e84a1ec2f4dfea8e76734305"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19650816_83_187_1
+    issued: 1965-08-16
+    page: 3
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Aksla stadion
+    attendanceApprox: 1000
+    referee: Arne Henningsen
+    refereeClub: Guard
+    events:
+      - { minute: 25, printedMinute: "I omgangens 25. min.", type: goal, team: away, player: Bugge Aarøe }
+      - { minute: 66, printedMinute: "gått 21 min. av omgangen", type: goal, team: home, player: Espeseth }
+    note: >-
+      Byoppgjør på Aksla med Herd som hjemmelag. Høstens første seriekamp. Referatet fortsetter på
+      s. 6.
+  - matchId: 1965-09-11-langevag-aalesunds-fk
+    issueId: "a36be9eecaa560feadd7508e12975413"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19650913_83_211_1
+    issued: 1965-09-13
+    page: 3
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    referee: Valle
+    refereeClub: Aksla
+    events:
+      - { type: goal, team: away, player: Jansen }
+      - { type: goal, team: home, player: Nymark }
+      - { type: goal, team: home, player: Per Vidar Sandvik }
+      - { type: goal, team: away, player: Jansen }
+      - { type: yellow_card, team: away }
+    note: >-
+      Ingen minutter. Spilt lørdag. Referatet fortsetter på s. 6. En AaFK-spiller fikk advarsel i
+      sluttminuttene, uten navn. Tilskuertallet er gitt som et spenn.
+  - matchId: 1965-09-19-clausenengen-aalesunds-fk
+    issueId: "c98b40c24eccd49ce8409f3564c18cb3"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19650920_83_217_1
+    issued: 1965-09-20
+    page: 6
+    printed: { home: 3, away: 4 }
+    halfTime: { home: 1, away: 3 }
+    venue: Atlanten stadion
+    attendanceApprox: 500
+    referee: Asbjørn Talsethagen
+    refereeClub: Molde
+    events:
+      - { minute: 15, type: goal, team: home, player: Olav Bakken }
+      - { type: goal, team: away, player: Oddmund Pedersen }
+      - { type: goal, team: away, player: Odd Inge Jansen }
+      - { minute: 40, type: goal, team: away, player: Odda Pedersen }
+      - { minute: 62, printedMinute: "I det 17. min.", type: goal, team: home, player: Bakken }
+      - { minute: 68, printedMinute: "i det 23 min.", type: goal, team: away, player: Jansen }
+      - { minute: 85, printedMinute: "fem minutter før slutt", type: goal, team: home, player: Kjell Pedersen }
+    note: >-
+      Pedersen utliknet etter en halvtime, og Jansen ga AaFK ledelsen sju minutter senere.
+      Pedersen er trykt Odda Pedersen ved det andre målet.

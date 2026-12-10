@@ -1,0 +1,103 @@
+id: 1953-05-25-aalesunds-fk-langevag
+date: 1953-05-25
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Odd Uri Øverland
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/313b892838ead0fcaa0f9f94aa7aa064?page=1
+    date: 1953-05-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/313b892838ead0fcaa0f9f94aa7aa064?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten tirsdag 26.5.1953 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Langevåg og AaFK møttes på stadion «annen pinsedags kveld», mandag 25. mai, og at lagene delte poengene med 2–2 etter 1–1 ved pause. Høstkampen 1952 ble spilt i Langevåg, så AaFK er hjemmelaget. Tidens Krav 26.5.1953 s. 4 sier 1–1, men Romsdalsposten 26.5.1953 s. 2 har 2–2. Se konflikten. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/313b892838ead0fcaa0f9f94aa7aa064?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-05-26, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører «ÅFK—Langevåg 2—2» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 26.5.1953 s. 2, lest i faksimile: lagene delte poengene med 2–2."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 26.5.1953 s. 4: «uavgjorte kamp mot Ålesund, 1—1»."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Romsdalsposten 26.5.1953 s. 2, lest i faksimile: Langevåg tapte ett poeng mot Ålesund, 2–2."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 13: «ÅFK—Langevåg 2—2»."
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmørsposten og Romsdalsposten har hvert sitt referat dagen etter med 2–2, og medlemsbladet har det samme. Tidens Krav står alene med 1–1.
+    locked: false
+  - field: away.score
+    values:
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 26.5.1953 s. 2, lest i faksimile: lagene delte poengene med 2–2."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 26.5.1953 s. 4: «uavgjorte kamp mot Ålesund, 1—1»."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Romsdalsposten 26.5.1953 s. 2, lest i faksimile: Langevåg tapte ett poeng mot Ålesund, 2–2."
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 13: «ÅFK—Langevåg 2—2»."
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: Sunnmørsposten og Romsdalsposten har hvert sitt referat dagen etter med 2–2, og medlemsbladet har det samme. Tidens Krav står alene med 1–1.
+    locked: false
+tags: []
+aliases: {}
+manual: []

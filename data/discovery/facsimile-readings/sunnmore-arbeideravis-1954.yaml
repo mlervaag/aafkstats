@@ -1,0 +1,30 @@
+# Lesing fra faksimilen av Sunnmøre Arbeideravis 31.5.1954: dagen og målscoreren for
+# AaFK–Langevåg 30. mai. Referatet i Sunnmørsposten (sunnmorsposten-1954.yaml) sier ikke
+# dagen og navngir ikke målscoreren. Bare fakta. Ingen avistekst, ingen bilder.
+#
+# Føres inn etter sunnmorsposten-1954.yaml med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1954.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+reviewLog: false
+readings:
+  - matchId: 1954-05-30-aalesunds-fk-langevag
+    issueId: "422cae42a89d2ba8bf3f2e2828a17151"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19540531_31_121_1
+    issued: 1954-05-31
+    page: 4
+    printed: { home: 0, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Aksla stadion
+    events:
+      - { minute: 87, printedMinute: "3 minutter før slutt", type: goal, team: away, player: Arild Sandvik }
+    note: >-
+      Omtalen av runden sier at Langevåg slo AaFK på Aksla stadion i går, søndag 30. mai.
+      Målscoreren var ytre venstre.

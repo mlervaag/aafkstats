@@ -29,7 +29,8 @@ describe("Medlemsblad 1965 (Vol. 16 nr. 1–6)", () => {
     // Manglende dato betyr «ikke oppfinn dato», ikke «ikke koble til kjent kamp».
     // Seriekampene med Nord-Gossen, KFK, Molde, CFK og Åndalsnes fikk dato fra Tidens Krav i 2026.
     // Serieåpningen mot Herd sto på 23. mai etter en OCR-kobling, men den dagen var ÅFK i
-    // Kristiansund; Tidens Krav plasserer den på Aksla 2. mai.
+    // Kristiansund; Tidens Krav plasserer den på Aksla 2. mai. Herd-, Langevåg- og CFK-kampene
+    // om høsten fikk dagen fra Sunnmørsposten senere i 2026.
     expect(koblet.map((r) => [r.round, r.matchId])).toEqual([
       [null, "1965-05-02-aalesunds-fk-herd"],
       [null, "1965-05-09-nord-gossen-aalesunds-fk"],
@@ -38,9 +39,12 @@ describe("Medlemsblad 1965 (Vol. 16 nr. 1–6)", () => {
       [null, "1965-05-30-aalesunds-fk-molde-fk"],
       [null, "1965-06-13-aalesunds-fk-clausenengen"],
       [null, "1965-06-20-andalsnes-aalesunds-fk"],
+      [null, "1965-08-15-herd-aalesunds-fk"],
       [null, "1965-09-26-aalesunds-fk-nord-gossen"],
       [null, "1965-08-29-molde-fk-aalesunds-fk"],
       [null, "1965-09-05-aalesunds-fk-kfk"],
+      [null, "1965-09-11-langevag-aalesunds-fk"],
+      [null, "1965-09-19-clausenengen-aalesunds-fk"],
       [null, "1965-10-03-aalesunds-fk-andalsnes"],
       [null, "1965-06-27-aalesunds-fk-herd"],
       [3, "1965-08-01-aalesunds-fk-rosenborg-bk"],
@@ -49,8 +53,8 @@ describe("Medlemsblad 1965 (Vol. 16 nr. 1–6)", () => {
       [null, "1965-07-12-stalkameratene-aalesunds-fk"],
       [null, "1965-06-20-aalesunds-fk-herd"],
     ]);
-    // De øvrige 19 mangler entydig kampidentitet og står ukoblet.
-    expect((season?.results ?? []).filter((r) => r.matchId === null)).toHaveLength(19);
+    // De øvrige 16 mangler entydig kampidentitet og står ukoblet.
+    expect((season?.results ?? []).filter((r) => r.matchId === null)).toHaveLength(16);
   });
 
   it("stemmer med bladets egne kontrollsummer for sesongen", () => {

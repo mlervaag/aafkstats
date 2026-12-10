@@ -67,8 +67,9 @@ describe("autoritativ discovery closure-ledger", () => {
     expect(stale.every((entry) => entry.review.validity === "requires_revalidation")).toBe(true);
     expect(stale.every((entry) => entry.review.sourceCoordinateAtReview?.season !== entry.currentCoordinate.season)).toBe(true);
     // Åtte av de sytten gjelder 1965-bladets linjer for 1954, som nå er koblet
-    // til kamper datert fra Tidens Krav. Da står de ikke lenger i køen.
-    expect(report.closureQueue.bySelection.pilot.requiresRevalidation).toHaveLength(9);
+    // til kamper datert fra Tidens Krav. Da står de ikke lenger i køen. To til, Ørsta 1952 og
+    // Rollon 1953, er koblet til kamper datert fra Sunnmørsposten.
+    expect(report.closureQueue.bySelection.pilot.requiresRevalidation).toHaveLength(7);
 
     const wave2 = report.entries.filter((entry) => entry.selection === "wave2");
     expect(wave2.filter((entry) => entry.currentCoordinate.season >= 1945 && entry.currentCoordinate.season <= 1954)).toHaveLength(67);
@@ -81,7 +82,8 @@ describe("autoritativ discovery closure-ledger", () => {
     // og Spjelkavik, samt 1958-linjene som er koblet til kamper lest i Sunnmørsposten.
     // Sju andre rader fra høsten 1956 er koblet til kamper lest i Tidens Krav.
     // KFK- og Langevåg-radene fra våren 1957 i årets medlemsblad er også koblet. Det samme er to
-    // rader fra kretsens vårcup i april 1958 og tre fra Herds sommercup i juli 1958.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(56);
+    // rader fra kretsens vårcup i april 1958, tre fra Herds sommercup i juli 1958 og CFK-raden fra
+    // høsten 1965, koblet til kampen Sunnmørsposten daterer.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(55);
   }, 120_000);
 });
