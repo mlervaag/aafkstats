@@ -19,29 +19,29 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2289
-  withSmpMention: 1468
-  matchReports: 1379
-  postMatchEvidence: 1386
-  canonicalLinked: 1400
-  ocrCorrelated: 1387
-  facsimileReviewed: 1265
+  canonicalMatchesInScope: 2290
+  withSmpMention: 1469
+  matchReports: 1380
+  postMatchEvidence: 1387
+  canonicalLinked: 1401
+  ocrCorrelated: 1388
+  facsimileReviewed: 1266
   noOcrCandidate: 61
   notFound: 0
   pending: 826
   residualQueue: 923
-  enrichmentComplete: 1366
+  enrichmentComplete: 1367
   residualNoOcrCandidate: 61
   residualConflictCandidate: 13
   residualPreviewOnly: 11
   residualFixtureOnly: 0
   residualWeakCandidate: 10
   lineups: 1219
-  goalscorers: 1766
-  arenas: 1741
+  goalscorers: 1767
+  arenas: 1742
   attendances: 1329
-  referees: 1737
-  halfTimeScores: 2035
+  referees: 1738
+  halfTimeScores: 2036
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
@@ -49,14 +49,14 @@ totals:
   newEvents: 3439
   newArenas: 684
   newAttendances: 524
-  newReferees: 890
-  newHalfTimeScores: 875
+  newReferees: 891
+  newHalfTimeScores: 876
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 1979
-  ocrCandidates: 1949
-  visuallyReviewedPages: 1266
+  searchedIssues: 1980
+  ocrCandidates: 1950
+  visuallyReviewedPages: 1267
   averageCandidatesPerReviewedMatch: 1.33
 seasons:
   "1915":
@@ -1540,29 +1540,29 @@ seasons:
     visuallyReviewedPages: 12
     averageCandidatesPerReviewedMatch: 1.2
   "1958":
-    canonicalMatchesInScope: 27
-    withSmpMention: 22
-    matchReports: 22
-    postMatchEvidence: 22
-    canonicalLinked: 22
-    ocrCorrelated: 22
-    facsimileReviewed: 21
+    canonicalMatchesInScope: 28
+    withSmpMention: 23
+    matchReports: 23
+    postMatchEvidence: 23
+    canonicalLinked: 23
+    ocrCorrelated: 23
+    facsimileReviewed: 22
     noOcrCandidate: 0
     notFound: 0
     pending: 5
     residualQueue: 5
-    enrichmentComplete: 22
+    enrichmentComplete: 23
     residualNoOcrCandidate: 0
     residualConflictCandidate: 0
     residualPreviewOnly: 0
     residualFixtureOnly: 0
     residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 12
-    arenas: 23
+    goalscorers: 13
+    arenas: 24
     attendances: 1
-    referees: 15
-    halfTimeScores: 19
+    referees: 16
+    halfTimeScores: 20
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -1570,14 +1570,14 @@ seasons:
     newEvents: 37
     newArenas: 0
     newAttendances: 1
-    newReferees: 15
-    newHalfTimeScores: 18
+    newReferees: 16
+    newHalfTimeScores: 19
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 24
-    ocrCandidates: 24
-    visuallyReviewedPages: 21
+    searchedIssues: 25
+    ocrCandidates: 25
+    visuallyReviewedPages: 22
     averageCandidatesPerReviewedMatch: 1.09
   "1959":
     canonicalMatchesInScope: 28
@@ -18238,6 +18238,57 @@ entries:
     reviewStatus: pending
     enrichmentStatus: residual
     residualReason: pending
+  - matchId: 1958-04-13-aalesunds-fk-molde-fk
+    date: 1958-04-13
+    season: 1958
+    opponent: Molde FK
+    opponentClubId: molde-fk
+    competition: treningskamp
+    homeAway: home
+    score: 1-4
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: true
+    arena: true
+    attendance: false
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 48731c6af3e4c2f64557b7f00ab9c2d9
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580414_76_85_1
+      url: https://www.nb.no/items/48731c6af3e4c2f64557b7f00ab9c2d9?page=1
+      issued: 1958-04-14
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1958-04-14, side 2, bekrefter Aalesunds FK–Molde FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-04-15-aalesunds-fk-aksla
     date: 1958-04-15
     season: 1958

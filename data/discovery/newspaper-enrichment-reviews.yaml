@@ -8854,6 +8854,45 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1957-09-09, side 2, bekrefter Aalesunds FK–Spjelkavik 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1958-04-13-aalesunds-fk-molde-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 48731c6af3e4c2f64557b7f00ab9c2d9
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580414_76_85_1
+        url: https://www.nb.no/items/48731c6af3e4c2f64557b7f00ab9c2d9?page=1
+        issued: 1958-04-14
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 48731c6af3e4c2f64557b7f00ab9c2d9
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19580414_76_85_1
+    url: https://www.nb.no/items/48731c6af3e4c2f64557b7f00ab9c2d9?page=1
+    issued: 1958-04-14
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1958-04-14, side 2, bekrefter Aalesunds FK–Molde FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1958-04-15-aalesunds-fk-aksla
     status: ocr_correlated
     reviewMethod: facsimile
