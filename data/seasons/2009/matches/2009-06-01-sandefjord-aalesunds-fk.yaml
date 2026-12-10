@@ -154,10 +154,16 @@ conflicts:
         providerId: rsssf
       - value: Tommy Skjerven
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Tom Harald Hagen
+        providerId: espn
+        note: ESPN-kampsiden gameId 267704, lest 9. desember 2026.
+    resolved: true
+    chosen: Tom Harald Hagen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: ESPN har Tom Harald Hagen som dommer, som RSSSF. To av tre kilder har Hagen.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-06-01-sandefjord-aalesunds-fk
