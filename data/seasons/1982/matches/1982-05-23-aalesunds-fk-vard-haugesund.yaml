@@ -24,9 +24,29 @@ events:
     type: goal
     team: home
     player: Bjørn Andersen
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Nils Skuggen
+      - John Helge Aam
+      - Bjørn Andersen
+      - Stig Kavli
+      - Jan Erik Sørnes
+      - Harald Thorsen
+      - Arild Holm
+    subs:
+      - Tore Kristoffersen
+      - Bjørn Hatlø
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9dd371bd58a91575a5bd3a3a833721ee?page=8
+    date: 1982-05-24
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/66d3ef1ff90e24180f39b817fbf55601?page=11
     date: 1982-05-24
 providers:
   - providerId: fotball-no
@@ -54,6 +74,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1982-05-24, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/66d3ef1ff90e24180f39b817fbf55601?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-05-24, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

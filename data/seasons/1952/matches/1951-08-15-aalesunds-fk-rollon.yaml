@@ -1,0 +1,60 @@
+id: 1951-08-15-aalesunds-fk-rollon
+date: 1951-08-15
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+attendance: 1000
+events:
+- minute: 3
+  type: goal
+  team: home
+  player: Karsten Nedregård
+- type: goal
+  team: away
+  player: Nygård-Olsen
+- type: goal
+  team: home
+  player: Thor Refsnes
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/67c587e33c3fc1344b17a7f10ea22a8b?page=1
+  date: 1951-08-16
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/67c587e33c3fc1344b17a7f10ea22a8b?page=1
+  retrievedAt: 2026-12-10
+  fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - externalReports
+  - attendance
+  - events
+  note: 'Lest i faksimile av Sunnmørsposten 1951-08-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Byoppgjøret på Stadion onsdag 15. august: Aalesunds FK knep poengene med 2–1 over Rollon, omlag 1000 tilskuere. Nedregård scoret i 3. minutt, Nygård-Olsen utlignet, og Thor Refsnes avgjorde. Referatet sier ikke hvem som var hjemmelag; AaFK er ført som hjemmelag fordi Rollon–AaFK 11. mai 1952 var returkampen i samme serie. Ingen avistekst er lagret.'
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bd3ffb9b678d4fa0868f393e2d4c1b3a?page=2
+  retrievedAt: 2026-12-10
+  fields:
+  - competition
+  note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+manual: []

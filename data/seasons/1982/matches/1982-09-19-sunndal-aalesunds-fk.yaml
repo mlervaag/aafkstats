@@ -30,6 +30,22 @@ events:
   - minute: 45
     type: own_goal
     team: away
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Jens Skarbø
+      - Stig Kavli
+      - Bjørn Hatlø
+      - John Helge Aam
+      - Harald Thorsen
+      - Stan Williams
+      - Elling Kjerstad
+    subs:
+      - Jarle Myking
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/587f9485217a8c6628993b6edc6d2bab?page=8
@@ -37,6 +53,9 @@ externalReports:
   - publisher: Driva
     url: https://www.nb.no/items/956aba55d79d72257ad5b8ed343224a4?page=11
     date: 1982-09-21
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/a585e8bd9a0a910e9915093a2c02bd58?page=9
+    date: 1982-09-20
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
@@ -72,6 +91,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Driva 1982-09-21, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a585e8bd9a0a910e9915093a2c02bd58?page=9
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-09-20, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820920-587f9485217a8c6628993b6edc6d2bab
     page: "9"

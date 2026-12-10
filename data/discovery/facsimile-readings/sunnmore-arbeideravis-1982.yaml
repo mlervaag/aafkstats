@@ -1,0 +1,518 @@
+# Lesinger fra faksimilen av Sunnmøre Arbeideravis, AaFKs seriekamper i 2. divisjon 1982.
+# Bare fakta. Ingen avistekst, ingen bilder, og ingen karakterer.
+#
+# Fra 26. april 1982 trykker avisa «SA-børsen» ved referatene: en karakter fra 1 til 6 til
+# hver spiller på sunnmørslagene i 2. og 3. divisjon. Børsen gir dermed AaFKs lag, og
+# kampfaktaboksen ved siden av gir innbytterne («Innbyttere: AaFK — Stig Kavli 17 min. for
+# Arild Holm»). Karakterene er en vurdering og føres ikke.
+#
+# Slik leses laget:
+# - Står det 11 i børsen, er de elleve startet. Innbyttere som spilte kort, får ikke
+#   karakter, men står i kampfakta og føres som innbyttere.
+# - Står det 12 eller 13 («Sum 12 mann», «Sum 11 mann»), er innbytterne ført sist. Det
+#   stemmer i alle de seks kampene der kampfakta også nevner byttet (Steinkjer 2.5., Brann
+#   13.6., Vard 23.5., KFK 31.5., Sunndal 6.6. og Mo 15.8.). Der kampfakta ikke nevner
+#   byttet, føres de siste som innbyttere uten hvem de erstattet, og lesingen sier det.
+# - Minuttet ved innbytteren («17 min.») kan være tida på banen og føres ikke.
+#
+# Hjemmelagets lag føres også når det er et sunnmørslag med egen børs (Hødd).
+# Cupkampene har ingen børs.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmore-arbeideravis-1982.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmøre Arbeideravis
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+reviewLog: false
+names:
+  # Kallenavn og forbokstaver for de samme to spillerne.
+  Akken Skuggen: Nils Skuggen
+  Nils A. Skuggen: Nils Skuggen
+  Bobo Aam: John Helge Aam
+  Jon Helge Aam: John Helge Aam
+  John H. Aam: John Helge Aam
+  Jon H. Aam: John Helge Aam
+  # Trykkfeil i børsen 23.8. og 16.8.; kampfakta og de andre børsene har Aam og Sandal.
+  John Helge Aas: John Helge Aam
+  Geir Standal: Geir Sandal
+  Eyvind Syversen: Eivind Syversen
+  Eivind Syvertsen: Eivind Syversen
+readings:
+  - matchId: 1982-04-25-hodd-aalesunds-fk
+    issueId: "5044369df4558163e90031514ebf69a3"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820426_59_94_1
+    issued: 1982-04-26
+    page: 12
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 2000
+    referee: Steinar Aas
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 21, type: penalty_goal, team: home, player: Otto Sundgot }
+      - { minute: 35, type: goal, team: away, player: Arild Holm }
+      - { minute: 59, type: goal, team: home, player: Jan Arild Roppen }
+      - { minute: 87, type: goal, team: away, player: Stig Kavli }
+      - { type: yellow_card, team: away, player: Bjørn Andersen }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+    lineups:
+      - team: home
+        starters: [Vidar Ulstein, Einar Warholm, Audun Wingsternes, Otto Sundgot, Tor Hasund, Håvard Hånes, Bjørn Moldskred, Stig Ulstein, Jon Ove Ringstad, Jan Arild Roppen, Jon Åge Sundal]
+        substitutes:
+          - { player: Einar Magne Skeide, replaced: Stig Ulstein }
+          - { player: Per Rune Tødenes, replaced: Jon Ove Ringstad }
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Steinar Krøvel, Akken Skuggen, Bjørn Andersen, Eivind Syversen, Jarle Myking, Stan Williams, Jon Helge Aam, Harald Thorsen, Arild Holm]
+        substitutes:
+          - { player: Stig Kavli, replaced: Arild Holm }
+          - { player: Jan Erik Sørnes, replaced: Torgeir Skauvik }
+    note: Kampfakta s. 12, SA-børsen for begge lag s. 13.
+  - matchId: 1982-05-02-aalesunds-fk-steinkjer
+    issueId: "3e01fb7b987c576bbbfde9f31a277c66"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820503_59_99_1
+    issued: 1982-05-03
+    page: 12
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 2000
+    referee: Per Berge
+    refereeClub: Goma
+    events:
+      - { minute: 60, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 79, type: goal, team: away, player: Ivar Vaadahl }
+      - { type: yellow_card, team: away, player: Bjørn Johnsen }
+    eventsWithheld: Arbeideravis har Ivar Vaadahl på Steinkjers mål, Sunnmørsposten Joar Vaadal på straffe.
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Nils Skuggen, Steinar Krøvel, Bjørn Andersen, Eivind Syversen, Jarle Myking, Bobo Aam, Stan Williams, Arild Holm, Harald Thorsen]
+        substitutes:
+          - { player: Stig Kavli, replaced: Arild Holm }
+          - { player: Jan Erik Sørnes, replaced: Bjørn Andersen }
+    note: Børsen fører 12 med Kavli sist; kampfakta sier Kavli kom inn for Holm.
+  - matchId: 1982-05-09-mo-il-aalesunds-fk
+    issueId: "3843bb82c355a91806537ff4716fada3"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820510_59_104_1
+    issued: 1982-05-10
+    page: 8
+    printed: { home: 2, away: 1 }
+    attendance: 850
+    referee: Steinar Aas
+    refereeClub: Stjørdals-Blink
+    events:
+      - { minute: 16, type: penalty_goal, team: home, player: Jarle Råum }
+      - { minute: 56, type: goal, team: home, player: Jarle Råum }
+      - { minute: 64, type: goal, team: away, player: Arild Holm }
+      - { type: yellow_card, team: home, player: Sverre Vågan }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Nils Skuggen, Steinar Krøvel, Jan Erik Sørnes, Eivind Syversen, Jarle Myking, Jon Helge Aam, Stan Williams, Arild Holm, Harald Thorsen]
+        substitutes:
+          - { player: Stig Kavli }
+    note: Børsen fører 12 med Kavli sist. Kampfakta nevner ingen bytter, så det er ukjent hvem Kavli erstattet.
+  - matchId: 1982-05-16-aalesunds-fk-varegg-fotball-men
+    issueId: "1fa890b49d08c4917f0db726aa9de358"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820518_59_110_1
+    issued: 1982-05-18
+    page: 12
+    printed: { home: 5, away: 1 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 1500
+    referee: Bjørn Kronborg
+    refereeClub: Lillehammer
+    events:
+      - { minute: 21, type: penalty_goal, team: home, player: Harald Thorsen }
+      - { minute: 38, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 46, type: goal, team: home, player: Roger Holand }
+      - { minute: 49, type: goal, team: away, player: Bjørn Frantzen }
+      - { minute: 62, type: goal, team: home, player: Arild Holm }
+      - { minute: 83, type: goal, team: home, player: Arild Holm }
+      - { type: yellow_card, team: home, player: Bobo Aam }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Nils Skuggen, Jan Erik Sørnes, John Helge Aam, Harald Thorsen, Stig Kavli, Arild Holm, Roger Holand]
+        substitutes:
+          - { player: Bjørn Andersen, replaced: Jan Erik Sørnes }
+          - { player: Tore Kristoffersen, replaced: Stig Kavli }
+    note: Kampfakta s. 12, SA-børsen s. 13.
+  - matchId: 1982-05-20-vidar-aalesunds-fk
+    issueId: "942432be9c6881515d5172879b32d7ba"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820521_59_112_1
+    issued: 1982-05-21
+    page: 8
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 600
+    referee: Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 65, type: penalty_goal, team: home, player: Geir Lunde }
+      - { minute: 72, type: goal, team: away, player: Stig Kavli }
+      - { minute: 75, type: goal, team: away, player: Stig Kavli }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Steinar Krøvel, Gunnar Hagen, Akken Skuggen, Jan Erik Sørnes, Bobo Aam, Harald Thorsen, Stig Kavli, Arild Holm, Roger Holand]
+        substitutes:
+          - { player: Bjørn Andersen }
+    note: Børsen fører 12 med Bjørn Andersen sist. Kampfakta nevner ingen bytter, så det er ukjent hvem han erstattet.
+  - matchId: 1982-05-23-aalesunds-fk-vard-haugesund
+    issueId: "66d3ef1ff90e24180f39b817fbf55601"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820524_59_114_1
+    issued: 1982-05-24
+    page: 12
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendanceApprox: 1500
+    referee: Arild Ødegaard
+    refereeClub: Malmefjorden
+    events:
+      - { minute: 63, type: goal, team: home, player: Bjørn Andersen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Akken Skuggen, Bobo Aam, Bjørn Andersen, Stig Kavli, Jan Erik Sørnes, Harald Thorsen, Arild Holm]
+        substitutes:
+          - { player: Tore Kristoffersen, replaced: Bobo Aam }
+          - { player: Bjørn Hatlø, replaced: Stig Kavli }
+  - matchId: 1982-05-31-kfk-aalesunds-fk
+    issueId: "b0a4a57b1304bad7bce1c1573b07958e"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820601_59_120_1
+    issued: 1982-06-01
+    page: 9
+    printed: { home: 0, away: 2 }
+    halfTime: { home: 0, away: 1 }
+    attendance: 800
+    referee: Leif Henriksen
+    refereeClub: Hamar
+    events:
+      - { minute: 15, type: goal, team: away, player: Jon H. Aam }
+      - { minute: 80, type: goal, team: away, player: Stig Kavli }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Steinar Krøvel, Nils Skuggen, Bjørn Andersen, Jan Erik Sørnes, Stig Kavli, Harald Thorsen, John H. Aam, Arild Holm, Tore Kristoffersen]
+        substitutes:
+          - { player: Bjørn Hatlø, replaced: Tore Kristoffersen }
+          - { player: Geir Sandal, replaced: Bjørn Andersen }
+    note: Kampfakta lister byttene for begge lag uten lag. Hatlø og Sandal er AaFK-spillere (Sandal spilte for AaFK i 1983); de to andre byttene er KFKs.
+  - matchId: 1982-06-06-aalesunds-fk-sunndal
+    issueId: "76325fc7ba98faf10c9a8f47ffdde314"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820607_59_125_1
+    issued: 1982-06-07
+    page: 9
+    printed: { home: 0, away: 0 }
+    attendance: 1500
+    referee: Jonny Taule
+    refereeClub: Brann
+    events:
+      - { type: yellow_card, team: away, player: Willy Nicholaisen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Nils A. Skuggen, Eivind Syversen, Jan Erik Sørnes, Bobo Aam, Jarle Myking, Stig Kavli, Harald Thorsen, Arild Holm]
+        substitutes:
+          - { player: Tore Kristoffersen, replaced: Harald Thorsen }
+  - matchId: 1982-06-13-aalesunds-fk-sk-brann
+    issueId: "b6ee91f0cff7c42c9b312f20ef24555b"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820614_59_131_1
+    issued: 1982-06-14
+    page: 13
+    printed: { home: 2, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    attendance: 3500
+    referee: Torbjørn Aas
+    refereeClub: Brage
+    events:
+      - { minute: 23, type: goal, team: away, player: Finn Krogh }
+      - { minute: 36, type: goal, team: home, player: Harald Thorsen }
+      - { minute: 44, type: goal, team: home, player: Stan Williams }
+      - { minute: 64, type: goal, team: away, player: Geir Austvik }
+      - { type: yellow_card, team: away, player: Ingvar Dalhaug }
+      - { type: yellow_card, team: home, player: Torgeir Skauvik }
+      - { type: yellow_card, team: home, player: Bobo Aam }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Nils Skuggen, Jan Erik Sørnes, John Helge Aam, Bjørn Hatlø, Stan Williams, Harald Thorsen, Stig Kavli]
+        substitutes:
+          - { player: Eivind Syversen, replaced: Steinar Krøvel }
+          - { player: Arild Holm, replaced: Torgeir Skauvik }
+    note: Børsen fører 12 med Syversen sist; kampfakta sier Syversen kom inn for Krøvel.
+  - matchId: 1982-06-20-haugar-aalesunds-fk
+    issueId: "213fa75b2f8e9c6b6691e84ceadd1971"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820621_59_137_1
+    issued: 1982-06-21
+    page: 9
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendanceApprox: 1000
+    referee: Hans O. Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 25, type: goal, team: home, player: Peter Osborne }
+      - { minute: 48, type: goal, team: home, player: Peter Osborne }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Nils Skuggen, Eivind Syversen, Bjørn Hatlø, Jan Erik Sørnes, Jon Helge Aam, Stan Williams, Harald Thorsen, Stig Kavli]
+        substitutes:
+          - { player: Jarle Myking }
+          - { player: Arild Holm }
+    note: Børsen fører 13 med Myking og Holm sist. Kampfakta nevner ingen bytter, så det er ukjent hvem de erstattet.
+  - matchId: 1982-06-26-aalesunds-fk-kopervik-3
+    issueId: "ed56e96f7b2f9690c80b85cbf22ffc98"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820628_59_144_1
+    issued: 1982-06-28
+    page: 11
+    printed: { home: 0, away: 0 }
+    attendance: 600
+    referee: Jan G. Kvam
+    refereeClub: Strindheim
+    events:
+      - { type: yellow_card, team: away, player: Bjørn Halvorsen }
+      - { type: yellow_card, team: away, player: Harald Aase }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Bjørn Hatlø, Gunnar Hagen, Eivind Syversen, Steinar Krøvel, Jan Erik Sørnes, Bobo Aam, Stan Williams, Harald Thorsen, Stig Kavli]
+        substitutes:
+          - { player: Arild Holm, replaced: Stig Kavli }
+          - { player: Geir Sandal, replaced: Steinar Krøvel }
+  - matchId: 1982-08-01-aalesunds-fk-hodd
+    issueId: "7e7d18b5c91723da89447bbd89b933fb"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820802_59_174_1
+    issued: 1982-08-02
+    page: 10
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 2 }
+    attendanceApprox: 2000
+    referee: Robert Iversen
+    refereeClub: Rollon
+    events:
+      - { minute: 25, type: goal, team: away, player: Bjørn Moldskred }
+      - { minute: 30, type: goal, team: away, player: Otto Sundgot }
+      - { minute: 35, type: goal, team: home, player: Stig Kavli }
+      - { type: yellow_card, team: home, player: Steinar Krøvel }
+      - { type: yellow_card, team: home, player: Nils A. Skuggen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Nils Skuggen, Steinar Krøvel, Eivind Syversen, Stig Kavli, Jan Erik Sørnes, John Helge Aam, Stan Williams, Harald Thorsen, Jarle Myking]
+        substitutes:
+          - { player: Elling Kjerstad, replaced: Stan Williams }
+          - { player: Geir Sandal, replaced: Stig Kavli }
+      - team: away
+        starters: [Vidar Ulstein, Einar Warholm, Otto Sundgot, Audun Wingsternes, Tor Hasund, Stig Ulstein, Jan Ove Ringstad, Bjørn Moldskred, Arnleif Gjerde, Jon Åge Sundal, Jan Arild Roppen]
+        substitutes:
+          - { player: Eldar Nestad, replaced: Einar Warholm }
+          - { player: Einar Magne Skeide, replaced: Stig Ulstein }
+  - matchId: 1982-08-08-steinkjer-aalesunds-fk
+    issueId: "46cae5efe32b39e950a74928a31f287c"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820809_59_180_1
+    issued: 1982-08-09
+    page: 13
+    printed: { home: 4, away: 2 }
+    halfTime: { home: 2, away: 1 }
+    attendance: 1000
+    referee: Jan Gunnar Kvam
+    refereeClub: Strindheim
+    events:
+      - { minute: 3, type: goal, team: home, player: Jan Ola Ertsås }
+      - { minute: 27, type: goal, team: home, player: Dag Granamo }
+      - { minute: 41, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 51, type: goal, team: home, player: Bjørn Johansen }
+      - { minute: 72, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 90, stoppage: 1, printedMinute: "91", type: goal, team: home, player: Joar Vaadal }
+      - { type: yellow_card, team: home, player: Geir Mediås }
+      - { type: yellow_card, team: away, player: Steinar Krøvel }
+      - { type: yellow_card, team: away, player: Eivind Syvertsen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Nils Skuggen, Gunnar Hagen, Steinar Krøvel, Eivind Syvertsen, Stig Kavli, Jan Erik Sørnes, Jon Helge Aam, Bjørn Andersen, Harald Thorsen, Jarle Myking]
+        substitutes:
+          - { player: Reidar Roald }
+    note: Børsen fører 12 med Roald sist; kampfakta nevner ingen bytter. Referatet kaller kampen «lørdagens oppgjør», mens arkivet har søndag 8.8.
+  - matchId: 1982-08-15-aalesunds-fk-mo-il
+    issueId: "a5b6ff054cef8f0b9b17e5fdff800b14"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820816_59_186_1
+    issued: 1982-08-16
+    page: 9
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 1200
+    referee: Frank Skadal
+    refereeClub: Brann
+    events:
+      - { minute: 10, type: goal, team: home, player: Harald Thorsen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Nils Skuggen, Gunnar Hagen, Geir Standal, Stig Kavli, Jan Erik Sørnes, John Helge Aam, Bjørn Andersen, Harald Thorsen, Jarle Myking]
+        substitutes:
+          - { player: Stan Williams, replaced: Stig Kavli }
+          - { player: Bjørn Hatlø, replaced: Jan Erik Sørnes }
+    note: Børsen fører 12 med Williams sist; kampfakta sier Williams kom inn for Kavli.
+  - matchId: 1982-08-22-varegg-fotball-men-aalesunds-fk
+    issueId: "64d963696b5dd96f8faa91a3dd9d8e79"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820823_59_192_1
+    issued: 1982-08-23
+    page: 8
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 3, away: 0 }
+    attendanceApprox: 400
+    referee: Dag Tallaksen
+    refereeClub: Torridal
+    events:
+      - { minute: 7, type: goal, team: home, player: Atle Hellesø }
+      - { minute: 39, type: goal, team: home, player: Trond Totland }
+      - { minute: 41, type: goal, team: home, player: Trond Totland }
+      - { minute: 90, type: goal, team: away, player: Jarle Myking }
+      - { type: yellow_card, team: away, player: John Helge Aam }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Geir Sandal, Nils Skuggen, Steinar Krøvel, Bjørn Andersen, Eivind Syversen, Jan Erik Sørnes, John Helge Aas, Tore Kristoffersen, Harald Thorsen, Jarle Myking]
+        substitutes:
+          - { player: Reidar Roald, replaced: Sverre Engeskar }
+          - { player: Stan Williams, replaced: Tore Kristoffersen }
+  - matchId: 1982-08-29-aalesunds-fk-vidar
+    issueId: "2f907d387df74a603134329f32376587"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820830_59_198_1
+    issued: 1982-08-30
+    page: 13
+    printed: { home: 0, away: 3 }
+    halfTime: { home: 0, away: 1 }
+    attendanceApprox: 600
+    referee: Per Berge
+    refereeClub: Goma
+    events:
+      - { minute: 18, type: goal, team: away, player: Jan Fjetland }
+      - { minute: 59, type: goal, team: away, player: Jan Fjetland }
+      - { minute: 87, type: goal, team: away, player: Jan Fjetland }
+    lineups:
+      - team: home
+        starters: [Reidar Roald, Bjørn Andersen, Nils Skuggen, Steinar Krøvel, Jens Skarbø, Geir Sandal, Eyvind Syversen, Jan Erik Sørnes, Stan Williams, Harald Thorsen, Jarle Myking]
+        substitutes:
+          - { player: Arild Holm, replaced: Jarle Myking }
+          - { player: Stig Kavli, replaced: Eyvind Syversen }
+  - matchId: 1982-09-04-vard-haugesund-aalesunds-fk
+    issueId: "acfb42b806dc14b5e7a5c7a2aae6205a"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820906_59_204_1
+    issued: 1982-09-06
+    page: 9
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 0 }
+    attendance: 802
+    referee: Hans Olav Instefjord
+    refereeClub: Nordnes
+    events:
+      - { minute: 45, type: goal, team: home, player: Egil Severeid }
+      - { minute: 59, type: goal, team: away, player: Harald Thorsen }
+      - { minute: 90, stoppage: 1, printedMinute: "91", type: goal, team: home, player: Egil Severeid }
+      - { type: yellow_card, team: home, player: Martin Chivers }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Nils Skuggen, Steinar Krøvel, Bjørn Hatlø, Geir Sandal, John Helge Aam, Tore Kristoffersen, Harald Thorsen, Elling Kjerstad]
+        substitutes:
+          - { player: Stan Williams, replaced: Geir Sandal }
+          - { player: Jan Erik Sørnes, replaced: Bjørn Hatlø }
+  - matchId: 1982-09-12-aalesunds-fk-kfk
+    issueId: "c7d84e8596919eebb35882b4bbc0a4b1"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820913_59_210_1
+    issued: 1982-09-13
+    page: 12
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 400
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { minute: 8, type: goal, team: away, player: Jan Åge Wiik }
+      - { minute: 32, type: goal, team: home, player: Elling Kjerstad }
+      - { minute: 65, type: goal, team: away, player: Bjørn Nordheim }
+      - { type: yellow_card, team: away, player: Jan Åge Wiik }
+      - { type: yellow_card, team: away, player: Rune Gregersen }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Nils Skuggen, Bjørn Hatlø, Stan Williams, John H. Aam, Tore Kristoffersen, Harald Thorsen, Elling Kjerstad]
+        substitutes:
+          - { player: Stig Kavli, replaced: Tore Kristoffersen }
+          - { player: Jarle Myking, replaced: Elling Kjerstad }
+  - matchId: 1982-09-19-sunndal-aalesunds-fk
+    issueId: "a585e8bd9a0a910e9915093a2c02bd58"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820920_59_216_1
+    issued: 1982-09-20
+    page: 10
+    printed: { home: 2, away: 1 }
+    attendanceApprox: 600
+    referee: Kåre Erlandsen
+    refereeClub: Isfjorden
+    events:
+      - { minute: 24, type: goal, team: home, player: Roar Negård }
+      - { minute: 40, type: goal, team: home, player: Olav Thorvaldsen }
+      - { minute: 46, type: own_goal, team: away }
+      - { type: yellow_card, team: home, player: Johnny Sørvik }
+    eventsWithheld: Selvmålet står på 46. minutt, men boksen har 2-1 ved pause. Pause og mål føres derfor ikke herfra.
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Jens Skarbø, Stig Kavli, Bjørn Hatlø, Jon Helge Aam, Harald Thorsen, Stan Williams, Elling Kjerstad]
+        substitutes:
+          - { player: Jarle Myking, replaced: Harald Thorsen }
+  - matchId: 1982-09-26-sk-brann-aalesunds-fk
+    issueId: "13aebc61d08259eb07c6a7cde8b99866"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19820927_59_222_1
+    issued: 1982-09-27
+    page: 13
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 0, away: 0 }
+    attendance: 6500
+    referee: Dag Tallaksen
+    refereeClub: Torridal
+    events:
+      - { minute: 60, type: goal, team: home, player: Ingvar Dalhaug }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Steinar Krøvel, Gunnar Hagen, Jens Skarbø, John Helge Aam, Stig Kavli, Bjørn Hatlø, Harald Thorsen, Stan Williams, Elling Kjerstad]
+        substitutes:
+          - { player: Nils A. Skuggen, replaced: Torgeir Skauvik }
+          - { player: Jarle Myking, replaced: Elling Kjerstad }
+    note: Kampfakta s. 13, SA-børsen s. 12.
+  - matchId: 1982-10-03-aalesunds-fk-haugar
+    issueId: "fb48d25b30f867c40fbc3cd134a7cc36"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19821004_59_228_1
+    issued: 1982-10-04
+    page: 11
+    printed: { home: 2, away: 0 }
+    halfTime: { home: 2, away: 0 }
+    attendance: 1100
+    referee: Arild Ødegård
+    refereeClub: Malmefjord
+    events:
+      - { minute: 10, type: goal, team: home, player: Stig Kavli }
+      - { minute: 45, type: goal, team: home, player: Harald Thorsen }
+      - { type: yellow_card, team: home, player: Steinar Krøvel }
+      - { type: yellow_card, team: away, player: Peter Osborne }
+      - { type: yellow_card, team: away, player: Pål Sæflo }
+    lineups:
+      - team: home
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Jens Skarbø, Stig Kavli, Bjørn Hatlø, Jon Helge Aam, Harald Thorsen, Stan Williams, Elling Kjerstad]
+        substitutes:
+          - { player: Jarle Myking, replaced: Elling Kjerstad }
+          - { player: Tore Kristoffersen, replaced: Stig Kavli }
+  - matchId: 1982-10-10-kopervik-3-aalesunds-fk
+    issueId: "780640accdc0616957c18a871269cefe"
+    urn: URN:NBN:no-nb_digavis_sunnmoerearbeideravis_null_null_19821011_59_234_1
+    issued: 1982-10-11
+    page: 8
+    printed: { home: 1, away: 2 }
+    halfTime: { home: 1, away: 0 }
+    venue: Åsebøen stadion
+    referee: Birger Olsen
+    refereeClub: Viking
+    events:
+      - { minute: 1, type: goal, team: home, player: Rune Kristiansen }
+      - { minute: 51, type: goal, team: away, player: Stan Williams }
+      - { minute: 80, type: goal, team: away, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: Harald Thorsen }
+      - { type: yellow_card, team: away, player: John Helge Aam }
+      - { type: yellow_card, team: home, player: Rune Kristiansen }
+    lineups:
+      - team: away
+        starters: [Sverre Engeskar, Torgeir Skauvik, Gunnar Hagen, Steinar Krøvel, Jens Skarbø, Stig Kavli, Bjørn Hatlø, John Helge Aam, Harald Thorsen, Stan Williams, Elling Kjerstad]
+    note: Kampfakta oppgir 342 betalende tilskuere og nevner ingen bytter; børsen fører 11.

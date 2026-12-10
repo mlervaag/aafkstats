@@ -20,9 +20,28 @@ neutralVenue: false
 attendance: 1500
 referee: Jonny Taule
 events: []
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Gunnar Hagen
+      - Nils Skuggen
+      - Eivind Syversen
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Jarle Myking
+      - Stig Kavli
+      - Harald Thorsen
+      - Arild Holm
+    subs:
+      - Tore Kristoffersen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7db830a5c5e4d98347f84b31a72acfb1?page=6
+    date: 1982-06-07
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/76325fc7ba98faf10c9a8f47ffdde314?page=8
     date: 1982-06-07
 providers:
   - providerId: fotball-no
@@ -51,6 +70,13 @@ providers:
       - attendance
       - referee
     note: Lest i faksimile av Sunnmørsposten 1982-06-07, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/76325fc7ba98faf10c9a8f47ffdde314?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-06-07, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820607-7db830a5c5e4d98347f84b31a72acfb1
     page: "7"
