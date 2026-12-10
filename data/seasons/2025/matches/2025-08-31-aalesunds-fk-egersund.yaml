@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 referee: Stian Røvig Sletner
+attendance: 3957
 events:
   - minute: 6
     type: missed_penalty
@@ -188,6 +189,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: footballcritic
+    url: https://www.footballcritic.com/obos-ligaen-aalesunds-fk-egersunds-ik/preview/3603079
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+    note: Bare tilskuertallet er hentet. Dato, resultat og dommer på kampsiden stemmer med arkivet.
 sources: []
 confidence: probable
 conflicts: []

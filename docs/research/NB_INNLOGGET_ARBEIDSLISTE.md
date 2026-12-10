@@ -39,6 +39,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1997 | Sunnmørsposten | 27 av 27 | |
 | 1998 | Sunnmørsposten | 29 av 29 | |
 | 1999 | Sunnmørsposten | 25 av 25 | |
+| 1999–2000 | Adresseavisen | 14 | Laguttak med begge lag for kampene mot trønderlagene, Sunndal og Averøykameratene i 1999, og Sunndal og Orkla borte i 2000. Se 1999 |
 | 2000 | Sunnmørsposten | 23 av 23 | |
 | 2001 | Sunnmørsposten | 33 | |
 | 2002 | Sunnmørsposten | 34 av 36 | Velledalen/Ringen–AaFK (NM), Åsane–AaFK 2. juni |
@@ -1220,6 +1221,16 @@ Tromsdalen rykket opp, slik sesongfila sier.
   Volda 19. september har ikke tilskuertall, og den mot Volda har heller ikke bane.
 - Navn: «Hermann Ekeberg» er ført som Herman Ekeberg, og «Jon A. Ibbeland» som Jon Arild
   Ibbeland, slik boksen i juli skriver ham.
+
+Adresseavisen trykket bokser med begge lagene for 12 av kampene i 1999 og for Sunndal og
+Orkla borte i 2000 (`adresseavisen-1999-2000.yaml`). Det ga AaFKs lag i 12 kamper i 1999, der
+bare returkampen mot Tromsdalen hadde det fra før, og målrekka i AaFK–Sunndal 2. mai, der
+Adresseavisen er enig med Sunnmørsposten (straffe i 20. og Sunde i 72.). AaFKs lag mangler
+fortsatt i 12 kamper i 1999: Hødd (NM), Molde 2, Skarbøvik, Træff, Ørsta og Volda (begge
+kampene mot hver) og AaFK–Tromsdalen. Romsdals Budstikke trykker bare Moldes lag, og Møre,
+Møre-Nytt, Vikebladet Vestposten, Nordlys, VG, Dagbladet og Sulaposten har ikke AaFKs lag i
+søket. Adresseavisen er uenig med arkivet om tilskuertallet i fem kamper og om målminuttene i
+sju. Uenighetene står i kampfilene og er ikke avgjort.
 
 ### 2004
 

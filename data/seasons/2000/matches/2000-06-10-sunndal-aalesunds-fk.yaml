@@ -58,6 +58,23 @@ lineups:
       - Anders Bonde Bakken
       - Anders Nergård
       - Sondre Holmeide
+  away:
+    starters:
+      - Frank Mathiesen
+      - Marius Aam
+      - Amund Skiri
+      - Arnt Vidar Fiskerstrand
+      - Øyvind Gjerde
+      - Herman Ekeberg
+      - Johnny Vattøy
+      - Trond Fredriksen
+      - Ola Engvik
+      - Roy Magne Sunde
+      - Erling Ytterland
+    subs:
+      - Joachim Torp
+      - Ole Johnny Ødegaard
+      - Tom Gøran Jønsson
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9a2e02f39a18b655c1cde1a64327d7d4?page=22
@@ -65,6 +82,9 @@ externalReports:
   - publisher: Driva
     url: https://www.nb.no/items/f895dca152d20547a9efe95b89d68c4b?page=10
     date: 2000-06-14
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/125aca175e9097aa761b8b97fb43925e?page=43
+    date: 2000-06-13
 providers:
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=119411&underside=kamper
@@ -103,6 +123,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Driva 2000-06-14, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/125aca175e9097aa761b8b97fb43925e?page=43
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 2000-06-13, side 44, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

@@ -80,9 +80,45 @@ events:
     type: goal
     team: home
     player: Roy Magne Sunde
+lineups:
+  home:
+    starters:
+      - Frank Mathiesen
+      - Herman Ekeberg
+      - Marius Aam
+      - Joachim Torp
+      - Erling Ytterland
+      - Glenn Hartmann
+      - Erik Brekken
+      - Pål Stadsnes
+      - Trond Fredriksen
+      - Ole Johnny Ødegaard
+      - Kenneth Ove Sunde
+    subs:
+      - Henrik Arntsen
+      - Christian Busæt
+      - Roy Magne Sunde
+  away:
+    starters:
+      - Bjørn T. Hoseth
+      - Robert Tidemansen
+      - Chris Totev
+      - Jan Erik Nordseth
+      - Anders Hustad
+      - Malvin Husby
+      - Leif Inge Hoseth
+      - Dan Kronberg
+      - Torkild Røsand
+      - Jøran Sandøy
+      - Kenneth Kvalheim
+    subs:
+      - Martin Ansgard Gustad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/318845597d5895cddd41d9bf2cb01409?page=16
+    date: 1999-06-28
+  - publisher: Adresseavisen
+    url: https://www.nb.no/items/be4dde1c69eb7bba790cb4157ca265e7?page=31
     date: 1999-06-28
 providers:
   - providerId: fotball-no
@@ -110,6 +146,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-06-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/be4dde1c69eb7bba790cb4157ca265e7?page=31
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Adresseavisen 1999-06-28, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []
