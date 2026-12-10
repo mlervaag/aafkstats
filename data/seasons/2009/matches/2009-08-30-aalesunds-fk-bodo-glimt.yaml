@@ -145,10 +145,16 @@ conflicts:
         providerId: rsssf
       - value: 42 Johan Lædre Bjørdal (b), 44 selvmål Johan Lædre Bjørdal (h)
         providerId: nasjonalbiblioteket
-    resolved: false
-    decision: unresolved
+      - value: "44 selvmål Runar Berg (h)"
+        providerId: espn
+        note: ESPN-kampsiden gameId 279324, lest 9. desember 2026.
+    resolved: true
+    chosen: "42 Johan Lædre Bjørdal (b), 44 selvmål Runar Berg (h)"
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: ESPN har selvmålet i 44. minutt på Runar Berg, som RSSSF. To av tre kilder har Berg.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-08-30-aalesunds-fk-bodo-glimt
