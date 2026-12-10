@@ -10,6 +10,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | Sesong | Avis | Kamper lest | Ikke funnet |
 | --- | --- | --- | --- |
 | 1936–1947 | Sunnmørsposten | 26 av 39 | Bare kamper som manglet felt. Ni er ikke funnet i avisa, AaFK–Drafn 1947 var mot Drammens Ballklubb en annen dag, to ga ikke noe nytt, og KFK–AaFK 1945 (bare banen mangler) er ikke lest. Se avvikene under 1936–1947 |
+| 1948–1954 | Sunnmørsposten | 63 av 73 | Bare kamper som manglet felt. Ti kamper fra 1948 er ikke funnet med samme dato og motstander. Referatene har ingen laguttak. Se avvikene under 1948–1954 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -211,6 +212,75 @@ Datoer der avisa sier noe annet enn kampfila. Datoene er ikke endret, og lesinge
 
 KFK–AaFK 2–2 i Kristiansund 16. juni 1946 (SMP 17.6.1946 s. 2) finnes ikke i arkivet. Kampen
 er ikke opprettet.
+
+### 1948–1954
+
+Lesingen fylte bare tomme felt. Disse ti kampene fra 1948 ble ikke funnet i Sunnmørsposten med
+samme dato og motstander. Alle har resultatet fra oversikten i medlemsbladet fra 1965 og
+referatet fra den automatiske OCR-koblingen. Flere ser ut til å være juniorkamper eller kamper i
+lavere divisjoner som er ført som A-kamper. De må vurderes mot de andre kildene før noe
+endres:
+
+- `1948-04-21-aalesunds-fk-rollon` (7–0): SMP 22.4 s. 2 har bare forhåndsomtale av kampen på
+  Nørve onsdag 28.4, og SMP 29.4 har intet referat. SMP 19.5 s. 4 har «Aa.F.K.–Rollon 7–0 i
+  juniorkamp», spilt 18.5.
+- `1948-05-17-langevag-aalesunds-fk` (5–2): ukeoversikten i SMP 20.5 s. 3 har Sykkylven–Langevåg
+  5–2 lørdag og ingen kamp mellom AaFK og Langevåg.
+- `1948-05-18-aalesunds-fk-rollon` (4–0): SMP 19.5 s. 4 har bare juniorkampen 7–0, og at Herd
+  trakk seg fra 3. divisjonskampen mot ÅFK.
+- `1948-05-23-aalesunds-fk-lyn` (4–1): SMP 24.5 s. 2 har ingen slik kamp. ÅFK spilte mot Molde
+  borte samme dag, og tabellen gir ÅFK én kamp og ett mål den helga.
+- `1948-06-06-aalesunds-fk-sarpsborg` (1–0): SMP 7.6 s. 3 har ingen slik kamp; Sarpsborg står
+  bare i Østfold-serien. Utgaven har derimot vennskapskampen ÅFK–Molde 4–1 på Nørve lørdag 5.6
+  (pause 1–1, 1000–1200 tilskuere, ingen målscorere). Den finnes ikke i arkivet og er ikke
+  opprettet.
+- `1948-06-13-traeff-aalesunds-fk` (1–1): SMP 14.6 s. 3 har «Ørsta–Aa.F.K. 1–1 i juniorkamp».
+  Træff tapte 0–3 for Veblungsnes på Molde samme dag.
+- `1948-08-22-kfk-aalesunds-fk` (1–1): tabellen i SMP 23.8 gir ÅFK to seire og ingen uavgjort
+  etter helga. SMP 4.10 s. 2 har ÅFK–KFK 1–1 i 1. divisjon på Nørve søndag 3.10, om lag 1500
+  tilskuere, pause 0–0, Per Mogstad i 65. minutt og utligning ved Brun, dommer Caspar Smidt,
+  Molde. Kampen ser ut til å være den samme, med feil dato og feil hjemmelag.
+- `1948-09-12-aalesunds-fk-rollon` (1–0): SMP 13.9 s. 2 har Herd–Rollon 2–1 på Nørve og ÅFKs lag
+  i 2. divisjon mot Stranda 2–0.
+- `1948-10-03-molde-fk-aalesunds-fk` (2–1): ukens idrettsfasit i SMP 5.10 s. 2 sier at
+  1. divisjonskampen 3.10 var ÅFK–KFK 1–1 på Nørve.
+- `1948-10-17-orsta-aalesunds-fk` (4–2): SMP 19.10 s. 2 har Hareid–Aa.F.K. 4–2 i 3. divisjon på
+  Nørve. SMP 18.10 har Molde–Rollon 1–0 og ingen kamp mellom Ørsta og ÅFK.
+
+Datoer der avisa sier noe annet enn kampfila. Datoene er ikke endret, og lesingene har det i notatet:
+
+- `1948-05-24-molde-fk-aalesunds-fk`: «på Molde i går» i utgaven 24.5, altså søndag 23.5.
+- `1948-07-04-aalesunds-fk-bodo-glimt`: vennskapskampen gikk «fredag», altså 2.7.
+- `1948-08-09-aalesunds-fk-rollon`: søndag 8.8 («i går» i utgaven 9.8, og «8. august» i utgaven 10.8).
+- `1951-09-16-sarpsborg-aalesunds-fk`: «på Sarpsborg bane lørdag», altså 15.9.
+
+Hjemmelaget: referatet sier at `1948-04-18-aalesunds-fk-skarbovik` gikk i Skarbøvik, og avisa
+fører `1952-05-20-herd-aalesunds-fk` som «AaFK–Herd 2–1» på Aksla stadion.
+
+Uenigheter som er ført som konflikter i kampfila:
+
+- `1950-09-17-braatt-aalesunds-fk`: arkivet har O. Walderhaug som scorer av begge målene,
+  Sunnmørsposten senterløper Grimstad.
+- `1952-06-08-aalesunds-fk-kfk`: arkivet har selvmål av KFK-keeper Mokkelbost i 3. minutt og
+  Frank Aspen i 64. Sunnmørsposten gir 3. minutt til Sulebust, som stakk imellom da back og
+  keeper ikke ble enige, og 65. minutt til ytre høyre Roe. Larsen og Ringdal skiller med ett og
+  to minutter.
+- `1952-10-12-kfk-aalesunds-fk`: dommer «Edvard Roven» i arkivet, «Edvin Roven» hos
+  Sunnmørsposten.
+
+Skrivemåter der arkivet og avisa er uenige:
+
+- `1954-09-05-molde-fk-aalesunds-fk`: dommer «Olai Moe» i arkivet, «Olai Hoel, Træff» hos
+  avisa, som skriver det samme i `1953-08-16-molde-fk-aalesunds-fk`.
+- `1954-05-27-kfk-aalesunds-fk`: dommer «Guldal» eller «Guldahl».
+- `1952-08-10-clausenengen-aalesunds-fk`: dommer «Rolf Naess» eller «Rolf Naes».
+- `1954-08-15-langevag-aalesunds-fk`: dommerens klubb er trykt «Rollan». Arkivet har Hauknes i
+  57. minutt, avisa uten minutt.
+
+Der avisa bare forkorter dommernavnet arkivet har (`1949-09-04` «Sv. Myklebust»,
+`1950-09-17` «Kvendseth» og `1954-10-17` «Henriksen»), står dommeren bare i notatet.
+`1953-07-07-aalesunds-fk-moss` hadde to dommere, Sverre Myklebust i 1. omgang og Arthur
+Johannessen i 2., og feltet er ikke fylt.
 
 ### 1980
 
@@ -1119,7 +1189,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1947 for kampene som manglet felt. Kampene fra 1936–1947 som ikke ble funnet, står
+   1936–1954 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i

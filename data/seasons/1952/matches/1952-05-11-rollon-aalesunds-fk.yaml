@@ -9,28 +9,43 @@ competition:
 home:
   clubId: rollon
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Olav Bigseth
+events:
+  - type: goal
+    team: home
+    player: Ørvar Tollås
+  - type: goal
+    team: home
+    player: Sverre Abelseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/32c4a03b1520514829ea890dcddc9ec1?page=1
     date: 1952-05-13
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5291eebed7c575535014350b36e216b8?page=2
+    date: 1952-05-12
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/32c4a03b1520514829ea890dcddc9ec1?page=1
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5291eebed7c575535014350b36e216b8?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-05-12, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
     page: "48"
@@ -47,3 +62,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

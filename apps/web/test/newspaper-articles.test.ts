@@ -80,8 +80,10 @@ describe("Avisartikler i webarkivet", () => {
     // Åsane–AaFK 2002 manglet artikkel fra før. Sju privat- og turneringskamper fra 1961 kom til med
     // referatet i Sunnmørsposten, og Rollon-kampen også med referatet i Sunnmøre Arbeideravis. Fire
     // til fra juni og juli 1961 kom til med referatet i Sunnmørsposten, og to fra oktober 1961.
-    expect(articles).toHaveLength(1750);
-    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1426);
+    // Sunnmørsposten 1948–1954, lest med innlogget tilgang, lenket 44 referater til, og fem kamper
+    // fikk sin første artikkel.
+    expect(articles).toHaveLength(1794);
+    expect(new Set(articles.map((article) => article.matchId)).size).toBe(1431);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
     // mot klubbene på Nordmøre 1982–1999 som har faktaboks. De fire andre
@@ -129,6 +131,8 @@ describe("Avisartikler i webarkivet", () => {
     const fremad = season.matches.find((match) => match.matchId === "1951-07-13-aalesunds-fk-fremad");
     expect(aksla?.newspaperArticleCount).toBe(1);
     expect(fremad?.newspaperArticleCount).toBe(1);
-    expect(season.matches.some((match) => match.newspaperArticleCount === 0)).toBe(true);
+    // Etter lesingen av Sunnmørsposten 1948–1954 har hver kamp i 1951 en artikkel. Kampene
+    // uten artikkel hentes fra en sesong etter 2009, der avisene ikke er lest.
+    expect(loadSeason(2015)!.matches.some((match) => match.newspaperArticleCount === 0)).toBe(true);
   });
 });

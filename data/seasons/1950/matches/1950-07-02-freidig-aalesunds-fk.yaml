@@ -9,18 +9,19 @@ competition:
 home:
   clubId: freidig
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+referee: Martin Gjelset
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1950-07-03 s. 5
-    date: 1950-07-03
     url: https://www.nb.no/items/8f77f6a54287930c55cd7ae462aca146?page=4
+    date: 1950-07-03
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/8f77f6a54287930c55cd7ae462aca146?page=4
@@ -33,8 +34,17 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f77f6a54287930c55cd7ae462aca146?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1950-07-03, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-62fa
+    fields: []
   - sourceId: sunnmorsposten-19500703-8f77f6a54287930c55cd7ae462aca146
     page: "5"
     fields:

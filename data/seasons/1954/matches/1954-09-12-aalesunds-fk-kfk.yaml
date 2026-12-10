@@ -9,18 +9,38 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kfk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 venueId: aksla-stadion
 neutralVenue: false
 referee: Rolf Bjerknes
-events: []
+events:
+  - type: goal
+    team: away
+    player: J. Sigbjørnsen
+  - type: goal
+    team: away
+    player: L. Michelsen
+  - type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 50
+    type: goal
+    team: away
+    player: Frank Aspen
+  - minute: 89
+    type: goal
+    team: home
+    player: Trygve Olsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/6c84b7d747351cd94d882b05284f367a?page=1
+    date: 1954-09-13
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/79cc02b5f00ed90a1652ff4bbff801c5?page=1
     date: 1954-09-13
 providers:
   - providerId: nasjonalbiblioteket
@@ -41,6 +61,15 @@ providers:
     fields:
       - referee
     note: Lest i faksimile av Tidens Krav 1954-09-13, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/79cc02b5f00ed90a1652ff4bbff801c5?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-09-13, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

@@ -21,6 +21,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/0b202ac28392adc5e0edb1995d99c1cc?page=3
     date: 1949-08-22
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8f08a719bf880f774c0458ef22eeeb9e?page=2
+    date: 1949-08-22
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/0b202ac28392adc5e0edb1995d99c1cc?page=3
@@ -41,6 +44,12 @@ providers:
     fields:
       - referee
     note: Lest i faksimile av Tidens Krav 1949-08-22, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f08a719bf880f774c0458ef22eeeb9e?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1949-08-22, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

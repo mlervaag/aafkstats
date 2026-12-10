@@ -10,17 +10,22 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kvik-trondheim
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: aksla-stadion
 neutralVenue: false
+referee: Roven
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/06c4aa55a60f08921c473c9cb2e3a994?page=1
     date: 1952-07-29
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/13a9ace257f7bafee58ceec49d28769d?page=1
+    date: 1952-07-28
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1952/Cup.html
@@ -51,6 +56,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/13a9ace257f7bafee58ceec49d28769d?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-07-28, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1952
     page: "11"

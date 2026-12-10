@@ -9,18 +9,28 @@ competition:
 home:
   clubId: molde-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 venueId: rivalbanen
 neutralVenue: false
 referee: Olai Moe
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: home
+    player: M. Årøe
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/4673dca68107e8b33222457f068beef2?page=1
+    date: 1954-09-06
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4c638b62b9d244b7ed5c67926129cbce?page=1
     date: 1954-09-06
 providers:
   - providerId: nasjonalbiblioteket
@@ -41,6 +51,15 @@ providers:
       - venueId
       - referee
     note: Lest i faksimile av Tidens Krav 1954-09-06, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c638b62b9d244b7ed5c67926129cbce?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-09-06, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

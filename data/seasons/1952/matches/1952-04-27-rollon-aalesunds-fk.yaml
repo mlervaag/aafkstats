@@ -9,20 +9,30 @@ competition:
 home:
   clubId: rollon
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: norvebana
 neutralVenue: false
+referee: Rolf Bjerknes
 events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/04d19692c79b0a6b3ecb450e42b2dfeb?page=2
+    date: 1952-04-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/04d19692c79b0a6b3ecb450e42b2dfeb?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-04-28, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
     page: "48"
@@ -33,4 +43,9 @@ sources:
       - away.clubId
       - home.score
       - away.score
-    note: "Medlemsbladets dagsdaterte A-lagsresultater for 1952 (s. 48) fører kampen med dato, motstander og resultat."
+    note: Medlemsbladets dagsdaterte A-lagsresultater for 1952 (s. 48) fører kampen med dato, motstander og resultat.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

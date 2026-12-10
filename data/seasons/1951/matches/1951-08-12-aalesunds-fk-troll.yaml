@@ -10,15 +10,18 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: troll
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 extraTime:
   home: 0
   away: 0
+venueId: aksla-stadion
 neutralVenue: false
+attendance: 2000
+referee: Håkonsen
 events: []
 externalReports:
   - publisher: Sunnmørsposten
@@ -43,6 +46,22 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d7a10b62ef94ef64e0a182f4d0493918?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1951-08-13, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19510813-d7a10b62ef94ef64e0a182f4d0493918
+    page: "2"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
@@ -50,9 +69,3 @@ aliases:
   rsssf: 1951-cup-1951-08-12-aalesunds-fk-troll
 manual: []
 note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
-sources:
-  - sourceId: sunnmorsposten-19510813-d7a10b62ef94ef64e0a182f4d0493918
-    page: "2"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

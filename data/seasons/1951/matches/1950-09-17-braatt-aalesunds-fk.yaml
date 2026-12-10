@@ -28,6 +28,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
     date: 1950-09-18
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/246c0cbbbc52f33751de6e2a62882e35?page=1
+    date: 1950-09-18
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
@@ -49,6 +52,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1950-09-18, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/246c0cbbbc52f33751de6e2a62882e35?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1950-09-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
     page: "6"
@@ -67,7 +76,19 @@ sources:
       - away.score
     note: Oversikten over 1950 (s. 13) fører ÅFK–Braatt 2–0 som bortekamp.
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 41 O. Walderhaug (b), ? O. Walderhaug (b)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
+      - value: "? Grimstad (b), ? Grimstad (b)"
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/246c0cbbbc52f33751de6e2a62882e35?page=1"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []

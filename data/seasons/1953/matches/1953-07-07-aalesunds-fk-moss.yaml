@@ -9,18 +9,19 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: moss
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Aalesund overrasket og slo Moss 2—0
-    date: 1953-07-08
     url: https://www.nb.no/items/b97694a34074db019578c785cee664dd?page=2
+    date: 1953-07-08
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/b97694a34074db019578c785cee664dd?page=2
@@ -34,6 +35,13 @@ providers:
       - home.score
       - away.score
       - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b97694a34074db019578c785cee664dd?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Sunnmørsposten 1953-07-08, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -52,4 +60,3 @@ tags: []
 aliases: {}
 manual: []
 note: Privatkamp spilt på Aksla stadion tirsdag kveld 7. juli 1953 for nesten 2 000 tilskuere.
-venueId: aksla-stadion

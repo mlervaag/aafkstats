@@ -16,10 +16,21 @@ away:
   halfTimeScore: 0
 venueId: rivalbanen
 neutralVenue: false
-events: []
+referee: Olai Hoel
+events:
+  - minute: 62
+    type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: away
+    player: Trygve Olsen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a3afb52d0fcadc6f646729005b8542b1?page=1
+    date: 1953-08-17
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7c5e17d5a5825eaf4c22d705d1dfd16e?page=1
     date: 1953-08-17
 providers:
   - providerId: nasjonalbiblioteket
@@ -41,6 +52,14 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Tidens Krav 1953-08-17, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c5e17d5a5825eaf4c22d705d1dfd16e?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-08-17, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

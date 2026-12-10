@@ -28,6 +28,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/00c942270d26eaac041125222e512d7e?page=2
     date: 1950-05-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/2dd5591dd6a386842e2087bf5aebf1af?page=1
+    date: 1950-05-08
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/00c942270d26eaac041125222e512d7e?page=2
@@ -49,6 +52,12 @@ providers:
       - venueId
       - events
     note: Lest i faksimile av Tidens Krav 1950-05-08, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2dd5591dd6a386842e2087bf5aebf1af?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1950-05-08, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-62fa
     page: "4"

@@ -9,20 +9,30 @@ competition:
 home:
   clubId: braatt
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kristiansund-stadion
 neutralVenue: false
+referee: Guldahl
 events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4792fae0de61bdb0450f1b9ecd328206?page=1
+    date: 1952-05-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4792fae0de61bdb0450f1b9ecd328206?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-05-26, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
     page: "48"
@@ -33,4 +43,9 @@ sources:
       - away.clubId
       - home.score
       - away.score
-    note: "Medlemsbladets dagsdaterte A-lagsresultater for 1952 (s. 48) fører kampen med dato, motstander og resultat."
+    note: Medlemsbladets dagsdaterte A-lagsresultater for 1952 (s. 48) fører kampen med dato, motstander og resultat.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

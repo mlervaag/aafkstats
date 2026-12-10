@@ -10,14 +10,35 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: kvik-trondheim
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
-externalReports: []
+referee: Alf Moen
+events:
+  - minute: 34
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - minute: 49
+    type: goal
+    team: away
+    player: Jøssund
+  - minute: 54
+    type: goal
+    team: away
+    player: Jøssund
+  - minute: 86
+    type: goal
+    team: away
+    player: Åberg
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1c74ae0e2cb94f281d7a1272e779b5a7?page=1
+    date: 1949-08-01
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1949/Cup.html
@@ -35,14 +56,25 @@ providers:
     url: https://www.nb.no/items/a1efff2a2736d0d087dd209b230312f2?page=1
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1c74ae0e2cb94f281d7a1272e779b5a7?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1949-08-01, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19490729-a1efff2a2736d0d087dd209b230312f2
+    page: "2"
+    fields: []
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts: []
 tags: []
 aliases:
   rsssf: 1949-cup-1949-07-31-aalesunds-fk-kvik-trondheim
 manual: []
-sources:
-  - sourceId: sunnmorsposten-19490729-a1efff2a2736d0d087dd209b230312f2
-    page: "2"
-    fields: []
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.

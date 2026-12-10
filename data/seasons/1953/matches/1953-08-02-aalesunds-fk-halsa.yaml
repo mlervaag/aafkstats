@@ -14,12 +14,16 @@ away:
   clubId: halsa
   score: 3
   halfTimeScore: 1
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
+referee: Sverre Myklebust
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/371c2529160b874c91f3a4c728e00571?page=3
+    date: 1953-08-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c6387925c7c1fcd2a9a1b371bd87bed6?page=1
     date: 1953-08-03
 providers:
   - providerId: nasjonalbiblioteket
@@ -36,11 +40,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 3.8.1953 s. 4 av en assistent 8. desember 2026. Referatet, gjengitt etter Sunnmøre Arbeideravis, sier at oppgjøret mot Halsa på Aksla stadion ble spilt «i går», søndag 2. august, og at Halsa tapte 5–3 etter 3–1 ved pause. Referatet kaller hjemmelaget «ÅSK», men resultatspalten for landsdelsserien på samme side fører Ålesund–Halsa 5–3. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c6387925c7c1fcd2a9a1b371bd87bed6?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-08-03, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -50,3 +56,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1953 (s. 13) fører ÅFK–Halsa 5–3 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

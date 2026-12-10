@@ -9,22 +9,26 @@ competition:
 home:
   clubId: eid-il
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 2
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: eid-stadion
 neutralVenue: false
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     title: Eid vont 3—2 over ÅFK i privatkamp
-    date: 1952-05-19
     url: https://www.nb.no/items/860e6053c29be84051f099a53d5fb617?page=3
+    date: 1952-05-19
   - publisher: Sunnmørsposten
     title: AaFK dokumenterte svak form på Nordfjordeid søndag, der Eid vant 3—2
-    date: 1952-05-20
     url: https://www.nb.no/items/81734ca7a21d09f8d002f20d25fd16f8?page=2
+    date: 1952-05-20
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/860e6053c29be84051f099a53d5fb617?page=2
+    date: 1952-05-19
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/860e6053c29be84051f099a53d5fb617?page=3
@@ -38,6 +42,14 @@ providers:
       - home.score
       - away.score
       - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/860e6053c29be84051f099a53d5fb617?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-05-19, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -51,4 +63,3 @@ tags: []
 aliases: {}
 manual: []
 note: Privatkamp spilt på Nordfjordeid søndag 18. mai 1952.
-venueId: eid-stadion

@@ -10,16 +10,35 @@ competition:
 home:
   clubId: freidig
   score: 3
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: lerkendal-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 8
+    type: own_goal
+    team: away
+    player: Stokstad
+  - minute: 17
+    type: goal
+    team: home
+    player: Jonny Gran
+  - minute: 57
+    type: goal
+    team: home
+    player: Veiset
+  - type: goal
+    team: home
+    player: Jonny Gran
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5f869335686f667da9ee8545db347ce1?page=4
+    date: 1954-08-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5f869335686f667da9ee8545db347ce1?page=0
     date: 1954-08-09
 providers:
   - providerId: rsssf
@@ -51,6 +70,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f869335686f667da9ee8545db347ce1?page=0
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-08-09, side 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1954
     page: "11"

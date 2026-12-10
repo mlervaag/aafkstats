@@ -14,8 +14,10 @@ away:
   clubId: kfk
   score: 2
   halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
 attendance: 2000
+referee: Borch-Walderhaug
 events:
   - minute: 3
     type: own_goal
@@ -45,6 +47,9 @@ externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/b248924bf21a2d0c27c6aa04640d88c8?page=3
     date: 1952-06-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/305a5705e7fc122070b4192de4e05469?page=1
+    date: 1952-06-09
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/b248924bf21a2d0c27c6aa04640d88c8?page=3
@@ -66,6 +71,14 @@ providers:
       - attendance
       - events
     note: Lest i faksimile av Tidens Krav 1952-06-09, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/305a5705e7fc122070b4192de4e05469?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-06-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -76,7 +89,19 @@ sources:
       - away.score
     note: Oversikten over 1952 (s. 13) fører ÅFK–KFK 3–2 under «1. divisjon».
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: 3 selvmål Mokkelbost (h), 48 Larsen (b), 64 Frank Aspen (b), 66 Bernt Sulebust (h), 74 Ringdal (h)
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/b248924bf21a2d0c27c6aa04640d88c8?page=3
+      - value: 3 Sulebust (h), 47 Larsen (b), 65 Roe (b), 66 Sulebust (h), 76 Gustav Ringdal (h)
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/305a5705e7fc122070b4192de4e05469?page=1"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []

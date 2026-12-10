@@ -9,16 +9,21 @@ competition:
 home:
   clubId: hodd
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
+referee: Reidar Borch Walderhaug
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/dce1b373022c4d9723f8c04bd2d95972?page=5
+    date: 1954-05-10
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/416dd73e1c7a3f5fe1cdea3884a0fc9a?page=1
     date: 1954-05-10
 providers:
   - providerId: nasjonalbiblioteket
@@ -32,11 +37,16 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 10.5.1954 s. 6 av en assistent 8. desember 2026. Referatet sier at Ålesund og Hødd møttes i Ulsteinvik «i går», søndag 9. mai, og at Ålesund vant 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/416dd73e1c7a3f5fe1cdea3884a0fc9a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-05-10, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"
@@ -46,3 +56,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører ÅFK–Hødd 2–1 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

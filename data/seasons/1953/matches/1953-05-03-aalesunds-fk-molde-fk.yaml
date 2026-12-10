@@ -14,12 +14,16 @@ away:
   clubId: molde-fk
   score: 2
   halfTimeScore: 2
-neutralVenue: false
 venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
 events: []
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/60a78ec1499cabfeba60cc66106c2619?page=1
+    date: 1953-05-04
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ec2bab76b7b4d7223ce05d3b68e404aa?page=1
     date: 1953-05-04
 providers:
   - providerId: nasjonalbiblioteket
@@ -36,11 +40,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 4.5.1953 s. 2 av en assistent 8. desember 2026. Referatet sier at Molde vant landsdelsseriekampen mot Ålesund på Aksla stadion «i går», søndag 3. mai, med 2–1 etter 2–0 ved pause, foran om lag 1000 tilskuere. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec2bab76b7b4d7223ce05d3b68e404aa?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-05-04, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -50,3 +56,8 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1953 (s. 13) fører ÅFK–Molde 1–2 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
