@@ -1,0 +1,41 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1983.
+# Bare fakta fra faktaboksene ved kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Boksen fra Molde–AaFK 7. august er lest i sunnmorsposten-1983.yaml med banen slik avisa
+# trykte den, «Molde stadion». Navnet gjelder både den gamle banen og Aker stadion, så det ble
+# ikke ført. I 1983 var det den gamle banen, i dag Molde idrettspark, og lesingen her fører den
+# med det navnet, slik lesingen for 1975 gjorde. Målene sto i arkivet og holdes tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1983-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+# Kampen er gjennomgått i sunnmorsposten-1983.yaml, og den gjennomgangen skal stå.
+reviewLog: false
+readings:
+  - matchId: 1983-08-07-molde-fk-aalesunds-fk
+    issueId: "9762e781cf5daee08a72b61357dcce84"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19830808_101_180_1
+    issued: 1983-08-08
+    page: 8
+    printed: { home: 5, away: 1 }
+    venue: Molde idrettspark
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før, fra lesingen av samme boks i sunnmorsposten-1983.yaml.
+    note: >-
+      Boksen trykker «Molde stadion». I 1983 var det den gamle banen, som i arkivet heter Molde
+      idrettspark. Aker stadion har også hett Molde stadion, så navnet alene gir ikke banen.

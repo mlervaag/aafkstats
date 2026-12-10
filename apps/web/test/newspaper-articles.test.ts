@@ -113,7 +113,8 @@ describe("Avisartikler i webarkivet", () => {
     // april 1961 kom til med referatene i Sunnmørsposten og Sunnmøre Arbeideravis.
     // Sunnmørsposten 1976 lenket åtte, og fem kamper fikk sin første: Larvik Turn, Stavanger,
     // Fram og Os hjemme og Varegg borte. Sunnmørsposten 1982 lenket tre til, mot Varegg og KFK.
-    expect(articles).toHaveLength(1991);
+    // Haugesunds Avis lenket to (Kopervik 1982 og Vard 1986), Rogalands Avis og Driva én hver.
+    expect(articles).toHaveLength(1995);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1542);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene
@@ -128,7 +129,9 @@ describe("Avisartikler i webarkivet", () => {
     // 1994 og 2000–2004. Haugesunds Avis, Varden og Sarpen har også referater fra 1975 og 1976,
     // der Sunnmørsposten mangler dagen eller lar to spillere dele et mål. Fjordabladet er Eids
     // lokalavis og har referatet fra privatkampen Eid–ÅFK i juni 1961. Sykkylvsbladet har
-    // referatene fra jubileumsturneringen i Sykkylven i juli 1956.
+    // referatene fra jubileumsturneringen i Sykkylven i juli 1956. Haugesunds Avis og Rogalands Avis
+    // har faktaboksene fra Kopervik-kampene 1982 og Vard–AaFK 1986, som gir tilskuere og bane der
+    // Sunnmørsposten mangler dem, og Driva har banen i Sunndal–AaFK 1982.
     const publishers = [
       "Søndmørsposten", "Sunnmørsposten", "Tidens Krav", "Nordlandsposten", "Fredriksstad Blad", "Moss Dagblad", "Moss Avis",
       "Bergens Arbeiderblad", "Hamar Arbeiderblad", "Namdal Arbeiderblad",
@@ -138,7 +141,7 @@ describe("Avisartikler i webarkivet", () => {
       "Vikebladet Vestposten", "Sør-Trøndelag", "Sunnmøringen", "Fjordenes Tidende", "Bergensavisen",
       "Haugesunds Avis", "Aftenposten", "Romerikes Blad", "Ringerikes Blad", "Sandefjords Blad",
       "Tønsbergs Blad", "Lindesnes", "Fædrelandsvennen",
-      "Varden", "Sarpen", "Fjordabladet", "Sykkylvsbladet",
+      "Varden", "Sarpen", "Fjordabladet", "Sykkylvsbladet", "Rogalands Avis",
     ];
     expect(articles.every((article) => publishers.includes(article.publisher))).toBe(true);
     expect(articles.every((article) => article.url?.startsWith("https://www.nb.no/"))).toBe(true);
