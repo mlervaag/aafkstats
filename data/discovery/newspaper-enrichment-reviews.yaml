@@ -13056,6 +13056,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1964-04-27, side 2, bekrefter Molde FK–Aalesunds FK 0–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1964-04-28-aalesunds-fk-aksla
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: acdae18110910469a6ec00f4207a4c9f
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640429_82_99_1
+        url: https://www.nb.no/items/acdae18110910469a6ec00f4207a4c9f?page=5
+        issued: 1964-04-29
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: acdae18110910469a6ec00f4207a4c9f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19640429_82_99_1
+    url: https://www.nb.no/items/acdae18110910469a6ec00f4207a4c9f?page=5
+    issued: 1964-04-29
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1964-04-29, side 6, bekrefter Aalesunds FK–Aksla 5–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1964-05-09-aalesunds-fk-hodd
     status: no_ocr_candidate
     reviewMethod: ocr_api

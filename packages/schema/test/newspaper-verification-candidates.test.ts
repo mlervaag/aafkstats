@@ -76,10 +76,10 @@ describe("generator for avisverifisering", () => {
     // til kampen 14. juni 1958. Den åpne saken om Eid 1–2 i årsrapporten 1957 og utkastet om Herd
     // 0–1 i medlemsbladet 1957 er trukket, fordi radene er koblet til kampene 9. juni og 16. juli.
     // Den åpne saken om Eid 2–3 i 1965-bladet er trukket, fordi raden er koblet til kampen
-    // 11. oktober 1964.
-    expect(generation.cases).toHaveLength(198);
+    // 11. oktober 1964. Det samme gjelder utkastet om Aksla 5–2, som er koblet til kampen 28. april.
+    expect(generation.cases).toHaveLength(197);
     expect(generation.cases.filter((item) => item.status === "open")).toHaveLength(11);
-    expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(187);
+    expect(generation.cases.filter((item) => item.status === "draft")).toHaveLength(186);
     for (const id of [
       "nb-avis-1946-23-e5805ff7ec",
       "nb-avis-1947-8-2baa8fe66e",
@@ -88,8 +88,8 @@ describe("generator for avisverifisering", () => {
     ]) {
       expect(generation.cases.find((item) => item.id === id)?.status).toBe("draft");
     }
-    expect(generation.skipped).toHaveLength(96);
-    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(50);
+    expect(generation.skipped).toHaveLength(97);
+    expect(generation.skipped.filter((item) => item.reason === "retired")).toHaveLength(51);
     expect(generation.skipped.every((item) => item.reason === "not_reviewable" || item.reason === "retired")).toBe(true);
   });
 });

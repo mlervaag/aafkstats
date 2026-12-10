@@ -1,0 +1,65 @@
+id: 1964-04-28-aalesunds-fk-aksla
+date: 1964-04-28
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1964
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 1
+away:
+  clubId: aksla
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/acdae18110910469a6ec00f4207a4c9f?page=5
+    date: 1964-04-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/84203bf8173cc56551eec34c9636fa64?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - venueId
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten tirsdag 28.4.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisspalten slår fast at ÅFK møter Aksla «på Aksla stadion i kveld». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acdae18110910469a6ec00f4207a4c9f?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten onsdag 29.4.1964 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 5–2 i «treningskampen mot Aksla på Stadion i går», tirsdag 28. april. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acdae18110910469a6ec00f4207a4c9f?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1964-04-29, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1964 (s. 16) fører «ÅFK—Aksla 5—2» blant A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
