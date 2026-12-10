@@ -86,7 +86,7 @@ describe("autoritativ discovery closure-ledger", () => {
     // høsten 1965, koblet til kampen Sunnmørsposten daterer, og to av privatkampene fra 1958. Vårcupens semifinale
     // og finale, Herds sommercup, NM mot Eid og privatkampen mot Aksla fra 1957 er også koblet.
     // Det samme er 1965-bladets rader for åtte kamper fra 1955 og privatkampen mot Aksla 1957,
-    // og for åtte kamper fra 1956.
-    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(34);
+    // og for åtte kamper fra 1956 og privatkampen mot Stranda 1957.
+    expect(report.closureQueue.bySelection.wave2.needsVisualReview).toHaveLength(33);
   }, 120_000);
 });

@@ -19,18 +19,18 @@ searchPolicy:
     facsimileSampleMatchLinkAccuracyPercent: 100
     allMatchesFacsimileReviewed: false
 totals:
-  canonicalMatchesInScope: 2257
-  withSmpMention: 1386
-  matchReports: 1287
-  postMatchEvidence: 1296
-  canonicalLinked: 1316
-  ocrCorrelated: 1302
-  facsimileReviewed: 1151
+  canonicalMatchesInScope: 2258
+  withSmpMention: 1387
+  matchReports: 1288
+  postMatchEvidence: 1297
+  canonicalLinked: 1317
+  ocrCorrelated: 1303
+  facsimileReviewed: 1152
   noOcrCandidate: 83
   notFound: 0
   pending: 856
   residualQueue: 984
-  enrichmentComplete: 1273
+  enrichmentComplete: 1274
   residualNoOcrCandidate: 83
   residualConflictCandidate: 14
   residualPreviewOnly: 17
@@ -41,7 +41,7 @@ totals:
   arenas: 1693
   attendances: 1308
   referees: 1651
-  halfTimeScores: 1972
+  halfTimeScores: 1973
   conflictCandidates: 14
   newLineups: 0
   newPlayers: 12283
@@ -50,13 +50,13 @@ totals:
   newArenas: 650
   newAttendances: 503
   newReferees: 804
-  newHalfTimeScores: 812
+  newHalfTimeScores: 813
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2053
-  ocrCandidates: 2013
-  visuallyReviewedPages: 1152
+  searchedIssues: 2054
+  ocrCandidates: 2014
+  visuallyReviewedPages: 1153
   averageCandidatesPerReviewedMatch: 1.44
 seasons:
   "1915":
@@ -1500,18 +1500,18 @@ seasons:
     visuallyReviewedPages: 10
     averageCandidatesPerReviewedMatch: 2
   "1957":
-    canonicalMatchesInScope: 21
-    withSmpMention: 13
-    matchReports: 13
-    postMatchEvidence: 13
-    canonicalLinked: 13
-    ocrCorrelated: 13
-    facsimileReviewed: 11
+    canonicalMatchesInScope: 22
+    withSmpMention: 14
+    matchReports: 14
+    postMatchEvidence: 14
+    canonicalLinked: 14
+    ocrCorrelated: 14
+    facsimileReviewed: 12
     noOcrCandidate: 1
     notFound: 0
     pending: 7
     residualQueue: 8
-    enrichmentComplete: 13
+    enrichmentComplete: 14
     residualNoOcrCandidate: 1
     residualConflictCandidate: 0
     residualPreviewOnly: 0
@@ -1522,7 +1522,7 @@ seasons:
     arenas: 12
     attendances: 1
     referees: 10
-    halfTimeScores: 14
+    halfTimeScores: 15
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
@@ -1531,14 +1531,14 @@ seasons:
     newArenas: 0
     newAttendances: 0
     newReferees: 10
-    newHalfTimeScores: 10
+    newHalfTimeScores: 11
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 17
-    ocrCandidates: 17
-    visuallyReviewedPages: 11
-    averageCandidatesPerReviewedMatch: 1.21
+    searchedIssues: 18
+    ocrCandidates: 18
+    visuallyReviewedPages: 12
+    averageCandidatesPerReviewedMatch: 1.2
   "1958":
     canonicalMatchesInScope: 23
     withSmpMention: 18
@@ -17470,6 +17470,56 @@ entries:
       falsePositive: false
       differentMatch: false
       note: Faktaboksen i Sunnmørsposten 1957-06-15, side 6, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-30-stranda-aalesunds-fk
+    date: 1957-06-30
+    season: 1957
+    opponent: Stranda
+    opponentClubId: stranda
+    competition: treningskamp
+    homeAway: away
+    score: 3-5
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
+    conflictCandidate: false
+    lineup: false
+    goalscorers: false
+    arena: false
+    attendance: false
+    referee: false
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: bb487a3f99fd3f124a45558187bb1547
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570701_75_147_1
+      url: https://www.nb.no/items/bb487a3f99fd3f124a45558187bb1547?page=1
+      issued: 1957-07-01
+      page: "2"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1957-07-01, side 2, bekrefter Stranda–Aalesunds FK 3–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-07-16-aalesunds-fk-herd
     date: 1957-07-16
     season: 1957
