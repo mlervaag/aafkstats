@@ -1,0 +1,77 @@
+# Lesinger fra faksimilen av Sunnmørsposten, 1982.
+# Bare fakta fra kampreferatene. Ingen avistekst, ingen bilder.
+#
+# Fila fyller banen i tre kamper som ikke er lest i sunnmorsposten-1982.yaml, og som manglet
+# bare banen. Ingen av de tre referatene har faktaboks, så banen er lest i ingressen eller
+# bildeteksten. Målene sto i arkivet fra før, fra Bergens Arbeiderblad og Tidens Krav, og
+# står her uten navn og holdes tilbake.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1982-felt.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet per utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+readings:
+  - matchId: 1982-05-16-aalesunds-fk-varegg-fotball-men
+    issueId: "45af2a1ebbe1d97ee7bfe2a840acbcc0"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820518_100_112_1
+    issued: 1982-05-18
+    page: 11
+    printed: { home: 5, away: 1 }
+    venue: Kråmyra
+    events:
+      - { type: penalty_goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før, fra Bergens Arbeiderblad. Referatet gir de samme målscorerne i
+      samme rekkefølge, uten minutt for hvert mål, og skriver Bjørn Frantsen der arkivet har
+      Frantzen.
+    note: >-
+      Ingen faktaboks. Banen står i ingressen. Avisa skriver «over 2000» tilskuere, der arkivet
+      har 1500 fra Bergens Arbeiderblad. Tallet er ikke endret. Dommeren er Bjørn Kronborg, som i
+      arkivet.
+  - matchId: 1982-05-31-kfk-aalesunds-fk
+    issueId: "fbce50230ecd032dae7190ada0e346ec"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820601_100_122_1
+    issued: 1982-06-01
+    page: 9
+    printed: { home: 0, away: 2 }
+    venue: Gressbanen
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før, fra Tidens Krav.
+    note: >-
+      Ingen faktaboks. Ingressen sier at ÅFK vant 2–0 på Gressbanen «i går», altså mandag 31.
+      mai, som i arkivet.
+  - matchId: 1982-09-12-aalesunds-fk-kfk
+    issueId: "8c02a08f36ecf1915eb163a67ff5ecaf"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19820913_100_210_1
+    issued: 1982-09-13
+    page: 7
+    printed: { home: 1, away: 2 }
+    venue: Kråmyra
+    attendanceApprox: 300
+    referee: Roy Nedrud
+    refereeClub: Raufoss
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: >-
+      Målene sto i arkivet fra før, fra Tidens Krav. Referatet gir de samme målscorerne, med det
+      første målet etter sju minutter, der arkivet har 8.
+    note: >-
+      Ingen faktaboks. Banen står i bildeteksten, som sier «bare rundt 300». Arkivet har 400 fra
+      Tidens Krav, og tallet er ikke endret. Gule kort til Aam og Jan Åge Wiik, uten minutt.
