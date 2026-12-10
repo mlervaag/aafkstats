@@ -1,0 +1,61 @@
+id: 1958-06-26-skarbovik-aalesunds-fk
+date: 1958-06-26
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1958
+  stage: friendly
+home:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+venueId: skarbovik-stadion
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/524037b78bdb5ce18d89afc6ebcab61a?page=2
+    date: 1958-06-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/524037b78bdb5ce18d89afc6ebcab61a?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 27.6.1958 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Skarbøvik slo ÅFK 1–0 på Skarbøvik stadion «i går», torsdag 26. juni. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/524037b78bdb5ce18d89afc6ebcab61a?page=2
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1958-06-27, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører «ÅFK—Skarbøvik* 0—1», merket som bortekamp, uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
