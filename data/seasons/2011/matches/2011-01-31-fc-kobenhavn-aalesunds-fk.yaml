@@ -19,6 +19,7 @@ penaltyShootout:
   home: 5
   away: 3
 neutralVenue: false
+referee: Tom Harald Hagen
 events:
   - minute: 4
     type: goal
@@ -28,7 +29,30 @@ events:
     type: goal
     team: away
     player: Kjell Rune Sellin
-externalReports: []
+lineups:
+  away:
+    formation: 4-4-1-1
+    starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Pablo Herrera
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Lars Fuhre
+      - Michael Barrantes
+      - Kjell Rune Sellin
+    subs:
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Didrik Fløtre
+      - Fredrik Ulvestad
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/e79907d48cc9f839af21d69039ee318e?page=33
+    date: 2011-02-01
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/fc-kobenhavn-vs-aalesund/2bz91q#973441
@@ -47,6 +71,14 @@ providers:
       - penaltyShootout
       - events
     note: "Kildestatus: Pen"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e79907d48cc9f839af21d69039ee318e?page=33
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-02-01, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

@@ -1,0 +1,419 @@
+# Lesinger fra faksimilen av Sunnmørsposten: AaFKs lag i de fire Europaliga-kampene 2011,
+# NM-semifinalen mot Start 2011 og fem treningskamper januar–mars 2011, som manglet laguttak
+# i arkivet. Bare fakta fra faktaboksene. Ingen avistekst og ingen bilder.
+#
+# Lest av assistenten fra utsnitt av faksimilen. Ingen lesing er kontrollert av et menneske.
+#
+# Arkivet har målene fra før, så de holdes tilbake (eventsWithheld). Det som føres er lagene,
+# innbytterne, bane, tilskuere og dommer der avisa har dem. Navnene står i arkivets form.
+#
+# Føres inn i kampfilene med:
+# pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-2011-europa-nm-trening.yaml
+contract: nb-facsimile-readings@1
+newspaper: Sunnmørsposten
+providerId: nasjonalbiblioteket
+readAt: 2026-12-10
+reader: assistant
+access: >-
+  Lest i faksimile hos Nasjonalbiblioteket med innlogget tilgang for forsknings- og
+  dokumentasjonsformål, bekreftet for hver utgave. Utgave og side står ved hver lesing,
+  så den kan etterprøves av andre med samme tilgang.
+openAccess: false
+# Gjennomgangsloggen for Sunnmørsposten gjelder 1977–2009; disse kampene står ikke der.
+reviewLog: false
+readings:
+  - matchId: 2011-07-14-ferencvaros-aalesunds-fk
+    issueId: dd55b4edf6e8b9999d7632dae52f452b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110715_129_161_1
+    issued: 2011-07-15
+    page: 26
+    printed: { home: 2, away: 1 }
+    halfTime: { home: 1, away: 1 }
+    attendance: 8000
+    referee: Marius Avram
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+      - team: away
+        starters: [Sten Grytebust, Edvard Skagestad, Jonatan Tollås Nation, Daniel Arnefjord, Enar Jääger, Fredrik Ulvestad, Jason Morrison, Michael Barrantes, Jonathan Parr, Solomon Okoronkwo, Kjell Rune Sellin]
+        substitutes:
+          - { player: Magnus Sylling Olsen, minute: 74, replaced: Edvard Skagestad }
+          - { player: Ville Jalasto, minute: 67, replaced: Jonathan Parr }
+          - { player: Christian Myklebust, minute: 62, replaced: Solomon Okoronkwo }
+    note: >-
+      Europaligaen, 2. kvalifiseringsrunde. Bane «Albert stadion». Avisa har Liban Abdis mål i
+      58. minutt; arkivet har 56.
+  - matchId: 2011-07-21-aalesunds-fk-ferencvaros
+    issueId: f8584bca78a0f1253f81bbdde731db1f
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110722_129_167_1
+    issued: 2011-07-22
+    page: 30
+    printed: { home: 3, away: 1 }
+    halfTime: { home: 0, away: 1 }
+    venue: Color Line stadion
+    attendance: 5122
+    referee: Szymon Marciniak
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+      - team: home
+        formation: 4-3-3
+        starters: [Sten Grytebust, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Jonathan Parr, Michael Barrantes, Jason Morrison, Fredrik Ulvestad, Kjell Rune Sellin, Solomon Okoronkwo, Magnus Sylling Olsen]
+        substitutes:
+          - { player: Sander Post, minute: 63, replaced: Fredrik Ulvestad }
+          - { player: Christian Myklebust, minute: 20, replaced: Kjell Rune Sellin }
+          - { player: Lars Fuhre, minute: 80, replaced: Solomon Okoronkwo }
+    note: >-
+      Avisa: 3-1 etter ekstraomganger, 2-1 etter ordinær tid, 0-1 ved pause, sammenlagt 4-3. Dommer
+      fra Polen. Avisa har Oláhs mål i 41. minutt; arkivet har 42.
+  - matchId: 2011-07-28-aalesunds-fk-elfsborg
+    issueId: 516bccb655336be8d28d22b310ee454c
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110729_129_173_1
+    issued: 2011-07-29
+    page: 26
+    printed: { home: 4, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 5769
+    referee: Boško Jovanetić
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: own_goal, team: home }
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+      - team: home
+        formation: 4-2-1-3
+        starters: [Sten Grytebust, Edvard Skagestad, Jonatan Tollås Nation, Daniel Arnefjord, Enar Jääger, Jason Morrison, Peter Orry Larsen, Michael Barrantes, Solomon Okoronkwo, Magnus Sylling Olsen, Lars Fuhre]
+        substitutes:
+          - { player: Ville Jalasto, minute: 17, replaced: Edvard Skagestad }
+          - { player: Christian Myklebust, minute: 27, replaced: Magnus Sylling Olsen }
+          - { player: Fredrik Carlsen, minute: 69, replaced: Lars Fuhre }
+      - team: away
+        formation: 4-5-1
+        starters: [Ante Covic, Daniel Mobaeck, Jon Jönsson, Andreas Augustsson, Johan Karlsson, Johan Larsson, Amadou Jawo, Anders Svensson, Oscar Hiljemark, Niklas Hult, James Keene]
+        substitutes:
+          - { player: Stefan Ishizaki, minute: 64, replaced: Johan Larsson }
+          - { player: Richard Yarsuvat, minute: 85, replaced: Amadou Jawo }
+          - { player: Lasse Nilsson, minute: 64, replaced: Oscar Hiljemark }
+    note: Europaligaen, 3. kvalifiseringsrunde, første kamp.
+  - matchId: 2011-08-04-elfsborg-aalesunds-fk
+    issueId: 59de2e616a059272e2d3df9909db3126
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110805_129_179_1
+    issued: 2011-08-05
+    page: 30
+    printed: { home: 1, away: 1 }
+    halfTime: { home: 0, away: 0 }
+    venue: Borås Arena
+    attendance: 2685
+    referee: Radek Matějek
+    events:
+      - { type: goal, team: away }
+      - { type: goal, team: home }
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+      - team: away
+        formation: 4-2-3-1
+        starters: [Sten Grytebust, Enar Jääger, Ville Jalasto, Daniel Arnefjord, Demar Phillips, Fredrik Carlsen, Jason Morrison, Fredrik Ulvestad, Magnus Sylling Olsen, Lars Fuhre, Sander Post]
+        substitutes:
+          - { player: Peter Orry Larsen, minute: 46, replaced: Jason Morrison }
+          - { player: Didrik Fløtre, minute: 57, replaced: Lars Fuhre }
+          - { player: Robert Sandnes, minute: 84, replaced: Sander Post }
+    note: Europaligaen, 3. kvalifiseringsrunde, andre kamp. Sammenlagt 5-1.
+  - matchId: 2011-09-22-aalesunds-fk-start
+    issueId: 52c1b6fda2b56120278031f8d133961b
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110923_129_221_1
+    issued: 2011-09-23
+    page: 35
+    printed: { home: 1, away: 0 }
+    halfTime: { home: 1, away: 0 }
+    venue: Color Line stadion
+    attendance: 8549
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+      - { type: own_goal, team: home }
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+      - team: home
+        formation: 4-2-1-3
+        starters: [Sten Grytebust, Enar Jääger, Jonatan Tollås Nation, Daniel Arnefjord, Jo Nymo Matland, Jason Morrison, Peter Orry Larsen, Michael Barrantes, Kjell Rune Sellin, Magnus Sylling Olsen, Demar Phillips]
+        substitutes:
+          - { player: Fredrik Ulvestad, minute: 65, replaced: Peter Orry Larsen }
+          - { player: Sander Post, minute: 83, replaced: Kjell Rune Sellin }
+          - { player: Solomon Okoronkwo, minute: 90, replaced: Magnus Sylling Olsen }
+      - team: away
+        formation: 4-4-2
+        starters: [Alexander Lund Hansen, Avni Pepa, Haraldur Gudmundsson, Jesper Mathisen, Rolf Daniel Vikstøl, Ernest Asante, Oladapo Olufemi, Espen Søgård, Solomon Owello, Espen Børufsen, Olav Tuelo Johannessen]
+        substitutes:
+          - { player: Øyvind Gausdal, minute: 63, replaced: Oladapo Olufemi }
+          - { player: Christer Kleiven, minute: 87, replaced: Espen Søgård }
+          - { player: Ole Martin Årst, minute: 63, replaced: Olav Tuelo Johannessen }
+    note: >-
+      NM-semifinale. Arkivet har troppene uten startellever, og innlesingen overskriver ikke
+      laguttak; startelleveren her må føres inn med en egen rettelse. Avisa skriver «Olufemi
+      Oladapo» og «Fredrik S. Ulvestad».
+  - matchId: 2011-01-27-aalesunds-fk-wisla-krakow
+    issueId: 94cc98b45f30938e7dfa308482203a56
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110128_130_23_1
+    issued: '2011-01-28'
+    page: 35
+    printed:
+      home: 2
+      away: 0
+    halfTime:
+      home: 0
+      away: 0
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-2-3-1
+      starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Kjell Rune Sellin
+      - Michael Barrantes
+      - Lars Fuhre
+      - Christian Myklebust
+      substitutes:
+      - player: Amund Skiri
+        minute: 46
+        replaced: Jonatan Tollås Nation
+      - player: Didrik Fløtre
+        minute: 87
+        replaced: Fredrik Carlsen
+      - player: Daniel Arnefjord
+        minute: 45
+        replaced: Kjell Rune Sellin
+      - player: Fredrik Ulvestad
+        minute: 77
+        replaced: Michael Barrantes
+      - player: Pablo Herrera
+        minute: 58
+        replaced: Christian Myklebust
+    note: Copa del Sol. Avisa har Arnefjords mål i 57. minutt; arkivet har 58. Avisa skriver «Jonatan Tollås».
+  - matchId: 2011-01-31-fc-kobenhavn-aalesunds-fk
+    issueId: e79907d48cc9f839af21d69039ee318e
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110201_130_26_1
+    issued: '2011-02-01'
+    page: 34
+    printed:
+      home: 1
+      away: 1
+    referee: Tom Harald Hagen
+    refereeClub: Grue
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-4-1-1
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Pablo Herrera
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Lars Fuhre
+      - Michael Barrantes
+      - Kjell Rune Sellin
+      substitutes:
+      - player: Enar Jääger
+        minute: 46
+        replaced: Ville Jalasto
+      - player: Jonatan Tollås Nation
+        minute: 46
+        replaced: Edvard Skagestad
+      - player: Didrik Fløtre
+        minute: 67
+        replaced: Pablo Herrera
+      - player: Fredrik Ulvestad
+        minute: 80
+        replaced: Fredrik Carlsen
+    note: Kvartfinale i Copa del Sol. København vant 5-3 på straffer. Boksen har ingen pausestilling.
+  - matchId: 2011-02-03-karpaty-aalesunds-fk
+    issueId: c07ea33b61ab6253427f0f69bd3f5676
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110204_130_29_1
+    issued: '2011-02-04'
+    page: 30
+    printed:
+      home: 1
+      away: 1
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-2-3-1
+      starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Pablo Herrera
+      - Michael Barrantes
+      - Lars Fuhre
+      - Kjell Rune Sellin
+      substitutes:
+      - player: Ville Jalasto
+        minute: 46
+        replaced: Enar Jääger
+      - player: Edvard Skagestad
+        minute: 46
+        replaced: Daniel Arnefjord
+      - player: Amund Skiri
+        minute: 90
+        replaced: Peter Orry Larsen
+      - player: Christian Myklebust
+        minute: 84
+        replaced: Fredrik Carlsen
+      - player: Didrik Fløtre
+        minute: 46
+        replaced: Kjell Rune Sellin
+    note: 'Semifinale i Copa del Sol. Avisa: «1-1 (1-1) e.o., 7-6 på straffer»; pausen er ikke ført. Herreras
+      mål står i 46. minutt i avisa, i 47. i arkivet.'
+  - matchId: 2011-02-24-rosenborg-bk-aalesunds-fk
+    issueId: 63e49fbe7ad92fb295b2fee1a8146014
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110225_130_47_1
+    issued: '2011-02-25'
+    page: 36
+    printed:
+      home: 4
+      away: 2
+    halfTime:
+      home: 3
+      away: 1
+    venue: Abrahallen
+    referee: Kim Borgersen
+    refereeClub: Drammen BK
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: away
+      formation: 4-2-3-1
+      starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Demar Phillips
+      - Jason Morrison
+      - Amund Skiri
+      - Michael Barrantes
+      - Kjell Rune Sellin
+      - Lars Fuhre
+      - Solomon Okoronkwo
+      substitutes:
+      - player: Ville Jalasto
+        minute: 64
+        replaced: Edvard Skagestad
+      - player: Robert Sandnes
+        minute: 60
+        replaced: Demar Phillips
+      - player: Fredrik Ulvestad
+        minute: 60
+        replaced: Jason Morrison
+      - player: Didrik Fløtre
+        minute: 73
+        replaced: Solomon Okoronkwo
+    note: Avisa har Pricas tredje mål i 57. minutt; arkivet har 51. Avisa skriver «Jonatan Tollås».
+  - matchId: 2011-03-12-aalesunds-fk-molde-fk
+    issueId: da4c52c7a4cfb817e489a7bd887d9cf4
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_20110314_130_61_1
+    issued: '2011-03-14'
+    page: 32
+    printed:
+      home: 2
+      away: 2
+    halfTime:
+      home: 2
+      away: 1
+    venue: Color Line stadion
+    referee: Per Ivar Staberg
+    refereeClub: Harstad
+    events:
+    - type: goal
+      team: home
+    - type: goal
+      team: home
+    - type: goal
+      team: away
+    - type: goal
+      team: away
+    eventsWithheld: Arkivet har målene fra før. Her leses laget og det som mangler.
+    lineups:
+    - team: home
+      formation: 4-3-3
+      starters:
+      - Sten Grytebust
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Michael Barrantes
+      - Fredrik Carlsen
+      - Kjell Rune Sellin
+      - Christian Myklebust
+      - Lars Fuhre
+      substitutes:
+      - player: Jonatan Tollås Nation
+        minute: 57
+        replaced: Edvard Skagestad
+      - player: Amund Skiri
+        minute: 75
+        replaced: Peter Orry Larsen
+      - player: Fredrik Ulvestad
+        minute: 78
+        replaced: Michael Barrantes
+      - player: Jason Morrison
+        minute: 75
+        replaced: Fredrik Carlsen
+      - player: Pablo Herrera
+        minute: 46
+        replaced: Christian Myklebust
+    note: Avisa har Barrantes sine mål i 11. og 43. minutt og Dioufs i 66.; arkivet har 12, 44 og 67. Tilskuertallet
+      står tomt i boksen.
+  

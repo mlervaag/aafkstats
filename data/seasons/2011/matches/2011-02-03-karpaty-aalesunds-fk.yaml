@@ -32,7 +32,31 @@ events:
     type: red_card
     team: home
     player: Samson Godwin
-externalReports: []
+lineups:
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Pablo Herrera
+      - Michael Barrantes
+      - Lars Fuhre
+      - Kjell Rune Sellin
+    subs:
+      - Ville Jalasto
+      - Edvard Skagestad
+      - Amund Skiri
+      - Christian Myklebust
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c07ea33b61ab6253427f0f69bd3f5676?page=29
+    date: 2011-02-04
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-karpaty/2f07u7#975262
@@ -51,6 +75,13 @@ providers:
       - penaltyShootout
       - events
     note: "Kildestatus: Pen"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c07ea33b61ab6253427f0f69bd3f5676?page=29
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-02-04, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

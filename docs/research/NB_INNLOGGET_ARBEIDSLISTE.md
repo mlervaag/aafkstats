@@ -1336,6 +1336,17 @@ faktaboksen og AaFKs lag i spillerbørsen, med startelleveren først. Karakteren
 - Tornado Måløy–AaFK 2011: boksen setter både Robert Sandnes (46.) og Michael Barrantes
   (54.) i parentes etter Skiri; Barrantes er ført inn for Sandnes.
 
+### 2011: Europa, NM-semifinalen og treningskamper
+
+Lest 10. desember 2026 (`sunnmorsposten-2011-europa-nm-trening.yaml`): AaFKs lag i de fire
+Europaliga-kampene mot Ferencváros og Elfsborg, med Elfsborgs lag i hjemmekampen, og i fem
+treningskamper januar–mars 2011. Tilskuere og dommer der arkivet manglet dem.
+
+- AaFK–Start, NM-semifinalen 22.9.2011: begge startellevere står i lesingen, men arkivet har
+  troppene som laguttak, så de er ikke ført inn. Det trenger en rettelse med unntak.
+- Treningskampene 2016–2026: faktaboksene i Sunnmørsposten har ikke laguttak (sjekket 2016 og
+  2017). NM 2023–2025 har ingen faktaboks.
+
 ### Treningskamper 2012–2015
 
 Lest 10. desember 2026 (`sunnmorsposten-treningskamper-2012-2015.yaml`): AaFKs lag i 29
@@ -1348,7 +1359,7 @@ holdes tilbake. Avvik avisa har, står i merknaden ved kampen.
 - AaFK–Kristiansund 1.2.2013: avisa trykket «X-X (0-0)»; resultatet er ikke bekreftet.
 - Hødd–AaFK 20.3.2015: tittellinjen sier 0-0, målrekka 2-1; Hødds siste mål er Sveen i avisa
   og Eirik Ulland Andersen i arkivet.
-- Ikke lest ennå: treningskampene 2011 og 2016–2026.
+- Treningskampene 2011 er lest (se over); 2016–2026 har ikke lag i boksene.
 
 ### NM 2012–2018
 

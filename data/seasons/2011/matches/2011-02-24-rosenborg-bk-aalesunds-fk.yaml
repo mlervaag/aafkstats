@@ -15,7 +15,9 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
+venueId: abrahallen
 neutralVenue: false
+referee: Kim Borgersen
 events:
   - minute: 3
     type: goal
@@ -41,7 +43,30 @@ events:
     type: goal
     team: away
     player: Michael Barrantes
-externalReports: []
+lineups:
+  away:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Demar Phillips
+      - Jason Morrison
+      - Amund Skiri
+      - Michael Barrantes
+      - Kjell Rune Sellin
+      - Lars Fuhre
+      - Solomon Okoronkwo
+    subs:
+      - Ville Jalasto
+      - Robert Sandnes
+      - Fredrik Ulvestad
+      - Didrik Fløtre
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/63e49fbe7ad92fb295b2fee1a8146014?page=35
+    date: 2011-02-25
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-rosenborg/2caf6d#987426
@@ -59,6 +84,15 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/63e49fbe7ad92fb295b2fee1a8146014?page=35
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-02-25, side 36, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []
