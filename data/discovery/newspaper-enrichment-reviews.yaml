@@ -8360,6 +8360,44 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Faktaboksen i Sunnmørsposten 1957-06-15, side 6, bekrefter Aalesunds FK–Aksla 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
+  - matchId: 1957-06-30-stranda-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: bb487a3f99fd3f124a45558187bb1547
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570701_75_147_1
+        url: https://www.nb.no/items/bb487a3f99fd3f124a45558187bb1547?page=1
+        issued: 1957-07-01
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: bb487a3f99fd3f124a45558187bb1547
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19570701_75_147_1
+    url: https://www.nb.no/items/bb487a3f99fd3f124a45558187bb1547?page=1
+    issued: 1957-07-01
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    newPlayers: 0
+    newEvents: 0
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1957-07-01, side 2, bekrefter Stranda–Aalesunds FK 3–5. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1957-07-16-aalesunds-fk-herd
     status: ocr_correlated
     reviewMethod: facsimile
@@ -9357,6 +9395,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1959-06-25-aalesunds-fk-aksla
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 0f394cb7437e5f23ee03ff9d96d16fb5
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19590626_77_145_1
+        url: https://www.nb.no/items/0f394cb7437e5f23ee03ff9d96d16fb5?page=3
+        issued: 1959-06-26
+        page: "4"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 0f394cb7437e5f23ee03ff9d96d16fb5
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19590626_77_145_1
+    url: https://www.nb.no/items/0f394cb7437e5f23ee03ff9d96d16fb5?page=3
+    issued: 1959-06-26
+    page: "4"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 3
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1959-06-26, side 4, bekrefter Aalesunds FK–Aksla 3–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1959-07-12-aalesunds-fk-tatran-presov
     status: no_ocr_candidate
     reviewMethod: ocr_api
@@ -9375,6 +9453,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+  - matchId: 1960-05-05-aalesunds-fk-aksla
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: c8f627be87ce3c6526e15f21cad71d84
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600506_78_105_1
+        url: https://www.nb.no/items/c8f627be87ce3c6526e15f21cad71d84?page=5
+        issued: 1960-05-06
+        page: "6"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: c8f627be87ce3c6526e15f21cad71d84
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19600506_78_105_1
+    url: https://www.nb.no/items/c8f627be87ce3c6526e15f21cad71d84?page=5
+    issued: 1960-05-06
+    page: "6"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 4
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1960-05-06, side 6, bekrefter Aalesunds FK–Aksla 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1960-05-08-molde-fk-aalesunds-fk
     status: ocr_correlated
     reviewMethod: ocr_api
@@ -12339,6 +12457,46 @@ entries:
     falsePositive: false
     differentMatch: false
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - matchId: 1963-08-09-langevag-aalesunds-fk
+    status: ocr_correlated
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    confidence: medium
+    canonicalLinked: true
+    evidenceIssues:
+      - issueId: 7188cccc9729a51cf2e920f8c8297930
+        urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630810_81_183_1
+        url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+        issued: 1963-08-10
+        page: "2"
+        reviewMethod: facsimile
+        facsimileReviewed: true
+        canonicalLinked: true
+        confidence: medium
+        genres:
+          - match_report
+    issueId: 7188cccc9729a51cf2e920f8c8297930
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19630810_81_183_1
+    url: https://www.nb.no/items/7188cccc9729a51cf2e920f8c8297930?page=1
+    issued: 1963-08-10
+    page: "2"
+    searchedIssues: 1
+    ocrCandidates: 1
+    visuallyReviewedPages: 1
+    genres:
+      - match_report
+    fieldsAdded:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    newPlayers: 0
+    newEvents: 5
+    newHistoricalObservations: 0
+    falsePositive: false
+    differentMatch: false
+    note: Faktaboksen i Sunnmørsposten 1963-08-10, side 2, bekrefter Langevåg–Aalesunds FK 1–4. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1963-08-18-lillestrom-aalesunds-fk
     status: conflict_candidate
     reviewMethod: ocr_api

@@ -1,0 +1,82 @@
+id: 1960-05-05-aalesunds-fk-aksla
+date: 1960-05-05
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1960
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 0
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: 1
+venueId: norvebana
+neutralVenue: false
+referee: Jakob Foss
+events:
+  - type: goal
+    team: away
+    player: Oddmund Pedersen
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: penalty_goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Svein Holand
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c8f627be87ce3c6526e15f21cad71d84?page=5
+    date: 1960-05-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8f627be87ce3c6526e15f21cad71d84?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten fredag 6.5.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK møtte Aksla «i privatkampen på Nørve i går», torsdag 5. mai, og vant 3–1. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c8f627be87ce3c6526e15f21cad71d84?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1960-05-06, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1960 (s. 15) fører «ÅFK—Aksla 3—1».
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1960 (s. 60) fører «ÅFK—Aksla 3—1» i A-lagets resultater.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
