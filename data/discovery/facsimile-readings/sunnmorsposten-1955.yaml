@@ -13,6 +13,11 @@
 # mot Aksla 17.4 og Skarbøvik 30.4, NM 2. runde mot Langevåg 18.6, Snøgg 12.7, Vestlandsturneen
 # mot Årstad 19.7 og Voss 21.7, og Herd 29.7 og Rollon 2.8 på Aksla stadion.
 #
+# Så privatkampen Hødd–ÅFK 4–1 på Høddvoll søndag 10.7.1955, som medlemsbladet for 1965 fører som
+# «ÅFK—Hødd* 1—4» uten dato. Referatet 11.7 sier «søndag». Arkivet hadde ført en NM-kamp ÅFK–Hødd
+# 3–1 mandag 11.7 etter OCR av Sunnmørsposten 12.7 s. 3, men den siden har bare juniorkampen etter
+# A-lagskampen samme søndag. Den er slettet.
+#
 # Føres inn i kampfilene med:
 # pnpm ingest:nb-facsimile-ledger -- --ledger data/discovery/facsimile-readings/sunnmorsposten-1955.yaml
 contract: nb-facsimile-readings@1
@@ -267,3 +272,21 @@ readings:
       Kjell Karlsen scoret alle fire: tre på ti minutter etter en halvtime, og det fjerde etter en
       halvtime av andre omgang, ført som minutt 75. Rollon traff tverrliggeren på straffe etter fem
       minutter av andre omgang; referatet navngir ikke skytteren. Ingen laguttak eller tilskuertall.
+  - matchId: 1955-07-10-hodd-aalesunds-fk
+    issueId: "f94d52bed34743a9070a169a40717e23"
+    urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19550711_73_157_1
+    issued: 1955-07-11
+    page: 2
+    printed: { home: 4, away: 1 }
+    halfTime: { home: 4, away: 1 }
+    venue: Høddvoll
+    events:
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: home }
+      - { type: goal, team: away }
+    eventsWithheld: Avisa navngir ingen av målscorerne. Den sier bare at alle fem målene kom i første omgang.
+    note: >-
+      Begge lag stilte med en del reserver. Referatet nevner Ottar Seljeseth som god hos Hødd, og
+      Jan Larsen og Karsten Nedregård som ÅFKs beste. Ingen dommer, tilskuertall eller laguttak.

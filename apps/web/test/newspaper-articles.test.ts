@@ -123,7 +123,9 @@ describe("Avisartikler i webarkivet", () => {
     // Privatkampen i Volda i juli 1958 kom til med referatene i Sunnmørsposten, Sunnmøre
     // Arbeideravis og Møre. Seriekampene mot Skarbøvik i mai og Framtid i oktober 1960 fikk tre
     // referater til i Sunnmørsposten og Sunnmøre Arbeideravis, men hadde artikler fra før.
-    expect(articles).toHaveLength(2018);
+    // Privatkampen på Høddvoll i juli 1955 kom til med referatene i Sunnmørsposten og Vikebladet, og
+    // juniorkampen dagen etter, som hadde ett referat, er slettet.
+    expect(articles).toHaveLength(2019);
     expect(new Set(articles.map((article) => article.matchId)).size).toBe(1553);
     // Tidens Krav er motstanderens avis: referatet fra Aalesund–Molde 25. september 1955 står der,
     // fjorten seriekamper fra 1959 og 1960 som avisa gir spilledagen for, og de tretten kampene

@@ -545,6 +545,9 @@ describe("newspaper enrichment status", () => {
       "1957-04-09-aalesunds-fk-guard",
       // Og privatkampen i Volda 27. juli 1958, som 1965-bladet fører uten dato.
       "1958-07-27-volda-aalesunds-fk",
+      // Og privatkampen på Høddvoll 10. juli 1955, som 1965-bladet fører uten dato. Den erstatter
+      // OCR-kampen ÅFK–Hødd 3–1 11. juli fra massebatchen, som var juniorkampen og er slettet.
+      "1955-07-10-hodd-aalesunds-fk",
       // Og seriekampene mot Skarbøvik 19. mai og Framtid 2. oktober 1960, der 1965-bladet fører
       // motstanderen som Spjelkavik og resultatet som 5–0, og Sunnmøre Arbeideravis avgjorde.
       "1960-05-19-aalesunds-fk-skarbovik", "1960-10-02-aalesunds-fk-framtid",
@@ -595,11 +598,12 @@ describe("newspaper enrichment status", () => {
         && !datert1948Til1951.has(entry.matchId) && !utenSmp.has(entry.matchId));
 
     // VRF–AaFK 1–2 sto i batchen som seriekamp 30.4.1961. Den er flyttet til NM 1. runde 22. mai
-    // og lest i lesefila, så batchen har én kamp mindre for 1952–1962.
+    // og lest i lesefila, så batchen har én kamp mindre for 1952–1962. ÅFK–Hødd 3–1 11.7.1955 var
+    // juniorkampen og er slettet, så batchen har én til mindre. Kampen hadde referat og var komplett.
     expect([[1915, 1924], [1925, 1934], [1935, 1944], [1945, 1951], [1952, 1962]].map(([from, to]) =>
-      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 69]);
+      scaled.filter((entry) => entry.season >= from! && entry.season <= to!).length)).toEqual([20, 22, 12, 62, 68]);
     expect([1916, 1931, 1939, 1941, 1942, 1943, 1944].map((year) => scaled.filter((entry) => entry.season === year).length)).toEqual([0, 0, 0, 0, 0, 0, 0]);
-    expect(scaled).toHaveLength(185);
+    expect(scaled).toHaveLength(184);
     // Lesingen av Søndmørsposten 1917–1926 og Sunnmørsposten 1927–1935 lenket referater til
     // 15 kamper i batchen som ikke hadde en samtidig Smp-omtale fra før. Kampene blir i
     // batchen, men nå med omtalen. Sunnmørsposten 1936–1947, lest med innlogget tilgang, ga én
@@ -608,16 +612,16 @@ describe("newspaper enrichment status", () => {
     // Sunnmørsposten 1948–1954 ga fire kamper til omtalen og koblet 36 gjennomganger til
     // kampfilene. Seks kamper uten OCR-kandidat og den ene konfliktkandidaten fikk referat, og
     // åtte kamper gikk fra rest til komplett.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(166);
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(165);
     expect(reviews.filter((entry) => entry.canonicalLinked)).toHaveLength(167);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(127);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(126);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(7);
     // Den flyttede VRF-kampen fra 30.4.1961 hadde ingen OCR-kandidat og sto som rest.
     expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(47);
     expect(scaled.filter((entry) => entry.reviewStatus === "not_digitized")).toHaveLength(2);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(127);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(127);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(120);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(126);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(126);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(119);
     expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(65);
     expect(scaled.filter((entry) => entry.conflictCandidate && entry.enrichmentStatus !== "residual")).toHaveLength(0);
     // Bare faksimilegjennomganger legger til felt: OCR-batchen skal aldri gjøre det. De 26 lesingene
