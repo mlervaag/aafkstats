@@ -15,6 +15,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 1967 | Sunnmørsposten | 16 av 16 | Bare kamper som manglet felt. Ingen laguttak i referatene. Se avvikene under 1967 |
 | 1968–1971 | Sunnmørsposten | 7 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfilene. Stabæk og Skeid 1971 har ikke referat i avisa. Ingen laguttak. Se avvikene under 1968–1971 |
 | 1972 | Sunnmørsposten | 12 av 14 | Bare kamper som manglet felt og ikke sto i dateringsfila. Utgavene 8.5 og 11.9 mangler hos NB. Ingen laguttak. Én konflikt om målscorer. Se avvikene under 1972 |
+| 1973 | Sunnmørsposten | 9 av 9 | Bare kamper som manglet felt og ikke sto i dateringsfila. Ingen laguttak. Se avvikene under 1973 |
 | 1980 | Sunnmørsposten | 21 av 24 | CFK–AaFK 8. juni står fra Tidens Krav, og de to NM-kampene er ikke lest |
 | 1981 | Sunnmørsposten | 18 av 25 | De fire seriekampene mot Clausenengen og Åndalsnes står fra Tidens Krav, og de tre NM-kampene er ikke lest |
 | 1982 | Sunnmørsposten | 20 av 24 | AaFK–Varegg 16. mai og AaFK–Hødd 1. august (bare referat, uten minutter), lest i Bergens Arbeiderblad og Tidens Krav i stedet. KFK-kampene står fra Tidens Krav og er ikke lest |
@@ -368,6 +369,26 @@ Krav. Der de er lest, står de i lesingen. Ellers holdes de tilbake. Disse avvik
   dommeren.
 - `1972-10-01-brumunddal-aalesunds-fk`: spilt på Sveum. Banen står bare i notatet, siden den ikke
   finnes i arkivet.
+
+### 1973
+
+Ni kamper som manglet felt og ikke er lest i dateringsfila, står i
+`sunnmorsposten-1973-felt.yaml`. Skarbøvik–ÅFK 13.5 hadde ingen målrekke, og den kommer herfra:
+Helge Skuseth scoret to ganger før pause, og Svein Rødland, som avisa kaller «Boble», reduserte to
+minutter før slutt. De andre målene sto i arkivet fra Tidens Krav. Disse avvikene står åpne:
+
+- `1973-09-09-clausenengen-aalesunds-fk`: Sunnmørsposten gir utlikningen i 23. minutt til Rødland
+  etter et løst skudd keeperen slapp forbi seg. Arkivet har selvmål av keeper Finn Andersen.
+  Målene er holdt tilbake, så arkivet er uendret.
+- `1973-05-20-sogndal-aalesunds-fk`: avisa har ca. 1400 tilskuere, og arkivet har 1500, som står.
+- `1973-05-27-aalesunds-fk-vard-haugesund`: dommeren står som Odd Løseth fra Ranheim, som i
+  1971. I 1972 skrev avisa Ole Løseth.
+- `1973-05-13-skarbovik-aalesunds-fk`: avisa kaller banen «SIF-matta» uten å navngi den, så banen
+  er ikke ført. Bjørn Nilsens redning på straffesparket fra Kallen Johannessen har ikke minutt og
+  er ikke ført.
+- `1973-09-02-vard-haugesund-aalesunds-fk`: avisa skriver bare at kampen ble spilt i Haugesund.
+- `1973-09-30-steinkjer-aalesunds-fk`: avisa nevner verken dommer eller tilskuertall. Det gule
+  kortet til Rødland i andre omgang har ikke minutt og er ikke ført.
 
 ### 1980
 
@@ -1276,7 +1297,7 @@ fører dem ikke: `2009-03-15` Tromsø (Rushfeldt 47 eller 48), `2009-03-21` Vål
 ## Gjenstår
 
 1. Sunnmørsposten før 2000, sesong for sesong, med samme løype. 1980–2009 er lest, og
-   1936–1954 og 1965–1972 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
+   1936–1954 og 1965–1973 for kampene som manglet felt. Kampene fra 1936–1954 som ikke ble funnet, står
    under avvikene og må avklares mot andre kilder. Køen i
    `data/discovery/newspaper-enrichment-status.yaml` viser hvilke kamper som mangler referat.
    Oppdraget for en agent som leser en sesong parallelt med andre, står i

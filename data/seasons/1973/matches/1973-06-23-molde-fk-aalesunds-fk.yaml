@@ -16,6 +16,7 @@ away:
   halfTimeScore: 0
 venueId: molde-idrettspark
 neutralVenue: false
+referee: Reidar Bjørnestad
 events:
   - minute: 44
     type: goal
@@ -24,6 +25,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/bc242a4a9cbab43307d1a679fe38c551?page=5
+    date: 1973-06-25
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/b6c63650b7fb855e2ab9ca46e10b6cea?page=5
     date: 1973-06-25
 providers:
   - providerId: nasjonalbiblioteket
@@ -46,6 +50,13 @@ providers:
       - venueId
       - events
     note: Lest i faksimile av Tidens Krav 1973-06-25, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b6c63650b7fb855e2ab9ca46e10b6cea?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-06-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1973-af84
     page: "4"

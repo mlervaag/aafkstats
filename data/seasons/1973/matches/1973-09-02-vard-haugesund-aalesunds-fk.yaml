@@ -15,6 +15,8 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
+attendance: 2600
+referee: Kåre Sirevaag
 events:
   - minute: 9
     type: goal
@@ -27,6 +29,9 @@ events:
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/90b6a3fb284fb89fd6dfbabecacf48d3?page=6
+    date: 1973-09-03
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/51942388df3dce9bc2f86d99d22dd663?page=5
     date: 1973-09-03
 providers:
   - providerId: nasjonalbiblioteket
@@ -48,6 +53,14 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Tidens Krav 1973-09-03, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/51942388df3dce9bc2f86d99d22dd663?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-09-03, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

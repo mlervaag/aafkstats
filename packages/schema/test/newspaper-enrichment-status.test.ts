@@ -227,18 +227,22 @@ describe("newspaper enrichment status", () => {
     const raw = await readFile(join(repoRoot(), "data", "discovery", "newspaper-enrichment-status.yaml"), "utf8");
     const status = parseYaml(raw) as NewspaperEnrichmentStatus;
     const inRange = status.entries.filter((entry) => entry.season >= 1972 && entry.season <= 1978);
-    // Sunnmørsposten 1972, lest med innlogget tilgang, ga sju av kampene som Tidens Krav daterte,
-    // en gjennomgang, og alle sju ble komplette. De andre står fortsatt i kø.
-    const ledger1972 = await readFile(
-      join(repoRoot(), "data", "discovery", "facsimile-readings", "sunnmorsposten-1972-felt.yaml"), "utf8");
-    const lest1972 = new Set((parseYaml(ledger1972) as { readings: Array<{ matchId: string }> }).readings
-      .map((reading) => reading.matchId));
+    // Sunnmørsposten 1972 og 1973, lest med innlogget tilgang, ga tolv av kampene som Tidens Krav
+    // daterte, en gjennomgang, og alle tolv ble komplette. De andre står fortsatt i kø.
+    const lestSmp = new Set<string>();
+    for (const year of [1972, 1973]) {
+      const ledger = await readFile(
+        join(repoRoot(), "data", "discovery", "facsimile-readings", `sunnmorsposten-${year}-felt.yaml`), "utf8");
+      for (const reading of (parseYaml(ledger) as { readings: Array<{ matchId: string }> }).readings) {
+        lestSmp.add(reading.matchId);
+      }
+    }
     const tidensKrav = inRange.filter((entry) => tidensKravSesongForSesong.has(entry.matchId));
-    expect(tidensKrav.filter((entry) => !lest1972.has(entry.matchId)).map((entry) => entry.reviewStatus))
-      .toEqual(Array(32).fill("pending"));
-    expect(tidensKrav.filter((entry) => lest1972.has(entry.matchId))
+    expect(tidensKrav.filter((entry) => !lestSmp.has(entry.matchId)).map((entry) => entry.reviewStatus))
+      .toEqual(Array(27).fill("pending"));
+    expect(tidensKrav.filter((entry) => lestSmp.has(entry.matchId))
       .map((entry) => `${entry.reviewStatus}/${entry.enrichmentStatus}`))
-      .toEqual(Array(7).fill("ocr_correlated/complete"));
+      .toEqual(Array(12).fill("ocr_correlated/complete"));
     expect(inRange.filter((entry) => datert1972Til1976.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
       .toEqual(Array(datert1972Til1976.size).fill("complete"));
     expect(inRange.filter((entry) => datert1977Til1979.has(entry.matchId)).map((entry) => entry.enrichmentStatus))
@@ -251,26 +255,29 @@ describe("newspaper enrichment status", () => {
     expect(scaled).toHaveLength(48);
     // Sunnmørsposten 1972 ga fem av de seks kampene fra 1972 en gjennomgang. To av dem, mot
     // Clausenengen i mai og Brumunddal i juni, hadde ingen OCR-kandidat, og to fikk pauseresultatet.
-    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(39);
-    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(38);
-    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(35);
+    // Sunnmørsposten 1973 ga alle fire kampene fra 1973 en gjennomgang. Tre av dem hadde ingen
+    // OCR-kandidat, og Skarbøvik borte og Clausenengen hjemme fikk pauseresultatet.
+    expect(scaled.filter((entry) => entry.hasSmpMention)).toHaveLength(42);
+    expect(scaled.filter((entry) => entry.canonicalLinked)).toHaveLength(41);
+    expect(scaled.filter((entry) => entry.reviewStatus === "ocr_correlated")).toHaveLength(38);
     expect(scaled.filter((entry) => entry.conflictCandidate)).toHaveLength(3);
-    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(10);
-    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(31);
-    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(33);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(28);
-    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(20);
+    expect(scaled.filter((entry) => entry.reviewStatus === "no_ocr_candidate")).toHaveLength(7);
+    expect(scaled.filter((entry) => entry.hasMatchReport)).toHaveLength(34);
+    expect(scaled.filter((entry) => entry.hasPostMatchEvidence)).toHaveLength(36);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "complete")).toHaveLength(31);
+    expect(scaled.filter((entry) => entry.enrichmentStatus === "residual")).toHaveLength(17);
     // OCR-løypa for Sunnmørsposten skrev tre pauseresultater og ingen andre fakta. De to
     // kampene mot Moss i 1976 har siden fått pause, bane, dommer og mer fra faktaboksene i
     // Moss Dagblad, lest i faksimile. Lesingen av Tidens Krav i faksimile
     // (tidens-krav-1972-1979.yaml) ga 22 kamper til i batchen målscorere, bane, tilskuertall
     // eller dommer, og 16 av dem pauseresultatet.
     const withFacts = scaled.filter((entry) => entry.lineup || entry.goalscorers || entry.arena || entry.attendance || entry.referee);
-    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(23);
+    expect(scaled.filter((entry) => entry.halfTimeScore)).toHaveLength(25);
     expect(withFacts.map((entry) => entry.matchId).sort()).toEqual([
       "1972-04-29-aalesunds-fk-frigg", "1972-05-07-steinkjer-aalesunds-fk", "1972-05-14-clausenengen-aalesunds-fk",
       "1972-05-22-aalesunds-fk-molde-fk", "1972-06-11-aalesunds-fk-valerenga", "1972-06-25-aalesunds-fk-brumunddal",
-      "1973-05-27-aalesunds-fk-vard-haugesund", "1973-06-03-aalesunds-fk-clausenengen", "1973-06-23-molde-fk-aalesunds-fk",
+      "1973-05-13-skarbovik-aalesunds-fk", "1973-05-27-aalesunds-fk-vard-haugesund",
+      "1973-06-03-aalesunds-fk-clausenengen", "1973-06-23-molde-fk-aalesunds-fk",
       "1974-04-28-aalesunds-fk-clausenengen", "1974-05-19-aalesunds-fk-eidsvold-turn", "1974-05-26-frigg-aalesunds-fk",
       "1974-06-03-aalesunds-fk-hodd", "1975-04-27-bryne-aalesunds-fk", "1975-05-08-steinkjer-aalesunds-fk",
       "1975-05-25-varegg-fotball-men-aalesunds-fk", "1975-06-15-sunndal-aalesunds-fk", "1975-06-25-aalesunds-fk-molde-fk",
