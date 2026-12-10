@@ -9,16 +9,21 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: sarpsborg
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: aksla-stadion
 neutralVenue: false
+referee: Ole Venås
 events: []
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=5
+    date: 1976-06-14
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=6
     date: 1976-06-14
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +31,16 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-06-14, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-2c84
     page: "4"
@@ -52,3 +62,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

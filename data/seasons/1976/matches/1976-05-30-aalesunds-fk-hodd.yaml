@@ -14,8 +14,23 @@ away:
   clubId: hodd
   score: 1
   halfTimeScore: 0
+venueId: aksla-stadion
 neutralVenue: false
-events: []
+attendance: 1600
+referee: Robert Iversen
+events:
+  - minute: 58
+    type: goal
+    team: home
+    player: Torgeir Skauvik
+  - minute: 63
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 86
+    type: goal
+    team: away
+    player: Kjetil Hasund
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/215fc85ea29191350b3e3dbad6a1d2eb?page=6
@@ -28,11 +43,15 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/215fc85ea29191350b3e3dbad6a1d2eb?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1976-05-31, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-2c84
     page: "4"
@@ -56,3 +75,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

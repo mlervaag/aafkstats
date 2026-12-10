@@ -20,44 +20,44 @@ searchPolicy:
     allMatchesFacsimileReviewed: false
 totals:
   canonicalMatchesInScope: 2283
-  withSmpMention: 1455
-  matchReports: 1363
-  postMatchEvidence: 1371
-  canonicalLinked: 1387
-  ocrCorrelated: 1374
-  facsimileReviewed: 1245
-  noOcrCandidate: 67
+  withSmpMention: 1459
+  matchReports: 1370
+  postMatchEvidence: 1377
+  canonicalLinked: 1391
+  ocrCorrelated: 1378
+  facsimileReviewed: 1256
+  noOcrCandidate: 64
   notFound: 0
-  pending: 827
-  residualQueue: 933
-  enrichmentComplete: 1350
-  residualNoOcrCandidate: 67
+  pending: 826
+  residualQueue: 926
+  enrichmentComplete: 1357
+  residualNoOcrCandidate: 64
   residualConflictCandidate: 13
-  residualPreviewOnly: 13
+  residualPreviewOnly: 11
   residualFixtureOnly: 0
-  residualWeakCandidate: 11
+  residualWeakCandidate: 10
   lineups: 1219
-  goalscorers: 1753
-  arenas: 1725
-  attendances: 1326
-  referees: 1725
-  halfTimeScores: 2021
+  goalscorers: 1761
+  arenas: 1733
+  attendances: 1329
+  referees: 1734
+  halfTimeScores: 2029
   conflictCandidates: 13
   newLineups: 0
   newPlayers: 12283
   newGoalscorers: 0
-  newEvents: 3398
-  newArenas: 673
-  newAttendances: 521
-  newReferees: 878
-  newHalfTimeScores: 861
+  newEvents: 3422
+  newArenas: 681
+  newAttendances: 524
+  newReferees: 887
+  newHalfTimeScores: 869
   newHistoricalObservations: 0
   ocrFalsePositives: 0
   differentMatch: 0
-  searchedIssues: 2000
-  ocrCandidates: 1969
-  visuallyReviewedPages: 1246
-  averageCandidatesPerReviewedMatch: 1.35
+  searchedIssues: 1978
+  ocrCandidates: 1948
+  visuallyReviewedPages: 1257
+  averageCandidatesPerReviewedMatch: 1.34
 seasons:
   "1915":
     canonicalMatchesInScope: 1
@@ -2261,44 +2261,44 @@ seasons:
     averageCandidatesPerReviewedMatch: 1.52
   "1976":
     canonicalMatchesInScope: 23
-    withSmpMention: 19
-    matchReports: 15
-    postMatchEvidence: 16
-    canonicalLinked: 19
-    ocrCorrelated: 19
-    facsimileReviewed: 10
-    noOcrCandidate: 3
+    withSmpMention: 23
+    matchReports: 22
+    postMatchEvidence: 22
+    canonicalLinked: 23
+    ocrCorrelated: 23
+    facsimileReviewed: 21
+    noOcrCandidate: 0
     notFound: 0
-    pending: 1
-    residualQueue: 8
-    enrichmentComplete: 15
-    residualNoOcrCandidate: 3
+    pending: 0
+    residualQueue: 1
+    enrichmentComplete: 22
+    residualNoOcrCandidate: 0
     residualConflictCandidate: 0
-    residualPreviewOnly: 3
+    residualPreviewOnly: 1
     residualFixtureOnly: 0
-    residualWeakCandidate: 1
+    residualWeakCandidate: 0
     lineups: 0
-    goalscorers: 12
-    arenas: 10
-    attendances: 6
-    referees: 13
-    halfTimeScores: 15
+    goalscorers: 20
+    arenas: 18
+    attendances: 9
+    referees: 22
+    halfTimeScores: 23
     conflictCandidates: 0
     newLineups: 0
     newPlayers: 0
     newGoalscorers: 0
-    newEvents: 21
-    newArenas: 6
-    newAttendances: 3
-    newReferees: 10
-    newHalfTimeScores: 11
+    newEvents: 45
+    newArenas: 14
+    newAttendances: 6
+    newReferees: 19
+    newHalfTimeScores: 19
     newHistoricalObservations: 0
     ocrFalsePositives: 0
     differentMatch: 0
-    searchedIssues: 49
-    ocrCandidates: 48
-    visuallyReviewedPages: 10
-    averageCandidatesPerReviewedMatch: 2.18
+    searchedIssues: 27
+    ocrCandidates: 27
+    visuallyReviewedPages: 21
+    averageCandidatesPerReviewedMatch: 1.17
   "1977":
     canonicalMatchesInScope: 15
     withSmpMention: 9
@@ -4512,14 +4512,7 @@ queue:
   - 1972-05-07-steinkjer-aalesunds-fk
   - 1972-09-10-valerenga-aalesunds-fk
   - 1975-09-28-florvag-aalesunds-fk
-  - 1976-05-16-aalesunds-fk-moss
-  - 1976-06-27-aalesunds-fk-larvik-turn
-  - 1976-08-02-varegg-fotball-men-aalesunds-fk
-  - 1976-08-08-aalesunds-fk-stavanger-if
   - 1976-08-15-aalesunds-fk-sk-brann
-  - 1976-08-29-aalesunds-fk-fram-larvik
-  - 1976-09-26-aalesunds-fk-os
-  - 1976-10-23-nessegutten-aalesunds-fk
   - 1977-05-28-aalesunds-fk-kfk
   - 1977-06-11-traeff-aalesunds-fk
   - 1977-06-26-clausenengen-aalesunds-fk
@@ -36424,47 +36417,47 @@ entries:
     homeAway: home
     score: 1-3
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: true
-    attendance: false
+    attendance: true
     referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: f40d9fa2d00da5f577c52ea4d52a7251
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760514_94_110_1
-      url: https://www.nb.no/items/f40d9fa2d00da5f577c52ea4d52a7251?page=5
-      issued: 1976-05-14
-      page: "6"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      issueId: 2b96e574eac423912ead2626f24039bf
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760518_94_112_1
+      url: https://www.nb.no/items/2b96e574eac423912ead2626f24039bf?page=6
+      issued: 1976-05-18
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - fixture_list
-        - preview
-        - unknown
-      fieldsAdded: []
+      fieldsAdded:
+        - attendance
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-05-18, side 7, bekrefter Aalesunds FK–Moss FK 1–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-05-23-fram-larvik-aalesunds-fk
     date: 1976-05-23
     season: 1976
@@ -36528,47 +36521,47 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
     halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 215fc85ea29191350b3e3dbad6a1d2eb
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760531_94_122_1
       url: https://www.nb.no/items/215fc85ea29191350b3e3dbad6a1d2eb?page=6
       issued: 1976-05-31
       page: "7"
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
         - match_report
-        - unknown
-        - standings
       fieldsAdded:
         - home.halfTimeScore
         - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 3
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-05-31, side 7, bekrefter Aalesunds FK–Hødd 2–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-06-06-odds-ballklubb-aalesunds-fk
     date: 1976-06-06
     season: 1976
@@ -36633,45 +36626,46 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: 4168abf2efb85c783876940384be99fd
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760614_94_133_1
-      url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=5
+      url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=6
       issued: 1976-06-14
-      page: "6"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - unknown
-        - results_board
-        - fixture_list
-        - standings
         - match_report
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-06-14, side 7, bekrefter Aalesunds FK–Sarpsborg FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-06-20-os-aalesunds-fk
     date: 1976-06-20
     season: 1976
@@ -36733,45 +36727,50 @@ entries:
     homeAway: home
     score: 0-2
     hasSmpMention: true
-    hasMatchReport: false
-    hasPostMatchEvidence: false
+    hasMatchReport: true
+    hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: preview_only
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
-      issueId: 5dabbfa494f5e2e0da13802dcc4505ab
-      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760626_94_144_1
-      url: https://www.nb.no/items/5dabbfa494f5e2e0da13802dcc4505ab?page=16
-      issued: 1976-06-26
-      page: "17"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      issueId: ee0129c832067e4d46ca2563b49b4c20
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760628_94_145_1
+      url: https://www.nb.no/items/ee0129c832067e4d46ca2563b49b4c20?page=6
+      issued: 1976-06-28
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - preview
-        - fixture_list
-      fieldsAdded: []
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-06-28, side 7, bekrefter Aalesunds FK–Larvik Turn 0–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-07-25-folldal-aalesunds-fk
     date: 1976-07-25
     season: 1976
@@ -36784,44 +36783,45 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
+    goalscorers: true
     arena: false
     attendance: true
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: e6f17e09ddbc2f2c3983b7367528dd47
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760726_94_169_1
       url: https://www.nb.no/items/e6f17e09ddbc2f2c3983b7367528dd47?page=5
       issued: 1976-07-26
       page: "6"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - unknown
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 6
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-07-26, side 6, bekrefter Folldal–Aalesunds FK 3–3. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-07-29-aalesunds-fk-folldal
     date: 1976-07-29
     season: 1976
@@ -36834,43 +36834,46 @@ entries:
     hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
     enrichmentStatus: complete
     residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: high
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
       canonicalLinked: true
       issueId: a780635f4e111c01794f9ccabed36ddf
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760730_94_173_1
       url: https://www.nb.no/items/a780635f4e111c01794f9ccabed36ddf?page=8
       issued: 1976-07-30
       page: "9"
-      searchedIssues: 2
-      ocrCandidates: 2
-      visuallyReviewedPages: 0
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
         - match_report
-        - results_board
-        - fixture_list
-      fieldsAdded: []
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
       newPlayers: 0
-      newEvents: 0
+      newEvents: 1
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-07-30, side 9, bekrefter Aalesunds FK–Folldal 1–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-08-02-varegg-fotball-men-aalesunds-fk
     date: 1976-08-02
     season: 1976
@@ -36879,39 +36882,51 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 1-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 58d5a01c53a2a843d95f5e3885ce3469
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760803_94_176_1
+      url: https://www.nb.no/items/58d5a01c53a2a843d95f5e3885ce3469?page=5
+      issued: 1976-08-03
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1976-08-03, side 6, bekrefter Varegg Fotball - MEN–Aalesunds FK 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-08-08-aalesunds-fk-stavanger-if
     date: 1976-08-08
     season: 1976
@@ -36921,46 +36936,51 @@ entries:
     homeAway: home
     score: 1-1
     hasSmpMention: true
-    hasMatchReport: false
+    hasMatchReport: true
     hasPostMatchEvidence: true
     canonicalLinked: true
-    reviewMethod: ocr_api
-    facsimileReviewed: false
+    reviewMethod: facsimile
+    facsimileReviewed: true
     ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
-    attendance: false
-    referee: false
-    halfTimeScore: false
+    goalscorers: true
+    arena: true
+    attendance: true
+    referee: true
+    halfTimeScore: true
     reviewStatus: ocr_correlated
-    enrichmentStatus: residual
-    residualReason: weak_candidate
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
+      reviewMethod: facsimile
+      facsimileReviewed: true
       confidence: medium
       canonicalLinked: true
       issueId: 61f826c64730e751920ef282f34f20a3
       urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760809_94_181_1
-      url: https://www.nb.no/items/61f826c64730e751920ef282f34f20a3?page=5
+      url: https://www.nb.no/items/61f826c64730e751920ef282f34f20a3?page=6
       issued: 1976-08-09
-      page: "6"
-      searchedIssues: 3
-      ocrCandidates: 3
-      visuallyReviewedPages: 0
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
       genres:
-        - results_board
-        - fixture_list
-        - standings
-      fieldsAdded: []
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - attendance
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 2
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+      note: Faktaboksen i Sunnmørsposten 1976-08-09, side 7, bekrefter Aalesunds FK–Stavanger IF 1–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-08-15-aalesunds-fk-sk-brann
     date: 1976-08-15
     season: 1976
@@ -37068,39 +37088,50 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 0-0
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: false
-    arena: false
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 6
-      ocrCandidates: 5
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 95689646ed6080866b720190a76b7ab7
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760830_94_199_1
+      url: https://www.nb.no/items/95689646ed6080866b720190a76b7ab7?page=6
+      issued: 1976-08-30
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - externalReports
       newPlayers: 0
       newEvents: 0
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1976-08-30, side 7, bekrefter Aalesunds FK–Fram 0–0. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-09-04-hodd-aalesunds-fk
     date: 1976-09-04
     season: 1976
@@ -37265,39 +37296,51 @@ entries:
     competition: forstedivisjon
     homeAway: home
     score: 3-1
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    reviewMethod: ocr_api
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
-    goalscorers: false
-    arena: false
+    goalscorers: true
+    arena: true
     attendance: false
-    referee: false
-    halfTimeScore: false
-    reviewStatus: no_ocr_candidate
-    enrichmentStatus: residual
-    residualReason: no_ocr_candidate
+    referee: true
+    halfTimeScore: true
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
     review:
-      reviewMethod: ocr_api
-      facsimileReviewed: false
-      confidence: low
-      canonicalLinked: false
-      searchedIssues: 4
-      ocrCandidates: 4
-      visuallyReviewedPages: 0
-      genres: []
-      fieldsAdded: []
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 8c66601d3a672a0d6caba503e4cda6ce
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19760927_94_223_1
+      url: https://www.nb.no/items/8c66601d3a672a0d6caba503e4cda6ce?page=6
+      issued: 1976-09-27
+      page: "7"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - home.halfTimeScore
+        - away.halfTimeScore
+        - venueId
+        - referee
+        - events
+        - externalReports
       newPlayers: 0
-      newEvents: 0
+      newEvents: 4
       newHistoricalObservations: 0
       falsePositive: false
       differentMatch: false
-      note: Ingen OCR-kandidat bandt begge klubber lokalt i relevant avisstoff.
+      note: Faktaboksen i Sunnmørsposten 1976-09-27, side 7, bekrefter Aalesunds FK–Os 3–1. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1976-10-03-larvik-turn-aalesunds-fk
     date: 1976-10-03
     season: 1976
@@ -37409,12 +37452,13 @@ entries:
     competition: forstedivisjon
     homeAway: away
     score: 2-2
-    hasSmpMention: false
-    hasMatchReport: false
-    hasPostMatchEvidence: false
-    canonicalLinked: false
-    facsimileReviewed: false
-    ocrCorrelated: false
+    hasSmpMention: true
+    hasMatchReport: true
+    hasPostMatchEvidence: true
+    canonicalLinked: true
+    reviewMethod: facsimile
+    facsimileReviewed: true
+    ocrCorrelated: true
     conflictCandidate: false
     lineup: false
     goalscorers: true
@@ -37422,9 +37466,32 @@ entries:
     attendance: false
     referee: false
     halfTimeScore: true
-    reviewStatus: pending
-    enrichmentStatus: residual
-    residualReason: pending
+    reviewStatus: ocr_correlated
+    enrichmentStatus: complete
+    residualReason: complete
+    review:
+      reviewMethod: facsimile
+      facsimileReviewed: true
+      confidence: medium
+      canonicalLinked: true
+      issueId: 70384e0568e495fbe490f2ad2ac6b2a7
+      urn: URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19761025_94_247_1
+      url: https://www.nb.no/items/70384e0568e495fbe490f2ad2ac6b2a7?page=5
+      issued: 1976-10-25
+      page: "6"
+      searchedIssues: 1
+      ocrCandidates: 1
+      visuallyReviewedPages: 1
+      genres:
+        - match_report
+      fieldsAdded:
+        - externalReports
+      newPlayers: 0
+      newEvents: 0
+      newHistoricalObservations: 0
+      falsePositive: false
+      differentMatch: false
+      note: Faktaboksen i Sunnmørsposten 1976-10-25, side 6, bekrefter Nessegutten–Aalesunds FK 2–2. Lest i faksimile med innlogget tilgang hos Nasjonalbiblioteket. Lest én gang av en assistent, ikke kontrollert av et menneske.
   - matchId: 1977-05-28-aalesunds-fk-kfk
     date: 1977-05-28
     season: 1977
