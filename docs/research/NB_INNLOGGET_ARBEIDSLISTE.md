@@ -574,8 +574,8 @@ som «ca. 2000» er ikke ført som tilskuertall, bare i lesingen.
   og dommer. Den er lest i `tidens-krav-ntb-1982.yaml`. «Nils J. Skuggen» er ført som Nils
   Skuggen, slik arkivet har ham fra 1970-tallet.
 
-- `1982-08-08-steinkjer-aalesunds-fk`: referatet sier at kampen ble spilt lørdag, altså
-  7. august. Arkivet har 8. august. Datoen er ikke endret.
+- `1982-08-07-steinkjer-aalesunds-fk`: referatet sier at kampen ble spilt lørdag. Trønder-Avisa
+  og Adresseavisen 7. august omtaler den som samme ettermiddag. Datoen er rettet fra 8. til 7. august.
 - `1982-05-27-hareid-aalesunds-fk` (NM): boksen trykker pause 0–2, men målrekka har bare
   ett mål før pause (41. minutt). Pausen er ikke ført.
 - `1982-06-26-aalesunds-fk-kopervik-3`: ingen faktaboks. Bane og dommer er lest av
