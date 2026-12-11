@@ -41,6 +41,16 @@ events:
     team: away
     player: Daniel Stensøe
     playerOff: Christian Myklebust
+  - minute: 46
+    type: substitution
+    team: home
+    player: Kristoffer Løkberg
+    playerOff: Magnus Blakstad
+  - minute: 60
+    type: substitution
+    team: home
+    player: Bendik Bårdstu Bye
+    playerOff: Michael Cristopher Stilson
   - minute: 77
     type: goal
     team: away
@@ -58,11 +68,34 @@ events:
     type: goal
     team: home
     player: Jo Sondre Aas
+  - minute: 120
+    type: substitution
+    team: home
+    player: Michael Karlsen
+    playerOff: Jørgen Øveraas
 lineups:
   home:
-    starters: []
-    subs: []
-    coach: ""
+    starters:
+      - Even Barli
+      - Jørgen Øveraas
+      - Karl Morten Eek
+      - Eirik Holmvik Malmo
+      - Are Tronseth
+      - Magnus Blakstad
+      - Mads Reginiussen
+      - Thomas Rønning
+      - Daniel Krogstad
+      - Jo Sondre Aas
+      - Michael Cristopher Stilson
+    subs:
+      - Erik Ekstrøm-Sivertsen
+      - Christian Eggen Rismark
+      - Bendik Bårdstu Bye
+      - Kristoffer Løkberg
+      - Kim Ove Norum Riksvold
+      - Michael Karlsen
+      - Gjermund Åsen
+    coach: ''
   away:
     starters:
       - Sten Michael Grytebust
@@ -119,6 +152,15 @@ providers:
       - lineups.away
       - externalReports
     note: "Lest i kampfakta i Sunnmørsposten 2013-05-30, side 37, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket: Ranheim–AaFK 4–2 e.o., DNB Arena, 1258 tilskuere, dommer Per Ivar Staberg, Malmefjorden. AaFK-laget og byttene er ført herfra. Ingen avistekst er lagret."
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5852896
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 confidence: probable
 conflicts:
   - field: attendance

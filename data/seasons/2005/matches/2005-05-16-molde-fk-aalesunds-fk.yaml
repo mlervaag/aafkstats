@@ -28,6 +28,21 @@ events:
     type: goal
     team: home
     player: John Andreas Husøy
+  - minute: 60
+    type: substitution
+    team: away
+    player: Rune Johansen
+    playerOff: Paulo dos Santos
+  - minute: 69
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Erlend Holm
+  - minute: 76
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Eirik Hoseth
   - minute: 79
     type: goal
     team: away
@@ -54,6 +69,27 @@ lineups:
       - Erlend Ormbostad
       - Tommy Eide Møster
       - Øyvind Gjerde
+  away:
+    starters:
+      - Kim Deinoff
+      - Haraldur Gudmundsson
+      - Herman Ekeberg
+      - Peter Werni
+      - Stian Johnsen
+      - Erlend Holm
+      - Trond Fredriksen
+      - Paulo dos Santos
+      - Morten Moldskred
+      - Eirik Hoseth
+      - Abdoulaye MBaye
+    subs:
+      - Andreas Lie
+      - Marius Aam
+      - Frode Fagermo
+      - Tor Hogne Aarøy
+      - Rune Berger
+      - Lasse Olsen
+      - Karl Oskar Fjørtoft
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/29d6e693c2f05779bac5571602f5807d?page=18
@@ -100,6 +136,15 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Dagsavisen 2005-05-18, side 34, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttene for Husøys og Moldskreds mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484775
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts:

@@ -32,11 +32,47 @@ events:
     type: goal
     team: home
     player: Harald Stormoen
+  - minute: 45
+    type: substitution
+    team: home
+    player: Jørn Karlsrud
+    playerOff: Lars Erik Fremming
+  - minute: 45
+    type: substitution
+    team: home
+    player: Robin Straumbotn
+    playerOff: Dag Raabe
   - minute: 59
     type: goal
     team: home
     player: Jørn Karlsrud
+  - minute: 74
+    type: substitution
+    team: home
+    player: Geir Magne Grundtjernlien
+    playerOff: Are Brodtkorb
 lineups:
+  home:
+    starters:
+      - Fredrik Eriksen
+      - Torbjørn Vaadal
+      - Pål Stadsnes
+      - Abdul-Karim Ahmed
+      - Lars Erik Fremming
+      - Espen Nystuen
+      - Lars Sørlien
+      - Harald Stormoen
+      - Dag Raabe
+      - Marius Gullerud
+      - Are Brodtkorb
+    subs:
+      - Kjetil Johansen
+      - Jørn Karlsrud
+      - Gunnar Halvorsen
+      - Robin Straumbotn
+      - Odd Harald Konterud
+      - Geir Magne Grundtjernlien
+      - Emil Aleksander Uteng Waters
   away:
     starters:
       - Bjørnar Hoel
@@ -89,6 +125,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-06-05, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459356
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

@@ -18,20 +18,118 @@ away:
   halfTimeScore: 1
 venueId: fjordlaks-arena-kunstgress
 neutralVenue: false
+referee: Torgeir Halsen
 events:
   - minute: 40
     type: goal
     team: away
     player: Håkon Butli Hammer
+  - minute: 58
+    type: substitution
+    team: away
+    player: Janus Seehusen
+    playerOff: Henrik Melland
+  - minute: 58
+    type: substitution
+    team: away
+    player: Kristian Hemmingsen Lonebu
+    playerOff: Frederik Heiselberg
   - minute: 62
     type: goal
     team: away
     player: Paul Ngongo Iversen
+  - minute: 66
+    type: substitution
+    team: home
+    player: Stian Sunde
+    playerOff: Benjamin Sveinsson
+  - minute: 66
+    type: substitution
+    team: home
+    player: Børge Gulbrandsen Drevik
+    playerOff: Marius Myking Waagan
+  - minute: 68
+    type: substitution
+    team: home
+    player: Theodor Rongved Østrem
+    playerOff: Trond Stavset Fagervoll
+  - minute: 72
+    type: substitution
+    team: home
+    player: Lage Hoel Haadem
+    playerOff: Inge-André Godø
   - minute: 81
     type: goal
     team: away
     player: Kristian Hemmingsen Lonebu
+  - minute: 82
+    type: substitution
+    team: away
+    player: Thomas Gulbrandsen
+    playerOff: Simen Haram
+  - minute: 82
+    type: substitution
+    team: away
+    player: Magnus Vestre Døving
+    playerOff: Paul Ngongo Iversen
+  - minute: 82
+    type: substitution
+    team: away
+    player: Marcus Haagensen Reed
+    playerOff: David Snær Johannsson
+  - minute: 84
+    type: substitution
+    team: home
+    player: Theo Gidney
+    playerOff: Vemund Hole Vik
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Martin Andreas Roald Kaarbøe
+      - Marius Myking Waagan
+      - Inge-André Godø
+      - Vemund Hole Vik
+      - Karl Gangstad
+      - Emil Solnørdal
+      - Benjamin Sveinsson
+      - Alexandros Anghel
+      - Trond Stavset Fagervoll
+      - Anders Myking Waagan
+      - Anders Johann Dyb
+    subs:
+      - Vetle Korsnes Koppernes
+      - Theodor Rongved Østrem
+      - Anders Giske Hagen
+      - Lage Hoel Haadem
+      - Stian Sunde
+      - Theo Gidney
+      - Ulrik Paulsen Myklebust
+      - Børge Gulbrandsen Drevik
+      - Daniel Rusten
+  away:
+    starters:
+      - Tor Erik Valderhaug Larsen
+      - Olafur Gudmundsson
+      - Simen Haram
+      - Aleksander Hammer Kjelsen
+      - Håkon Butli Hammer
+      - Kristoffer Nessø
+      - Henrik Melland
+      - David Snær Johannsson
+      - Jørgen Bøe
+      - Paul Ngongo Iversen
+      - Frederik Heiselberg
+    subs:
+      - Sten Michael Grytebust
+      - Marius Andresen
+      - Claudio Braga
+      - Marcus Haagensen Reed
+      - Magnus Vestre Døving
+      - Thomas Gulbrandsen
+      - Kristian Hemmingsen Lonebu
+      - Philip Sandvik Aukland
+      - Janus Seehusen
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/rollon-vs-aalesund/1un30d#4763557
@@ -51,6 +149,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8877474
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2025
     page: "43"

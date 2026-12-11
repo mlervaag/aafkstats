@@ -28,15 +28,51 @@ events:
     type: goal
     team: away
     player: Henrik Bjørdal
+  - minute: 60
+    type: substitution
+    team: home
+    player: Romero Juty Johnny
+    playerOff: Mathias Ullebø Garlid
   - minute: 62
     type: goal
     team: away
     player: Mustafa Abdellaoue
+  - minute: 77
+    type: substitution
+    team: home
+    player: Mathias Ullebø Garlid
+    playerOff: Karsten Ellema Bjelde
   - minute: 80
     type: goal
     team: away
     player: Peter Orry Larsen
+  - minute: 81
+    type: substitution
+    team: home
+    player: Sander Amble Haugen
+    playerOff: Emil Richard Allesøe
 lineups:
+  home:
+    starters:
+      - Simen Lillevik Kjellevold
+      - Justinas Busmic
+      - Stian Sandal
+      - Vegard Sæten Hopland
+      - Erling Myklebust
+      - Karsten Ellema Bjelde
+      - Frode Hool Egge
+      - Emil Richard Allesøe
+      - Petter Hammer
+      - Karl-Erik Aarsheim
+      - Mads Wie Dalsbø
+    subs:
+      - Adrian Grodås
+      - Mathias Ullebø Garlid
+      - Romero Juty Johnny
+      - Vegard Vatn Øvreberg
+      - Erik Amble Haugen
+      - Ruben Garlid
+      - Sander Amble Haugen
   away:
     starters:
       - Andreas Lie
@@ -89,6 +125,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2015-04-23, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6320061
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2015
     page: "33"

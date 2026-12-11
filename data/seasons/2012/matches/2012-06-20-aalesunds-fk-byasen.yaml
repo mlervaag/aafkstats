@@ -21,14 +21,29 @@ neutralVenue: false
 attendance: 1340
 referee: Petter Kristiansen Toppe
 events:
+  - minute: 53
+    type: substitution
+    team: away
+    player: Espen Sødahl
+    playerOff: Finn Magnus Johannessen
   - minute: 59
     type: goal
     team: home
     player: Sander Post
+  - minute: 72
+    type: substitution
+    team: away
+    player: Ørjan Børmark-By
+    playerOff: Asgeir Volden Snekvik
   - minute: 76
     type: goal
     team: home
     player: Kjell Rune Sellin
+  - minute: 84
+    type: substitution
+    team: away
+    player: Bent Christian Johansen Maagerøe
+    playerOff: Markus Hermo
   - minute: 86
     type: penalty_goal
     team: home
@@ -55,6 +70,27 @@ lineups:
       - Kjell Rune Sellin
       - Demar Phillips
       - Jason Morrison
+  away:
+    starters:
+      - Christopher Lund Tronhus
+      - Adrian Andresen
+      - Marius Dalsaune Nossum
+      - Håvard Karlsen
+      - Markus Hermo
+      - Eirik Valla Dønnem
+      - Finn Magnus Johannessen
+      - Lars Martin Husby
+      - Asgeir Volden Snekvik
+      - Torgeir Altern-Dahle
+      - Kim Andrè Brandtzæg
+    subs:
+      - André Trondsetås
+      - Mads Kristian Skjærvold
+      - Ørjan Børmark-By
+      - Bent Christian Johansen Maagerøe
+      - Preben Bernhard Berntsen Røtvold
+      - Espen Sødahl
+      - Jonas Følstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b9e518f291ab845c3bc13faad13189db?page=29
@@ -92,6 +128,15 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2012-06-21, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5640251
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2012
     page: "36"

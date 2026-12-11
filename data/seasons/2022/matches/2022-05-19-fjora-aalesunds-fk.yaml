@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: fosshaugane-stadion
 neutralVenue: false
+referee: Torgeir Halsen
+attendance: 350
 events:
   - minute: 13
     type: goal
@@ -146,6 +148,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8133401
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 confidence: probable
 conflicts: []
 tags: []

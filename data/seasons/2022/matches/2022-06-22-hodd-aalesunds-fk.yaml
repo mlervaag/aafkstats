@@ -18,6 +18,8 @@ away:
   halfTimeScore: 2
 venueId: nye-hoddvoll-stadion
 neutralVenue: false
+referee: Torgeir Halsen
+attendance: 1316
 events:
   - minute: 15
     type: goal
@@ -151,6 +153,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8140280
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 confidence: probable
 conflicts: []
 tags: []

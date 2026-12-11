@@ -32,11 +32,47 @@ events:
     type: penalty_goal
     team: home
     player: Panajotis Dimitriadis
+  - minute: 76
+    type: substitution
+    team: home
+    player: Martin Brekke
+    playerOff: Jo Sondre Aas
+  - minute: 85
+    type: substitution
+    team: home
+    player: Henrik Gustavsen
+    playerOff: Cato Hansen
   - minute: 104
     type: goal
     team: home
     player: Erik Lamøy
+  - minute: 106
+    type: substitution
+    team: home
+    player: Peter Niklas Magnusson
+    playerOff: Eirik Lamøy
 lineups:
+  home:
+    starters:
+      - Iven Austbø
+      - Victor Demba Bindia
+      - Kristian Brix
+      - Panajotis Dimitriadis
+      - Christer Reppesgård Hansen
+      - Tijan Jaiteh
+      - Sverre Martin Torp
+      - Cato Hansen
+      - Eirik Lamøy
+      - Cheikhou Dieng
+      - Jo Sondre Aas
+    subs:
+      - Tomi Antero Maanoja
+      - Peter Niklas Magnusson
+      - Kristian Tande Klepaker
+      - Martin Brekke
+      - Kristoffer Normann Hansen
+      - Henrik Gustavsen
+      - Peter Casper Langensteiner
   away:
     formation: 4-2-3-1
     starters:
@@ -88,6 +124,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2012-07-06, side 31, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5642220
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2012
     page: "36"

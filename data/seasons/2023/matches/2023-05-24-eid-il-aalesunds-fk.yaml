@@ -18,6 +18,8 @@ away:
   halfTimeScore: 3
 venueId: eid-stadion
 neutralVenue: false
+referee: Jonas Sande Mossestad
+attendance: 1400
 events:
   - minute: 11
     type: goal
@@ -31,17 +33,107 @@ events:
     type: goal
     team: away
     player: Isaac Atanga
+  - minute: 46
+    type: substitution
+    team: home
+    player: Marius Åsebø
+    playerOff: Henning Haugen
+  - minute: 59
+    type: substitution
+    team: home
+    player: Håvard Holmøyvik
+    playerOff: Brynjar Flatebø
+  - minute: 62
+    type: substitution
+    team: away
+    player: Sebastian Berntsen
+    playerOff: John Kitolano
+  - minute: 62
+    type: substitution
+    team: away
+    player: Henrik Melland
+    playerOff: Isaac Atanga
+  - minute: 67
+    type: substitution
+    team: home
+    player: Tore Årskog
+    playerOff: Ove Andre Balsnes
+  - minute: 67
+    type: substitution
+    team: home
+    player: Kristian Lefdal
+    playerOff: Henrik Vingen Vedeld
+  - minute: 75
+    type: substitution
+    team: away
+    player: Moctar Diop
+    playerOff: Kasper Lunding
+  - minute: 75
+    type: substitution
+    team: away
+    player: Eivind Strømsheim Kolve
+    playerOff: Ebiye Moses
+  - minute: 84
+    type: substitution
+    team: home
+    player: Oliver Holmøyvik
+    playerOff: Sindre Årskog
   - minute: 85
     type: own_goal
     team: away
     player: Oliver Holmøyvik
+  - minute: 85
+    type: substitution
+    team: away
+    player: Kristoffer Strand Ødven
+    playerOff: Erlend Segberg
 lineups:
   home:
-    starters: []
-    subs: []
+    starters:
+      - Sander Torheim Frislid
+      - Ove Andre Balsnes
+      - Sindre Årskog
+      - Brynjar Flatebø
+      - Johan Felde
+      - Henning Haugen
+      - Simen Lefdal
+      - Jonas Beitveit
+      - Kristian Årskog
+      - Kristian Lefdal
+      - Joakim Frislid Vedvik
+    subs:
+      - Tore Årskog
+      - Henrik Vingen Vedeld
+      - Daniel Haus
+      - Marius Åsebø
+      - Oliver Holmøyvik
+      - Håvard Holmøyvik
+      - Noah Aleksander Taklo
+      - Lukas Magnus Endal Andersson
+      - Emilian Henden
   away:
-    starters: []
-    subs: []
+    starters:
+      - Michael Lansing
+      - Ole Kolskogen
+      - Alexander Juel Andersen
+      - Stian Aarønes Holte
+      - Trace Murray
+      - Erlend Segberg
+      - Markus Seehusen Karlsbakk
+      - John Kitolano
+      - Kasper Lunding
+      - Ebiye Moses
+      - Isaac Atanga
+    subs:
+      - Tor Erik Valderhaug Larsen
+      - Kristoffer Ødemarksbakken
+      - Amidou Diop
+      - Alexander Stølås
+      - Moctar Diop
+      - Kristoffer Strand Ødven
+      - Sebastian Berntsen
+      - Henrik Melland
+      - Eivind Strømsheim Kolve
 externalReports: []
 providers:
   - providerId: fotmob
@@ -63,6 +155,17 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8370435
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2023
     page: "48"

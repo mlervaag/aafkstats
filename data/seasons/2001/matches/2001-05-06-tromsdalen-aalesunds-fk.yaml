@@ -18,6 +18,7 @@ away:
 neutralVenue: false
 attendance: 422
 referee: Brage Sandmoen
+venueId: tuil-arena
 events:
   - minute: 44
     type: goal
@@ -27,7 +28,36 @@ events:
     type: goal
     team: home
     player: Håvard Karlsen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Stein Berg-Johansen
+    playerOff: Rudi Thomassen
+  - minute: 85
+    type: substitution
+    team: home
+    player: Aragorn Olof Bjørnar Appelbom
+    playerOff: Håvard Karlsen
 lineups:
+  home:
+    starters:
+      - Tommy Bertheussen
+      - Henrik Hannu
+      - Sigbjørn Kollnes
+      - Tobias Appelbom
+      - Sebastian Goldstein
+      - Thomas Heide
+      - Aslak Sokki
+      - Vegard Berg Johansen
+      - Rudi Thomassen
+      - Håvard Karlsen
+      - Håvard Ottesen
+    subs:
+      - Hans Henrik Johansen
+      - Aragorn Olof Bjørnar Appelbom
+      - Bjørn Vidar Stenersen
+      - Stein Berg-Johansen
+      - Eirik Bertheussen
   away:
     starters:
       - Frank Mathiesen
@@ -79,6 +109,17 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-05-07, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459309
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem. Spillestedet er NFFs anleggsregister, som bruker dagens navn på
+      anlegget.
 sources: []
 confidence: probable
 conflicts: []
