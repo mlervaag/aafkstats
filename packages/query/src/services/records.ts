@@ -170,7 +170,7 @@ export function topWithTies<T>(rows: T[], value: (row: T) => number, size: numbe
  * slugify(person_key). En målscorer som verken har fil eller står i en
  * oppstilling, har ingen side ennå.
  */
-function playerUrls(db: Db): (personId: string | null, personKey: string) => string | null {
+export function playerUrls(db: Db): (personId: string | null, personKey: string) => string | null {
   const people = new Set(all<{ id: string }>(db, "SELECT id FROM people").map((r) => r.id));
   const derived = new Set(
     all<{ person_key: string }>(db, "SELECT DISTINCT person_key FROM squad WHERE person_id IS NULL").map((r) => r.person_key),
