@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { formatDateShort } from "@/lib/date";
 import {
   ASSISTS_FROM_SEASON,
@@ -47,6 +47,14 @@ export function PlayerCareer({
   squadNumbers?: Record<number, number | null>;
 }) {
   const [filters, setFilters] = useState<CareerFilters>({});
+  const stripeRef = useRef<HTMLDivElement>(null);
+
+  // På en smal skjerm får ikke alle sesongene plass. Da skal stripa åpne på de
+  // nyeste sesongene, slik lista under gjør, ikke på de eldste.
+  useEffect(() => {
+    const stripe = stripeRef.current;
+    if (stripe) stripe.scrollLeft = stripe.scrollWidth;
+  }, []);
 
   useEffect(() => {
     const fromUrl = filtersFromSearch(window.location.search);
@@ -194,7 +202,7 @@ export function PlayerCareer({
             <span><i className={styles.swatchBench} />På benken</span>
             <span><b className={styles.goalMark}>3</b>mål</span>
           </div>
-          <div className={styles.stripeScroll}>
+          <div className={styles.stripeScroll} ref={stripeRef}>
             <ol className={styles.stripe} aria-label="Sesonger. Velg en sesong for å se kampene.">
               {bars.map((bar) => {
                 const selected = filters.sesong === bar.season;
@@ -400,10 +408,13 @@ function MatchRow({ match }: { match: PlayerMatch }) {
   return (
     <li className={benched ? styles.benched : undefined}>
       <a href={match.url} className={styles.match}>
-        <span className={`${styles.date} num`}>{formatDateShort(match.date)}</span>
+        <span className={`${styles.date} num`}>
+          {formatDateShort(match.date)}
+          <span className={styles.dateCompetition}> · {match.competition}</span>
+        </span>
         <span className={styles.opponent}>
           <strong>{match.isHome ? `AaFK – ${match.opponent}` : `${match.opponent} – AaFK`}</strong>
-          <span className="small muted">{match.competition}</span>
+          <span className={`small muted ${styles.competition}`}>{match.competition}</span>
         </span>
         <span className={styles.score}>
           {match.result ? <span className={`result-badge result-${match.result}`}>{match.result}</span> : null}
@@ -413,7 +424,12 @@ function MatchRow({ match }: { match: PlayerMatch }) {
           <span>{roleText(match)}</span>
           {span ? (
             <span className={styles.pitch} aria-hidden="true">
-              <span style={{ left: `${span.from}%`, width: `${span.to - span.from}%` }} />
+              <span style={{
+                // Et innbytte i det 90. minutt har ingen bredde. Streken trekkes
+                // da inn fra høyre kant, så den likevel synes.
+                left: span.to - span.from < 3 ? `calc(${span.from}% - 3px)` : `${span.from}%`,
+                width: `${span.to - span.from}%`,
+              }} />
             </span>
           ) : null}
         </span>
