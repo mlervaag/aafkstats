@@ -1016,6 +1016,12 @@ rekkefølge, og `basis` sier hvilken som svarte:
 | En uavklart kamp telles ikke på noen | Å dele den eller gi den til den første ville vært å gjette, og gjetningen ville sett ut som et tall |
 | Et årstall i et datofelt regnes som årstall | «2008» som sluttdato ville ellers utelukket alle kamper i 2008 |
 
+Før 1962 gikk serien fra høst til vår, og seriekampene bærer vårårets sesongnummer mens
+cupkampene bærer kalenderåret. Når kampene fordeles på perioder, bruker byggesteget derfor
+`coach_season`: en kamp utenfor seriens grunnspill som spilles innenfor en seriesesongs
+datovindu, får den sesongen. En kamp mellom to vinduer flyttes til neste sesong bare hvis den
+sesongen strekker seg over to kalenderår. Fra 1963 er `coach_season` lik `season`.
+
 Sidene som viser trenertall skal alltid vise grunnlaget sammen med tallet.
 
 ## Brukerbidrag (Contributions)

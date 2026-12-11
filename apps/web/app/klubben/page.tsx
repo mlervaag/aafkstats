@@ -4,6 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { getPeople, getPersonRoles } from "@/lib/people";
 import { derivedAsSummaries } from "@/lib/derived-players";
 import { getHomeVenues } from "@/lib/venues";
+import { getCoachOverview } from "@aafkstats/query/services/coach-matches";
 import styles from "./Club.module.css";
 
 export const metadata: Metadata = pageMetadata(
@@ -20,6 +21,7 @@ export default function ClubPage() {
   const roles = getPersonRoles();
   const venues = getHomeVenues();
   const milestones = venues.reduce((sum, venue) => sum + venue.events.length, 0);
+  const coaches = new Set(getCoachOverview().spells.flatMap((spell) => (spell.personId ? [spell.personId] : []))).size;
 
   return (
     <article>
@@ -39,14 +41,20 @@ export default function ClubPage() {
           <p>Spillere, trenere, ledere, styremedlemmer, stiftere og æresmedlemmer.</p>
           <dl><div><dt>Registrert</dt><dd>{people.length}</dd></div></dl>
         </Link>
-        <Link className={styles.entry} href="/organisasjon">
+        <Link className={styles.entry} href="/trenere">
           <span className={styles.index}>02</span>
+          <h2>Hovedtrenere</h2>
+          <p>Alle som har ledet A-laget siden 1950, med kamper, seire og tap og hvor tallene kommer fra.</p>
+          <dl><div><dt>Trenere med kamper</dt><dd>{coaches}</dd></div></dl>
+        </Link>
+        <Link className={styles.entry} href="/organisasjon">
+          <span className={styles.index}>03</span>
           <h2>Organisasjon</h2>
           <p>Klubbens øverste ledere, styreverv, drift, sportslig apparat og heder – organisert etter hva du vil følge.</p>
           <dl><div><dt>Kildeførte verv</dt><dd>{roles.length}</dd></div></dl>
         </Link>
         <Link className={styles.entry} href="/hjemmebaner">
-          <span className={styles.index}>03</span>
+          <span className={styles.index}>04</span>
           <h2>Hjemmebaner</h2>
           <p>Nørvebana, Aksla, Kråmyra og Color Line med perioder, dekke og milepæler.</p>
           <dl><div><dt>Kildeførte milepæler</dt><dd>{milestones}</dd></div></dl>

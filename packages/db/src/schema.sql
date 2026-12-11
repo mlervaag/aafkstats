@@ -372,6 +372,9 @@ CREATE TABLE core_coach_matches (
 CREATE TABLE core_match_coaches (
   match_id    TEXT NOT NULL PRIMARY KEY REFERENCES core_matches(id),
   basis       TEXT NOT NULL CHECK (basis IN ('registered','adjacent','period','unresolved','unknown')),
+  -- Seriesesongen kampen hører til når den fordeles på trenere. Ulik season
+  -- bare for cup- og treningskamper i høst–vår-årene; se coachSeasons() i build.ts.
+  coach_season INTEGER NOT NULL,
   person_id   TEXT REFERENCES core_people(id),
   person_key  TEXT,
   name        TEXT,
@@ -1024,6 +1027,7 @@ SELECT
   m.id                        AS match_id,
   m.match_date                AS date,
   m.season,
+  mc.coach_season,
   m.competition_id,
   c.type                      AS competition_type,
   mc.basis,

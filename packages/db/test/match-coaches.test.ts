@@ -4,7 +4,7 @@ import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { person } from "@aafkstats/schema";
 import { loadArchive } from "@aafkstats/schema/load";
-import { buildArchive } from "../src/build.js";
+import { buildArchive, coachSeasons } from "../src/build.js";
 import { openForBuild } from "../src/index.js";
 
 /**
@@ -46,5 +46,32 @@ describe("match_coaches i byggesteget", () => {
     } finally {
       db.close();
     }
+  });
+});
+
+describe("coachSeasons", () => {
+  const m = (date: string, season: number, league = 0) => ({ id: date, date, season, league });
+
+  it("gir en cupkamp i høst–vår-årene seriesesongen den spilles i", () => {
+    const matches = [m("1954-08-01", 1955, 1), m("1955-05-30", 1955, 1), m("1954-09-12", 1954)];
+    expect(coachSeasons(matches).at(-1)!.season).toBe(1955);
+  });
+
+  it("legger sommeren mellom to høst–vår-sesonger til sesongen som starter", () => {
+    const matches = [
+      m("1954-08-01", 1955, 1), m("1955-05-30", 1955, 1),
+      m("1955-08-07", 1956, 1), m("1956-05-27", 1956, 1),
+      m("1955-06-26", 1955),
+    ];
+    expect(coachSeasons(matches).at(-1)!.season).toBe(1956);
+  });
+
+  it("lar kvalifisering etter en kalenderårssesong beholde sitt eget år", () => {
+    const matches = [
+      m("1990-04-22", 1990, 1), m("1990-10-14", 1990, 1),
+      m("1991-04-28", 1991, 1), m("1991-10-20", 1991, 1),
+      m("1990-11-04", 1990),
+    ];
+    expect(coachSeasons(matches).at(-1)!.season).toBe(1990);
   });
 });

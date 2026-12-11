@@ -592,6 +592,7 @@ export const views: ViewDoc[] = [
       { name: "match_id", type: "text", description: "Kampen." },
       { name: "date", type: "text (YYYY-MM-DD)", description: "Kampdato." },
       { name: "season", type: "integer", description: "Sesongen." },
+      { name: "coach_season", type: "integer", description: "Seriesesongen kampen hører til når den fordeles på trenere. Skiller seg fra season bare for cup- og treningskamper før 1962, da serien gikk fra høst til vår." },
       { name: "competition_id", type: "text", description: "Turneringen." },
       { name: "competition_type", type: "text", description: "'league', 'national_cup', 'european' eller 'friendly'." },
       { name: "basis", type: "text", description: "'registered', 'adjacent', 'period', 'unresolved' eller 'unknown'." },

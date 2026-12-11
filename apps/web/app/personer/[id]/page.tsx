@@ -22,6 +22,15 @@ import styles from "../People.module.css";
 import { HistoricalObservations } from "@/components/HistoricalObservations";
 import { getPersonObservations } from "@/lib/historical-observations";
 import { formatDate } from "@/lib/date";
+import { CoachSection } from "@/components/people/CoachSection";
+import {
+  getCoachMatches,
+  getCoachOverview,
+  getCoachPlayers,
+  getLeagueSeasons,
+  getSharedSeasons,
+  isCurrentCoach,
+} from "@aafkstats/query/services/coach-matches";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -129,6 +138,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const sourceTitles = getSourceTitles();
   const contributions = loadContributions(id, "person");
   const observations = getPersonObservations(id);
+  const coach = coachData(id);
   const initials = person.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("");
   const played = person.appearances > 0;
   const missingMatchLinks = person.position !== null && !played;
@@ -175,6 +185,8 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           </div>
         </div>
       </header>
+
+      {coach ? <CoachSection name={person.name} {...coach} /> : null}
 
       <div className={styles.detailGrid}>
         <div>
@@ -290,6 +302,32 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
       <Contributions contributions={contributions} />
     </article>
   );
+}
+
+/**
+ * Alt trenerdelen trenger, eller null for en person uten kamper som hovedtrener.
+ *
+ * Periodene og naboene kommer fra oversikten over alle trenere, slik at «etter
+ * Åkeby, før Jönsson» på Rekdals side er de samme radene som trenerlista viser.
+ */
+function coachData(id: string) {
+  const matches = getCoachMatches(id);
+  const shared = getSharedSeasons(id);
+  if (matches.length === 0 && shared.length === 0) return null;
+  const all = getCoachOverview().spells;
+  const indexes = all.flatMap((spell, i) => (spell.personId === id ? [i] : []));
+  const spells = indexes.map((i) => all[i]!);
+  const neighbours = indexes.map((i) => ({ before: all[i - 1] ?? null, after: all[i + 1] ?? null }));
+  const seasons = [...new Set(matches.map((m) => m.season))];
+  return {
+    matches,
+    spells,
+    neighbours,
+    leagueSeasons: getLeagueSeasons(seasons),
+    players: getCoachPlayers(id),
+    shared,
+    current: isCurrentCoach(id),
+  };
 }
 
 /** En kompakt overgangsrad. Detaljert proveniens er tilgjengelig uten å dominere lista. */

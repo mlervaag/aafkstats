@@ -2,7 +2,7 @@ import Link from "next/link";
 import styles from "./ArchiveTabs.module.css";
 
 /**
- * Fanene mellom de tre sidene som deler personarkivet.
+ * Fanene mellom de fire sidene som deler personarkivet.
  *
  * ## Hvorfor fane og ikke bare lenker
  *
@@ -12,11 +12,13 @@ import styles from "./ArchiveTabs.module.css";
  * styrer →» på den ene, «← Personer» på den andre), så det så ut som to
  * forskjellige mekanismer i stedet for én.
  *
- * Tre er innenfor det en fanerad tåler. Blir det flere, er en meny riktigere —
- * en fanerad som brekker over to linjer har sluttet å være en fanerad.
+ * Fire er innenfor det en fanerad tåler, også på 390 piksler. Blir det flere,
+ * er en meny riktigere — en fanerad som brekker over to linjer har sluttet å
+ * være en fanerad.
  */
 const TABS = [
   { href: "/personer", label: "Personer" },
+  { href: "/trenere", label: "Trenere" },
   { href: "/organisasjon", label: "Organisasjon" },
   { href: "/hjemmebaner", label: "Hjemmebaner" },
 ] as const;
