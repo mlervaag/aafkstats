@@ -6,7 +6,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
 import { formatDate, formatDateShort } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
-import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "@/lib/match-asks";
+import { hasKnownAafkGoal, isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "@/lib/match-asks";
 import { Contributions } from "@/components/Contributions";
 import { loadContributions, loadMatchIndex, loadMatchPlayerLinks } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
@@ -346,7 +346,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const formTitle = `${match.home_name} mot ${match.away_name} ${formatDateShort(match.match_date)}`;
   const aafkGoals = match.is_home ? match.home_score : match.away_score;
   const linkedScorer = (name: string) => playerLinks.has(name);
-  const hasAafkScorers = events.some((event) => event.team === aafkSide && (event.type === "goal" || event.type === "penalty_goal"));
+  const hasAafkScorers = hasKnownAafkGoal(events, aafkSide);
   // Bare spilte kamper har hull. En kamp på terminlista mangler ikke stadion, den
   // har bare ikke fått det ennå.
   const factsMissing = played ? missingFacts(match) : [];
