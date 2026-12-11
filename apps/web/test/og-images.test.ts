@@ -10,6 +10,9 @@ import MatchImage, * as matchModule from "../app/kamp/[id]/opengraph-image.js";
 import * as matchTwitter from "../app/kamp/[id]/twitter-image.js";
 import OpponentImage from "../app/motstander/[id]/opengraph-image.js";
 import PersonImage, * as personModule from "../app/personer/[id]/opengraph-image.js";
+import RecordImage from "../app/rekorder/[id]/opengraph-image.js";
+import { getRecords } from "@aafkstats/query";
+import { RECORD_ENTRIES, recordFacts } from "../lib/record-share.js";
 
 /**
  * Bildene tegnes helt ut, ikke bare opprettes.
@@ -75,6 +78,19 @@ describe("delingsbildene", () => {
     await png(await PersonImage({ params: Promise.resolve({ id: "finnes-ikke" }) }));
     const [meta] = await personModule.generateImageMetadata({ params: { id: "tor-hogne-aaroy" } });
     expect(meta!.alt).toContain("Tor Hogne Aarøy");
+  });
+
+  it("tegner hver rekord som finnes, og et reservebilde for en ukjent", async () => {
+    const facts = recordFacts(getRecords());
+    expect(facts.length).toBeGreaterThan(0);
+    for (const fact of facts) await png(await RecordImage({ params: Promise.resolve({ id: fact.id }) }));
+    await png(await RecordImage({ params: Promise.resolve({ id: "finnes-ikke" }) }));
+  });
+
+  it("har unike rekord-ID-er som kan stå i en adresse", () => {
+    const ids = RECORD_ENTRIES.map((entry) => entry.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const id of ids) expect(id).toMatch(/^[a-z0-9-]+$/);
   });
 
   it("bruker samme bilde til X som til Open Graph", () => {

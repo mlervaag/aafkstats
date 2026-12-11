@@ -12,6 +12,8 @@ import {
 import { JsonLd } from "@/components/JsonLd";
 import { MatchFlow } from "@/components/MatchFlow";
 import { SectionIndex } from "@/components/SectionIndex";
+import { ShareButton } from "@/components/ShareButton";
+import { STREAK_RECORDS } from "@/lib/record-share";
 import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDateShort } from "@/lib/date";
@@ -56,15 +58,30 @@ function Section({ id, title, scope, children }: { id: string; title: string; sc
   );
 }
 
+/**
+ * Overskriften på et rekordkort, med «Del» når rekorden har egen adresse.
+ *
+ * Knappen deler `/rekorder/<id>`, ikke denne siden: den som får lenken, skal se
+ * akkurat denne rekorden på delingskortet.
+ */
+function CardTitle({ title, shareId }: { title: string; shareId?: string }) {
+  return (
+    <div className={styles.cardHead}>
+      <h3>{shareId ? <a href={`/rekorder/${shareId}`}>{title}</a> : title}</h3>
+      {shareId ? <ShareButton path={`/rekorder/${shareId}`} title={title} /> : null}
+    </div>
+  );
+}
+
 function Player({ player }: { player: PlayerRef }) {
   return player.url ? <a href={player.url}>{player.name}</a> : <span>{player.name}</span>;
 }
 
-function MatchRanking({ title, matches, note }: { title: string; matches: RecordMatch[]; note?: ReactNode }) {
+function MatchRanking({ title, matches, note, shareId }: { title: string; matches: RecordMatch[]; note?: ReactNode; shareId?: string }) {
   if (matches.length === 0) return null;
   return (
     <article className={styles.card}>
-      <h3>{title}</h3>
+      <CardTitle title={title} shareId={shareId} />
       <ol className={styles.ranking}>
         {matches.map((m) => (
           <li key={m.matchId}>
@@ -83,11 +100,11 @@ function MatchRanking({ title, matches, note }: { title: string; matches: Record
   );
 }
 
-function SeasonRanking({ title, rows, unit }: { title: string; rows: SeasonRecord[]; unit: string }) {
+function SeasonRanking({ title, rows, unit, shareId }: { title: string; rows: SeasonRecord[]; unit: string; shareId?: string }) {
   if (rows.length === 0) return null;
   return (
     <article className={styles.card}>
-      <h3>{title}</h3>
+      <CardTitle title={title} shareId={shareId} />
       <ol className={styles.ranking}>
         {rows.map((r) => (
           <li key={`${r.season}-${r.competition}`}>
@@ -106,8 +123,10 @@ function SeasonRanking({ title, rows, unit }: { title: string; rows: SeasonRecor
 }
 
 function StreakCard({ streak }: { streak: Streak }) {
+  const share = STREAK_RECORDS[streak.kind];
   return (
     <article className={styles.streak}>
+      <div className={styles.cardShare}><ShareButton path={`/rekorder/${share.id}`} title={share.title} /></div>
       <p className={styles.big}>{streak.length}</p>
       <p className={styles.streakLabel}>{STREAK_LABEL[streak.kind]}</p>
       <p className={styles.meta}>
@@ -164,6 +183,7 @@ export default function RecordsPage() {
         <div className={styles.grid}>
           <MatchRanking
             title="Største seire"
+            shareId="storste-seier"
             matches={r.biggestWins}
             note={r.biggestFriendlyWin && (
               <>
@@ -173,15 +193,15 @@ export default function RecordsPage() {
               </>
             )}
           />
-          <MatchRanking title="Største seire i serien" matches={r.biggestLeagueWins} />
-          <MatchRanking title="Største tap" matches={r.biggestDefeats} />
+          <MatchRanking title="Største seire i serien" shareId="storste-seier-i-serien" matches={r.biggestLeagueWins} />
+          <MatchRanking title="Største tap" shareId="storste-tap" matches={r.biggestDefeats} />
         </div>
       </Section>
 
       {r.mostLeagueGoalsSeason.length > 0 && (
         <Section id="sesonger" title="Sesonger" scope={r.seasonScope}>
           <div className={styles.grid}>
-            <SeasonRanking title="Flest scorede mål per seriekamp" rows={r.mostLeagueGoalsSeason} unit="mål" />
+            <SeasonRanking title="Flest scorede mål per seriekamp" shareId="flest-mal-per-seriekamp" rows={r.mostLeagueGoalsSeason} unit="mål" />
             <SeasonRanking title="Færrest innslupne mål per seriekamp" rows={r.fewestLeagueConcededSeason} unit="innslupne" />
           </div>
         </Section>
@@ -190,7 +210,7 @@ export default function RecordsPage() {
       <Section id="malscorere" title="Målscorere" scope={r.scorerScope}>
         <div className={styles.grid}>
           <article className={`${styles.card} ${styles.wide}`}>
-            <h3>Flest mål totalt</h3>
+            <CardTitle title="Flest mål totalt" shareId="flest-mal" />
             <div className="table-scroll">
               <table className={styles.table}>
                 <thead>
@@ -215,7 +235,7 @@ export default function RecordsPage() {
             </div>
           </article>
           <article className={styles.card}>
-            <h3>Flest mål i én sesong</h3>
+            <CardTitle title="Flest mål i én sesong" shareId="flest-mal-i-en-sesong" />
             <ol className={styles.ranking}>
               {r.topScorersSeason.map((p) => (
                 <li key={`${p.name}-${p.season}`}>
@@ -231,7 +251,7 @@ export default function RecordsPage() {
             </ol>
           </article>
           <article className={styles.card}>
-            <h3>Flest mål i én kamp</h3>
+            <CardTitle title="Flest mål i én kamp" shareId="flest-mal-i-en-kamp" />
             <ol className={styles.ranking}>
               {r.mostGoalsPlayerMatch.map((p) => (
                 <li key={`${p.name}-${p.match.matchId}`}>
@@ -258,6 +278,7 @@ export default function RecordsPage() {
 
       <Section id="flest-kamper" title="Flest kamper" scope={r.appearanceScope}>
         <article className={`${styles.card} ${styles.wide}`}>
+          <CardTitle title="Flest kamper" shareId="flest-kamper" />
           <div className="table-scroll">
             <table className={styles.table}>
               <thead>
@@ -288,6 +309,9 @@ export default function RecordsPage() {
           <div className={styles.streaks}>
             {r.attendanceHome && (
               <article className={styles.streak}>
+                {r.attendanceAny.matchId === r.attendanceHome.matchId && (
+                  <div className={styles.cardShare}><ShareButton path="/rekorder/publikumsrekord" title="Flest tilskuere på en AaFK-kamp" /></div>
+                )}
                 <p className={styles.big}>{number(r.attendanceHome.attendance)}</p>
                 <p className={styles.streakLabel}>flest tilskuere på hjemmekamp</p>
                 <p className={styles.meta}>
@@ -298,6 +322,7 @@ export default function RecordsPage() {
             )}
             {r.attendanceAny.matchId !== r.attendanceHome?.matchId && (
               <article className={styles.streak}>
+                <div className={styles.cardShare}><ShareButton path="/rekorder/publikumsrekord" title="Flest tilskuere på en AaFK-kamp" /></div>
                 <p className={styles.big}>{number(r.attendanceAny.attendance)}</p>
                 <p className={styles.streakLabel}>flest tilskuere på en AaFK-kamp</p>
                 <p className={styles.meta}>

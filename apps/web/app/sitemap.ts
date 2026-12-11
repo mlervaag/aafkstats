@@ -6,6 +6,8 @@ import { getSources } from "@/lib/sources";
 import { getDerivedPlayers } from "@/lib/derived-players";
 import { getPeople } from "@/lib/people";
 import { SITE_ORIGIN } from "@/lib/site";
+import { getRecords } from "@aafkstats/query";
+import { recordFacts } from "@/lib/record-share";
 
 const base = SITE_ORIGIN;
 
@@ -48,6 +50,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: built,
       changeFrequency: "weekly" as const,
       priority: path === "" ? 1 : 0.7,
+    })),
+    // Hver rekord har egen adresse for delingens skyld, og den er også det
+    // treffet en som søker «flest mål for AaFK» faktisk vil ha.
+    ...recordFacts(getRecords()).map((fact) => ({
+      url: `${base}/rekorder/${fact.id}`,
+      lastModified: built,
+      changeFrequency: "monthly" as const,
+      priority: 0.5,
     })),
     // Ett år, én adresse. /sesong/1998 viser alle konkurransene det året.
     ...loadSeasonYears().map((year) => ({
