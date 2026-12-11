@@ -1,6 +1,7 @@
 import type { SourceResult } from "@/lib/archive";
 import { formatDate } from "@/lib/date";
 import { SourceChips, type CitedRef } from "./SourceChips";
+import { publicSourceNote } from "@/lib/source-note";
 
 export interface UnlinkedHistoricalResult {
   key: string;
@@ -187,7 +188,7 @@ export function UnlinkedResults({
                         claim.round ? `${claim.round}. runde` : null,
                         claim.replay ? "omkamp" : null,
                         claim.afterExtraTime ? "ekstraomganger" : null,
-                        claim.note,
+                        claim.note ? publicSourceNote(claim.note) : null,
                         `s. ${claim.page}`,
                       ]
                         .filter(Boolean)
@@ -227,7 +228,7 @@ export function UnlinkedResults({
             dateText,
             primaryClaim.replay ? "omkamp" : null,
             primaryClaim.afterExtraTime ? "ekstraomganger" : null,
-            primaryClaim.note,
+            primaryClaim.note ? publicSourceNote(primaryClaim.note) : null,
           ]
             .filter(Boolean)
             .join(" · ");

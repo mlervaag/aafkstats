@@ -9,4 +9,8 @@ describe("publicSourceNote", () => {
   it("lar andre notater stå", () => {
     expect(publicSourceNote("Rundesida hos RSSSF.")).toBe("Rundesida hos RSSSF.");
   });
+  it("forklarer skann-nummer og fjerner arbeidsnotatet om klubbkobling", () => {
+    expect(publicSourceNote("'Stranda-turneringen: ÅFK–Måløy 4–1. Måløy-kampen var finalen (skann 44).' Ikke koblet til klubb: Måløy IL og Tornado Måløy er to forskjellige klubber."))
+      .toBe("Stranda-turneringen: ÅFK–Måløy 4–1. Måløy-kampen var finalen (skannet side 44).");
+  });
 });

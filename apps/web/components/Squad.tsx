@@ -42,7 +42,7 @@ export function SeasonCoaches({
     // seg over tre år ville ellers stått med 92 kamper på et enkelt år.
     const startsHere = spell.fromSeason === season;
     const endsHere = spell.toSeason === season;
-    if (startsHere && endsHere) return `${spell.matches} kamper`;
+    if (startsHere && endsHere) return `${spell.matches} ${spell.matches === 1 ? "kamp" : "kamper"}`;
     if (startsHere) return `fra ${formatDayMonth(spell.fromDate)}`;
     if (endsHere) return `til ${formatDayMonth(spell.toDate)}`;
     return "hele sesongen";

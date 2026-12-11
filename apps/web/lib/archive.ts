@@ -921,9 +921,30 @@ export function loadOpponent(id: string): {
   }
 }
 
+/** Forkortelser og registernavn, se `StandingsRow.displayName`. */
+const ABBREVIATION = /^[A-ZÆØÅ]{2,5}$|^[A-ZÆØÅ]\.\s?\S/;
+const REGISTER_NAME = /\s-\s|\(|\bMEN\b|\s\d+$/;
+
+export function standingsName(team: string, clubId: string | null, name: string | null, shortName: string | null): string {
+  if (clubId === "aalesunds-fk") return "AaFK";
+  if (!name) return team;
+  if (!ABBREVIATION.test(team.trim()) && !REGISTER_NAME.test(team)) return team;
+  // Kortnavnet er bare brukbart når det ikke selv er en forkortelse:
+  // «Molde» er et navn, «KFK» er det ikke.
+  return shortName && !ABBREVIATION.test(shortName) ? shortName : name;
+}
+
 export interface StandingsRow {
   position: number;
+  /** Lagnavnet slik kilden skrev det. */
   team: string;
+  /**
+   * Navnet tabellen viser. Som regel kildens eget, men ikke når kilden skrev
+   * et registernavn («Strømmen IF - MEN 1», «Hødd (Gjennopprettet)») eller en
+   * forkortelse («CFK», «N.Gossen»). Da står klubbens navn, og kildens form
+   * ligger i `team` til tittelattributtet.
+   */
+  displayName: string;
   clubId: string | null;
   played: number;
   wins: number;
@@ -964,11 +985,14 @@ export function loadStandings(competitionId: string, season: number): {
       played: number; wins: number; draws: number; losses: number;
       goals_for: number; goals_against: number; goal_difference: number;
       points: number; outcome: string; note: string | null; url: string | null;
+      club_name: string | null; club_short_name: string | null;
     }>(
       db,
-      `SELECT position, team, club_id, played, wins, draws, losses, goals_for,
-              goals_against, goal_difference, points, outcome, note, url
-         FROM standings WHERE competition_id = ? AND season = ? ORDER BY position`,
+      `SELECT s.position, s.team, s.club_id, s.played, s.wins, s.draws, s.losses, s.goals_for,
+              s.goals_against, s.goal_difference, s.points, s.outcome, s.note, s.url,
+              c.name AS club_name, c.short_name AS club_short_name
+         FROM standings s LEFT JOIN core_clubs c ON c.id = s.club_id
+        WHERE s.competition_id = ? AND s.season = ? ORDER BY s.position`,
       competitionId, season,
     );
     const progression = all<ProgressionPoint>(
@@ -981,6 +1005,7 @@ export function loadStandings(competitionId: string, season: number): {
       table: table.map((row) => ({
         position: row.position,
         team: row.team,
+        displayName: standingsName(row.team, row.club_id, row.club_name, row.club_short_name),
         clubId: row.club_id,
         played: row.played,
         wins: row.wins,
