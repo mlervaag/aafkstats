@@ -1,4 +1,4 @@
-import type { ProgressionPoint, StandingsRow } from "@/lib/archive";
+import type { StandingsRow } from "@/lib/archive";
 
 /**
  * Hva en plassering førte til, som en kort merkelapp.
@@ -17,12 +17,17 @@ const OUTCOMES: Record<string, string> = {
 /**
  * Sluttabellen for sesongen.
  *
- * Lagnavnet er kildens eget. Radene for lag arkivet kjenner blir lenker; resten
+ * Lagnavnet er kildens eget, med unntak for registernavn og forkortelser, se
+ * `StandingsRow.displayName`. Radene for lag arkivet kjenner blir lenker; resten
  * står som tekst, og det er en normal tilstand — AaFK har ikke møtt alle lagene
  * i hver divisjon de har spilt i.
  */
 export function StandingsTable({ rows, season }: { rows: StandingsRow[]; season: number }) {
   if (rows.length === 0) return null;
+  // På telefon vises AaFK og de nærmeste lagene først. Radene lenger unna får
+  // en klasse som sesongsida skjuler til leseren ber om hele tabellen.
+  const ours = rows.find((row) => row.clubId === "aalesunds-fk")?.position ?? null;
+  const far = (position: number) => ours !== null && Math.abs(position - ours) > 2;
 
   return (
     <div className="table-scroll">
@@ -45,13 +50,17 @@ export function StandingsTable({ rows, season }: { rows: StandingsRow[]; season:
           {rows.map((row) => {
             const isAafk = row.clubId === "aalesunds-fk";
             return (
-            <tr key={row.position} className={isAafk ? "is-aafk" : undefined}>
+            <tr key={row.position} className={[isAafk ? "is-aafk" : "", far(row.position) ? "is-far" : ""].join(" ").trim() || undefined}>
               <td className="num col-pos">{row.position}</td>
               <th scope="row">
                 {/* Egen klubb lenkes ikke. Lenka går til «AaFK mot …», og AaFK
                     er ikke sin egen motstander — raden er allerede markert som
                     oss, så en lenke derfra lover noe som ikke finnes. */}
-                {row.url && !isAafk ? <a href={row.url}>{row.team}</a> : row.team}
+                {/* Kildens skrivemåte står i tittelen når tabellen viser
+                    klubbens navn, så ingenting av kilden går tapt. */}
+                {row.url && !isAafk
+                  ? <a href={row.url} title={row.displayName !== row.team ? `I kilden: ${row.team}` : undefined}>{row.displayName}</a>
+                  : <span title={row.displayName !== row.team ? `I kilden: ${row.team}` : undefined}>{row.displayName}</span>}
                 {OUTCOMES[row.outcome] && (
                   <span className={`outcome outcome-${row.outcome}`}> {OUTCOMES[row.outcome]}</span>
                 )}
@@ -71,77 +80,5 @@ export function StandingsTable({ rows, season }: { rows: StandingsRow[]; season:
         </tbody>
       </table>
     </div>
-  );
-}
-
-/**
- * Plasseringen runde for runde.
- *
- * Tegnet som en linje med 1. plass øverst, fordi det er slik en tabell leses.
- * En graf med lav plassering høyt oppe ville vært riktig på aksen og feil for
- * øyet.
- *
- * Diskré med vilje: ingen akser, ingen rutenett, ingen forklaring. Formen er
- * poenget — om sesongen gikk oppover eller nedover — og de eksakte tallene står
- * i tabellen rett under.
- */
-export function ProgressionChart({
-  points,
-  teams,
-  season,
-}: {
-  points: ProgressionPoint[];
-  teams: number;
-  season: number;
-}) {
-  if (points.length < 3 || teams < 2) return null;
-
-  const width = 100;
-  const height = 28;
-  // Luft over og under, slik at en sesong på topp eller bunn ikke tegnes langs
-  // kanten av flata. En linje som ligger på rammen ser ut som en feil.
-  const pad = 2.5;
-  const lastRound = points.at(-1)!.round;
-  const x = (round: number) => ((round - 1) / Math.max(1, lastRound - 1)) * width;
-  // 1. plass mot toppen. Bunnen av flata er siste plass, ikke null.
-  const y = (position: number) =>
-    pad + ((position - 1) / Math.max(1, teams - 1)) * (height - pad * 2);
-
-  const line = points.map((p) => `${x(p.round).toFixed(2)},${y(p.position).toFixed(2)}`).join(" ");
-  const best = Math.min(...points.map((p) => p.position));
-  const worst = Math.max(...points.map((p) => p.position));
-  const final = points.at(-1)!;
-
-  return (
-    <figure className="progression">
-      <svg
-        viewBox={`0 0 ${width} ${height}`}
-        preserveAspectRatio="none"
-        role="img"
-        aria-label={
-          `Plassering gjennom ${season}: best ${best}. plass, dårligst ${worst}. plass, `
-          + `sluttet som nummer ${final.position} av ${teams} etter ${lastRound} runder.`
-        }
-      >
-        {/* Én referanselinje: der nedrykksstreken går. Uten den er det ikke mulig
-            å se om en kurve som faller er dramatisk eller udramatisk. */}
-        <line
-          x1="0" x2={width}
-          y1={y(teams - 1.5)} y2={y(teams - 1.5)}
-          className="progression-danger"
-          vectorEffect="non-scaling-stroke"
-        />
-        {/* Ingen punktmarkør på enden. Flata strekkes for å holde seg lav, og en
-            sirkel i et strukket koordinatsystem blir en ellipse — et lite,
-            skjevt element som ser ut som en feil. Sluttplassen står i tallene
-            over og i tabellen under. */}
-        <polyline points={line} className="progression-line" vectorEffect="non-scaling-stroke" />
-      </svg>
-      <figcaption className="small muted">
-        Plassering runde for runde, best {best}. og dårligst {worst}. Den stiplede
-        linja er nedrykksstreken. Regnet ut av rundene hos kilden, ikke av kampene i
-        arkivet.
-      </figcaption>
-    </figure>
   );
 }
