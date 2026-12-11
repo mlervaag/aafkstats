@@ -163,19 +163,26 @@ export function filterMatches(matches: CoachMatch[], filters: CoachFilters): Coa
 
 const ORDER: (keyof CoachFilters)[] = ["sesong", "turnering", "grunnlag", "bane", "resultat"];
 
-export function filtersToSearch(filters: CoachFilters): string {
-  const params = new URLSearchParams();
+/**
+ * prefix skiller trenerfiltrene fra spillerfiltrene når samme person har begge
+ * deler på siden, slik at «sesong» i adressen ikke betyr to ting. Andre
+ * parametre i base blir stående.
+ */
+export function filtersToSearch(filters: CoachFilters, prefix = "", base = ""): string {
+  const params = new URLSearchParams(base);
   for (const key of ORDER) {
     const value = filters[key];
-    if (value !== undefined) params.set(key, String(value));
+    if (value !== undefined) params.set(prefix + key, String(value));
+    else params.delete(prefix + key);
   }
   const text = params.toString();
   return text ? `?${text}` : "";
 }
 
 /** Leser bare verdier siden kjenner; en ukjent verdi i en delt lenke ignoreres. */
-export function filtersFromSearch(search: string): CoachFilters {
-  const params = new URLSearchParams(search);
+export function filtersFromSearch(search: string, prefix = ""): CoachFilters {
+  const all = new URLSearchParams(search);
+  const params = { get: (key: string) => all.get(prefix + key) };
   const filters: CoachFilters = {};
   const season = Number(params.get("sesong"));
   if (Number.isInteger(season) && season > 1900) filters.sesong = season;

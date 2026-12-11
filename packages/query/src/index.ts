@@ -9,4 +9,6 @@ export * from "./services/derived-players.js";
 export * from "./services/research.js";
 export * from "./services/records.js";
 export * from "./services/opponent-insights.js";
+export * from "./services/match-flow.js";
+export * from "./services/on-this-day.js";
 export * from "./services/coach-matches.js";

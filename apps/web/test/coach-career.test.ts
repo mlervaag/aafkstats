@@ -130,3 +130,15 @@ describe("sesongstripa", () => {
     expect(bars[2]).toMatchObject({ wins: 1, losses: 0, period: false });
   });
 });
+
+describe("trenerfiltre ved siden av spillerfiltre", () => {
+  it("bruker egne navn i adressen og lar spillerens filtre stå", () => {
+    const search = filtersToSearch({ sesong: 1990 }, "trener-", "?sesong=1985&rolle=start");
+    const params = new URLSearchParams(search);
+    expect(params.get("sesong")).toBe("1985");
+    expect(params.get("rolle")).toBe("start");
+    expect(params.get("trener-sesong")).toBe("1990");
+    expect(filtersFromSearch(search, "trener-")).toEqual({ sesong: 1990 });
+    expect(filtersFromSearch(filtersToSearch({}, "trener-", search), "trener-")).toEqual({});
+  });
+});

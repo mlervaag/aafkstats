@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import {
+  getMatchFlow,
   getRecords,
   type PlayerRef,
   type RecordMatch,
@@ -9,6 +10,7 @@ import {
   type Streak,
 } from "@aafkstats/query";
 import { JsonLd } from "@/components/JsonLd";
+import { MatchFlow } from "@/components/MatchFlow";
 import { SectionIndex } from "@/components/SectionIndex";
 import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/metadata";
@@ -119,8 +121,10 @@ function StreakCard({ streak }: { streak: Streak }) {
 
 export default function RecordsPage() {
   const r = getRecords();
+  const flow = getMatchFlow();
   const sections = [
     { id: "rekker", label: "Rekker", count: r.streaks.length },
+    { id: "kampforlop", label: "Kampforløp", count: flow.analysed },
     { id: "kamper", label: "Kamper", count: r.biggestWins.length },
     { id: "sesonger", label: "Sesonger", count: r.mostLeagueGoalsSeason.length },
     { id: "malscorere", label: "Målscorere", count: r.topScorers.length },
@@ -147,6 +151,12 @@ export default function RecordsPage() {
           <div className={styles.streaks}>
             {r.streaks.map((s) => <StreakCard key={s.kind} streak={s} />)}
           </div>
+        </Section>
+      )}
+
+      {flow.analysed > 0 && (
+        <Section id="kampforlop" title="Kampforløp">
+          <MatchFlow flow={flow} showComebacks />
         </Section>
       )}
 

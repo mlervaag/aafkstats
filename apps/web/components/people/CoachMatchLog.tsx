@@ -26,17 +26,17 @@ import styles from "./CoachCareer.module.css";
  * serveren uten filtre, så lista finnes i HTML-en også uten JavaScript.
  * Filtrene legges i adressen slik at et utvalg kan deles som lenke.
  */
-export function CoachMatchLog({ matches }: { matches: CoachMatch[] }) {
+export function CoachMatchLog({ matches, prefix = "" }: { matches: CoachMatch[]; prefix?: string }) {
   const [filters, setFilters] = useState<CoachFilters>({});
 
   useEffect(() => {
-    const fromUrl = filtersFromSearch(window.location.search);
+    const fromUrl = filtersFromSearch(window.location.search, prefix);
     if (Object.keys(fromUrl).length > 0) setFilters(fromUrl);
-  }, []);
+  }, [prefix]);
 
   const update = (next: CoachFilters) => {
     setFilters(next);
-    window.history.replaceState(null, "", `${window.location.pathname}${filtersToSearch(next)}${window.location.hash}`);
+    window.history.replaceState(null, "", `${window.location.pathname}${filtersToSearch(next, prefix, window.location.search)}${window.location.hash}`);
   };
   const toggle = <K extends keyof CoachFilters>(key: K, value: CoachFilters[K]) => {
     const next = { ...filters };

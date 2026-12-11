@@ -33,6 +33,7 @@ export function CoachSection({
   neighbours,
   leagueSeasons,
   players,
+  alsoPlayer = false,
   shared,
   current,
 }: {
@@ -45,6 +46,8 @@ export function CoachSection({
   neighbours: { before: CoachSpell | null; after: CoachSpell | null }[];
   leagueSeasons: LeagueSeason[];
   players: CoachPlayer[];
+  /** Personen har også en spillerkarriere på siden, med egne filtre i adressen. */
+  alsoPlayer?: boolean;
   shared: SharedSeason[];
 }) {
   const counted = matches.filter(counts);
@@ -328,7 +331,7 @@ export function CoachSection({
         ) : null}
       </div>
 
-      <CoachMatchLog matches={matches} />
+      <CoachMatchLog matches={matches} prefix={alsoPlayer ? "trener-" : ""} />
     </section>
   );
 }
