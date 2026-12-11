@@ -83,7 +83,7 @@ const checks: Check[] = [
     page: "personer/fixture-spiller-b",
     must: [
       "Spiller i AaFK-arkivet", "Utledet av lagoppstillingene",
-      "Kampene", "Kamper spilt", "Legg til en personfil",
+      "Kampene", "Kamper spilt", "Fortell om spilleren",
     ],
     // En utledet side har ingen kilde for noe av dette, og skal ikke påstå det.
     mustNot: ["Roller og verv", "Omtalt i"],
