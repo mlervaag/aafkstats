@@ -481,7 +481,7 @@ describe("newspaper enrichment status", () => {
       "1961-08-20-aalesunds-fk-skarbovik", "1961-09-24-kfk-aalesunds-fk",
       "1955-05-15-rollon-aalesunds-fk", "1955-05-19-aalesunds-fk-fk-sykkylven", "1955-08-20-langevag-aalesunds-fk",
       "1955-08-28-hodd-aalesunds-fk", "1955-11-06-aalesunds-fk-aksla",
-      "1956-08-03-aalesunds-fk-rollon", "1956-08-26-hodd-aalesunds-fk",
+      "1956-08-03-rollon-aalesunds-fk", "1956-08-26-hodd-aalesunds-fk",
       "1957-05-19-aalesunds-fk-molde-fk", "1957-05-26-kfk-aalesunds-fk", "1957-06-02-aalesunds-fk-langevag",
       "1957-08-11-langevag-aalesunds-fk", "1957-09-08-aalesunds-fk-spjelkavik",
       "1958-05-15-hodd-aalesunds-fk", "1958-05-18-spjelkavik-aalesunds-fk", "1958-08-03-aalesunds-fk-hodd",
