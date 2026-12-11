@@ -346,6 +346,29 @@ CREATE TABLE core_appearances (
 CREATE INDEX appearances_person_idx ON core_appearances (person_id);
 
 -- Én rad per trener per kamp. Samme utledning, fra lineups.coach.
+-- Én rad per AaFK-spiller som er nevnt i en kamphendelse: målscorer, kortet
+-- spiller, innbytter, målgiver eller spilleren som gikk ut. Utledet av
+-- events ved bygging, med samme person_key og samme personoppslag per sesong
+-- som core_appearances.
+--
+-- Før 1980 har arkivet nesten ingen oppstillinger, men målscorerne står i
+-- referatene. Uten denne tabellen telte ikke de målene på noen person.
+-- Motstanderens spillere er holdt utenfor av samme grunn som i oppstillingene.
+-- Et selvmål står på laget som fikk målet; er det ført på motstanderen, var
+-- det en av våre som laget det, og raden er med.
+CREATE TABLE core_event_people (
+  match_id     TEXT NOT NULL REFERENCES core_matches(id),
+  event_index  INTEGER NOT NULL,
+  field        TEXT NOT NULL CHECK (field IN ('player','assist','player_off')),
+  season       INTEGER NOT NULL,
+  person_key   TEXT NOT NULL,
+  person_id    TEXT REFERENCES core_people(id),
+  name         TEXT NOT NULL,
+  PRIMARY KEY (match_id, event_index, field)
+);
+CREATE INDEX event_people_person_idx ON core_event_people (person_id);
+CREATE INDEX event_people_key_idx ON core_event_people (person_key);
+
 CREATE TABLE core_coach_matches (
   match_id    TEXT NOT NULL PRIMARY KEY REFERENCES core_matches(id),
   season      INTEGER NOT NULL,
@@ -908,7 +931,7 @@ FROM core_standings_progression p;
 
 -- Stallen per sesong: hvem som var med, og hvor mye.
 --
--- Bygget på oppstillingene, som finnes fra 2010. Eldre sesonger har ingen rader
+-- Bygget på oppstillingene, som i praksis finnes fra 1980. Eldre sesonger har ingen rader
 -- her, og det er en manglende kilde, ikke en tom stall.
 CREATE VIEW squad AS
 SELECT
@@ -1109,6 +1132,12 @@ SELECT
   (SELECT count(*) FROM core_appearances a WHERE a.person_id = p.id)      AS appearances,
   (SELECT count(*) FROM core_appearances a
     WHERE a.role = 'start' AND a.person_id = p.id)                        AS starts,
+  -- Fra hendelsene, så mål fra før oppstillingene også teller.
+  (SELECT count(*) FROM core_event_people ep
+    JOIN core_played m ON m.id = ep.match_id
+    JOIN json_each(m.events) e ON CAST(e.key AS INTEGER) = ep.event_index
+    WHERE ep.person_id = p.id AND ep.field = 'player'
+      AND json_extract(e.value, '$.type') IN ('goal','penalty_goal'))    AS goals,
   (SELECT count(*) FROM core_person_roles r WHERE r.person_id = p.id)
     + (SELECT count(*) FROM core_declared_coach_spells d WHERE d.person_id = p.id) AS role_count,
   (SELECT min(year) FROM (
@@ -1147,8 +1176,50 @@ SELECT
   json_extract(e.value, '$.player')       AS player,
   json_extract(e.value, '$.assist')       AS assist,
   json_extract(e.value, '$.playerOff')    AS player_off,
+  -- Personkoblingen fra byggesteget. Bare AaFKs spillere kobles; NULL betyr
+  -- motstanderens spiller eller et navn uten personfil. person_key er satt også
+  -- uten personfil, og er den samme nøkkelen som i squad.
+  ep.person_key                           AS person_key,
+  ep.person_id                            AS person_id,
+  ea.person_id                            AS assist_person_id,
+  eo.person_id                            AS player_off_person_id,
   '/kamp/' || m.id                        AS url
-FROM core_matches m, json_each(m.events) e;
+FROM core_matches m
+JOIN json_each(m.events) e
+LEFT JOIN core_event_people ep
+  ON ep.match_id = m.id AND ep.event_index = CAST(e.key AS INTEGER) AND ep.field = 'player'
+LEFT JOIN core_event_people ea
+  ON ea.match_id = m.id AND ea.event_index = CAST(e.key AS INTEGER) AND ea.field = 'assist'
+LEFT JOIN core_event_people eo
+  ON eo.match_id = m.id AND eo.event_index = CAST(e.key AS INTEGER) AND eo.field = 'player_off';
+
+-- AaFKs målscorere per sesong, talt fra hendelsene og ikke fra oppstillingene.
+--
+-- squad.goals teller bare mål for spillere som står i en oppstilling, og
+-- oppstillinger finnes i praksis fra 1980. Dette viewet teller hvert mål der
+-- målscoreren er navngitt, også fra 1950- til 1970-tallet. Mål uten navn i
+-- kilden, og mål der kilden bare gir et etternavn som ikke er koblet, står
+-- under sin egen nøkkel eller mangler; de er ikke fordelt på noen.
+CREATE VIEW goalscorers AS
+SELECT
+  ep.season,
+  ep.person_key,
+  min(ep.name)                                                      AS name,
+  ep.person_id,
+  count(*)                                                          AS goals,
+  sum(CASE WHEN json_extract(e.value, '$.type') = 'penalty_goal' THEN 1 ELSE 0 END) AS penalty_goals,
+  sum(CASE WHEN c.type = 'league' THEN 1 ELSE 0 END)                AS league_goals,
+  sum(CASE WHEN c.type = 'friendly' THEN 1 ELSE 0 END)              AS friendly_goals,
+  count(DISTINCT ep.match_id)                                       AS matches_scored_in,
+  min(m.match_date)                                                 AS first_goal_date,
+  max(m.match_date)                                                 AS last_goal_date
+FROM core_event_people ep
+JOIN core_played m ON m.id = ep.match_id
+JOIN json_each(m.events) e ON CAST(e.key AS INTEGER) = ep.event_index
+LEFT JOIN core_competitions c ON c.id = m.competition_id
+WHERE ep.field = 'player'
+  AND json_extract(e.value, '$.type') IN ('goal','penalty_goal')
+GROUP BY ep.season, ep.person_key, ep.person_id;
 
 -- Én rad per verdi i en uenighet mellom kilder.
 --
