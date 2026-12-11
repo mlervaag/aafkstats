@@ -1,9 +1,8 @@
-import { mkdtempSync } from "node:fs";
+import { cpSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
-import { openForBuild } from "@aafkstats/db";
 import { getPlayerMatches } from "@aafkstats/query/services/player-matches";
 import {
   filterMatches,
@@ -12,6 +11,7 @@ import {
   goalPeriods,
   highlights,
   pitchSpan,
+  playedSeasonSpan,
   roleText,
   seasonBars,
   totals,
@@ -21,22 +21,33 @@ import {
 const previousDbPath = process.env.AAFK_DB_PATH;
 const MOLDE_AWAY = "2024-04-07-molde-fk-aalesunds-fk";
 const RAUFOSS = "2024-04-01-aalesunds-fk-raufoss-il";
+const NO_LINEUP = "1998-05-24-aalesunds-fk-molde-fk";
 
 beforeAll(async () => {
-  const dbPath = join(mkdtempSync(join(tmpdir(), "aafk-career-")), "archive.sqlite");
-  await loadValidateAndBuild(resolve(import.meta.dirname, "../../../fixtures/data"), dbPath);
-  const db = openForBuild(dbPath);
-  // Bortekampen mot Molde har ingen hendelser i fixturen. Her får den et bytte
-  // (så benken er kjent), et rødt kort på Aarøy med den andre skrivemåten, og et
-  // mål av en spiller som ikke står i oppstillingen.
-  const events = JSON.stringify([
-    { minute: 55, type: "substitution", team: "away", player: "Fixture Spiller Z", playerOff: "Fixture Spiller B" },
-    { minute: 63, type: "goal", team: "away", player: "Fixture Spiller E" },
-    { minute: 85, type: "red_card", team: "away", player: "Tor Hogne Aarøy" },
-    { minute: 88, type: "goal", team: "home", player: "Tor Hogne Aarøy" },
-  ]);
-  db.prepare("UPDATE core_matches SET events = ? WHERE id = ?").run(events, MOLDE_AWAY);
-  db.close();
+  // Bortekampen mot Molde har ingen hendelser i fixturen. I en kopi får den et
+  // bytte (så benken er kjent), et rødt kort på Aarøy med en annen skrivemåte enn
+  // i oppstillingen, et mål av en spiller som ikke står i oppstillingen, og et mål
+  // av en motspiller med samme navn som Aarøy. Byggesteget kobler hendelsene til
+  // personene, slik det gjør for de ekte dataene.
+  const dir = mkdtempSync(join(tmpdir(), "aafk-career-"));
+  const data = join(dir, "data");
+  cpSync(resolve(import.meta.dirname, "../../../fixtures/data"), data, { recursive: true });
+  const file = join(data, "seasons/2024/matches", `${MOLDE_AWAY}.yaml`);
+  const events = [
+    "events:",
+    "  - { minute: 55, type: substitution, team: away, player: Fixture Spiller Z, playerOff: Fixture Spiller B }",
+    "  - { minute: 63, type: goal, team: away, player: Fixture Spiller E }",
+    "  - { minute: 85, type: red_card, team: away, player: Tor Hogne Aarøy }",
+    "  - { minute: 88, type: goal, team: home, player: Tor Hogne Aarøy }",
+  ].join("\n");
+  writeFileSync(file, readFileSync(file, "utf8").replace(/^lineups:/m, `${events}\nlineups:`));
+  // En kamp uten oppstilling, slik de fleste er før 1982: målscoreren er kjent
+  // fra referatet, men ingen oppstilling sier hvem som spilte.
+  const old = join(data, "seasons/1998/matches", `${NO_LINEUP}.yaml`);
+  writeFileSync(old, readFileSync(old, "utf8").replace(/^venueId:/m,
+    "events:\n  - { minute: 30, type: goal, team: home, player: Tor Hogne Aarøy }\nvenueId:"));
+  const dbPath = join(dir, "archive.sqlite");
+  await loadValidateAndBuild(data, dbPath);
   process.env.AAFK_DB_PATH = dbPath;
 });
 
@@ -95,6 +106,13 @@ describe("kampene til en spiller", () => {
     expect(pitchSpan(molde)?.to).toBeCloseTo((55 / 90) * 100);
   });
 
+  it("tar med mål fra kamper uten kjent oppstilling", () => {
+    const old = byId(getPlayerMatches({ personId: "tor-hogne-aaroy" }), NO_LINEUP)!;
+    expect(old).toMatchObject({ role: "unlisted", lineupKnown: false });
+    expect(old.goals.map((goal) => goal.minute)).toEqual([30]);
+    expect(roleText(old)).toBe("Spilte, oppstilling ukjent");
+  });
+
   it("gir ingen kamper for en person uten oppstillinger", () => {
     expect(getPlayerMatches({ personId: "jan-jonsson" })).toEqual([]);
   });
@@ -104,7 +122,7 @@ function match(overrides: Partial<PlayerMatch>): PlayerMatch {
   return {
     matchId: "m", url: "/kamp/m", date: "2008-05-01", season: 2008, competition: "Tippeligaen",
     competitionId: "eliteserien", competitionType: "league", isHome: true, opponent: "Molde",
-    opponentClubId: "molde-fk", aafkScore: 1, opponentScore: 0, result: "S", role: "start",
+    opponentClubId: "molde-fk", aafkScore: 1, opponentScore: 0, result: "S", role: "start", lineupKnown: true,
     subOn: null, subOff: null, goals: [], ownGoals: [], assists: [], yellowCards: [], redCards: [],
     ...overrides,
   };
@@ -156,6 +174,18 @@ describe("utvalg og oppsummering", () => {
     const facts = highlights(sample, { formatDate: (iso) => iso });
     expect(facts.find((fact) => fact.label === "Første mål")?.value).toBe("2005-05-01");
     expect(facts.find((fact) => fact.label === "Flest mål i én kamp")).toMatchObject({ value: "2 mål", href: "/kamp/m" });
+  });
+
+  it("regner resultatene bare på kamper med kjent oppstilling", () => {
+    const withOld = [...sample, match({ matchId: "x", date: "1965-05-01", season: 1965, role: "unlisted", lineupKnown: false })];
+    const fact = highlights(withOld, { formatDate: (iso) => iso }).find((f) => f.label.startsWith("Resultater"))!;
+    expect(fact.value).toBe("1 seier, 0 uavgjort, 1 tap");
+    expect(fact.detail).toContain("2 kampene med kjent oppstilling");
+  });
+
+  it("finner første og siste sesong på banen, uten benken", () => {
+    expect(playedSeasonSpan(sample)).toEqual({ first: 2005, last: 2008 });
+    expect(playedSeasonSpan([match({ role: "bench" })])).toBeNull();
   });
 
   it("leser og skriver filtrene i adressen", () => {
