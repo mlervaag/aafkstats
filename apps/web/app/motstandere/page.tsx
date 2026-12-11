@@ -14,7 +14,9 @@ export const metadata: Metadata = pageMetadata(
 );
 
 export default function OpponentsPage() {
-  const opponents = loadOpponents();
+  // En klubb arkivet bare har en avlyst kamp mot (Aalesund 2, 2016), sto i lista
+  // med «Ingen spilte kamper». Den har ingen innbyrdes statistikk å vise her.
+  const opponents = loadOpponents().filter((opponent) => opponent.played > 0);
   const played = opponents.reduce((sum, o) => sum + o.played, 0);
 
   return (

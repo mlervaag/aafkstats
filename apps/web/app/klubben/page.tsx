@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { getPeople, getPersonRoles } from "@/lib/people";
+import { derivedAsSummaries } from "@/lib/derived-players";
 import { getHomeVenues } from "@/lib/venues";
 import styles from "./Club.module.css";
 
@@ -13,7 +14,9 @@ export const metadata: Metadata = pageMetadata(
 );
 
 export default function ClubPage() {
-  const people = getPeople();
+  // Samme telling som personregisteret: personfilene pluss spillerne arkivet bare
+  // kjenner fra lagoppstillingene. Sto som 552 her og 793 ett klikk lenger inn.
+  const people = [...getPeople(), ...derivedAsSummaries()];
   const roles = getPersonRoles();
   const venues = getHomeVenues();
   const milestones = venues.reduce((sum, venue) => sum + venue.events.length, 0);

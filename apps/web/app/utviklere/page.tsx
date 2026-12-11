@@ -66,7 +66,7 @@ export default function DevelopersPage() {
           <p><strong><code>source_claim</code></strong> er et resultat en historisk kilde oppgir, men som ennå ikke er sikkert koblet til én bestemt kamp.</p>
           <p>
             Begge kan være relevante treff, men de skal aldri summeres til én statistisk
-            total. Kontroller også <code>confidence</code>, <code>hasConflicts</code> og
+            total. Kontroller også <code>confidence</code>, <code>hasConflicts</code> og{" "}
             <code>missingFields</code> før du presenterer et svar som sikkert.
           </p>
           <p>
@@ -122,9 +122,9 @@ export default function DevelopersPage() {
         <h2>Rettigheter og drift</h2>
         <p>
           Koden er MIT-lisensiert, mens egne tekster og redaksjonelt innhold er CC BY 4.0.
-          Tredjepartskilder beholder sine egne vilkår. Les <a href="/data">datasettsiden</a>,
-          <a href="https://github.com/mlervaag/aafkstats/blob/main/DATA_LICENSE.md"> lisensvilkårene</a> og
-          <a href="https://github.com/mlervaag/aafkstats/blob/main/SECURITY.md"> sikkerhetsgrensene</a> før større gjenbruk.
+          Tredjepartskilder beholder sine egne vilkår. Les <a href="/data">datasettsiden</a>,{" "}
+          <a href="https://github.com/mlervaag/aafkstats/blob/main/DATA_LICENSE.md">lisensvilkårene</a> og{" "}
+          <a href="https://github.com/mlervaag/aafkstats/blob/main/SECURITY.md">sikkerhetsgrensene</a> før større gjenbruk.
         </p>
       </section>
     </>

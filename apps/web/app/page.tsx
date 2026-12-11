@@ -40,7 +40,13 @@ export const metadata: Metadata = {
  * lover mindre enn arkivet inneholder neste gang en ny type kommer inn.
  */
 function coveredCompetitions(): string {
-  const types = [...new Set(loadCoverage().byCompetition.map((row) => row.type))]
+  // Rekkefølgen følger TYPE_WORDS (serie, cup, europacup, treningskamper), ikke
+  // hvilken konkurranse som har flest kamper. Ellers ble det «serie,
+  // treningskamper, cup og europacup».
+  const present = new Set(loadCoverage().byCompetition.map((row) => row.type));
+  const order = Object.keys(TYPE_WORDS);
+  const types = [...present]
+    .sort((a, b) => (order.indexOf(a) + 1 || order.length + 1) - (order.indexOf(b) + 1 || order.length + 1))
     .map((type) => TYPE_WORDS[type] ?? type);
   if (types.length === 0) return "ingenting ennå";
   if (types.length === 1) return types[0]!;

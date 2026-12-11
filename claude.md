@@ -21,7 +21,7 @@ When tasked with modifying data or code, you MUST adhere to the following workfl
      - `README.md` (e.g., "Arkivet i tall" section: number of matches, seasons, etc.). Run
        `pnpm data:readme-stats -- --write` to correct the numbers, and commit `README.md` with the data.
      - `packages/db/README.md` (database stats)
-     - `apps/web/app/om/page.tsx` (if data sources or legal permission statuses change)
+     - `apps/web/app/kilder/page.tsx` (the «Datakilder, metode og rettigheter» section, if data sources or legal permission statuses change; the rights table itself is generated from `data/sources/`)
 
 ## Language Guidelines
 - All comments, commit messages, and user-facing text MUST be in **Norwegian**.

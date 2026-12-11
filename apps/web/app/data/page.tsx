@@ -41,8 +41,9 @@ export default function DataPage() {
         <h1>Datasettet</h1>
         <p className="lede">
           Et åpent og etterprøvbart arkiv over AaFKs kamper, sesonger og personer. Alt ligger
-          som YAML-filer på GitHub, og bygges om til en skrivebeskyttet SQLite-fil ved hver
-          utrulling. Dataene kan utforskes her eller lastes ned og brukes videre.
+          som <a href="https://github.com/mlervaag/aafkstats/tree/main/data">YAML-filer på GitHub</a>,
+          og bygges om til en skrivebeskyttet SQLite-fil ved hver utrulling. Dataene kan
+          utforskes her eller lastes ned og brukes videre.
         </p>
       </header>
       <h2 style={{ marginTop: "2rem" }}>Hva arkivet inneholder</h2>
@@ -70,7 +71,7 @@ export default function DataPage() {
       <CompetitionTable />
       <p className="prose small muted">
         Serien har skiftet navn flere ganger, og hver kamp ligger under navnet som gjaldt
-        da den ble spilt. Les <a href="/om">kilder og forbehold</a> før du gjenbruker data.
+        da den ble spilt. Les <a href="/kilder#datakilder">kilder og forbehold</a> før du gjenbruker data.
       </p>
 
       <nav aria-label="Tabeller" style={{ margin: "2rem 0" }}>
