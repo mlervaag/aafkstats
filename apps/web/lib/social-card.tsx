@@ -1,186 +1,43 @@
 import React, { type ReactNode } from "react";
+import { Eyebrow, Headline, OG, OgFrame, StatRow, headlineSize, type OgStat } from "./og/card";
 
-export const SOCIAL_IMAGE_SIZE = { width: 1200, height: 630 };
-
-const COLORS = {
-  paper: "#f7f2e9",
-  ink: "#16130f",
-  muted: "#6b6259",
-  orange: "#e2570f",
-  orangeSoft: "#f3dfd1",
-  line: "#d8cfc2",
-};
-
-type Stat = {
-  label: string;
-  value: ReactNode;
-};
+export { OG_SIZE as SOCIAL_IMAGE_SIZE } from "./og/card";
 
 type SocialCardProps = {
-  eyebrow: string;
+  /** Sidetypen øverst til høyre, f.eks. «ARKIVSAK». */
+  kind?: string;
+  eyebrow?: ReactNode;
   title: ReactNode;
   subtitle?: ReactNode;
-  stats?: Stat[];
-  footer?: ReactNode;
+  stats?: Array<OgStat | null | undefined | false>;
+  /** Stien til siden, vises som adresse nederst. */
+  path?: string;
 };
 
-export function SocialCard({
-  eyebrow,
-  title,
-  subtitle,
-  stats = [],
-  footer = "aafkarkivet.no",
-}: SocialCardProps) {
+/**
+ * Det enkle delingskortet: overskrift, en linje under og eventuelt nøkkeltall.
+ *
+ * Brukes der en side ikke har noe eget å vise fram, og som reservebilde når en
+ * adresse ikke finnes. Sidene med egne data (spiller, sesong, kamp, motstander)
+ * har egne oppsett i `app/**\/opengraph-image.tsx`.
+ */
+export function SocialCard({ kind = "ARKIVET", eyebrow, title, subtitle, stats = [], path }: SocialCardProps) {
+  const size = typeof title === "string" ? headlineSize(title, 92) : 84;
   return (
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        display: "flex",
-        flexDirection: "column",
-        background: COLORS.paper,
-        color: COLORS.ink,
-        padding: "68px 74px 58px",
-        fontFamily: "Arial, Helvetica, sans-serif",
-      }}
-    >
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: "16px",
-          color: COLORS.muted,
-          fontSize: 26,
-          fontWeight: 700,
-          letterSpacing: "0.03em",
-        }}
-      >
-        <div
-          style={{
-            width: 42,
-            height: 7,
-            borderRadius: 999,
-            background: COLORS.orange,
-          }}
-        />
-        <span>{eyebrow}</span>
-      </div>
-
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          marginTop: 28,
-          maxWidth: 1050,
-        }}
-      >
-        <div
-          style={{
-            display: "flex",
-            fontSize: 76,
-            lineHeight: 1.02,
-            fontWeight: 800,
-            letterSpacing: "-0.035em",
-          }}
-        >
-          {title}
+    <OgFrame kind={kind} path={path}>
+      {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
+      <Headline size={size}>{title}</Headline>
+      {subtitle ? (
+        <div style={{ display: "flex", marginTop: 22, fontSize: 32, lineHeight: 1.3, color: OG.muted, maxWidth: 1000 }}>
+          {subtitle}
         </div>
-
-        {subtitle ? (
-          <div
-            style={{
-              display: "flex",
-              marginTop: 22,
-              color: COLORS.muted,
-              fontSize: 31,
-              lineHeight: 1.3,
-              fontWeight: 500,
-            }}
-          >
-            {subtitle}
-          </div>
-        ) : null}
-      </div>
-
+      ) : null}
+      <div style={{ display: "flex", flex: 1 }} />
       {stats.length > 0 ? (
-        <div
-          style={{
-            display: "flex",
-            gap: 18,
-            marginTop: "auto",
-            width: "100%",
-          }}
-        >
-          {stats.map((stat) => (
-            <div
-              key={stat.label}
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                flex: 1,
-                minWidth: 0,
-                border: `1px solid ${COLORS.line}`,
-                borderRadius: 18,
-                padding: "20px 22px 18px",
-                background: "rgba(255,255,255,0.28)",
-              }}
-            >
-              <span
-                style={{
-                  color: COLORS.muted,
-                  fontSize: 19,
-                  fontWeight: 700,
-                  letterSpacing: "0.05em",
-                  textTransform: "uppercase",
-                }}
-              >
-                {stat.label}
-              </span>
-              <span
-                style={{
-                  marginTop: 8,
-                  fontSize: 43,
-                  lineHeight: 1,
-                  fontWeight: 800,
-                  whiteSpace: "nowrap",
-                }}
-              >
-                {stat.value}
-              </span>
-            </div>
-          ))}
+        <div style={{ display: "flex", marginBottom: 30 }}>
+          <StatRow stats={stats} />
         </div>
-      ) : (
-        <div style={{ marginTop: "auto" }} />
-      )}
-
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          marginTop: 28,
-          paddingTop: 20,
-          borderTop: `1px solid ${COLORS.line}`,
-          color: COLORS.muted,
-          fontSize: 22,
-          fontWeight: 700,
-        }}
-      >
-        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-          <div
-            style={{
-              width: 28,
-              height: 28,
-              borderRadius: 999,
-              background: COLORS.orangeSoft,
-              border: `7px solid ${COLORS.orange}`,
-            }}
-          />
-          <span>AaFK-arkivet</span>
-        </div>
-        <span>{footer}</span>
-      </div>
-    </div>
+      ) : null}
+    </OgFrame>
   );
 }

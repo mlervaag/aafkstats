@@ -1,55 +1,55 @@
 import React from "react";
-import { ImageResponse } from "next/og";
-import { loadOpponent } from "@/lib/archive";
+import { Eyebrow, Headline, OG, OgFrame, ResultStrip, StatRow, headlineSize, renderOg } from "@/lib/og/card";
+import { loadOpponentCard } from "@/lib/og/opponent";
 import { SOCIAL_IMAGE_SIZE, SocialCard } from "@/lib/social-card";
 
 export const runtime = "nodejs";
-export const alt = "Innbyrdes statistikk for AaFK";
 export const size = SOCIAL_IMAGE_SIZE;
 export const contentType = "image/png";
 
-export default async function Image({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
-  const data = loadOpponent(id);
+type Params = { id: string };
+type ParamsArg = Params | Promise<Params>;
 
-  if (!data) {
-    return new ImageResponse(
-      <SocialCard
-        eyebrow="Innbyrdes oppgjør"
-        title="AaFK mot ukjent motstander"
-        subtitle="Se kampene i AaFK-arkivet."
-      />,
-      size,
+export async function generateImageMetadata({ params }: { params: ParamsArg }) {
+  const { id } = await params;
+  const card = loadOpponentCard(id);
+  return [{ id: "kort", alt: card?.alt ?? "Innbyrdes oppgjør i AaFK-arkivet", size, contentType }];
+}
+
+export default async function Image({ params }: { params: ParamsArg }) {
+  const { id } = await params;
+  const card = loadOpponentCard(id);
+
+  if (!card) {
+    return renderOg(
+      <SocialCard kind="MOTSTANDER" title="Motstanderen finnes ikke" subtitle="Se alle motstanderne i AaFK-arkivet." path="/motstandere" />,
     );
   }
 
-  const { summary } = data;
-  const span = summary.lastMeeting && summary.lastMeeting !== summary.firstMeeting
-    ? `${summary.firstMeeting.slice(0, 4)} til ${summary.lastMeeting.slice(0, 4)}`
-    : summary.firstMeeting.slice(0, 4);
+  const lines = [card.lastMeeting, card.nextMeeting].filter((line): line is string => Boolean(line));
 
-  return new ImageResponse(
-    <SocialCard
-      eyebrow={`Innbyrdes oppgjør · ${span}`}
-      title={
-        <div style={{ display: "flex", alignItems: "baseline", flexWrap: "wrap" }}>
-          <span>AaFK mot&nbsp;</span>
-          <span style={{ color: "#e2570f" }}>{summary.opponent}</span>
+  return renderOg(
+    <OgFrame kind="MOTSTANDER" path={`/motstander/${id}`}>
+      <Eyebrow>{card.eyebrow}</Eyebrow>
+      <Headline size={headlineSize(`AaFK mot ${card.opponent}`, 100)}>
+        <span>AaFK mot&nbsp;</span>
+        <span style={{ color: OG.accent }}>{card.opponent}</span>
+      </Headline>
+      {lines.map((line) => (
+        <div key={line} style={{ display: "flex", marginTop: 8, fontSize: 28, color: OG.muted }}>{line}</div>
+      ))}
+      <div style={{ display: "flex", flex: 1 }} />
+      {card.strip.length >= 3 ? (
+        <div style={{ display: "flex", flexDirection: "column", marginBottom: 24 }}>
+          <ResultStrip results={card.strip} />
+          {card.stripCaption ? (
+            <span style={{ marginTop: 8, fontSize: 18, fontWeight: 500, color: OG.muted }}>{card.stripCaption}</span>
+          ) : null}
         </div>
-      }
-      subtitle={`${summary.played} registrerte ${summary.played === 1 ? "kamp" : "kamper"} i arkivet`}
-      stats={[
-        { label: "Seire", value: summary.wins },
-        { label: "Uavgjort", value: summary.draws },
-        { label: "Tap", value: summary.losses },
-        { label: "Mål", value: `${summary.goalsFor}–${summary.goalsAgainst}` },
-      ]}
-      footer={`aafkarkivet.no/motstander/${id}`}
-    />,
-    size,
+      ) : null}
+      <div style={{ display: "flex", marginBottom: 26 }}>
+        <StatRow stats={card.stats} />
+      </div>
+    </OgFrame>,
   );
 }
