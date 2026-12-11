@@ -13,12 +13,26 @@ home:
   halfTimeScore: null
 away:
   clubId: sk-brann
-  score: 2
+  score: 1
   halfTimeScore: null
+extraTime:
+  home: 0
+  away: 1
 neutralVenue: false
 venueId: aksla-stadion
 attendance: 11000
-events: []
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    note: "Etter halvtimen: et innlegg fra ytre høyre Hetløen som Einar Aas fumlet i nett."
+  - minute: 102
+    type: goal
+    team: away
+    player: Rolf Birger Pedersen
 externalReports: []
 providers:
   - providerId: rsssf
@@ -47,6 +61,14 @@ providers:
     url: https://www.nb.no/items/64aa44b5160ea36c01026642aa125f97?page=1
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c95cb352395b21ae4609f6c06d04a847?page=7
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+      - away.score
+      - extraTime
+    note: Lest i faksimile av Sunnmørsposten 6.9.1962 s. 8 («1–2 etter fire timers jevnbyrdig strid») 11. desember 2026. Finsnes satte inn et flatt innlegg fra Gjerde etter 5 minutter, og etter halvtimen fumlet Einar Aas et innlegg fra Brann-ytre høyre Hetløen i nett. Det stod 1–1 ved full tid; seiersmålet kom i 1. ekstraomgangs 12. minutt da Rolf Birger «Pesen» Pedersen satte inn en retur etter corner fra 15 meter.
 sources:
   - sourceId: aafk-historie-aksla-stadion
     fields:

@@ -14,13 +14,26 @@ away:
   clubId: langevag
   score: 2
   halfTimeScore: null
-events: []
+events:
+  - type: goal
+    team: away
+    player: Sandvik
+  - minute: 78
+    type: goal
+    team: away
+    player: Røssevold
 externalReports: []
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/9cd83c306754841e0b5c601dbac221aa?page=5
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/83358473b38159d389c9c078aa140e4a?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 20.8.1962 s. 2 (referatet av ÅFK–Langevåg 0–2) 11. desember 2026. 0–0 ved pause. I 2. omgang fintet Røssevold ut en mann og la til Sandvik, som satte inn en markkryper fra 4 meter, og 12 minutter før slutt satte en helt fri Røssevold inn innlegget etter forarbeid av Rudi og Salen.
 confidence: confirmed
 conflicts: []
 tags: []

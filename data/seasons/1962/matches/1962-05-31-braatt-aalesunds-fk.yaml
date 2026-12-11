@@ -14,7 +14,19 @@ away:
   clubId: aalesunds-fk
   score: 3
   halfTimeScore: null
-events: []
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Kjell Iversen
+  - minute: 80
+    type: goal
+    team: away
+    player: Einar With
+  - minute: 85
+    type: goal
+    team: away
+    player: Asbjørn Rutgerson
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/db75fd38d8b97dc67e64e3ef0f76a370?page=5
@@ -25,6 +37,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/db75fd38d8b97dc67e64e3ef0f76a370?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1.6.1962 s. 6 («ÅFK overbeviste – 3–0 over energisk Braatt-lag») 11. desember 2026. Kjell Iversen scoret fra kloss hold etter 25 minutter, Einar With satte inn et langskudd fra vel 20 meter ti minutter før full tid, og fem minutter etter økte Rutgerson til 3–0 på innlegg fra Luthentun.
 confidence: confirmed
 conflicts: []
 tags: []
