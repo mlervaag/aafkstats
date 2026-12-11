@@ -26,8 +26,7 @@
   border-radius: var(--radius-lg);
   overflow: hidden;
 }
-.bandA { fill: var(--surface); }
-.bandB { fill: var(--surface-2); }
+.band { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
 .grid { stroke: var(--border); stroke-width: 1; }
 .guide { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
 .line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
@@ -71,37 +70,46 @@
 .axis span { position: absolute; top: 0.3rem; transform: translateX(-50%); }
 .figure figcaption { margin-top: 0.5rem; }
 
-/* ── Periodene ──────────────────────────────────────────────────────── */
-.spells {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
-  gap: 0.5rem;
+/* ── Periodene i grafen ───────────────────────────────────────────── */
+.spell1 { fill: color-mix(in srgb, var(--accent) 20%, var(--surface)); }
+.spell2 { fill: color-mix(in srgb, var(--accent-2) 22%, var(--surface)); }
+.spell3 { fill: color-mix(in srgb, var(--muted) 22%, var(--surface)); }
+.spellLabel {
+  position: absolute;
+  padding: 0.2rem 0.35rem 0;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  pointer-events: none;
 }
-.spell {
-  display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr) auto;
-  gap: 0.75rem;
-  align-items: center;
-  padding: 0.6rem 0.8rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left-width: 4px;
-  border-radius: var(--radius-lg);
-  color: inherit;
-  text-decoration: none;
+
+/* ── Periodene som register ─────────────────────────────────────────── */
+.register { width: 100%; max-width: 44rem; font-variant-numeric: tabular-nums; }
+.register th, .register td { padding: 0.5rem 0.6rem; vertical-align: baseline; border-bottom: 1px solid var(--border); }
+.register thead th {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: left;
 }
-.spell:hover, .spell:focus-visible { background: var(--surface-2); }
-.tier1 .spell { border-left-color: var(--accent); }
-.tier2 .spell { border-left-color: var(--accent-2); }
-.tier3 .spell { border-left-color: var(--muted); }
-.spellYears { font-family: var(--font-display); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
-.spellBody { display: flex; flex-direction: column; min-width: 0; }
-.spellBody strong { font-weight: 600; }
-.spellMeta { color: var(--muted); font-size: 0.8rem; }
-.ended { font-size: 0.75rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.register tbody tr:hover { background: var(--surface-2); }
+.years { width: 1%; font-family: var(--font-display); font-weight: 400; font-size: 1.02rem; white-space: nowrap; text-align: left; }
+.years a { color: inherit; text-decoration: none; }
+.years a:hover, .years a:focus-visible { color: var(--accent-ink); text-decoration: underline; }
+.stepsCell { width: 1%; vertical-align: middle !important; }
+.steps { display: inline-flex; gap: 3px; }
+.steps span { width: 0.7rem; height: 0.7rem; border-radius: 2px; }
+.stepOn { background: var(--text); }
+.stepOff { background: var(--border); }
+.league { min-width: 10rem; white-space: normal; }
+.tierNote { display: block; color: var(--muted); font-size: 0.78rem; }
+.num { text-align: right !important; width: 1%; white-space: nowrap; }
+.endCol { width: 1%; white-space: nowrap; color: var(--muted); font-size: 0.85rem; text-align: left; }
+.short { display: none; }
 .promoted { color: var(--win); }
 .relegated { color: var(--loss); }
 
@@ -128,6 +136,11 @@
   .chart { grid-template-columns: 3.6rem minmax(0, 1fr); }
   .tierLabels { font-size: 0.7rem; }
   .plot svg { height: calc(var(--tiers) * 3.6rem); }
-  .spell { grid-template-columns: 5.3rem minmax(0, 1fr) auto; gap: 0.6rem; }
-  .spellYears { font-size: 0.95rem; white-space: nowrap; }
+  .spellLabel { display: none; }
+  .long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .short { display: inline; }
+  .optional { display: none; }
+  .register th, .register td { padding: 0.45rem 0.35rem; }
+  .years { font-size: 0.92rem; }
+  .league { min-width: 0; }
 }
