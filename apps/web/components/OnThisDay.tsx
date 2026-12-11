@@ -1,5 +1,6 @@
 import type { DayMatch, OnThisDay as Day } from "@aafkstats/query";
 import { formatDayMonth } from "@/lib/date";
+import { ShareButton } from "@/components/ShareButton";
 import styles from "./OnThisDay.module.css";
 
 const RESULT_WORDS = { S: "Seier", U: "Uavgjort", T: "Tap" } as const;
@@ -43,7 +44,14 @@ function Match({ match, today }: { match: DayMatch; today: string }) {
  * `today` kommer fra siden og er datoen i Ålesund, så avsnittet bytter dag ved
  * midnatt norsk tid og ikke etter serverens klokke.
  */
-export function OnThisDay({ day, today }: { day: Day; today: string }) {
+export function OnThisDay({ day, today, showHeading = true, sharePath }: {
+  day: Day;
+  today: string;
+  /** Av på datosiden, der datoen allerede er sidens overskrift. */
+  showHeading?: boolean;
+  /** Adressen «Del» peker på. Uten den vises ingen knapp. */
+  sharePath?: string;
+}) {
   const label = day.scope === "day"
     ? formatDayMonth(today)
     : `${formatDayMonth(`2000-${day.monthDays[0]}`)}–${formatDayMonth(`2000-${day.monthDays.at(-1)}`)}`;
@@ -51,12 +59,17 @@ export function OnThisDay({ day, today }: { day: Day; today: string }) {
   const feats = day.debuts.length + day.hattricks.length > 0;
   return (
     <section className={`content-section ${styles.section}`} aria-labelledby="on-this-day-title">
-      <div className="section-heading">
-        <div>
-          <p className="eyebrow">{day.scope === "day" ? "På denne dagen" : "Denne uka i historien"}</p>
-          <h2 id="on-this-day-title">{label}</h2>
+      {showHeading ? (
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">{day.scope === "day" ? "På denne dagen" : "Denne uka i historien"}</p>
+            <h2 id="on-this-day-title">{sharePath ? <a href={sharePath}>{label}</a> : label}</h2>
+          </div>
+          {sharePath ? <ShareButton path={sharePath} title={`På denne dagen: ${label}`} /> : null}
         </div>
-      </div>
+      ) : (
+        <h2 id="on-this-day-title" className="sr-only">{label}</h2>
+      )}
       <p className={styles.summary}>
         {day.scope === "day"
           ? `AaFK har spilt ${day.total} ${day.total === 1 ? "kamp" : "kamper"} på denne datoen`

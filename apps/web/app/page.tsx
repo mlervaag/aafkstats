@@ -5,6 +5,7 @@ import { CoverageNote } from "@/components/CoverageNote";
 import { MatchList } from "@/components/MatchList";
 import { NextMatch } from "@/components/NextMatch";
 import { OnThisDay } from "@/components/OnThisDay";
+import { dayPath } from "@/lib/day-path";
 import { nowInOslo } from "@/lib/date";
 import { getOnThisDay } from "@aafkstats/query";
 import { loadCoverage, loadNextMatch, loadOverview } from "@/lib/archive";
@@ -141,7 +142,7 @@ export default function Home() {
         </aside>
       </section>
 
-      {onThisDay && <OnThisDay day={onThisDay} today={today} />}
+      {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
 
       <section className="public-access content-section" aria-labelledby="public-access-title">
         <div className="section-heading">

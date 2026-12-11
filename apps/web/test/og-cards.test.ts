@@ -153,12 +153,12 @@ describe("spillerkortet", () => {
 
   it("merker kamptallet når karrieren går inn i år uten oppstillinger", () => {
     const card = playerCard(player({
-      seasons: [{ season: 1982, played: 20, goals: 2 }],
-      knownSeasons: [1979, 1980, 1981, 1982],
+      // 1980: kamper kjent bare fra målene, uten oppstilling.
+      seasons: [{ season: 1980, played: 3, goals: 3 }, { season: 1982, played: 20, goals: 2 }],
     }));
     expect(card.stats[0]!.note).toBe("ikke komplett");
-    // Årene uten oppstillinger er ukjente, ikke null.
-    expect(card.bars.map((b) => b.value)).toEqual([null, null, null, 20]);
+    // Årene uten oppstillinger er ukjente, ikke null, også der noen kamper er kjent.
+    expect(card.bars.map((b) => b.value)).toEqual([null, null, 20]);
   });
 
   it("viser ikke null kamper for en spiller fra før oppstillingene", () => {

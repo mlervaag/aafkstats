@@ -2252,3 +2252,9 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
     transition: none;
   }
 }
+
+/* «Del» under en sideoverskrift. Egen rad, så knappen ikke presser seg inn i
+   overskriften eller metadataene over den. */
+.share-row {
+  margin-top: 0.75rem;
+}

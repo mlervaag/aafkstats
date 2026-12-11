@@ -130,3 +130,57 @@
   color: var(--muted);
   font-size: 0.88rem;
 }
+
+/* Kortoverskrift med «Del» til høyre. Overskriften lenker til rekordens egen
+   side, som er den adressen knappen deler. */
+.cardHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0 0 0.6rem;
+}
+.cardHead h3 { margin: 0; }
+.cardHead h3 a { color: inherit; text-decoration: none; }
+.cardHead h3 a:hover { color: var(--accent); }
+
+.cardShare {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: -0.5rem;
+}
+
+/* Én rekord på egen side: tallet stort, holderen ved siden av. */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 2rem;
+  margin-bottom: 1.25rem;
+}
+.heroValue {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 12vw, 6.5rem);
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.heroUnit {
+  margin-top: 0.4rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.heroHolder {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+.heroHolder a { color: var(--text); }

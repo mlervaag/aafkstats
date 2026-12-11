@@ -20,6 +20,7 @@ import { getMatchObservations } from "@/lib/historical-observations";
 import type { NewspaperReport } from "@/lib/newspaper-articles";
 import { getSourceTitles } from "@/lib/people";
 import { resolveRetiredMatchId } from "@/lib/retired-match";
+import { ShareButton } from "@/components/ShareButton";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -444,6 +445,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted match-opponent-link">
           <Link href={`/motstander/${match.opponent_club_id}`}>Se alle kamper mot {match.opponent_name}</Link>
         </p>
+        <div className="share-row"><ShareButton path={`/kamp/${match.id}`} title={`${match.home_name} – ${match.away_name}, ${formatDate(match.match_date)}`} /></div>
       </header>
 
       {/* Bare når det finnes noe å vise. Eldre kamper har ofte ingen av de
