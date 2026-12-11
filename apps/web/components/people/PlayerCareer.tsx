@@ -207,7 +207,8 @@ export function PlayerCareer({
             <span><i className={styles.swatchSub} />Byttet inn</span>
             {all.unlisted > 0 ? <span><i className={styles.swatchUnlisted} />Spilte, rolle ukjent</span> : null}
             <span><i className={styles.swatchBench} />På benken</span>
-            <span><b className={styles.goalMark}>3</b>mål</span>
+            {/* Ikke et eksempeltall her: «3 mål» ble lest som spillerens eget tall. */}
+            {all.goals > 0 ? <span><b className={styles.goalMark}>Tall over søylen</b>mål i sesongen</span> : null}
           </div>
           <div className={styles.stripeScroll} ref={stripeRef}>
             <ol className={styles.stripe} aria-label="Sesonger. Velg en sesong for å se kampene.">
