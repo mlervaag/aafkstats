@@ -18,6 +18,8 @@ away:
   halfTimeScore: 3
 venueId: j-j-ugland-stadion-levermyr
 neutralVenue: false
+attendance: 1458
+referee: Kim Rune Østerlie Borgersen
 events:
   - minute: 10
     type: goal
@@ -146,6 +148,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6901718
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

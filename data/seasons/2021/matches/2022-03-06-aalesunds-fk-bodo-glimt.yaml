@@ -18,6 +18,7 @@ away:
   halfTimeScore: null
 venueId: color-line-stadion
 neutralVenue: false
+referee: Svein Oddvar Moen
 events: []
 lineups:
   home:
@@ -44,6 +45,13 @@ providers:
       - venueId
       - lineups
     note: "Kildestatus: AW"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7948323
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

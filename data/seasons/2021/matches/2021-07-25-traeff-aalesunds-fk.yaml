@@ -16,7 +16,10 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 2
+venueId: reknesbanen
 neutralVenue: false
+attendance: 200
+referee: Daniel Refsnes
 events:
   - minute: 16
     type: goal
@@ -147,10 +150,22 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7895189
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+      - attendance
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2021
     page: "41"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []
