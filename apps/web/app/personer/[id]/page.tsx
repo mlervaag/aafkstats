@@ -209,7 +209,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
 
       {matches.length > 0 ? (
         <>
-          <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} />
+          <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} personPath={`/personer/${id}`} />
           <PlayerPartners
             name={person.name}
             teammates={getTeammates({ personId: id })}
@@ -618,7 +618,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
         </div>
       </header>
 
-      <PlayerCareer name={player.name} matches={matches} />
+      <PlayerCareer name={player.name} matches={matches} personPath={`/personer/${player.id}`} />
       <PlayerPartners
         name={player.name}
         teammates={getTeammates({ personKey: player.personKey })}

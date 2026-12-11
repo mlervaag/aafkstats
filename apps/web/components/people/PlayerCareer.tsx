@@ -27,6 +27,7 @@ import {
   type CareerFilters,
   type PlayerMatch,
 } from "@/lib/player-career";
+import { ShareButton } from "@/components/ShareButton";
 import styles from "./PlayerCareer.module.css";
 
 /**
@@ -40,8 +41,11 @@ export function PlayerCareer({
   name,
   matches,
   squadNumbers = {},
+  personPath,
 }: {
   name: string;
+  /** Spillersiden, f.eks. `/personer/tor-hogne-aaroy`. Gir «Del» på hvert faktum. */
+  personPath?: string;
   matches: PlayerMatch[];
   /** Draktnummer per sesong, der personfila har det. */
   squadNumbers?: Record<number, number | null>;
@@ -336,7 +340,19 @@ export function PlayerCareer({
               <dl className={styles.facts}>
                 {facts.map((fact) => (
                   <div key={fact.label}>
-                    <dt>{fact.label}</dt>
+                    <dt className={styles.factHead}>
+                      <span>{fact.label}</span>
+                      {/* Den delte lenken viser faktumet for hele karrieren. Med
+                          filter står noe annet her, og da deles det ikke. */}
+                      {personPath && !filtered ? (
+                        <ShareButton
+                          path={`${personPath}/fakta/${fact.id}`}
+                          title={`${name}: ${fact.label.toLowerCase()}`}
+                          text={`${name}, ${fact.label.toLowerCase()}: ${fact.value}.`}
+                          className={styles.factShare}
+                        />
+                      ) : null}
+                    </dt>
                     <dd>{fact.href ? <a href={fact.href}>{fact.value}</a> : fact.value}</dd>
                     <dd className="small muted">{fact.detail}</dd>
                   </div>
