@@ -130,8 +130,8 @@ function reviewEntry(entry: BatchEntry): PilotReviewEntry {
     differentMatch: false,
     ...(conflict ? { conflict: { field: "score" as const, ...candidate.scoreConflict! } } : {}),
     note: conflict
-      ? "OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving."
-      : "Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.",
+      ? "Avissiden nevner begge lagene, men resultatet i teksten avviker fra arkivet. Arkivet er ikke endret."
+      : "Avissiden er funnet ved søk i Nasjonalbibliotekets tekstgjenkjenning, med begge lagnavn på riktig dato. Faksimilen er ikke kontrollert manuelt.",
   };
 }
 

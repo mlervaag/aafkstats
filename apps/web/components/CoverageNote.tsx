@@ -4,6 +4,8 @@ import type { DatasetCoverage } from "@aafkstats/query/coverage";
 import { TYPE_WORDS } from "@/components/Coverage";
 import { loadCoverage } from "@/lib/archive";
 import type { ArchiveCoverage } from "@/lib/archive";
+import { getPeople, getPersonRoles } from "@/lib/people";
+import { derivedAsSummaries } from "@/lib/derived-players";
 
 /** Tusenskille som i resten av arkivet: «2 342», ikke «2342». */
 const n = (value: number) => value.toLocaleString("nb-NO");
@@ -88,12 +90,8 @@ export function GapNote() {
       ) : null}
       {missing.length > 0 && (
         <>
-          {capitalize(missing.map((type) => TYPE_WORDS[type]).join(" og "))} mangler helt
-          {c.withReport === 0 ? ", og ingen kamper har kampreferat ennå" : ""}.{" "}
+          {capitalize(missing.map((type) => TYPE_WORDS[type]).join(" og "))} mangler helt.{" "}
         </>
-      )}
-      {missing.length === 0 && c.withReport === 0 && (
-        <>Ingen kamper har kampreferat ennå.{" "}</>
       )}
       <a href="/bidra">Bidrag</a> monner mest der.
     </p>
@@ -122,15 +120,7 @@ export function CoverageNote({ heading = true }: { heading?: boolean }) {
       {coverageSentence(c)}.{" "}
       {c.withEvents > 0
         ? `${n(c.withEvents)} av dem (${detailShare} %) har hendelser som mål og kort, og ${n(c.withAttendance)} har tilskuertall.`
-        : "Ingen av dem har hendelsesdata ennå."}{" "}
-      {c.withReport === 0 ? (
-        <>
-          Kampreferat mangler helt, og det er nettopp der{" "}
-          <a href="/bidra">minner og observasjoner fra leserne</a> gjør størst nytte.
-        </>
-      ) : (
-        <>{n(c.withReport)} har kampreferat.</>
-      )}
+        : "Ingen av dem har hendelsesdata ennå."}
     </div>
   );
 }
@@ -200,8 +190,11 @@ export function DatasetHighlights() {
           kort, {n(c.withLineups)} har lagoppstilling og {n(c.withAttendance)} har tilskuertall.
         </li>
         <li>
-          <strong>{c.people} personer</strong> er registrert med {c.personRoles} kontrollerte
-          roller eller verv.
+          {/* Samme tall som Klubben, Personer og Organisasjon viser. Datasettets eget
+              `people` teller bare personfilene og `person_roles` uten trenerperiodene
+              kildene oppgir, og ga 552 og 583 der resten av nettstedet sa 793 og 628. */}
+          <strong>{n(getPeople().length + derivedAsSummaries().length)} personer</strong> står i
+          personregisteret, og {n(getPersonRoles().length)} kildeførte roller og verv er knyttet til dem.
         </li>
       </ul>
       <p className="prose small muted">
