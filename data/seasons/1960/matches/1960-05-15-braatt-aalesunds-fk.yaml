@@ -15,7 +15,18 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Kjell Iversen
+  - minute: 30
+    type: goal
+    team: home
+    player: Bårdseth
+  - type: goal
+    team: home
+    player: Jakobsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9cedf3e498ab0bf26b183df47694dc37?page=5
@@ -26,6 +37,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9cedf3e498ab0bf26b183df47694dc37?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 16.5.1960 s. 6 («… tapte 1–2 for Braatt») 11. desember 2026. Kjell Iversen ga ÅFK ledelsen etter 20 minutter, ytre venstre Bårdseth utliknet ti minutter senere, og indre venstre Jakobsen scoret seiersmålet kort før pause (fornavn ikke gitt).
 confidence: confirmed
 conflicts:
   - field: home.score

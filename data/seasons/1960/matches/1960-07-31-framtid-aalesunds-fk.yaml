@@ -15,7 +15,13 @@ away:
   score: 2
   halfTimeScore: 2
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Sverre Strømsheim
+  - type: own_goal
+    team: away
+    note: Framtid satte ballen i eget nett i 1. omgang.
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/7c785d6e5f365d403f616f28ebef115a?page=1
@@ -34,6 +40,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 1.8.1960 s. 2 og s. 6. Referatet sier at kampen mellom Framtid og Ålesund ble spilt i Surnadal «i går», søndag 31. juli, at Ålesund vant 2–0 og at begge målene kom i første omgang. Resultatspalten på s. 6 fører Framtid–Ålesund 0–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52d39258b74640057f8f42c834da2561?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1.8.1960 s. 3 («… men berget seg på bedre teknikk») 11. desember 2026. Tidlig i kampen scoret Sverre Strømsheim 1–0 etter tverrsoverspill, og «nr. 2 satte vertene i eget nett», begge i 1. omgang.
 confidence: confirmed
 conflicts: []
 tags: []
