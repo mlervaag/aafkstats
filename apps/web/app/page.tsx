@@ -4,6 +4,9 @@ import { TYPE_WORDS } from "@/components/Coverage";
 import { CoverageNote } from "@/components/CoverageNote";
 import { MatchList } from "@/components/MatchList";
 import { NextMatch } from "@/components/NextMatch";
+import { OnThisDay } from "@/components/OnThisDay";
+import { nowInOslo } from "@/lib/date";
+import { getOnThisDay } from "@aafkstats/query";
 import { loadCoverage, loadNextMatch, loadOverview } from "@/lib/archive";
 import type { Metadata } from "next";
 
@@ -40,7 +43,13 @@ export const metadata: Metadata = {
  * lover mindre enn arkivet inneholder neste gang en ny type kommer inn.
  */
 function coveredCompetitions(): string {
-  const types = [...new Set(loadCoverage().byCompetition.map((row) => row.type))]
+  // Rekkefølgen følger TYPE_WORDS (serie, cup, europacup, treningskamper), ikke
+  // hvilken konkurranse som har flest kamper. Ellers ble det «serie,
+  // treningskamper, cup og europacup».
+  const present = new Set(loadCoverage().byCompetition.map((row) => row.type));
+  const order = Object.keys(TYPE_WORDS);
+  const types = [...present]
+    .sort((a, b) => (order.indexOf(a) + 1 || order.length + 1) - (order.indexOf(b) + 1 || order.length + 1))
     .map((type) => TYPE_WORDS[type] ?? type);
   if (types.length === 0) return "ingenting ennå";
   if (types.length === 1) return types[0]!;
@@ -64,6 +73,9 @@ const count = (value: number) => value.toLocaleString("nb-NO");
 export default function Home() {
   const { recent, totals } = loadOverview();
   const next = loadNextMatch();
+  // Siden bygges på nytt hver time, så «i dag» er aldri mer enn en time gammel.
+  const today = nowInOslo().date;
+  const onThisDay = getOnThisDay(today);
   return (
     <>
       <section className="hero">
@@ -128,6 +140,8 @@ export default function Home() {
           <a href="/bidra"><strong>Bidra</strong><span>Del minner, rett feil og tips oss om kilder</span></a>
         </aside>
       </section>
+
+      {onThisDay && <OnThisDay day={onThisDay} today={today} />}
 
       <section className="public-access content-section" aria-labelledby="public-access-title">
         <div className="section-heading">

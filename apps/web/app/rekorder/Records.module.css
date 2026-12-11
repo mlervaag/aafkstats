@@ -1,0 +1,132 @@
+/* Omfanget er en del av rekorden, ikke en fotnote. Det står rett under
+   overskriften og skal kunne skannes like raskt som tallet. */
+.scope {
+  margin: -0.4rem 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.scopeLabel {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.1rem 0.5rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.1rem 1.2rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.card h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+.wide { grid-column: 1 / -1; }
+
+.ranking {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ranking li { border-top: 1px solid var(--border); }
+.ranking li:first-child { border-top: 0; }
+.ranking > li > a,
+.row {
+  display: grid;
+  grid-template-columns: 3.6rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  color: var(--text);
+}
+.ranking > li > a { text-decoration: none; }
+.ranking > li > a:hover .what { color: var(--accent); }
+
+.value {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.what { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+.meta {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.cardNote {
+  margin: 0.6rem 0 0;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.streaks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+}
+.streak {
+  padding: 1.1rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.big {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1;
+}
+.streakLabel {
+  margin: 0.35rem 0 0.6rem;
+  font-weight: 600;
+}
+.streak .meta { margin: 0; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.92rem;
+}
+.table th,
+.table td {
+  padding: 0.5rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+.table thead th {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.table th[scope="row"] { font-weight: 500; }
+.table :global(.num) { text-align: right; width: 4rem; }
+.table tbody tr:last-child th,
+.table tbody tr:last-child td { border-bottom: 0; }
+
+.footnote {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}

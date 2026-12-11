@@ -28,6 +28,8 @@ import { pageMetadata, seasonDescription, seasonTitle } from "@/lib/metadata";
 import { SeasonSources } from "@/components/SeasonSources";
 import { HistoricalObservations } from "@/components/HistoricalObservations";
 import { UnlinkedResults } from "@/components/UnlinkedResults";
+import { MatchFlow } from "@/components/MatchFlow";
+import { getSeasonMatchFlow } from "@aafkstats/query";
 import { getSeasonObservations, getSeasonSources } from "@/lib/historical-observations";
 import { getSourceTitles } from "@/lib/people";
 
@@ -183,6 +185,19 @@ export default async function SeasonPage({ params }: Props) {
         );
       })()}
 
+      {(() => {
+        // Kampforløpet vises bare når det meste av sesongen har kjent
+        // målrekkefølge. Ellers ville noen få kamper stått for et helt år.
+        const flow = getSeasonMatchFlow(year);
+        if (flow.analysed < 8 || flow.analysed < flow.played * 0.6) return null;
+        return (
+          <section className="content-section" aria-labelledby="kampforlop">
+            <h2 id="kampforlop">Kampforløp {year}</h2>
+            <MatchFlow flow={flow} />
+          </section>
+        );
+      })()}
+
       {lead ? (
         <section className="content-section season-help">
           <p className="eyebrow">Gjør arkivet bedre</p>
@@ -201,7 +216,13 @@ export default async function SeasonPage({ params }: Props) {
         validOpponentIds={loadOpponentIds()}
       />
 
-      <SquadList players={squad} transfers={transfers} season={year} />
+      <SquadList
+        players={squad}
+        transfers={transfers}
+        season={year}
+        playedMatches={gaps.played}
+        lineupMatches={gaps.played - (gaps.gaps.find((gap) => gap.field === "lineups")?.matches ?? 0)}
+      />
 
       <Contributions contributions={contributions} />
 

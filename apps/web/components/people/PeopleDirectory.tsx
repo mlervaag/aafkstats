@@ -70,7 +70,7 @@ const PAGE = 60;
  * hva som mangler.
  */
 function summary(person: PersonSummary): string {
-  if (person.appearances > 0) return `${person.appearances} registrerte kamptropper · ${person.starts} starter`;
+  if (person.appearances > 0) return `${person.appearances} ${person.appearances === 1 ? "registrert kamptropp" : "registrerte kamptropper"} · ${person.starts} ${person.starts === 1 ? "start" : "starter"}`;
   if (person.role_count > 0) return `${person.role_count} ${person.role_count === 1 ? "kildeført rolle" : "kildeførte roller"}`;
   return "Registrert i stallen, uten kamper i arkivet";
 }
