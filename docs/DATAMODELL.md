@@ -492,6 +492,12 @@ treningskamper samme år ligger i samme mappe, men er ikke dekket av `finalPosit
 `teamsInLeague`. `seasons`-viewet i databasen utleder derfor konkurransene fra kampene og
 låner sesongmeta bare til den raden den faktisk gjelder.
 
+`promoted` og `relegated` kontrolleres mot nivået AaFK spilte på året etter
+(`packages/schema/src/division-moves.ts`). Spilte AaFK høyere eller lavere neste år, må
+sesongen være merket, og en sesong kan ikke være merket med opprykk uten at nivået endret
+seg. Nivået for et år er nivået til serien `competitionId` peker på, eller den høyeste
+serien AaFK spilte seriekamper i når fila peker på cupen.
+
 ### Når er en sesong komplett?
 
 `seasons.coverage` svarer per konkurranse, og bare serien får et svar: cup og
