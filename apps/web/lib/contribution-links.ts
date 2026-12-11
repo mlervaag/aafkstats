@@ -109,3 +109,12 @@ export function contributionIssueUrl<T extends ContributionTemplate>(
 export function pageReference(label: string, path: string): string {
   return `${label} — ${path}`;
 }
+
+/**
+ * Innboksen for bidrag (`aafkstats-inbox`) er privat, fordi innsendinger kan ha
+ * navn og kontaktopplysninger. En lenke dit gir en besøkende bare en 404, så den
+ * vises ikke. Lenker til selve arkivrepoet er offentlige og står.
+ */
+export function isPublicGithubUrl(url: string): boolean {
+  return !url.includes("github.com/mlervaag/aafkstats-inbox");
+}

@@ -22,8 +22,10 @@ export function MatchNewspaperArticles({ articles }: { articles: NewspaperReport
         <p>Fra avisarkivet</p>
         <h2 id="avisartikler-tittel">{heading(articles)}</h2>
         <span>
-          Faksimilen åpnes hos Nasjonalbiblioteket. Artikkelen er knyttet til
-          kampen etter kildekontroll.
+          {/* Sto som «etter kildekontroll», mens kildeteksten lenger ned for de
+              fleste kampene sier at faksimilen ikke er kontrollert. */}
+          Faksimilen åpnes hos Nasjonalbiblioteket. Avissiden er koblet til kampen
+          på dato og lagnavn.
         </span>
       </div>
       <ol className={styles.list}>

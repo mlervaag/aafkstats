@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { publicSourceNote } from "@/lib/source-note";
 import { all, one, open } from "@aafkstats/db";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -555,7 +556,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                     <li key={`source-${source.sourceId}-${i}`}>
                       <Link href={`/kilder/${source.sourceId}`}>{sourceInfos.get(source.sourceId) || source.sourceId}</Link>
                       {source.page && <span className="muted"> · Side {source.page}</span>}
-                      {source.note && <span className="muted"> · {source.note}</span>}
+                      {source.note && <span className="muted"> · {publicSourceNote(source.note)}</span>}
                     </li>
                   ))}
                 </ul>
@@ -570,7 +571,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                     <li key={`provider-${p.providerId}-${i}`}>
                       {p.url ? <a href={p.url} rel="noreferrer">{providerInfos.get(p.providerId) || p.providerId}</a> : (providerInfos.get(p.providerId) || p.providerId)}
                       {p.retrievedAt ? ` · hentet ${formatDate(p.retrievedAt)}` : ""}
-                      <span className="muted"> · {p.fields.length} dokumenterte felt</span>
+                      <span className="muted"> · {p.fields.length} {p.fields.length === 1 ? "dokumentert felt" : "dokumenterte felt"}</span>
                     </li>
                   ))}
                 </ul>

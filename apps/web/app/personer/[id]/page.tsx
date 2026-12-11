@@ -170,7 +170,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <div className={styles.detailMeta}>
             {person.position ? <span>{POSITION_LABELS[person.position] ?? person.position}</span> : null}
             {person.nationality ? <span>{person.nationality}</span> : null}
-            {person.first_season ? <span>Kamper {person.first_season}–{person.last_season}</span> : null}
+            {person.first_season ? <span>Kamper {person.last_season && person.last_season !== person.first_season ? `${person.first_season}–${person.last_season}` : person.first_season}</span> : null}
             {person.first_role_year ? <span>Roller {person.first_role_year}–{person.last_role_year}</span> : null}
           </div>
         </div>
@@ -539,7 +539,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
           <p className="eyebrow">Spiller i AaFK-arkivet</p>
           <h1>{player.name}</h1>
           <div className={styles.detailMeta}>
-            <span>Kamper {player.firstSeason}–{player.lastSeason}</span>
+            <span>Kamper {player.lastSeason !== player.firstSeason ? `${player.firstSeason}–${player.lastSeason}` : player.firstSeason}</span>
             {player.goals > 0 ? <span>{player.goals} mål</span> : null}
           </div>
         </div>

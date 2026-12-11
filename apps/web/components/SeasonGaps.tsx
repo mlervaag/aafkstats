@@ -14,7 +14,9 @@ export const FIELD_NAMES: Record<string, string> = {
   attendance: "tilskuertall",
   lineups: "lagoppstilling",
   events: "mål og kort",
-  report: "kampreferat",
+  // `report` (kampreferat) står bevisst ikke her. Nesten ingen kamper har referat,
+  // så «Ingen av de 30 kampene har kampreferat» sto på hver eneste sesongside og
+  // skjulte hullene som faktisk kan fylles.
   referee: "dommer",
   venue: "stadion",
 };
