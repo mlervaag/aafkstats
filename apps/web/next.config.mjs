@@ -117,7 +117,17 @@ export default {
   // Arbeidspakkene distribueres som TypeScript-kilde, ikke ferdigbygget.
   transpilePackages: ["@aafkstats/db", "@aafkstats/query", "@aafkstats/schema"],
 
-  webpack(config, { isServer }) {
+  webpack(config, { isServer, dev }) {
+    // Ingen vedvarende webpack-cache i produksjonsbygg. Vercel tar med
+    // .next/cache fra forrige bygg, ofte fra en annen gren, og webpack
+    // gjenbruker da moduler som ikke stemmer med koden som bygges nå. Det ga
+    // «TypeError: T is not a function» under prerendering av kamp- og
+    // kildesider, og bygget feilet. Gjenskapt lokalt ved å bygge to commits
+    // etter hverandre uten å slette .next; uten webpack-cachen bygger begge.
+    // Cachen sparte rundt 8 sekunder kompilering, og var 250 MB å laste opp og
+    // ned i hvert bygg. Utviklingsserveren beholder den.
+    if (!dev) config.cache = false;
+
     if (isServer) {
       // `node:sqlite` er eksperimentell i Node 22 og står ikke i Nodes
       // `builtinModules`. Webpack kjenner den derfor ikke igjen som innebygd og

@@ -59,6 +59,44 @@ export function coachSeasons<T extends { date: string; season: number; league: n
 const schemaSql = () =>
   readFileSync(resolve(fileURLToPath(new URL(".", import.meta.url)), "schema.sql"), "utf8");
 
+/**
+ * Viewene som lagres ferdig utregnet, med indeksene oppslagene trenger.
+ *
+ * Arkivfilen skrives én gang i byggesteget og leses bare etterpå, så et view
+ * regnes ut på nytt hver gang noen spør, uten at svaret noen gang endrer seg.
+ * For de fleste viewene koster det ingenting. Disse tre er unntakene:
+ *
+ * - `squad` grupperer alle oppstillingene og teller mål ved å pakke ut
+ *   hendelsene i hver kamp i sesongen. Et oppslag på én person som joiner mot
+ *   viewet, regner ut hele stallen for alle år (rundt 250 ms), og personsiden
+ *   gjorde det tre ganger per side. Det var hovedgrunnen til at byggetiden gikk
+ *   fra 3 til 10 minutter i desember 2026.
+ * - `match_events` pakker ut JSON-hendelsene i alle kampene.
+ * - `goalscorers` gjør det samme og grupperer i tillegg.
+ *
+ * Definisjonen i schema.sql er fortsatt sannheten: tabellen lages fra viewet,
+ * med samme navn, kolonner og radrekkefølge, og viewet fjernes først etterpå.
+ * For den som leser datasettet (sidene, API-et og chatten) er forskjellen
+ * bare at spørringene går fortere. Ingen andre view bygger på disse, ellers
+ * hadde det ikke gått an å bytte dem ut.
+ */
+export const MATERIALIZED_VIEWS: Record<string, string[]> = {
+  squad: ["person_id, season", "season", "person_key"],
+  match_events: ["match_id, event_index", "person_id", "season"],
+  goalscorers: ["person_id", "season"],
+};
+
+function materializeViews(db: ReturnType<typeof openForBuild>): void {
+  for (const [name, indexes] of Object.entries(MATERIALIZED_VIEWS)) {
+    db.exec(`CREATE TABLE "${name}__materialized" AS SELECT * FROM "${name}"`);
+    db.exec(`DROP VIEW "${name}"`);
+    db.exec(`ALTER TABLE "${name}__materialized" RENAME TO "${name}"`);
+    indexes.forEach((columns, i) => {
+      db.exec(`CREATE INDEX "${name}_idx_${i}" ON "${name}" (${columns})`);
+    });
+  }
+}
+
 export interface BuildResult {
   path: string;
   matches: number;
@@ -639,6 +677,8 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     db.close();
     throw err;
   }
+
+  materializeViews(db);
 
   // Pakk filen tett og bygg statistikk, så spørreplanleggeren tar gode valg.
   db.exec("ANALYZE");

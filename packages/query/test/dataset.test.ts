@@ -2,7 +2,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import { loadValidateAndBuild } from "@aafkstats/db/build";
+import { MATERIALIZED_VIEWS, loadValidateAndBuild } from "@aafkstats/db/build";
 import { runSafeSql } from "@aafkstats/db/sql";
 import { readCoverage } from "../src/coverage.js";
 import type { DatasetCoverage } from "../src/coverage.js";
@@ -69,9 +69,15 @@ describe("dokumentasjonen mot faktisk database", () => {
     const { createRequire } = await import("node:module");
     const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite");
     const db = new DatabaseSync(dbPath, { readOnly: true });
+    // Noen view lagres ferdig utregnet som tabeller i byggesteget (se
+    // MATERIALIZED_VIEWS). For leseren er de fortsatt view, og skal dokumenteres.
+    const materialized = Object.keys(MATERIALIZED_VIEWS);
     const rows = db.prepare(
-      `SELECT name FROM sqlite_master WHERE type = 'view' AND name NOT LIKE 'core!_%' ESCAPE '!' ORDER BY name`,
-    ).all() as { name: string }[];
+      `SELECT name FROM sqlite_master
+        WHERE (type = 'view' OR (type = 'table' AND name IN (SELECT value FROM json_each(?))))
+          AND name NOT LIKE 'core!_%' ESCAPE '!' ORDER BY name`,
+    ).all(JSON.stringify(materialized)) as { name: string }[];
+    expect(rows.map((row) => row.name)).toEqual(expect.arrayContaining(materialized));
     db.close();
 
     const documented = new Set(views.map((view) => view.name));
