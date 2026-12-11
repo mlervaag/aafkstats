@@ -74,10 +74,10 @@ sender et konkret nytt spørsmål med høyst tre tidligere runder, mens Nei avsl
 Verktøyene og systemprompten kommer fra [`@aafkstats/query`](../../packages/query/README.md);
 grensene rundt SQL-en fra [`@aafkstats/db`](../../packages/db/README.md#guardrailen).
 
-**`/api/contributions`** tar bare imot minner og observasjoner fra kamp-, sesong- og personsidene.
-De kan sendes uten konto og blir saker i en separat GitHub-innboks. Datafeil, manglende
-kamper, kampdetaljer og kildetips går ikke gjennom denne ruten; brukergrensesnittet sender
-dem til hver sin issue-mal i hovedrepoet, der riktig kontekst og kontrollspørsmål følger med.
+**`/api/contributions`** tar imot minner, rettelser og manglende opplysninger fra kamp-,
+sesong- og personsidene, og spørsmålene sidene stiller ved et hull (målscorer, trenerbytte,
+stadion). De sendes uten konto og blir saker i en separat GitHub-innboks, merket etter type.
+Issue-malene i hovedrepoet står igjen som alternativ for den som har GitHub-konto.
 
 ### Hvem som svarer
 

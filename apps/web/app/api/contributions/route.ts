@@ -45,24 +45,56 @@ const pageUrl = z
   .regex(/^\/(?!\/)[A-Za-z0-9/_.~%-]*$/, "Ugyldig side.")
   .optional();
 
-/** Kildelenke fra bidragsyteren. Skal være http(s) eller ingenting. */
-const sourceUrl = z
-  .string()
-  .max(300)
-  .refine(
-    (value) => value.trim() === "" || /^https?:\/\/\S+$/i.test(value.trim()),
-    "Kilden må være en http- eller https-lenke.",
-  )
-  .optional();
+/**
+ * Hvor bidragsyteren vet det fra.
+ *
+ * Feltet ville bare ha en lenke, men de fleste kildene til et arkiv som dette
+ * har ingen: «Sunnmørsposten 12.5.1998», et kampprogram, «jeg var der». En
+ * rettelse uten kilde er verdt mindre enn en med, og et felt som avviste den
+ * vanligste formen fikk folk til å la det stå tomt. Teksten siteres som alt
+ * annet fra en besøkende, så den kan ikke bli en lenke eller en overskrift i
+ * saken. Det er vurderingen som avgjør om den holder.
+ */
+const sourceText = z.string().max(300).optional();
+
+/**
+ * Hva slags bidrag det er.
+ *
+ * Skjemaet tok bare imot minner, og rettelser gikk til GitHub-maler som krevde
+ * konto. Ingen utenfor prosjektet brukte dem, mens minneskjemaet fikk inn
+ * faktanotater som «Eirik hoseth scora». Nå sier avsenderen selv hva det er,
+ * og saken får en etikett innboksrutinen fordeler etter.
+ */
+const KINDS = ["memory", "correction", "missing"] as const;
+type Kind = typeof KINDS[number];
+
+const KIND_LABEL: Record<Kind, { title: string; label: string }> = {
+  memory: { title: "Observasjon", label: "minne" },
+  correction: { title: "Rettelse", label: "rettelse" },
+  missing: { title: "Manglende opplysning", label: "mangler" },
+};
+
+/**
+ * Spørsmålet siden stilte, når bidraget kom fra en knapp ved et konkret hull
+ * («Hvem scoret målet i 34. minutt?»). Settes av vår egen klient, men kommer
+ * fra nettleseren og behandles derfor som fritekst.
+ */
+const prompt = z.string().max(300).optional();
 
 const contributionSchema = z.object({
-  scope: z.enum(["match", "season", "person"]),
+  // `archive` er arkivet som helhet, for spørsmål som ikke hører til én side,
+  // som målscorerne /rekorder mangler.
+  scope: z.enum(["match", "season", "person", "archive"]),
   targetId,
   pageUrl,
+  kind: z.enum(KINDS).default("memory"),
+  prompt,
   text: z.string().min(1, "Tekstfeltet kan ikke være tomt.").max(2000, "Teksten er for lang."),
-  source: sourceUrl,
+  source: sourceText,
   contributor: z.string().max(100).optional(),
-}).strict();
+}).strict().refine((value) => value.scope !== "archive" || value.targetId === "arkivet", {
+  path: ["targetId"],
+});
 
 export const runtime = "nodejs";
 
@@ -104,7 +136,7 @@ function oneLine(raw: string, max = 100): string {
  */
 const REJECTION: Record<string, string> = {
   text: "Teksten mangler, eller den er lengre enn 2000 tegn.",
-  source: "Kilden må være en lenke som starter med http:// eller https://.",
+  source: "Kildefeltet er for langt.",
   contributor: "Navnefeltet er for langt.",
 };
 
@@ -164,24 +196,29 @@ async function handlePost(req: Request) {
       return NextResponse.json({ error: "Systemfeil: Kunne ikke koble til innboks." }, { status: 500 });
     }
 
-    const scopeLabel = { match: "Kamp", season: "Sesong", person: "Person" }[data.scope];
-    const title = `Observasjon: ${scopeLabel} ${data.targetId}`;
+    const scopeLabel = { match: "Kamp", season: "Sesong", person: "Person", archive: "Arkivet" }[data.scope];
+    const kind = KIND_LABEL[data.kind];
+    const title = data.scope === "archive"
+      ? `${kind.title}: arkivet`
+      : `${kind.title}: ${scopeLabel} ${data.targetId}`;
+    const question = data.prompt?.trim() ? oneLine(data.prompt, 300) : "";
 
     const contributor = data.contributor?.trim() ? oneLine(data.contributor) : "Anonym";
     const source = data.source?.trim() ? oneLine(data.source, 300) : "";
 
     const issueBody = [
-      "**Type:** Observasjon",
+      `**Type:** ${kind.title}`,
       `**Kontekst:** ${scopeLabel} \`${data.targetId}\``,
       `**Side:** ${data.pageUrl ? `\`${data.pageUrl}\`` : "Ukjent"}`,
       "",
+      ...(question ? ["### Spørsmålet på siden", quote(question), ""] : []),
       "### Innsendt av",
       quote(contributor),
       "",
       "### Innspill",
       quote(data.text),
       "",
-      "### Kilde/Lenke",
+      "### Kilde",
       source ? quote(source) : "> Ikke oppgitt",
       "",
       "---",
@@ -199,7 +236,11 @@ async function handlePost(req: Request) {
       body: JSON.stringify({
         title,
         body: issueBody,
-        labels: ["bidrag", "observation", data.scope],
+        // `bidrag` og `observation` står for minner som før, så innboksrutinen
+        // finner dem der den alltid har lett.
+        labels: data.kind === "memory"
+          ? ["bidrag", "observation", data.scope]
+          : ["bidrag", kind.label, data.scope],
       }),
     });
 

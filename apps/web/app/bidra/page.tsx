@@ -7,6 +7,7 @@ import { contributionPrompts } from "@/lib/prompts";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { loadVerificationCases } from "@/lib/verifications";
 import { ContributeVerificationCard } from "@/components/verifications/ContributeVerificationCard";
+import { ContributionButton } from "@/components/ContributionButton";
 
 export const metadata: Metadata = pageMetadata(
   "Bidra",
@@ -28,9 +29,9 @@ export default function ContributePage() {
         <p className="eyebrow">Åpent arkiv</p>
         <h1>Hva vil du bidra med?</h1>
         <p className="lede">
-          Velg det som passer. Du kan kontrollere en konkret sak eller dele et minne uten
-          konto. Rettelser og nye data går gjennom korte skjema på GitHub, slik at vi får
-          med alt vi trenger med én gang.
+          Du trenger ingen konto. Del et minne, rett en feil eller fyll et hull rett fra
+          kampen, sesongen eller personen det gjelder. Har du litt mer tid, kan du
+          kontrollere en konkret sak i en historisk kilde.
         </p>
       </header>
 
@@ -45,23 +46,33 @@ export default function ContributePage() {
 
       <div className="contribute-grid">
         <section className="archive-card">
-          <span className="card-kicker">Har du noe å fortelle?</span>
-          <h2>Del et minne</h2>
+          <span className="card-kicker">Uten konto</span>
+          <h2>Fortell, rett eller fyll inn</h2>
           <p>
-            Finn kampen, sesongen eller personen det gjelder, og trykk «Bidra». Skjemaet vet
-            allerede hvor du er, og du trenger ikke logge inn.
+            Finn kampen, sesongen eller personen det gjelder, og trykk «Bidra». Der velger du
+            om det er et minne, noe som er feil eller noe som mangler. Der arkivet vet at noe
+            mangler, som en målscorer eller en dato for et trenerbytte, står spørsmålet ved
+            hullet.
           </p>
           <nav className="contribution-template-links" aria-label="Finn siden du vil bidra på">
             <a href="/sesonger">Finn kamp eller sesong</a>
             <a href="/personer">Finn person</a>
+            <ContributionButton
+              scope="archive"
+              targetId="arkivet"
+              title="Arkivet"
+              kind="correction"
+              variant="inline"
+              label="Gjelder det noe annet? Skriv det her"
+            />
           </nav>
         </section>
         <section className="archive-card">
-          <span className="card-kicker">Rett sted med én gang</span>
-          <h2>Rett eller legg til data</h2>
+          <span className="card-kicker">Har du GitHub-konto?</span>
+          <h2>Bruk de fulle skjemaene</h2>
           <p>
-            Velg et ferdig skjema. Du trenger en GitHub-konto, men du slipper å kunne
-            arkivets filformat eller vite hvor rettelsen hører hjemme.
+            For større rettelser og nye data har skjemaene på GitHub egne felt for alt vi
+            trenger. De krever konto, men du slipper å kunne arkivets filformat.
           </p>
           <nav className="contribution-template-links" aria-label="GitHub-skjema for bidrag">
             <a href={contributionIssueUrl("datafeil")}>Meld en feil</a>
@@ -101,9 +112,18 @@ export default function ContributePage() {
       <section className="content-section prose-stack">
         <h2>Mangler en person?</h2>
         <p>
-          Bruk skjemaet <a href={contributionIssueUrl("manglende-person")}>Person som mangler</a>,
-          eller gå til <a href="/personer">personregisteret</a> hvis du vil rette en som
-          allerede finnes.
+          Fortell oss om personen her, uten konto:{" "}
+          <ContributionButton
+            scope="archive"
+            targetId="arkivet"
+            title="Person som mangler"
+            kind="missing"
+            variant="inline"
+            prompt="Hvilken person mangler i arkivet? Skriv navnet, hva personen gjorde i AaFK, og når."
+            label="meld en person som mangler"
+          />. Har du GitHub-konto, kan du bruke skjemaet{" "}
+          <a href={contributionIssueUrl("manglende-person")}>Person som mangler</a>. Vil du rette
+          en som allerede finnes, gå til <a href="/personer">personregisteret</a>.
         </p>
       </section>
 

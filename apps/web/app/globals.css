@@ -1853,27 +1853,56 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 /* Hjelpeteksten hører til feltet over og skal ikke se ut som en ny etikett. */
 .contribution-form .form-help { margin: 0.4rem 0 0; font-weight: 400; }
 
-.contribution-form input[type="text"], .contribution-form input[type="url"], .contribution-form textarea {
+.contribution-form input[type="text"], .contribution-form textarea {
   width: 100%; font: inherit; font-size: 0.925rem; padding: 0.6rem;
   border: 1px solid var(--border); border-radius: var(--radius);
   background: var(--bg); color: var(--text);
 }
-.contribution-form input[type="text"]:focus, .contribution-form input[type="url"]:focus, .contribution-form textarea:focus {
+.contribution-form input[type="text"]:focus, .contribution-form textarea:focus {
   outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent;
 }
 
-.contribution-explainer { margin: 0.8rem 0 0; }
-.contribution-route-links {
-  margin-top: 1rem; padding: 0.9rem 1rem;
-  border: 1px solid var(--border); border-radius: var(--radius);
-  background: var(--surface-2);
+.contribution-context { margin: 0; }
+
+/* Typevalget. Tre ord på én linje, som faner i et kartotek: valgt type er
+   understreket i aksentfargen, de andre står dempet. Radioknappene er skjult
+   visuelt, men er fortsatt det skjermlesere og tastatur bruker. */
+.contribution-kind {
+  display: flex; gap: 1.1rem; margin: 0.9rem 0 0; padding: 0; border: none;
+  border-bottom: 1px solid var(--border);
 }
-.contribution-route-links strong { display: block; font-size: 0.875rem; }
-.contribution-route-links div { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.35rem 0 0.25rem; }
-.contribution-route-links a,
+.contribution-kind label {
+  position: relative; display: block; margin: 0 0 -1px; padding: 0.55rem 0 0.5rem;
+  font-size: 0.925rem; font-weight: 600; color: var(--muted); cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+.contribution-kind label:hover { color: var(--text); }
+.contribution-kind label.is-selected { color: var(--text); border-bottom-color: var(--accent); }
+.contribution-kind input { position: absolute; opacity: 0; pointer-events: none; }
+.contribution-kind label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Spørsmålet siden stilte står som en sitert linje, i samme skrift som
+   overskriftene, så det er tydelig hva svaret gjelder. */
+.contribution-prompt { margin: 0; padding-left: 0.85rem; border-left: 2px solid var(--accent); }
+.contribution-prompt-question {
+  margin: 0 0 0.25rem; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.3;
+}
+.contribution-prompt .small { margin: 0; }
+
+.contribution-github { margin: 1rem 0 0; }
+.contribution-github a { color: inherit; text-underline-offset: 0.18em; }
+
+/* «Vet du hvem?» ved siden av et hull. En tekstknapp, ikke en knapp med ramme:
+   den står i en hendelseslinje eller en setning og skal ikke rope. */
+.contribution-ask {
+  font: inherit; font-size: 0.875em; padding: 0; margin: 0; border: none; background: none;
+  color: var(--accent); text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer;
+}
+.contribution-ask:hover { text-decoration-thickness: 2px; }
+.contribution-ask:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 .contribution-template-links a,
 .season-contribution-actions a { color: var(--accent); text-underline-offset: 0.18em; }
-.contribution-route-links a:focus-visible,
 .contribution-template-links a:focus-visible,
 .season-contribution-actions a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
@@ -1911,10 +1940,10 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
   .contribution-header { padding: 1rem; }
   .contribution-form-body { padding: 1rem 1rem 0; }
   .contribution-form input[type="text"],
-  .contribution-form input[type="url"],
   .contribution-form textarea { font-size: 1rem; }
-  .contribution-route-links div { flex-direction: column; gap: 0; }
-  .contribution-route-links a { display: flex; align-items: center; min-height: 2.75rem; }
+  /* Fingerstørrelse på typevalget. Tre korte ord får plass på 320 px. */
+  .contribution-kind { gap: 0.9rem; }
+  .contribution-kind label { min-height: 2.75rem; display: flex; align-items: center; }
   .form-actions { padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom)); }
   .action-button { width: 100%; min-height: 2.75rem; }
 }
@@ -2261,3 +2290,4 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 .share-row {
   margin-top: 0.75rem;
 }
+.match-gap { margin: 0.6rem 0 0; }

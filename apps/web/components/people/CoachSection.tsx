@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ContributionButton } from "@/components/ContributionButton";
 import type { CoachPlayer, CoachSpell, LeagueSeason, SharedSeason } from "@aafkstats/query/services/coach-matches";
 import { formatDate, formatDateShort } from "@/lib/date";
 import {
@@ -126,8 +127,7 @@ export function CoachSection({
         </div>
         <div className={styles.basisBox}>
           <h3>Kampene kan ikke fordeles ennå</h3>
-          <SharedNote shared={shared} />
-          <p className={styles.shared}>Kjenner du datoen for trenerskiftet? <Link href="/bidra">Bidra med den</Link>, så kan kampene telles.</p>
+          <SharedNote shared={shared} name={name} />
         </div>
       </section>
     );
@@ -158,7 +158,7 @@ export function CoachSection({
             <li><i className={styles.period} aria-hidden="true" /><span><b>{basis.period} fra perioden.</b> Arkivet vet hvilke år {surname} hadde jobben, men ikke hvem som sto på hver kamp. Kampene er gitt til den eneste treneren med en periode som dekker dem.</span></li>
           ) : null}
         </ul>
-        {shared.length > 0 ? <SharedNote shared={shared} /> : null}
+        {shared.length > 0 ? <SharedNote shared={shared} name={name} /> : null}
       </div>
 
       <dl className={styles.tiles}>
@@ -336,16 +336,34 @@ export function CoachSection({
   );
 }
 
-function SharedNote({ shared }: { shared: SharedSeason[] }) {
+/**
+ * Sesongene treneren delte med andre, med et spørsmål om datoen for skiftet.
+ * Spørsmålet lenket til /bidra, som ikke hadde noen vei for en trenerdato.
+ * Nå åpner det skjemaet med året og navnene allerede på plass.
+ */
+function SharedNote({ shared, name }: { shared: SharedSeason[]; name: string }) {
   return (
     <p className={styles.shared}>
-      {shared.map((s, i) => (
-        <span key={s.season}>
-          {i > 0 ? " " : ""}I {s.season} hadde også {s.others.map((o, j) => (
-            <span key={o.id}>{j > 0 ? (j === s.others.length - 1 ? " og " : ", ") : ""}<Link href={`/personer/${o.id}`}>{o.name}</Link></span>
-          ))} jobben, uten at arkivet vet når de byttet. De {s.matches} kampene står ikke på noen av dem.
-        </span>
-      ))}
+      {shared.map((s, i) => {
+        const names = [name, ...s.others.map((o) => o.name)];
+        const joined = `${names.slice(0, -1).join(", ")} og ${names.at(-1)}`;
+        return (
+          <span key={s.season}>
+            {i > 0 ? " " : ""}I {s.season} hadde også {s.others.map((o, j) => (
+              <span key={o.id}>{j > 0 ? (j === s.others.length - 1 ? " og " : ", ") : ""}<Link href={`/personer/${o.id}`}>{o.name}</Link></span>
+            ))} jobben, uten at arkivet vet når de byttet. De {s.matches} kampene står ikke på noen av dem.{" "}
+            <ContributionButton
+              scope="season"
+              targetId={String(s.season)}
+              title={`Sesongen ${s.season}`}
+              kind="missing"
+              variant="inline"
+              prompt={`Når byttet AaFK trener i ${s.season}? Arkivet har ${joined} samme år, uten dato for skiftet.`}
+              label="Vet du når?"
+            />
+          </span>
+        );
+      })}
     </p>
   );
 }

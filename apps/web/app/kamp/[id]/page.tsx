@@ -6,6 +6,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
 import { formatDate, formatDateShort } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
+import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "@/lib/match-asks";
 import { Contributions } from "@/components/Contributions";
 import { loadContributions, loadMatchIndex, loadMatchPlayerLinks } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
@@ -340,6 +341,13 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
     ? stageNames[match.stage] ?? null
     : null;
   const played = hasBeenPlayed(match.status);
+  const formTitle = `${match.home_name} mot ${match.away_name} ${formatDateShort(match.match_date)}`;
+  const aafkGoals = match.is_home ? match.home_score : match.away_score;
+  const linkedScorer = (name: string) => playerLinks.has(name);
+  const hasAafkScorers = events.some((event) => event.team === aafkSide && (event.type === "goal" || event.type === "penalty_goal"));
+  // Bare spilte kamper har hull. En kamp på terminlista mangler ikke stadion, den
+  // har bare ikke fått det ennå.
+  const factsMissing = played ? missingFacts(match) : [];
   const status = statusNote(match.status);
   const metaInput = matchMetaInput(match);
   const breadcrumbName = `${match.home_name} mot ${match.away_name}`;
@@ -438,7 +446,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
           <ContributionButton 
             scope="match" 
             targetId={match.id} 
-            title={`${match.home_name} mot ${match.away_name} ${formatDateShort(match.match_date)}`}
+            title={formTitle}
             label="Bidra om kampen"
           />
         </div>
@@ -457,6 +465,20 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
           {match.referee && <><dt>Dommer</dt><dd>{match.referee}</dd></>}
         </dl>
       )}
+      {factsMissing.length > 0 && (
+        <p className="small muted match-gap">
+          Arkivet mangler {joinNorwegian(factsMissing)} for denne kampen.{" "}
+          <ContributionButton
+            scope="match"
+            targetId={match.id}
+            title={formTitle}
+            kind="missing"
+            variant="inline"
+            prompt={`Vet du ${joinNorwegian(factsMissing.map((fact) => fact === "stadion" ? "hvor kampen ble spilt" : "når avsparket var"))}?`}
+            label="Vet du det?"
+          />
+        </p>
+      )}
 
       <MatchNewspaperArticles articles={newspaperArticles} />
 
@@ -466,6 +488,22 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
       {played && (
       <section>
         <h2>Kamphendelser</h2>
+        {/* Scoret AaFK uten at et eneste mål har en målscorer, er det hullet tusenvis
+            av eldre kamper har. Spørsmålet står der leseren ser at det mangler. */}
+        {aafkGoals !== null && aafkGoals > 0 && !hasAafkScorers && (
+          <p className="small muted match-gap">
+            Arkivet vet ikke hvem som scoret for AaFK.{" "}
+            <ContributionButton
+              scope="match"
+              targetId={match.id}
+              title={formTitle}
+              kind="missing"
+              variant="inline"
+              prompt={missingScorersPrompt(aafkGoals)}
+              label="Vet du det?"
+            />
+          </p>
+        )}
         {events.length === 0 ? <p className="muted">Ingen hendelser registrert.</p> : (
           <ol className="timeline">
             {events.map((event, index) => (
@@ -475,12 +513,13 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                   : <span className="event-time num">{event.minute}{event.stoppage ? `+${event.stoppage}` : ""}′</span>}
                 <span>
                   <strong>{eventNames[event.type] ?? event.type}</strong>{" "}
-                  {event.player
-                    ? <PlayerName name={event.player} links={event.team === aafkSide ? playerLinks : noLinks} />
-                    : "Ukjent spiller"}
+                  {isPlaceholderName(event.player)
+                    ? "Ukjent spiller"
+                    : <PlayerName name={event.player!} links={event.team === aafkSide ? playerLinks : noLinks} />}
                   {event.playerOff ? <> for <PlayerName name={event.playerOff} links={event.team === aafkSide ? playerLinks : noLinks} /></> : null}
                   {event.assist ? <span className="muted"> · <PlayerName name={event.assist} links={event.team === aafkSide ? playerLinks : noLinks} /></span> : null}
                   <span className="small muted"> · {event.team === "home" ? match.home_name : match.away_name}</span>
+                  <ScorerAsk event={event} aafkSide={aafkSide} linked={linkedScorer} matchId={match.id} title={formTitle} />
                 </span>
               </li>
             ))}
@@ -673,6 +712,32 @@ function confidenceNote(confidence: string, played: boolean): string {
   }
 }
 
+
+/** «Vet du hvem?» ved et AaFK-mål uten fullt, kjent navn. */
+function ScorerAsk({ event, aafkSide, linked, matchId, title }: {
+  event: EventRow;
+  aafkSide: "home" | "away";
+  linked: (name: string) => boolean;
+  matchId: string;
+  title: string;
+}) {
+  const gap = scorerGap(event, aafkSide, linked);
+  if (!gap) return null;
+  return (
+    <>
+      {" "}
+      <ContributionButton
+        scope="match"
+        targetId={matchId}
+        title={title}
+        kind="missing"
+        variant="inline"
+        prompt={scorerPrompt(event, gap)}
+        label={gap === "unknown" ? "Vet du hvem?" : "Hvem er dette?"}
+      />
+    </>
+  );
+}
 
 function PlayerName({ name, links }: { name: string; links: Map<string, string> }) {
   const url = links.get(name);

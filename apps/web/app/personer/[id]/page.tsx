@@ -13,7 +13,7 @@ import { loadContributions } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd, personJsonLd } from "@/lib/jsonld";
 import { pageMetadata, personTitle } from "@/lib/metadata";
-import { contributionIssueUrl, pageReference } from "@/lib/contribution-links";
+import { contributionIssueUrl } from "@/lib/contribution-links";
 import { ContributionButton } from "@/components/ContributionButton";
 import { Contributions } from "@/components/Contributions";
 import { SourceChips, collapseSources, pageList } from "@/components/SourceChips";
@@ -461,8 +461,16 @@ function Conflicts({ conflicts, titles, personName, personId }: {
     <section className={`${styles.section} ${styles.conflicts}`}>
       <h2>Kildene er uenige</h2>
       <p className="small muted">
-        Arkivet velger ikke mellom dem. Vet du hvilken som stemmer, kan du{" "}
-        <a href={contributionIssueUrl("datafeil", personName, { sted: pageReference(personName, `/personer/${personId}`) })}>sende inn en rettelse med kilde</a>.
+        Arkivet velger ikke mellom dem. Vet du hvilken som stemmer,{" "}
+        <ContributionButton
+          scope="person"
+          targetId={personId}
+          title={personName}
+          kind="correction"
+          variant="inline"
+          prompt={`Kildene er uenige om vervene til ${personName}. Hvilken stemmer, og hvor vet du det fra?`}
+          label="si fra"
+        />.
       </p>
       <ul className={styles.conflictList}>
         {conflicts.map((conflict) => {
@@ -640,18 +648,24 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
             </p>
           )}
           <p>
-            <a
-              className="button-link"
-              href={contributionIssueUrl("manglende-person", player.name, {
-                navn: player.name,
-                tilknytning: "Spiller",
-                ...(nameForms.length > 1
-                  ? { rolle: `Kildene skriver navnet på ${nameForms.length} måter: ${nameForms.join(", ")}.` }
-                  : {}),
-              })}
-            >
-              Legg til en personfil
-            </a>
+            <ContributionButton
+              scope="person"
+              targetId={player.id}
+              title={player.name}
+              kind="missing"
+              prompt={`Vet du mer om ${player.name}? Fullt navn, fødselsår, posisjon eller hva hen gjorde i AaFK.`}
+              label="Fortell om spilleren"
+            />
+          </p>
+          <p className="small muted">
+            Har du GitHub-konto, kan du også{" "}
+            <a href={contributionIssueUrl("manglende-person", player.name, {
+              navn: player.name,
+              tilknytning: "Spiller",
+              ...(nameForms.length > 1
+                ? { rolle: `Kildene skriver navnet på ${nameForms.length} måter: ${nameForms.join(", ")}.` }
+                : {}),
+            })}>legge til en personfil der</a>.
           </p>
         </section>
       </div>

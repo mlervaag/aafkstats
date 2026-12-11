@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { ContributionDialog, ContributionScope } from "./ContributionDialog";
+import { ContributionDialog, type ContributionKind, type ContributionScope } from "./ContributionDialog";
 import { trackEvent } from "@/lib/analytics";
 
 interface Props {
@@ -9,6 +9,15 @@ interface Props {
   targetId: string;
   title: string;
   label?: string;
+  /** Typen skjemaet åpner med. */
+  kind?: ContributionKind;
+  /** Spørsmålet siden stiller, der hullet vises. */
+  prompt?: string;
+  /**
+   * `inline` er en tekstknapp i løpende tekst eller ved siden av et hull, som
+   * «Vet du hvem?» ved et mål uten målscorer. Standard er den vanlige knappen.
+   */
+  variant?: "button" | "inline";
 }
 
 /** Etiketten når kallstedet ikke oppgir en. Sto som «Bidra om kampen» for alle tre. */
@@ -16,9 +25,10 @@ const DEFAULT_LABEL: Record<ContributionScope, string> = {
   match: "Bidra om kampen",
   season: "Bidra om sesongen",
   person: "Bidra om personen",
+  archive: "Bidra til arkivet",
 };
 
-export function ContributionButton({ scope, targetId, title, label }: Props) {
+export function ContributionButton({ scope, targetId, title, label, kind = "memory", prompt, variant = "button" }: Props) {
   const [isOpen, setIsOpen] = useState(false);
   const triggerRef = useRef<HTMLButtonElement>(null);
 
@@ -29,12 +39,12 @@ export function ContributionButton({ scope, targetId, title, label }: Props) {
 
   return (
     <>
-      <button 
+      <button
         ref={triggerRef}
-        type="button" 
-        className="contribution-trigger"
+        type="button"
+        className={variant === "inline" ? "contribution-ask" : "contribution-trigger"}
         onClick={() => {
-          trackEvent("contribution-opened", { scope });
+          trackEvent("contribution-opened", { scope, kind, has_prompt: Boolean(prompt) });
           setIsOpen(true);
         }}
       >
@@ -48,6 +58,8 @@ export function ContributionButton({ scope, targetId, title, label }: Props) {
           scope={scope}
           targetId={targetId}
           title={title}
+          kind={kind}
+          prompt={prompt}
         />
       )}
     </>
