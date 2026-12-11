@@ -4,7 +4,19 @@ import { tierName } from "@/lib/tier";
 import styles from "./SeasonJourney.module.css";
 
 const count = (n: number) => n.toLocaleString("nb-NO");
-const ENDED: Record<Spell["ended"], string> = { promoted: "Opprykk", relegated: "Nedrykk", ongoing: "Pågår" };
+const ENDED: Record<Spell["ended"], string> = { promoted: "↑ opp", relegated: "↓ ned", ongoing: "pågår" };
+const ENDED_LABEL: Record<Spell["ended"], string> = { promoted: "Endte med opprykk", relegated: "Endte med nedrykk", ongoing: "Pågår" };
+
+/** Tre små ruter, der nivået perioden var på, er fylt. Nedover lista blir de til en trapp. */
+function TierSteps({ tier, maxTier }: { tier: number; maxTier: number }) {
+  return (
+    <span className={styles.steps} aria-label={tierName(tier)} role="img">
+      {Array.from({ length: maxTier }, (_, i) => (
+        <span key={i} className={i + 1 === tier ? styles.stepOn : styles.stepOff} />
+      ))}
+    </span>
+  );
+}
 
 function years(spell: Spell) {
   return spell.from === spell.to ? `${spell.from}` : `${spell.from}–${spell.to}`;
@@ -68,25 +80,43 @@ export function SeasonJourney({ journey }: { journey: Journey }) {
         skiftet nivå {moves} ganger.
       </p>
 
-      <SeasonJourneyChart seasons={seasons} maxTier={journey.maxTier} />
+      <SeasonJourneyChart seasons={seasons} spells={spells} maxTier={journey.maxTier} />
 
       <h3 className="subsection-heading">Periodene</h3>
-      <ol className={styles.spells}>
-        {[...spells].reverse().map((spell) => (
-          <li key={spell.from} className={styles[`tier${Math.min(spell.tier, 3)}`]}>
-            <a href={`/sesong/${spell.from}`} className={styles.spell}>
-              <span className={styles.spellYears}>{years(spell)}</span>
-              <span className={styles.spellBody}>
-                <strong>{spell.competitions.join(" / ")}</strong>
-                <span className={styles.spellMeta}>
-                  {tierName(spell.tier)} · {spell.seasons} {spell.seasons === 1 ? "sesong" : "sesonger"} · best {spell.bestPosition}. plass
-                </span>
-              </span>
-              <span className={`${styles.ended} ${styles[spell.ended]}`}>{ENDED[spell.ended]}</span>
-            </a>
-          </li>
-        ))}
-      </ol>
+      <div className="table-scroll">
+        <table className={styles.register}>
+          <thead>
+            <tr>
+              <th scope="col">År</th>
+              <th scope="col"><span className="sr-only">Nivå</span></th>
+              <th scope="col">Serie</th>
+              <th scope="col" className={styles.num}><span className={styles.long}>Sesonger</span><span className={styles.short} aria-hidden="true">Ses.</span></th>
+              <th scope="col" className={`${styles.num} ${styles.optional}`}>Best</th>
+              <th scope="col" className={styles.endCol}>Slutt</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[...spells].reverse().map((spell) => (
+              <tr key={spell.from}>
+                <th scope="row" className={styles.years}>
+                  <a href={`/sesong/${spell.from}`}>{years(spell)}</a>
+                </th>
+                <td className={styles.stepsCell}><TierSteps tier={spell.tier} maxTier={journey.maxTier} /></td>
+                <td className={styles.league}>
+                  {spell.competitions.join(" / ")}
+                  <span className={styles.tierNote}>{tierName(spell.tier)}</span>
+                </td>
+                <td className={styles.num}>{spell.seasons}</td>
+                <td className={`${styles.num} ${styles.optional}`}>{spell.bestPosition}.</td>
+                <td className={`${styles.endCol} ${styles[spell.ended]}`}>
+                  <span aria-hidden="true">{ENDED[spell.ended]}</span>
+                  <span className="sr-only">{ENDED_LABEL[spell.ended]}</span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       <h3 className="subsection-heading">Nivå for nivå</h3>
       <p className={styles.scope}>
