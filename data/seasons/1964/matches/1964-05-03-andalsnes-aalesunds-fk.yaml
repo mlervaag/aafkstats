@@ -15,7 +15,19 @@ away:
   score: 4
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Arthur Kornberg
+  - type: goal
+    team: away
+    player: Oddmund Pedersen
+  - type: goal
+    team: away
+    player: Oddmund Pedersen
+  - type: goal
+    team: away
+    player: Arne Finsnes
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/980fc7b9eda339c3b0b480c511e0b5c4?page=9
@@ -32,6 +44,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 4.5.1964 s. 10 av en assistent 8. desember 2026. Referatet sier at Ålesund tok de to første poengene i 3. divisjonskampen mot ÅIF «på Åndalsnes i går», søndag 3. mai, med 4–0 over hjemmelaget i ÅIFs debut i 3. divisjon. Avisa anslår «ca. 1000 til 1500» tilskuere. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f3cafd2eeb9e209918b3309bc1eb1286?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 4.5.1964 s. 3 («Tappert ÅIF slapp med 0–4 mot ÅFK») 11. desember 2026. Midt i første omgang laget ÅFK tre mål på et kvarter: Kornberg brente inn nr. 1, og Oddmund Pedersen fulgte opp med to, det siste i krysset etter innlegg fra Bugge Aarøe. Finsnes satte inn 4–0 etter veggspill i andre omgang. Kornbergs fornavn er tatt fra arkivets øvrige ÅFK-kamper våren 1964."
 confidence: confirmed
 conflicts: []
 tags: []

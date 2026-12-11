@@ -16,7 +16,24 @@ away:
   halfTimeScore: 0
 neutralVenue: false
 venueId: aksla-stadion
-events: []
+events:
+  - type: goal
+    team: home
+    player: Oddmund Pedersen
+  - minute: 12
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Gunnar Stakkeng
+  - type: penalty_goal
+    team: away
+    player: Røed
+  - minute: 79
+    type: goal
+    team: away
+    player: Nålsund
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/60345927af9d2f41cbc5cffe7f1ec6c3?page=6
@@ -36,6 +53,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 7.9.1964 s. 7 av en assistent 8. desember 2026. Overskriften sier at ÅFK vant 3–2 over KFK, og referatet sier at Ålesund ledet 3–0 ved pause i 3. divisjonskampen «på Aksla i går», søndag 6. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7afafce45ab67cf8d1dc5b0909766076?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 7.9.1964 s. 3 («ÅFK–KFK 3–2») 11. desember 2026. Oddmund Pedersen nettet først etter forsvarssommel og ga kort etter en stikkball til Bugge Aarøe, som smalt inn nr. 2 da kampen var 12 minutter gammel. Før pause satte Stakkeng inn en hard markkryper. Midt i andre omgang reduserte P. O. Røed på straffespark, og elleve minutter før slutt skrenste Nålsund ballen i mål etter pasning fra Olav Larsen.
 confidence: confirmed
 conflicts: []
 tags: []
