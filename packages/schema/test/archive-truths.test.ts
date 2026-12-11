@@ -320,7 +320,7 @@ describe("arkivet", () => {
     expect(verification).toMatchObject({ status: "resolved", resolution: { answer: "yes" } });
   });
 
-  it("har 13 seriekamper i Landsdelsserien 1962 med konsistente datoer og resultater", () => {
+  it("har 21 seriekamper i maratonserien 1961/62 med konsistente datoer og resultater", () => {
     const landsdelOpponents = new Set(["hodd", "clausenengen", "langevag", "molde-fk", "braatt", "kfk", "skarbovik"]);
     const matches1962 = archive.matches.filter(
       (m) =>
@@ -328,7 +328,7 @@ describe("arkivet", () => {
         m.competition.id === "forstedivisjon" &&
         (landsdelOpponents.has(m.home.clubId) || landsdelOpponents.has(m.away.clubId)),
     );
-    expect(matches1962).toHaveLength(13);
+    expect(matches1962).toHaveLength(21);
     expect(matches1962.every((m) => m.date && m.dateConfidence === "exact")).toBe(true);
 
     let aafkWins = 0;
@@ -349,11 +349,12 @@ describe("arkivet", () => {
       else aafkLosses++;
     }
 
-    expect(aafkWins).toBe(9);
+    // Sluttabellen for maratonserien 1961/62: 21 kamper, 16–3–2, 51–16.
+    expect(aafkWins).toBe(16);
     expect(draws).toBe(3);
-    expect(aafkLosses).toBe(1);
-    expect(goalsFor).toBe(35);
-    expect(goalsAgainst).toBe(8);
+    expect(aafkLosses).toBe(2);
+    expect(goalsFor).toBe(51);
+    expect(goalsAgainst).toBe(16);
   });
 });
 

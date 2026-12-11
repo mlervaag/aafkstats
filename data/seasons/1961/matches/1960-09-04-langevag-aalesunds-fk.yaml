@@ -1,0 +1,55 @@
+id: 1960-09-04-langevag-aalesunds-fk
+date: 1960-09-04
+dateConfidence: exact
+kickoff: "16:30"
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: langevag
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/bd1836ee3c549a1434e263844976f7ec?page=6
+    date: 1960-09-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/528e571fa1f9f071fca879fa01370686?page=3
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - kickoff
+      - home.clubId
+      - away.clubId
+    note: Lest i faksimile av Sunnmørsposten lørdag 3.9.1960 s. 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen gjelder landsdelsseriekampen Langevåg–Aa.F.K. «i Langevåg sundag 4 sept. kl. 16.30». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bd1836ee3c549a1434e263844976f7ec?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 5.9.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFKs seiersrekke ble brutt med 2–4 mot Langevåg. Tidens Krav 5.9.1960 s. 4 har resultatet, men ikke dagen. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Langevåg 2–4 som bortekamp i høstens seriekamper.

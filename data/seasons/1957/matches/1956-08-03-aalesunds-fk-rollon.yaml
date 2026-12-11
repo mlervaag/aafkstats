@@ -1,0 +1,61 @@
+id: 1956-08-03-aalesunds-fk-rollon
+date: 1956-08-03
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Johnny Walle
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3eca019297cf1ae20ba6a1509e9b26f5?page=4
+    date: 1956-08-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3eca019297cf1ae20ba6a1509e9b26f5?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 4.8.1956 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Rollon spilte uavgjort 0–0 mot ÅFK i sin første landsdelsseriekamp for sesongen «på Aksla stadion i går», fredag 3. august. Kampen er ikke funnet i Tidens Krav. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3eca019297cf1ae20ba6a1509e9b26f5?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-08-04, side 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Rollon 0—0» først blant høstkampene, uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

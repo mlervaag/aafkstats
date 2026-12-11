@@ -1,0 +1,73 @@
+id: 1955-08-28-hodd-aalesunds-fk
+date: 1955-08-28
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1956
+  stage: regular_season
+home:
+  clubId: hodd
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Arthur Johannessen
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Ottar Seljeseth
+  - type: goal
+    team: home
+    player: Gjerde
+  - type: goal
+    team: home
+    player: Arne Seljeseth
+  - type: goal
+    team: home
+    player: Ottar Seljeseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/51cc7a54362c0e20225b0941babccd71?page=1
+    date: 1955-08-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/51cc7a54362c0e20225b0941babccd71?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 29.8.1955 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Hødd slo ÅFK 4–0 «i Ulsteinvik i går», søndag 28. august, etter 3–0 ved pause. Tidens Krav 29.8.1955 s. 2 har samme resultat og pause. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/51cc7a54362c0e20225b0941babccd71?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1955-08-29, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører «ÅFK—Hødd* 0—4» under «1. division», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

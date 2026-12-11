@@ -1,0 +1,85 @@
+id: 1961-09-24-kfk-aalesunds-fk
+date: 1961-09-24
+dateConfidence: exact
+kickoff: 16:00
+status: played
+competition:
+  id: forstedivisjon
+  season: 1962
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: atlanten
+neutralVenue: false
+referee: Karl Kristiansen
+events:
+  - minute: 80
+    type: goal
+    team: home
+    player: Kjell Larsen
+  - minute: 85
+    type: goal
+    team: away
+    player: Kjell Luthentun
+  - type: goal
+    team: away
+    player: Bror Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4736f7e8742546e752a4a991189ee0d1?page=5
+    date: 1961-09-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ee4bc62135b59ef2fe13440aa63d7f3?page=10
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - kickoff
+      - venueId
+    note: Lest i faksimile av Tidens Krav lørdag 23.9.1961 s. 11 hos Nasjonalbiblioteket. Annonsen for seriekampen KFK–Ålesund sier «Søndag kl. 16.00 på Atlanten stadion», altså søndag 24. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4736f7e8742546e752a4a991189ee0d1?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 25.9.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra avisas utsendte medarbeider sier at ÅFK slo KFK 2–1 i Kristiansund med to mål de siste fem minuttene. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4736f7e8742546e752a4a991189ee0d1?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-09-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4736f7e8742546e752a4a991189ee0d1?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1961-09-25, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–KFK* 2–1 under Høst, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

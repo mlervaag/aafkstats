@@ -1,0 +1,74 @@
+id: 1955-10-02-aalesunds-fk-traeff
+date: 1955-10-02
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1956
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: null
+away:
+  clubId: traeff
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+referee: Arthur Johannessen
+events:
+  - minute: 30
+    type: goal
+    team: home
+    player: Ivar Løge
+  - type: goal
+    team: home
+    player: Trygve Olsen
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: home
+    player: Trygve Olsen
+  - type: goal
+    team: home
+    player: Karsten Nedregård
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/9cf36a49d41cd5ae089cbe3d637edad6?page=1
+    date: 1955-10-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9cf36a49d41cd5ae089cbe3d637edad6?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 3.10.1955 s. 2 av en assistent 8. desember 2026. Referatet sier at kampen ble spilt på Aksla stadion i Ålesund «i går», søndag 2. oktober, og at Ålesund vant 5–0. Dommer var Arthur Johannessen fra Rollon. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/12f1004a5411b4299f06ad08a617de15?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 3.10.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Etter en halvtime scoret indre venstre Ivar Løge 1–0 på corner fra Jan Larsen, og like etter satte senterløper Trygve Olsen 2–0. Tidlig i 2. omgang økte Jan Larsen til 3–0, Trygve Olsen vippet inn 4–0, og Karsten Nedregård scoret det femte.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører ÅFK–Træff 5–0 under «1. division».

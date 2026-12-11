@@ -1,0 +1,64 @@
+id: 1959-08-16-clausenengen-aalesunds-fk
+date: 1959-08-16
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+home:
+  clubId: clausenengen
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+neutralVenue: false
+events:
+  - minute: 43
+    type: goal
+    team: away
+    player: Kjell Iversen
+  - minute: 80
+    type: goal
+    team: away
+    player: Kristoffersen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/cfa5af0c26a3dc0eafbb74da1cd0be05?page=1
+    date: 1959-08-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cfa5af0c26a3dc0eafbb74da1cd0be05?page=1
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 17.8.1959 s. 2 og s. 6. Referatet sier at CFK og Ålesund spilte på sleip gressbane i Kristiansund «i går», søndag 16. august, at gjestene vant 2–0 og at det sto 1–0 ved halvtid. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2cb6cab1640970b2640da0bb92d6d7f1?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 17.8.1959 s. 6 («ÅFK burde vunnet mer enn 2–0») 11. desember 2026. 1–0 etter 43 minutter ved indre venstre Kjell Iversen via tverrliggeren, 2–0 ti minutter før slutt ved ytre venstre Kristoffersen (fornavn ikke gitt) etter forarbeid av Iversen.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Clausenengen 2–0 i landsdelsserien 1959/60, høstomgangen. Medlemsbladet 1965 s. 15 merker kampen som bortekamp.

@@ -1,0 +1,48 @@
+id: 1955-08-07-traeff-aalesunds-fk
+date: 1955-08-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1956
+  stage: regular_season
+home:
+  clubId: traeff
+  score: 0
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/e0928fb40f3d1653781ec1c96afc614e?page=1
+    date: 1955-08-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e0928fb40f3d1653781ec1c96afc614e?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 8.8.1955 s. 2 av en assistent 8. desember 2026. Referatet under Træff–Ålesund 0–0 omtaler «kampen i går», søndag 7. august, som Træffs debut i landsdelsserien. Avisa oppgir om lag 500 tilskuere og Wiik fra MFK som dommer. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1955 (s. 14) fører ÅFK–Træff 0–0 som bortekamp under «1. division».

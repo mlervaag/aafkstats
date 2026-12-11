@@ -52,7 +52,13 @@ function opponentId(match: any): string {
 }
 
 function assertClaimMatches(claim: LocatedClaim, match: any, label: string): void {
-  if (match.competition.season !== claim.season) throw new Error(`${label}: season mismatch`);
+  // Kilder som medlemsbladet fører kampene etter kalenderår. Høstkampene i en
+  // høst–vår-sesong (1952–1962) står derfor i kildens år for kampdatoen, ikke i
+  // sesongen sluttabellen gjelder.
+  const calendarYear = Number(String(match.date ?? "").slice(0, 4));
+  if (match.competition.season !== claim.season && calendarYear !== claim.season) {
+    throw new Error(`${label}: season mismatch`);
+  }
   if (claim.result.opponentClubId !== opponentId(match)) throw new Error(`${label}: opponent mismatch`);
   const [aafk, opponent] = aafkScore(match);
   if (claim.result.score?.[0] !== aafk || claim.result.score?.[1] !== opponent) {
