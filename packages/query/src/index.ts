@@ -13,3 +13,4 @@ export * from "./services/match-flow.js";
 export * from "./services/on-this-day.js";
 export * from "./services/season-journey.js";
 export * from "./services/coach-matches.js";
+export * from "./services/partners.js";
