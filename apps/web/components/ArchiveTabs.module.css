@@ -1,6 +1,6 @@
 .tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.4rem;
   margin: 1.4rem 0 2.5rem;
   padding: 0.3rem;
@@ -20,8 +20,9 @@
 .tabs a:hover { color: var(--accent); background: var(--surface); }
 .tabs span { color: var(--on-accent); background: var(--accent); }
 
-/* Tre faner må stå på én rad også på 390 piksler: en fanerad som brekker
+/* Fire faner må stå på én rad også på 360 piksler: en fanerad som brekker
    mister det som gjør den til en fanerad. */
 @media (max-width: 460px) {
-  .tabs a, .tabs span { padding: 0.5rem 0.3rem; font-size: 0.82rem; }
+  .tabs { gap: 0.2rem; }
+  .tabs a, .tabs span { padding: 0.5rem 0.15rem; font-size: 0.76rem; }
 }

@@ -3,6 +3,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { crossValidate, loadArchive } from "@aafkstats/schema/load";
 import {
+  attributeCoaches,
   completeness,
   missingFields,
   nameAt,
@@ -15,8 +16,44 @@ import {
   flattenSourceResults,
 } from "@aafkstats/schema";
 import type { Archive } from "@aafkstats/schema/load";
-import type { EventPerson } from "@aafkstats/schema";
+import type { DeclaredSpell, EventPerson, RegisteredCoach } from "@aafkstats/schema";
 import { openForBuild } from "./index.js";
+
+/**
+ * Sesongen en kamp hører til når kampene fordeles på trenere.
+ *
+ * Trenerperiodene er oppgitt i serie-sesonger. Før 1962 gikk serien fra høst
+ * til vår, og seriekampene har vårårets nummer: høsten 1954 er sesong 1955.
+ * Cupkampene og treningskampene har kalenderåret. Uten dette fikk en cupkamp i
+ * august 1954 en annen trener enn seriekampene uka før og uka etter.
+ *
+ * En kamp hører derfor til seriesesongen den spilles i. Ligger den mellom to
+ * sesonger, avgjør høst–vår-årene for seg: se under.
+ */
+export function coachSeasons<T extends { date: string; season: number; league: number }>(matches: T[]): (T & { season: number })[] {
+  const windows = new Map<number, { from: string; to: string }>();
+  for (const m of matches) {
+    if (!m.league) continue;
+    const w = windows.get(m.season);
+    if (!w) windows.set(m.season, { from: m.date, to: m.date });
+    else {
+      if (m.date < w.from) w.from = m.date;
+      if (m.date > w.to) w.to = m.date;
+    }
+  }
+  const ordered = [...windows.entries()].sort((a, b) => a[1].from.localeCompare(b[1].from));
+  return matches.map((m) => {
+    if (m.league) return m;
+    const inside = ordered.find(([, w]) => m.date >= w.from && m.date <= w.to);
+    if (inside) return { ...m, season: inside[0] };
+    // Mellom to sesonger: i høst–vår-årene hører sommeren til sesongen som
+    // starter, ellers beholder kampen sitt eget nummer. Kvalifisering i
+    // november hører til sesongen som nettopp ble spilt, ikke den neste.
+    const next = ordered.find(([, w]) => w.from > m.date);
+    const spansYears = next && next[1].from.slice(0, 4) !== next[1].to.slice(0, 4);
+    return spansYears ? { ...m, season: next[0] } : m;
+  });
+}
 
 const schemaSql = () =>
   readFileSync(resolve(fileURLToPath(new URL(".", import.meta.url)), "schema.sql"), "utf8");
@@ -548,12 +585,45 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     }
 
     const insertCoachMatch = db.prepare(
-      `INSERT OR IGNORE INTO core_coach_matches (match_id, season, match_date, person_key, name)
-       VALUES (?, ?, ?, ?, ?)`,
+      `INSERT OR IGNORE INTO core_coach_matches (match_id, season, match_date, person_key, person_id, name)
+       VALUES (?, ?, ?, ?, ?, ?)`,
     );
+    const registeredCoaches = new Map<string, RegisteredCoach>();
     for (const c of coachMatches) {
       const key = personKey(c.name);
-      insertCoachMatch.run(c.matchId, c.season, c.date, key, display.get(key) ?? c.name);
+      const personId = people.find(c.name, c.season)?.id ?? null;
+      const name = display.get(key) ?? c.name;
+      insertCoachMatch.run(c.matchId, c.season, c.date, key, personId, name);
+      if (!registeredCoaches.has(c.matchId)) registeredCoaches.set(c.matchId, { key, personId, name });
+    }
+
+    // Treneren i hver spilte kamp, også de uten laguttak. Reglene står i
+    // attributeCoaches(); her hentes bare kampene og periodene fram.
+    const played = coachSeasons(
+      db
+        .prepare(
+          `SELECT m.id, m.match_date AS date, m.season, c.type = 'league' AND m.stage = 'regular_season' AS league
+             FROM core_played m JOIN core_competitions c ON c.id = m.competition_id
+            ORDER BY m.match_date`,
+        )
+        .all() as { id: string; date: string; season: number; league: number }[],
+    );
+    const spells: DeclaredSpell[] = archive.people.flatMap((person) =>
+      person.coachSpells.map((spell) => ({
+        personId: person.id,
+        fromSeason: spell.fromSeason,
+        toSeason: spell.toSeason,
+        fromDate: spell.fromDate ?? null,
+        toDate: spell.toDate ?? null,
+      })),
+    );
+    const insertMatchCoach = db.prepare(
+      `INSERT INTO core_match_coaches (match_id, basis, coach_season, person_id, person_key, name, candidates)
+       VALUES (?, ?, ?, ?, ?, ?, ?)`,
+    );
+    const seasonOf = new Map(played.map((m) => [m.id, m.season]));
+    for (const a of attributeCoaches(played, registeredCoaches, spells)) {
+      insertMatchCoach.run(a.matchId, a.basis, seasonOf.get(a.matchId)!, a.personId, a.personKey, a.name, json(a.candidates));
     }
 
     db.exec("COMMIT");

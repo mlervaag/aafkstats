@@ -345,7 +345,6 @@ CREATE TABLE core_appearances (
 -- hele tabellen.
 CREATE INDEX appearances_person_idx ON core_appearances (person_id);
 
--- Én rad per trener per kamp. Samme utledning, fra lineups.coach.
 -- Én rad per AaFK-spiller som er nevnt i en kamphendelse: målscorer, kortet
 -- spiller, innbytter, målgiver eller spilleren som gikk ut. Utledet av
 -- events ved bygging, med samme person_key og samme personoppslag per sesong
@@ -369,13 +368,42 @@ CREATE TABLE core_event_people (
 CREATE INDEX event_people_person_idx ON core_event_people (person_id);
 CREATE INDEX event_people_key_idx ON core_event_people (person_key);
 
+-- Én rad per trener per kamp. Samme utledning, fra lineups.coach.
+--
+-- person_id avgjøres i byggesteget med personIndex(), som for spillerne. NULL
+-- betyr at treneren ikke har personfil, som en vikar i én kamp.
 CREATE TABLE core_coach_matches (
   match_id    TEXT NOT NULL PRIMARY KEY REFERENCES core_matches(id),
   season      INTEGER NOT NULL,
   match_date  TEXT NOT NULL,
   person_key  TEXT NOT NULL,
+  person_id   TEXT REFERENCES core_people(id),
   name        TEXT NOT NULL
 );
+
+-- Hovedtreneren i hver spilte kamp, og hvor arkivet vet det fra.
+--
+-- Laguttaket har trener bare fra 2010. For årene før fordeles kampene etter
+-- trenerperiodene på personfilene, med attributeCoaches() i packages/schema.
+-- basis sier hvilken regel som ga svaret, slik at en side aldri viser et
+-- utregnet tall som om det var registrert:
+--   registered  treneren står i laguttaket
+--   adjacent    samme trener står på kampen før og kampen etter
+--   period      bare én trener hadde en periode som dekker kampen
+--   unresolved  flere trenere kan ha hatt laget; candidates lister dem
+--   unknown     ingen trener er kjent
+CREATE TABLE core_match_coaches (
+  match_id    TEXT NOT NULL PRIMARY KEY REFERENCES core_matches(id),
+  basis       TEXT NOT NULL CHECK (basis IN ('registered','adjacent','period','unresolved','unknown')),
+  -- Seriesesongen kampen hører til når den fordeles på trenere. Ulik season
+  -- bare for cup- og treningskamper i høst–vår-årene; se coachSeasons() i build.ts.
+  coach_season INTEGER NOT NULL,
+  person_id   TEXT REFERENCES core_people(id),
+  person_key  TEXT,
+  name        TEXT,
+  candidates  TEXT NOT NULL DEFAULT '[]'
+);
+CREATE INDEX match_coaches_person_idx ON core_match_coaches (person_id);
 
 CREATE TABLE core_matches (
   id               TEXT PRIMARY KEY,
@@ -973,7 +1001,7 @@ GROUP BY a.season, a.person_key, a.person_id;
 CREATE VIEW coach_spells AS
 WITH ordered AS (
   SELECT
-    c.person_key, c.name, c.season, c.match_date,
+    c.person_key, c.person_id, c.name, c.season, c.match_date,
     row_number() OVER (ORDER BY c.match_date) AS seq,
     row_number() OVER (PARTITION BY c.person_key ORDER BY c.match_date) AS own_seq
   FROM core_coach_matches c
@@ -981,6 +1009,7 @@ WITH ordered AS (
 )
 SELECT
   person_key,
+  min(person_id)           AS person_id,
   min(name)                AS name,
   min(match_date)          AS from_date,
   max(match_date)          AS to_date,
@@ -1010,6 +1039,29 @@ SELECT
 FROM core_declared_coach_spells d
 JOIN core_people p ON p.id = d.person_id
 ORDER BY d.from_season;
+
+-- Hovedtreneren i hver spilte kamp, med grunnlaget for svaret. Se
+-- core_match_coaches for reglene.
+--
+-- Én rad per kamp, også kampene uten kjent trener, slik at dekningen kan telles
+-- rett i viewet. name er navnet i laguttaket der det finnes, ellers personfilas.
+CREATE VIEW match_coaches AS
+SELECT
+  m.id                        AS match_id,
+  m.match_date                AS date,
+  m.season,
+  mc.coach_season,
+  m.competition_id,
+  c.type                      AS competition_type,
+  mc.basis,
+  mc.person_id,
+  coalesce(mc.name, p.name)   AS name,
+  mc.candidates
+FROM core_match_coaches mc
+JOIN core_played m ON m.id = mc.match_id
+JOIN core_competitions c ON c.id = m.competition_id
+LEFT JOIN core_people p ON p.id = mc.person_id
+ORDER BY m.match_date, m.id;
 
 -- Overganger inn og ut, slik en kilde dokumenterer dem.
 --

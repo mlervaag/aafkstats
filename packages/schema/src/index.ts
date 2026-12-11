@@ -7,6 +7,7 @@ export * from "./observation.js";
 export * from "./historical-observation.js";
 export * from "./person.js";
 export * from "./person-index.js";
+export * from "./coach-attribution.js";
 export * from "./new-players.js";
 export * from "./event-people.js";
 export * from "./organization.js";
