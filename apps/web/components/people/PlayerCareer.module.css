@@ -1,0 +1,138 @@
+/*
+ * Kampene på spillersida.
+ *
+ * Følger designsystemet i globals.css: hårstreker i stedet for skygger, radius 4
+ * og 6, versaler bare på etiketter over tall. Søylene og tidslinja bruker blått
+ * for spilletid og oransje for mål, slik at de to aldri forveksles.
+ */
+.career { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+.heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; }
+.heading h2 { margin: 0; }
+.heading p { margin: 0; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 1px; margin: 1rem 0 0; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.tiles > div { padding: 0.8rem 0.9rem; background: var(--surface); }
+.tiles dt { color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.tiles dd { margin: 0.15rem 0 0; font-family: var(--font-display); font-size: 1.6rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.tiles .tileDetail { margin: 0.1rem 0 0; color: var(--muted); font-family: var(--font-body); font-size: 0.78rem; font-weight: 400; }
+
+/* ── Sesongstripe ─────────────────────────────────────────────────── */
+.stripeBlock { margin-top: 1.4rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; color: var(--muted); font-size: 0.78rem; }
+.legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.legend i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; }
+.swatchStart { background: var(--accent-2); }
+.swatchSub { background: color-mix(in srgb, var(--accent-2) 55%, var(--surface)); }
+.swatchBench { background: var(--border); }
+/* Spilte, men rollen er ukjent: samme blå, men stripet, så den ikke leses som
+   verken start eller innbytte. */
+.swatchUnlisted, .barUnlisted { background: repeating-linear-gradient(135deg, var(--accent-2) 0 3px, color-mix(in srgb, var(--accent-2) 30%, var(--surface)) 3px 6px); }
+.goalMark { color: var(--accent); }
+.stripeScroll { margin-top: 0.5rem; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
+.stripe { display: flex; gap: 2px; min-width: min-content; margin: 0; padding: 0.6rem 0.5rem 0.4rem; list-style: none; }
+.stripe li { flex: 1 0 1.9rem; }
+.bar { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; width: 100%; padding: 0.2rem 0 0.3rem; color: inherit; background: transparent; border: 1px solid transparent; border-radius: var(--radius); cursor: pointer; }
+.bar:hover:not(:disabled) { background: var(--surface-2); }
+.bar[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.bar:disabled { cursor: default; }
+.bar:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.barGoals { height: 1rem; color: var(--accent-ink); font-size: 0.75rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.barTrack { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; width: 70%; height: 5.5rem; }
+.barTrack > span { width: 100%; }
+.barStart { background: var(--accent-2); }
+.barSub { background: color-mix(in srgb, var(--accent-2) 55%, var(--surface)); }
+.barBench { background: var(--border); border-radius: 2px 2px 0 0; }
+.barEmpty { height: 100%; background: repeating-linear-gradient(135deg, var(--surface-2) 0 4px, transparent 4px 8px); border-radius: 2px; }
+.barYear { color: var(--muted); font-family: var(--font-mono); font-size: 0.7rem; }
+
+/* ── Filtre ───────────────────────────────────────────────────────── */
+.filters { display: grid; gap: 0.55rem; margin-top: 1.2rem; padding: 0.9rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.filterRow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; min-width: 0; }
+.filterLabel { width: 6.5rem; color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.chip { min-height: 2.25rem; padding: 0.3rem 0.75rem; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); font: inherit; font-size: 0.86rem; cursor: pointer; }
+.chip:hover { border-color: var(--accent-2); }
+.chip[aria-pressed="true"] { color: var(--on-accent); background: var(--accent-2); border-color: var(--accent-2); }
+.chip:focus-visible, .select:focus-visible, .reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.select { min-height: 2.4rem; max-width: 100%; padding: 0.3rem 0.6rem; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); font: inherit; font-size: 0.88rem; }
+
+.status { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; margin-top: 0.9rem; }
+.status p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.reset { min-height: 2.25rem; padding: 0.3rem 0; color: var(--accent-ink); background: none; border: 0; font: inherit; font-size: 0.88rem; text-decoration: underline; cursor: pointer; }
+
+/* ── Kamplista og sidekolonne ─────────────────────────────────────── */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem); gap: 1.5rem; margin-top: 0.8rem; align-items: start; }
+.list { min-width: 0; }
+.empty { padding: 1.5rem 0; color: var(--muted); }
+
+.season { border-top: 1px solid var(--border); }
+.season:last-child { border-bottom: 1px solid var(--border); }
+.season > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.9rem; padding: 0.7rem 0.2rem; cursor: pointer; }
+.season > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.seasonYear { font-family: var(--font-display); font-size: 1.15rem; font-weight: 750; }
+.seasonStats { color: var(--muted); font-size: 0.84rem; font-variant-numeric: tabular-nums; }
+
+.matches { margin: 0 0 0.6rem; padding: 0; list-style: none; }
+.matches > li + li { border-top: 1px solid var(--border); }
+.match { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr) 5.2rem 10rem minmax(0, 0.9fr); gap: 0.3rem 0.8rem; align-items: center; padding: 0.55rem 0.3rem; color: inherit; text-decoration: none; }
+.match:hover, .match:focus-visible { background: var(--accent-soft); }
+.date { color: var(--muted); font-size: 0.8rem; }
+.opponent { display: flex; flex-direction: column; min-width: 0; }
+.opponent strong { overflow: hidden; font-size: 0.92rem; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
+.score { display: inline-flex; align-items: center; gap: 0.4rem; }
+.role { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.82rem; }
+.benched .role, .benched .opponent strong { color: var(--muted); }
+.pitch { position: relative; width: 100%; max-width: 8rem; height: 4px; background: var(--border); border-radius: 2px; }
+.pitch > span { position: absolute; top: 0; bottom: 0; background: var(--accent-2); border-radius: 2px; }
+.events { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.3rem; }
+.event { padding: 0.1rem 0.45rem; border-radius: var(--radius); font-size: 0.76rem; white-space: nowrap; }
+.goal { color: var(--accent-ink); background: var(--accent-soft); font-weight: 650; }
+.ownGoal { color: var(--muted); background: var(--surface-2); }
+.assist { color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 12%, var(--surface)); }
+/* Kortene får et lite kort i fargen sin. Teksten står i vanlig tekstfarge, så
+   den er lesbar i begge fargemoduser uten egne gule og røde flater. */
+.yellow, .red { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--text); background: var(--surface-2); }
+.yellow::before, .red::before { content: ""; width: 0.5rem; height: 0.7rem; border-radius: 1px; }
+.yellow::before { background: #e5bd1c; }
+.red::before { background: #d23a2a; }
+
+.side { display: grid; gap: 1rem; }
+.card { padding: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.card h3 { margin: 0; font-size: 1rem; }
+.card > p { margin: 0.2rem 0 0; }
+.facts { margin: 0.5rem 0 0; }
+.facts > div { padding: 0.55rem 0; border-top: 1px solid var(--border); }
+.facts > div:last-child { padding-bottom: 0; }
+.facts dt { color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.facts dd { margin: 0.1rem 0 0; }
+.facts dd:first-of-type { font-weight: 650; }
+
+.periods { display: flex; align-items: flex-end; gap: 0.3rem; height: 7rem; margin: 0.8rem 0 0.4rem; padding: 0; list-style: none; }
+.periods li { position: relative; display: flex; flex: 1; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; padding-bottom: 1.1rem; }
+.periodCount { font-size: 0.75rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.periodBar { width: 100%; min-height: 1px; background: var(--accent); border-radius: 2px 2px 0 0; }
+.periodLabel { position: absolute; bottom: 0; color: var(--muted); font-size: 0.66rem; white-space: nowrap; }
+
+.coverage { background: var(--surface-2); }
+.coverage ul { display: grid; gap: 0.45rem; margin: 0.5rem 0 0; padding-left: 1.1rem; font-size: 0.84rem; }
+
+@media (max-width: 60rem) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .side { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+}
+
+@media (max-width: 42rem) {
+  /* Knappene ligger på én rad som kan rulles sidelengs, så filtrene ikke tar
+     en hel skjermhøyde før kampene. */
+  .filterRow { flex-wrap: wrap; }
+  .filterLabel { width: 100%; }
+  .chips { flex-wrap: nowrap; width: 100%; overflow-x: auto; padding-bottom: 0.15rem; }
+  .chip { flex: none; }
+  .score { justify-self: end; }
+  .match { grid-template-columns: minmax(0, 1fr) auto; gap: 0.25rem 0.6rem; }
+  .date { grid-column: 1; grid-row: 1; }
+  .score { grid-column: 2; grid-row: 1 / span 2; }
+  .opponent { grid-column: 1; grid-row: 2; }
+  .role { grid-column: 1; grid-row: 3; }
+  .events { grid-column: 2; grid-row: 3; }
+}

@@ -6,7 +6,6 @@ import type { PersonConflict, PersonMention, PersonRole, PersonSummary, PersonTr
 import {
   getDerivedPlayerById,
   getDerivedPlayerNameForms,
-  getDerivedPlayerSeasons,
   getDerivedPlayers,
 } from "@/lib/derived-players";
 import type { DerivedPlayer } from "@/lib/derived-players";
@@ -22,6 +21,10 @@ import styles from "../People.module.css";
 import { HistoricalObservations } from "@/components/HistoricalObservations";
 import { getPersonObservations } from "@/lib/historical-observations";
 import { formatDate } from "@/lib/date";
+import { getPlayerMatches } from "@aafkstats/query/services/player-matches";
+import { totals } from "@/lib/player-career";
+import type { PlayerMatch } from "@/lib/player-career";
+import { PlayerCareer } from "@/components/people/PlayerCareer";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -64,13 +67,15 @@ function when(from: string, to: string | null): string {
  * arkivet ikke har, og gjorde alle personsidene like å se på utenfra. Her sier
  * teksten hva arkivet faktisk vet om nettopp denne personen.
  */
-function personDescription(person: PersonSummary): string {
+function personDescription(person: PersonSummary, matches: PlayerMatch[]): string {
   const facts: string[] = [];
-  if (person.appearances > 0) {
+  const career = totals(matches);
+  if (career.played > 0) {
     const span = person.first_season && person.last_season && person.first_season !== person.last_season
       ? ` ${person.first_season}–${person.last_season}`
       : person.first_season ? ` i ${person.first_season}` : "";
-    facts.push(`${person.appearances} ${person.appearances === 1 ? "kamp" : "kamper"} for AaFK${span}`);
+    const goals = career.goals > 0 ? ` og ${career.goals} mål` : "";
+    facts.push(`${career.played} ${career.played === 1 ? "kamp" : "kamper"}${goals} for AaFK${span}`);
   }
   if (person.role_count > 0) {
     const span = person.first_role_year && person.last_role_year && person.first_role_year !== person.last_role_year
@@ -91,12 +96,13 @@ export function generateStaticParams(): { id: string }[] {
 }
 
 /** Beskrivelsen av en spiller arkivet bare kjenner fra lagoppstillingene. */
-function derivedDescription(player: DerivedPlayer): string {
+function derivedDescription(player: DerivedPlayer, matches: PlayerMatch[]): string {
+  const career = totals(matches);
   const span = player.firstSeason === player.lastSeason
     ? ` i ${player.firstSeason}`
     : ` ${player.firstSeason}–${player.lastSeason}`;
-  const goals = player.goals > 0 ? `, ${player.goals} mål` : "";
-  return `${player.name}: ${player.appearances} ${player.appearances === 1 ? "kamp" : "kamper"} for AaFK${span}${goals}. `
+  const goals = career.goals > 0 ? `, ${career.goals} mål` : "";
+  return `${player.name}: ${career.played} ${career.played === 1 ? "kamp" : "kamper"} for AaFK${span}${goals}. `
     + "Utledet av lagoppstillingene i AaFK-arkivet.";
 }
 
@@ -104,12 +110,18 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const person = getPersonById(id);
   if (person) {
-    const title = personTitle({ name: person.name, appearances: person.appearances, roleCount: person.role_count });
-    return pageMetadata(title, personDescription(person), `/personer/${id}`);
+    const matches = getPlayerMatches({ personId: id });
+    const title = personTitle({ name: person.name, appearances: totals(matches).played, roleCount: person.role_count });
+    return pageMetadata(title, personDescription(person, matches), `/personer/${id}`);
   }
   const derived = getDerivedPlayerById(id);
   if (derived) {
-    return pageMetadata(personTitle(derived), derivedDescription(derived), `/personer/${id}`);
+    const matches = getPlayerMatches({ personKey: derived.personKey });
+    return pageMetadata(
+      personTitle({ name: derived.name, appearances: totals(matches).played }),
+      derivedDescription(derived, matches),
+      `/personer/${id}`,
+    );
   }
   return { title: "Person ikke funnet" };
 }
@@ -129,6 +141,9 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const sourceTitles = getSourceTitles();
   const contributions = loadContributions(id, "person");
   const observations = getPersonObservations(id);
+  const matches = getPlayerMatches({ personId: id });
+  const career = totals(matches);
+  const squadNumbers = Object.fromEntries(seasons.map((season) => [season.season, season.number]));
   const initials = person.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("");
   const played = person.appearances > 0;
   const missingMatchLinks = person.position !== null && !played;
@@ -148,7 +163,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             id,
             name: person.name,
             nationality: person.nationality,
-            description: personDescription(person),
+            description: personDescription(person, matches),
             wikidata: person.wikidata,
             // De viste rolletitlene, uten gjentakelser. Ti år i styret er ett verv
             // å beskrive utad, ikke ti.
@@ -175,6 +190,10 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           </div>
         </div>
       </header>
+
+      {matches.length > 0 ? (
+        <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} />
+      ) : null}
 
       <div className={styles.detailGrid}>
         <div>
@@ -232,7 +251,9 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
 
           <HistoricalObservations observations={observations} titles={sourceTitles} className={styles.section} />
 
-          {seasons.length > 0 ? (
+          {/* Med kamper står sesongene i kamplista over, med draktnummer. Tabellen
+              trengs bare for spillere arkivet kjenner fra stallister alene. */}
+          {seasons.length > 0 && matches.length === 0 ? (
             <section className={styles.section}>
               <h2>Registrerte sesonger</h2>
               <div className="table-scroll">
@@ -259,8 +280,8 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <dl>
             {played ? (
               <>
-                <div><dt>Kamptropper</dt><dd>{person.appearances}</dd></div>
-                <div><dt>Starter</dt><dd>{person.starts}</dd></div>
+                <div><dt>Kamper spilt</dt><dd>{career.played}</dd></div>
+                <div><dt>Mål</dt><dd>{career.goals}</dd></div>
               </>
             ) : null}
             {seasons.length > 0 ? (
@@ -509,7 +530,8 @@ function Mentions({ mentions, titles }: { mentions: PersonMention[]; titles: Map
  * kanonisk kamp, og den sier tydelig hva den er.
  */
 function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
-  const seasons = getDerivedPlayerSeasons(player.personKey);
+  const matches = getPlayerMatches({ personKey: player.personKey });
+  const career = totals(matches);
   const nameForms = getDerivedPlayerNameForms(player.personKey);
   const initials = player.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("");
 
@@ -521,7 +543,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
             id: player.id,
             name: player.name,
             nationality: null,
-            description: derivedDescription(player),
+            description: derivedDescription(player, matches),
             wikidata: null,
             roles: [],
             played: true,
@@ -540,92 +562,42 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
           <h1>{player.name}</h1>
           <div className={styles.detailMeta}>
             <span>Kamper {player.firstSeason}–{player.lastSeason}</span>
-            {player.goals > 0 ? <span>{player.goals} mål</span> : null}
+            {career.goals > 0 ? <span>{career.goals} mål</span> : null}
           </div>
         </div>
       </header>
 
-      <div className={styles.detailGrid}>
-        <div>
-          <section className={styles.dataGap}>
-            <h2>Utledet av lagoppstillingene</h2>
-            <p>
-              Arkivet har ingen egen personfil for {player.name}. Alt på denne sida er
-              regnet ut fra lagoppstillingene i kampene, og derfor står det ingenting her
-              om posisjon, nasjonalitet eller draktnummer. En personfil ville lagt til
-              nettopp det, med kilde.
-            </p>
-            {nameForms.length > 1 && (
-              <p className="small muted">
-                Kildene skriver navnet på {nameForms.length} måter: {nameForms.join(", ")}.
-              </p>
-            )}
-            <p>
-              <a
-                className="button-link"
-                href={contributionIssueUrl("manglende-person", player.name, {
-                  navn: player.name,
-                  tilknytning: "Spiller",
-                  ...(nameForms.length > 1
-                    ? { rolle: `Kildene skriver navnet på ${nameForms.length} måter: ${nameForms.join(", ")}.` }
-                    : {}),
-                })}
-              >
-                Legg til en personfil
-              </a>
-            </p>
-          </section>
+      <PlayerCareer name={player.name} matches={matches} />
 
-          <section className={styles.section}>
-            <h2>Sesong for sesong</h2>
-            <div className="table-scroll">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Sesong</th>
-                    {/* «Kamptropper», som i faktaboksen ved siden av: tallet teller
-                        ganger spilleren sto i troppen, ikke kamper han spilte. */}
-                    <th scope="col" className="num">Kamptropper</th>
-                    <th scope="col" className="num">Fra start</th>
-                    <th scope="col" className="num">Mål</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {seasons.map((season) => (
-                    <tr key={season.season}>
-                      <td><Link href={`/sesong/${season.season}`}>{season.season}</Link></td>
-                      <td className="num">{season.appearances}</td>
-                      <td className="num">{season.starts}</td>
-                      <td className="num">{season.goals > 0 ? season.goals : "–"}</td>
-                    </tr>
-                  ))}
-                </tbody>
-                <tfoot>
-                  <tr>
-                    <th scope="row">Totalt</th>
-                    <td className="num">{player.appearances}</td>
-                    <td className="num">{player.starts}</td>
-                    <td className="num">{player.goals > 0 ? player.goals : "–"}</td>
-                  </tr>
-                </tfoot>
-              </table>
-            </div>
-          </section>
-        </div>
-
-        <aside className={styles.asideCard}>
-          <h2>Dette vet arkivet</h2>
-          <dl>
-            <div><dt>Kamptropper</dt><dd>{player.appearances}</dd></div>
-            <div><dt>Fra start</dt><dd>{player.starts}</dd></div>
-            <div><dt>Mål</dt><dd>{player.goals}</dd></div>
-            <div><dt>Sesonger</dt><dd>{seasons.length}</dd></div>
-          </dl>
-          <p className="small muted">
-            Tallene er talt fra lagoppstillinger og hendelser, ikke fra en kilde som
-            oppgir dem samlet. Lagoppstillinger finnes fra 2010.
+      <div className={styles.derivedNote}>
+        <section className={styles.dataGap}>
+          <h2>Utledet av lagoppstillingene</h2>
+          <p>
+            Arkivet har ingen egen personfil for {player.name}. Alt på denne sida er
+            regnet ut fra lagoppstillingene i kampene, og derfor står det ingenting her
+            om posisjon, nasjonalitet eller draktnummer. En personfil ville lagt til
+            nettopp det, med kilde.
           </p>
-        </aside>
+          {nameForms.length > 1 && (
+            <p className="small muted">
+              Kildene skriver navnet på {nameForms.length} måter: {nameForms.join(", ")}.
+            </p>
+          )}
+          <p>
+            <a
+              className="button-link"
+              href={contributionIssueUrl("manglende-person", player.name, {
+                navn: player.name,
+                tilknytning: "Spiller",
+                ...(nameForms.length > 1
+                  ? { rolle: `Kildene skriver navnet på ${nameForms.length} måter: ${nameForms.join(", ")}.` }
+                  : {}),
+              })}
+            >
+              Legg til en personfil
+            </a>
+          </p>
+        </section>
       </div>
     </article>
   );
