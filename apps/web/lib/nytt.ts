@@ -38,6 +38,12 @@ const entrySchema = z
       .max(MAX_TEXT_LENGTH, `Linja skal være på høyst ${MAX_TEXT_LENGTH} tegn.`)
       .refine((text) => text.endsWith("."), "Linja skal slutte med punktum."),
     pr: z.number().int().positive().optional(),
+    /**
+     * Den som meldte inn opplysningen, slik hen ville bli nevnt. Står som
+     * «Takk til …» etter linja. Bare med samtykke: et bidrag uten navn, eller
+     * der innsenderen ikke ville nevnes, får ikke feltet.
+     */
+    thanks: z.string().trim().min(2).max(100).optional(),
   })
   .strict();
 

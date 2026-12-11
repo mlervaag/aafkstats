@@ -357,6 +357,7 @@ conflicts:
 | Felt | Merknad |
 |---|---|
 | `sources[].fields` | Hvilke felt denne kilden dekker. Tomt betyr «kampen generelt». |
+| `providers[].contributor` | Bare for `providerId: contribution`: navnet til den som meldte inn opplysningen gjennom skjemaet. Vises som «Takk til …» på kampen. Utelates når innsenderen ikke oppga navn. |
 | `confidence` | `probable` er ikke en feil — for kamper før ~1990 er det ofte det beste vi får. |
 | `conflicts` | Minst to motstridende verdier per konflikt. `confidence: disputed` uten en konflikt avvises. |
 | `manual` | Felt satt for hånd. Skal aldri overskrives av en innhøster. |

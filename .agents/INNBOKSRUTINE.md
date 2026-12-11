@@ -99,6 +99,24 @@ Legger endringen til en kamp, klubb, person, kilde eller et stadion, stemmer ikk
 tallene i «Arkivet i tall» i README, og `pnpm test` feiler på det. Kjør
 `pnpm data:readme-stats -- --write` og ta `README.md` med i commiten.
 
+**Kreditering.** Kom saken fra skjemaet på nettstedet (`bidrag` + `rettelse` eller
+`mangler`), og innsenderen oppga et navn (ikke «Anonym»), skal navnet stå med som takk.
+Skjemaet sier at det skjer. Legg til en datakilde på det som endres:
+
+```yaml
+providers:
+  - providerId: contribution
+    retrievedAt: <dato saken kom inn>
+    fields: [events]        # feltene opplysningen dekker
+    contributor: <navnet slik det står under «Innsendt av»>
+```
+
+og `thanks: <samme navn>` på linja i `apps/web/content/nytt/`. Kampsiden viser da
+«Takk til …» under «Kilder», og /nytt viser takken etter linja. Et navn som ser ut som
+noe annet enn et navn eller et alias (en lenke, reklame, en hel setning), tas ikke med.
+Endringer i personfiler (for eksempel en dato for et trenerbytte) får takken bare i
+`content/nytt/`.
+
 Gren `innboks/<repo>-<saksnummer>` (f.eks. `innboks/data-142`) fra `main`, én commit i norsk
 imperativ, draft-PR mot `main` etter [PR-malen](../.github/PULL_REQUEST_TEMPLATE.md). Skriv i
 PR-en hvilken sak den svarer på, hva du kontrollerte og hva som ikke lot seg kontrollere — det

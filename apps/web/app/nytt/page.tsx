@@ -44,6 +44,7 @@ export default function NewsPage() {
                 <time className={styles.date} dateTime={entry.date}>{formatDayMonth(entry.date)}</time>
                 <p className={styles.text}>
                   {entry.text}
+                  {entry.thanks ? <> <span className={styles.thanks}>Takk til {entry.thanks}.</span></> : null}
                   {entry.pr ? (
                     <>
                       {" "}

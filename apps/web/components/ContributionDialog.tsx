@@ -274,7 +274,7 @@ export function ContributionDialog({ isOpen, onClose, scope, targetId, title, ki
                   Uten navn står det «Anonym bidragsyter».
                 </>
               ) : (
-                "Ingen konto trengs. Det du skriver, blir lest av et menneske og kontrollert mot kildene før noe i arkivet endres."
+                "Det du skriver, blir kontrollert mot kildene før noe i arkivet endres. Blir opplysningen tatt inn, takker vi deg med navnet du oppgir, på siden og i «Nytt i arkivet». Uten navn nevnes ingen."
               )}
             </p>
 

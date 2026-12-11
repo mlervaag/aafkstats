@@ -26,6 +26,9 @@ og et kort tema: `2026-12-10-sunnmorsposten-1996.yaml`.
   nummeret til å ordne linjene innenfor en dag. Skriv fila, opprett PR-en, legg inn
   nummeret og push på nytt. CI stopper PR-en til hver linje i fila har nummeret på
   akkurat den PR-en.
+- `thanks` er valgfri: navnet eller aliaset til den som meldte inn opplysningen gjennom
+  skjemaet på nettstedet, slik hen skrev det. Siden viser «Takk til …» etter linja. Bruk
+  feltet bare når innsenderen oppga et navn; «Anonym» får ingen takk med navn.
 - Fila er en liste. Gjør PR-en to ting som ikke lar seg si i én setning, kan den ha to
   linjer, men det er unntaket.
 

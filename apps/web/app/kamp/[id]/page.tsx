@@ -67,6 +67,8 @@ interface ProviderRef {
   url?: string;
   retrievedAt?: string;
   fields: string[];
+  /** Navnet til den som meldte inn opplysningen, for bidrag fra skjemaet. */
+  contributor?: string;
 }
 
 interface SourceRef {
@@ -348,6 +350,9 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   // Bare spilte kamper har hull. En kamp på terminlista mangler ikke stadion, den
   // har bare ikke fått det ennå.
   const factsMissing = played ? missingFacts(match) : [];
+  // Den som meldte inn noe som ble tatt inn, nevnes ved navn. Det er det som viser
+  // at et svar i skjemaet faktisk havner i arkivet.
+  const thanked = [...new Set(providers.flatMap((p) => (p.providerId === "contribution" && p.contributor ? [p.contributor] : [])))];
   const status = statusNote(match.status);
   const metaInput = matchMetaInput(match);
   const breadcrumbName = `${match.home_name} mot ${match.away_name}`;
@@ -587,6 +592,12 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
 
       <section>
         <h2>Kilder</h2>
+        {thanked.length > 0 && (
+          <p className="match-thanks">
+            Takk til {thanked.length === 1 ? thanked[0] : `${thanked.slice(0, -1).join(", ")} og ${thanked.at(-1)}`}, som
+            meldte inn opplysninger om denne kampen.
+          </p>
+        )}
         {providers.length === 0 && sources.length === 0 ? <p className="muted">Ingen kilde registrert.</p> : (
           <>
             {sources.length > 0 && (
@@ -611,6 +622,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                   {providers.map((p, i) => (
                     <li key={`provider-${p.providerId}-${i}`}>
                       {p.url ? <a href={p.url} rel="noreferrer">{providerInfos.get(p.providerId) || p.providerId}</a> : (providerInfos.get(p.providerId) || p.providerId)}
+                      {p.contributor ? ` · meldt inn av ${p.contributor}` : ""}
                       {p.retrievedAt ? ` · hentet ${formatDate(p.retrievedAt)}` : ""}
                       <span className="muted"> · {p.fields.length} {p.fields.length === 1 ? "dokumentert felt" : "dokumenterte felt"}</span>
                     </li>

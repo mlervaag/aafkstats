@@ -45,3 +45,7 @@
     gap: 0.15rem;
   }
 }
+
+/* Navnet til den som meldte inn opplysningen. Samme tekststørrelse som linja,
+   i aksentfargen, så takken er synlig uten å ta over. */
+.thanks { color: var(--accent-ink, var(--accent)); font-style: italic; }
