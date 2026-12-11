@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import type { z } from "zod";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { parseArchiveYaml as parseYaml } from "../yaml.js";
@@ -28,6 +29,8 @@ const RESET = "\x1b[0m";
 export interface HarvestCheckCliOptions {
   batchId?: string;
   file?: string;
+  /** Alle `--file` i rekkefølge. `file` er den første, for kall som sjekker én batch. */
+  files?: string[];
   base?: string;
   head?: string;
   json?: boolean;
@@ -40,7 +43,9 @@ export function parseCheckCliArgs(args: string[]): HarvestCheckCliOptions {
     if (arg === "--batch" && args[i + 1] !== undefined) {
       options.batchId = args[++i]!;
     } else if (arg === "--file" && args[i + 1] !== undefined) {
-      options.file = args[++i]!;
+      const file = args[++i]!;
+      options.file ??= file;
+      (options.files ??= []).push(file);
     } else if (arg === "--base" && args[i + 1] !== undefined) {
       options.base = args[++i]!;
     } else if (arg === "--head" && args[i + 1] !== undefined) {
@@ -172,7 +177,31 @@ export async function loadHarvestExceptions(
   return [...authorized, ...merged];
 }
 
-export async function runHarvestCheck(options: HarvestCheckCliOptions, root = repoRoot()): Promise<HarvestAuditReport> {
+/**
+ * Innlest data delt mellom batchene i én kjøring.
+ *
+ * Hver batch leser hele arkivet på nytt, både slik det er nå og ved
+ * revisjonen den sammenlignes med. De fleste batchene sammenlignes med samme
+ * revisjon, så CI brukte rundt 100 sekunder på å lese de samme filene 26
+ * ganger. Innlesingen avhenger bare av revisjon og mappe, og resultatene
+ * leses uten å endres, så de kan deles.
+ */
+export type HarvestLoadCache = Map<string, Promise<unknown>>;
+
+function cached<T>(cache: HarvestLoadCache, key: string, load: () => Promise<T>): Promise<T> {
+  let hit = cache.get(key) as Promise<T> | undefined;
+  if (!hit) {
+    hit = load();
+    cache.set(key, hit);
+  }
+  return hit;
+}
+
+export async function runHarvestCheck(
+  options: HarvestCheckCliOptions,
+  root = repoRoot(),
+  cache: HarvestLoadCache = new Map(),
+): Promise<HarvestAuditReport> {
   let manifestFilePath: string;
   if (options.file) {
     manifestFilePath = resolve(root, options.file);
@@ -206,30 +235,42 @@ export async function runHarvestCheck(options: HarvestCheckCliOptions, root = re
   const baseSha = await resolveGitSha(baseRef, root);
   const headSha = headRef === "working-tree" ? "working-tree" : await resolveGitSha(headRef, root);
 
+  // Hver mappe leses alltid med samme filter og id-funksjon her, så revisjon og
+  // mappe er nok som nøkkel.
+  const loadShared = <TSchema extends z.ZodTypeAny>(
+    ref: string | null,
+    relativeDir: string,
+    schema: TSchema,
+    getId?: (item: z.output<TSchema>, file: string) => string,
+    filterFile?: (file: string) => boolean,
+  ) =>
+    cached(cache, `${root}|${ref ?? "working-tree"}|${relativeDir}`, () =>
+      loadYamlMap(ref, relativeDir, schema, root, getId, filterFile));
+
   // Last kilder og providers
-  const sourcesLoad = await loadYamlMap(null, "data/sources", source, root);
-  const providersLoad = await loadYamlMap(null, "data/providers", provider, root);
-  const extractionsLoad = await loadYamlMap(null, "data/extractions", publicationExtraction, root);
-  const sourceResultsLoad = await loadYamlMap(null, "data/source-results", sourceResultCollection, root);
+  const sourcesLoad = await loadShared(null, "data/sources", source);
+  const providersLoad = await loadShared(null, "data/providers", provider);
+  const extractionsLoad = await loadShared(null, "data/extractions", publicationExtraction);
+  const sourceResultsLoad = await loadShared(null, "data/source-results", sourceResultCollection);
 
-  const basePeopleLoad = await loadYamlMap(baseSha, "data/people", person, root);
-  const headPeopleLoad = await loadYamlMap(headRef === "working-tree" ? null : headSha, "data/people", person, root);
+  const basePeopleLoad = await loadShared(baseSha, "data/people", person);
+  const headPeopleLoad = await loadShared(headRef === "working-tree" ? null : headSha, "data/people", person);
 
-  const baseSourceResultsLoad = await loadYamlMap(baseSha, "data/source-results", sourceResultCollection, root);
-  const headSourceResultsLoad = await loadYamlMap(headRef === "working-tree" ? null : headSha, "data/source-results", sourceResultCollection, root);
+  const baseSourceResultsLoad = await loadShared(baseSha, "data/source-results", sourceResultCollection);
+  const headSourceResultsLoad = await loadShared(headRef === "working-tree" ? null : headSha, "data/source-results", sourceResultCollection);
 
-  const baseSnapshotsLoad = await loadYamlMap(baseSha, "data/organization/snapshots", organizationSnapshot, root);
-  const headSnapshotsLoad = await loadYamlMap(headRef === "working-tree" ? null : headSha, "data/organization/snapshots", organizationSnapshot, root);
+  const baseSnapshotsLoad = await loadShared(baseSha, "data/organization/snapshots", organizationSnapshot);
+  const headSnapshotsLoad = await loadShared(headRef === "working-tree" ? null : headSha, "data/organization/snapshots", organizationSnapshot);
 
   const isTopLevelObservation = (f: string) => !f.replace(/^data\/observations\//, "").includes("/");
-  const baseObservationsLoad = await loadYamlMap(baseSha, "data/observations", historicalObservation, root, undefined, isTopLevelObservation);
-  const headObservationsLoad = await loadYamlMap(headRef === "working-tree" ? null : headSha, "data/observations", historicalObservation, root, undefined, isTopLevelObservation);
+  const baseObservationsLoad = await loadShared(baseSha, "data/observations", historicalObservation, undefined, isTopLevelObservation);
+  const headObservationsLoad = await loadShared(headRef === "working-tree" ? null : headSha, "data/observations", historicalObservation, undefined, isTopLevelObservation);
 
-  const baseManifestsLoad = await loadYamlMap(baseSha, "data/harvests", harvestBatchManifest, root);
+  const baseManifestsLoad = await loadShared(baseSha, "data/harvests", harvestBatchManifest);
 
   const isMatchFile = (f: string) => f.includes("/matches/");
-  const baseMatchesLoad = await loadYamlMap(baseSha, "data/seasons", match, root, (m) => m.id, isMatchFile);
-  const headMatchesLoad = await loadYamlMap(headRef === "working-tree" ? null : headSha, "data/seasons", match, root, (m) => m.id, isMatchFile);
+  const baseMatchesLoad = await loadShared(baseSha, "data/seasons", match, (m) => m.id, isMatchFile);
+  const headMatchesLoad = await loadShared(headRef === "working-tree" ? null : headSha, "data/seasons", match, (m) => m.id, isMatchFile);
 
   const allLoadErrors = [
     ...sourcesLoad.errors,
@@ -286,25 +327,30 @@ export async function runHarvestCheck(options: HarvestCheckCliOptions, root = re
   return report;
 }
 
+/**
+ * Sjekker én batch, eller flere med `--file a --file b`. Flere batcher i samme
+ * kjøring deler innlesingen (se `HarvestLoadCache`). Alle sjekkes og skrives ut
+ * før kjøringen feiler, så én ødelagt batch ikke skjuler de andre.
+ */
 export async function main() {
   const options = parseCheckCliArgs(process.argv.slice(2));
-  try {
-    const report = await runHarvestCheck(options);
-
-    if (options.json) {
-      console.log(JSON.stringify(report, null, 2));
-    } else {
-      console.log(formatHarvestConsoleReport(report));
+  const runs: HarvestCheckCliOptions[] = options.files && options.files.length > 1
+    ? options.files.map((file) => ({ ...options, file, files: [file] }))
+    : [options];
+  const cache: HarvestLoadCache = new Map();
+  let failed = false;
+  for (const run of runs) {
+    try {
+      const report = await runHarvestCheck(run, repoRoot(), cache);
+      if (runs.length > 1 && !run.json) console.log(`\n${BOLD}${run.file}${RESET}`);
+      console.log(run.json ? JSON.stringify(report, null, 2) : formatHarvestConsoleReport(report));
+      if (!report.passed) failed = true;
+    } catch (err) {
+      console.error(`${RED}HARVEST_CHECK_ERROR:${RESET} ${run.file ?? run.batchId ?? ""} ${String(err)}`);
+      failed = true;
     }
-
-    if (!report.passed) {
-      process.exit(1);
-    }
-    process.exit(0);
-  } catch (err) {
-    console.error(`${RED}HARVEST_CHECK_ERROR:${RESET} ${String(err)}`);
-    process.exit(1);
   }
+  process.exit(failed ? 1 : 0);
 }
 
 if (process.argv[1]?.includes("historical-harvest-check")) {
