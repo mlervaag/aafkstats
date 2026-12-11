@@ -15,7 +15,15 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 46
+    type: goal
+    team: away
+    player: Arne Finsnes
+  - minute: 59
+    type: goal
+    team: home
+    player: Stein Arnesen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/10f82ed8295833c176f6c603a88007e9?page=1
@@ -26,6 +34,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/10f82ed8295833c176f6c603a88007e9?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 6.5.1963 s. 2 («ÅFKs 2. div.-debut ga ett poeng») 11. desember 2026. Andre omgang var 40 sekunder gammel da Arne Finsnes avsluttet et femtrekks angrep fra 14 meter. Kviks Stein Arnesen utliknet da det var gått 14 minutter av omgangen.
 confidence: confirmed
 conflicts: []
 tags: []

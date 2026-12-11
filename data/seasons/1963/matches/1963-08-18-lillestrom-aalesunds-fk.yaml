@@ -15,7 +15,20 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Sæther
+  - minute: 42
+    type: goal
+    team: home
+    player: Buer
+  - type: goal
+    team: home
+    player: Sæther
+  - type: goal
+    team: home
+    player: Hågenrud
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8b5400967e0db728dad3d9b08ad0aaa6?page=1
@@ -26,6 +39,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8b5400967e0db728dad3d9b08ad0aaa6?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 19.8.1963 s. 3 («ÅFKs dyst i Lillestrøm ga dystre 0–4 etter bleik innsats») 11. desember 2026. Ytre høyre P. Sæther driblet seg fri til 1–0, ytre venstre Å. Buer satte inn returen etter et frispark tre minutter før pause, Sæther (y.h.) laget 3–0 fra offsideposisjon etter pause, og fem minutter senere scoret indre venstre Hågenrud på langskudd.
 confidence: confirmed
 conflicts: []
 tags: []
